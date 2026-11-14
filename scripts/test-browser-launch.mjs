@@ -5,8 +5,8 @@
 // CI has Google Chrome but no Playwright headless shell, so a bare
 // `chromium.launch()` passes on a Mac (Playwright's own build is installed
 // there) and dies on CI with "Executable doesn't exist at …/chrome-headless-shell".
-// It happened twice: #408 (2026-11-09) and #461 (2026-11-13, sanity runs
-// 43499467412, 43512467096, 43512456027). A local green never exercises the
+// It happened three times: #408 (2026-11-09), #461 (2026-11-13, sanity runs
+// 43499467412, 43512467096, 43512456027) and #464 (2026-11-14, run 43576377000). A local green never exercises the
 // CI path, so the check has to be static.
 //
 // The repo's launch, as in test-acl-w2-now.mjs:
