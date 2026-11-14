@@ -565,6 +565,9 @@ if (fdata.length) {
     if (!Array.isArray(g.bounds) || g.bounds.length !== 4 || [B.w, B.s, B.e, B.n].some((v, i) => Math.abs(v - g.bounds[i]) > 1e-7)) why.push("bounds differ from the build");
     if (g.rmsM !== O.rmsM || g.looRmsM !== O.looRmsM) why.push(`rms ${g.rmsM}/${g.looRmsM} != built ${O.rmsM}/${O.looRmsM}`);
     if (g.model !== T.model) why.push(`model ${g.model} != ${T.model}`);
+    // An approximate fit (Jake, 2026-11-12) is a choice made in the ties file and
+    // measured by the build; the config may not claim or drop it on its own.
+    if ((g.approximate === true) !== (O.approximate === true) || (O.approximate === true) !== (T.approximate === true)) why.push(`approximate ${g.approximate} != built ${O.approximate} / ties ${T.approximate}`);
     // The plate is the festival's own art: either its mapImage, or the official
     // map kept as a source under map-sources/art/ (Jake, 2026-11-11: "use the
     // map we do it for other festivals") with the first-party page it came from.
@@ -573,7 +576,7 @@ if (fdata.length) {
     else if (!existsSync(join(ROOT, T.plate))) why.push(`fitted plate ${T.plate} is missing`);
     if (artPlate && !/^https:\/\//.test(T.source || "")) why.push(`official art ${T.plate} names no https source page`);
     if (why.length) { console.log(`  ✗ ${id.padEnd(26)} ${why.join("; ")}`); gbad++; }
-    else console.log(`  ok ${id.padEnd(26)} ${T.model} over ${T.ties.length} ties · rms ${O.rmsM} m · leave-one-out ${O.looRmsM} m`);
+    else console.log(`  ok ${id.padEnd(26)} ${T.model} over ${T.ties.length} ties · rms ${O.rmsM} m · leave-one-out ${O.looRmsM} m${O.approximate ? " · approximate" : ""}`);
   }
   try {
     execFileSync("python3", [join(ROOT, "scripts", "build-geo-plate.py"), "check"], { cwd: ROOT, stdio: "inherit" });
@@ -3095,6 +3098,22 @@ for (const [script, label] of [
   }
 }
 
+// The service worker on a slow-but-alive link: a warm app opens from its saved
+// copy when the network has not delivered within the deadline, a fast network
+// still wins (deploys propagate), a slow one refreshes the cache behind it, and
+// main's previous network-first handler fails the same open (negative control).
+{
+  console.log("▸ Service worker slow link — saved copy on a held network, fresh on a fast one");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-sw-slow-link.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 300000 });
+    process.stdout.write(out.split("\n").filter(l => /✗|^✓/.test(l.trim())).join("\n") + "\n");
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`sw slow link failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // SPEC-178: your tagged photos/videos pinned at capture GPS on the real map.
 // No GPS = no pin; coordinates never leave the device (cloud backup strips
 // them, no request carries one); a tap opens the item with night/stage/artist
@@ -3179,6 +3198,42 @@ for (const [label, file] of [
   } catch (e) {
     const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
     fail(`III Points day split failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── Coachella 2027: the official roster, and nothing the source doesn't say ──
+// 155 billings from coachella.com's lineup widget, days confirmed by its public
+// BY DAY view, no time/stage/sun time, gps = the venue row, two PDT weekends
+// with Apr 12-15 never live, one id across both weekends, saved ids stable
+// across a source reorder, gated; 12 mutations must each go red.
+{
+  console.log("▸ Coachella 2027 — 155 official billings, no placeholder times, two weekends, gated");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-coachella-2027.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`Coachella 2027 gate failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── Coachella 2027 shortlist: the untimed lineup a fan can use ───────────
+// Real index.html, module served with only its gate flag flipped: weekend
+// choice, folded search, save/shortlist/reload, honest share (cancel is not a
+// success, no share sheet copies), orphan + W1-only fixture, deep link vs
+// root, ACL/Dreamstate/LAN unchanged, warm offline reopen, cold offline.
+{
+  console.log("▸ Coachella 2027 shortlist — weekend choice, save, share, offline, deep link");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-coachella-shortlist.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 600000 });
+    process.stdout.write(out.split("\n").filter(l => !/^\s+✓ /.test(l) || /coachella shortlist:/.test(l)).join("\n"));
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").split("\n").filter(l => /✗|Error/.test(l)).join("\n").trim();
+    // The filtered lines can hide a startup error (CI printed only "name: 'Error'"), so print the child's full stderr too.
+    if (e?.stderr) process.stdout.write(`  shortlist gate stderr:\n${e.stderr}\n`);
+    fail(`Coachella shortlist gate failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

@@ -1589,6 +1589,12 @@ const FESTIVALS_REGISTRY = [
       // directly. Built by scripts/build-acl-map-2026.mjs from the unedited
       // source in map-sources/.
       mapImage: "acl-park-2026.webp",
+      // The same art bent onto Zilker Park by a thin-plate fit pinned at every
+      // measured road, path and shoreline tie (Jake, 2026-11-12: "I think we can make it work with event map over the location it's being held at").
+      // The art is out of proportion, ~52 m between ties: an APPROXIMATE fit,
+      // labelled so. scripts/build-geo-plate.py over map-sources/acl-2026-geo-ties.json.
+      mapGeoref: { image: "geo-maps/acl-2026.webp", bounds: [-97.7722556, 30.2628479, -97.7612848, 30.2704815], model: "tps",
+                   ties: "map-sources/acl-2026-geo-ties.json", rmsM: 51.6, looRmsM: 51.6, approximate: true },
 
       // The festival's OWN map page, linked (never embedded) by the /f/ page:
       // official publication is provenance, not reuse rights. mapYear is the
@@ -1608,29 +1614,8 @@ const FESTIVALS_REGISTRY = [
     emoji:     "🤠",
     region:    "North America",
   },
-  {
-    config: {
-      id:        "coachella-2027",
-      // Official site, checked reachable 2026-09-24. No 2027 lineup yet.
-      officialEvent: { website: "https://www.coachella.com/", observedAt: "2026-09-24" },
-      // The festival's OWN maps page ("Coachella 2026 Venue map" + directions,
-      // parking, camping). Link the page; never hotlink or re-host the images.
-      mapSource: { url: "https://www.coachella.com/maps", observedAt: "2026-09-24", mapYear: 2026 },
-      name:      "Coachella 2027",
-      shortName: "Coachella",
-      brand:     "Coachella",
-      tagline:   "Two weekends, one polo field",
-      location:  "Empire Polo Club · Indio, CA",
-      dates:     "Apr 9–18, 2027",
-      year:      2027,
-      // Night Print accent: the festival's own first-party colour (ledger: scripts/test-night-print.mjs)
-      print: { accent: "#4E6234", accent2: "#44A1A4", source: { url: "https://media.coachella.com/templates/template10c/css/style.v7.css?t=7522fab35e14c254d8ced93290f5922c", observedAt: "2026-10-09", seenAs: "Site stylesheet token `html { --color-green-2:#4e6234 }`; the default `.c-button` background is an image, `--_button-bg:url(.../coachella-2026/button-bg-green.webp)`, whose sampled mean colour is #496330 (modal bucket #405828), matching that token; page headers use a teal gradient #337190 -> #44a1a4 -> #85cfc4 and link hover is `--color-yellow-1:#ffab37`.", confidence: "medium" }, note: "No <meta theme-color> and the 2026 site spreads a 20-colour palette across gradients, so the primary button's olive green is the accent, identified by sampling the button image (sips -> BMP, 27,078 opaque pixels) and matching it to the nearest first-party token." },
-    },
-    available: false,
-    accent:    "#ec4899",
-    emoji:     "🌵",
-    region:    "North America",
-  },
+  // coachella-2027 is a festival module now: data/festivals/coachella-2027.js
+  // (registered through _WAVE1_IDS below). Never re-add a stub here.
   // ── Registry stubs from #113 (Tiers 2–3): dates + venue ONLY ──
   // No lineup, no stages, no module. Every fact below was re-read on the
   // festival's OWN site on 2026-09-10. ⚠ All three Insomniac lineup pages
@@ -1738,7 +1723,7 @@ const _FESTIVAL_STALE_MS = 7 * 24 * 60 * 60 * 1000;
 // are gated — a pure nearest-by-date pick would select one and effectively
 // flip it, which AGENTS.md §4 says only its own PR may do.
 //
-// Entries with no startMs/endMs (coachella-2027 carries a `dates` string but
+// Entries with no startMs/endMs (a registry stub that carries a `dates` string but
 // no timestamps; "Dates TBA" entries carry neither) are not comparable and
 // are skipped rather than sorted as 0 — treating a missing date as the epoch
 // would rank an unannounced festival ahead of every real one.
@@ -1846,7 +1831,7 @@ function _festivalPhase(f, now) {
   if (now > w.endMs) return "ended";
   if (now < w.startMs) return "upcoming";
   // Only an entry with real gate times can be live. A dates-only stub
-  // (Coachella 2027: "Apr 9–18", two weekends, no dayDates) is unbuilt, and
+  // (e.g. a two-weekend "Apr 9–18" string with no dayDates) is unbuilt, and
   // its printed span can't say which days it runs (Codex's third P2 on #183).
   if (!(typeof c.startMs === "number" && typeof c.endMs === "number")) return "upcoming";
   // Inside the startMs..endMs envelope, a festival that runs in blocks (ACL's
@@ -2592,6 +2577,8 @@ function _weekendShiftMs(cfg, nowMs, savedIds) {
   if (!(shift > 0)) return 0;
   const now = typeof nowMs === "number" ? nowMs : Date.now();
   if (now >= _w1WrappedMs(cfg, w, shift)) return shift; // clock wins outright
+  const chosen = chosenWeekend(cfg);                   // else: the weekend they picked
+  if (chosen) return chosen === "W2" ? shift : 0;
   try {                                                // else: what did they save?
     if (Array.isArray(savedIds)) return _weekendMajorityIsW2(savedIds) ? shift : 0;
     const raw = localStorage.getItem(`${cfg.id}_saved_v1`) || "[]";
@@ -2601,6 +2588,69 @@ function _weekendShiftMs(cfg, nowMs, savedIds) {
     return out;
   } catch {}
   return 0;
+}
+
+// ── A weekend the USER picks ──
+// When every act plays both weekends (Coachella 2027's announced lineup: the
+// same acts on the same weekday, W1 and W2), the lineup cannot say which
+// weekend someone is going to, and the saved-majority rule above has nothing
+// to count — it would silently answer W1. Then the weekend is the user's
+// choice, stored per festival in `${fid}_weekend_v1` ("W1" | "W2"); unset
+// means not chosen yet, and the lineup ASKS. A festival whose acts are tagged
+// per weekend (ACL) is not a choice festival: nothing writes the key for it,
+// so the clock-then-majority resolver above is unchanged there.
+// One saved id = one billing on whichever weekend is chosen: switching the
+// weekend never adds, drops or duplicates a save.
+function weekendIsUsersChoice(cfg, artists) {
+  const c = cfg || (typeof window !== "undefined" && window.FESTIVAL_CONFIG) || FESTIVAL_CONFIG;
+  const w = c && c.weekendStartMs;
+  if (!c.untimedShortlist || !w || typeof w.W1 !== "number" || typeof w.W2 !== "number") return false;
+  const arts = artists || ((typeof _DATA_SETS !== "undefined" && _DATA_SETS[c.id]) || {}).artists || [];
+  return arts.length > 0 && arts.every(a => !a.weekend || a.weekend === "both");
+}
+function chosenWeekend(cfg) {
+  const c = cfg || (typeof window !== "undefined" && window.FESTIVAL_CONFIG) || FESTIVAL_CONFIG;
+  if (!c || !c.id || !c.weekendStartMs) return null;
+  try { const v = localStorage.getItem(`${c.id}_weekend_v1`); return v === "W1" || v === "W2" ? v : null; }
+  catch { return null; }
+}
+function chooseWeekend(cfg, wk) {
+  const c = cfg || (typeof window !== "undefined" && window.FESTIVAL_CONFIG) || FESTIVAL_CONFIG;
+  if (!c || !c.id || (wk !== "W1" && wk !== "W2") || !weekendIsUsersChoice(c)) return false;
+  try { localStorage.setItem(`${c.id}_weekend_v1`, wk); } catch { return false; }
+  _wkMemo = null; _nowCache = null;
+  return true;
+}
+// "Apr 16–18, 2027": a weekend's own dates, from dayDates + its shift.
+function weekendDatesText(cfg, wk) {
+  const c = cfg || FESTIVAL_CONFIG;
+  const nums = Object.keys((c && c.dayDates) || {}).map(Number).sort((a, b) => a - b);
+  if (!nums.length) return "";
+  const sh = (festivalWeekendShifts(c).find(s => s.weekend === wk) || { shift: 0 }).shift;
+  const M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const at = n => { const d = c.dayDates[n]; return new Date((typeof d.midnightUtc === "number" ? d.midnightUtc : Date.UTC(d.y, d.m, d.d)) + sh); };
+  const a = at(nums[0]), b = at(nums[nums.length - 1]);
+  const am = M[a.getUTCMonth()], bm = M[b.getUTCMonth()];
+  return am === bm ? `${am} ${a.getUTCDate()}–${b.getUTCDate()}, ${b.getUTCFullYear()}`
+                   : `${am} ${a.getUTCDate()} – ${bm} ${b.getUTCDate()}, ${b.getUTCFullYear()}`;
+}
+// A lineup with NO published set time at all (announced lineup, schedule to
+// come). Timing-dependent doors — the timetable, Build My Night, calendar
+// export, a printed schedule — have nothing true to say, and the saved list
+// is a SHORTLIST, not a plan.
+function lineupHasNoTimes(artists) {
+  // weekend-exempt: "is any set timed at all" spans both weekends; one timed
+  // set on either weekend ends the shortlist for the whole festival.
+  const arts = artists || (typeof window !== "undefined" && window.ARTISTS) || ARTISTS || [];
+  return arts.length > 0 && arts.every(a => !a.start);
+}
+// The shortlist experience (weekend choice, Shortlist chip, text share, no
+// My night/Calendar) is OPT-IN per festival: config.untimedShortlist, and
+// only while no set time exists. Coachella 2027 opts in (SPEC-195); the open
+// lineup-only festivals keep today's lineup until they opt in themselves.
+function shortlistMode(cfg, artists) {
+  const c = cfg || (typeof window !== "undefined" && window.FESTIVAL_CONFIG) || FESTIVAL_CONFIG;
+  return !!(c && c.untimedShortlist) && lineupHasNoTimes(artists);
 }
 
 // Which weekend is active, as a label. Null when the festival has only one.
@@ -5020,6 +5070,7 @@ const _WAVE1_IDS = [
   "tomorrowland-thailand-2026",
   "groove-cruise-2027",
   "day-zero-tulum-2027",
+  "coachella-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
