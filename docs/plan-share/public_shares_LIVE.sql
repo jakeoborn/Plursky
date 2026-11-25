@@ -34,8 +34,11 @@ create policy "owner insert" on public.public_shares for insert to authenticated
 create policy "owner revoke" on public.public_shares for update to authenticated using (owner_id = auth.uid()) with check (owner_id = auth.uid());
 create policy "owner delete" on public.public_shares for delete to authenticated using (owner_id = auth.uid());
 
--- A signed-in user may UPDATE only revoked_at (column-level grant).
--- authenticated: UPDATE (revoked_at). No other UPDATE column.
+-- Table grants (after the 2026-11-25 tightening, Jake's call in the terminal):
+--   anon:          none. anon reaches a share only through get_public_share.
+--   authenticated: SELECT, INSERT, DELETE, and UPDATE (revoked_at) only.
+revoke all on table public.public_shares from anon;
+revoke truncate, trigger, references on table public.public_shares from authenticated;
 
 -- The owner is always the caller: a client cannot insert a row for someone else.
 create or replace function public.public_shares_owner() returns trigger
