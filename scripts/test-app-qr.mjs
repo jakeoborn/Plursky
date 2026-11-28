@@ -7,9 +7,10 @@
 //   2. Every generated festival page carries exactly one figure.appqr inside
 //      its "Get the app" section, pointing at /app-qr.svg with alt text.
 //   3. The figure is hidden by default and shown only to a fine pointer that
-//      can hover on a wide screen: a phone already has the App Store link.
-// Mutants (no figure, figure shown by default, phone-visible query, wrong
-// image) must each fail.
+//      can hover on a screen at least 720px wide: a phone already has the
+//      App Store link.
+// Mutants (no figure, figure shown by default, phone-visible query, no or
+// low width floor, wrong image) must each fail.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
@@ -34,7 +35,7 @@ function problems(html) {
   if (!/figure\.appqr \{ display:none;/.test(html)) out.push('appqr is not hidden by default');
   const shows = [...html.matchAll(/@media ([^{]*)\{ figure\.appqr \{ display:flex; \} \}/g)].map(m => m[1]);
   if (shows.length !== 1) out.push(`${shows.length} rules show appqr, want 1`);
-  else if (!(/\(hover:hover\)/.test(shows[0]) && /\(pointer:fine\)/.test(shows[0]))) out.push(`appqr shows under "${shows[0].trim()}", not only for a hovering fine pointer`);
+  else if (!(/\(hover:hover\)/.test(shows[0]) && /\(pointer:fine\)/.test(shows[0]) && /\(min-width:(\d+)px\)/.test(shows[0]) && +/\(min-width:(\d+)px\)/.exec(shows[0])[1] >= 720)) out.push(`appqr shows under "${shows[0].trim()}", not only for a hovering fine pointer on a screen at least 720px wide`);
   return out;
 }
 
@@ -62,6 +63,8 @@ const MUTANTS = [
   ['no figure', s => s.replace(/<figure class="appqr">.*?<\/figure>\n?/, '')],
   ['shown by default', s => s.replace('figure.appqr { display:none;', 'figure.appqr { display:flex;')],
   ['shown on phones', s => s.replace('@media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr', '@media (min-width:320px) { figure.appqr')],
+  ['no width floor', s => s.replace('(pointer:fine) and (min-width:720px) { figure.appqr', '(pointer:fine) { figure.appqr')],
+  ['width floor too low', s => s.replace('(pointer:fine) and (min-width:720px) { figure.appqr', '(pointer:fine) and (min-width:400px) { figure.appqr')],
   ['wrong image', s => s.replace('<img src="/app-qr.svg"', '<img src="/og-card.png"')],
 ];
 let caught = 0;
