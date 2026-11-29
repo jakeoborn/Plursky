@@ -25,6 +25,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { loadBrowser } from './lib/load-browser.mjs';
+import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
 import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -35,6 +36,7 @@ const CAL = existsSync(join(ROOT, 'data/historical/scan-calendar.json')) ? JSON.
 let checks = 0, failed = 0;
 const fail = (msg) => { checks++; failed++; console.log(`  ✗  ${msg}`); };
 const ok = () => { checks++; };
+const QR_OK = appQrIsPinned(ROOT);
 
 const decode = (s) => String(s)
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
@@ -165,8 +167,10 @@ function checkPage(entry, html, { verified }) {
   // Images: our own plate and nothing else. Official festival photos were
   // removed by lane ruling: PROVENANCE.md records where card art came from,
   // not a right to republish it, so festival-art/ never reaches a public page
-  // (in-app card art is unaffected).
-  const allowed = new Set([plate && `/${plate.file}`].filter(Boolean));
+  // (in-app card art is unaffected). One exception, by Jake's ruling
+  // (2026-11-29, option (a)): our own App Store QR, only at its path and only
+  // while its bytes match the decoded file's pinned sha256 (lib/app-qr.mjs).
+  const allowed = new Set([plate && `/${plate.file}`, QR_OK && APP_QR_SRC].filter(Boolean));
   for (const m of html.matchAll(/<img\b[^>]*>/g)) {
     const tag = m[0];
     const src = (/\bsrc="([^"]*)"/.exec(tag) || [])[1] || '';
@@ -351,6 +355,8 @@ const endedWithTickets = REG.find(e => {
   return t && d && Date.parse(d.end.slice(0, 10) + 'T00:00:00Z') < Date.now() - 2 * 864e5;
 });
 const mutants = [
+  // The QR exception stays one path wide: a second, unpinned image is still flagged.
+  ['an unpinned image beside the QR', byId('edc-lv-2026'), (h) => h.replace('</main>', `<img src="/app-qr-2.svg" width="10" height="10">\n</main>`), false],
   ['an embedded official map', artFestival, (h) => h.replace('</main>', `<img src="/${artFestival.config.mapImage}" width="10" height="10">\n</main>`), false],
   // The ruled-out photo coming back: festival card art on a public page.
   ['official festival card art', byId('acl-2026'), (h) => h.replace('</main>', `<img src="/festival-art/acl-2026.webp" width="10" height="10">\n</main>`), false],

@@ -2,8 +2,8 @@
 // Gate for the desktop App Store QR on festival pages.
 //   1. app-qr.svg is the exact file that was decoded (jsQR, at full size and
 //      at the 112 px it renders) to https://apps.apple.com/us/app/plursky-live/id6768888507.
-//      A QR that does not scan is worse than none, so the bytes are pinned:
-//      regenerate it, decode it again, then update APP_QR_SHA256.
+//      A QR that does not scan is worse than none, so the bytes are pinned in
+//      scripts/lib/app-qr.mjs: regenerate it, decode it again, then update it.
 //   2. Every generated festival page carries exactly one figure.appqr inside
 //      its "Get the app" section, pointing at /app-qr.svg with alt text.
 //   3. The figure is hidden by default and shown only to a fine pointer that
@@ -15,9 +15,9 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_QR_SHA256 } from './lib/app-qr.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const APP_QR_SHA256 = '4d1159ebd6b7a08af8266ee0f1d9b35477ab13118c6505a7e395e7ad047d756f';
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
 
