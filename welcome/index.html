@@ -313,6 +313,11 @@ h1 span.dim { color: var(--text-3); opacity: .3; }
 .final { padding-block: 96px 72px; }
 .final .h2x { font-size: clamp(48px, 10vw, 140px); }
 .final .cta-row { margin-top: 32px; }
+/* Desktop only: a computer can't install an iPhone app, so offer the phone a code to scan. */
+figure.appqr { display:none; margin:24px 0 0; align-items:center; gap:14px; }
+figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
+figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
+@media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
 footer { border-top: 1px solid var(--line); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 24px; padding-bottom: max(40px, env(safe-area-inset-bottom, 0px)); font-size: 12.5px; color: var(--text-3); }
 footer nav { display: flex; gap: 18px; }
@@ -553,6 +558,7 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
         <button class="btn primary" type="button" data-open-ob>Pick your festival</button>
         <a class="btn" href="/">Open the web app</a>
       </div>
+      <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     </div>
   </section>
 </main>
