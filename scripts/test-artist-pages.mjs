@@ -77,6 +77,9 @@ function checkPage(k, html) {
     const pastN = new Set(a.b.filter(r => careers.festivals[r[1]]?.year < 2026).map(r => r[1])).size;
     if (+m[1] !== pastN) out.push(`${k}: intro says ${m[1]} past editions, the data holds ${pastN}`);
   }
+  // A one-year span reads "in 2022", never "2022 to 2022".
+  const span = text.match(/in Plursky's records, (\d{4}) to (\d{4})/);
+  if (span && span[1] === span[2]) out.push(`${k}: intro reads "${span[1]} to ${span[2]}", a one-year range`);
   // "set times" is a promise: only a page with a timed 2026 row may make it.
   if (!timed26Of(k)) {
     const head = [...(html.match(/<title>[^<]*<\/title>/) || []), ...(html.match(/<h[12][^>]*>[^<]*<\/h[12]>/g) || [])].join(' ');
@@ -123,6 +126,7 @@ const mutants = [
   ['a photo without its credit line', photoK, h => h.replace(/<figcaption>[\s\S]*?<\/figcaption>/, '')],
   ['sameAs in JSON-LD', archivedK, h => h.replace('"@type": "MusicGroup",', '"@type": "MusicGroup", "sameAs": ["https://example.com"],')],
   ['"set times" on a page with no timed 2026 set', untimed26K, h => h.replace(/<title>([^<]*?) 2026 lineup:/, '<title>$1 set times 2026:')],
+  ['a one-year range in the intro', pick((k, h) => /in Plursky's records, all in \d{4}/.test(h)), h => h.replace(/(<p class="intro">[^<]*in Plursky's records, )all in (\d{4})/, '$1$2 to $2')],
   ['an inflated edition count in the intro', pastOnlyK, h => h.replace(/(<p class="intro">[^<]*?is billed at )(\d+)( past festival edition)/, (x, p, n, q) => `${p}${+n + 1}${q}`)],
   ['popularity copy', archivedK, h => h.replace('</h1>', '</h1><p>1,204 people saw this set.</p>')],
 ];

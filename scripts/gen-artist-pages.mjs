@@ -103,7 +103,7 @@ function artistPage(key) {
     ? `${name} is billed at ${fest26.map(f => f.name.replace(/ 2026$/, '')).join(', ').replace(/, ([^,]*)$/, ' and $1')} in 2026.`
     : years.length
       // Count only the past editions inside the past year range; upcoming ones are named apart.
-      ? `${name} is billed at ${pastEds} past festival edition${pastEds === 1 ? '' : 's'} in Plursky's records, ${Math.min(...years)} to ${Math.max(...years)}${laterEds ? `, and ${laterEds} upcoming` : ''}.`
+      ? `${name} is billed at ${pastEds} past festival edition${pastEds === 1 ? '' : 's'} in Plursky's records, ${Math.min(...years) === Math.max(...years) ? `${pastEds === 1 ? '' : 'all '}in ${years[0]}` : `${Math.min(...years)} to ${Math.max(...years)}`}${laterEds ? `, and ${laterEds} upcoming` : ''}.`
       : `${name} is billed at ${eds} upcoming festival editions in Plursky's records.`;
 
   // 1. 2026 sets, one block per festival, with its zone and source line.
