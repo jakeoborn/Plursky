@@ -38,6 +38,11 @@ const fail = (msg) => { checks++; failed++; console.log(`  ✗  ${msg}`); };
 const ok = () => { checks++; };
 const QR_OK = appQrIsPinned(ROOT);
 
+// Where a page's "Festivals" breadcrumb leads: the welcome page's list, whose
+// anchor must exist or the breadcrumb lands mid-page on nothing.
+const FEST_LIST = '/welcome/#festivals';
+if (!/\bid="festivals"/.test(readFileSync(join(ROOT, 'welcome/index.html'), 'utf8'))) fail(`welcome/index.html has no id="festivals" for ${FEST_LIST}`); else ok();
+
 const decode = (s) => String(s)
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
   .replace(/&#39;/g, "'").replace(/&amp;/g, '&');
@@ -247,7 +252,13 @@ function checkPage(entry, html, { verified }) {
   if (!ev) out.push('no MusicEvent JSON-LD');
   else if (d && (ev.startDate !== d.start || ev.endDate !== d.end)) out.push(`JSON-LD dates ${ev.startDate}..${ev.endDate} are not the visible ${d.start}..${d.end}`);
   if (!text.includes(decode(cfg.dates))) out.push('the visible dates string is not on the page');
-  if (!lds.some(x => x['@type'] === 'BreadcrumbList')) out.push('no BreadcrumbList JSON-LD');
+  const crumbs = lds.find(x => x['@type'] === 'BreadcrumbList');
+  if (!crumbs) out.push('no BreadcrumbList JSON-LD');
+  // "Festivals" leads to the festival list a person can read (/welcome/), not
+  // the app root, whose static list the SPA replaces on boot.
+  const festCrumb = crumbs?.itemListElement?.find(x => x.name === 'Festivals');
+  if (crumbs && festCrumb?.item !== `https://plursky.com${FEST_LIST}`) out.push(`BreadcrumbList "Festivals" is ${festCrumb?.item}, not ${FEST_LIST}`);
+  if (!html.includes(`<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="${FEST_LIST}">Festivals</a>`)) out.push(`visible breadcrumb "Festivals" does not link ${FEST_LIST}`);
   // GSC Events fields (2026-11-11): image, organizer.url, offers. Each from
   // our own files or a real URL already in the data, never invented.
   if (ev) {
@@ -357,6 +368,9 @@ const endedWithTickets = REG.find(e => {
 const mutants = [
   // The QR exception stays one path wide: a second, unpinned image is still flagged.
   ['an unpinned image beside the QR', byId('edc-lv-2026'), (h) => h.replace('</main>', `<img src="/app-qr-2.svg" width="10" height="10">\n</main>`), false],
+  // The breadcrumb sending people back into the app root instead of the list.
+  ['a breadcrumb into the app root', byId('edc-lv-2026'), (h) => h.replace(`<a href="${FEST_LIST}">Festivals</a>`, '<a href="/#festivals">Festivals</a>'), false],
+  ['a JSON-LD breadcrumb into the app root', byId('edc-lv-2026'), (h) => h.replace(`"https://plursky.com${FEST_LIST}"`, '"https://plursky.com/#festivals"'), false],
   ['an embedded official map', artFestival, (h) => h.replace('</main>', `<img src="/${artFestival.config.mapImage}" width="10" height="10">\n</main>`), false],
   // The ruled-out photo coming back: festival card art on a public page.
   ['official festival card art', byId('acl-2026'), (h) => h.replace('</main>', `<img src="/festival-art/acl-2026.webp" width="10" height="10">\n</main>`), false],

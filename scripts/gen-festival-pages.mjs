@@ -932,7 +932,7 @@ function stub(entry, statusOverride, lastmod) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Plursky', item: `${ORIGIN}/` },
-      { '@type': 'ListItem', position: 2, name: 'Festivals', item: `${ORIGIN}/#festivals` },
+      { '@type': 'ListItem', position: 2, name: 'Festivals', item: `${ORIGIN}/welcome/#festivals` },
       { '@type': 'ListItem', position: 3, name: cfg.name, item: url },
     ],
   };
@@ -1165,7 +1165,7 @@ ${stayScript(isPast)}</head>
 <main>
 <div class="hero">
  <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/#festivals">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>
   <p class="tag">${esc(cfg.tagline || '')}</p>
