@@ -3,8 +3,7 @@
 //   pt = Plursky's provider token. Jake pasted the generated campaign link
 //        https://apps.apple.com/app/apple-store/id6768888507?pt=128699342&ct=Plursky&mt=8
 //        in the terminal on 2026-11-30.
-//   ct = the page type (and the festival id on festival pages). Artist pages
-//        get web-artist in a follow-up PR (all 6,278 pages regenerate).
+//   ct = the page type (and the festival id on festival pages).
 //        Apple's limit is 40 characters; a longer token throws instead of
 //        being cut, because two cut tokens could merge two campaigns.
 // The QR code (app-qr.svg, hash-pinned) keeps the plain URL: changing it means

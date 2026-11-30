@@ -3,9 +3,7 @@
 // Plursky's App Store Connect campaign (scripts/lib/app-store-link.mjs), so
 // Analytics → Acquisition → Campaigns shows which pages send installs.
 //   · pt is the provider token, ct names the page: web-fest-<festival id> on a
-//     festival page, web-genre, web-welcome, web-404. mt=8. Artist pages
-//     (web-artist) follow in their own PR: tagging them regenerates all
-//     6,278 pages, so that diff is kept apart.
+//     festival page, web-artist, web-genre, web-welcome, web-404. mt=8.
 //   · & is written &amp; in the HTML, and ct fits Apple's 40 characters.
 //   · A link with no campaign, or another page's campaign, fails.
 // JSON-LD identity (installUrl, sameAs) keeps the canonical URL: it is not a
@@ -48,10 +46,10 @@ for (const id of fests) {
   check(CT_RE.test(festivalCt(id)), `f/${id}: campaign "${festivalCt(id)}" is over 40 characters or not a-z 0-9 -`);
   pages.push([`f/${id}/index.html`, festivalCt(id), 2]);
 }
-for (const [dir, ct] of [['genres', 'web-genre']]) {
+for (const [dir, ct] of [['artists', 'web-artist'], ['genres', 'web-genre']]) {
   const d = join(ROOT, dir);
   const subs = readdirSync(d, { withFileTypes: true }).filter(e => e.isDirectory() && existsSync(join(d, e.name, 'index.html'))).map(e => e.name);
-  check(subs.length >= 10, `found ${subs.length} ${dir} pages (the scan broke?)`);
+  check(subs.length >= (dir === 'artists' ? 1000 : 10), `found ${subs.length} ${dir} pages (the scan broke?)`);
   for (const s of subs) pages.push([`${dir}/${s}/index.html`, ct, 1]);
 }
 pages.push(['welcome/index.html', 'web-welcome', 3], ['404.html', 'web-404', 2]);
@@ -87,4 +85,4 @@ let longCaught = false; try { appStoreHref(`web-fest-${'x'.repeat(32)}`); } catc
 check(longCaught, 'mutant "41-character campaign" must be caught'); if (longCaught) caught++;
 
 if (failed) { console.log(`✗ App Store campaigns: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`  ✓ App Store campaigns: ${checks} checks (${pages.length} pages: ${fests.length} festivals by id, genres, welcome, 404; pt ${APP_STORE_PT}; ${caught}/${MUTANTS.length + 1} mutants caught)`);
+console.log(`  ✓ App Store campaigns: ${checks} checks (${pages.length} pages: ${fests.length} festivals by id, artists, genres, welcome, 404; pt ${APP_STORE_PT}; ${caught}/${MUTANTS.length + 1} mutants caught)`);
