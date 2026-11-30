@@ -25,7 +25,7 @@ import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
-import { appStoreHref, festivalCt } from './lib/app-store-link.mjs';
+import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -980,7 +980,7 @@ ${pastSection(entry, editions)}`;
 <title>${esc(cfg.name)} — ${titleTail} · Plursky</title>
 <meta name="description" content="${esc(desc)}">
 ${indexable ? '' : '<meta name="robots" content="noindex">\n'}<link rel="canonical" href="${url}">
-<meta name="apple-itunes-app" content="app-id=6768888507">
+${appBannerMeta(festivalCt(id))}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="${esc(cfg.name)} — ${titleTail}">

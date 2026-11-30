@@ -38,7 +38,7 @@ const decode = s => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;
 
 function checkPage(k, html) {
   const out = [];
-  if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507">')) out.push(`${k}: no Smart App Banner meta`);
+  if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-genre">')) out.push(`${k}: no Smart App Banner meta`);
   const listed = new Set([...html.matchAll(/<ul class="acts">([\s\S]*?)<\/ul>/g)].flatMap(m => [...m[1].matchAll(/<li>([^<]*)<\/li>/g)].map(x => decode(x[1]))));
   const exp = want.get(k) || new Set();
   for (const a of exp) if (!listed.has(a)) { out.push(`${k}: ${a} is tagged ${k} but not listed`); break; }

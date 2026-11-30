@@ -3,18 +3,18 @@
 // Plursky's App Store Connect campaign (scripts/lib/app-store-link.mjs), so
 // Analytics → Acquisition → Campaigns shows which pages send installs.
 //   · pt is the provider token, ct names the page: web-fest-<festival id> on a
-//     festival page, web-genre, web-welcome, web-404. mt=8. Artist pages
-//     (web-artist) follow in their own PR: tagging them regenerates all
-//     6,278 pages, so that diff is kept apart.
+//     festival page, web-artist, web-genre, web-welcome, web-404. mt=8.
 //   · & is written &amp; in the HTML, and ct fits Apple's 40 characters.
 //   · A link with no campaign, or another page's campaign, fails.
+//   · Safari's Smart App Banner carries the same pt and ct (affiliate-data),
+//     so iPhone installs from the banner land in the page's campaign too.
 // JSON-LD identity (installUrl, sameAs) keeps the canonical URL: it is not a
 // click. Mutants (no pt, another festival's ct, raw &, an untagged link, a
-// 41-character ct) must each be caught.
+// 41-character ct, an untagged banner, another page's banner) must each be caught.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { APP_STORE_URL, APP_STORE_PT, appStoreHref, festivalCt, CT_RE } from './lib/app-store-link.mjs';
+import { APP_STORE_URL, APP_STORE_PT, appStoreHref, appBannerMeta, festivalCt, CT_RE } from './lib/app-store-link.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 let checks = 0, failed = 0;
@@ -30,10 +30,14 @@ function problems(html, ct, min = 1) {
   if (hrefs.length < min) out.push(`${hrefs.length} App Store links, want at least ${min}`);
   const want = `${APP_STORE_URL}?pt=${APP_STORE_PT}&amp;ct=${ct}&amp;mt=8`;
   for (const h of hrefs) if (h !== want) out.push(`link "${h}" is not "${want}"`);
+  // Safari's Smart App Banner carries the same campaign as the page's links.
+  const banners = html.match(/<meta name="apple-itunes-app"[^>]*>/g) || [];
+  if (banners.length !== 1 || banners[0] !== appBannerMeta(ct)) out.push(`banner ${banners.join(' + ') || '(none)'} is not ${appBannerMeta(ct)}`);
   return out;
 }
 
 // The helper itself.
+check(appBannerMeta('web-404') === '<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-404">', 'appBannerMeta writes app-id plus affiliate-data pt and ct');
 check(appStoreHref('web-welcome') === `${APP_STORE_URL}?pt=${APP_STORE_PT}&amp;ct=web-welcome&amp;mt=8`, 'appStoreHref builds pt, ct and mt with &amp;');
 let threw = 0;
 for (const bad of ['x'.repeat(41), 'Web Welcome', '', 'web_fest']) { try { appStoreHref(bad); } catch { threw++; } }
@@ -48,10 +52,10 @@ for (const id of fests) {
   check(CT_RE.test(festivalCt(id)), `f/${id}: campaign "${festivalCt(id)}" is over 40 characters or not a-z 0-9 -`);
   pages.push([`f/${id}/index.html`, festivalCt(id), 2]);
 }
-for (const [dir, ct] of [['genres', 'web-genre']]) {
+for (const [dir, ct] of [['artists', 'web-artist'], ['genres', 'web-genre']]) {
   const d = join(ROOT, dir);
   const subs = readdirSync(d, { withFileTypes: true }).filter(e => e.isDirectory() && existsSync(join(d, e.name, 'index.html'))).map(e => e.name);
-  check(subs.length >= 10, `found ${subs.length} ${dir} pages (the scan broke?)`);
+  check(subs.length >= (dir === 'artists' ? 1000 : 10), `found ${subs.length} ${dir} pages (the scan broke?)`);
   for (const s of subs) pages.push([`${dir}/${s}/index.html`, ct, 1]);
 }
 pages.push(['welcome/index.html', 'web-welcome', 3], ['404.html', 'web-404', 2]);
@@ -79,6 +83,8 @@ const MUTANTS = [
   ["another festival's campaign", () => problems(fest.replace(`ct=${festivalCt(acl)}&amp;`, `ct=${festivalCt(other)}&amp;`), festivalCt(acl), 2)],
   ['raw & in the HTML', () => problems(fest.replace(`&amp;ct=`, `&ct=`), festivalCt(acl), 2)],
   ['an untagged link', () => problems(welcome.replace(/href="https:\/\/apps\.apple\.com[^"]*"/, `href="${APP_STORE_URL}"`), 'web-welcome', 3)],
+  ['an untagged banner', () => problems(fest.replace(appBannerMeta(festivalCt(acl)), '<meta name="apple-itunes-app" content="app-id=6768888507">'), festivalCt(acl), 2)],
+  ["another page's banner", () => problems(fest.replace(appBannerMeta(festivalCt(acl)), appBannerMeta('web-welcome')), festivalCt(acl), 2)],
   ['a link removed', () => problems(welcome.replace(/<a [^>]*href="https:\/\/apps\.apple\.com[^"]*"[^>]*>[^<]*<\/a>/, ''), 'web-welcome', 3)],
 ];
 let caught = 0;
@@ -87,4 +93,4 @@ let longCaught = false; try { appStoreHref(`web-fest-${'x'.repeat(32)}`); } catc
 check(longCaught, 'mutant "41-character campaign" must be caught'); if (longCaught) caught++;
 
 if (failed) { console.log(`✗ App Store campaigns: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`  ✓ App Store campaigns: ${checks} checks (${pages.length} pages: ${fests.length} festivals by id, genres, welcome, 404; pt ${APP_STORE_PT}; ${caught}/${MUTANTS.length + 1} mutants caught)`);
+console.log(`  ✓ App Store campaigns: ${checks} checks (${pages.length} pages: ${fests.length} festivals by id, artists, genres, welcome, 404; pt ${APP_STORE_PT}; ${caught}/${MUTANTS.length + 1} mutants caught)`);

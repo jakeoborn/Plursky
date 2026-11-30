@@ -26,7 +26,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { checkedOn } from './lib/festival-page-data.mjs';
-import { appStoreHref } from './lib/app-store-link.mjs';
+import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 
 const GENRE_FESTIVALS = ['edc-lv-2026'];
 const MIN_ACTS = 3;
@@ -92,7 +92,7 @@ const CSS = `<style>
 // iOS Safari's Smart App Banner, the same tag the festival pages and the home
 // page carry. It is page chrome, not page content, so the lastmod fingerprint
 // leaves it out: adding it must not restamp every page's <lastmod>.
-const APP_BANNER = '<meta name="apple-itunes-app" content="app-id=6768888507">\n';
+const APP_BANNER = appBannerMeta('web-genre') + '\n';
 function shell({ title, desc, url, ld, body }, lastmod) {
   return `<!doctype html>
 <html lang="en">

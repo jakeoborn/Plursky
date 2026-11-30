@@ -47,7 +47,7 @@ const want = k => {
 
 function checkPage(k, html) {
   const out = [], a = careers.artists[k];
-  if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507">')) out.push(`${k}: no Smart App Banner meta`);
+  if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-artist">')) out.push(`${k}: no Smart App Banner meta`);
   const rows = (html.match(/<ul class="sets">[\s\S]*?<\/ul>/g) || []).join('').match(/<li>/g) || [];
   if (rows.length !== a.b.length) out.push(`${k}: ${rows.length} set rows, the data holds ${a.b.length} billings`);
   const archived = a.b.filter(r => r[11] && careers.festivals[r[1]]?.year < 2026).length;
