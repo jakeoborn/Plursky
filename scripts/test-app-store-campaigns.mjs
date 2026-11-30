@@ -6,13 +6,15 @@
 //     festival page, web-artist, web-genre, web-welcome, web-404. mt=8.
 //   · & is written &amp; in the HTML, and ct fits Apple's 40 characters.
 //   · A link with no campaign, or another page's campaign, fails.
+//   · Safari's Smart App Banner carries the same pt and ct (affiliate-data),
+//     so iPhone installs from the banner land in the page's campaign too.
 // JSON-LD identity (installUrl, sameAs) keeps the canonical URL: it is not a
 // click. Mutants (no pt, another festival's ct, raw &, an untagged link, a
-// 41-character ct) must each be caught.
+// 41-character ct, an untagged banner, another page's banner) must each be caught.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { APP_STORE_URL, APP_STORE_PT, appStoreHref, festivalCt, CT_RE } from './lib/app-store-link.mjs';
+import { APP_STORE_URL, APP_STORE_PT, appStoreHref, appBannerMeta, festivalCt, CT_RE } from './lib/app-store-link.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 let checks = 0, failed = 0;
@@ -28,10 +30,14 @@ function problems(html, ct, min = 1) {
   if (hrefs.length < min) out.push(`${hrefs.length} App Store links, want at least ${min}`);
   const want = `${APP_STORE_URL}?pt=${APP_STORE_PT}&amp;ct=${ct}&amp;mt=8`;
   for (const h of hrefs) if (h !== want) out.push(`link "${h}" is not "${want}"`);
+  // Safari's Smart App Banner carries the same campaign as the page's links.
+  const banners = html.match(/<meta name="apple-itunes-app"[^>]*>/g) || [];
+  if (banners.length !== 1 || banners[0] !== appBannerMeta(ct)) out.push(`banner ${banners.join(' + ') || '(none)'} is not ${appBannerMeta(ct)}`);
   return out;
 }
 
 // The helper itself.
+check(appBannerMeta('web-404') === '<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-404">', 'appBannerMeta writes app-id plus affiliate-data pt and ct');
 check(appStoreHref('web-welcome') === `${APP_STORE_URL}?pt=${APP_STORE_PT}&amp;ct=web-welcome&amp;mt=8`, 'appStoreHref builds pt, ct and mt with &amp;');
 let threw = 0;
 for (const bad of ['x'.repeat(41), 'Web Welcome', '', 'web_fest']) { try { appStoreHref(bad); } catch { threw++; } }
@@ -77,6 +83,8 @@ const MUTANTS = [
   ["another festival's campaign", () => problems(fest.replace(`ct=${festivalCt(acl)}&amp;`, `ct=${festivalCt(other)}&amp;`), festivalCt(acl), 2)],
   ['raw & in the HTML', () => problems(fest.replace(`&amp;ct=`, `&ct=`), festivalCt(acl), 2)],
   ['an untagged link', () => problems(welcome.replace(/href="https:\/\/apps\.apple\.com[^"]*"/, `href="${APP_STORE_URL}"`), 'web-welcome', 3)],
+  ['an untagged banner', () => problems(fest.replace(appBannerMeta(festivalCt(acl)), '<meta name="apple-itunes-app" content="app-id=6768888507">'), festivalCt(acl), 2)],
+  ["another page's banner", () => problems(fest.replace(appBannerMeta(festivalCt(acl)), appBannerMeta('web-welcome')), festivalCt(acl), 2)],
   ['a link removed', () => problems(welcome.replace(/<a [^>]*href="https:\/\/apps\.apple\.com[^"]*"[^>]*>[^<]*<\/a>/, ''), 'web-welcome', 3)],
 ];
 let caught = 0;

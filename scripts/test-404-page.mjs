@@ -17,7 +17,7 @@ const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  
 function problems(html) {
   const out = [];
   if (!/<meta name="robots" content="noindex">/.test(html)) out.push('not noindex');
-  if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507">')) out.push('no Smart App Banner');
+  if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-404">')) out.push('no Smart App Banner');
   if (!html.includes('https://apps.apple.com/us/app/plursky-live/id6768888507')) out.push('no App Store link');
   const refs = [...html.matchAll(/\b(?:href|src)="([^"]*)"/g)].map(m => m[1]);
   if (refs.length < 8) out.push(`only ${refs.length} links found (the scan broke?)`);

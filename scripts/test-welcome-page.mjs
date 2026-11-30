@@ -51,7 +51,7 @@ console.log(`  ✓ ${open.length} open festivals each have a lineup to load`);
 //    Smart App Banner's, free, and with no rating it cannot cite.
 const ldBlocks = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((x) => JSON.parse(x[1]));
 const appLd = ldBlocks.filter((x) => x['@type'] === 'MobileApplication');
-const bannerId = (page.match(/<meta name="apple-itunes-app" content="app-id=(\d+)">/) || [])[1];
+const bannerId = (page.match(/<meta name="apple-itunes-app" content="app-id=(\d+)[,"]/) || [])[1];
 if (appLd.length !== 1) fail(`welcome page has ${appLd.length} MobileApplication JSON-LD blocks (want 1)`);
 const a = appLd[0];
 if (!bannerId || !String(a.installUrl).endsWith(`/id${bannerId}`)) fail(`MobileApplication installUrl ${a.installUrl} does not match the banner app-id ${bannerId}`);

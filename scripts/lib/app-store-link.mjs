@@ -18,3 +18,15 @@ export function appStoreHref(ct) {
   return `${APP_STORE_URL}?pt=${APP_STORE_PT}&amp;ct=${ct}&amp;mt=8`;
 }
 export const festivalCt = (id) => `web-fest-${id}`;
+
+// Safari's Smart App Banner, tagged with the same campaign as the page's links.
+// On an iPhone the banner is the install path most visitors see, and untagged
+// it lands in no campaign. Apple: "add your campaign token and provider token
+// when implementing a Smart App Banner on your website"
+// (developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/),
+// written as affiliate-data=pt=…&ct=… inside the content attribute.
+export const APP_ID = '6768888507';
+export function appBannerMeta(ct) {
+  if (!CT_RE.test(ct)) throw new Error(`App Store campaign token "${ct}" must be 1-40 of a-z 0-9 -`);
+  return `<meta name="apple-itunes-app" content="app-id=${APP_ID}, affiliate-data=pt=${APP_STORE_PT}&amp;ct=${ct}">`;
+}

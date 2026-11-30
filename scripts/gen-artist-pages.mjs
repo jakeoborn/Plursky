@@ -34,7 +34,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { pageEligible } from './lib/artist-pages.mjs';
-import { appStoreHref } from './lib/app-store-link.mjs';
+import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 
 const ROOT = process.cwd();
 const CHECK = process.argv.includes('--check');
@@ -195,7 +195,7 @@ function link(k) { return onSite.has(k) ? `<a href="/artists/${esc(k)}/">${esc(n
 // iOS Safari's Smart App Banner, the same tag the festival pages and the home
 // page carry. It is page chrome, not page content, so the lastmod fingerprint
 // leaves it out: adding it must not restamp every page's <lastmod>.
-const APP_BANNER = '<meta name="apple-itunes-app" content="app-id=6768888507">\n';
+const APP_BANNER = appBannerMeta('web-artist') + '\n';
 function shell({ title, desc, url, ld, body }, lastmod) {
   return `<!doctype html>
 <html lang="en">
