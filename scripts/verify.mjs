@@ -4020,6 +4020,19 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── 1z-b8b3. App Store campaigns on the website ──────────────────────────
+// Every clickable App Store link on a public page carries Plursky's provider
+// token and a campaign naming the page (web-fest-<id>, web-artist, …).
+{
+  console.log("▸ App Store campaigns gate — every website App Store link carries pt + its page's ct");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-app-store-campaigns.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`App Store campaigns failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
 // ── 1z-b8c. App Store rating asks ────────────────────────────────────────
 // One throttle for recap / 10th saved set / Plus purchase: native only, one
 // app-side ask per 120 days, Recap from its 2nd visit.
