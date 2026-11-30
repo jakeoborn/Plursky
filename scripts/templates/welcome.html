@@ -424,7 +424,7 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
           <h1 id="heroTitle"><span data-ph="before">Plan it.</span><span data-ph="during" class="dim">Live it.</span><span data-ph="after" class="dim">Keep it.</span></h1>
           <p class="lede">Start with the festivals you’ve been to. The iPhone app finds your photos and videos from every festival since 2010 and sorts them by set.</p>
           <div class="cta-row">
-            <a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507" rel="noopener" data-scan-first>Scan my photos in the app</a>
+            <a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-welcome&amp;mt=8" rel="noopener" data-scan-first>Scan my photos in the app</a>
             <button class="btn" type="button" data-open-ob>Pick your next festival</button>
           </div>
           <div class="band" id="heroBand" hidden>
@@ -956,7 +956,7 @@ window.WELCOME_DATA = /*__WELCOME_DATA__*/null;
         '<div class="nrow"><span class="num">02</span><span><b>Sorted by set.</b><small>Each shot lands on the set you were at, by time and place. On the web, add your photos in Memories.</small></span><span class="tag live">Live</span></div>' +
         '<div class="nrow"><span class="num">03</span><span><b>Recap and playlist.</b><small>A story-sized recap and an Apple Music playlist of the sets you saw.</small></span><span class="tag live">Live</span></div>' +
         (ys.length ? '<div style="height:18px"></div><span class="kick">Been before?</span><div class="years">' + ys.map(function (e) { return '<a href="' + editionHref(e.id) + '">' + e.year + '</a>'; }).join("") + '</div><p class="fine">Earlier years open in Past Festivals, with the stages and sets the festival published where Plursky has them. Photo sorting covers ' + esc(f.name) + '.</p>' : "") +
-        '<div style="height:14px"></div><a class="btn" style="width:100%" href="https://apps.apple.com/us/app/plursky-live/id6768888507" rel="noopener">Get the iPhone app to scan</a></div>';
+        '<div style="height:14px"></div><a class="btn" style="width:100%" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-welcome&amp;mt=8" rel="noopener">Get the iPhone app to scan</a></div>';
       nextB.textContent = "Open my Memories";
     } else if (s === 1) {
       var L = LINEUPS[f.id], count = L && L.status === "ready" ? L.acts.length + " artists" : "Official lineup";
@@ -980,7 +980,7 @@ window.WELCOME_DATA = /*__WELCOME_DATA__*/null;
         '<div class="summary"><div><span>Festival</span><span>' + esc(f.name) + '</span></div><div><span>Where</span><span>' + esc(String(f.location).split("·")[0].trim()) + '</span></div><div><span>Artists saved</span><span>' + n + '</span></div><div><span>Set times</span><span>' + (f.scheduleTBA ? "Not out yet" : "In") + '</span></div></div>' +
         (!c.over ? '<div style="height:22px"></div><span class="kick">Gates open in</span><div class="cd" id="obCountdown"></div>' : "") +
         '<p class="fine">Saving keeps your picks in this browser and opens Plursky on ' + esc(f.short) + '. On iPhone, the app keeps its own plan.</p>' +
-        '<div style="height:14px"></div><a class="btn" style="width:100%" href="https://apps.apple.com/us/app/plursky-live/id6768888507" rel="noopener">Get the iPhone app</a></div>';
+        '<div style="height:14px"></div><a class="btn" style="width:100%" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-welcome&amp;mt=8" rel="noopener">Get the iPhone app</a></div>';
       nextB.textContent = "Save and open Plursky";
     }
     body.innerHTML = h;

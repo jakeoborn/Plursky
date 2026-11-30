@@ -26,6 +26,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { checkedOn } from './lib/festival-page-data.mjs';
+import { appStoreHref } from './lib/app-store-link.mjs';
 
 const GENRE_FESTIVALS = ['edc-lv-2026'];
 const MIN_ACTS = 3;
@@ -116,7 +117,7 @@ ${JSON.stringify(ld, null, 2)}
 </script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="${appStoreHref('web-genre')}">Get the app</a></nav></div></header>
 ${body}
 <footer class="wrap">${lastmod ? `<p>Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p><a href="/genres/">All genres</a> · <a href="/welcome/#festivals">All festivals</a></p></footer>
 </body>

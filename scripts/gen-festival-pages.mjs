@@ -25,6 +25,7 @@ import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
+import { appStoreHref, festivalCt } from './lib/app-store-link.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -1158,7 +1159,7 @@ ${stayScript(isPast)}</head>
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a>
-    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav>
+    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="${appStoreHref(festivalCt(id))}">Get the app</a></nav>
   </div>
   <div class="rule" aria-hidden="true"></div>
 </header>
@@ -1178,7 +1179,7 @@ ${bodyHtml}
   <section aria-labelledby="app-h">
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
-      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the Plursky app for iPhone</a>
+      <a class="cta" href="${appStoreHref(festivalCt(id))}">Get the Plursky app for iPhone</a>
       <a class="cta-secondary" href="/?f=${esc(id)}">${entry.available ? (isPast ? 'Relive it in the browser' : 'Open in your browser') : 'Open Plursky in the browser'}</a>
     </p>
     <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
