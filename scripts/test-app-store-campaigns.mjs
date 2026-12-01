@@ -3,7 +3,8 @@
 // Plursky's App Store Connect campaign (scripts/lib/app-store-link.mjs), so
 // Analytics → Acquisition → Campaigns shows which pages send installs.
 //   · pt is the provider token, ct names the page: web-fest-<festival id> on a
-//     festival page, web-artist, web-genre, web-welcome, web-404. mt=8.
+//     festival page, web-artist, web-genre, web-welcome, web-404, and
+//     plan-share on plan.html (a friend's shared plan, #74). mt=8.
 //   · & is written &amp; in the HTML, and ct fits Apple's 40 characters.
 //   · A link with no campaign, or another page's campaign, fails.
 //   · Safari's Smart App Banner carries the same pt and ct (affiliate-data),
@@ -58,7 +59,7 @@ for (const [dir, ct] of [['artists', 'web-artist'], ['genres', 'web-genre']]) {
   check(subs.length >= (dir === 'artists' ? 1000 : 10), `found ${subs.length} ${dir} pages (the scan broke?)`);
   for (const s of subs) pages.push([`${dir}/${s}/index.html`, ct, 1]);
 }
-pages.push(['welcome/index.html', 'web-welcome', 3], ['404.html', 'web-404', 2]);
+pages.push(['welcome/index.html', 'web-welcome', 3], ['404.html', 'web-404', 2], ['plan.html', 'plan-share', 1]);
 
 let clean = 0;
 const bad = [];
@@ -93,4 +94,4 @@ let longCaught = false; try { appStoreHref(`web-fest-${'x'.repeat(32)}`); } catc
 check(longCaught, 'mutant "41-character campaign" must be caught'); if (longCaught) caught++;
 
 if (failed) { console.log(`✗ App Store campaigns: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`  ✓ App Store campaigns: ${checks} checks (${pages.length} pages: ${fests.length} festivals by id, artists, genres, welcome, 404; pt ${APP_STORE_PT}; ${caught}/${MUTANTS.length + 1} mutants caught)`);
+console.log(`  ✓ App Store campaigns: ${checks} checks (${pages.length} pages: ${fests.length} festivals by id, artists, genres, welcome, 404, plan; pt ${APP_STORE_PT}; ${caught}/${MUTANTS.length + 1} mutants caught)`);

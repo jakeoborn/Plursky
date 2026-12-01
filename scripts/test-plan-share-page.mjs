@@ -68,7 +68,8 @@ try {
     check(JSON.stringify(days) === JSON.stringify([["2026-10-09", 2, "Friday · Oct 9"], ["2026-10-10", 1, "Saturday · Oct 10"]]), `live: nights in the festival's zone, an after-midnight set stays on its night (${JSON.stringify(days)})`);
     const t = await page.$eval("[data-plan-set='af02'] .t", e => e.textContent);
     check(t === "1:00 PM\n– 1:45 PM", `live: times read in festival time (${JSON.stringify(t)})`);
-    check((await page.$eval("[data-plan-cta]", e => e.href)) === "https://apps.apple.com/us/app/plursky-live/id6768888507?ct=plan-share", "live: the App Store CTA carries the plan-share campaign");
+    check((await page.$eval("[data-plan-cta]", e => e.href)) === "https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&ct=plan-share&mt=8", "live: the App Store CTA carries the plan-share campaign with the provider token");
+    check((await page.$eval("meta[name=apple-itunes-app]", e => e.content)) === "app-id=6768888507, affiliate-data=pt=128699342&ct=plan-share", "live: the Smart App Banner carries the plan-share campaign");
     check(!(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)), "live: no horizontal overflow at 393");
     if (process.env.PLAN_SHARE_SHOTS) await page.screenshot({ path: join(process.env.PLAN_SHARE_SHOTS, "plan-page-393.png"), fullPage: true });
     await ctx.close();
