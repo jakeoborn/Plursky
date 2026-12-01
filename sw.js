@@ -1,9 +1,9 @@
-﻿const CACHE      = 'plursky-v696';
+﻿const CACHE      = 'plursky-v697';
 // Tile cache is intentionally separate from the app cache so map tiles
 // survive APP_VER bumps. Tiles for a given (z, x, y) are immutable, so
 // cache-first forever is correct.
 const TILE_CACHE = 'plursky-tiles-v1';
-const APP_VER    = 'v696';
+const APP_VER    = 'v697';
 
 // Own-origin app files â€” versioned to match what index.html requests.
 // addAll is atomic so a missed own-origin file fails the install fast.
@@ -240,6 +240,16 @@ const LOCAL = [
   './festival-art/sonar-2027.webp',
   './festival-art/time-warp-2027.webp',
   './festival-art/edc-lv-2027.webp',
+  './festival-art/day-zero-tulum-2027.webp',
+  './festival-art/lollapalooza-india-2027.webp',
+  './festival-art/suenos-2027.webp',
+  './festival-art/bass-canyon-2027.webp',
+  './festival-art/medusa-2027.webp',
+  './festival-art/project-glow-2027.webp',
+  './festival-art/beyond-wonderland-midwest-2027.webp',
+  './festival-art/lost-in-dreams-2027.webp',
+  './festival-art/wasteland-2027.webp',
+  './festival-art/tomorrowland-winter-2027.webp',
   './festival-art/tiles/acl-2026.webp',
   './festival-art/tiles/arc-2026.webp',
   './festival-art/tiles/awakenings-2027.webp',
@@ -302,6 +312,16 @@ const LOCAL = [
   './festival-art/tiles/sonar-2027.webp',
   './festival-art/tiles/time-warp-2027.webp',
   './festival-art/tiles/edc-lv-2027.webp',
+  './festival-art/tiles/day-zero-tulum-2027.webp',
+  './festival-art/tiles/lollapalooza-india-2027.webp',
+  './festival-art/tiles/suenos-2027.webp',
+  './festival-art/tiles/bass-canyon-2027.webp',
+  './festival-art/tiles/medusa-2027.webp',
+  './festival-art/tiles/project-glow-2027.webp',
+  './festival-art/tiles/beyond-wonderland-midwest-2027.webp',
+  './festival-art/tiles/lost-in-dreams-2027.webp',
+  './festival-art/tiles/wasteland-2027.webp',
+  './festival-art/tiles/tomorrowland-winter-2027.webp',
   `./build/ios-frame.js?v=${APP_VER}`,
   `./build/data.js?v=${APP_VER}`,
   `./build/supabase.js?v=${APP_VER}`,
