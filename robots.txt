@@ -7,9 +7,12 @@ Allow: /
 # disallowed here and kept out of sitemap.xml.
 Disallow: /share.html
 
-# plan.html serves per-user festival plans shared by link (#74). Same rule:
-# unguessable, owner-revocable, never indexed, never in sitemap.xml.
-Disallow: /plan.html
+# plan.html serves per-user festival plans shared by link (#74). It is NOT
+# disallowed: the page carries <meta name="robots" content="noindex, nofollow">,
+# which a crawler only obeys if it may fetch the page. A Disallow here would
+# hide that tag (a posted link could still be listed as a bare URL) and stop
+# Twitterbot, which honours robots.txt, from building the link's card.
+# Never in sitemap.xml.
 
 Sitemap: https://plursky.com/sitemap.xml
 Sitemap: https://plursky.com/sitemap-artists.xml
