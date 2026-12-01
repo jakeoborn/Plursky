@@ -107,7 +107,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Ultra Europe 2027 | `ultra-europe-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra South Africa 2027 | `ultra-south-africa-2027` | Apr 30, 2027 – May 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| VELD Music Festival 2027 | `veld-2027` | Jul 30 – Aug 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
+| VELD Music Festival 2027 | `veld-2027` | Jul 30, 2027 – Aug 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Wasteland Southern California 2027 | `wasteland-2027` | Sep 3–4, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Wobbleland 2027 | `wobbleland-2027` | Aug 20–21, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | World Club Dome 2027 | `world-club-dome-2027` | Jun 4–6, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |

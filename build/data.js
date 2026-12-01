@@ -1304,7 +1304,7 @@ var FESTIVALS_REGISTRY = [{
     tagline: "Three days of electronic music at Downsview Park",
     location: "Downsview Park · Toronto, ON",
     locationShort: "Downsview Park",
-    dates: "Jul 30 – Aug 1, 2027",
+    dates: "Jul 30, 2027 – Aug 1, 2027",
     year: 2027,
     print: {
       accent: null,

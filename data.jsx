@@ -1283,7 +1283,7 @@ const FESTIVALS_REGISTRY = [
       tagline:   "Three days of electronic music at Downsview Park",
       location:  "Downsview Park · Toronto, ON",
       locationShort: "Downsview Park",
-      dates:     "Jul 30 – Aug 1, 2027",
+      dates:     "Jul 30, 2027 – Aug 1, 2027",
       year:      2027,
       // Night Print accent not measured yet (accent null = neutral print).
       print: { accent: null, source: { url: "https://veld.frontgatetickets.com/", observedAt: "2026-11-25" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
