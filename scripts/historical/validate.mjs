@@ -16,6 +16,7 @@ import { printedDate as tmlCmsDate } from "./tml-cms-schedule.mjs";
 import { readRun as hardRun } from "./hard-wp-schedule.mjs";
 import { datesFromPost as shambhalaRun } from "./shambhala-webflow-schedule.mjs";
 import { embedPageOk, EMBED_PAGES } from "./dostuff-embed-schedule.mjs";
+import { METHOD as UNOFFICIAL_METHOD, sourceProblems } from "./unofficial.mjs";
 import { citeToken, datedLabel, dayMinutes, graphicPrints, receiptGaps, sameGraphic, undatedOwnPost, weekdayOf } from "./lib.mjs";
 
 // The festival's own web properties. A capture of anything else is not an
@@ -85,12 +86,35 @@ export const OFFICIAL_HOSTS = {
   "sziget": ["sziget.hu", "szigetfestival.com"],
   // defqon1.nl: Defqon.1's own site, where each year's timetable lived.
   "defqon1": ["defqon1.nl"],
-  // time-warp.de: Time Warp's own site; each Mannheim edition has its own
-  // sub-site (/22/ for 2022) with a lineup page.
+  // time-warp.de: Time Warp's own site, whose lineup page for the Mannheim
+  // edition lived at /mannheim/line-up (2012-2013), /germany/line-up
+  // (2014-2018), /germany/lineup (2019, 2023-2024), a year's sub-site (/21/,
+  // /22/) or /germany/mannheim/<year>/ (2025).
   "time-warp": ["time-warp.de"],
   // creamfields.com: Creamfields' own site, whose /artists page listed each
   // year's lineup by day and stage.
   "creamfields": ["creamfields.com"],
+  // lollapaloozabr.com: Lollapalooza Brasil's own site, whose lineup pages
+  // listed each year's acts by day (and, in 2017 and 2019, by stage).
+  "lollapalooza-brasil": ["lollapaloozabr.com"],
+  // lollapaloozacl.com and lollapaloozaar.com: Lollapalooza Chile's and
+  // Lollapalooza Argentina's own sites, on Brasil's templates, whose day-by-day
+  // lineup pages listed each year's acts by day.
+  "lollapalooza-chile": ["lollapaloozacl.com"],
+  "lollapalooza-argentina": ["lollapaloozaar.com"],
+  // awakenings.nl: Awakenings' own site until late 2015 (each festival's
+  // party page printed its lineup by area); awakenings.com is its site today.
+  "awakenings": ["awakenings.nl", "awakenings.com"],
+  // ultraeurope.com: Ultra Europe's own site, whose 2013 /artists/ page
+  // listed each act with its day and stage.
+  "ultra-europe": ["ultraeurope.com"],
+  // untold.com: UNTOLD's own site, whose /artists page (from late 2023)
+  // embeds each year's lineup by day and stage.
+  "untold": ["untold.com"],
+  // bottlerocknapavalley.com: BottleRock Napa Valley's own site, whose
+  // Artists page (/lineup-schedule/artists/, /lineup-schedule/<year>-artists/,
+  // /<year>-artists/) listed each year's acts by day.
+  "bottlerock": ["bottlerocknapavalley.com"],
 };
 
 // Where an official graphic may be re-hosted for an `official_sources`
@@ -220,7 +244,18 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
 
   // Provenance: every capture official, archived, and of the right year.
   if (!e.provenance?.captures?.length) p.push(`${e.id}: no provenance captures`);
-  if (e.provenance?.extractionMethod === "official_sources") officialSources(e, meta, p);
+  if (meta.method !== e.provenance?.extractionMethod) p.push(`${e.id}: extracted as ${e.provenance?.extractionMethod}, registered as ${meta.method}`);
+  if (e.provenance?.extractionMethod === UNOFFICIAL_METHOD) {
+    // An unofficial lineup names its source and keeps the hash of the one
+    // text it was read from; it never claims an official page.
+    const src = e.provenance.source, c = e.provenance.captures || [];
+    p.push(...sourceProblems(src, `${e.id} source`));
+    if (e.provenance.unofficial !== true) p.push(`${e.id}: an unofficial source not marked unofficial`);
+    if ("official" in e.provenance) p.push(`${e.id}: an unofficial lineup names an official source`);
+    if (c.length !== 1 || c[0].url !== src?.url || c[0].sha256 !== src?.sha256 || c[0].fetchedAt !== src?.fetchedAt) p.push(`${e.id}: its capture is not its source`);
+    if (hostIn(OFFICIAL_HOSTS[e.festivalId], hostOf(src?.url || ""))) p.push(`${e.id}: ${hostOf(src?.url || "")} is the festival's own site; read it as an official page`);
+  } else if (e.provenance?.unofficial || e.provenance?.source) p.push(`${e.id}: an official extraction carries an unofficial source`);
+  else if (e.provenance?.extractionMethod === "official_sources") officialSources(e, meta, p);
   else for (const c of e.provenance?.captures || []) {
     const url = c.archivedUrl || c.pageArchivedUrl;
     const where = c.day ? `day ${c.day}` : `${c.page || "?"} page`;
@@ -255,8 +290,10 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     }
   }
   const lineupOnly = e.completeness === "lineup_only";
-  if (lineupOnly && (e.sets?.length || e.provenance?.extractionMethod !== "official_lineup_html"))
-    p.push(`${e.id}: lineup_only must carry no sets (no placeholder times) and come from an official lineup page`);
+  if (lineupOnly && (e.sets?.length || ![ "official_lineup_html", UNOFFICIAL_METHOD].includes(e.provenance?.extractionMethod)))
+    p.push(`${e.id}: lineup_only must carry no sets (no placeholder times) and come from an official lineup page or a named unofficial source`);
+  if (!lineupOnly && e.provenance?.extractionMethod === UNOFFICIAL_METHOD)
+    return p.concat(`${e.id}: an unofficial source is never trusted for set times, so it cannot make a ${e.completeness}`);
   if (!lineupOnly && e.provenance?.extractionMethod === "official_lineup_html")
     return p.concat(`${e.id}: a lineup page has no times, so it cannot make a complete_schedule`);
   if (lineupOnly && !e.artists?.length) p.push(`${e.id}: lineup_only with no artists`);

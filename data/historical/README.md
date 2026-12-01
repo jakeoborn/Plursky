@@ -79,8 +79,8 @@ Disco channels, several sets in one block, each inside its span. Yoga,
 workshops, talks, showcases and brand experiences are dropped as `activity`
 (`PROGRAMME` in editions.mjs); 2012's Wagon Wheel event titles that name no
 act are dropped as `event-block`; the Silent Disco is dropped as operational.
-2014 and 2015 come from the newer Scheduler (below); 2024's schedule page has
-not been read yet.
+2014 and 2015 come from the newer Scheduler (below); 2024's schedule page
+prints only graphics (one image a day).
 
 Archived Governors Ball schedule (2011, 2012, format `govball-wp`):
 
@@ -351,6 +351,37 @@ rows are excluded one for one. Yoga, hoop showcases, a brewery tasting and the
 like printed in a music stage's row are dropped by the build as `activity`
 (`PROGRAMME`), and the parser leaves them out of its overlap check. Both
 captures were taken after the festival.
+
+Archived Electric Forest lineup pages (2011, 2016, format `ef-lineup`):
+
+    PLURSKY_WAYBACK_RELAY=1 node scripts/historical/extract-ef-lineup.mjs electric-forest-2011 electric-forest-2016
+    # writes sheets/<id>.lineup.tsv and the ledger; lineup_only and undated
+
+Where no text schedule was archived, the pages read so far print only
+graphics: 2011's /lineup/schedule, 2017's /2017-info/schedule/, the 2018,
+2019 and 2022 /<year>-info/lineup/ pages (posters; 2018 and 2019 also embed
+an Aloompa widget served off the festival's domain), 2024's /schedule/ and
+2025's /lineups/ carousels. Those years go through the graphics path or
+wait. For 2011 and 2016 the festival's own lineup page lists the billed
+acts and nothing else: no day, no stage, no time. 2011's
+electricforestfestival.com/lineup/artists is a Drupal grid, one `<h2>` per
+act (a rendered copy draws each name with Cufón, one `<cufontext>` per word),
+under a title that prints the edition and its run ("2011 Artist Lineup |
+Electric Forest Festival :: June 30 - July 3, 2011 :: Rothbury, Michigan").
+2016's /experience/lineup/ is a WordPress page titled "2016 Lineup | Electric
+Forest Festival" and headed "EF 2016 Lineup", one `lineup-list` per billing
+tier of `<a class="artist">` links. The edition is `undated`: no artist
+carries a day, and its note says the page printed no days. Its dates are the
+run the title prints where it prints one (2011), and otherwise the census's
+dated post-event run (`datesFrom`, as Creamfields; 2016). Every capture of
+the year is listed up to the first one taken after the last day, and that
+one is read (2011: July 4, the day after; 2016: July 15); earlier captures
+are diffed against it (2011's June captures lack Cirque du Womp). Billings
+are verbatim ("The String Cheese Incident (3 Shows)", "STS9 (PLUS AXE THE
+CABLES SET)"); 2016's "Hannah Muse (YOGA)" is a yoga class and dropped as
+`activity` (`PROGRAMME`). 2017's only lineup capture of the year (February)
+is the second phase, "plus many more artists … to be announced", so 2017 is
+not loaded. 71 acts in 2011, 171 in 2016.
 
 Archived Coachella lineup pages (2014, 2015, 2016, format `coachella-cards`;
 2012, `coachella-overlays`; 2017, `coachella-data`):
@@ -640,6 +671,30 @@ enter it) holds the reviewed `sheet.tsv` and a `receipts.json`;
 page sources are re-read through `wayback.mjs` and must equal the sheet row
 for row.
 
+Archived Awakenings Festival party pages (2010 to 2012, format `awakenings-parties`, lineup only):
+
+    node scripts/historical/extract-awakenings-lineup.mjs awakenings-2010 awakenings-2011 awakenings-2012
+
+Until 2012 Awakenings' own site (awakenings.nl, `/en/parties/<n>/<slug>/`)
+gave each event a party page. The summer festival's page heads itself
+"Awakenings Festival" (2010: "Awakenings" over "Festival 10 Year
+Anniversary") with its one date, place and hours ("30 June 2012 /
+Recreatiegebied, Halfweg / 11:00 / 23:00"), and its title prints the same
+date; the after-party and the club nights have pages of their own and are
+refused. The lineup is one tab per area, labelled as the page labels it
+("C", "B", "A", "Z" … "V"; 2010's open-air areas "W (air)" and "V (air)"),
+the word "Area" never printed, and each tab's panel lists that area's sets,
+each with a printed range and a name. The edition keeps who played on which
+area; the ranges are counted in the ledger (`printedRanges`) and not kept.
+An act on two areas (2011's Dekmantel Soundsystem) is billed on each. The
+date is the page's own, which must be the edition's one day and the
+census's. Captures are read from the festival's day to 120 days after; the
+pages chosen were captured on 25 September 2010, 4 July 2011 and 1 July
+2012. From 2013 the festival's event page loads its lineup by script
+(`events/line-up/<id>/`), which the archive never captured, and from late
+2015 the site is awakenings.com, whose captures the archive does not serve,
+so no later year is loaded.
+
 Official lineup pages, for editions whose set-times pages were never archived
 (Nocturnal Wonderland 2025, Beyond Wonderland SoCal 2025):
 
@@ -723,11 +778,246 @@ The festivals' later past-highlights pages (/past-highlights/<year>-lineup/)
 hold the lineup only as a poster image, so they are graphic sources and go
 through the review path above, not a page extractor.
 
+Time Warp Germany (Mannheim), 2012 to 2025: the festival's own lineup page
+on time-warp.de, one per edition (2020 was canceled).
+
+    node scripts/historical/extract-timewarp-lineup.mjs <edition-id>
+    # writes sheets/<id>.lineup.tsv (billing, night) and the ledger;
+    # lineup_only, no stages and no times: the pages print neither
+
+The site changed template twice, so `TW_LINEUP_EDITIONS` gives each edition
+its page, its `format` and the title the page must carry, and
+timewarp-lineup.mjs has one reader per format:
+
+- **timewarp-mannheim** (2012, 2013; /mannheim/line-up/). A heading names
+  the year ("Time Warp 2012", "Mannheim Line Up 2013"); acts are listed in
+  DJs, Live and VJs sections. Live acts are billed "(Live)"; VJs are visual
+  artists, not music acts, and go to the ledger's `leftOut`. 2012's meta
+  description prints the night; 2013's page prints none, so its night is the
+  first day of the census's dated run for the year, quoted in the ledger's
+  `datesFrom` and checked against the census by the test.
+- **timewarp-classic** (2014 to 2018; /germany/line-up/). The event menu
+  prints the Germany edition's night ("07 Apr 2018") only until the festival
+  has happened ("THANK YOU" afterwards), and the page lists every act once
+  under "In alphabetical order" ("In alphabetischer Reihenfolge" on the German
+  page). The menu's night must be a real date in the edition's year.
+- **timewarp-subsite** (2019, 2021 to 2025). A header names the edition
+  (Germany, with the year's two digits in 2021 and 2022), its nights and
+  Mannheim; then one list per night, in date order, headed by its weekday
+  ("Friday A-Z"), by the German weekday and date ("Fr 05.04.24"), or, when
+  the edition has a single night, by nothing or "IN ALPHABETICAL ORDER".
+  Live sets are billed "(Live)".
+
+Every reader throws on a page of another year, a night that is not a real
+date, an empty list, an act with no name or an act listed twice. One address
+served several years (/germany/line-up/ from 2014 to 2018), so each entry
+lists captures only in its own `window`: the month before the night for a
+page that stops printing it afterwards, the weeks after it for a page that
+keeps its header. The latest valid capture in the window is used; where that
+capture predates the festival, the edition's note says so and when.
+
+Official Lollapalooza Brasil lineup pages, 2014 to 2019 (formats
+`lollabr-por-dia`, `lollabr-grid`, `lollabr-cards`):
+
+    node scripts/historical/extract-lollabr-lineup.mjs lollapalooza-brasil-<year>
+    # writes sheets/<id>.lineup.tsv and the ledger; lineup_only, no times
+
+lollapaloozabr.com printed each year's lineup one of three ways
+(`lollabr-lineup.mjs`). 2014-2016 (/2014-line-up-por-dia,
+/line-up-por-dia-2015, /lineup-por-dia/) print the festival's run with its
+year in the site header ("5-6 de abril de 2014 - Autódromo de Interlagos"),
+then one heading per day ("Sábado, 5 de abril") over a list of acts; the
+headings must be the run's dates in order, each with its own weekday. 2017
+(/lineup-horarios/) and 2019 (/lineup-2019/) are the C3 schedule grid read by
+`acl-schedule.mjs`: dated day tabs ("sábado mar 25th" over
+`saturday-2017-03-25`), one column per stage. The grid prints each block's
+range, but these editions keep only the act, day and stage; an act drawn
+twice on one stage on one day is one row, listed in the ledger's `notRead`.
+2018 (/lineup/2018-interativo/) is the interactive lineup's cards, each with
+its day titles ("24/3/2018"); the page's description names the edition and
+its run ("O Lollapalooza Brasil 2018 será dias 23, 24 e 25 de março"). No
+stage is printed in 2014-2016 or 2018.
+
+Each year's captures from 1 January to the festival's last day are listed
+and the latest that proves the edition is read, so the lineup is the one
+printed closest before (or during) the festival: 27 February 2014, 27 March
+2015, 9 March 2016, 19 March 2017, 1 February 2018 (the last capture of that
+page) and 5 April 2019 (the first day). 2014's and 2018's editions carry a
+note that later changes are not shown. 2012's day-by-day lineup was a news
+post (/updates/programacao-lollapalooza-brasil) that prints each day only as a
+poster image, and 2013's reveal page has no capture from 2013; from 2022 the
+site's /lineup page also shows the lineup only as a poster image, and no
+capture of it from 2023 on was found. Those years are not read here.
+
+Official Lollapalooza Chile (2014-2016) and Lollapalooza Argentina
+(2015-2016) day-by-day lineup pages (formats `lollacl-por-dia`,
+`lollaar-por-dia`):
+
+    node scripts/historical/extract-lollabr-lineup.mjs lollapalooza-chile-<year>
+    node scripts/historical/extract-lollabr-lineup.mjs lollapalooza-argentina-<year>
+    # writes sheets/<id>.lineup.tsv and the ledger; lineup_only, no times
+
+lollapaloozacl.com and lollapaloozaar.com ran on Brasil's templates, so the
+same reader reads them (`lollabr-lineup.mjs`, each reader given its `site`:
+the festival the title must name and the language its dates are printed in,
+Spanish here). Chile's /lineup-diario (2014), /lineupdiario2015 and
+/lineupdiario2016/, and Argentina's /por-dia (2015) and /lineup-2016-diario/
+print the run in the site header ("14 & 15 de marzo 2015 - Parque
+O'Higgins", "18 y 19 de marzo de 2016. Hipódromo de San Isidro."). Where the
+header prints no year, the title must: Chile 2014's title prints the same
+run with it ("… | Santiago – 29 y 30 de Marzo 2014"), Argentina 2015's names
+the edition ("Por día | Lollapalooza Argentina 2015"). Each list of acts is
+headed by the nearest heading before it, a weekday and the day of the month
+("Sábado 29", "Viernes 18", Argentina 2016's "Sabado 19"): that day of the
+run, which must be the heading's own weekday, the days in the run's order.
+Chile 2016 also prints a Kidzapalooza list under each day; its acts are kept
+on that day with the stage Kidzapalooza, the only stage these pages name.
+A subtitle that continues a billing is part of it (Argentina 2015's "Robert
+Plant" over "and the Sensational Space Shifters"); Chile 2016's "MAGIA REAL"
+prints its performers under it, named in the extractor as a credit and set
+apart in the ledger (`creditsNotKept`). Any other subtitle, a list under any
+other heading, or a heading that heads two lists stops the read.
+
+Each year's captures from 1 January to the festival's last day are listed
+and the latest that proves the edition is read: Chile 29 March 2014 (the
+first day), 14 February 2015 (four weeks before; the edition's note says
+later changes are not shown) and 12 March 2016; Argentina 18 March 2015 and
+18 March 2016 (the first day). Not read here: Chile 2011-2013 (the archive's index
+lists no day-by-day lineup page from those years, only news posts announcing
+one, which were not read), Argentina
+2014 (its /lineup-diario has no capture from 2014's run; the September 2014
+capture already prints 2015's), and both festivals from 2017 on, whose
+schedule grids (/horario/, /horarios/) were found in the archive's index but
+not yet read.
+
+Ultra Europe's own Artists page (2013, format `ultra-europe-artists`):
+
+    node scripts/historical/extract-ultra-europe.mjs ultra-europe-2013
+    # writes sheets/<id>.lineup.tsv and the ledger; lineup_only
+
+ultraeurope.com/artists/ on the 2013 WordPress site printed a grid of acts,
+then one block per act in the same order, each with a line per appearance:
+"Day 1 - 05:00PM - Main Stage", several joined with ", " (Carl Cox on both
+days). The grid and the blocks must name the same acts in the same order.
+The days are numbered, never dated: the site's countdown (`timer:
+"2013:7:12:16:0:0"`) is set to the opening, which must be the edition's
+first day, so Day N is the (N-1)th day after it; the dates are the census's
+dated run (`datesFrom`), as for Creamfields. The printed times are read
+only to check each line; a lineup keeps none. The page's Day 3 is Ultra
+Beach on Hvar, a separate event after the two Poljud days:
+an appearance on it is set apart in the ledger (`offDay`), and only on the
+stage the extractor names for that day (Ultra Beach Main Stage); any other
+appearance past the edition's days stops the read. The capture used is the
+latest within a week after the festival (20 July 2013). The page lists the
+acts the festival featured, not every act that played, and an edition note
+says so. Later years left no lineup as text: 2014 and 2015 were a script
+app whose archived pages carry no lineup (2014's final lineup survives only
+as a pre-festival press release, alphabetical, with no days and "And many
+more"), and from 2016 the lineup, stage and set-times pages are poster
+images (2019 and 2023-2025 are queued for the image path in
+`ocr-queue.mjs`); the later `/artists/<year>/` pages load their lists by
+script (2024's archived empty).
+
+UNTOLD's own Artists page (2024, 2025, format `untold-artists`):
+
+    PLURSKY_WAYBACK_RELAY=1 node scripts/historical/extract-untold.mjs untold-2024 untold-2025
+    # writes sheets/<id>.lineup.tsv and the ledger; lineup_only, no times
+
+untold.com/artists on the Next.js site (from late 2023) draws its list from
+data the page embeds in itself (`<script id="__NEXT_DATA__">`): one entry per
+performance with the billing, its stage (`performanceStage.name`: Main,
+Galaxy, Alchemy …), a numbered day label ("Ziua 1" on the Romanian page,
+"Day 1" on the English one) and `performanceDate`, an instant at 16:00 in
+Cluj-Napoca on that festival day's date. The page's title names no year;
+the entries date it. Every entry's date, read in Europe/Bucharest, must be
+in the edition's year, a label may carry only one date, the labels must be
+Day 1 to Day N, and the dates must be exactly the edition's run, which must
+also be the census's dated post-event run (quoted in the ledger as
+`census`). The list must be the whole list (`totalPages` 1). 2024's entries
+also carry each set's start and end; a lineup keeps none (they are counted
+in the ledger's `timedEntries`). A name printed with spaces around it is
+billed without them (`trimmed`), and two spellings that make the same id
+(2025's "B MIKE" and "B.MIKE") are one act under the first printed
+(`sameActs`). Printed rows that name no performer are
+dropped by the build: 2024's "LOCAL ARTIST" and 2025's two "SURPRISE GUEST"
+slots as unnamed slots, and 2025's three Main stage moments (two
+broadcasters' anniversaries and "TRADITIONAL ROMANIAN MOMENT") as show
+segments. Captures are listed from 1 January to a week after the last day
+(after that the page empties and then lists the next edition), and the
+latest valid one is read: 4 August 2024 and 25 July 2025, both before the
+festival, so each edition carries a note that later changes are not shown.
+Earlier years are not read: the 2016 site was an AngularJS app and its
+2016-2018 programme, timetable, schedule and line-up captures are each
+under 3 KB (script shells, by their archived size); the 2019-2023 Gatsby
+site's line-up, schedule and stages pages print "Loading ..." and fetch
+their lists by script (never archived); 2015 left no lineup page; and no
+2023 capture of the new site was taken before the festival.
+
+BottleRock Napa Valley's own Artists page (2015, 2017, 2022, format
+`bottlerock-artists`):
+
+    node scripts/historical/extract-bottlerock.mjs bottlerock-<year>
+    # writes sheets/<id>.lineup.tsv and the ledger; lineup_only, no stages
+
+bottlerocknapavalley.com kept one Artists page per year
+(`BOTTLEROCK_PAGES`: /lineup-schedule/artists/ in 2015,
+/lineup-schedule/<year>-artists/ in 2016-2019, /<year>-artists/ in
+2021-2023), all one template (`bottlerock-artists.mjs`): the heading
+"<year> Artists" (the `<h1>`, or the `<title>` in 2015, which prints no
+`<h1>`), a filter bar with one control per day, and one grid block per act
+carrying its days as the filter's classes. The filter prints weekdays
+("Friday" shows `.fri`); 2015's classes are the days of the month (`.29`),
+which must be the edition's own. The page prints no stage and no time, and
+its weekdays carry no year: the heading names the edition, the filter must
+print exactly the edition's weekdays in order, and any run the page prints
+for that year ("May 29-31, 2015" in 2015's footer, "May 26-28, 2017" in
+2017's description) must be the edition's dates, which are the census's
+dated run (`datesFrom`), as for Creamfields. A later footer prints the next
+edition's run (2022's capture prints "May 26-28, 2023") and is not read as
+this one's. An act playing two days is one row per day.
+
+Every capture of the year's address is listed, and the first valid one
+taken after the last day is read, so the lineup is the page as the festival
+left it: 10 June 2015, 6 July 2017 and 11 June 2022. No capture after the
+festival may be skipped unread; with none valid, the latest before it is read
+and the edition must carry a note saying so. 2013 and 2014 left only
+posters (2015's /lineup-schedule/2013-artists/ and 2014-artists/ pages hold
+one image each), and from 2024 the /<year>-lineup/ page is a poster too;
+2025's lineup is built by script on the home page. 2016, 2018, 2019, 2021
+and 2023 use the same template and their captures are listed, but none was
+filed yet, so those years are not read here.
+
 Then, for any path:
 
     node scripts/historical/build-editions.mjs
     # lock counts in expected-counts.json, then
     node scripts/test-historical-editions.mjs
+
+## Unofficial lineups (`unofficial/<family>.json`)
+
+For years where no official page or graphic survives, a lineup may come from
+somewhere else: a fan-made Clashfinder timetable, a news article, Wikipedia, a
+social post or a poster. Jake approved this on 2026-11-27, provided every such
+year says where its lineup came from. These editions are always `lineup_only`
+(method `unofficial_lineup`): no unofficial source is trusted for set times,
+and the gate refuses one that tries to make a schedule.
+
+Register the edition in `unofficial/<family>.json` (official entries in
+`editions.mjs` win on a clash), save the source once into the research cache as
+`<cache>/unofficial/<edition-id>/source.json` and `source.txt`, then:
+
+    node scripts/historical/extract-unofficial-lineup.mjs <edition-id>
+
+`source.json` names the source (`kind`: fan_timetable, press, wikipedia,
+social, poster; `url`, `title`, `publisher`, `published`, `fetchedAt`,
+`fetchedVia`, `scope` full or partial) and its `format`: `clashfinder` parses
+the line-up view (`clashfinder.com/m/<event>/`, never a `?user=` selection);
+`rows` reads `rows.tsv` beside it (artist, day, stage), listed by hand from the
+text, with `days` giving the words the source prints for each day. Every
+billing, printed day and stage must appear in the saved text; the dates come
+from the census's dated run for that year. The ledger keeps the text's hash,
+and the app shows "unofficial, from <source>" wherever the year appears, with
+a link to the source.
 
 ## Rules the gate enforces
 
@@ -743,7 +1033,8 @@ Then, for any path:
   (`dropped`). Rules and the activity list live in
   `scripts/historical/editions.mjs`. Kids-stage acts are billed acts and stay (including the named
   "SPECIAL GUEST: THE HAPPINESS CLUB").
-- A `lineup_only` edition comes from an official lineup page and carries no
+- A `lineup_only` edition comes from an official lineup page, or from a named
+  unofficial source (above), and carries no
   sets and no times. An artist's day and stage appear only where that page
   printed them (By Day / By Stage tabs), joined only when unambiguous; every
   disagreement between the tabs is listed in the ledger's `crossTab`.

@@ -1846,6 +1846,115 @@ function LineupScreen({ state, setState }) {
   );
 }
 
+// ── Schedule Watch runner (Plursky+, #115) ─────────────────────────────────
+// Mounted once by App. Free users get nothing here: the manual "Updates"
+// check in the lineup is unchanged. For Plus, it checks on launch, on return
+// to the app, every few minutes while open (scheduleWatchDue throttles to 30
+// min) and when the connection comes back. An alert is a banner that opens the
+// same review sheet; if the app is in the background when a check lands, a
+// local notification says the same thing.
+function ScheduleWatch({ saved }) {
+  const cfg = FESTIVAL_CONFIG, fid = cfg.id;
+  const { perm, showLocal } = useNotifications();
+  const [plus, setPlus] = React.useState(() => typeof _isPlusSub === "function" && _isPlusSub());
+  const [alert, setAlert] = React.useState(null);
+  const [open, setOpen] = React.useState(false);
+  const savedRef = React.useRef(saved);
+  savedRef.current = saved;
+  const busy = React.useRef(false);
+  React.useEffect(() => {
+    const on = () => setPlus(typeof _isPlusSub === "function" && _isPlusSub());
+    window.addEventListener("plursky-plus-change", on);
+    return () => window.removeEventListener("plursky-plus-change", on);
+  }, []);
+  const run = React.useCallback(force => {
+    if (!plus || busy.current) return;
+    if (!scheduleWatchDue(cfg, scheduleWatchState()[fid], Date.now(), force)) return;
+    busy.current = true;
+    const done = review => {
+      const d = scheduleWatchDecide(review, scheduleWatchState()[fid], Date.now());
+      scheduleWatchWrite(fid, d.rec);
+      busy.current = false;
+      if (!d.alert) return;
+      setAlert(d.alert);
+      if (perm === "granted" && typeof document !== "undefined" && document.visibilityState === "hidden") {
+        const t = scheduleWatchText(d.alert, cfg);
+        showLocal(t.title, { body: t.body, tag: "schedule-review-" + fid, data: { url: scheduleWatchTapUrl(fid), scheduleReview: fid } });
+      }
+    };
+    fetchScheduleFeed(fid).then(
+      feed => done(scheduleReview(fid, feed, { saved: savedRef.current || [], remindersOn: perm === "granted", leadMin: getReminderLeadMin() })),
+      () => done(null));
+  }, [plus, fid, perm]);
+  React.useEffect(() => {
+    run(false);
+    const vis = () => { if (document.visibilityState === "visible") run(false); };
+    const online = () => run(true);
+    const iv = setInterval(() => run(false), 5 * 60000);
+    document.addEventListener("visibilitychange", vis);
+    window.addEventListener("online", online);
+    return () => { clearInterval(iv); document.removeEventListener("visibilitychange", vis); window.removeEventListener("online", online); };
+  }, [run]);
+  // A tapped alert lands here: a web tap reloads on /?schedule-review=<fid>,
+  // a native tap fires localNotificationActionPerformed (queued on cold start).
+  const tapTo = React.useCallback(target => {
+    const route = scheduleWatchTapRoute(target, fid);
+    if (route === "open") { setAlert(null); setOpen(true); }
+    else if (route === "switch") {
+      try { localStorage.setItem(_SCHED_WATCH_PENDING_KEY, target); } catch {}
+      setActiveFestivalAndReload(target);
+    }
+  }, [fid]);
+  React.useEffect(() => {
+    const fromUrl = scheduleWatchTapTarget(location.href);
+    if (fromUrl) {
+      try {
+        const u = new URL(location.href);
+        u.searchParams.delete(SCHED_WATCH_TAP_PARAM);
+        history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+      } catch {}
+    }
+    let pending = null;
+    try { pending = localStorage.getItem(_SCHED_WATCH_PENDING_KEY); localStorage.removeItem(_SCHED_WATCH_PENDING_KEY); } catch {}
+    const first = fromUrl || (pending === fid ? pending : null);
+    if (first) tapTo(first);
+    const ln = typeof _capLocalNotifications === "function" ? _capLocalNotifications() : null;
+    let sub = null, gone = false;
+    if (ln && ln.addListener) {
+      Promise.resolve(ln.addListener("localNotificationActionPerformed", ev => {
+        const target = scheduleWatchTapTarget(ev);
+        if (target) tapTo(target);
+      })).then(s => { if (gone) { try { s && s.remove && s.remove(); } catch {} } else sub = s; }).catch(() => {});
+    }
+    return () => { gone = true; try { sub && sub.remove && sub.remove(); } catch {} };
+  }, [tapTo]);
+
+  if (open) return <ScheduleReviewSheet saved={saved || []} onClose={() => { setOpen(false); setAlert(null); }} />;
+  if (!alert) return null;
+  const t = scheduleWatchText(alert, cfg);
+  return ReactDOM.createPortal(
+    <div role="status" data-sched-watch={alert.key} style={{
+      position: "fixed", left: 12, right: 12, top: "calc(env(safe-area-inset-top, 0px) + 10px)", zIndex: 8900,
+      maxWidth: 456, margin: "0 auto", boxSizing: "border-box", padding: "10px 10px 10px 14px", borderRadius: 14,
+      background: "var(--paper)", border: "1px solid var(--line-2)", boxShadow: "0 8px 24px rgba(var(--shade-rgb),0.25)",
+      display: "flex", alignItems: "center", gap: 10,
+    }}>
+      <div style={{ flex: 1, minWidth: 0 }}>
+        <div style={{ fontSize: 14, fontWeight: 600, color: "var(--ink)" }}>{t.title}</div>
+        <div style={{ fontSize: 12, color: "var(--ink)", opacity: 0.7, marginTop: 1 }}>{t.body}</div>
+      </div>
+      <button data-sched-watch-review onClick={() => setOpen(true)} style={{
+        fontFamily: "'Geist Mono', monospace", letterSpacing: 1.2, fontWeight: 700, fontSize: 10, minHeight: 40, padding: "0 14px",
+        borderRadius: 999, border: "none", background: "var(--ink)", color: "var(--paper)", cursor: "pointer", flexShrink: 0,
+      }}>REVIEW</button>
+      <button aria-label="Dismiss" data-sched-watch-dismiss onClick={() => setAlert(null)} style={{
+        width: 40, height: 40, borderRadius: 20, border: "none", background: "transparent", color: "var(--ink)", fontSize: 18, cursor: "pointer", flexShrink: 0,
+      }}>×</button>
+    </div>,
+    document.body
+  );
+}
+
 // ── Schedule Sync: check the published schedule, review, confirm ──────────
 // Nothing about the lineup, the plan or reminders changes before APPLY
 // UPDATE. Rows read against the lineup as it stands now; applying stores the
@@ -3188,12 +3297,14 @@ async function copyScheduleText(state) {
   } catch { return { ok: false }; }
 }
 
-// ── Public plan-share link (#74, row 4 stage 1) ──────────────────────
-// SHIPS OFF. Stage 1 is local-only: a preview of exactly what a link would
-// show, built through the shared contract (data/plan-share-contract.js).
-// No network call, no token, no Supabase table, no public page. The link
-// turns on only after Jake reviews the payload, privacy and wording.
-const PLAN_SHARE_LINK_ON = false;
+// ── Public plan-share link (#74) ──────────────────────────────────────
+// The sheet previews exactly what a link shows, built through the shared
+// contract (data/plan-share-contract.js). CREATE LINK stores that payload,
+// and only that payload, as one public_shares row (supabase.jsx); the public
+// page is plan.html?t=<token>. The owner can turn a link off at any time and
+// it ends by itself a week after the festival. Stage 1 shipped this flag off;
+// Jake cleared stage 2 ("go 74", 2026-11-25) after creating the table.
+const PLAN_SHARE_LINK_ON = true;
 
 // The saved plan → the public payload, through the one allowlist. Only sets
 // with confirmed start AND end times go on; the rest are counted, never guessed.
@@ -3228,6 +3339,7 @@ function planShareDraft(savedIds, displayName, cfg = FESTIVAL_CONFIG, now = Date
   try {
     const payload = contract.makePublicPlan({
       kind: "schedule", festivalId: cfg.id, editionEnd: new Date(cfg.endMs).toISOString(),
+      festivalName: cfg.shortName || cfg.name, tz: cfg.tz || undefined,
       sets: rows.map(r => r.set), displayName: displayName || undefined,
     }, now);
     return { payload, rows, left };
@@ -3237,11 +3349,84 @@ function planShareDraft(savedIds, displayName, cfg = FESTIVAL_CONFIG, now = Date
   }
 }
 
+// The link's side effects live here, outside the sheet, so the sheet itself
+// never reaches the network or storage directly (test-plan-share-stage1.mjs).
+const PLAN_SHARE_ORIGIN = "https://plursky.com";
+const _PLAN_LINKS_KEY = "plursky_plan_links_v1";
+function planShareLinkUrl(token) { return `${PLAN_SHARE_ORIGIN}/plan.html?t=${encodeURIComponent(token)}`; }
+function _planShareLinks() { try { return JSON.parse(localStorage.getItem(_PLAN_LINKS_KEY) || "{}") || {}; } catch { return {}; } }
+function planShareLinkRecord(fid, now = Date.now()) {
+  const r = _planShareLinks()[fid];
+  return r && typeof r.token === "string" && Date.parse(r.expiresAt) > now ? r : null;
+}
+function _planShareLinkWrite(fid, rec) {
+  const all = _planShareLinks();
+  if (rec) all[fid] = rec; else delete all[fid];
+  try { localStorage.setItem(_PLAN_LINKS_KEY, JSON.stringify(all)); } catch {}
+}
+async function planShareLinkCreate(payload) {
+  const r = typeof sbPlanShareCreate === "function" ? await sbPlanShareCreate(payload).catch(() => ({ error: "failed" })) : { error: "offline" };
+  if (!r || r.error) return { error: (r && r.error) || "failed" };
+  const rec = { token: r.token, expiresAt: r.expiresAt, sets: (payload.sets || []).length, createdAt: Date.now() };
+  _planShareLinkWrite(payload.festivalId, rec);
+  return { rec };
+}
+async function planShareLinkRevoke(fid, token) {
+  const r = typeof sbPlanShareRevoke === "function" ? await sbPlanShareRevoke(token).catch(() => ({ error: "failed" })) : { error: "offline" };
+  if (!r || r.error) return { error: (r && r.error) || "failed" };
+  _planShareLinkWrite(fid, null);
+  return { ok: true };
+}
+// Share sheet first (a cancel is not a success); copyOnly skips it.
+async function planShareLinkSend(url, title, copyOnly) {
+  if (!copyOnly && navigator.share) {
+    try { await navigator.share({ title, url }); return { ok: true, mode: "share" }; }
+    catch (e) { if (e && e.name === "AbortError") return { ok: false, reason: "cancelled" }; }
+  }
+  try { await navigator.clipboard.writeText(url); return { ok: true, mode: "copy" }; }
+  catch { return { ok: false, reason: "copy_failed" }; }
+}
+
 function PlanShareLinkSheet({ saved, onClose }) {
   const cfg = FESTIVAL_CONFIG, tz = cfg.tz;
   const [nameOn, setNameOn] = React.useState(false); // opt-in, never from the profile
   const [name, setName] = React.useState("");
   const d = planShareDraft(saved, nameOn ? name.trim() : "", cfg);
+  const [rec, setRec] = React.useState(() => planShareLinkRecord(cfg.id));
+  const [busy, setBusy] = React.useState(false);
+  const [msg, setMsg] = React.useState("");
+  const url = rec ? planShareLinkUrl(rec.token) : "";
+  const title = `${nameOn && name.trim() ? name.trim() + "'s " : "My "}${cfg.shortName || cfg.name} plan`;
+  const LINK_ERR = {
+    signin: "Sign in with Apple on the Me tab first, so only you can turn this link off.",
+    offline: "Links need a connection. Try again when you're back online.",
+    failed: "The link wasn't created. Check your connection and try again.",
+  };
+  const create = async () => {
+    if (busy || d.error || !d.rows.length) return;
+    setBusy(true); setMsg("");
+    const r = await planShareLinkCreate(d.payload);
+    setBusy(false);
+    if (r.error) setMsg(LINK_ERR[r.error] || LINK_ERR.failed); else setRec(r.rec);
+  };
+  const turnOff = async () => {
+    if (busy || !rec) return;
+    setBusy(true); setMsg("");
+    const r = await planShareLinkRevoke(cfg.id, rec.token);
+    setBusy(false);
+    if (r.error) setMsg("The link is still on. Check your connection and try again."); else { setRec(null); setMsg("Link turned off. Anyone who opens it now sees that it ended."); }
+  };
+  const send = async (copyOnly) => {
+    const r = await planShareLinkSend(url, title, copyOnly);
+    if (r.ok) setMsg(r.mode === "copy" ? "Link copied." : "");
+    else if (r.reason !== "cancelled") setMsg("Couldn't copy. Press and hold the link to copy it.");
+  };
+  const pill = (primary) => ({
+    flex: 1, minHeight: 48, borderRadius: 999, cursor: busy ? "default" : "pointer",
+    border: primary ? "none" : "1px solid var(--line-2)",
+    background: primary ? "var(--ink)" : "transparent", color: primary ? "var(--paper)" : "var(--ink)",
+    font: "600 15px/20px var(--f-ui)",
+  });
   const fmtDay = ms => new Date(ms).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", ...(tz ? { timeZone: tz } : {}) });
   const byDay = [];
   for (const r of d.rows) {
@@ -3263,17 +3448,31 @@ function PlanShareLinkSheet({ saved, onClose }) {
     unavailable: "The link preview didn't load. Close and try again.",
     invalid: "Something in this plan can't go on a link yet.",
   };
+  const canCreate = !d.error && d.rows.length > 0;
   const footer = (
     <div>
-      <button disabled aria-disabled="true" style={{
-        width: "100%", minHeight: 48, borderRadius: 999, border: "1px solid var(--line-2)",
-        background: "transparent", color: "var(--text-2)", font: "600 15px/20px var(--f-ui)", cursor: "not-allowed",
-      }}>Create link</button>
-      <div style={{ ...label, textAlign: "center", marginTop: 8 }}>Links aren't live yet.</div>
+      {rec ? (
+        <div data-plan-share-live>
+          <div style={{ ...label, color: "var(--ink)" }}>Your link is on · {rec.sets} {rec.sets === 1 ? "set" : "sets"}</div>
+          <div data-plan-share-url className="duo-data-s" style={{ ...label, margin: "4px 0 10px", overflowWrap: "anywhere", userSelect: "all", WebkitUserSelect: "all" }}>{url}</div>
+          <div style={{ display: "flex", gap: 8 }}>
+            <button data-plan-share-send onClick={() => send(false)} disabled={busy} style={pill(true)}>Share link</button>
+            <button data-plan-share-copy onClick={() => send(true)} disabled={busy} style={pill(false)}>Copy</button>
+          </div>
+          <button data-plan-share-off onClick={turnOff} disabled={busy} style={{ ...pill(false), width: "100%", marginTop: 8, border: "none", color: "var(--text-2)" }}>
+            {busy ? "Turning off…" : "Turn off link"}
+          </button>
+        </div>
+      ) : (
+        <button data-plan-share-create onClick={create} disabled={busy || !canCreate} aria-disabled={busy || !canCreate} style={{
+          ...pill(canCreate), width: "100%", ...(canCreate ? {} : { color: "var(--text-2)", cursor: "not-allowed" }),
+        }}>{busy ? "Creating link…" : "Create link"}</button>
+      )}
+      {msg && <div role="status" data-plan-share-msg style={{ ...label, textAlign: "center", marginTop: 8, color: "var(--ink)" }}>{msg}</div>}
     </div>
   );
   return (
-    <FieldSheet title="Share your plan as a link" eyebrow="Preview" footer={footer} onClose={onClose}>
+    <FieldSheet title="Share your plan as a link" eyebrow={rec ? "Link on" : "Preview"} footer={footer} onClose={onClose}>
       <div data-plan-share-sheet style={{ display: "flex", flexDirection: "column", gap: 16 }}>
         <p style={{ ...label, margin: 0, color: "var(--ink)", fontSize: 15, lineHeight: "21px" }}>
           Anyone with the link will see exactly this. Nothing else leaves your phone.
@@ -3292,7 +3491,7 @@ function PlanShareLinkSheet({ saved, onClose }) {
                   <div data-plan-share-day className="duo-label duo-ink3" style={{ marginBottom: 4 }}>{dayLabel(g.day, g.night)}</div>
                   {g.rows.map(r => (
                     <div key={r.set.id} data-plan-share-set={r.set.id} style={{ display: "flex", gap: 10, padding: "6px 0", borderTop: "1px solid var(--line)" }}>
-                      <div className="duo-data-s" aria-label={`${fmt12(r.act.start)} to ${fmt12(r.act.end)}`} style={{ width: 80, flexShrink: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
+                      <div className="duo-data-s" aria-label={`${fmt12(r.act.start)} to ${fmt12(r.act.end)}`} style={{ width: 96, flexShrink: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
                         <div data-plan-share-start>{fmt12(r.act.start)}</div>
                         <div data-plan-share-end>– {fmt12(r.act.end)}</div>
                       </div>
@@ -3313,6 +3512,9 @@ function PlanShareLinkSheet({ saved, onClose }) {
             )}
             <div style={label} data-plan-share-ends>The link stops working {fmtDay(Date.parse(d.payload.expiresAt))}, a week after the festival. You can turn it off sooner.</div>
           </>
+        )}
+        {rec && (
+          <div style={label} data-plan-share-snapshot>The link shows your plan as it was when you made it. To update it, turn it off and make a new one.</div>
         )}
         <label style={{ display: "flex", alignItems: "center", gap: 12, minHeight: 44, cursor: "pointer" }}>
           <input type="checkbox" checked={nameOn} onChange={e => setNameOn(e.target.checked)} style={{ width: 20, height: 20, flexShrink: 0 }}/>
@@ -3417,16 +3619,18 @@ function ShareLineupButton({ state, weekend }) {
                 </>
               )}
               {PLAN_SHARE_LINK_ON && (
-                <ShareMenuItem icon="lnk" label="Share as a link" sub="Preview what a link shows" onClick={() => { setOpen(false); setLinkOpen(true); }} />
+                <ShareMenuItem icon="lnk" label="Share as a link" sub="A page anyone with the link can open" onClick={() => { setOpen(false); setLinkOpen(true); }} />
               )}
             </div>
           </>
         );
         return untimed ? ReactDOM.createPortal(menu, document.body) : menu;
       })()}
-      {PLAN_SHARE_LINK_ON && linkOpen && (
-        <PlanShareLinkSheet saved={savedInLineup(state.saved)} onClose={() => setLinkOpen(false)} />
-      )}
+      {/* Portaled like the menu above: inside this screen the sheet's footer
+          (CREATE LINK) sat under the tab bar. */}
+      {PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(
+        <PlanShareLinkSheet saved={savedInLineup(state.saved)} onClose={() => setLinkOpen(false)} />,
+        document.body)}
     </div>
   );
 }
@@ -3504,6 +3708,11 @@ function toggleSave(state, setState, id) {
     window.plurskyToast?.(msg, { actionLabel: "UNDO", onAction: undo, duration: 3000 });
     if ((isFirstSave || isMilestone) && !has) {
       window._plurskyCelebrate?.();
+    }
+    // The 10th saved set is real engagement: ask for a rating after the toast
+    // has had its moment. _maybeAskForRating (spotify.jsx) owns the throttle.
+    if (!has && !hasConflict && liveNext === 10 && typeof _maybeAskForRating === "function") {
+      _maybeAskForRating("tenth-save", 3500);
     }
   } catch {}
 }
