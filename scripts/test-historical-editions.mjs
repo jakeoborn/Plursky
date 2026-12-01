@@ -17,7 +17,7 @@ import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { validateEdition, hostIn, urlIn, OFFICIAL_HOSTS } from "./historical/validate.mjs";
 import { buildEdition, droppedRows, performerKeys, artistKey, readSheet } from "./historical/build-editions.mjs";
-import { lineupDropReason, ACTIVITIES, EDITIONS, KEPT_STAGES, dropReason } from "./historical/editions.mjs";
+import { lineupDropReason, ACTIVITIES, EDITIONS, KEPT_STAGES, UNOFFICIAL_IDS, dropReason } from "./historical/editions.mjs";
 import { activeTab, parseDayTabs, stageFor } from "./historical/import-gather.mjs";
 import { datedLabel, graphicPrints, instant, sameGraphic, to24 } from "./historical/lib.mjs";
 import { dayTabs, sheetRow } from "./historical/extract-insomniac.mjs";
@@ -46,11 +46,21 @@ import { parseSzigetDays, tabDate as szigetDate } from "./historical/sziget-days
 import { parseDefqonAreas, headerDate as defqonDate } from "./historical/defqon-schedule.mjs";
 import { parseDefqonLogos, subtitleDate as defqonLogosDate } from "./historical/defqon-logos-schedule.mjs";
 import { parseTomorrowlandLineup } from "./historical/tomorrowland-lineup.mjs";
-import { parseTimeWarpLineup, headerDates as twHeaderDates } from "./historical/timewarp-lineup.mjs";
+import { parseTimeWarpLineup, parseTimeWarpClassic, parseTimeWarpMannheim, headerDates as twHeaderDates, menuDate as twMenuDate } from "./historical/timewarp-lineup.mjs";
+import { parsePorDia as lbPorDia, parseGrid as lbGrid, parseCards as lbCards, printedRun as lbRun, dayHeading as lbHeading, tabPrints as lbTab } from "./historical/lollabr-lineup.mjs";
+import { parseAwakeningsLineup, awakeningsRows, printedDate as awPrintedDate } from "./historical/awakenings-lineup.mjs";
 import { parseCreamfieldsArtists, creamfieldsRows } from "./historical/creamfields-artists.mjs";
+import { parseEfLineup, printedRun as efPrintedRun } from "./historical/ef-lineup.mjs";
 import { censusRow, runDates, CENSUS as CREAMFIELDS_CENSUS } from "./historical/extract-creamfields.mjs";
+import { METHOD as UNOFFICIAL_METHOD, billedIn, clashfinderDay, parseClashfinder, sourceProblems } from "./historical/unofficial.mjs";
 import { parseCreamfieldsLineup, creamfieldsLineupRows, printedDate } from "./historical/creamfields-lineup.mjs";
 import { RESPELLED as CREAMFIELDS_RESPELLED } from "./historical/extract-creamfields-lineup.mjs";
+import { parseUltraEuropeArtists, countdownDate as ueCountdownDate } from "./historical/ultra-europe-artists.mjs";
+import { ultraEuropeRows, ULTRA_EUROPE_EDITIONS } from "./historical/extract-ultra-europe.mjs";
+import { parseUntoldArtists, untoldRows, zoneDate as untoldDate } from "./historical/untold-artists.mjs";
+import { UNTOLD_EDITIONS } from "./historical/extract-untold.mjs";
+import { parseBottleRockArtists, bottlerockRows, printedRuns as brPrintedRuns } from "./historical/bottlerock-artists.mjs";
+import { editionMismatch as brMismatch, sheetRows as brSheetRows, BOTTLEROCK_EDITIONS } from "./historical/extract-bottlerock.mjs";
 import { parseDefqonGrid, dayHeading as dgDayHeading } from "./historical/defqon-grid-lineup.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -163,6 +173,81 @@ if (base && edc) {
     const twCap = m => m.provenance.captures[0];
     mustFail("a Time Warp 2022 lineup read off the 2023 edition's address", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("/22/lineup", "/23/lineup"); }, tw22, () => {}, /is not from 2022/);
     mustFail("a Time Warp 2022 lineup captured two years on", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2023", "/web/2024"); c.captureTimestamp = c.captureTimestamp.replace(/^2023/, "2024"); }, tw22, () => {}, /is not from 2022/);
+  }
+  // Electric Forest 2011 and 2016: lineup pages that print no days, read
+  // from the edition year's own capture; no artist may gain a day.
+  const ef16 = editions["electric-forest-2016"];
+  if (ef16) {
+    mustFail("an Electric Forest 2016 lineup captured the year before", m => { const c = m.provenance.captures[0]; c.archivedUrl = c.archivedUrl.replace("/web/2016", "/web/2015"); }, ef16, () => {}, /is not from 2016/);
+    mustFail("an Electric Forest 2016 lineup read off another site", m => { const c = m.provenance.captures[0]; c.archivedUrl = c.archivedUrl.replace("www.electricforestfestival.com", "www.clashfinder.com"); }, ef16, () => {}, /not an official/);
+    mustFail("an Electric Forest 2016 act given a day the page never printed", m => { m.artists[0].appearances.push({ day: 1 }); }, ef16, () => {}, /undated lineup, but an artist carries a day/);
+    mustFail("an Electric Forest 2016 lineup without its no-days note", m => { m.notes = []; }, ef16, () => {}, /notes differ|printed no days/);
+  }
+  // Time Warp 2014-2018 shared one address, so each year's capture must be
+  // from that year, and on the festival's own site.
+  const tw18 = editions["time-warp-2018"];
+  if (tw18) {
+    const twCap = m => m.provenance.captures[0];
+    mustFail("a Time Warp 2018 lineup read off a 2019 capture of the shared address", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2018", "/web/2019"); c.captureTimestamp = c.captureTimestamp.replace(/^2018/, "2019"); }, tw18, () => {}, /is not from 2018/);
+    mustFail("a Time Warp 2018 lineup off another site", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("www.time-warp.de", "www.timewarp-tickets.de"); }, tw18);
+  }
+  // Lollapalooza Brasil: each lineup is a capture of the festival's own site
+  // from the edition's year; another year or another site may not pass.
+  const lb19 = editions["lollapalooza-brasil-2019"];
+  if (lb19) {
+    const lbCap = m => m.provenance.captures[0];
+    mustFail("a Lollapalooza Brasil 2019 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2019", "/web/2018"); c.captureTimestamp = c.captureTimestamp.replace(/^2019/, "2018"); }, lb19, () => {}, /is not from 2019/);
+    mustFail("a Lollapalooza Brasil lineup read off Lollapalooza's US site", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("www.lollapaloozabr.com", "www.lollapalooza.com"); }, lb19, () => {}, /not an official lollapalooza-brasil property/);
+    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2019-04-04"; }, lb19);
+    mustFail("a Lollapalooza Brasil act dropped", m => { m.artists.pop(); }, lb19, undefined, /artists, locked/);
+  }
+  // Lollapalooza Chile and Argentina: the same, on their own sites.
+  for (const [id, other] of [["lollapalooza-chile-2016", "www.lollapaloozaar.com"], ["lollapalooza-argentina-2015", "www.lollapaloozacl.com"]]) {
+    const e = editions[id];
+    if (!e) continue;
+    const cap = m => m.provenance.captures[0], y = String(e.year);
+    mustFail(`a ${e.name} lineup captured the year before`, m => { const c = cap(m); c.archivedUrl = c.archivedUrl.replace(`/web/${y}`, `/web/${y - 1}`); c.captureTimestamp = c.captureTimestamp.replace(new RegExp(`^${y}`), String(y - 1)); }, e, () => {}, new RegExp(`is not from ${y}`));
+    mustFail(`a ${e.name} lineup read off the other country's site`, m => { const c = cap(m); c.archivedUrl = c.archivedUrl.replace(/www\.lollapalooza(cl|ar)\.com/, other); }, e, () => {}, new RegExp(`not an official ${e.festivalId} property`));
+    mustFail(`a ${e.name} day moved off its date`, m => { m.days[1].date = `${y}-04-30`; }, e);
+    mustFail(`a ${e.name} act dropped`, m => { m.artists.pop(); }, e, undefined, /artists, locked/);
+  }
+  // Awakenings 2012: its lineup is the festival's own party page on
+  // awakenings.nl, captured the day after; its one day is the date it printed.
+  const aw12 = editions["awakenings-2012"];
+  if (aw12) {
+    const awCap = m => m.provenance.captures[0];
+    mustFail("an Awakenings 2012 lineup captured a year on", m => { const c = awCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2012", "/web/2013"); c.captureTimestamp = c.captureTimestamp.replace(/^2012/, "2013"); }, aw12, () => {}, /is not from 2012/);
+    mustFail("an Awakenings lineup read off another site", m => { const c = awCap(m); c.archivedUrl = c.archivedUrl.replace("www.awakenings.nl", "www.awakenings-fans.nl"); }, aw12, () => {}, /not an official awakenings property/);
+    mustFail("an Awakenings 2012 day moved to another date", m => { m.days[0].date = "2012-07-01"; }, aw12);
+    mustFail("an Awakenings 2012 day with no billed artist", m => { for (const a of m.artists) a.appearances = a.appearances.map(({ stageId }) => ({ stageId })); }, aw12);
+  }
+  // Ultra Europe 2013: its own /artists/ page, captured in 2013 on the
+  // festival's own domain; no other site or year may pass.
+  const ue13 = editions["ultra-europe-2013"];
+  if (ue13) {
+    const ueCap = m => m.provenance.captures[0];
+    mustFail("an Ultra Europe 2013 lineup read off Ultra Miami's site", m => { const c = ueCap(m); c.archivedUrl = c.archivedUrl.replace("//ultraeurope.com", "//ultramusicfestival.com"); }, ue13, () => {}, /not an official ultra-europe property/);
+    mustFail("an Ultra Europe 2013 lineup captured the next summer", m => { const c = ueCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2013", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2013/, "2014"); }, ue13, () => {}, /is not from 2013/);
+  }
+  // UNTOLD 2024: its own /artists page, captured in 2024 on the festival's
+  // own domain; no other site or year may pass, and no day may move.
+  const ut24 = editions["untold-2024"];
+  if (ut24) {
+    const utCap = m => m.provenance.captures[0];
+    mustFail("an UNTOLD 2024 lineup read off another site", m => { const c = utCap(m); c.archivedUrl = c.archivedUrl.replace("//untold.com", "//untold-fans.com"); }, ut24, () => {}, /not an official untold property/);
+    mustFail("an UNTOLD 2024 lineup captured the next summer", m => { const c = utCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2024", "/web/2025"); c.captureTimestamp = c.captureTimestamp.replace(/^2024/, "2025"); }, ut24, () => {}, /is not from 2024/);
+    mustFail("an UNTOLD 2024 day moved off its date", m => { m.days[0].date = "2024-08-07"; }, ut24);
+    mustFail("an UNTOLD 2024 act dropped", m => { m.artists.pop(); }, ut24, undefined, /artists, locked/);
+  }
+  // BottleRock 2017: its own 2017 Artists page, captured in 2017 on the
+  // festival's own domain; no other site, year or date may pass.
+  const br17 = editions["bottlerock-2017"];
+  if (br17) {
+    const brCap = m => m.provenance.captures[0];
+    mustFail("a BottleRock 2017 lineup read off another site", m => { const c = brCap(m); c.archivedUrl = c.archivedUrl.replace("www.bottlerocknapavalley.com", "www.bottlerock-fans.com"); }, br17, () => {}, /not an official bottlerock property/);
+    mustFail("a BottleRock 2017 lineup captured the next year", m => { const c = brCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2017", "/web/2018"); c.captureTimestamp = c.captureTimestamp.replace(/^2017/, "2018"); }, br17, () => {}, /is not from 2017/);
+    mustFail("a BottleRock 2017 day moved to another date", m => { m.days[0].date = "2017-05-19"; }, br17);
+    mustFail("a BottleRock 2017 day with no billed artist", m => { for (const a of m.artists) a.appearances = a.appearances.filter(x => x.day !== 3); }, br17);
   }
   // Tomorrowland 2010-2012: each day page prints its day as its own tab, with
   // no year, on the festival's own .be site.
@@ -1051,6 +1136,180 @@ if (base && edc) {
     twMust("a Time Warp list headed with the wrong weekday", twPage({ lists: [twLists[1], twLists[0]] }));
     twMust("a Time Warp act with no name", twPage({ lists: [twList(1, "Friday A-Z", [twAct(" ")]), twLists[1]] }));
     twMust("a Time Warp act listed twice on one night", twPage({ lists: [twList(1, "Friday A-Z", [twAct("Perel"), twAct("Perel")]), twLists[1]] }));
+    // 2024's lists are headed by the German weekday and date, its live sets
+    // marked <sup>; 2025's header puts the night and place in spans; a
+    // one-night edition may print one list with no heading.
+    const twDated = (n, heading, acts) => `<p class="big">${heading}</p><ul data-id="e${n}" class="ix-lineup js-overlay">${acts.join("")}</ul>`;
+    const twSup = name => `<li><span class="artist" data-type="act">${name}<sup>Live</sup></span></li>`;
+    const tw24 = { head: '<h1>Germany</h1><h2>5 &amp; 6 April 2024 | Mannheim</h2>', lists: ['<div data-page-title="Lineup"></div>' + twDated(1, "Fr 05.04.24", [twAct("Amelie Lens")]), twDated(3, "Sa 06.04.24", [twSup("Reinier Zonneveld"), twAct("Amelie Lens")])] };
+    const twp24 = parseTimeWarpLineup(twPage(tw24), { year: 2024 });
+    ok(JSON.stringify(twp24.days.map(d => [d.date, d.acts])) === JSON.stringify([["2024-04-05", ["Amelie Lens"]], ["2024-04-06", ["Reinier Zonneveld (Live)", "Amelie Lens"]]]),
+      `Time Warp 2024's dated lists must come back as their nights, a <sup>Live</sup> set billed "(Live)": ${JSON.stringify(twp24.days)}`);
+    const tw25head = '<h1>Time Warp Germany</h1><h2>Mannheim</h2><span class="ix-date">05. April 2025</span><span class="ix-location">Maimarkthalle | Mannheim</span>';
+    const twp25 = parseTimeWarpLineup(twPage({ head: tw25head, lists: [`<section data-page-title="Lineup"><ul class="ix-lineup">${twAct("Sven Väth")}</ul></section>`] }), { year: 2025 });
+    ok(JSON.stringify([twp25.edition, twp25.city, twp25.days.map(d => [d.date, d.acts])]) === JSON.stringify(["Time Warp Germany", "Mannheim", [["2025-04-05", ["Sven Väth"]]]]),
+      `Time Warp 2025's header and a single unheaded list must read as its one night: ${JSON.stringify(twp25)}`);
+    ok(JSON.stringify(twHeaderDates("5 & 6 April 2024", 2024)) === JSON.stringify(["2024-04-05", "2024-04-06"]), "Time Warp's '&' header must read as two nights");
+    twMust("a Time Warp 2024 list headed with another date", twPage({ ...tw24, lists: [tw24.lists[0], twDated(3, "Sa 07.04.24", [twAct("Perel")])] }), 2024);
+    twMust("a Time Warp 2024 list headed with the wrong German weekday", twPage({ ...tw24, lists: ['<div data-page-title="Lineup"></div>' + twDated(1, "Sa 05.04.24", [twAct("Perel")]), tw24.lists[1]] }), 2024);
+    twMust("a Time Warp two-night page with an unheaded list", twPage({ ...tw24, lists: [`<div data-page-title="Lineup"></div><ul class="ix-lineup">${twAct("Perel")}</ul>`, tw24.lists[1]] }), 2024);
+    twMust("a Time Warp night that names no act", twPage({ ...tw24, lists: ['<div data-page-title="Lineup"></div>' + twDated(1, "Fr 05.04.24", []), tw24.lists[1]] }), 2024);
+    twMust("a Time Warp 2025 header in another city", twPage({ head: tw25head.replace("| Mannheim", "| Amsterdam"), lists: [`<section data-page-title="Lineup"><ul class="ix-lineup">${twAct("Sven Väth")}</ul></section>`] }), 2025);
+    twMust("a Time Warp 2025 page read as 2024's", twPage({ head: tw25head, lists: [`<section data-page-title="Lineup"><ul class="ix-lineup">${twAct("Sven Väth")}</ul></section>`] }), 2024);
+    // The 2014-2018 site: its event menu's Germany night (until the festival
+    // has happened), then one alphabetical list.
+    const twcMenu = date => `<li><span><strong>DE</strong></span><span class="mText"><span class="eDate">${date}</span><span class="split">|</span><span class="mLocation">Germany</span></span></li>`;
+    const twcAct = name => `<li><a href="#"><span class="ixTitle">${name}</span></a></li>`;
+    const twcPage = ({ menu = [twcMenu(" 07 Apr 2018 "), twcMenu(" 07 Apr 2018 ")], heading = "In alphabetical order", acts = [twcAct("Adam Beyer"), twcAct("Ricardo Villalobos")] } = {}) =>
+      `<title>Line-Up</title><ul class="menu">${menu.join("")}</ul><div class="hgroup"><h3>${heading}</h3></div><ul class="indexG">${acts.join("")}</ul>`;
+    const twc = parseTimeWarpClassic(twcPage(), { year: 2018 });
+    ok(JSON.stringify([twc.title, twc.days.map(d => [d.date, d.label, d.acts])]) === JSON.stringify(["Line-Up", [["2018-04-07", "Saturday 7 April 2018", ["Adam Beyer", "Ricardo Villalobos"]]]]),
+      `a Time Warp 2014-2018 page must come back as its menu's night with its list: ${JSON.stringify(twc)}`);
+    ok(parseTimeWarpClassic(twcPage({ heading: "In alphabetischer Reihenfolge", menu: [twcMenu("05 Apr 2014")] }), { year: 2014 }).days[0].date === "2014-04-05", "the German Time Warp page must read too");
+    ok(twMenuDate("07 Apr 2018", 2018) === "2018-04-07" && twMenuDate("07 Apr 2018", 2017) === null && twMenuDate("31 Apr 2018", 2018) === null, "Time Warp's menu date must be a real date in its year");
+    const twcMust = (what, html, year = 2018) => { let bad = false; try { parseTimeWarpClassic(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    twcMust("a Time Warp 2018 page read as 2017's", twcPage(), 2017);
+    twcMust("a Time Warp page after the festival, its menu thanking", twcPage({ menu: [twcMenu("THANK YOU")] }));
+    twcMust("a Time Warp menu whose Germany entries disagree", twcPage({ menu: [twcMenu("07 Apr 2018"), twcMenu("01 Apr 2017")] }));
+    twcMust("a Time Warp page with no event menu", twcPage({ menu: [] }));
+    twcMust("a Time Warp page with no alphabetical list", twcPage({ heading: "Highlights" }));
+    twcMust("a Time Warp list naming no act", twcPage({ acts: [] }));
+    twcMust("a Time Warp act with no name", twcPage({ acts: [twcAct(" ")] }));
+    twcMust("a Time Warp act listed twice", twcPage({ acts: [twcAct("Perel"), twcAct("Perel")] }));
+    // The 2012-2013 site: its year in a heading, its night (2012) in its
+    // description, acts by section, VJs set apart.
+    const twmSec = (h, names) => `<h3>${h}</h3><ul class="lineup">${names.map(n => `<li><span class="luTitle">${n}</span></li>`).join("")}</ul>`;
+    const twmPage = ({ title = "Line-Up » Time Warp Mannheim » Time Warp", h1 = "Time Warp 2012", desc = "Time Warp Mannheim - 31.03.2012", secs = [twmSec("DJs", ["Sven Väth"]), twmSec("Live", ["Moderat"]), twmSec("VJs", ["Lichtfaktor"])] } = {}) =>
+      `<title>${title}</title>${desc ? `<meta name="description" content="${desc}">` : ""}<h1>${h1}</h1>${secs.join("")}`;
+    const twm = parseTimeWarpMannheim(twmPage(), { year: 2012 });
+    ok(JSON.stringify([twm.year, twm.printedDate, twm.acts, twm.leftOut.map(l => l.acts)]) === JSON.stringify([2012, "2012-03-31", ["Sven Väth", "Moderat (Live)"], [["Lichtfaktor"]]]),
+      `a Time Warp 2012 page must come back as its night and acts, a live act billed "(Live)", VJs left out: ${JSON.stringify(twm)}`);
+    ok(parseTimeWarpMannheim(twmPage({ h1: "Mannheim Line Up 2013", desc: null }), { year: 2013 }).printedDate === null, "a Time Warp 2013 page prints no night");
+    const twmMust = (what, html, year = 2012) => { let bad = false; try { parseTimeWarpMannheim(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    twmMust("a Time Warp 2012 page read as 2013's", twmPage(), 2013);
+    twmMust("a Time Warp Mannheim page whose description prints another year", twmPage({ desc: "Time Warp Mannheim - 31.03.2011" }));
+    twmMust("a Time Warp Mannheim description date that is not a date", twmPage({ desc: "Time Warp Mannheim - 31.04.2012" }));
+    twmMust("a page that is not Time Warp Mannheim's", twmPage({ title: "Line-Up » Time Warp Netherlands" }));
+    twmMust("a Time Warp Mannheim page naming no year", twmPage({ h1: "Line-Up" }));
+    twmMust("a Time Warp Mannheim section of unknown kind", twmPage({ secs: [twmSec("DJs", ["Sven Väth"]), twmSec("Hosts", ["Someone"])] }));
+    twmMust("a Time Warp Mannheim section naming no act", twmPage({ secs: [twmSec("DJs", [])] }));
+    twmMust("a Time Warp Mannheim page with only VJs", twmPage({ secs: [twmSec("VJs", ["Lichtfaktor"])] }));
+    twmMust("a Time Warp Mannheim page with no section", twmPage({ secs: [] }));
+    // Lollapalooza Brasil's own lineup pages (lollabr-lineup.mjs): the site
+    // header's dated run over one list per day (2014-2016), the C3 grid with
+    // dated tabs and a stage per column (2017, 2019), the interactive cards
+    // with a dated day title each (2018). Each proves its year from the page.
+    const lbLi = name => `<li class="headliner__artist has-subtitle" data-artist-id="1"><a id="x" href="#"><button class="btn js-play">p</button> ${name} <span class="artist__subtitle"></span><button class="btn js-favorite">+</button></a></li>`;
+    const lbDay = (h, acts) => `<h1 style="text-align: center;"><span>${h}</span></h1><div class="lineup"><ol class="lineup-list">${acts.map(lbLi).join("")}</ol></div>`;
+    const lbPage = ({ dates = "28 e 29 de março de 2015, no Autódromo de Interlagos", days = [lbDay("Sábado 28 de março", ["Jack White", "Alt-J"]), lbDay("Domingo 29 de março", ["Pharrell Williams"])] } = {}) =>
+      `<title>Por dia | Lollapalooza Brasil</title><p class="site-dates">${dates}</p><h1 class="title">Por dia</h1><div class="content">${days.join("<br>")}</div>`;
+    const lbp = lbPorDia(lbPage(), { year: 2015 });
+    ok(JSON.stringify(lbp.days.map(d => [d.date, d.label, d.acts.map(a => a.artist)])) === JSON.stringify([["2015-03-28", "Saturday 28 March 2015", ["Jack White", "Alt-J"]], ["2015-03-29", "Sunday 29 March 2015", ["Pharrell Williams"]]])
+      && datedLabel(lbp.days[0].label, 2015) === "2015-03-28", `a Lollapalooza Brasil day list must come back as its dated days and acts: ${JSON.stringify(lbp.days)}`);
+    ok(JSON.stringify(lbRun("5-6 de abril de 2014 - Autódromo", 2014)) === JSON.stringify(["2014-04-05", "2014-04-06"]) && JSON.stringify(lbRun("dias 23, 24 e 25 de março!", 2018)) === JSON.stringify(["2018-03-23", "2018-03-24", "2018-03-25"])
+      && lbRun("5-6 de abril de 2014", 2015) === null && lbRun("5 e 7 de abril de 2014", 2014) === null && lbHeading("Sábado, 5 de abril", 2014) === "2014-04-05" && lbHeading("Domingo, 5 de abril", 2014) === null
+      && lbTab("sábado mar 25th", "2017-03-25") && !lbTab("domingo mar 25th", "2017-03-25") && !lbTab("sábado mar 25st", "2017-03-25"), "Lollapalooza Brasil printed dates must be real, in the year, with their own weekdays");
+    const lbMust = (what, read, html, year = 2015) => { let bad = false; try { read(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    lbMust("a Lollapalooza Brasil 2015 page read as another year's", lbPorDia, lbPage(), 2016);
+    lbMust("a Lollapalooza Brasil header printing another run", lbPorDia, lbPage({ dates: "21 e 22 de março de 2015" }));
+    lbMust("a Lollapalooza Brasil day heading with the wrong weekday", lbPorDia, lbPage({ days: [lbDay("Domingo 28 de março", ["A"]), lbDay("Domingo 29 de março", ["B"])] }));
+    lbMust("a Lollapalooza Brasil page missing a day", lbPorDia, lbPage({ days: [lbDay("Sábado 28 de março", ["A"])] }));
+    lbMust("an empty Lollapalooza Brasil page", lbPorDia, "<title>Por dia | Lollapalooza Brasil</title>");
+    lbMust("a Lollapalooza Brasil day naming no act", lbPorDia, lbPage({ days: [lbDay("Sábado 28 de março", []), lbDay("Domingo 29 de março", ["B"])] }));
+    lbMust("a Lollapalooza Brasil act listed twice on one day", lbPorDia, lbPage({ days: [lbDay("Sábado 28 de março", ["A", "A"]), lbDay("Domingo 29 de março", ["B"])] }));
+    lbMust("a Lollapalooza Brasil act with a subtitle the reader does not place", lbPorDia, lbPage().replace('<span class="artist__subtitle"></span>', '<span class="artist__subtitle">DJ set</span>'));
+    lbMust("another festival's page", lbPorDia, lbPage().replace("Lollapalooza Brasil", "Lollapalooza Chile"));
+    const lbCol = (date, wd, loc, blocks) => `<td id="schedule-column-date-${wd}-${date}-location-${loc}" class="c-schedule__location">${blocks.map(([n, r, top, h]) => `<div class="o-session" style="top: ${top}em"><div class="o-session__inner " style="height: ${h}em"><p class="o-session__title">${n}</p><p class="o-session__time">${r}</p></div></div>`).join("")}</td>`;
+    const lbGridPage = ({ year = 2017, tab = "sábado mar 25th", date = "2017-03-25" } = {}) => `<title>Horários dos Palcos – Lollapalooza Brasil</title><ul class="c-schedule__date-tabs"><li data-value="saturday-${date}">${tab}</li></ul>`
+      + `<option data-target="#schedule-column-date-saturday-${date}-location-1">Palco Skol</option><option data-target="#schedule-column-date-saturday-${date}-location-2">Perry’s</option>`
+      + `<ol class="c-schedule__timeslots"><li><span>12:00pm</span></li><li><span>1:00pm</span></li></ol>`
+      + lbCol(date, "saturday", 1, [["Opener", "12:00-1:00", 0, 12], ["Opener", "1:00-1:30", 12, 6]]) + lbCol(date, "saturday", 2, [["DJ", "12:30-1:30", 6, 12]]);
+    const lbg = lbGrid(lbGridPage(), { year: 2017 });
+    ok(JSON.stringify([lbg.stageOrder, lbg.days.map(d => [d.date, d.acts.map(a => `${a.artist}@${a.stage}`)]), lbg.dropped.length]) === JSON.stringify([["Palco Skol", "Perry’s"], [["2017-03-25", ["Opener@Palco Skol", "DJ@Perry’s"]]], 1]),
+      `a Lollapalooza Brasil grid must come back as acts on their stages, one row per act and stage, no times: ${JSON.stringify(lbg)}`);
+    lbMust("a Lollapalooza Brasil 2017 grid read as another year's", lbGrid, lbGridPage(), 2018);
+    lbMust("a Lollapalooza Brasil grid tab printing another day", lbGrid, lbGridPage({ tab: "domingo mar 26th" }), 2017);
+    lbMust("an empty Lollapalooza Brasil grid", lbGrid, "<title>Horários dos Palcos – Lollapalooza Brasil</title>", 2017);
+    const lbCard = (name, days) => `<div class="c-lineup__artist " data-id="1" data-title="${name}" data-day-titles="${JSON.stringify(days).replace(/"/g, "&quot;").replace(/\//g, "\\/")}"><p class="c-lineup__caption-text js-view-details ">${name}</p></div>`;
+    const lbCardsPage = ({ desc = "O Lollapalooza Brasil 2018 será dias 23, 24 e 25 de março!", cards = [lbCard("Pearl Jam", ["24/3/2018"]), lbCard("Red Hot Chili Peppers", ["23/3/2018"]), lbCard("Lana Del Rey", ["25/3/2018"])] } = {}) =>
+      `<title>LINEUP – Lollapalooza Brasil</title><meta name="description" content="${desc}">${cards.join("")}`;
+    const lbc = lbCards(lbCardsPage(), { year: 2018 });
+    ok(JSON.stringify(lbc.days.map(d => [d.date, d.acts.map(a => a.artist)])) === JSON.stringify([["2018-03-23", ["Red Hot Chili Peppers"]], ["2018-03-24", ["Pearl Jam"]], ["2018-03-25", ["Lana Del Rey"]]]),
+      `Lollapalooza Brasil cards must come back by their dated day titles: ${JSON.stringify(lbc.days)}`);
+    lbMust("Lollapalooza Brasil 2018 cards read as another year's", lbCards, lbCardsPage(), 2019);
+    lbMust("a Lollapalooza Brasil card dated off the run", lbCards, lbCardsPage({ cards: [lbCard("Pearl Jam", ["26/3/2018"]), lbCard("A", ["23/3/2018"]), lbCard("B", ["25/3/2018"])] }), 2018);
+    lbMust("a Lollapalooza Brasil run with a day no card plays", lbCards, lbCardsPage({ cards: [lbCard("A", ["23/3/2018"])] }), 2018);
+    lbMust("an empty Lollapalooza Brasil cards page", lbCards, `<title>LINEUP – Lollapalooza Brasil</title><meta name="description" content="O Lollapalooza Brasil 2018 será dias 23, 24 e 25 de março!">`, 2018);
+    // Lollapalooza Chile's and Argentina's day-by-day pages share Brasil's
+    // template, in Spanish: a header that may print no year (the title then
+    // does), "Sábado 29" headings that print only the day of the month, a
+    // Kidzapalooza list under a Chile day, and a subtitle that continues the
+    // billing.
+    const latDay = (h, acts, tag = "h2") => `<${tag} style="text-align: center;">${h}</${tag}><div class="lineup"><ol class="lineup-list">${acts.map(lbLi).join("")}</ol></div>`;
+    const chPage = ({ title = "LineUp Diario | Lollapalooza Chile | Santiago – 29 y 30 de Marzo 2014", dates = "29 y 30 de Marzo - Parque O'Higgins", days = [latDay("Sábado 29", ["Red Hot Chili Peppers", "Phoenix"]), latDay("Kidzapalooza", ["Cachureos"], "h3"), latDay("Domingo 30", ["Arcade Fire"])] } = {}) =>
+      `<title>${title}</title><p class="site-dates">${dates}</p><h1 class="title">LineUp Diario</h1><div class="content">${days.join("<hr>")}</div>`;
+    const chl = lbPorDia(chPage(), { year: 2014, site: "chile" });
+    ok(JSON.stringify(chl.days.map(d => [d.date, d.acts.map(a => a.stage ? `${a.artist}@${a.stage}` : a.artist)])) === JSON.stringify([["2014-03-29", ["Red Hot Chili Peppers", "Phoenix", "Cachureos@Kidzapalooza"]], ["2014-03-30", ["Arcade Fire"]]])
+      && JSON.stringify(chl.stageOrder) === JSON.stringify(["Kidzapalooza"]), `a Lollapalooza Chile day list must come back as its dated days, its Kidzapalooza list on that day: ${JSON.stringify(chl.days)}`);
+    const arPage = ({ title = "Por día | Lollapalooza Argentina 2015", dates = "21 y 22 de Marzo. Hipódromo de San Isidro. Buenos Aires.", sub = "and the Sensational Space Shifters", days } = {}) =>
+      `<title>${title}</title><p class="site-dates">${dates}</p><div class="content">${(days || [latDay("Sábado 21", ["Jack White", "Robert Plant"], "h3"), latDay("Domingo 22", ["Pharrell Williams"], "h3")]).join("")}</div>`
+        .replace(/Robert Plant <span class="artist__subtitle"><\/span>/, `Robert Plant <span class="artist__subtitle">${sub}</span>`);
+    const ar = lbPorDia(arPage(), { year: 2015, site: "argentina" });
+    ok(JSON.stringify(ar.days.map(d => [d.date, d.acts.map(a => a.artist)])) === JSON.stringify([["2015-03-21", ["Jack White", "Robert Plant and the Sensational Space Shifters"]], ["2015-03-22", ["Pharrell Williams"]]]),
+      `a Lollapalooza Argentina day list must come back dated, a continuing subtitle joined to its billing: ${JSON.stringify(ar.days)}`);
+    ok(JSON.stringify(lbRun("14 & 15 de marzo 2015 - Parque O'Higgins", 2015, "es")) === JSON.stringify(["2015-03-14", "2015-03-15"]) && JSON.stringify(lbRun("19 y 20 de Marzo, 2016 · Parque", 2016, "es")) === JSON.stringify(["2016-03-19", "2016-03-20"])
+      && lbRun("18 y 19 de marzo de 2016", 2015, "es") === null && lbHeading("Sabado 19", 2016, { lang: "es", run: ["2016-03-18", "2016-03-19"] }) === "2016-03-19"
+      && lbHeading("Domingo 19", 2016, { lang: "es", run: ["2016-03-18", "2016-03-19"] }) === null && lbHeading("Sábado 19", 2016, { lang: "es" }) === null,
+      "Lollapalooza Chile and Argentina printed dates must be real, in the year, with their own weekdays");
+    const latMust = (what, html, year, site, o = {}) => { let bad = false; try { lbPorDia(html, { year, site, ...o }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    latMust("a Lollapalooza Chile 2014 page read as another year's", chPage(), 2015, "chile");
+    latMust("a Lollapalooza Chile page whose title prints another year's run", chPage({ title: "LineUp Diario | Lollapalooza Chile | Santiago – 29 y 30 de Marzo 2013" }), 2014, "chile");
+    latMust("a Lollapalooza Chile page printing no year at all", chPage({ title: "LineUp Diario | Lollapalooza Chile" }), 2014, "chile");
+    latMust("a Lollapalooza Chile day heading on another date", chPage({ days: [latDay("Sábado 29", ["A"]), latDay("Domingo 31", ["B"])] }), 2014, "chile");
+    latMust("a Lollapalooza Chile day heading with the wrong weekday", chPage({ days: [latDay("Domingo 29", ["A"]), latDay("Domingo 30", ["B"])] }), 2014, "chile");
+    latMust("a Lollapalooza Chile page missing a day", chPage({ days: [latDay("Sábado 29", ["A"])] }), 2014, "chile");
+    latMust("an empty Lollapalooza Chile page", chPage({ days: [] }), 2014, "chile");
+    latMust("a Lollapalooza Chile Kidzapalooza list before any day", chPage({ days: [latDay("Kidzapalooza", ["K"], "h3"), latDay("Sábado 29", ["A"]), latDay("Domingo 30", ["B"])] }), 2014, "chile");
+    latMust("a Lollapalooza Chile list under a heading that is neither a day nor a stage", chPage({ days: [latDay("Sábado 29", ["A"]), latDay("Invitados", ["X"], "h3"), latDay("Domingo 30", ["B"])] }), 2014, "chile");
+    latMust("a Kidzapalooza list on Argentina's page, which names no such stage", arPage({ days: [latDay("Sábado 21", ["A"], "h3"), latDay("Kidzapalooza", ["K"]), latDay("Domingo 22", ["B"], "h3")] }), 2015, "argentina");
+    latMust("a Lollapalooza Argentina 2015 page read as another year's", arPage(), 2016, "argentina");
+    latMust("Lollapalooza Argentina's page read as Chile's", arPage(), 2015, "chile");
+    latMust("a Lollapalooza Argentina subtitle that is not part of the billing", arPage({ sub: "Jean Paul Olhaberry & Boris Krivoss" }), 2015, "argentina");
+    latMust("a credit named for an act the page does not print", arPage(), 2015, "argentina", { credits: { "MAGIA REAL": "Jean Paul Olhaberry & Boris Krivoss" } });
+    const arCredit = lbPorDia(arPage({ sub: "Jean Paul Olhaberry &amp; Boris Krivoss" }), { year: 2015, site: "argentina", credits: { "Robert Plant": "Jean Paul Olhaberry & Boris Krivoss" } });
+    ok(arCredit.days[0].acts[1].artist === "Robert Plant" && arCredit.credits.length === 1, `a subtitle named as a credit must be set apart, not joined: ${JSON.stringify(arCredit.credits)}`);
+    // Awakenings' old party page: a header with the one date, area tabs, one
+    // panel per tab with each set's range and name.
+    const awAct = (range, name) => `<li><a href="http://www.awakenings.nl/en/artists/1/x/"><img src="x.jpg" alt="${name}"></a><p>${range}<br><span class="name"><a href="http://www.awakenings.nl/en/artists/1/x/" class="flyercolor">${name}</a></span></p></li>`;
+    const awPanel = (n, acts, extra = "") => `<div id="line-up-id1-${n}">${extra}<ul>${acts.join("")}</ul><div class="clear"></div><div class="full"><p>=&nbsp;DJ/Live-set available</p></div></div>`;
+    const awTabs = labels => `<div id="line-up-id1" class="margin28"><ul class="border-grey">${labels.map((l, i) => `<li><a href="http://www.awakenings.nl/#line-up-id1-${i + 1}"><span>${l}</span></a></li>`).join("")}</ul>`;
+    const awPanels = [awPanel(1, [awAct("12:00 - 14:00", "Nicole Rosie"), awAct("14:00 - 15:30", "Makam ")], '<p class="soldout">SOLD OUT</p>'), awPanel(2, [awAct("11:00 - 12:45", "Lützenkirchen (live)"), awAct("21:00 - 23:00", "Carl Cox")])];
+    const awPage = ({ title = "Awakenings Festival - 30 June 2012 - Awakenings Parties", head = "<h1>Awakenings Festival</h1><br>", date = "30 June 2012", tabs = awTabs(["C", "W (air)"]), panels = awPanels } = {}) =>
+      `<title>${title}</title><div class="detailsbig2">${head}<h3>${date}<br>Recreatiegebied, Halfweg<br>11:00 / 23:00</h3></div>${tabs}<img src="tab-gray-panel-top.gif">${panels.join("")}<img src="http://www.awakenings.nl/images/ui-tab/tab-gray-panel-bottom.gif"></div>`;
+    const awp = parseAwakeningsLineup(awPage(), { year: 2012 });
+    ok(JSON.stringify([awp.event, awp.date, awp.label, awp.place, awakeningsRows(awp).map(r => `${r.artist}@${r.stage}`)])
+      === JSON.stringify(["Awakenings Festival", "2012-06-30", "Saturday 30 June 2012", "Recreatiegebied, Halfweg", ["Nicole Rosie@C", "Makam@C", "Lützenkirchen (live)@W (air)", "Carl Cox@W (air)"]]),
+      `an Awakenings party page must come back as its one date and each act on its area tab: ${JSON.stringify(awp)}`);
+    ok(parseAwakeningsLineup(awPage({ title: "Awakenings - Parties - Awakenings Festival 10 Year Anniversary - 26 June 2010", head: "<h1>Awakenings</h1><br><h2>Festival 10 Year Anniversary</h2><br>", date: "26 June 2010" }), { year: 2010 }).event === "Awakenings Festival 10 Year Anniversary",
+      "the 2010 page names the festival across its h1 and h2");
+    ok(awPrintedDate("25 June 2011", 2011) === "2011-06-25" && awPrintedDate("31 June 2011", 2011) === null && awPrintedDate("25 June 2011", 2012) === null, "Awakenings' printed dates must be real dates in the year");
+    const awMust = (what, html, year = 2012) => { let bad = false; try { parseAwakeningsLineup(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    awMust("an Awakenings 2012 page read as another year's", awPage(), 2011);
+    awMust("an Awakenings page with no event header", awPage({ head: "<h4>Awakenings Festival</h4>" }));
+    awMust("an Awakenings page whose title prints another date", awPage({ title: "Awakenings Festival - 1 July 2012 - Awakenings Parties" }));
+    awMust("an Awakenings header date that is not a date", awPage({ title: "Awakenings Festival - 31 June 2012 - Awakenings Parties", date: "31 June 2012" }));
+    awMust("the festival's after-party page", awPage({ title: "Awakenings Festival After - 30 June 2012 - Awakenings Parties", head: "<h1>Awakenings Festival After</h1><br>" }));
+    awMust("an Awakenings club night's page", awPage({ title: "Awakenings Gashouder - 30 June 2012 - Awakenings Parties", head: "<h1>Awakenings Gashouder</h1><br>" }));
+    awMust("an empty Awakenings page", "");
+    awMust("an Awakenings page with no area tabs", awPage({ tabs: "", panels: [] }));
+    awMust("an Awakenings page with a tab and no panel", awPage({ panels: [awPanels[0]] }));
+    awMust("an Awakenings page with a second line-up block", awPage().replace("</title>", '</title><div id="line-up-id2"></div>'));
+    awMust("an Awakenings area with no label", awPage({ tabs: awTabs(["C", " "]) }));
+    awMust("an Awakenings area naming no act", awPage({ panels: [awPanels[0], awPanel(2, [])] }));
+    awMust("an Awakenings entry with no name", awPage({ panels: [awPanels[0], awPanel(2, [awAct("11:00 - 12:45", " ")])] }));
+    awMust("an Awakenings entry with no range", awPage({ panels: [awPanels[0], awPanel(2, [awAct("TBA", "Carl Cox")])] }));
+    awMust("an Awakenings entry the page does not name", awPage({ panels: [awPanels[0], awPanel(2, [awAct("21:00 - 23:00", "Carl Cox"), "<li><p>Special guest</p></li>"])] }));
+    awMust("an Awakenings act listed twice on one area", awPage({ panels: [awPanels[0], awPanel(2, [awAct("11:00 - 12:45", "Carl Cox"), awAct("21:00 - 23:00", "Carl Cox")])] }));
     // Defqon.1 2013's timetable grid: one section per day, one row per area,
     // blocks by width with no time; a named part with its acts and hosts.
     const dgCell = (cls, inner) => `<li class="${cls}"><div class="inner">${inner}</div></li>`;
@@ -1116,6 +1375,34 @@ if (base && edc) {
     cfMust("a Creamfields act with a class the page does not explain", cfPage({ acts: [cfAct("friday headliner A", "Armin Van Buuren")] }));
     cfMust("a Creamfields act listing a stage with no name", cfPage({ acts: [cfAct("friday A", "Armin Van Buuren", [" "])] }));
     cfMust("a Creamfields page with no act", cfPage({ acts: [] }));
+    // Electric Forest's own lineup page: 2011's Drupal grid (the title prints
+    // the run; a rendered copy draws each name as Cufón words) and 2016's
+    // WordPress tiers (the title and heading print the year only).
+    const eflCell = name => `<td><div class="views-field-title"><span class="field-content"><a href="/x"><h2>${name.split(" ").map(w => `<cufon class="cufon cufon-canvas" alt="${w} "><canvas width="9" height="9"></canvas><cufontext>${w} </cufontext></cufon>`).join("")}</h2></a></span></div></td>`;
+    const efl11 = ({ title = "2011 Artist Lineup | Electric Forest Festival :: June 30 - July 3, 2011 :: Rothbury, Michigan", acts = ["The String Cheese Incident", "Ti&euml;sto", "Edward Sharpe &amp; The Magnetic Zeros"] } = {}) =>
+      `<title>${title}</title><table class="views-view-grid"><tr>${acts.map(eflCell).join("")}</tr></table>`;
+    const eflA = name => `<a href="/artist/x/" class="artist" title="${name}">${name}</a>`;
+    const efl16 = ({ title = "2016 Lineup | Electric Forest Festival", heading = "EF 2016 Lineup", tiers = [[eflA("The String Cheese Incident (3 Shows)"), eflA("BASSNECTAR")], [eflA("Whilk &amp; Misky")]] } = {}) =>
+      `<title>${title}</title><div class="pageHeaderInner noSubTitle"> <h3> <img src="x.png"> ${heading} <img src="x.png"> </h3> </div><section class="full_lineup">${tiers.map((t, i) => `<div class="${["first", "second"][i] || "third"}_tier lineup-list">${t.join("")} </div>`).join(" ")}</section>`;
+    const efp11 = parseEfLineup(efl11(), { year: 2011 }), efp16 = parseEfLineup(efl16(), { year: 2016 });
+    ok(JSON.stringify([efp11.template, efp11.printed, efp11.run, efp11.acts, efp16.template, efp16.heading, efp16.run, efp16.acts])
+      === JSON.stringify(["drupal", "June 30 - July 3, 2011", ["2011-06-30", "2011-07-01", "2011-07-02", "2011-07-03"], ["The String Cheese Incident", "Tiësto", "Edward Sharpe & The Magnetic Zeros"],
+        "wordpress", "EF 2016 Lineup", null, ["The String Cheese Incident (3 Shows)", "BASSNECTAR", "Whilk & Misky"]]),
+      `an Electric Forest lineup page must come back as its billed acts in order, with the run its title prints: ${JSON.stringify([efp11, efp16])}`);
+    ok(JSON.stringify(efPrintedRun("June 23 - 26, 2016", 2016)) === '["2016-06-23","2016-06-24","2016-06-25","2016-06-26"]' && efPrintedRun("June 30 - July 3, 2012", 2011) === null
+      && efPrintedRun("June 31 - July 3, 2011", 2011) === null && efPrintedRun("July 3 - June 30, 2011", 2011) === null, "an Electric Forest title's run must be real dates in its year, in order");
+    const eflMust = (what, html, year) => { let bad = false; try { parseEfLineup(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    eflMust("an Electric Forest 2011 page read as another year's", efl11(), 2012);
+    eflMust("an Electric Forest 2016 page read as another year's", efl16(), 2017);
+    eflMust("an Electric Forest 2011 title printing another year's run", efl11({ title: "2011 Artist Lineup | Electric Forest Festival :: June 28 - July 1, 2012 :: Rothbury, Michigan" }), 2011);
+    eflMust("an Electric Forest 2011 title printing a date that is not one", efl11({ title: "2011 Artist Lineup | Electric Forest Festival :: June 31 - July 3, 2011 :: Rothbury, Michigan" }), 2011);
+    eflMust("an Electric Forest page with another title", efl16({ title: "2016 Schedule | Electric Forest Festival" }), 2016);
+    eflMust("an Electric Forest 2016 page headed for another year", efl16({ heading: "EF 2017 Lineup" }), 2016);
+    eflMust("an empty Electric Forest 2011 page", efl11({ acts: [] }), 2011);
+    eflMust("an empty Electric Forest 2016 page", efl16({ tiers: [] }), 2016);
+    eflMust("an Electric Forest 2016 page with no lineup section", efl16().replace("full_lineup", "curated_events"), 2016);
+    eflMust("an Electric Forest act with no name", efl16({ tiers: [[eflA(" ")]] }), 2016);
+    eflMust("an Electric Forest act listed twice", efl11({ acts: ["Zedd", "Zedd"] }), 2011);
     // Creamfields' Lineup page (2022 on): a block per day, a column per stage.
     const clAct = (name, { tag = "strong", cls = "", above, after, below } = {}) => `<li class="a-list-item ">${above !== undefined ? `<span class="box-above">${above}</span><br>` : ""}<${tag} class="a-name ${cls}">${name}${after !== undefined ? ` <span class="inline-after">${after}</span>` : ""}</${tag}>${below !== undefined ? ` <span class="below-highlight">${below}</span><br>` : ""}</li>`;
     const clCol = (h3, acts, { more = false, attrs = "" } = {}) => `<div class="listing-col "><h3${attrs}><span>${h3}</span></h3><ul>${acts.join("")}</ul>${more ? '<span class="plus-more">+ more</span>' : ""}</div>`;
@@ -1166,6 +1453,123 @@ if (base && edc) {
         && Object.entries(fixes).every(([a, b]) => /[^\u0000-\u024f]/.test(a) && !/[^\u0000-\u024f]/.test(b) && a.length === b.length),
         `${cid}: the ledger's respellings are not exactly the extractor's look-alike fixes`);
     }
+    // Ultra Europe's 2013 Artists page: a grid of acts, then one block per act
+    // with each "Day N - time - stage"; its countdown opens on Day 1.
+    const ueGrid = acts => acts.map(([slug, name]) => `<a href="https://web.archive.org/web/20130720070946id_/http://ultraeurope.com:80/artists/#${slug}"><div class="artist"><div class="thumb-wrapper"><img class="thumb" src="x.jpg"></div><div class="name uppercase white sathu bg-black">${name}</div></div></a>`).join("");
+    const ueBlock = ([slug, name, perform]) => `<div id="${slug}" class="selected-artist"><div class="name uppercase white dock11">${name}</div><div class="perform">${perform}</div><img class="profile" src="x.jpg"></div>`;
+    const ueActs = [["carl-cox", "Carl Cox", "Day 1 - 03:00AM - Carl Cox &amp; Friends Arena, Day 2 - 02:00AM - Carl Cox &amp; Friends Arena"],
+      ["cazzette", "Cazzette", "Day 1 - 06:00PM - Main Stage, Day 3 - 04:30PM - Ultra Beach Main Stage"], ["sander-van-doorn", "Sander van Doorn", "Day 1 -  09:15PM - Main Stage"],
+      ["ww", "W&amp;W", "Day 2 - 08:00PM - Main Stage"], ["nervo", "Nervo", "Day 3 - 06:00PM - Ultra Beach Main Stage"]];
+    const uePage = ({ title = "ArtistsUmjetnici « Ultra Europe Ultra Europe", timer = '<script>var config = { timer: "2013:7:12:16:0:0" };</script>', grid = ueActs, acts = ueActs } = {}) =>
+      `<title>${title}</title>${timer}${ueGrid(grid)}${acts.map(ueBlock).join("")}`;
+    const uep = parseUltraEuropeArtists(uePage(), { year: 2013 }), uer = ultraEuropeRows(uep, "ultra-europe-2013");
+    ok(JSON.stringify([uep.opens, uer.rows.map(r => `${r.artist}|${r.day}|${r.stage}`), uer.offDay.map(r => `${r.artist}|${r.day}|${r.stage}`)])
+      === JSON.stringify(["2013-07-12", ["Carl Cox|1|Carl Cox & Friends Arena", "Carl Cox|2|Carl Cox & Friends Arena", "Cazzette|1|Main Stage", "Sander van Doorn|1|Main Stage", "W&W|2|Main Stage"],
+        ["Cazzette|3|Ultra Beach Main Stage", "Nervo|3|Ultra Beach Main Stage"]]),
+      `an Ultra Europe Artists page must come back as one row per act, day and stage, Ultra Beach's Day 3 set apart: ${JSON.stringify(uer)}`);
+    ok(ueCountdownDate("2013:7:12:16:0:0") === "2013-07-12" && ueCountdownDate("2013:2:30:16:0:0") === null && ueCountdownDate("2013:7:12") === null, "Ultra Europe's countdown reads as its opening date, impossible ones refused");
+    ok(ultraEuropeRows(parseUltraEuropeArtists(uePage({ acts: [["x", "X", "Day 3 - 06:00PM - Main Stage"]], grid: [["x", "X"]] }), { year: 2013 }), "ultra-europe-2013") === null,
+      "an Ultra Europe appearance on Day 3 anywhere but Ultra Beach proves nothing");
+    ok(ULTRA_EUROPE_EDITIONS["ultra-europe-2013"].offDays[3].stage === "Ultra Beach Main Stage", "Ultra Europe 2013's only off day is Ultra Beach's");
+    // UNTOLD's Artists page (2024-2025): Next.js embeds every performance
+    // with its festival day's date (16:00 in Cluj-Napoca), a numbered day
+    // label and its stage; the dates must be the edition's run, Day 1 first.
+    const utAt = date => Date.parse(date + "T13:00:00Z");
+    const utEntry = (name, day, date, stage, extra = {}) => ({ name, dateLabel: day, performanceDate: utAt(date), performanceStage: { name: stage, ordinal: 0, subheading: "x" }, ...extra });
+    const UT24 = ["2024-08-08", "2024-08-09", "2024-08-10", "2024-08-11"];
+    const utEntries = [utEntry("MARTIN GARRIX", "Ziua 1", UT24[0], "Main", { performanceStartTimestamp: utAt(UT24[0]), performanceEndTimestamp: utAt(UT24[0]) }), utEntry("AKOS", "Ziua 1", UT24[0], "Galaxy"),
+      utEntry("AKOS", "Ziua 3", UT24[2], "Daydreaming"), utEntry("SHURUBEL ", "Ziua 2", UT24[1], "Retro"), utEntry("FISHER", "Ziua 4", UT24[3], "Main"), utEntry("FISHER", "Ziua 4", UT24[3], "Main"),
+      utEntry("B.MIKE", "Ziua 4", UT24[3], "Tram"), utEntry("B MIKE", "Ziua 2", UT24[1], "FORM")];
+    const utPage = ({ title = "Artists - Untold Festival", entries = utEntries, total, pages = 1, data = true } = {}) =>
+      `<title>${title}</title>` + (data ? `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps: { data: { content: entries, totalElements: total ?? entries.length, totalPages: pages } } } })}</script>` : "");
+    const utp = parseUntoldArtists(utPage(), { year: 2024 }), utr = untoldRows(utp, UT24);
+    ok(JSON.stringify([utp.printedDates, utp.labels, utp.timed, utr.rows.map(r => `${r.artist}|${r.day}|${r.stage}`), utr.printedTwice.length, utr.trimmed, utr.sameActs])
+      === JSON.stringify([UT24, ["Ziua 1", "Ziua 2", "Ziua 3", "Ziua 4"], 1, ["MARTIN GARRIX|1|Main", "AKOS|1|Galaxy", "AKOS|3|Daydreaming", "SHURUBEL|2|Retro", "FISHER|4|Main", "B.MIKE|4|Tram", "B.MIKE|2|FORM"], 1, [{ printed: "SHURUBEL ", billedAs: "SHURUBEL" }], [{ printed: "B MIKE", billedAs: "B.MIKE" }]]),
+      `an UNTOLD Artists page must come back as one row per act, day and stage: ${JSON.stringify(utr)}`);
+    ok(untoldDate(utAt("2024-08-08")) === "2024-08-08" && untoldDate(Date.parse("2024-08-08T21:30:00Z")) === "2024-08-09", "UNTOLD's dates are read in Cluj-Napoca time");
+    ok(untoldRows(utp, ["2024-08-09", "2024-08-10", "2024-08-11", "2024-08-12"]) === null, "an UNTOLD page printing another run proves nothing");
+    ok(untoldRows(parseUntoldArtists(utPage({ entries: utEntries.slice(0, 4) }), { year: 2024 }), UT24) === null, "an UNTOLD page missing a day of the run proves nothing");
+    ok(untoldRows(parseUntoldArtists(utPage({ entries: [...utEntries, utEntry("X", "Day 5", "2024-08-12", "Main")] }), { year: 2024 }), UT24) === null, "an UNTOLD page with a day past the run proves nothing");
+    ok(Object.keys(EDITIONS).filter(k => k.startsWith("untold-")).every(k => UNTOLD_EDITIONS.includes(k)), "every UNTOLD edition is one the extractor reads");
+    const utMust = (what, html, year = 2024) => { let bad = false; try { parseUntoldArtists(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    utMust("an UNTOLD 2024 page read as another year's", utPage(), 2025);
+    utMust("an UNTOLD page with another title", utPage({ title: "Stages - Untold Festival" }));
+    utMust("an UNTOLD page with no embedded data", utPage({ data: false }));
+    utMust("an UNTOLD page that lists nobody", utPage({ entries: [] }));
+    utMust("an UNTOLD page that is one page of several", utPage({ pages: 2, total: 400 }));
+    utMust("an UNTOLD entry with no name", utPage({ entries: [utEntry("  ", "Ziua 1", UT24[0], "Main")] }));
+    utMust("an UNTOLD entry with no stage", utPage({ entries: [utEntry("FISHER", "Ziua 1", UT24[0], "")] }));
+    utMust("an UNTOLD entry with no date", utPage({ entries: [{ ...utEntry("FISHER", "Ziua 1", UT24[0], "Main"), performanceDate: null }] }));
+    utMust("an UNTOLD entry with a day label it cannot read", utPage({ entries: [utEntry("FISHER", "Thursday", UT24[0], "Main")] }));
+    utMust("an UNTOLD day label dated twice", utPage({ entries: [utEntry("FISHER", "Ziua 1", UT24[0], "Main"), utEntry("AKOS", "Ziua 1", UT24[1], "Main")] }));
+    utMust("an UNTOLD entry dated the year before", utPage({ entries: [utEntry("FISHER", "Ziua 1", "2023-08-03", "Main")] }));
+    const ueMust = (what, html, year = 2013) => { let bad = false; try { parseUltraEuropeArtists(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    ueMust("an Ultra Europe 2013 page read as another year's", uePage(), 2014);
+    ueMust("an Ultra Europe page whose countdown names another year", uePage({ timer: '<script>timer: "2012:7:12:16:0:0"</script>' }));
+    ueMust("an Ultra Europe page with no countdown", uePage({ timer: "" }));
+    ueMust("an Ultra Europe page with another title", uePage({ title: "LineupLineup « Ultra Europe Ultra Europe" }));
+    ueMust("an empty Ultra Europe Artists page", uePage({ grid: [], acts: [] }));
+    ueMust("an Ultra Europe grid naming an act with no block", uePage({ grid: [...ueActs, ["umek", "Umek"]] }));
+    ueMust("an Ultra Europe act with no name", uePage({ grid: [["x", " "]], acts: [["x", " ", "Day 1 - 05:00PM - Main Stage"]] }));
+    ueMust("an Ultra Europe act with no appearance", uePage({ grid: [["x", "X"]], acts: [["x", "X", ""]] }));
+    ueMust("an Ultra Europe appearance it cannot read", uePage({ grid: [["x", "X"]], acts: [["x", "X", "Friday - 05:00PM - Main Stage"]] }));
+    ueMust("an Ultra Europe appearance on Day 0", uePage({ grid: [["x", "X"]], acts: [["x", "X", "Day 0 - 05:00PM - Main Stage"]] }));
+    ueMust("an Ultra Europe act printed twice on one day and stage", uePage({ grid: [["x", "X"]], acts: [["x", "X", "Day 1 - 05:00PM - Main Stage, Day 1 - 09:00PM - Main Stage"]] }));
+    ueMust("an Ultra Europe act listed twice", uePage({ grid: [["x", "X"], ["y", "X"]], acts: [["x", "X", "Day 1 - 05:00PM - Main Stage"], ["y", "X", "Day 2 - 05:00PM - Main Stage"]] }));
+    // BottleRock's Artists page: an isotope grid under a weekday filter (from
+    // 2016, `.fri`) or a day-of-month one (2015, `.29`), each act a block
+    // carrying its days as the filter's classes; any run it prints is returned.
+    const brFilter = days => days.map(([cls, label]) => `<li><a href="#" data-filter=".${cls}">${label}</a></li>`).join("");
+    const brItem = ([name, cls, h2 = name]) => `<div class="item ${cls}"><a href="#"><h2>${h2}</h2></a><span class="artist-name">${name}</span></div>`;
+    const brActs = [["Kings of Leon", "fri"], ["Foo Fighters", "sat rocket-lazyload"], ["Tom Petty &amp; The Heartbreakers", "sun"], ["Mumford &amp; Sons", "fri sun"]];
+    const brPage = ({ h1 = "<h1>2017 Artists</h1>", filter = [["fri", "Friday"], ["sat", "Saturday"], ["sun", "Sunday"]], acts = brActs, grid = 1, foot = "May 26-28, 2017" } = {}) =>
+      `<title>2017 Artists | BottleRock</title>${h1}<ul><li><a data-filter="*">ALL</a></li>${brFilter(filter)}</ul>`
+      + `<div id="block-grid">`.repeat(grid) + acts.map(brItem).join("") + `</div><footer><h2>${foot}</h2></footer>`;
+    const brp = parseBottleRockArtists(brPage(), { year: 2017 }), brr = bottlerockRows(brp);
+    ok(JSON.stringify([brp.heading, brp.filter.map(f => f.weekday), brr.rows.map(r => `${r.artist}|${r.weekday}`), brp.runs])
+      === JSON.stringify(["2017 Artists", ["Friday", "Saturday", "Sunday"], ["Kings of Leon|Friday", "Foo Fighters|Saturday", "Tom Petty & The Heartbreakers|Sunday", "Mumford & Sons|Friday", "Mumford & Sons|Sunday"],
+        [{ printed: "May 26-28, 2017", year: 2017, dates: ["2017-05-26", "2017-05-27", "2017-05-28"] }]]),
+      `a BottleRock Artists page must come back as one row per act and weekday: ${JSON.stringify([brp, brr])}`);
+    ok(brMismatch(brp, "bottlerock-2017") === null && JSON.stringify(brSheetRows(brr.rows, "bottlerock-2017").map(r => r.day)) === "[1,2,3,1,3]",
+      "a BottleRock 2017 page with its own weekdays and run is 2017's, each weekday its edition day");
+    // 2015: no <h1>, the title is the heading, the filter's classes are days
+    // of the month, and the act's name is a bare <span>.
+    const br15 = `<title>2015 Artists</title><a data-filter="*">ALL</a><a data-filter=".29">Friday</a><a data-filter=".30">Saturday</a><a data-filter=".31">Sunday</a>`
+      + `<div id="block-grid"><a href="#"><div class="item 29 31"><span>No Doubt</span></div></a><a href="#"><div class="item 30"><span>Snoop Dogg</span></div></a></div><div class="dates">May 29-31, 2015</div>`;
+    const brp15 = parseBottleRockArtists(br15, { year: 2015 });
+    ok(JSON.stringify(bottlerockRows(brp15).rows.map(r => `${r.artist}|${r.weekday}`)) === JSON.stringify(["No Doubt|Friday", "No Doubt|Sunday", "Snoop Dogg|Saturday"])
+      && JSON.stringify(brp15.filter.map(f => f.dayOfMonth)) === "[29,30,31]" && brMismatch(brp15, "bottlerock-2015") === null,
+      "BottleRock 2015's page reads by its days of the month, each the edition's own");
+    // 2022 styles part of a name with a nested <span> (SAINt JHN, #628's one
+    // bad row): the name runs to the artist-name span's OWN close, and the
+    // inner span joins its letters with no space.
+    const brNested = parseBottleRockArtists(brPage({ acts: [['SAIN<span style="text-transform:lowercase;">t</span> JHN', "fri", "SAINt JHN"], ["Kygo", "sat"]] }), { year: 2017 });
+    ok(JSON.stringify(brNested.acts.map(a => a.artist)) === JSON.stringify(["SAINt JHN", "Kygo"]),
+      `a BottleRock name with a nested <span> must read whole, not cut at the inner </span>: ${JSON.stringify(brNested.acts)}`);
+    ok(JSON.stringify(brPrintedRuns("May 30-1, 2015 · June 31-32, 2015 · May 29 – 31, 2015")) === JSON.stringify([{ printed: "May 29 – 31, 2015", year: 2015, dates: ["2015-05-29", "2015-05-30", "2015-05-31"] }]),
+      "BottleRock's printed runs read only as real dates in one month");
+    const brMust = (what, html, year = 2017) => { let bad = false; try { parseBottleRockArtists(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    brMust("a BottleRock 2017 page read as another year's", brPage(), 2018);
+    brMust("a BottleRock artist-name <span> that never closes", brPage({ acts: [["SAIN<span>t JHN", "fri", "x"]] }).replace("</span></div>", "</div>"));
+    brMust("a BottleRock page headed as another year's", brPage({ h1: "<h1>2016 Artists</h1>" }));
+    brMust("a BottleRock page with no day filter", brPage({ filter: [] }));
+    brMust("a BottleRock filter printing a day twice", brPage({ filter: [["fri", "Friday"], ["sat", "Saturday"], ["sat", "Saturday"]] }));
+    brMust("a BottleRock filter whose class is another day's", brPage({ filter: [["fri", "Friday"], ["sun", "Saturday"], ["sat", "Sunday"]] }));
+    brMust("a BottleRock filter control that is no weekday", brPage({ filter: [["fri", "Friday"], ["vip", "VIP"]] }));
+    brMust("a BottleRock filter mixing weekdays and dates", brPage({ filter: [["fri", "Friday"], ["27", "Saturday"]] }));
+    brMust("an empty BottleRock Artists page", brPage({ acts: [] }));
+    brMust("a BottleRock page with no artist grid", brPage({ grid: 0 }));
+    brMust("a BottleRock page with two artist grids", brPage({ grid: 2 }));
+    brMust("a BottleRock act with no name", brPage({ acts: [[" ", "fri", " "]] }));
+    brMust("a BottleRock act on no day", brPage({ acts: [["X", "rocket-lazyload"]] }));
+    brMust("a BottleRock act on a day the filter does not offer", brPage({ acts: [["X", "fri mon"]] }));
+    brMust("a BottleRock act headed with another act's name", brPage({ acts: [["X", "fri", "Y"]] }));
+    const brNot = (what, page, id) => { mutations++; ok(brMismatch(page, id) !== null, `mutation not caught: ${what}`); };
+    brNot("a BottleRock filter printing the days out of order", parseBottleRockArtists(brPage({ filter: [["sat", "Saturday"], ["fri", "Friday"], ["sun", "Sunday"]] }), { year: 2017 }), "bottlerock-2017");
+    brNot("a BottleRock 2017 page printing another run for 2017", parseBottleRockArtists(brPage({ foot: "May 19-21, 2017" }), { year: 2017 }), "bottlerock-2017");
+    brNot("a BottleRock page whose filter lacks a day", parseBottleRockArtists(brPage({ filter: [["fri", "Friday"], ["sat", "Saturday"]], acts: [["X", "fri"]] }), { year: 2017 }), "bottlerock-2017");
+    brNot("a BottleRock 2015 filter day off its date", parseBottleRockArtists(br15.replace('".31"', '".1"').replace("item 29 31", "item 29 1"), { year: 2015 }), "bottlerock-2015");
+    ok(BOTTLEROCK_EDITIONS.includes("bottlerock-2015") && BOTTLEROCK_EDITIONS.every(id => editions[id] || !existsSync(H(`ledger/${id}.json`))), "every BottleRock edition with a ledger is built");
     // Outside Lands' 2022-2025 lineup widget: its script sets the options on
     // one line of JSON; each artist lists its performances, a shared set (a
     // b2b) under each artist with the same id, every time with its offset.
@@ -1608,7 +2012,29 @@ const MONTH = ["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST"
 for (const [id, e] of Object.entries(editions)) {
   const led = JSON.parse(readFileSync(H(`ledger/${id}.json`), "utf8")), rev = reviewFor(id);
   for (const d of e.days) {
-    if (led.method === "official_lineup_html" && e.undated) {
+    if (led.method === "unofficial_lineup") {
+      // An unofficial lineup's dates are the census's dated run for the year,
+      // which the ledger's datesFrom must quote; a Clashfinder day heading
+      // must also name this date (its weekday, day and month).
+      const cen = censusRow(led.datesFrom?.family, e.year), run = cen ? runDates(cen.range) : [];
+      ok(led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.dates === led.datesFrom.dates
+        && ["occurred", "scheduled_unverified", "partly_canceled"].includes(cen?.lifecycle) && run.length === e.days.length && run[d.day - 1] === d.date
+        && (led.format !== "clashfinder" || led.printed.days.some(h => clashfinderDay(h, run) === d.day)),
+        `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}), or no timetable day heading names it`);
+    } else if (led.method === "official_lineup_html" && led.format === "ef-lineup") {
+      // Electric Forest's lineup page prints no days. The dates are the run
+      // the chosen capture's own title prints (2011), or else the census's
+      // dated run for the year, which the ledger's datesFrom must quote.
+      const c = led.considered.find(x => x.captureTimestamp === led.chosen), df = led.datesFrom || {};
+      let run = [];
+      if (df.page === "title") run = (c?.printedRun === df.printed && efPrintedRun(df.printed, e.year)) || [];
+      else {
+        const cen = censusRow(df.family, e.year);
+        if (df.census === CREAMFIELDS_CENSUS && df.family === e.festivalId && c?.printedRun === null && cen?.lifecycle === "occurred" && cen.dates === df.dates) run = runDates(cen.range);
+      }
+      ok(e.undated && c?.valid && c.captureTimestamp.slice(0, 8) > e.days.at(-1).date.replace(/-/g, "") && run.length === e.days.length && run[d.day - 1] === d.date,
+        `${id} day ${d.day}: ${d.date} is not the run its lineup page's title (${df.printed ?? "none"}) or the census (${df.dates ?? "none"}) gives, or the page was not captured after the festival`);
+    } else if (led.method === "official_lineup_html" && e.undated) {
       // An undated page printed no days: the festival's own home page, captured
       // in the edition's year, printed them in its title.
       const dp = led.datesPrinted, host = new URL(led.official).hostname.replace(/^www\./, "");
@@ -1625,6 +2051,41 @@ for (const [id, e] of Object.entries(editions)) {
         && led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.lifecycle === "occurred" && cen.dates === led.datesFrom.dates
         && run.length === e.days.length && run[d.day - 1] === d.date,
         `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}) or the page's weekday "${c?.days?.[d.day - 1]}"`);
+    } else if (led.method === "official_lineup_html" && led.format === "bottlerock-artists") {
+      // BottleRock's Artists page prints weekdays (2015: with their days of
+      // the month): the chosen capture's filter names this day's weekday in
+      // the edition's order, any run it printed for the year is exactly the
+      // edition's, and the date is the census's dated run for the year, which
+      // the ledger's datesFrom must quote. A capture before the festival needs a note.
+      const c = led.considered.find(x => x.captureTimestamp === led.chosen), wd = new Date(d.date + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "long", timeZone: "UTC" });
+      const cen = censusRow(led.datesFrom?.family, e.year), run = cen ? runDates(cen.range) : [];
+      const f = c?.filter?.[d.day - 1] || "", own = led.printedRun === null ? null : brPrintedRuns(led.printedRun)[0];
+      ok(c?.valid && c.filter.length === e.days.length && (f === wd || f === `${wd} ${+d.date.slice(8)}`)
+        && (own === null || (own?.year === e.year && JSON.stringify(own.dates) === JSON.stringify(run) && c.runs.includes(led.printedRun)))
+        && (led.afterFestival ? led.chosen.slice(0, 8) > e.days.at(-1).date.replace(/-/g, "") : (e.notes || []).some(n => n.source?.includes(`/web/${led.chosen}/`)))
+        && led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.lifecycle === "occurred" && cen.dates === led.datesFrom.dates
+        && run.length === e.days.length && run[d.day - 1] === d.date,
+        `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}), the page's filter day "${f}" or its printed run "${led.printedRun}"`);
+    } else if (led.method === "official_lineup_html" && led.format === "ultra-europe-artists") {
+      // Ultra Europe's Artists page numbers its days: the chosen capture's
+      // countdown opens on day 1, the page prints this day, and the date is
+      // the census's dated run for the year, which the ledger's datesFrom quotes.
+      const c = led.considered.find(x => x.captureTimestamp === led.chosen);
+      const cen = censusRow(led.datesFrom?.family, e.year), run = cen ? runDates(cen.range) : [];
+      ok(c?.opens === e.days[0].date && ueCountdownDate(c.countdown) === c.opens && c.days.includes(d.day)
+        && led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.lifecycle === "occurred" && cen.dates === led.datesFrom.dates
+        && run.length === e.days.length && run[d.day - 1] === d.date,
+        `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}) opened by the page's countdown ("${c?.countdown}")`);
+    } else if (led.method === "official_lineup_html" && led.format === "untold-artists") {
+      // UNTOLD's Artists page dates every entry: the chosen capture printed
+      // this day's date under "Day N" / "Ziua N", and the census's dated run
+      // for the year, which the ledger quotes, is the same.
+      const c = led.considered.find(x => x.captureTimestamp === led.chosen);
+      const cen = censusRow(led.census?.family, e.year), run = cen ? runDates(cen.range) : [];
+      ok(c?.valid && c.printedDates?.length === e.days.length && c.printedDates[d.day - 1] === d.date && new RegExp(`^(Day|Ziua) ${d.day}$`).test(c.labels?.[d.day - 1] || "")
+        && led.census?.census === CREAMFIELDS_CENSUS && led.census.family === e.festivalId && cen?.lifecycle === "occurred" && cen.dates === led.census.dates
+        && run.length === e.days.length && run[d.day - 1] === d.date,
+        `${id} day ${d.day}: ${d.date} is not what the archived Artists page printed ("${c?.labels?.[d.day - 1]}" ${c?.printedDates?.[d.day - 1]}) or the census's ${e.year} run (${cen?.dates})`);
     } else if (led.method === "official_lineup_html" && led.format === "creamfields-lineup") {
       // Creamfields' Lineup page names each day's weekday, and from 2024 its
       // date: the chosen capture's day must be this one, and the date the
@@ -1635,6 +2096,15 @@ for (const [id, e] of Object.entries(editions)) {
         && led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.lifecycle === "occurred" && cen.dates === led.datesFrom.dates
         && run.length === e.days.length && run[d.day - 1] === d.date,
         `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}) or the page's day "${c?.days?.[d.day - 1]} ${c?.printedDates?.[d.day - 1] ?? ""}"`);
+    } else if (led.method === "official_lineup_html" && led.format === "timewarp-mannheim") {
+      // Time Warp's 2012-2013 site names its year in a heading; 2012's page
+      // also prints its night, and 2013's night is the census's dated run for
+      // the year (its first day), which the ledger's datesFrom must quote.
+      const c = led.considered.find(x => x.captureTimestamp === led.chosen), cen = censusRow(led.datesFrom?.family, e.year);
+      ok(e.days.length === 1 && c?.printed?.year === e.year && datedLabel(c.days?.[0] || "", e.year) === d.date
+        && (c.printed.date ? c.printed.date === d.date && !led.datesFrom
+          : led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.lifecycle === "occurred" && cen.dates === led.datesFrom.dates && cen.range[0] === d.date),
+        `${id} day ${d.day}: ${d.date} is neither the night the archived page printed ("${c?.printed?.date}") nor the census's ${e.year} run (${cen?.dates})`);
     } else if (led.method === "official_lineup_html") {
       // The chosen capture's own By Day header for this day, as the ledger recorded it.
       const head = led.considered.find(c => c.captureTimestamp === led.chosen)?.days?.[d.day - 1] || "";
@@ -1871,18 +2341,22 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   // Every other lineup edition is one registered as official_lineup_html in
   // editions.mjs (the 2010-2025 backfill); nothing else may be lineup_only.
   const LINEUP_2025 = ["beyond-wonderland-socal-2025", "nocturnal-wonderland-2025"];
-  const LINEUP_ALL = Object.keys(EDITIONS).filter(id => EDITIONS[id].method === "official_lineup_html" && editions[id]).sort();
+  const LINEUP_ALL = Object.keys(EDITIONS).filter(id => ["official_lineup_html", UNOFFICIAL_METHOD].includes(EDITIONS[id].method) && editions[id]).sort();
   for (const id of LINEUP_2025) ok(LINEUP_ALL.includes(id), `${id}: no longer a lineup edition`);
   ok(JSON.stringify(lineups.map(e => e.id).sort()) === JSON.stringify(LINEUP_ALL), `expected the lineup editions ${LINEUP_ALL.join(", ")}, found ${lineups.map(e => e.id).join(", ") || "none"}`);
   for (const id of ["escape-halloween-2025", "edc-orlando-2025", "dreamstate-socal-2025"])
     ok(editions[id]?.completeness === "complete_schedule" && editions[id].sets.length > 0, `${id}: downgraded to ${editions[id]?.completeness} with ${editions[id]?.sets?.length} sets`);
   for (const e of lineups) {
-    ok(e.provenance.extractionMethod === "official_lineup_html" && !e.sets.length, `${e.id}: lineup_only must come from a lineup page and carry no sets`);
+    ok(["official_lineup_html", UNOFFICIAL_METHOD].includes(e.provenance.extractionMethod) && !e.sets.length, `${e.id}: lineup_only must come from a lineup page or a named unofficial source and carry no sets`);
     ok(!JSON.stringify(e.artists).match(/"(start|end|time)"/), `${e.id}: an artist carries a time`);
     // An undated page printed no days (validate.mjs holds it to that).
     if (!e.undated) for (const d of e.days) ok(e.artists.some(a => a.appearances.some(x => x.day === d.day)), `${e.id}: day ${d.day} has no billed artist`);
     const led = JSON.parse(readFileSync(H(`ledger/${e.id}.json`), "utf8"));
-    ok(led.chosen === led.considered.filter(c => c.valid && c.billings).at(-1)?.captureTimestamp, `${e.id}: the chosen capture is not the latest one that proves the edition`);
+    if (led.method === UNOFFICIAL_METHOD) {
+      // Read from one saved text: the ledger keeps its hash, and every billing was found in it.
+      ok(led.source?.sha256 === e.provenance.source?.sha256 && led.verified?.inSourceText === true && led.verified.billings === new Set(readSheet(H(`sheets/${e.id}.lineup.tsv`)).map(r => r.artist)).size,
+        `${e.id}: the ledger does not record that every billing was found in the hashed source text`);
+    } else ok(led.chosen === led.considered.filter(c => c.valid && c.billings).at(-1)?.captureTimestamp, `${e.id}: the chosen capture is not the latest one that proves the edition`);
     ok(JSON.stringify(e.stages.map(s => s.name)) === JSON.stringify(led.stageOrder || []), `${e.id}: stages are not in the order the By Stage tab printed (${e.stages.map(s => s.name).join(", ")})`);
   }
   const noc = editions["nocturnal-wonderland-2025"], esc = editions["beyond-wonderland-socal-2025"];
@@ -2013,6 +2487,48 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   }
   } finally { EDITIONS[UO] = live.o; LINEUP_EDITIONS[UO] = live.ol; EDITIONS[UL] = live.l; }
   mustFail("a dated lineup marked undated", m => { m.undated = true; }, noc, undefined, /the edition registry says false/);
+}
+
+// ── 3c. unofficial lineups (a fan-made timetable, an article, a poster) ──
+// Jake approved these on 2026-11-27 for years with no official lineup, as long
+// as each says where it came from. Always lineup_only, never set times.
+{
+  // Clashfinder's line-up view: day headings name a date without a year.
+  const CF = "# Example Fest 2019\n\n## Fri​day 9th August\n\n### Main Stage\n\n20:00 - 21:00Act One\n\n21:30 - 23:00Act Two\n\n### Tent\n\n22:00 - 23:00Act Three\n\n## Saturday 10th August\n\n### Main Stage\n\n21:00 - 22:00Act Four\n";
+  const cf = parseClashfinder(CF), run = ["2019-08-09", "2019-08-10"];
+  ok(cf.title === "Example Fest 2019" && cf.days.length === 2 && cf.days[0].stages.length === 2 && cf.days[0].stages[0].acts[1].act === "Act Two", "Clashfinder: days, stages and acts are read in order");
+  ok(clashfinderDay(cf.days[0].heading, run) === 1 && clashfinderDay(cf.days[1].heading, run) === 2, "Clashfinder: a day heading (with a zero-width space) names its date");
+  ok(clashfinderDay("Thursday 9th August", run) === null, "Clashfinder: a heading whose weekday is wrong for the date names no day");
+  ok(clashfinderDay("Friday 9th July", run) === null, "Clashfinder: a heading in another month names no day");
+  let threw = false; try { parseClashfinder("# Empty 2019\n\n## Friday 9th August\n"); } catch { threw = true; }
+  ok(threw, "Clashfinder: a timetable with no sets is not read");
+  ok(billedIn("MARTIN GARRIX, Tiësto and Chase &amp; Status", "Martin Garrix") && billedIn("Tiësto", "Tiesto") && billedIn("Chase &amp; Status", "Chase & Status"), "billedIn ignores case, accents and markup");
+  ok(!billedIn("Martin Garrixx", "Martin Garrix") && !billedIn("Act Twenty", "Act Two"), "billedIn matches whole words only");
+  const good = { kind: "fan_timetable", site: "clashfinder.com", url: "https://clashfinder.com/m/example19/", title: "Example Fest 2019", fetchedAt: "2026-11-28", scope: "full", sha256: "a".repeat(64) };
+  ok(!sourceProblems(good, "t").length, "a complete source has no problems");
+  for (const [label, mut, by] of [["unknown kind", x => { x.kind = "rumour"; }, /unknown source kind/], ["http address", x => { x.url = "http://clashfinder.com/m/x/"; }, /not an https/],
+    ["address on another site", x => { x.url = "https://example.com/m/x/"; }, /is not on/], ["a user parameter", x => { x.url = "https://clashfinder.com/m/x/?user=abc"; }, /user or session/],
+    ["no fetch date", x => { delete x.fetchedAt; }, /no fetch date/], ["unknown scope", x => { x.scope = "most"; }, /neither full nor partial/], ["no hash", x => { x.sha256 = "x"; }, /hash missing/], ["no title", x => { x.title = ""; }, /no title/]]) {
+    const x = { ...good }; mut(x);
+    ok(sourceProblems(x, "t").some(m => by.test(m)), `an unofficial source with ${label} is caught`);
+  }
+  for (const id of UNOFFICIAL_IDS) ok(EDITIONS[id]?.method === UNOFFICIAL_METHOD, `${id}: an unofficial entry is also registered as ${EDITIONS[id]?.method}`);
+  const INDEX_ROW = id => JSON.parse(readFileSync(H("index.json"), "utf8")).editions.find(x => x.id === id);
+  const unofficial = Object.values(editions).filter(e => e.provenance?.unofficial);
+  for (const e of unofficial) {
+    ok(e.completeness === "lineup_only" && !e.sets.length && !("official" in e.provenance), `${e.id}: an unofficial source must make a lineup_only edition with no official source`);
+    ok(INDEX_ROW(e.id)?.unofficialSource?.name, `${e.id}: the Past Festivals list does not name its unofficial source`);
+  }
+  const u = unofficial[0];
+  if (u) {
+    mustFail("an unofficial lineup gains a set", m => { m.sets.push({ id: `${m.id}:d1:x:2000:y`, artistId: m.artists[0].id, day: 1, stageId: m.stages[0]?.id, start: "20:00", end: "21:00" }); }, u, undefined, /no sets/);
+    mustFail("an unofficial lineup promoted to a complete schedule", m => { m.completeness = "complete_schedule"; }, u, undefined, /never trusted for set times/);
+    mustFail("an unofficial lineup stops saying so", m => { delete m.provenance.unofficial; }, u, undefined, /not marked unofficial/);
+    mustFail("an unofficial lineup claims an official source", m => { m.provenance.official = "https://example.com/"; }, u, undefined, /names an official source/);
+    mustFail("an unofficial source loses its hash", m => { m.provenance.source.sha256 = ""; }, u, undefined, /hash missing/);
+    mustFail("an unofficial capture is not its source", m => { m.provenance.captures[0].url = "https://example.com/other"; }, u, undefined, /capture is not its source/);
+    mustFail("an official extraction carries an unofficial source", m => { m.provenance.extractionMethod = "official_lineup_html"; }, u, undefined, /registered as unofficial_lineup|carries an unofficial source/);
+  }
 }
 
 // ── 4. isolation from the live app ──

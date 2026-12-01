@@ -2762,6 +2762,18 @@ for (const [script, label] of [
   }
 }
 
+{
+  console.log("▸ Festival calendar gate — every .ics event = its page row, link iff file, mutants caught");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-festival-ics.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`festival calendars failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-b2a. Official set-times fetcher ────────────────────────────────────
 // fetch-insomniac-settimes.mjs turns the official /lineup/set-times/day-N/
 // pages into the importer's sheet. Its parser must drop the Full Schedule
@@ -2895,6 +2907,22 @@ for (const [script, label] of [
   } catch (e) {
     const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
     fail(`schedule review failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-b4w. Schedule Watch (Plursky+) ─────────────────────────────────────
+// The automatic check behind the Updates sheet: due 30 days out through the
+// end, at most every 30 minutes; alerts once per published schedule that
+// touches the plan; Plus-only, and it applies nothing without the sheet.
+{
+  console.log("▸ Schedule-watch gate — due window + throttle, one alert per feed, Plus-only, applies nothing itself");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-schedule-watch.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`schedule watch failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -3882,11 +3910,12 @@ for (const [label, file] of [
   }
 }
 
-// ── Public plan-share link, stage 1 (#74, PM spec v2 row 4) ──────────────
+// ── Public plan-share link (#74, PM spec v2 row 4) ───────────────────────
 // The payload allowlist + expiry contract (one file the app and Node share),
-// its in-memory server adapter, and the flag-off preview sheet: no network,
-// no token, no schema, the link item absent as shipped.
-for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"], ["service (in-memory)", "scripts/test-public-plan-share-service.mjs"], ["stage 1 preview", "scripts/test-plan-share-stage1.mjs"]]) {
+// its in-memory server adapter, the in-app link (preview is network-free; the
+// link carries exactly the previewed payload and turns off), and plan.html,
+// the never-indexed public page that re-projects every row through the contract.
+for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"], ["service (in-memory)", "scripts/test-public-plan-share-service.mjs"], ["in-app link", "scripts/test-plan-share-stage1.mjs"], ["public page", "scripts/test-plan-share-page.mjs"]]) {
   console.log(`▸ Plan-share ${label} gate`);
   try {
     const out = execFileSync(process.execPath, [file], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
@@ -3982,6 +4011,58 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── 1z-b8b. 404 page ──────────────────────────────────────────────────────
+// GitHub Pages serves 404.html at every missing path: noindex, root-absolute
+// links that resolve, and the install path (banner + App Store link).
+{
+  console.log("▸ 404 page gate — noindex, every link resolves from any path");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-404-page.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`404 page failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8b2. Desktop App Store QR ─────────────────────────────────────────
+// Festival pages offer desktop visitors a QR to the App Store. The SVG is
+// pinned to the bytes that were decoded; the figure is desktop-only.
+{
+  console.log("▸ App QR gate — decoded file pinned, every festival page, desktop only");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-app-qr.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`app QR failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8b3. App Store campaigns on the website ──────────────────────────
+// Every clickable App Store link on a public page carries Plursky's provider
+// token and a campaign naming the page (web-fest-<id>, web-artist, …).
+{
+  console.log("▸ App Store campaigns gate — every website App Store link carries pt + its page's ct");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-app-store-campaigns.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`App Store campaigns failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8c. App Store rating asks ────────────────────────────────────────
+// One throttle for recap / 10th saved set / Plus purchase: native only, one
+// app-side ask per 120 days, Recap from its 2nd visit.
+{
+  console.log("▸ Rating asks gate — native only, one ask per 120 days");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-rating-ask.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`rating asks failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
 // ── 1z-b9. Shell portability ──────────────────────────────────────────────
 // Every push in this repo goes through scripts/verify-and-push.sh, and that
 // wrapper shipped with `#!/bin/zsh` until #211. On a box without zsh the kernel
@@ -3998,6 +4079,21 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
     fail(`shell portability failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-b9b. Board freshness (Stop hook) ───────────────────────────────────
+// Live Work Board freshness gate: the Stop hook that keeps the board current
+// must name every PR move, block a stop once, and never trap or fail a session.
+{
+  console.log("▸ Board-freshness gate — a stale Live Work Board blocks a stop once, names what moved, never loops");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-plur-board-state.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`board freshness failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -4514,6 +4610,18 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
     fail(`quick name failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// Browser gates that boot the app serve React/ReactDOM/supabase from
+// scripts/vendor/, never the live CDN (f16: a CDN stall failed Season Pass rescue).
+{
+  console.log("▸ Vendor wired — app-booting browser gates use scripts/vendor/");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-vendor-wired.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`vendor wired failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

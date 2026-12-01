@@ -1977,7 +1977,9 @@ function App() {
         artist: null
       })
     });
-  })()), searchOpen && React.createElement(SearchModal, {
+  })()), typeof ScheduleWatch === "function" && React.createElement(ScheduleWatch, {
+    saved: state.saved
+  }), searchOpen && React.createElement(SearchModal, {
     onClose: () => setSearchOpen(false),
     onSelectArtist: id => setState({
       ...state,
@@ -2086,7 +2088,7 @@ class RootErrorBoundary extends React.Component {
         stack: err?.stack?.slice(0, 4000) || null,
         compStack: info?.componentStack?.slice(0, 2000) || null,
         ts: new Date().toISOString(),
-        version: "v688"
+        version: "v695"
       }));
     } catch {}
   }
@@ -2138,7 +2140,7 @@ class RootErrorBoundary extends React.Component {
         style: {
           marginTop: 22
         }
-      }, "Plursky · v688"))
+      }, "Plursky · v695"))
     );
   }
 }
