@@ -58,7 +58,7 @@ check(/display_name: payload\.displayName \|\| null/.test(supaJsx), "A. display_
 check(/crypto\.getRandomValues\(b\)/.test(supaJsx) && /new Uint8Array\(32\)/.test(supaJsx), "A. the token is 32 bytes from crypto.getRandomValues");
 const planHtml = read("plan.html");
 check(/<meta name="robots" content="noindex, nofollow">/.test(planHtml), "A. plan.html is noindex, nofollow");
-check(/^Disallow: \/plan\.html$/m.test(read("robots.txt")), "A. robots.txt disallows /plan.html");
+check(!/^Disallow:\s*\/plan\.html/m.test(read("robots.txt")), "A. robots.txt lets crawlers fetch /plan.html, so they see its noindex and X can build its card");
 check(!/plan\.html/.test(read("sitemap.xml")), "A. sitemap.xml never lists plan.html");
 check(!/innerHTML|insertAdjacentHTML|document\.write/.test(planHtml.slice(planHtml.indexOf("<script>"))), "A. plan.html renders shared text with textContent only");
 check(/rpc\("get_public_share"/.test(planHtml) && !/\.from\(/.test(planHtml), "A. plan.html reads only through get_public_share, never the table");
