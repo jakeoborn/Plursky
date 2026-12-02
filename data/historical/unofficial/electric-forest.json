@@ -129,5 +129,110 @@
         "Sunday"
       ]
     ]
+  },
+  "electric-forest-2017": {
+    "festivalId": "electric-forest",
+    "name": "Electric Forest 2017",
+    "year": 2017,
+    "timezone": "America/Detroit",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2017-06-22",
+        "Thursday"
+      ],
+      [
+        "2017-06-23",
+        "Friday"
+      ],
+      [
+        "2017-06-24",
+        "Saturday"
+      ],
+      [
+        "2017-06-25",
+        "Sunday"
+      ],
+      [
+        "2017-06-29",
+        "Thursday"
+      ],
+      [
+        "2017-06-30",
+        "Friday"
+      ],
+      [
+        "2017-07-01",
+        "Saturday"
+      ],
+      [
+        "2017-07-02",
+        "Sunday"
+      ]
+    ],
+    "dayLabels": [
+      "Weekend 1 · Thursday",
+      "Weekend 1 · Friday",
+      "Weekend 1 · Saturday",
+      "Weekend 1 · Sunday",
+      "Weekend 2 · Thursday",
+      "Weekend 2 · Friday",
+      "Weekend 2 · Saturday",
+      "Weekend 2 · Sunday"
+    ]
+  },
+  "electric-forest-2018": {
+    "festivalId": "electric-forest",
+    "name": "Electric Forest 2018",
+    "year": 2018,
+    "timezone": "America/Detroit",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2018-06-21",
+        "Thursday"
+      ],
+      [
+        "2018-06-22",
+        "Friday"
+      ],
+      [
+        "2018-06-23",
+        "Saturday"
+      ],
+      [
+        "2018-06-24",
+        "Sunday"
+      ],
+      [
+        "2018-06-28",
+        "Thursday"
+      ],
+      [
+        "2018-06-29",
+        "Friday"
+      ],
+      [
+        "2018-06-30",
+        "Saturday"
+      ],
+      [
+        "2018-07-01",
+        "Sunday"
+      ]
+    ],
+    "dayLabels": [
+      "Weekend 1 · Thursday",
+      "Weekend 1 · Friday",
+      "Weekend 1 · Saturday",
+      "Weekend 1 · Sunday",
+      "Weekend 2 · Thursday",
+      "Weekend 2 · Friday",
+      "Weekend 2 · Saturday",
+      "Weekend 2 · Sunday"
+    ]
   }
 }
