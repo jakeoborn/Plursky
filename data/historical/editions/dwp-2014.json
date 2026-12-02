@@ -1,0 +1,584 @@
+{
+ "id": "dwp-2014",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2014",
+ "year": 2014,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-12-12",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2014-12-13",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2014:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:maya-janes-cole",
+   "name": "Maya Janes Cole",
+   "key": "maya-janes-cole",
+   "performers": [
+    "maya-janes-cole"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:new-world-punx",
+   "name": "New World Punx",
+   "key": "new-world-punx",
+   "performers": [
+    "new-world-punx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:orjan-nilsen-b2b-marlo",
+   "name": "Orjan Nilsen b2b Marlo",
+   "key": "orjan-nilsen-b2b-marlo",
+   "performers": [
+    "orjan-nilsen",
+    "marlo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:steve-angelo",
+   "name": "Steve Angelo",
+   "key": "steve-angelo",
+   "performers": [
+    "steve-angelo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:twrk",
+   "name": "Twrk",
+   "key": "twrk",
+   "performers": [
+    "twrk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:bondax",
+   "name": "Bondax",
+   "key": "bondax",
+   "performers": [
+    "bondax"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:matthew-koma",
+   "name": "Matthew Koma",
+   "key": "matthew-koma",
+   "performers": [
+    "matthew-koma"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:peking-duck",
+   "name": "Peking Duck",
+   "key": "peking-duck",
+   "performers": [
+    "peking-duck"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:rasmus-faber-feat-frida-sundemo",
+   "name": "Rasmus Faber feat Frida Sundemo",
+   "key": "rasmus-faber-feat-frida-sundemo",
+   "performers": [
+    "rasmus-faber-feat-frida-sundemo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2014:creme-de-la-creme",
+   "name": "Creme De La Creme",
+   "key": "creme-de-la-creme",
+   "performers": [
+    "creme-de-la-creme"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:hikia-and-ww",
+   "name": "Hikia & WW",
+   "key": "hikia-and-ww",
+   "performers": [
+    "hikia-and-ww"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:goldfish-and-blink",
+   "name": "Goldfish & Blink",
+   "key": "goldfish-and-blink",
+   "performers": [
+    "goldfish-and-blink"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:aay",
+   "name": "AAY",
+   "key": "aay",
+   "performers": [
+    "aay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:anton-wirjono",
+   "name": "Anton Wirjono",
+   "key": "anton-wirjono",
+   "performers": [
+    "anton-wirjono"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:astronaughty",
+   "name": "Astronaughty",
+   "key": "astronaughty",
+   "performers": [
+    "astronaughty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:avve",
+   "name": "AVVE",
+   "key": "avve",
+   "performers": [
+    "avve"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:dj-bone",
+   "name": "DJ Bone",
+   "key": "dj-bone",
+   "performers": [
+    "dj-bone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:evan-virgan",
+   "name": "Evan Virgan",
+   "key": "evan-virgan",
+   "performers": [
+    "evan-virgan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:hudi",
+   "name": "Hudi",
+   "key": "hudi",
+   "performers": [
+    "hudi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:jophy",
+   "name": "Jophy",
+   "key": "jophy",
+   "performers": [
+    "jophy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:midnight-quickie",
+   "name": "Midnight Quickie",
+   "key": "midnight-quickie",
+   "performers": [
+    "midnight-quickie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:pfn",
+   "name": "PFN",
+   "key": "pfn",
+   "performers": [
+    "pfn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:rewind",
+   "name": "Rewind",
+   "key": "rewind",
+   "performers": [
+    "rewind"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:adhe-bachtiar",
+   "name": "Adhe Bachtiar",
+   "key": "adhe-bachtiar",
+   "performers": [
+    "adhe-bachtiar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:dub-youth",
+   "name": "Dub Youth",
+   "key": "dub-youth",
+   "performers": [
+    "dub-youth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:hogi",
+   "name": "Hogi",
+   "key": "hogi",
+   "performers": [
+    "hogi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:iaz",
+   "name": "IAZ",
+   "key": "iaz",
+   "performers": [
+    "iaz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:jacqueline",
+   "name": "Jacqueline",
+   "key": "jacqueline",
+   "performers": [
+    "jacqueline"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:joyfull-noise-project",
+   "name": "Joyfull Noise Project",
+   "key": "joyfull-noise-project",
+   "performers": [
+    "joyfull-noise-project"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:joyo",
+   "name": "Joyo",
+   "key": "joyo",
+   "performers": [
+    "joyo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:justeen-x-sliqq",
+   "name": "Justeen X SLIQQ",
+   "key": "justeen-x-sliqq",
+   "performers": [
+    "justeen-x-sliqq"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:n-e-v",
+   "name": "N.E.V",
+   "key": "n-e-v",
+   "performers": [
+    "n-e-v"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:rama",
+   "name": "Rama",
+   "key": "rama",
+   "performers": [
+    "rama"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:rrt-live",
+   "name": "RRT Live",
+   "key": "rrt-live",
+   "performers": [
+    "rrt-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2014:winky-wiryawan",
+   "name": "Winky Wiryawan",
+   "key": "winky-wiryawan",
+   "performers": [
+    "winky-wiryawan"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "blackxperience.com",
+   "url": "https://www.blackxperience.com/entertainment/detail/lineup-djakarta-warehouse-project-2014",
+   "title": "Lineup Djakarta Warehouse Project 2014",
+   "publisher": "blackxperience.com",
+   "published": "2014-12-10",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "99829b28d154baf9718d4fd6468a25716fd011074aa069a476fae616a14184d3",
+   "bytes": 1564
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.blackxperience.com/entertainment/detail/lineup-djakarta-warehouse-project-2014",
+    "fetchedAt": "2026-12-02",
+    "sha256": "99829b28d154baf9718d4fd6468a25716fd011074aa069a476fae616a14184d3"
+   }
+  ]
+ }
+}

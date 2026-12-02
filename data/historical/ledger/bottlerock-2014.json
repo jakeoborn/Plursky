@@ -1,0 +1,41 @@
+{
+  "id": "bottlerock-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "sfstation.com",
+    "url": "https://www.sfstation.com/2014/03/24/daily-lineup-announced-for-napas-bottlerock-festvial/",
+    "title": "Daily Lineup Announced for Napa’s BottleRock Festvial",
+    "publisher": "SF Station",
+    "published": "2014-03-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9e8cb053033934e351fffb5d221952ff53fedd41fb12a0a2cab4c7aebd761e70",
+    "bytes": 1779
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, May 30",
+      "2": "Saturday, May 31",
+      "3": "Sunday, June 1"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bottlerock",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-05-30..2014-06-01",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-04T05:11:56Z rev 1383690942"
+  },
+  "note": "SF Station's copy of the daily lineup announced on 24 March 2014: the main stages' acts, then the Wine Lounge and VIP Lounge acts (listed here without a stage); later changes are not shown.",
+  "verified": {
+    "billings": 74,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

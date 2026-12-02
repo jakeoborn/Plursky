@@ -1,0 +1,40 @@
+{
+  "id": "lollapalooza-india-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "telegraphindia.com",
+    "url": "https://www.telegraphindia.com/entertainment/all-you-need-to-know-about-lollapalooza-india-2025-featuring-shawn-mendes-and-hanumankind/cid/2087806",
+    "title": "Everything you need to know about Lollapalooza India 2025 featuring Shawn Mendes and Hanumankind",
+    "publisher": "The Telegraph (India)",
+    "published": "2025-03-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "b2e9fe842f3156a6f7472f0a9ec4544e25d3e6147270d3007fb7ee4c34c13ca4",
+    "bytes": 2594
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1",
+      "2": "Day 2"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-india",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-03-08..2025-03-09",
+    "evidence": "https://www.thehindu.com/entertainment/music/lollapalooza-india-2025-wraps-up-its-third-edition-in-style/article69312573.ece",
+    "published": "2025-03-10"
+  },
+  "note": "The Telegraph's day-by-day running order in prose, published on the first morning of the festival; it gives no stages, so none are kept. It names 35 acts; shared slots are split (Kamakshi Rai & Samar Mehdi, Raftaar x KR$NA). It does not name every act on the bill, so the scope is partial.",
+  "verified": {
+    "billings": 35,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

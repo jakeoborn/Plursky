@@ -1,0 +1,40 @@
+{
+  "id": "boom-festival-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "psychedelicmagazine.org",
+    "url": "https://psychedelicmagazine.org/the-boom-festival-lineup-2025-is-here/",
+    "title": "The Boom Festival Lineup 2025 is here!",
+    "publisher": "Psychedelic Magazine",
+    "published": "2025-04-25",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "b58268c78ec1dd26857ecf534ea7c867a08f619c3eb5e2472f8a9ea8da450e6f",
+    "bytes": 3317
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "boom-festival",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-07-17..2025-07-24",
+    "evidence": "https://www.centralnoticias.pt/?p=30604",
+    "published": "2025-07-26"
+  },
+  "note": "The Dance Temple and Alchemy Circle lineups as announced on 25 April 2025, without days, taken from the search excerpt Exa returned; the other stages and later additions are not shown, and the VJ (VJ Dataset) is left out as a visual act.",
+  "verified": {
+    "billings": 117,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Dance Temple",
+    "Alchemy Circle"
+  ],
+  "dropped": []
+}

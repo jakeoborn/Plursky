@@ -1,0 +1,310 @@
+{
+ "id": "suenos-2022",
+ "festivalId": "suenos",
+ "name": "Sueños Music Festival 2022",
+ "year": 2022,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-05-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2022-05-29",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "suenos-2022:ozuna",
+   "name": "Ozuna",
+   "key": "ozuna",
+   "performers": [
+    "ozuna"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:myke-towers",
+   "name": "Myke Towers",
+   "key": "myke-towers",
+   "performers": [
+    "myke-towers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:el-alfa",
+   "name": "El Alfa",
+   "key": "el-alfa",
+   "performers": [
+    "el-alfa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:nathanael-cano",
+   "name": "Nathanael Cano",
+   "key": "nathanael-cano",
+   "performers": [
+    "nathanael-cano"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:jowell-and-randy",
+   "name": "Jowell & Randy",
+   "key": "jowell-and-randy",
+   "performers": [
+    "jowell-and-randy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:tokischa",
+   "name": "Tokischa",
+   "key": "tokischa",
+   "performers": [
+    "tokischa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:blessd",
+   "name": "Blessd",
+   "key": "blessd",
+   "performers": [
+    "blessd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:eix",
+   "name": "EIX",
+   "key": "eix",
+   "performers": [
+    "eix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:dj-fredy-fresco",
+   "name": "DJ Fredy Fresco",
+   "key": "dj-fredy-fresco",
+   "performers": [
+    "dj-fredy-fresco"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:dj-miriam",
+   "name": "DJ Miriam",
+   "key": "dj-miriam",
+   "performers": [
+    "dj-miriam"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:j-balvin",
+   "name": "J Balvin",
+   "key": "j-balvin",
+   "performers": [
+    "j-balvin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:wisin-and-yandel",
+   "name": "Wisin & Yandel",
+   "key": "wisin-and-yandel",
+   "performers": [
+    "wisin-and-yandel"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:jhay-cortez",
+   "name": "Jhay Cortez",
+   "key": "jhay-cortez",
+   "performers": [
+    "jhay-cortez"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:sech",
+   "name": "Sech",
+   "key": "sech",
+   "performers": [
+    "sech"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:fuerza-regida",
+   "name": "Fuerza Regida",
+   "key": "fuerza-regida",
+   "performers": [
+    "fuerza-regida"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:beele",
+   "name": "Beéle",
+   "key": "beele",
+   "performers": [
+    "beele"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:dj-luian",
+   "name": "DJ Luian",
+   "key": "dj-luian",
+   "performers": [
+    "dj-luian"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:cauty",
+   "name": "Cauty",
+   "key": "cauty",
+   "performers": [
+    "cauty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:la-gabi",
+   "name": "La Gabi",
+   "key": "la-gabi",
+   "performers": [
+    "la-gabi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2022:dj-dynamiq",
+   "name": "DJ Dynamiq",
+   "key": "dj-dynamiq",
+   "performers": [
+    "dj-dynamiq"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "grooveist.com",
+   "url": "https://grooveist.com/news/suenos-festival-2022-inaugural-lineup-announced/",
+   "title": "Sueños Festival 2022 Inaugural Lineup Announced",
+   "publisher": "Grooveist",
+   "published": "2022-02-15",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "42598fe2c203459c0735b2e1dd553bda01eb33ed62ee6cd4753cc1027f0c68c3",
+   "bytes": 481
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://grooveist.com/news/suenos-festival-2022-inaugural-lineup-announced/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "42598fe2c203459c0735b2e1dd553bda01eb33ed62ee6cd4753cc1027f0c68c3"
+   }
+  ]
+ }
+}

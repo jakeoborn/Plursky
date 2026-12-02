@@ -1,0 +1,1108 @@
+{
+ "id": "bottlerock-2021",
+ "festivalId": "bottlerock",
+ "name": "BottleRock Napa Valley 2021",
+ "year": 2021,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-09-03",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2021-09-04",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2021-09-05",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bottlerock-2021:stevie-nicks",
+   "name": "Stevie Nicks",
+   "key": "stevie-nicks",
+   "performers": [
+    "stevie-nicks"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:g-eazy",
+   "name": "G-Eazy",
+   "key": "g-eazy",
+   "performers": [
+    "g-eazy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:brandi-carlile",
+   "name": "Brandi Carlile",
+   "key": "brandi-carlile",
+   "performers": [
+    "brandi-carlile"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:maren-morris",
+   "name": "Maren Morris",
+   "key": "maren-morris",
+   "performers": [
+    "maren-morris"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:james-murphy-dj-set",
+   "name": "James Murphy (DJ Set)",
+   "key": "james-murphy-dj-set",
+   "performers": [
+    "james-murphy-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:finneas",
+   "name": "FINNEAS",
+   "key": "finneas",
+   "performers": [
+    "finneas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:polo-g",
+   "name": "Polo G",
+   "key": "polo-g",
+   "performers": [
+    "polo-g"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:chromeo",
+   "name": "Chromeo",
+   "key": "chromeo",
+   "performers": [
+    "chromeo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:mavis-staples",
+   "name": "Mavis Staples",
+   "key": "mavis-staples",
+   "performers": [
+    "mavis-staples"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:kota-the-friend",
+   "name": "Kota the Friend",
+   "key": "kota-the-friend",
+   "performers": [
+    "kota-the-friend"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:gracie-abrams",
+   "name": "Gracie Abrams",
+   "key": "gracie-abrams",
+   "performers": [
+    "gracie-abrams"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:lawrence",
+   "name": "Lawrence",
+   "key": "lawrence",
+   "performers": [
+    "lawrence"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:hamilton-leithauser",
+   "name": "Hamilton Leithauser",
+   "key": "hamilton-leithauser",
+   "performers": [
+    "hamilton-leithauser"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:joywave",
+   "name": "Joywave",
+   "key": "joywave",
+   "performers": [
+    "joywave"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:big-freedia",
+   "name": "Big Freedia",
+   "key": "big-freedia",
+   "performers": [
+    "big-freedia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:muna",
+   "name": "MUNA",
+   "key": "muna",
+   "performers": [
+    "muna"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:spafford",
+   "name": "Spafford",
+   "key": "spafford",
+   "performers": [
+    "spafford"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:devotchka",
+   "name": "DeVotchKa",
+   "key": "devotchka",
+   "performers": [
+    "devotchka"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:babyjake",
+   "name": "BabyJake",
+   "key": "babyjake",
+   "performers": [
+    "babyjake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:suki-waterhouse",
+   "name": "Suki Waterhouse",
+   "key": "suki-waterhouse",
+   "performers": [
+    "suki-waterhouse"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:in-the-valley-below",
+   "name": "In the Valley Below",
+   "key": "in-the-valley-below",
+   "performers": [
+    "in-the-valley-below"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:black-joe-lewis-and-the-honeybears",
+   "name": "Black Joe Lewis & The Honeybears",
+   "key": "black-joe-lewis-and-the-honeybears",
+   "performers": [
+    "black-joe-lewis-and-the-honeybears"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:oliver-riot",
+   "name": "Oliver Riot",
+   "key": "oliver-riot",
+   "performers": [
+    "oliver-riot"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:crimson-apple",
+   "name": "Crimson Apple",
+   "key": "crimson-apple",
+   "performers": [
+    "crimson-apple"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:hoko",
+   "name": "HOKO",
+   "key": "hoko",
+   "performers": [
+    "hoko"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:peter-harper",
+   "name": "Peter Harper",
+   "key": "peter-harper",
+   "performers": [
+    "peter-harper"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:lily-meola",
+   "name": "Lily Meola",
+   "key": "lily-meola",
+   "performers": [
+    "lily-meola"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:grass-child",
+   "name": "Grass Child",
+   "key": "grass-child",
+   "performers": [
+    "grass-child"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:guns-n-roses",
+   "name": "Guns N’ Roses",
+   "key": "guns-n-roses",
+   "performers": [
+    "guns-n-roses"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:miley-cyrus",
+   "name": "Miley Cyrus",
+   "key": "miley-cyrus",
+   "performers": [
+    "miley-cyrus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:run-the-jewels",
+   "name": "Run The Jewels",
+   "key": "run-the-jewels",
+   "performers": [
+    "run-the-jewels"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:portugal-the-man",
+   "name": "Portugal. The Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:young-the-giant",
+   "name": "Young the Giant",
+   "key": "young-the-giant",
+   "performers": [
+    "young-the-giant"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:milky-chance",
+   "name": "Milky Chance",
+   "key": "milky-chance",
+   "performers": [
+    "milky-chance"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:dominic-fike",
+   "name": "Dominic Fike",
+   "key": "dominic-fike",
+   "performers": [
+    "dominic-fike"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:olivia-o-brien",
+   "name": "Olivia O’Brien",
+   "key": "olivia-o-brien",
+   "performers": [
+    "olivia-o-brien"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:digable-planets",
+   "name": "Digable Planets",
+   "key": "digable-planets",
+   "performers": [
+    "digable-planets"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:matt-nathanson",
+   "name": "Matt Nathanson",
+   "key": "matt-nathanson",
+   "performers": [
+    "matt-nathanson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:hobo-johnson-and-the-lovemakers",
+   "name": "Hobo Johnson & The LoveMakers",
+   "key": "hobo-johnson-and-the-lovemakers",
+   "performers": [
+    "hobo-johnson-and-the-lovemakers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:white-reaper",
+   "name": "White Reaper",
+   "key": "white-reaper",
+   "performers": [
+    "white-reaper"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:mondo-cozmo",
+   "name": "Mondo Cozmo",
+   "key": "mondo-cozmo",
+   "performers": [
+    "mondo-cozmo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:ripe",
+   "name": "Ripe",
+   "key": "ripe",
+   "performers": [
+    "ripe"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:meg-myers",
+   "name": "Meg Myers",
+   "key": "meg-myers",
+   "performers": [
+    "meg-myers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:reignwolf",
+   "name": "Reignwolf",
+   "key": "reignwolf",
+   "performers": [
+    "reignwolf"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:north-mississippi-allstars",
+   "name": "North Mississippi Allstars",
+   "key": "north-mississippi-allstars",
+   "performers": [
+    "north-mississippi-allstars"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:jj-wilde",
+   "name": "JJ Wilde",
+   "key": "jj-wilde",
+   "performers": [
+    "jj-wilde"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:smith-and-thell",
+   "name": "Smith & Thell",
+   "key": "smith-and-thell",
+   "performers": [
+    "smith-and-thell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:the-last-bandoleros",
+   "name": "The Last Bandoleros",
+   "key": "the-last-bandoleros",
+   "performers": [
+    "the-last-bandoleros"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:six60",
+   "name": "Six60",
+   "key": "six60",
+   "performers": [
+    "six60"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:pacific-radio",
+   "name": "Pacific Radio",
+   "key": "pacific-radio",
+   "performers": [
+    "pacific-radio"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:molly-moore",
+   "name": "Molly Moore",
+   "key": "molly-moore",
+   "performers": [
+    "molly-moore"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:s8nt-elektric",
+   "name": "S8NT ELEKTRIC",
+   "key": "s8nt-elektric",
+   "performers": [
+    "s8nt-elektric"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:ottto",
+   "name": "OTTTO",
+   "key": "ottto",
+   "performers": [
+    "ottto"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:silverado-pickups",
+   "name": "Silverado Pickups",
+   "key": "silverado-pickups",
+   "performers": [
+    "silverado-pickups"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:napa-valley-youth-symphony",
+   "name": "Napa Valley Youth Symphony",
+   "key": "napa-valley-youth-symphony",
+   "performers": [
+    "napa-valley-youth-symphony"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:foo-fighters",
+   "name": "Foo Fighters",
+   "key": "foo-fighters",
+   "performers": [
+    "foo-fighters"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:megan-thee-stallion",
+   "name": "Megan Thee Stallion",
+   "key": "megan-thee-stallion",
+   "performers": [
+    "megan-thee-stallion"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:cage-the-elephant",
+   "name": "Cage The Elephant",
+   "key": "cage-the-elephant",
+   "performers": [
+    "cage-the-elephant"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:black-pumas",
+   "name": "Black Pumas",
+   "key": "black-pumas",
+   "performers": [
+    "black-pumas"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:future-islands",
+   "name": "Future Islands",
+   "key": "future-islands",
+   "performers": [
+    "future-islands"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:jimmy-eat-world",
+   "name": "Jimmy Eat World",
+   "key": "jimmy-eat-world",
+   "performers": [
+    "jimmy-eat-world"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:jack-harlow",
+   "name": "Jack Harlow",
+   "key": "jack-harlow",
+   "performers": [
+    "jack-harlow"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:jessie-reyez",
+   "name": "Jessie Reyez",
+   "key": "jessie-reyez",
+   "performers": [
+    "jessie-reyez"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:jon-batiste",
+   "name": "Jon Batiste",
+   "key": "jon-batiste",
+   "performers": [
+    "jon-batiste"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:walk-off-the-earth",
+   "name": "Walk Off The Earth",
+   "key": "walk-off-the-earth",
+   "performers": [
+    "walk-off-the-earth"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:max",
+   "name": "MAX",
+   "key": "max",
+   "performers": [
+    "max"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:mod-sun",
+   "name": "MOD SUN",
+   "key": "mod-sun",
+   "performers": [
+    "mod-sun"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:turkuaz-w-jerry-harrison-and-adrian-belew-remain-in-light",
+   "name": "Turkuaz w/Jerry Harrison & Adrian Belew: Remain in Light",
+   "key": "turkuaz-w-jerry-harrison-and-adrian-belew-remain-in-light",
+   "performers": [
+    "turkuaz-w-jerry-harrison-and-adrian-belew-remain-in-light"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:village-people",
+   "name": "Village People",
+   "key": "village-people",
+   "performers": [
+    "village-people"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:watchhouse",
+   "name": "Watchhouse",
+   "key": "watchhouse",
+   "performers": [
+    "watchhouse"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:absofacto",
+   "name": "Absofacto",
+   "key": "absofacto",
+   "performers": [
+    "absofacto"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:atlas-genius",
+   "name": "Atlas Genius",
+   "key": "atlas-genius",
+   "performers": [
+    "atlas-genius"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:donna-missal",
+   "name": "Donna Missal",
+   "key": "donna-missal",
+   "performers": [
+    "donna-missal"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:99-neighbors",
+   "name": "99 Neighbors",
+   "key": "99-neighbors",
+   "performers": [
+    "99-neighbors"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:full-moonalice",
+   "name": "Full Moonalice",
+   "key": "full-moonalice",
+   "performers": [
+    "full-moonalice"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:almost-monday",
+   "name": "almost monday",
+   "key": "almost-monday",
+   "performers": [
+    "almost-monday"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:the-alive",
+   "name": "The Alive",
+   "key": "the-alive",
+   "performers": [
+    "the-alive"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:chris-pierce",
+   "name": "Chris Pierce",
+   "key": "chris-pierce",
+   "performers": [
+    "chris-pierce"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:buffalo-gospel",
+   "name": "Buffalo Gospel",
+   "key": "buffalo-gospel",
+   "performers": [
+    "buffalo-gospel"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:sam-johnson",
+   "name": "Sam Johnson",
+   "key": "sam-johnson",
+   "performers": [
+    "sam-johnson"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2021:obsidian-son",
+   "name": "Obsidian Son",
+   "key": "obsidian-son",
+   "performers": [
+    "obsidian-son"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "napavalleyregister.com",
+   "url": "https://napavalleyregister.com/arts-and-entertainment/bottlerock-napa-valley-announces-daily-lineup-single-day-tickets/article_029dfba0-e287-536e-9e5f-3cf833bfb98a.html",
+   "title": "BottleRock Napa Valley announces daily lineup, single day tickets",
+   "publisher": "Napa Valley Register",
+   "published": "2021-05-24",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "d6909fcfb3d8b0f9282b4d4a8f78184ce5511c07dad2f3ebefc5c8f4a1a72b81",
+   "bytes": 1879
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://napavalleyregister.com/arts-and-entertainment/bottlerock-napa-valley-announces-daily-lineup-single-day-tickets/article_029dfba0-e287-536e-9e5f-3cf833bfb98a.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d6909fcfb3d8b0f9282b4d4a8f78184ce5511c07dad2f3ebefc5c8f4a1a72b81"
+   }
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+  "creamfields-2010": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2010",
+    "year": 2010,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2010-08-28",
+        "Saturday"
+      ],
+      [
+        "2010-08-29",
+        "Sunday"
+      ]
+    ]
+  },
+  "creamfields-2011": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2011",
+    "year": 2011,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2011-08-27",
+        "Saturday"
+      ],
+      [
+        "2011-08-28",
+        "Sunday"
+      ]
+    ]
+  },
+  "creamfields-2012": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2012",
+    "year": 2012,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2012-08-25",
+        "Saturday"
+      ]
+    ],
+    "cancelledDays": [
+      {
+        "date": "2012-08-26",
+        "weekday": "Sunday",
+        "reason": "site flooded after heavy rain",
+        "quote": "Dance festival Creamfields has been cancelled on its final day after heavy rain flooded the site.",
+        "source": {
+          "url": "https://www.bbc.com/news/uk-england-merseyside-19385096",
+          "title": "Creamfields music festival called off after flooding",
+          "publisher": "BBC News",
+          "published": "2012-08-26",
+          "fetchedAt": "2026-12-02"
+        }
+      }
+    ]
+  },
+  "creamfields-2013": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2013",
+    "year": 2013,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2013-08-23",
+        "Friday"
+      ],
+      [
+        "2013-08-24",
+        "Saturday"
+      ],
+      [
+        "2013-08-25",
+        "Sunday"
+      ]
+    ]
+  },
+  "creamfields-2014": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2014",
+    "year": 2014,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2014-08-23",
+        "Saturday"
+      ],
+      [
+        "2014-08-24",
+        "Sunday"
+      ]
+    ]
+  },
+  "creamfields-2015": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2015",
+    "year": 2015,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2015-08-28",
+        "Friday"
+      ],
+      [
+        "2015-08-29",
+        "Saturday"
+      ],
+      [
+        "2015-08-30",
+        "Sunday"
+      ]
+    ]
+  },
+  "creamfields-2016": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2016",
+    "year": 2016,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2016-08-25",
+        "Thursday"
+      ],
+      [
+        "2016-08-26",
+        "Friday"
+      ],
+      [
+        "2016-08-27",
+        "Saturday"
+      ],
+      [
+        "2016-08-28",
+        "Sunday"
+      ]
+    ]
+  },
+  "creamfields-2023": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2023",
+    "year": 2023,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-08-25",
+        "Friday"
+      ],
+      [
+        "2023-08-26",
+        "Saturday"
+      ],
+      [
+        "2023-08-27",
+        "Sunday"
+      ]
+    ]
+  }
+}

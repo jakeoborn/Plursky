@@ -1,0 +1,350 @@
+{
+ "id": "kappa-futurfestival-2016",
+ "festivalId": "kappa-futurfestival",
+ "name": "Kappa FuturFestival 2016",
+ "year": 2016,
+ "timezone": "Europe/Rome",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-07-09",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2016-07-10",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "kappa-futurfestival-2016:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:david-squillace",
+   "name": "David Squillace",
+   "key": "david-squillace",
+   "performers": [
+    "david-squillace"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:mike-shannon-de-walta",
+   "name": "Mike Shannon + De Walta",
+   "key": "mike-shannon-de-walta",
+   "performers": [
+    "mike-shannon-de-walta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:kings-of-house-nyc-david-morales-louie-vega-tony-humpries",
+   "name": "Kings of House NYC (David Morales, Louie Vega, Tony Humpries)",
+   "key": "kings-of-house-nyc-david-morales-louie-vega-tony-humpries",
+   "performers": [
+    "kings-of-house-nyc-david-morales-louie-vega-tony-humpries"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:margaret-dygas",
+   "name": "Margaret Dygas",
+   "key": "margaret-dygas",
+   "performers": [
+    "margaret-dygas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:monika-kruse",
+   "name": "Monika Kruse",
+   "key": "monika-kruse",
+   "performers": [
+    "monika-kruse"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:raresh",
+   "name": "Raresh",
+   "key": "raresh",
+   "performers": [
+    "raresh"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:ricardo-villalobos",
+   "name": "Ricardo Villalobos",
+   "key": "ricardo-villalobos",
+   "performers": [
+    "ricardo-villalobos"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:sam-paganini",
+   "name": "Sam Paganini",
+   "key": "sam-paganini",
+   "performers": [
+    "sam-paganini"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:solomun",
+   "name": "Solomun",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:apollonia",
+   "name": "Apollonia",
+   "key": "apollonia",
+   "performers": [
+    "apollonia"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:ben-klock",
+   "name": "Ben Klock",
+   "key": "ben-klock",
+   "performers": [
+    "ben-klock"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:danny-tenaglia",
+   "name": "Danny Tenaglia",
+   "key": "danny-tenaglia",
+   "performers": [
+    "danny-tenaglia"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:ellen-allien",
+   "name": "Ellen Allien",
+   "key": "ellen-allien",
+   "performers": [
+    "ellen-allien"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:kerri-chandler",
+   "name": "Kerri Chandler",
+   "key": "kerri-chandler",
+   "performers": [
+    "kerri-chandler"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:kim-ann-foxman",
+   "name": "Kim Ann Foxman",
+   "key": "kim-ann-foxman",
+   "performers": [
+    "kim-ann-foxman"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:lil-louis",
+   "name": "Lil Louis",
+   "key": "lil-louis",
+   "performers": [
+    "lil-louis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:nastia",
+   "name": "Nastia",
+   "key": "nastia",
+   "performers": [
+    "nastia"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:nicole-moudaber-b2b-skin",
+   "name": "Nicole Moudaber b2b Skin",
+   "key": "nicole-moudaber-b2b-skin",
+   "performers": [
+    "nicole-moudaber",
+    "skin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2016:sven-vath",
+   "name": "Sven Vath",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "rockambula.com",
+   "url": "https://www.rockambula.com/kappa-futurfestival-2016/",
+   "title": "Kappa FuturFestival | l’edizione 2016 a Torino il 9 e il 10 luglio",
+   "publisher": "Rockambula",
+   "published": "2016-06-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "c5ae3bffa76445f3401a58e96708c1fa96de331112689fa570a177b9e683beea",
+   "bytes": 1399
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.rockambula.com/kappa-futurfestival-2016/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "c5ae3bffa76445f3401a58e96708c1fa96de331112689fa570a177b9e683beea"
+   }
+  ]
+ }
+}

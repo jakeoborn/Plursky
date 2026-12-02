@@ -1,0 +1,655 @@
+{
+ "id": "time-warp-2011",
+ "festivalId": "time-warp",
+ "name": "Time Warp Germany 2011",
+ "year": 2011,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-04-02",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "time-warp-2011:floor-1",
+   "name": "Floor 1"
+  },
+  {
+   "id": "time-warp-2011:floor-2",
+   "name": "Floor 2"
+  },
+  {
+   "id": "time-warp-2011:floor-3",
+   "name": "Floor 3"
+  },
+  {
+   "id": "time-warp-2011:floor-4",
+   "name": "Floor 4"
+  },
+  {
+   "id": "time-warp-2011:floor-5",
+   "name": "Floor 5"
+  },
+  {
+   "id": "time-warp-2011:chill-out-floor",
+   "name": "Chill Out Floor"
+  }
+ ],
+ "artists": [
+  {
+   "id": "time-warp-2011:steffen-baumann",
+   "name": "Steffen Baumann",
+   "key": "steffen-baumann",
+   "performers": [
+    "steffen-baumann"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:laserkraft-3d",
+   "name": "Laserkraft 3D",
+   "key": "laserkraft-3d",
+   "performers": [
+    "laserkraft-3d"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:lexy-and-k-paul",
+   "name": "Lexy & K-Paul",
+   "key": "lexy-and-k-paul",
+   "performers": [
+    "lexy-and-k-paul"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:moonbootica",
+   "name": "Moonbootica",
+   "key": "moonbootica",
+   "performers": [
+    "moonbootica"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:slam",
+   "name": "SLAM",
+   "key": "slam",
+   "performers": [
+    "slam"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:planetary-assault-systems",
+   "name": "Planetary Assault Systems",
+   "key": "planetary-assault-systems",
+   "performers": [
+    "planetary-assault-systems"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:len-faki",
+   "name": "Len Faki",
+   "key": "len-faki",
+   "performers": [
+    "len-faki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:nekes",
+   "name": "Nekes",
+   "key": "nekes",
+   "performers": [
+    "nekes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:monika-kruse",
+   "name": "Monika Kruse",
+   "key": "monika-kruse",
+   "performers": [
+    "monika-kruse"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:jacek-sienkiewicz",
+   "name": "Jacek Sienkiewicz",
+   "key": "jacek-sienkiewicz",
+   "performers": [
+    "jacek-sienkiewicz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:henrik-schwarz",
+   "name": "Henrik Schwarz",
+   "key": "henrik-schwarz",
+   "performers": [
+    "henrik-schwarz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:felix-neumann",
+   "name": "Felix Neumann",
+   "key": "felix-neumann",
+   "performers": [
+    "felix-neumann"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:butch",
+   "name": "Butch",
+   "key": "butch",
+   "performers": [
+    "butch"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:masomenos",
+   "name": "Masomenos",
+   "key": "masomenos",
+   "performers": [
+    "masomenos"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:ricardo-villalobos",
+   "name": "Ricardo Villalobos",
+   "key": "ricardo-villalobos",
+   "performers": [
+    "ricardo-villalobos"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:luciano-and-carl-craig",
+   "name": "Luciano & Carl Craig",
+   "key": "luciano-and-carl-craig",
+   "performers": [
+    "luciano-and-carl-craig"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:josh-wink",
+   "name": "Josh Wink",
+   "key": "josh-wink",
+   "performers": [
+    "josh-wink"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:stefano-libelle",
+   "name": "Stefano Libelle",
+   "key": "stefano-libelle",
+   "performers": [
+    "stefano-libelle"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:sasch-bbc",
+   "name": "Sasch BBC",
+   "key": "sasch-bbc",
+   "performers": [
+    "sasch-bbc"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:oliver-koletzki",
+   "name": "Oliver Koletzki",
+   "key": "oliver-koletzki",
+   "performers": [
+    "oliver-koletzki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:barem",
+   "name": "Barem",
+   "key": "barem",
+   "performers": [
+    "barem"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:magda",
+   "name": "Magda",
+   "key": "magda",
+   "performers": [
+    "magda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:gaiser",
+   "name": "Gaiser",
+   "key": "gaiser",
+   "performers": [
+    "gaiser"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:mathias-kaden",
+   "name": "Mathias Kaden",
+   "key": "mathias-kaden",
+   "performers": [
+    "mathias-kaden"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:nick-curly",
+   "name": "Nick Curly",
+   "key": "nick-curly",
+   "performers": [
+    "nick-curly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:blast-sl",
+   "name": "Blast SL",
+   "key": "blast-sl",
+   "performers": [
+    "blast-sl"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:seebase",
+   "name": "Seebase",
+   "key": "seebase",
+   "performers": [
+    "seebase"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:stefan-goldmann",
+   "name": "Stefan Goldmann",
+   "key": "stefan-goldmann",
+   "performers": [
+    "stefan-goldmann"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:karotte",
+   "name": "Karotte",
+   "key": "karotte",
+   "performers": [
+    "karotte"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:laurent-garnier-pres-l-b-s",
+   "name": "Laurent Garnier pres. L.B.S.",
+   "key": "laurent-garnier-pres-l-b-s",
+   "performers": [
+    "laurent-garnier-pres-l-b-s"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:subsonic-park",
+   "name": "Subsonic Park",
+   "key": "subsonic-park",
+   "performers": [
+    "subsonic-park"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2011:chill-out-floor"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:marek-hemmann",
+   "name": "Marek Hemmann",
+   "key": "marek-hemmann",
+   "performers": [
+    "marek-hemmann"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:pulshar",
+   "name": "Pulshar",
+   "key": "pulshar",
+   "performers": [
+    "pulshar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2011:fimo-feat-manolos-indub",
+   "name": "Fimo feat. Manolos Indub",
+   "key": "fimo-feat-manolos-indub",
+   "performers": [
+    "fimo-feat-manolos-indub"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "technoszene.com",
+   "url": "https://www.technoszene.com/timewarp2011/2011/02/02/",
+   "title": "Time Warp 2011",
+   "publisher": "technoszene.com",
+   "published": "2011-02-02",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "de30912f2457ce76648f2d3723d6aa9a0c000c224c0558d2804bfa07cc032839",
+   "bytes": 2844
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.technoszene.com/timewarp2011/2011/02/02/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "de30912f2457ce76648f2d3723d6aa9a0c000c224c0558d2804bfa07cc032839"
+   }
+  ]
+ }
+}

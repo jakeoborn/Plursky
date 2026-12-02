@@ -1,0 +1,1346 @@
+{
+ "id": "lollapalooza-argentina-2019",
+ "festivalId": "lollapalooza-argentina",
+ "name": "Lollapalooza Argentina 2019",
+ "year": 2019,
+ "timezone": "America/Argentina/Buenos_Aires",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-03-29",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-03-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2019-03-31",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-argentina-2019:main-stage-1",
+   "name": "Main Stage 1"
+  },
+  {
+   "id": "lollapalooza-argentina-2019:main-stage-2",
+   "name": "Main Stage 2"
+  },
+  {
+   "id": "lollapalooza-argentina-2019:alternative",
+   "name": "Alternative"
+  },
+  {
+   "id": "lollapalooza-argentina-2019:perry-s",
+   "name": "Perry's"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-argentina-2019:telescopios",
+   "name": "Telescopios",
+   "key": "telescopios",
+   "performers": [
+    "telescopios"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:conociendo-rusia",
+   "name": "Conociendo Rusia",
+   "key": "conociendo-rusia",
+   "performers": [
+    "conociendo-rusia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:escalandrum",
+   "name": "Escalandrum",
+   "key": "escalandrum",
+   "performers": [
+    "escalandrum"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:kamasi-washington",
+   "name": "Kamasi Washington",
+   "key": "kamasi-washington",
+   "performers": [
+    "kamasi-washington"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:bring-me-the-horizon",
+   "name": "Bring Me The Horizon",
+   "key": "bring-me-the-horizon",
+   "performers": [
+    "bring-me-the-horizon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:interpol",
+   "name": "Interpol",
+   "key": "interpol",
+   "performers": [
+    "interpol"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:twenty-one-pilots",
+   "name": "Twenty One Pilots",
+   "key": "twenty-one-pilots",
+   "performers": [
+    "twenty-one-pilots"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:1915",
+   "name": "1915",
+   "key": "1915",
+   "performers": [
+    "1915"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:wos",
+   "name": "Wos",
+   "key": "wos",
+   "performers": [
+    "wos"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:parcels",
+   "name": "Parcels",
+   "key": "parcels",
+   "performers": [
+    "parcels"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:portugal-the-man",
+   "name": "Portugal The Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:jorge-drexler",
+   "name": "Jorge Drexler",
+   "key": "jorge-drexler",
+   "performers": [
+    "jorge-drexler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:post-malone",
+   "name": "Post Malone",
+   "key": "post-malone",
+   "performers": [
+    "post-malone"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:la-grande",
+   "name": "La Grande",
+   "key": "la-grande",
+   "performers": [
+    "la-grande"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:the-fever-333",
+   "name": "The Fever 333",
+   "key": "the-fever-333",
+   "performers": [
+    "the-fever-333"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:alex-anwandter",
+   "name": "Alex Anwandter",
+   "key": "alex-anwandter",
+   "performers": [
+    "alex-anwandter"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:rosalia",
+   "name": "Rosalía",
+   "key": "rosalia",
+   "performers": [
+    "rosalia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:rufus-du-sol",
+   "name": "Rüfus Du Sol",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:years-and-years",
+   "name": "Years & Years",
+   "key": "years-and-years",
+   "performers": [
+    "years-and-years"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:julio-victoria",
+   "name": "Julio Victoria",
+   "key": "julio-victoria",
+   "performers": [
+    "julio-victoria"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:jet-lag",
+   "name": "Jet Lag",
+   "key": "jet-lag",
+   "performers": [
+    "jet-lag"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:dak1llah",
+   "name": "Dak1llah",
+   "key": "dak1llah",
+   "performers": [
+    "dak1llah"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:omar-varela-and-mykka",
+   "name": "Omar Varela & Mykka",
+   "key": "omar-varela-and-mykka",
+   "performers": [
+    "omar-varela-and-mykka"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:seven-kayne",
+   "name": "Seven Kayne",
+   "key": "seven-kayne",
+   "performers": [
+    "seven-kayne"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:bhavi",
+   "name": "Bhavi",
+   "key": "bhavi",
+   "performers": [
+    "bhavi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:hippie-sabotage",
+   "name": "Hippie Sabotage",
+   "key": "hippie-sabotage",
+   "performers": [
+    "hippie-sabotage"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:khea",
+   "name": "Khea",
+   "key": "khea",
+   "performers": [
+    "khea"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:zhu",
+   "name": "Zhu",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:alfonsina",
+   "name": "Alfonsina",
+   "key": "alfonsina",
+   "performers": [
+    "alfonsina"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:lele",
+   "name": "Lelé",
+   "key": "lele",
+   "performers": [
+    "lele"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:los-hermanos",
+   "name": "Los Hermanos",
+   "key": "los-hermanos",
+   "performers": [
+    "los-hermanos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:foals",
+   "name": "Foals",
+   "key": "foals",
+   "performers": [
+    "foals"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:the-1975",
+   "name": "The 1975",
+   "key": "the-1975",
+   "performers": [
+    "the-1975"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:artic-monkeys",
+   "name": "Artic Monkeys",
+   "key": "artic-monkeys",
+   "performers": [
+    "artic-monkeys"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:yataians",
+   "name": "Yataians",
+   "key": "yataians",
+   "performers": [
+    "yataians"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:ca7riel",
+   "name": "Ca7riel",
+   "key": "ca7riel",
+   "performers": [
+    "ca7riel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:perota-chingo",
+   "name": "Perotá Chingó",
+   "key": "perota-chingo",
+   "performers": [
+    "perota-chingo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:troye-sivan",
+   "name": "Troye Sivan",
+   "key": "troye-sivan",
+   "performers": [
+    "troye-sivan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:fito-paez",
+   "name": "Fito Páez",
+   "key": "fito-paez",
+   "performers": [
+    "fito-paez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:sam-smith",
+   "name": "Sam Smith",
+   "key": "sam-smith",
+   "performers": [
+    "sam-smith"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:candelaria-zamar",
+   "name": "Candelaria Zamar",
+   "key": "candelaria-zamar",
+   "performers": [
+    "candelaria-zamar"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:perras-on-the-beach",
+   "name": "Perras On The Beach",
+   "key": "perras-on-the-beach",
+   "performers": [
+    "perras-on-the-beach"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:jain",
+   "name": "Jain",
+   "key": "jain",
+   "performers": [
+    "jain"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:juana-molina",
+   "name": "Juana Molina",
+   "key": "juana-molina",
+   "performers": [
+    "juana-molina"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:st-vincent",
+   "name": "St. Vincent",
+   "key": "st-vincent",
+   "performers": [
+    "st-vincent"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:macklemore",
+   "name": "Macklemore",
+   "key": "macklemore",
+   "performers": [
+    "macklemore"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:coral-casino",
+   "name": "Coral Casino",
+   "key": "coral-casino",
+   "performers": [
+    "coral-casino"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:catnapp",
+   "name": "Catnapp",
+   "key": "catnapp",
+   "performers": [
+    "catnapp"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:dano",
+   "name": "Dano",
+   "key": "dano",
+   "performers": [
+    "dano"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:sita-abellan",
+   "name": "Sita Abellán",
+   "key": "sita-abellan",
+   "performers": [
+    "sita-abellan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:batalla-de-los-gallos",
+   "name": "Batalla de los Gallos",
+   "key": "batalla-de-los-gallos",
+   "performers": [
+    "batalla-de-los-gallos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:c-tangana",
+   "name": "C. Tangana",
+   "key": "c-tangana",
+   "performers": [
+    "c-tangana"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:kshmr",
+   "name": "Kshmr",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:gativideo",
+   "name": "Gativideo",
+   "key": "gativideo",
+   "performers": [
+    "gativideo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:barbi-recanati",
+   "name": "Barbi Recanati",
+   "key": "barbi-recanati",
+   "performers": [
+    "barbi-recanati"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:lany",
+   "name": "Lany",
+   "key": "lany",
+   "performers": [
+    "lany"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:la-mona-jimenez",
+   "name": "La Mona Jiménez",
+   "key": "la-mona-jimenez",
+   "performers": [
+    "la-mona-jimenez"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:greta-van-fleet",
+   "name": "Greta Van Fleet",
+   "key": "greta-van-fleet",
+   "performers": [
+    "greta-van-fleet"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:paulo-londra",
+   "name": "Paulo Londra",
+   "key": "paulo-londra",
+   "performers": [
+    "paulo-londra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:kendrick-lamar",
+   "name": "Kendrick Lamar",
+   "key": "kendrick-lamar",
+   "performers": [
+    "kendrick-lamar"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:tomi-morano",
+   "name": "Tomi Morano",
+   "key": "tomi-morano",
+   "performers": [
+    "tomi-morano"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:bambi",
+   "name": "Bambi",
+   "key": "bambi",
+   "performers": [
+    "bambi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:lali",
+   "name": "Lali",
+   "key": "lali",
+   "performers": [
+    "lali"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:snow-patrol",
+   "name": "Snow Patrol",
+   "key": "snow-patrol",
+   "performers": [
+    "snow-patrol"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:caetano-veloso-moreno-veloso-zeca-veloso-y-tom-veloso",
+   "name": "Caetano Veloso, Moreno Veloso, Zeca Veloso y Tom Veloso",
+   "key": "caetano-veloso-moreno-veloso-zeca-veloso-y-tom-veloso",
+   "performers": [
+    "caetano-veloso-moreno-veloso-zeca-veloso-y-tom-veloso"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:lenny-kravitz",
+   "name": "Lenny Kravitz",
+   "key": "lenny-kravitz",
+   "performers": [
+    "lenny-kravitz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:odesza",
+   "name": "Odesza",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:main-stage-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:agrupacion-capitan",
+   "name": "Agrupación Capitán",
+   "key": "agrupacion-capitan",
+   "performers": [
+    "agrupacion-capitan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:salvapantallas",
+   "name": "Salvapantallas",
+   "key": "salvapantallas",
+   "performers": [
+    "salvapantallas"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:ama-lou",
+   "name": "Ama Lou",
+   "key": "ama-lou",
+   "performers": [
+    "ama-lou"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:clairo",
+   "name": "Clairo",
+   "key": "clairo",
+   "performers": [
+    "clairo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:jorja-smith",
+   "name": "Jorja Smith",
+   "key": "jorja-smith",
+   "performers": [
+    "jorja-smith"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:vicentico",
+   "name": "Vicentico",
+   "key": "vicentico",
+   "performers": [
+    "vicentico"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:naomi-preizler",
+   "name": "Naomi Preizler",
+   "key": "naomi-preizler",
+   "performers": [
+    "naomi-preizler"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:mexican-jihad-and-tayhana",
+   "name": "Mexican Jihad & Tayhana",
+   "key": "mexican-jihad-and-tayhana",
+   "performers": [
+    "mexican-jihad-and-tayhana"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:bad-gyal",
+   "name": "Bad Gyal",
+   "key": "bad-gyal",
+   "performers": [
+    "bad-gyal"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:c-r-o",
+   "name": "C.R.O.",
+   "key": "c-r-o",
+   "performers": [
+    "c-r-o"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:neo-pistea",
+   "name": "Neo Pistea",
+   "key": "neo-pistea",
+   "performers": [
+    "neo-pistea"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:lucho-ssj",
+   "name": "Lucho SSJ",
+   "key": "lucho-ssj",
+   "performers": [
+    "lucho-ssj"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:gryffin",
+   "name": "Gryffin",
+   "key": "gryffin",
+   "performers": [
+    "gryffin"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:cazzu",
+   "name": "Cazzu",
+   "key": "cazzu",
+   "performers": [
+    "cazzu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:kungs",
+   "name": "Kungs",
+   "key": "kungs",
+   "performers": [
+    "kungs"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2019:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2019:perry-s"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "clarin.com",
+   "url": "https://www.clarin.com/espectaculos/musica/lollapalooza-2019-lineup-artistas-horarios_0_WxO0sFotY.html",
+   "title": "Lollapalooza 2019: el line up con todos los artistas y horarios",
+   "publisher": "Clarín",
+   "published": "2019-03-28",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "22d106bfc3f0674d0c36304864fb7c8ad3b8d9f657c234f02d7093a3c387f2cf",
+   "bytes": 4318
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.clarin.com/espectaculos/musica/lollapalooza-2019-lineup-artistas-horarios_0_WxO0sFotY.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "22d106bfc3f0674d0c36304864fb7c8ad3b8d9f657c234f02d7093a3c387f2cf"
+   }
+  ]
+ }
+}

@@ -1,0 +1,738 @@
+{
+ "id": "boom-festival-2014",
+ "festivalId": "boom-festival",
+ "name": "Boom Festival 2014",
+ "year": 2014,
+ "timezone": "Europe/Lisbon",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-08-04",
+   "label": "Monday"
+  },
+  {
+   "day": 2,
+   "date": "2014-08-05",
+   "label": "Tuesday"
+  },
+  {
+   "day": 3,
+   "date": "2014-08-06",
+   "label": "Wednesday"
+  },
+  {
+   "day": 4,
+   "date": "2014-08-07",
+   "label": "Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2014-08-08",
+   "label": "Friday"
+  },
+  {
+   "day": 6,
+   "date": "2014-08-09",
+   "label": "Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2014-08-10",
+   "label": "Sunday"
+  },
+  {
+   "day": 8,
+   "date": "2014-08-11",
+   "label": "Monday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "boom-festival-2014:dance-temple",
+   "name": "Dance Temple"
+  },
+  {
+   "id": "boom-festival-2014:alchemy-circle",
+   "name": "Alchemy Circle"
+  }
+ ],
+ "artists": [
+  {
+   "id": "boom-festival-2014:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:ajja",
+   "name": "Ajja",
+   "key": "ajja",
+   "performers": [
+    "ajja"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:altruism",
+   "name": "Altruism",
+   "key": "altruism",
+   "performers": [
+    "altruism"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:atmos",
+   "name": "Atmos",
+   "key": "atmos",
+   "performers": [
+    "atmos"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:atriohm",
+   "name": "Atriohm",
+   "key": "atriohm",
+   "performers": [
+    "atriohm"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:burn-in-noise",
+   "name": "Burn in Noise",
+   "key": "burn-in-noise",
+   "performers": [
+    "burn-in-noise"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:crazy-astronaut",
+   "name": "Crazy Astronaut",
+   "key": "crazy-astronaut",
+   "performers": [
+    "crazy-astronaut"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:dick-trevor",
+   "name": "Dick Trevor",
+   "key": "dick-trevor",
+   "performers": [
+    "dick-trevor"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:e-clip",
+   "name": "E-Clip",
+   "key": "e-clip",
+   "performers": [
+    "e-clip"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:ectogasmics",
+   "name": "Ectogasmics",
+   "key": "ectogasmics",
+   "performers": [
+    "ectogasmics"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:farebi-jabeli",
+   "name": "Farebi Jabeli",
+   "key": "farebi-jabeli",
+   "performers": [
+    "farebi-jabeli"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:goayandi",
+   "name": "Goayandi",
+   "key": "goayandi",
+   "performers": [
+    "goayandi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:green-nuns-of-the-revolution",
+   "name": "Green Nuns Of The Revolution",
+   "key": "green-nuns-of-the-revolution",
+   "performers": [
+    "green-nuns-of-the-revolution"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:kashyyyk",
+   "name": "Kashyyyk",
+   "key": "kashyyyk",
+   "performers": [
+    "kashyyyk"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:loud",
+   "name": "Loud",
+   "key": "loud",
+   "performers": [
+    "loud"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:madboojah-project",
+   "name": "Madboojah Project",
+   "key": "madboojah-project",
+   "performers": [
+    "madboojah-project"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:master-blasters",
+   "name": "Master Blasters",
+   "key": "master-blasters",
+   "performers": [
+    "master-blasters"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:outsiders",
+   "name": "Outsiders",
+   "key": "outsiders",
+   "performers": [
+    "outsiders"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:parasense",
+   "name": "Parasense",
+   "key": "parasense",
+   "performers": [
+    "parasense"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:perfect-stranger",
+   "name": "Perfect Stranger",
+   "key": "perfect-stranger",
+   "performers": [
+    "perfect-stranger"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:psymmetrix",
+   "name": "Psymmetrix",
+   "key": "psymmetrix",
+   "performers": [
+    "psymmetrix"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:renegade",
+   "name": "Renegade",
+   "key": "renegade",
+   "performers": [
+    "renegade"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:shane-gobi",
+   "name": "Shane Gobi",
+   "key": "shane-gobi",
+   "performers": [
+    "shane-gobi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:shayman",
+   "name": "Shayman",
+   "key": "shayman",
+   "performers": [
+    "shayman"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:skyfall",
+   "name": "Skyfall",
+   "key": "skyfall",
+   "performers": [
+    "skyfall"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:sonic-species",
+   "name": "Sonic Species",
+   "key": "sonic-species",
+   "performers": [
+    "sonic-species"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:suntree",
+   "name": "Suntree",
+   "key": "suntree",
+   "performers": [
+    "suntree"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:system7",
+   "name": "System7",
+   "key": "system7",
+   "performers": [
+    "system7"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:tristan",
+   "name": "Tristan",
+   "key": "tristan",
+   "performers": [
+    "tristan"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:vertical-mode",
+   "name": "Vertical Mode",
+   "key": "vertical-mode",
+   "performers": [
+    "vertical-mode"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:zentura",
+   "name": "Zentura",
+   "key": "zentura",
+   "performers": [
+    "zentura"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:anto-cassano",
+   "name": "Anto Cassano",
+   "key": "anto-cassano",
+   "performers": [
+    "anto-cassano"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:emok-alchemy-closing-show",
+   "name": "Emok (Alchemy Closing Show)",
+   "key": "emok-alchemy-closing-show",
+   "performers": [
+    "emok-alchemy-closing-show"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:expander",
+   "name": "Expander",
+   "key": "expander",
+   "performers": [
+    "expander"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:gaudi",
+   "name": "Gaudi",
+   "key": "gaudi",
+   "performers": [
+    "gaudi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:grub",
+   "name": "Grub",
+   "key": "grub",
+   "performers": [
+    "grub"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:hypogeo",
+   "name": "Hypogeo",
+   "key": "hypogeo",
+   "performers": [
+    "hypogeo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:krumelur",
+   "name": "Krumelur",
+   "key": "krumelur",
+   "performers": [
+    "krumelur"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:manu",
+   "name": "Manu",
+   "key": "manu",
+   "performers": [
+    "manu"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:mara",
+   "name": "Mara",
+   "key": "mara",
+   "performers": [
+    "mara"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:perfect-stranger-techno-set",
+   "name": "Perfect Stranger (Techno Set)",
+   "key": "perfect-stranger-techno-set",
+   "performers": [
+    "perfect-stranger-techno-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:pick",
+   "name": "Pick",
+   "key": "pick",
+   "performers": [
+    "pick"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:pspiralife",
+   "name": "Pspiralife",
+   "key": "pspiralife",
+   "performers": [
+    "pspiralife"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:sourone",
+   "name": "Sourone",
+   "key": "sourone",
+   "performers": [
+    "sourone"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:spoonbill",
+   "name": "Spoonbill",
+   "key": "spoonbill",
+   "performers": [
+    "spoonbill"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2014:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2014:aes-dana",
+   "name": "Aes Dana",
+   "key": "aes-dana",
+   "performers": [
+    "aes-dana"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2014:angular-momentum",
+   "name": "Angular Momentum",
+   "key": "angular-momentum",
+   "performers": [
+    "angular-momentum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2014:bayawaka",
+   "name": "Bayawaka",
+   "key": "bayawaka",
+   "performers": [
+    "bayawaka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2014:dj-olowanpi",
+   "name": "Dj Olowanpi",
+   "key": "dj-olowanpi",
+   "performers": [
+    "dj-olowanpi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2014:kuba",
+   "name": "Kuba",
+   "key": "kuba",
+   "performers": [
+    "kuba"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2014:mahiane",
+   "name": "Mahiane",
+   "key": "mahiane",
+   "performers": [
+    "mahiane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2014:sorian",
+   "name": "Sorian",
+   "key": "sorian",
+   "performers": [
+    "sorian"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "psicodelia.org",
+   "url": "https://psicodelia.org/noticias/boom-festival-lanca-novo-site-e-anuncia-os-primeiros-nomes-para-2014/",
+   "title": "Boom Festival lança novo site e anuncia os primeiros nomes para 2014",
+   "publisher": "Psicodelia.org",
+   "published": "2013-10-16",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "a0d82206209f16b19044fa95073eafebcdc3e9caa49ee6dc0873bbe59c47b8a1",
+   "bytes": 4050
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://psicodelia.org/noticias/boom-festival-lanca-novo-site-e-anuncia-os-primeiros-nomes-para-2014/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "a0d82206209f16b19044fa95073eafebcdc3e9caa49ee6dc0873bbe59c47b8a1"
+   }
+  ]
+ }
+}

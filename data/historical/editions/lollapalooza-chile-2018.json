@@ -1,0 +1,1454 @@
+{
+ "id": "lollapalooza-chile-2018",
+ "festivalId": "lollapalooza-chile",
+ "name": "Lollapalooza Chile 2018",
+ "year": 2018,
+ "timezone": "America/Santiago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-03-16",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-03-17",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2018-03-18",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-chile-2018:vtr-stage",
+   "name": "VTR Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2018:itau-stage",
+   "name": "Itaú Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2018:acer-stage",
+   "name": "Acer Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2018:perry-s-stage-by-vtr",
+   "name": "Perry's Stage by VTR"
+  },
+  {
+   "id": "lollapalooza-chile-2018:lotus-stage",
+   "name": "Lotus Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2018:aldea-verde-stage",
+   "name": "Aldea Verde Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-chile-2018:pearl-jam",
+   "name": "Pearl Jam",
+   "key": "pearl-jam",
+   "performers": [
+    "pearl-jam"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:the-national",
+   "name": "The National",
+   "key": "the-national",
+   "performers": [
+    "the-national"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:milky-chance",
+   "name": "Milky Chance",
+   "key": "milky-chance",
+   "performers": [
+    "milky-chance"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:ego-kill-talent",
+   "name": "Ego Kill Talent",
+   "key": "ego-kill-talent",
+   "performers": [
+    "ego-kill-talent"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:pedro-piedra",
+   "name": "Pedro Piedra",
+   "key": "pedro-piedra",
+   "performers": [
+    "pedro-piedra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:lcd-soundsystem",
+   "name": "LCD Soundsystem",
+   "key": "lcd-soundsystem",
+   "performers": [
+    "lcd-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:david-byrne",
+   "name": "David Byrne",
+   "key": "david-byrne",
+   "performers": [
+    "david-byrne"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:los-jaivas",
+   "name": "Los Jaivas",
+   "key": "los-jaivas",
+   "performers": [
+    "los-jaivas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:zoe",
+   "name": "Zoé",
+   "key": "zoe",
+   "performers": [
+    "zoe"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:como-asesinar-a-felipes",
+   "name": "Como Asesinar a Felipes",
+   "key": "como-asesinar-a-felipes",
+   "performers": [
+    "como-asesinar-a-felipes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:kygo",
+   "name": "Kygo",
+   "key": "kygo",
+   "performers": [
+    "kygo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:aurora",
+   "name": "Aurora",
+   "key": "aurora",
+   "performers": [
+    "aurora"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:volbeat",
+   "name": "Volbeat",
+   "key": "volbeat",
+   "performers": [
+    "volbeat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:bajofondo",
+   "name": "Bajofondo",
+   "key": "bajofondo",
+   "performers": [
+    "bajofondo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:lanza-internacional",
+   "name": "Lanza Internacional",
+   "key": "lanza-internacional",
+   "performers": [
+    "lanza-internacional"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:spiral-vortex",
+   "name": "Spiral Vortex",
+   "key": "spiral-vortex",
+   "performers": [
+    "spiral-vortex"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:cheat-codes",
+   "name": "Cheat Codes",
+   "key": "cheat-codes",
+   "performers": [
+    "cheat-codes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:shoot-the-radio",
+   "name": "Shoot The Radio",
+   "key": "shoot-the-radio",
+   "performers": [
+    "shoot-the-radio"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:jordan-ferrer",
+   "name": "Jordan Ferrer",
+   "key": "jordan-ferrer",
+   "performers": [
+    "jordan-ferrer"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:hedo",
+   "name": "Hedo",
+   "key": "hedo",
+   "performers": [
+    "hedo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:de-kiruza",
+   "name": "De Kiruza",
+   "key": "de-kiruza",
+   "performers": [
+    "de-kiruza"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:sinergia",
+   "name": "Sinergia",
+   "key": "sinergia",
+   "performers": [
+    "sinergia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:maxi-vargas",
+   "name": "Maxi Vargas",
+   "key": "maxi-vargas",
+   "performers": [
+    "maxi-vargas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:the-ganjas",
+   "name": "The Ganjas",
+   "key": "the-ganjas",
+   "performers": [
+    "the-ganjas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:cordillera",
+   "name": "Cordillera",
+   "key": "cordillera",
+   "performers": [
+    "cordillera"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:fuglar",
+   "name": "Fuglar",
+   "key": "fuglar",
+   "performers": [
+    "fuglar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:alex-june",
+   "name": "Alex June",
+   "key": "alex-june",
+   "performers": [
+    "alex-june"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:tumu-tapu",
+   "name": "Tumu Tapu",
+   "key": "tumu-tapu",
+   "performers": [
+    "tumu-tapu"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:hausi-kuta",
+   "name": "Hausi Kuta",
+   "key": "hausi-kuta",
+   "performers": [
+    "hausi-kuta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:red-hot-chili-peppers",
+   "name": "Red Hot Chili Peppers",
+   "key": "red-hot-chili-peppers",
+   "performers": [
+    "red-hot-chili-peppers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:chance-the-rapper",
+   "name": "Chance The Rapper",
+   "key": "chance-the-rapper",
+   "performers": [
+    "chance-the-rapper"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:mon-laferte",
+   "name": "Mon Laferte",
+   "key": "mon-laferte",
+   "performers": [
+    "mon-laferte"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:chancho-en-piedra",
+   "name": "Chancho en Piedra",
+   "key": "chancho-en-piedra",
+   "performers": [
+    "chancho-en-piedra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:alain-johannes-trio",
+   "name": "Alain Johannes Trío",
+   "key": "alain-johannes-trio",
+   "performers": [
+    "alain-johannes-trio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:imagine-dragons",
+   "name": "Imagine Dragons",
+   "key": "imagine-dragons",
+   "performers": [
+    "imagine-dragons"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:royal-blood",
+   "name": "Royal Blood",
+   "key": "royal-blood",
+   "performers": [
+    "royal-blood"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:spoon",
+   "name": "Spoon",
+   "key": "spoon",
+   "performers": [
+    "spoon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:las-pelotas",
+   "name": "Las Pelotas",
+   "key": "las-pelotas",
+   "performers": [
+    "las-pelotas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:santaferia",
+   "name": "Santaferia",
+   "key": "santaferia",
+   "performers": [
+    "santaferia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:camila-cabello",
+   "name": "Camila Cabello",
+   "key": "camila-cabello",
+   "performers": [
+    "camila-cabello"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:anderson-paak",
+   "name": "Anderson Paak",
+   "key": "anderson-paak",
+   "performers": [
+    "anderson-paak"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:zara-larsson",
+   "name": "Zara Larsson",
+   "key": "zara-larsson",
+   "performers": [
+    "zara-larsson"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:oh-wonder",
+   "name": "Oh Wonder",
+   "key": "oh-wonder",
+   "performers": [
+    "oh-wonder"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:fernando-milagros",
+   "name": "Fernando Milagros",
+   "key": "fernando-milagros",
+   "performers": [
+    "fernando-milagros"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:ceaese",
+   "name": "Ceaese",
+   "key": "ceaese",
+   "performers": [
+    "ceaese"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:what-so-not",
+   "name": "What so not",
+   "key": "what-so-not",
+   "performers": [
+    "what-so-not"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:mitu",
+   "name": "Mitú",
+   "key": "mitu",
+   "performers": [
+    "mitu"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:dj-caso",
+   "name": "DJ Caso",
+   "key": "dj-caso",
+   "performers": [
+    "dj-caso"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:rubio",
+   "name": "Rubio",
+   "key": "rubio",
+   "performers": [
+    "rubio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:vicente-sanfuentes",
+   "name": "Vicente Sanfuentes",
+   "key": "vicente-sanfuentes",
+   "performers": [
+    "vicente-sanfuentes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:latin-bitman",
+   "name": "Latin Bitman",
+   "key": "latin-bitman",
+   "performers": [
+    "latin-bitman"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:movimiento-original",
+   "name": "Movimiento Original",
+   "key": "movimiento-original",
+   "performers": [
+    "movimiento-original"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:amilcar",
+   "name": "Amilcar",
+   "key": "amilcar",
+   "performers": [
+    "amilcar"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:mkrni",
+   "name": "MKRNI",
+   "key": "mkrni",
+   "performers": [
+    "mkrni"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:tentempies",
+   "name": "Tentempiés",
+   "key": "tentempies",
+   "performers": [
+    "tentempies"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:el-buho",
+   "name": "El Búho",
+   "key": "el-buho",
+   "performers": [
+    "el-buho"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:matanza",
+   "name": "Matanza",
+   "key": "matanza",
+   "performers": [
+    "matanza"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:dj-nea",
+   "name": "DJ Nea",
+   "key": "dj-nea",
+   "performers": [
+    "dj-nea"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:colores-musicales",
+   "name": "Colores Musicales",
+   "key": "colores-musicales",
+   "performers": [
+    "colores-musicales"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:the-killers",
+   "name": "The Killers",
+   "key": "the-killers",
+   "performers": [
+    "the-killers"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:liam-gallagher",
+   "name": "Liam Gallagher",
+   "key": "liam-gallagher",
+   "performers": [
+    "liam-gallagher"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:metronomy",
+   "name": "Metronomy",
+   "key": "metronomy",
+   "performers": [
+    "metronomy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:kaleo",
+   "name": "Kaleo",
+   "key": "kaleo",
+   "performers": [
+    "kaleo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:moral-distraida",
+   "name": "Moral Distraída",
+   "key": "moral-distraida",
+   "performers": [
+    "moral-distraida"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:lana-del-rey",
+   "name": "Lana del Rey",
+   "key": "lana-del-rey",
+   "performers": [
+    "lana-del-rey"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:khalid",
+   "name": "Khalid",
+   "key": "khalid",
+   "performers": [
+    "khalid"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:the-neighbourhood",
+   "name": "The Neighbourhood",
+   "key": "the-neighbourhood",
+   "performers": [
+    "the-neighbourhood"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:damas-gratis",
+   "name": "Damas Gratis",
+   "key": "damas-gratis",
+   "performers": [
+    "damas-gratis"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:kuervos-del-sur",
+   "name": "Kuervos del Sur",
+   "key": "kuervos-del-sur",
+   "performers": [
+    "kuervos-del-sur"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:itau-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:wiz-khalifa",
+   "name": "Wiz Khalifa",
+   "key": "wiz-khalifa",
+   "performers": [
+    "wiz-khalifa"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:mac-miller",
+   "name": "Mac Miller",
+   "key": "mac-miller",
+   "performers": [
+    "mac-miller"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:mac-demarco",
+   "name": "Mac DeMarco",
+   "key": "mac-demarco",
+   "performers": [
+    "mac-demarco"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:tash-sultana",
+   "name": "Tash Sultana",
+   "key": "tash-sultana",
+   "performers": [
+    "tash-sultana"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:kapitol",
+   "name": "Kapitol",
+   "key": "kapitol",
+   "performers": [
+    "kapitol"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:camileazy",
+   "name": "Camileazy",
+   "key": "camileazy",
+   "performers": [
+    "camileazy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:louis-the-child",
+   "name": "Louis the Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:whethan",
+   "name": "Whethan",
+   "key": "whethan",
+   "performers": [
+    "whethan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:dj-mel",
+   "name": "DJ Mel",
+   "key": "dj-mel",
+   "performers": [
+    "dj-mel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:quique-neira",
+   "name": "Quique Neira",
+   "key": "quique-neira",
+   "performers": [
+    "quique-neira"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:tiano-bless",
+   "name": "Tiano Bless",
+   "key": "tiano-bless",
+   "performers": [
+    "tiano-bless"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:boom-boom-kid",
+   "name": "Boom Boom Kid",
+   "key": "boom-boom-kid",
+   "performers": [
+    "boom-boom-kid"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:ribo",
+   "name": "Ribo",
+   "key": "ribo",
+   "performers": [
+    "ribo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:solucion-violeta",
+   "name": "Solución Violeta",
+   "key": "solucion-violeta",
+   "performers": [
+    "solucion-violeta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:zsanchos",
+   "name": "Zsanchos",
+   "key": "zsanchos",
+   "performers": [
+    "zsanchos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2018:roman-and-castro",
+   "name": "Roman & Castro",
+   "key": "roman-and-castro",
+   "performers": [
+    "roman-and-castro"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2018:aldea-verde-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "es.wikipedia.org",
+   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2018",
+   "title": "Lollapalooza Chile 2018",
+   "publisher": "Wikipedia (Spanish)",
+   "published": "2026-06-04",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "5d0ea8251c15d17ff3259f3a202e8103f30e0d61cb14157b6a515b83de6626ff",
+   "bytes": 5153
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2018",
+    "fetchedAt": "2026-12-02",
+    "sha256": "5d0ea8251c15d17ff3259f3a202e8103f30e0d61cb14157b6a515b83de6626ff"
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kappa-futurfestival-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "rockon.it",
+    "url": "https://www.rockon.it/concerti/festival/kappa-futurfestival-terza-edizione-5-6-luglio-parco-dora-torino/",
+    "title": "Kappa FuturFestival: la terza edizione il 5 e 6 Luglio al Parco Dora di Torino",
+    "publisher": "Rockon.it",
+    "published": "2014-07-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "58245c9758e8ebb754c572c121a724d1aa9876b19a5adc1103d676c4ee442397",
+    "bytes": 1509
+  },
+  "printed": {
+    "days": {
+      "1": "DAY 01 – SABATO 05 LUGLIO",
+      "2": "DAY 02 – DOMENICA 06 LUGLIO"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-07-05..2014-07-06",
+    "evidence": "https://www.deephouseamsterdam.com/london/review-kappa-futur-festival-turin/",
+    "published": "2014-07-23"
+  },
+  "note": "Rockon.it article printing the final lineup by day a few days before the festival; later changes are not shown. No stages printed.",
+  "verified": {
+    "billings": 35,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

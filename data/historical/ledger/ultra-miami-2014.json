@@ -1,0 +1,52 @@
+{
+  "id": "ultra-miami-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/ultra-2014s-full-lineup-and-set-times-6469189/",
+    "title": "Ultra 2014’s Full Lineup and Set Times",
+    "publisher": "Miami New Times",
+    "published": "2014-03-20",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6a791350877bcacd728fbe1440f8abae16c67ad7026711d982f5bf49c855ef8c",
+    "bytes": 7672
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 28",
+      "2": "Saturday, March 29",
+      "3": "Sunday, March 30"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-miami",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-03-28..2014-03-30",
+    "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
+    "published": "2026-11-04T03:10:48Z rev 1383677840"
+  },
+  "note": "The full schedule by day and stage from an article of 20 March 2014, updated before the festival (times not kept). Two slots the article marks cancelled (Laidback Luke on Friday, Avicii on Saturday, replaced by Deadmau5) are left out; stage sponsor wording is shortened to Underground Story and Ultra Ibiza.",
+  "verified": {
+    "billings": 191,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Live Stage",
+    "Carl Cox & Friends Arena",
+    "Underground Story",
+    "Ultra Worldwide",
+    "UMF Radio",
+    "Stage 7",
+    "A State of Trance",
+    "Ultra Ibiza",
+    "Ultra Korea"
+  ],
+  "dropped": []
+}

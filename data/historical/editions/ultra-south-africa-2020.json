@@ -1,0 +1,364 @@
+{
+ "id": "ultra-south-africa-2020",
+ "festivalId": "ultra-south-africa",
+ "name": "Ultra South Africa 2020",
+ "year": 2020,
+ "timezone": "Africa/Johannesburg",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2020-02-29",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-south-africa-2020:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ultra-south-africa-2020:5fm-stage",
+   "name": "5FM stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-south-africa-2020:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:sho-madjozi",
+   "name": "Sho Madjozi",
+   "key": "sho-madjozi",
+   "performers": [
+    "sho-madjozi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:dj-zinhle",
+   "name": "DJ Zinhle",
+   "key": "dj-zinhle",
+   "performers": [
+    "dj-zinhle"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:aero-manyelo",
+   "name": "Aero Manyelo",
+   "key": "aero-manyelo",
+   "performers": [
+    "aero-manyelo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:timo-odv",
+   "name": "Timo ODV",
+   "key": "timo-odv",
+   "performers": [
+    "timo-odv"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:phfat",
+   "name": "PHFat",
+   "key": "phfat",
+   "performers": [
+    "phfat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:kyle-watson",
+   "name": "Kyle Watson",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:dean-fuel",
+   "name": "Dean FUEL",
+   "key": "dean-fuel",
+   "performers": [
+    "dean-fuel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:protoculture",
+   "name": "Protoculture",
+   "key": "protoculture",
+   "performers": [
+    "protoculture"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:abby-nurock",
+   "name": "Abby Nurock",
+   "key": "abby-nurock",
+   "performers": [
+    "abby-nurock"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:fresh-and-euphonik",
+   "name": "Fresh and Euphonik",
+   "key": "fresh-and-euphonik",
+   "performers": [
+    "fresh-and-euphonik"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:roger-goode",
+   "name": "Roger Goode",
+   "key": "roger-goode",
+   "performers": [
+    "roger-goode"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:5fm-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:kyle-cassim",
+   "name": "Kyle Cassim",
+   "key": "kyle-cassim",
+   "performers": [
+    "kyle-cassim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:5fm-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:pascal-and-pearce",
+   "name": "Pascal and Pearce",
+   "key": "pascal-and-pearce",
+   "performers": [
+    "pascal-and-pearce"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:5fm-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:ms-cosmo",
+   "name": "Ms Cosmo",
+   "key": "ms-cosmo",
+   "performers": [
+    "ms-cosmo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:5fm-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:guy-herman",
+   "name": "Guy Herman",
+   "key": "guy-herman",
+   "performers": [
+    "guy-herman"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:5fm-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:no-method",
+   "name": "No Method",
+   "key": "no-method",
+   "performers": [
+    "no-method"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:5fm-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:ph",
+   "name": "pH",
+   "key": "ph",
+   "performers": [
+    "ph"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:5fm-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2020:strange-loving",
+   "name": "Strange Loving",
+   "key": "strange-loving",
+   "performers": [
+    "strange-loving"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2020:5fm-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "thesouthafrican.com",
+   "url": "https://www.thesouthafrican.com/lifestyle/ultra-south-africa-2020/",
+   "title": "What you need to know about Ultra South Africa 2020",
+   "publisher": "The South African",
+   "published": "2020-02-24",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "bcfd9bbef3ab0b04fe17c567855d98bc2bc31957d2fa227128df0ca6de1fbfe4",
+   "bytes": 3058
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.thesouthafrican.com/lifestyle/ultra-south-africa-2020/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "bcfd9bbef3ab0b04fe17c567855d98bc2bc31957d2fa227128df0ca6de1fbfe4"
+   }
+  ]
+ }
+}

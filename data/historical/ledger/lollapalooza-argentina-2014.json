@@ -1,0 +1,45 @@
+{
+  "id": "lollapalooza-argentina-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "lanacion.com.ar",
+    "url": "https://www.lanacion.com.ar/espectaculos/lollapalooza-argentina-el-line-up-de-cada-fecha-nid1663166/",
+    "title": "Lollapalooza Argentina: el line-up de cada fecha",
+    "publisher": "La Nación",
+    "published": "2014-02-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "5bd8a03c4c3ea983b2f9fddc3b0ce2fecb0914c036b921c3978daee56c6ad2f0",
+    "bytes": 2488
+  },
+  "printed": {
+    "days": {
+      "1": "1 de ABRIL",
+      "2": "2 de ABRIL"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-04-01..2014-04-02",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Argentina&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:19:32Z rev 1386491469"
+  },
+  "note": "La Nación's day-by-day lineup by stage as announced on 11 February 2014, seven weeks before the festival (set times not kept; the article lists each stage headliner first, kept in that order); later changes are not shown. Acts are named as printed: IKV is Illya Kuryaki and the Valderramas, Lorenzo Jovanotti Cherubini is Jovanotti, Rvsbmusic is RVSB. Kidzapalooza is not listed.",
+  "verified": {
+    "billings": 50,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage 1",
+    "Main Stage 2",
+    "Alternative",
+    "Perry's Stage"
+  ],
+  "dropped": []
+}

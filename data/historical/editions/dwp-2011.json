@@ -1,0 +1,195 @@
+{
+ "id": "dwp-2011",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2011",
+ "year": 2011,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-12-09",
+   "label": "Friday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "dwp-2011:black-area",
+   "name": "Black Area"
+  }
+ ],
+ "artists": [
+  {
+   "id": "dwp-2011:ello",
+   "name": "Ello",
+   "key": "ello",
+   "performers": [
+    "ello"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2011:black-area"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:sherina",
+   "name": "Sherina",
+   "key": "sherina",
+   "performers": [
+    "sherina"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2011:black-area"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:agnes-monica",
+   "name": "Agnes Monica",
+   "key": "agnes-monica",
+   "performers": [
+    "agnes-monica"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:bob-sinclar",
+   "name": "Bob Sinclar",
+   "key": "bob-sinclar",
+   "performers": [
+    "bob-sinclar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:jazzy-jeff",
+   "name": "Jazzy Jeff",
+   "key": "jazzy-jeff",
+   "performers": [
+    "jazzy-jeff"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:ladytron",
+   "name": "Ladytron",
+   "key": "ladytron",
+   "performers": [
+    "ladytron"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:emma-hewitt",
+   "name": "Emma Hewitt",
+   "key": "emma-hewitt",
+   "performers": [
+    "emma-hewitt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2011:moonlight-matters",
+   "name": "Moonlight Matters",
+   "key": "moonlight-matters",
+   "performers": [
+    "moonlight-matters"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "hot.detik.com",
+   "url": "https://hot.detik.com/music/d-1787844/heboh-nge-dance-di-djakarta-warehouse-project11",
+   "title": "Heboh Nge-Dance di Djakarta Warehouse Project'11",
+   "publisher": "detikHot",
+   "published": "2011-12-10",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "19d74ddf603e4cca7685633b1cfe7daa5d013f8021e8432ffb5cd6d2c8d6f332",
+   "bytes": 2952
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://hot.detik.com/music/d-1787844/heboh-nge-dance-di-djakarta-warehouse-project11",
+    "fetchedAt": "2026-12-02",
+    "sha256": "19d74ddf603e4cca7685633b1cfe7daa5d013f8021e8432ffb5cd6d2c8d6f332"
+   }
+  ]
+ }
+}

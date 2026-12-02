@@ -1,0 +1,1199 @@
+{
+ "id": "ultra-miami-2010",
+ "festivalId": "ultra-miami",
+ "name": "Ultra Miami 2010",
+ "year": 2010,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-03-26",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2010-03-27",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-miami-2010:ultra-main-stage",
+   "name": "ULTRA MAIN STAGE"
+  },
+  {
+   "id": "ultra-miami-2010:bayfront-live-stage",
+   "name": "BAYFRONT LIVE STAGE"
+  },
+  {
+   "id": "ultra-miami-2010:carl-cox-and-friends-arena",
+   "name": "CARL COX & FRIENDS ARENA"
+  },
+  {
+   "id": "ultra-miami-2010:umf-ibiza-arena",
+   "name": "UMF IBIZA ARENA"
+  },
+  {
+   "id": "ultra-miami-2010:biscayne-stage",
+   "name": "BISCAYNE STAGE"
+  },
+  {
+   "id": "ultra-miami-2010:umf-brazil-arena",
+   "name": "UMF BRAZIL ARENA"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-miami-2010:tiesto",
+   "name": "TIËSTO",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:david-guetta",
+   "name": "DAVID GUETTA",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:groove-armada-live",
+   "name": "GROOVE ARMADA LIVE",
+   "key": "groove-armada-live",
+   "performers": [
+    "groove-armada-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:passion-pit",
+   "name": "PASSION PIT",
+   "key": "passion-pit",
+   "performers": [
+    "passion-pit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:little-boots",
+   "name": "LITTLE BOOTS",
+   "key": "little-boots",
+   "performers": [
+    "little-boots"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:dan-black",
+   "name": "DAN BLACK",
+   "key": "dan-black",
+   "performers": [
+    "dan-black"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:wolfgang-gartner",
+   "name": "WOLFGANG GARTNER",
+   "key": "wolfgang-gartner",
+   "performers": [
+    "wolfgang-gartner"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:miss-nine",
+   "name": "MISS NINE",
+   "key": "miss-nine",
+   "performers": [
+    "miss-nine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:the-disco-biscuits",
+   "name": "THE DISCO BISCUITS",
+   "key": "the-disco-biscuits",
+   "performers": [
+    "the-disco-biscuits"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:the-crystal-method-live",
+   "name": "THE CRYSTAL METHOD LIVE",
+   "key": "the-crystal-method-live",
+   "performers": [
+    "the-crystal-method-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:rabbit-in-the-moon-3d",
+   "name": "RABBIT IN THE MOON 3D",
+   "key": "rabbit-in-the-moon-3d",
+   "performers": [
+    "rabbit-in-the-moon-3d"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:infected-mushroom",
+   "name": "INFECTED MUSHROOM",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:pretty-lights",
+   "name": "PRETTY LIGHTS",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:lotus",
+   "name": "LOTUS",
+   "key": "lotus",
+   "performers": [
+    "lotus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:carl-cox",
+   "name": "CARL COX",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    },
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:green-velvet",
+   "name": "GREEN VELVET",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:timo-maas",
+   "name": "TIMO MAAS",
+   "key": "timo-maas",
+   "performers": [
+    "timo-maas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:luciano",
+   "name": "LUCIANO",
+   "key": "luciano",
+   "performers": [
+    "luciano"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:umek",
+   "name": "UMEK",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:eric-prydz",
+   "name": "ERIC PRYDZ",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:umf-ibiza-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:dirty-south",
+   "name": "DIRTY SOUTH",
+   "key": "dirty-south",
+   "performers": [
+    "dirty-south"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:umf-ibiza-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:will-i-am",
+   "name": "WILL.I.AM",
+   "key": "will-i-am",
+   "performers": [
+    "will-i-am"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:umf-ibiza-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:kaskade",
+   "name": "KASKADE",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:umf-ibiza-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:felix-da-housecat",
+   "name": "FELIX DA HOUSECAT",
+   "key": "felix-da-housecat",
+   "performers": [
+    "felix-da-housecat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:umf-ibiza-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:laidback-luke",
+   "name": "LAIDBACK LUKE",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:umf-ibiza-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:plump-djs",
+   "name": "PLUMP DJS",
+   "key": "plump-djs",
+   "performers": [
+    "plump-djs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:fake-blood",
+   "name": "FAKE BLOOD",
+   "key": "fake-blood",
+   "performers": [
+    "fake-blood"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:stanton-warriors",
+   "name": "STANTON WARRIORS",
+   "key": "stanton-warriors",
+   "performers": [
+    "stanton-warriors"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:adam-freeland",
+   "name": "ADAM FREELAND",
+   "key": "adam-freeland",
+   "performers": [
+    "adam-freeland"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:bassbin-twins-vs-uberzone-live",
+   "name": "BASSBIN TWINS VS. UBERZONE LIVE",
+   "key": "bassbin-twins-vs-uberzone-live",
+   "performers": [
+    "bassbin-twins-vs-uberzone-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:alex-metric-live",
+   "name": "ALEX METRIC LIVE",
+   "key": "alex-metric-live",
+   "performers": [
+    "alex-metric-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:boy-8-bit",
+   "name": "BOY 8 BIT",
+   "key": "boy-8-bit",
+   "performers": [
+    "boy-8-bit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:evil-nine",
+   "name": "EVIL NINE",
+   "key": "evil-nine",
+   "performers": [
+    "evil-nine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:deadmau5",
+   "name": "DEADMAU5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:swedish-house-mafia",
+   "name": "SWEDISH HOUSE MAFIA",
+   "key": "swedish-house-mafia",
+   "performers": [
+    "swedish-house-mafia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:armin-van-buuren",
+   "name": "ARMIN VAN BUUREN",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:faithless-sound-system-live",
+   "name": "FAITHLESS SOUND SYSTEM LIVE",
+   "key": "faithless-sound-system-live",
+   "performers": [
+    "faithless-sound-system-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:benny-benassi",
+   "name": "BENNY BENASSI",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:damian-marley-and-nas",
+   "name": "DAMIAN MARLEY & NAS",
+   "key": "damian-marley-and-nas",
+   "performers": [
+    "damian-marley-and-nas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:groove-armada-dj-set",
+   "name": "GROOVE ARMADA DJ SET",
+   "key": "groove-armada-dj-set",
+   "performers": [
+    "groove-armada-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:calvin-harris-dj-set",
+   "name": "CALVIN HARRIS DJ SET",
+   "key": "calvin-harris-dj-set",
+   "performers": [
+    "calvin-harris-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:ultra-main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:orbital",
+   "name": "ORBITAL",
+   "key": "orbital",
+   "performers": [
+    "orbital"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:crookers",
+   "name": "CROOKERS",
+   "key": "crookers",
+   "performers": [
+    "crookers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:bloody-beetroots-live",
+   "name": "BLOODY BEETROOTS LIVE",
+   "key": "bloody-beetroots-live",
+   "performers": [
+    "bloody-beetroots-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:ghostland-observatory",
+   "name": "GHOSTLAND OBSERVATORY",
+   "key": "ghostland-observatory",
+   "performers": [
+    "ghostland-observatory"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:a-trak",
+   "name": "A-TRAK",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:boys-noize-vs-erol-alkan",
+   "name": "BOYS NOIZE VS. EROL ALKAN",
+   "key": "boys-noize-vs-erol-alkan",
+   "performers": [
+    "boys-noize-vs-erol-alkan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:diplo",
+   "name": "DIPLO",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:steve-aoki",
+   "name": "STEVE AOKI",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:afrobeta",
+   "name": "AFROBETA",
+   "key": "afrobeta",
+   "performers": [
+    "afrobeta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:japanese-popstars",
+   "name": "JAPANESE POPSTARS",
+   "key": "japanese-popstars",
+   "performers": [
+    "japanese-popstars"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:bayfront-live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:sasha-and-john-digweed",
+   "name": "SASHA & JOHN DIGWEED",
+   "key": "sasha-and-john-digweed",
+   "performers": [
+    "sasha-and-john-digweed"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:erick-morillo",
+   "name": "ERICK MORILLO",
+   "key": "erick-morillo",
+   "performers": [
+    "erick-morillo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:fedde-le-grand",
+   "name": "FEDDE LE GRAND",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:yousef",
+   "name": "YOUSEF",
+   "key": "yousef",
+   "performers": [
+    "yousef"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:above-and-beyond",
+   "name": "ABOVE & BEYOND",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:paul-oakenfold",
+   "name": "PAUL OAKENFOLD",
+   "key": "paul-oakenfold",
+   "performers": [
+    "paul-oakenfold"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:markus-schulz",
+   "name": "MARKUS SCHULZ",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:sander-van-doorn",
+   "name": "SANDER VAN DOORN",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:gareth-emery",
+   "name": "GARETH EMERY",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:rodrigo-vieira",
+   "name": "RODRIGO VIEIRA",
+   "key": "rodrigo-vieira",
+   "performers": [
+    "rodrigo-vieira"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:jerome-isma-ae",
+   "name": "JEROME ISMA-AE",
+   "key": "jerome-isma-ae",
+   "performers": [
+    "jerome-isma-ae"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:marcos-carnaval",
+   "name": "MARCOS CARNAVAL",
+   "key": "marcos-carnaval",
+   "performers": [
+    "marcos-carnaval"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:ferris",
+   "name": "FERRIS",
+   "key": "ferris",
+   "performers": [
+    "ferris"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:umf-brazil-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:major-lazer",
+   "name": "MAJOR LAZER",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:pendulum-dj-set",
+   "name": "PENDULUM DJ SET",
+   "key": "pendulum-dj-set",
+   "performers": [
+    "pendulum-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:ltj-bukem",
+   "name": "LTJ BUKEM",
+   "key": "ltj-bukem",
+   "performers": [
+    "ltj-bukem"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:bassnectar",
+   "name": "BASSNECTAR",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:andy-c-and-mc-gq",
+   "name": "ANDY C & MC GQ",
+   "key": "andy-c-and-mc-gq",
+   "performers": [
+    "andy-c-and-mc-gq"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:rusko",
+   "name": "RUSKO",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:the-glitch-mob",
+   "name": "THE GLITCH MOB",
+   "key": "the-glitch-mob",
+   "performers": [
+    "the-glitch-mob"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:planet-of-the-drums",
+   "name": "PLANET OF THE DRUMS",
+   "key": "planet-of-the-drums",
+   "performers": [
+    "planet-of-the-drums"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:skream",
+   "name": "SKREAM",
+   "key": "skream",
+   "performers": [
+    "skream"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:subfocus",
+   "name": "SUBFOCUS",
+   "key": "subfocus",
+   "performers": [
+    "subfocus"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:benga",
+   "name": "BENGA",
+   "key": "benga",
+   "performers": [
+    "benga"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:freq-nasty",
+   "name": "FREQ NASTY",
+   "key": "freq-nasty",
+   "performers": [
+    "freq-nasty"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:nero",
+   "name": "NERO",
+   "key": "nero",
+   "performers": [
+    "nero"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:caspa",
+   "name": "CASPA",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2010:toddla-t",
+   "name": "TODDLA T",
+   "key": "toddla-t",
+   "performers": [
+    "toddla-t"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2010:biscayne-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "prnewswire.com",
+   "url": "https://www.prnewswire.com/news-releases/ultra-music-festival-the-worlds-premier-electronic-music-festival-announces-the-second-phase-of-2010-line-up-84032357.html",
+   "title": "ULTRA MUSIC FESTIVAL: The World's Premier Electronic Music Festival Announces the Second Phase of 2010 Line-up",
+   "publisher": "PR Newswire",
+   "published": "2010-02-10",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "d042d54703f72965bc9a3d6fbe6ac64de8168ae073274dea7c47691267a534a4",
+   "bytes": 3651
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.prnewswire.com/news-releases/ultra-music-festival-the-worlds-premier-electronic-music-festival-announces-the-second-phase-of-2010-line-up-84032357.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d042d54703f72965bc9a3d6fbe6ac64de8168ae073274dea7c47691267a534a4"
+   }
+  ]
+ }
+}

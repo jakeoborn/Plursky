@@ -1,0 +1,1354 @@
+{
+ "id": "lollapalooza-argentina-2022",
+ "festivalId": "lollapalooza-argentina",
+ "name": "Lollapalooza Argentina 2022",
+ "year": 2022,
+ "timezone": "America/Argentina/Buenos_Aires",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-03-18",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2022-03-19",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2022-03-20",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-argentina-2022:escenario-1",
+   "name": "Escenario 1"
+  },
+  {
+   "id": "lollapalooza-argentina-2022:escenario-2",
+   "name": "Escenario 2"
+  },
+  {
+   "id": "lollapalooza-argentina-2022:escenario-alternative",
+   "name": "Escenario Alternative"
+  },
+  {
+   "id": "lollapalooza-argentina-2022:escenario-perry-s",
+   "name": "Escenario Perry’s"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-argentina-2022:malena-villa",
+   "name": "MALENA VILLA",
+   "key": "malena-villa",
+   "performers": [
+    "malena-villa"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:las-ligas-menores",
+   "name": "LAS LIGAS MENORES",
+   "key": "las-ligas-menores",
+   "performers": [
+    "las-ligas-menores"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:the-wombats",
+   "name": "THE WOMBATS",
+   "key": "the-wombats",
+   "performers": [
+    "the-wombats"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:idles",
+   "name": "IDLES",
+   "key": "idles",
+   "performers": [
+    "idles"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:jhay-cortez",
+   "name": "JHAY CORTEZ",
+   "key": "jhay-cortez",
+   "performers": [
+    "jhay-cortez"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:foo-fighters",
+   "name": "FOO FIGHTERS",
+   "key": "foo-fighters",
+   "performers": [
+    "foo-fighters"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:bb-asul",
+   "name": "BB ASUL",
+   "key": "bb-asul",
+   "performers": [
+    "bb-asul"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:celli",
+   "name": "CELLI",
+   "key": "celli",
+   "performers": [
+    "celli"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:sen-senra",
+   "name": "SEN SENRA",
+   "key": "sen-senra",
+   "performers": [
+    "sen-senra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:alessia-cara",
+   "name": "ALESSIA CARA",
+   "key": "alessia-cara",
+   "performers": [
+    "alessia-cara"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:tiago-pzk",
+   "name": "TIAGO PZK",
+   "key": "tiago-pzk",
+   "performers": [
+    "tiago-pzk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:babasonicos",
+   "name": "BABASÓNICOS",
+   "key": "babasonicos",
+   "performers": [
+    "babasonicos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:martin-garrix",
+   "name": "MARTIN GARRIX",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:simona",
+   "name": "SIMONA",
+   "key": "simona",
+   "performers": [
+    "simona"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:paula-cendejas",
+   "name": "PAULA CENDEJAS",
+   "key": "paula-cendejas",
+   "performers": [
+    "paula-cendejas"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:remi-wolf",
+   "name": "REMI WOLF",
+   "key": "remi-wolf",
+   "performers": [
+    "remi-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:emmanuel-horvilleur",
+   "name": "EMMANUEL HORVILLEUR",
+   "key": "emmanuel-horvilleur",
+   "performers": [
+    "emmanuel-horvilleur"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:l-gante",
+   "name": "L-GANTE",
+   "key": "l-gante",
+   "performers": [
+    "l-gante"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:reydel",
+   "name": "REYDEL",
+   "key": "reydel",
+   "performers": [
+    "reydel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:ronpe-99",
+   "name": "RONPE 99",
+   "key": "ronpe-99",
+   "performers": [
+    "ronpe-99"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:six-sex",
+   "name": "SIX SEX",
+   "key": "six-sex",
+   "performers": [
+    "six-sex"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:saramalacara",
+   "name": "SARAMALACARA",
+   "key": "saramalacara",
+   "performers": [
+    "saramalacara"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:luck-ra",
+   "name": "LUCK RA",
+   "key": "luck-ra",
+   "performers": [
+    "luck-ra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:fms",
+   "name": "FMS",
+   "key": "fms",
+   "performers": [
+    "fms"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    },
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    },
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:acru",
+   "name": "ACRU",
+   "key": "acru",
+   "performers": [
+    "acru"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:alan-gomez-dj-tao-and-kaleb-di-masi",
+   "name": "ALAN GOMEZ, DJ TAO & KALEB DI MASI",
+   "key": "alan-gomez-dj-tao-and-kaleb-di-masi",
+   "performers": [
+    "alan-gomez-dj-tao-and-kaleb-di-masi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:goldfish",
+   "name": "GOLDFISH",
+   "key": "goldfish",
+   "performers": [
+    "goldfish"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:kaytranada",
+   "name": "KAYTRANADA",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:rosario-ortega",
+   "name": "ROSARIO ORTEGA",
+   "key": "rosario-ortega",
+   "performers": [
+    "rosario-ortega"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:bruses",
+   "name": "BRUSES",
+   "key": "bruses",
+   "performers": [
+    "bruses"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:tai-verdes",
+   "name": "TAI VERDES",
+   "key": "tai-verdes",
+   "performers": [
+    "tai-verdes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:emilia",
+   "name": "EMILIA",
+   "key": "emilia",
+   "performers": [
+    "emilia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:wos",
+   "name": "WOS",
+   "key": "wos",
+   "performers": [
+    "wos"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:alesso",
+   "name": "ALESSO",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:miley-cyrus",
+   "name": "MILEY CYRUS",
+   "key": "miley-cyrus",
+   "performers": [
+    "miley-cyrus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:limon",
+   "name": "LIMON",
+   "key": "limon",
+   "performers": [
+    "limon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:zenon-pereyra",
+   "name": "ZENON PEREYRA",
+   "key": "zenon-pereyra",
+   "performers": [
+    "zenon-pereyra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:chita",
+   "name": "CHITA",
+   "key": "chita",
+   "performers": [
+    "chita"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:louta",
+   "name": "LOUTA",
+   "key": "louta",
+   "performers": [
+    "louta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:a-day-to-remember",
+   "name": "A DAY TO REMEMBER",
+   "key": "a-day-to-remember",
+   "performers": [
+    "a-day-to-remember"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:duki",
+   "name": "DUKI",
+   "key": "duki",
+   "performers": [
+    "duki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:a-ap-rocky",
+   "name": "A$AP ROCKY",
+   "key": "a-ap-rocky",
+   "performers": [
+    "a-ap-rocky"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:bizarrap",
+   "name": "BIZARRAP",
+   "key": "bizarrap",
+   "performers": [
+    "bizarrap"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:ainda",
+   "name": "AINDA",
+   "key": "ainda",
+   "performers": [
+    "ainda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:axel-fiks",
+   "name": "AXEL FIKS",
+   "key": "axel-fiks",
+   "performers": [
+    "axel-fiks"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:natalie-perez",
+   "name": "NATALIE PEREZ",
+   "key": "natalie-perez",
+   "performers": [
+    "natalie-perez"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:seven-kayne",
+   "name": "SEVEN KAYNE",
+   "key": "seven-kayne",
+   "performers": [
+    "seven-kayne"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:070-shake",
+   "name": "070 SHAKE",
+   "key": "070-shake",
+   "performers": [
+    "070-shake"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:marina",
+   "name": "MARINA",
+   "key": "marina",
+   "performers": [
+    "marina"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:airbag",
+   "name": "AIRBAG",
+   "key": "airbag",
+   "performers": [
+    "airbag"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:turnstile",
+   "name": "TURNSTILE",
+   "key": "turnstile",
+   "performers": [
+    "turnstile"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:bianca-lif",
+   "name": "BIANCA LIF",
+   "key": "bianca-lif",
+   "performers": [
+    "bianca-lif"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:falke-912",
+   "name": "FALKE 912",
+   "key": "falke-912",
+   "performers": [
+    "falke-912"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:brandy-cyrus",
+   "name": "BRANDY CYRUS",
+   "key": "brandy-cyrus",
+   "performers": [
+    "brandy-cyrus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:la-joaqui",
+   "name": "LA JOAQUI",
+   "key": "la-joaqui",
+   "performers": [
+    "la-joaqui"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:sael",
+   "name": "SAEL",
+   "key": "sael",
+   "performers": [
+    "sael"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:boombox-cartel",
+   "name": "BOOMBOX CARTEL",
+   "key": "boombox-cartel",
+   "performers": [
+    "boombox-cartel"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:dillom",
+   "name": "DILLOM",
+   "key": "dillom",
+   "performers": [
+    "dillom"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:alok",
+   "name": "ALOK",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:deorro",
+   "name": "DEORRO",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:chiara-parravicini",
+   "name": "CHIARA PARRAVICINI",
+   "key": "chiara-parravicini",
+   "performers": [
+    "chiara-parravicini"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:clara-cava",
+   "name": "CLARA CAVA",
+   "key": "clara-cava",
+   "performers": [
+    "clara-cava"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:jxdn",
+   "name": "JXDN",
+   "key": "jxdn",
+   "performers": [
+    "jxdn"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:el-mato-a-un-policia-motorizado",
+   "name": "EL MATÓ A UN POLICIA MOTORIZADO",
+   "key": "el-mato-a-un-policia-motorizado",
+   "performers": [
+    "el-mato-a-un-policia-motorizado"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:nicki-nicole",
+   "name": "NICKI NICOLE",
+   "key": "nicki-nicole",
+   "performers": [
+    "nicki-nicole"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:machine-gun-kelly",
+   "name": "MACHINE GUN KELLY",
+   "key": "machine-gun-kelly",
+   "performers": [
+    "machine-gun-kelly"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:the-strokes",
+   "name": "THE STROKES",
+   "key": "the-strokes",
+   "performers": [
+    "the-strokes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-1"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:wiranda-johansen",
+   "name": "WIRANDA JOHANSEN",
+   "key": "wiranda-johansen",
+   "performers": [
+    "wiranda-johansen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:derby-motoreta-s-burrito-kachimba",
+   "name": "DERBY MOTORETA´ S BURRITO KACHIMBA",
+   "key": "derby-motoreta-s-burrito-kachimba",
+   "performers": [
+    "derby-motoreta-s-burrito-kachimba"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:two-feet",
+   "name": "TWO FEET",
+   "key": "two-feet",
+   "performers": [
+    "two-feet"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:litto-nebbia",
+   "name": "LITTO NEBBIA",
+   "key": "litto-nebbia",
+   "performers": [
+    "litto-nebbia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:khea",
+   "name": "KHEA",
+   "key": "khea",
+   "performers": [
+    "khea"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:doja-cat",
+   "name": "DOJA CAT",
+   "key": "doja-cat",
+   "performers": [
+    "doja-cat"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:alan-walker",
+   "name": "ALAN WALKER",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-2"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:molok0",
+   "name": "MOLOK0",
+   "key": "molok0",
+   "performers": [
+    "molok0"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:girl-ultra",
+   "name": "GIRL ULTRA",
+   "key": "girl-ultra",
+   "performers": [
+    "girl-ultra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:marc-segui",
+   "name": "MARC SEGUÍ",
+   "key": "marc-segui",
+   "performers": [
+    "marc-segui"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:lola-indigo",
+   "name": "LOLA INDIGO",
+   "key": "lola-indigo",
+   "performers": [
+    "lola-indigo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:lp",
+   "name": "LP",
+   "key": "lp",
+   "performers": [
+    "lp"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:kehlani",
+   "name": "KEHLANI",
+   "key": "kehlani",
+   "performers": [
+    "kehlani"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:jack-harlow",
+   "name": "JACK HARLOW",
+   "key": "jack-harlow",
+   "performers": [
+    "jack-harlow"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:lucia-tacchetti",
+   "name": "LUCIA TACCHETTI",
+   "key": "lucia-tacchetti",
+   "performers": [
+    "lucia-tacchetti"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:ghetto-kids",
+   "name": "GHETTO KIDS",
+   "key": "ghetto-kids",
+   "performers": [
+    "ghetto-kids"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:d3fai",
+   "name": "D3FAI",
+   "key": "d3fai",
+   "performers": [
+    "d3fai"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:kiddo-toto",
+   "name": "KIDDO TOTO",
+   "key": "kiddo-toto",
+   "performers": [
+    "kiddo-toto"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:taichu",
+   "name": "TAICHU",
+   "key": "taichu",
+   "performers": [
+    "taichu"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:dani-ribba",
+   "name": "DANI RIBBA",
+   "key": "dani-ribba",
+   "performers": [
+    "dani-ribba"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:pabllo-vittar",
+   "name": "PABLLO VITTAR",
+   "key": "pabllo-vittar",
+   "performers": [
+    "pabllo-vittar"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:ashnikko",
+   "name": "ASHNIKKO",
+   "key": "ashnikko",
+   "performers": [
+    "ashnikko"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:chris-lake",
+   "name": "CHRIS LAKE",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2022:justin-quiles",
+   "name": "JUSTIN QUILES",
+   "key": "justin-quiles",
+   "performers": [
+    "justin-quiles"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2022:escenario-perry-s"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "tycsports.com",
+   "url": "https://www.tycsports.com/interes-general/lollapalooza-argentina-2022-la-grilla-completa-y-horarios-id419910.html",
+   "title": "Lollapalooza Argentina 2022: grilla completa, horarios y quiénes cantan",
+   "publisher": "TyC Sports",
+   "published": "2022-03-20",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "c49894ce1c214646be2ff3356d59255a0f1882caf6ef3d3b6bc628a4f9f75b00",
+   "bytes": 3992
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.tycsports.com/interes-general/lollapalooza-argentina-2022-la-grilla-completa-y-horarios-id419910.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "c49894ce1c214646be2ff3356d59255a0f1882caf6ef3d3b6bc628a4f9f75b00"
+   }
+  ]
+ }
+}

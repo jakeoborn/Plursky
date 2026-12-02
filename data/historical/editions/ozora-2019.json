@@ -1,0 +1,321 @@
+{
+ "id": "ozora-2019",
+ "festivalId": "ozora",
+ "name": "O.Z.O.R.A. Festival 2019",
+ "year": 2019,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-07-29",
+   "label": "Monday"
+  },
+  {
+   "day": 2,
+   "date": "2019-07-30",
+   "label": "Tuesday"
+  },
+  {
+   "day": 3,
+   "date": "2019-07-31",
+   "label": "Wednesday"
+  },
+  {
+   "day": 4,
+   "date": "2019-08-01",
+   "label": "Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2019-08-02",
+   "label": "Friday"
+  },
+  {
+   "day": 6,
+   "date": "2019-08-03",
+   "label": "Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2019-08-04",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ozora-2019:pumpui",
+   "name": "Pumpui"
+  },
+  {
+   "id": "ozora-2019:main-stage",
+   "name": "Main Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ozora-2019:strontium-dogs",
+   "name": "Strontium Dogs",
+   "key": "strontium-dogs",
+   "performers": [
+    "strontium-dogs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2019:modus",
+   "name": "Modus",
+   "key": "modus",
+   "performers": [
+    "modus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2019:pallida",
+   "name": "Pallida",
+   "key": "pallida",
+   "performers": [
+    "pallida"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:gabriel-le-mar",
+   "name": "Gabriel Le Mar",
+   "key": "gabriel-le-mar",
+   "performers": [
+    "gabriel-le-mar"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:breger",
+   "name": "Breger",
+   "key": "breger",
+   "performers": [
+    "breger"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:animato",
+   "name": "Animato",
+   "key": "animato",
+   "performers": [
+    "animato"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:liquid-soul",
+   "name": "Liquid Soul",
+   "key": "liquid-soul",
+   "performers": [
+    "liquid-soul"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:rising-dust",
+   "name": "Rising Dust",
+   "key": "rising-dust",
+   "performers": [
+    "rising-dust"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:electric-universe",
+   "name": "Electric Universe",
+   "key": "electric-universe",
+   "performers": [
+    "electric-universe"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:shanti-v-deedrah",
+   "name": "Shanti v Deedrah",
+   "key": "shanti-v-deedrah",
+   "performers": [
+    "shanti-v-deedrah"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:james-monro",
+   "name": "James Monro",
+   "key": "james-monro",
+   "performers": [
+    "james-monro"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:d-nox-and-beckers",
+   "name": "D-nox & Beckers",
+   "key": "d-nox-and-beckers",
+   "performers": [
+    "d-nox-and-beckers"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:extrawelt",
+   "name": "Extrawelt",
+   "key": "extrawelt",
+   "performers": [
+    "extrawelt"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:novelty-engine",
+   "name": "Novelty Engine",
+   "key": "novelty-engine",
+   "performers": [
+    "novelty-engine"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:captain-hook",
+   "name": "Captain Hook",
+   "key": "captain-hook",
+   "performers": [
+    "captain-hook"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2019:alpha-portal",
+   "name": "Alpha Portal",
+   "key": "alpha-portal",
+   "performers": [
+    "alpha-portal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2019:burn-in-noise",
+   "name": "Burn in Noise",
+   "key": "burn-in-noise",
+   "performers": [
+    "burn-in-noise"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2019:emok",
+   "name": "Emok",
+   "key": "emok",
+   "performers": [
+    "emok"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2019:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "psymedia.co.za",
+   "url": "https://psymedia.co.za/ozora-festival-2019-review/",
+   "title": "Ozora Festival 2019 Review",
+   "publisher": "Psymedia",
+   "published": "2020-04-30",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "f85927ae5f8683db51c4431e95e511347b6a6f9d77662000bf8f41b3fee34a17",
+   "bytes": 7318
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://psymedia.co.za/ozora-festival-2019-review/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "f85927ae5f8683db51c4431e95e511347b6a6f9d77662000bf8f41b3fee34a17"
+   }
+  ]
+ }
+}

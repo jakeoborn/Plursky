@@ -1,0 +1,742 @@
+{
+ "id": "boom-festival-2010",
+ "festivalId": "boom-festival",
+ "name": "Boom Festival 2010",
+ "year": 2010,
+ "timezone": "Europe/Lisbon",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-08-18",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2010-08-19",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2010-08-20",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2010-08-21",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2010-08-22",
+   "label": "Sunday"
+  },
+  {
+   "day": 6,
+   "date": "2010-08-23",
+   "label": "Monday"
+  },
+  {
+   "day": 7,
+   "date": "2010-08-24",
+   "label": "Tuesday"
+  },
+  {
+   "day": 8,
+   "date": "2010-08-25",
+   "label": "Wednesday"
+  },
+  {
+   "day": 9,
+   "date": "2010-08-26",
+   "label": "Thursday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "boom-festival-2010:filteria",
+   "name": "Filteria",
+   "key": "filteria",
+   "performers": [
+    "filteria"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:green-nuns-of-the-revolution",
+   "name": "Green Nuns of the Revolution",
+   "key": "green-nuns-of-the-revolution",
+   "performers": [
+    "green-nuns-of-the-revolution"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:gus-till",
+   "name": "Gus Till",
+   "key": "gus-till",
+   "performers": [
+    "gus-till"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:johan-bley",
+   "name": "Johan Bley",
+   "key": "johan-bley",
+   "performers": [
+    "johan-bley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:joti-sidhu",
+   "name": "Joti Sidhu",
+   "key": "joti-sidhu",
+   "performers": [
+    "joti-sidhu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:man-with-no-name",
+   "name": "Man With No Name",
+   "key": "man-with-no-name",
+   "performers": [
+    "man-with-no-name"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:psychopod",
+   "name": "Psychopod",
+   "key": "psychopod",
+   "performers": [
+    "psychopod"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:random-mode",
+   "name": "Random Mode",
+   "key": "random-mode",
+   "performers": [
+    "random-mode"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:shiva-joerg",
+   "name": "Shiva Joerg",
+   "key": "shiva-joerg",
+   "performers": [
+    "shiva-joerg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:twenty-eight",
+   "name": "Twenty Eight",
+   "key": "twenty-eight",
+   "performers": [
+    "twenty-eight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:absolum",
+   "name": "Absolum",
+   "key": "absolum",
+   "performers": [
+    "absolum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:aki",
+   "name": "Aki",
+   "key": "aki",
+   "performers": [
+    "aki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:allaby",
+   "name": "Allaby",
+   "key": "allaby",
+   "performers": [
+    "allaby"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:anestetic",
+   "name": "Anestetic",
+   "key": "anestetic",
+   "performers": [
+    "anestetic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:antaro",
+   "name": "Antaro",
+   "key": "antaro",
+   "performers": [
+    "antaro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:ankur",
+   "name": "Ankur",
+   "key": "ankur",
+   "performers": [
+    "ankur"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:aodioiboa",
+   "name": "Aodioiboa",
+   "key": "aodioiboa",
+   "performers": [
+    "aodioiboa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:celli",
+   "name": "Celli",
+   "key": "celli",
+   "performers": [
+    "celli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:christoff",
+   "name": "Christoff",
+   "key": "christoff",
+   "performers": [
+    "christoff"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:dejavoo",
+   "name": "Dejavoo",
+   "key": "dejavoo",
+   "performers": [
+    "dejavoo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:dick-trevor",
+   "name": "Dick Trevor",
+   "key": "dick-trevor",
+   "performers": [
+    "dick-trevor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:dimitri-nakov",
+   "name": "Dimitri Nakov",
+   "key": "dimitri-nakov",
+   "performers": [
+    "dimitri-nakov"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:djane-gaby",
+   "name": "Djane Gaby",
+   "key": "djane-gaby",
+   "performers": [
+    "djane-gaby"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:earthling",
+   "name": "Earthling",
+   "key": "earthling",
+   "performers": [
+    "earthling"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:edoardo",
+   "name": "Edoardo",
+   "key": "edoardo",
+   "performers": [
+    "edoardo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:emok",
+   "name": "Emok",
+   "key": "emok",
+   "performers": [
+    "emok"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:etnoscope",
+   "name": "Etnoscope",
+   "key": "etnoscope",
+   "performers": [
+    "etnoscope"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:flip-flop",
+   "name": "Flip Flop",
+   "key": "flip-flop",
+   "performers": [
+    "flip-flop"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:frantic-noise-vs-megalopsy",
+   "name": "Frantic Noise vs Megalopsy",
+   "key": "frantic-noise-vs-megalopsy",
+   "performers": [
+    "frantic-noise-vs-megalopsy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:haltya",
+   "name": "Haltya",
+   "key": "haltya",
+   "performers": [
+    "haltya"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:ital",
+   "name": "Ital",
+   "key": "ital",
+   "performers": [
+    "ital"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:jahbo",
+   "name": "Jahbo",
+   "key": "jahbo",
+   "performers": [
+    "jahbo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:james-monro",
+   "name": "James Monro",
+   "key": "james-monro",
+   "performers": [
+    "james-monro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:jay-om",
+   "name": "Jay Om",
+   "key": "jay-om",
+   "performers": [
+    "jay-om"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:journey",
+   "name": "Journey",
+   "key": "journey",
+   "performers": [
+    "journey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:ken",
+   "name": "Ken",
+   "key": "ken",
+   "performers": [
+    "ken"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:kerosene-club",
+   "name": "Kerosene Club",
+   "key": "kerosene-club",
+   "performers": [
+    "kerosene-club"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:kulu",
+   "name": "Kulu",
+   "key": "kulu",
+   "performers": [
+    "kulu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:liquid-ross",
+   "name": "Liquid Ross",
+   "key": "liquid-ross",
+   "performers": [
+    "liquid-ross"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:liftshift",
+   "name": "Liftshift",
+   "key": "liftshift",
+   "performers": [
+    "liftshift"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:lucas",
+   "name": "Lucas",
+   "key": "lucas",
+   "performers": [
+    "lucas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:m-theory",
+   "name": "M-Theory",
+   "key": "m-theory",
+   "performers": [
+    "m-theory"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:mapusa-mapusa",
+   "name": "Mapusa Mapusa",
+   "key": "mapusa-mapusa",
+   "performers": [
+    "mapusa-mapusa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:master-blasters",
+   "name": "Master Blasters",
+   "key": "master-blasters",
+   "performers": [
+    "master-blasters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:mental-broadcast",
+   "name": "Mental Broadcast",
+   "key": "mental-broadcast",
+   "performers": [
+    "mental-broadcast"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:montagu-and-golkonda",
+   "name": "Montagu & Golkonda",
+   "key": "montagu-and-golkonda",
+   "performers": [
+    "montagu-and-golkonda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:noon",
+   "name": "Noon",
+   "key": "noon",
+   "performers": [
+    "noon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:ovnimoon",
+   "name": "Ovnimoon",
+   "key": "ovnimoon",
+   "performers": [
+    "ovnimoon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:dj-p-mac",
+   "name": "Dj P_mac",
+   "key": "dj-p-mac",
+   "performers": [
+    "dj-p-mac"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:pedrao",
+   "name": "Pedrão",
+   "key": "pedrao",
+   "performers": [
+    "pedrao"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:pena",
+   "name": "Pena",
+   "key": "pena",
+   "performers": [
+    "pena"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:penta",
+   "name": "Penta",
+   "key": "penta",
+   "performers": [
+    "penta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:perfect-stranger",
+   "name": "Perfect Stranger",
+   "key": "perfect-stranger",
+   "performers": [
+    "perfect-stranger"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:phatmatix",
+   "name": "Phatmatix",
+   "key": "phatmatix",
+   "performers": [
+    "phatmatix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:polyphonia",
+   "name": "Polyphonia",
+   "key": "polyphonia",
+   "performers": [
+    "polyphonia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:prism",
+   "name": "Prism",
+   "key": "prism",
+   "performers": [
+    "prism"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:rev",
+   "name": "REV",
+   "key": "rev",
+   "performers": [
+    "rev"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:sally-doolally",
+   "name": "Sally Doolally",
+   "key": "sally-doolally",
+   "performers": [
+    "sally-doolally"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:scorb",
+   "name": "Scorb",
+   "key": "scorb",
+   "performers": [
+    "scorb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:sensient",
+   "name": "Sensient",
+   "key": "sensient",
+   "performers": [
+    "sensient"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:shane-gobi",
+   "name": "Shane Gobi",
+   "key": "shane-gobi",
+   "performers": [
+    "shane-gobi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:shove",
+   "name": "Shove",
+   "key": "shove",
+   "performers": [
+    "shove"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:species",
+   "name": "Species",
+   "key": "species",
+   "performers": [
+    "species"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:slater",
+   "name": "Slater",
+   "key": "slater",
+   "performers": [
+    "slater"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:son-kite",
+   "name": "Son Kite",
+   "key": "son-kite",
+   "performers": [
+    "son-kite"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:sonic-species",
+   "name": "Sonic Species",
+   "key": "sonic-species",
+   "performers": [
+    "sonic-species"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:system-7",
+   "name": "System 7",
+   "key": "system-7",
+   "performers": [
+    "system-7"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:treavor-walton",
+   "name": "Treavor Walton",
+   "key": "treavor-walton",
+   "performers": [
+    "treavor-walton"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:troy",
+   "name": "Troy",
+   "key": "troy",
+   "performers": [
+    "troy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:zen-mechanics",
+   "name": "Zen Mechanics",
+   "key": "zen-mechanics",
+   "performers": [
+    "zen-mechanics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:zombi",
+   "name": "Zombi",
+   "key": "zombi",
+   "performers": [
+    "zombi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2010:oood",
+   "name": "OOOD",
+   "key": "oood",
+   "performers": [
+    "oood"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "festivalticker.de",
+   "url": "https://www.festivalticker.de/2010/festivals/boom_festival/programm/",
+   "title": "Das Programm von: Boom Festival 2010 - 18.08. - 26.08.2010",
+   "publisher": "Festivalticker",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "d301dfc697ce10706248da91822aba9cf9dfc68b575c80eca5814ab5ca30087f",
+   "bytes": 2058
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.festivalticker.de/2010/festivals/boom_festival/programm/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d301dfc697ce10706248da91822aba9cf9dfc68b575c80eca5814ab5ca30087f"
+   }
+  ]
+ }
+}

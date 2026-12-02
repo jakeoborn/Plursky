@@ -1,0 +1,2126 @@
+{
+ "id": "boom-festival-2012",
+ "festivalId": "boom-festival",
+ "name": "Boom Festival 2012",
+ "year": 2012,
+ "timezone": "Europe/Lisbon",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-07-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2012-07-29",
+   "label": "Sunday"
+  },
+  {
+   "day": 3,
+   "date": "2012-07-30",
+   "label": "Monday"
+  },
+  {
+   "day": 4,
+   "date": "2012-07-31",
+   "label": "Tuesday"
+  },
+  {
+   "day": 5,
+   "date": "2012-08-01",
+   "label": "Wednesday"
+  },
+  {
+   "day": 6,
+   "date": "2012-08-02",
+   "label": "Thursday"
+  },
+  {
+   "day": 7,
+   "date": "2012-08-03",
+   "label": "Friday"
+  },
+  {
+   "day": 8,
+   "date": "2012-08-04",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "boom-festival-2012:dance-temple",
+   "name": "Dance Temple"
+  },
+  {
+   "id": "boom-festival-2012:ambient-source",
+   "name": "Ambient Source"
+  },
+  {
+   "id": "boom-festival-2012:alchemy-circle",
+   "name": "Alchemy Circle"
+  }
+ ],
+ "artists": [
+  {
+   "id": "boom-festival-2012:goatika",
+   "name": "Goatika",
+   "key": "goatika",
+   "performers": [
+    "goatika"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:gocoo",
+   "name": "Gocoo",
+   "key": "gocoo",
+   "performers": [
+    "gocoo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:hilight-tribe",
+   "name": "Hilight TribE",
+   "key": "hilight-tribe",
+   "performers": [
+    "hilight-tribe"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:the-peaking-goddess-collective",
+   "name": "The Peaking Goddess Collective",
+   "key": "the-peaking-goddess-collective",
+   "performers": [
+    "the-peaking-goddess-collective"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:tjak",
+   "name": "Tjak",
+   "key": "tjak",
+   "performers": [
+    "tjak"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:z-alpha-and-antagon-feat-mccoy",
+   "name": "-Z- (Alpha & Antagon) feat. McCoy",
+   "key": "z-alpha-and-antagon-feat-mccoy",
+   "performers": [
+    "z-alpha-and-antagon-feat-mccoy"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:filteria",
+   "name": "Filteria",
+   "key": "filteria",
+   "performers": [
+    "filteria"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:man-made-man",
+   "name": "Man Made Man",
+   "key": "man-made-man",
+   "performers": [
+    "man-made-man"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:via-axis",
+   "name": "Via Axis",
+   "key": "via-axis",
+   "performers": [
+    "via-axis"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:x-dream",
+   "name": "X-Dream",
+   "key": "x-dream",
+   "performers": [
+    "x-dream"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:yudhisthira",
+   "name": "Yudhisthira",
+   "key": "yudhisthira",
+   "performers": [
+    "yudhisthira"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:ajja",
+   "name": "Ajja",
+   "key": "ajja",
+   "performers": [
+    "ajja"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:atyss",
+   "name": "Atyss",
+   "key": "atyss",
+   "performers": [
+    "atyss"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:beardy",
+   "name": "Beardy",
+   "key": "beardy",
+   "performers": [
+    "beardy"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:coma-sector",
+   "name": "Coma Sector",
+   "key": "coma-sector",
+   "performers": [
+    "coma-sector"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:daksinamurti",
+   "name": "Daksinamurti",
+   "key": "daksinamurti",
+   "performers": [
+    "daksinamurti"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:derango-feat-purosurpo",
+   "name": "Derango feat. Purosurpo",
+   "key": "derango-feat-purosurpo",
+   "performers": [
+    "derango-feat-purosurpo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:digital-talk",
+   "name": "Digital Talk",
+   "key": "digital-talk",
+   "performers": [
+    "digital-talk"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:electrypnose",
+   "name": "Electrypnose",
+   "key": "electrypnose",
+   "performers": [
+    "electrypnose"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    },
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:fog-and-phobos",
+   "name": "Fog & Phobos",
+   "key": "fog-and-phobos",
+   "performers": [
+    "fog-and-phobos"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:fractal-cowboys",
+   "name": "Fractal Cowboys",
+   "key": "fractal-cowboys",
+   "performers": [
+    "fractal-cowboys"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:giuseppe",
+   "name": "Giuseppe",
+   "key": "giuseppe",
+   "performers": [
+    "giuseppe"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:ianuaria",
+   "name": "Ianuaria",
+   "key": "ianuaria",
+   "performers": [
+    "ianuaria"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:illegal-machines",
+   "name": "Illegal Machines",
+   "key": "illegal-machines",
+   "performers": [
+    "illegal-machines"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:jahbo",
+   "name": "Jahbo",
+   "key": "jahbo",
+   "performers": [
+    "jahbo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:djane-lill-li",
+   "name": "DJane Lill’Li",
+   "key": "djane-lill-li",
+   "performers": [
+    "djane-lill-li"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:khaos-sektor",
+   "name": "Khaos Sektor",
+   "key": "khaos-sektor",
+   "performers": [
+    "khaos-sektor"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:kindzadza",
+   "name": "Kindzadza",
+   "key": "kindzadza",
+   "performers": [
+    "kindzadza"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:menog",
+   "name": "Menog",
+   "key": "menog",
+   "performers": [
+    "menog"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:neutral-motion",
+   "name": "Neutral Motion",
+   "key": "neutral-motion",
+   "performers": [
+    "neutral-motion"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:djane-nuky",
+   "name": "DJane Nuky",
+   "key": "djane-nuky",
+   "performers": [
+    "djane-nuky"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:onkel-dunkel",
+   "name": "Onkel Dunkel",
+   "key": "onkel-dunkel",
+   "performers": [
+    "onkel-dunkel"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:orestis",
+   "name": "Orestis",
+   "key": "orestis",
+   "performers": [
+    "orestis"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:parasense",
+   "name": "Parasense",
+   "key": "parasense",
+   "performers": [
+    "parasense"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:procs",
+   "name": "Procs",
+   "key": "procs",
+   "performers": [
+    "procs"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:rawar",
+   "name": "Rawar",
+   "key": "rawar",
+   "performers": [
+    "rawar"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:shore-bar-axel",
+   "name": "Shore Bar Axel",
+   "key": "shore-bar-axel",
+   "performers": [
+    "shore-bar-axel"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:shotu",
+   "name": "Shotu",
+   "key": "shotu",
+   "performers": [
+    "shotu"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:subocaj",
+   "name": "Subocaj",
+   "key": "subocaj",
+   "performers": [
+    "subocaj"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:avalon",
+   "name": "Avalon",
+   "key": "avalon",
+   "performers": [
+    "avalon"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:braincell",
+   "name": "Braincell",
+   "key": "braincell",
+   "performers": [
+    "braincell"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:brian-sentient",
+   "name": "Brian Sentient",
+   "key": "brian-sentient",
+   "performers": [
+    "brian-sentient"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:buzz-t",
+   "name": "Buzz_T",
+   "key": "buzz-t",
+   "performers": [
+    "buzz-t"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:circuit-breakers",
+   "name": "Circuit Breakers",
+   "key": "circuit-breakers",
+   "performers": [
+    "circuit-breakers"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:dickster",
+   "name": "Dickster",
+   "key": "dickster",
+   "performers": [
+    "dickster"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:digoa",
+   "name": "Digoa",
+   "key": "digoa",
+   "performers": [
+    "digoa"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:killerwatts",
+   "name": "Killerwatts",
+   "key": "killerwatts",
+   "performers": [
+    "killerwatts"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:liquid-ross",
+   "name": "Liquid Ross",
+   "key": "liquid-ross",
+   "performers": [
+    "liquid-ross"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:logic-bomb",
+   "name": "Logic Bomb",
+   "key": "logic-bomb",
+   "performers": [
+    "logic-bomb"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:luca-and-djane-jazzmine",
+   "name": "Luca & DJane Jazzmine",
+   "key": "luca-and-djane-jazzmine",
+   "performers": [
+    "luca-and-djane-jazzmine"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:lucas",
+   "name": "Lucas",
+   "key": "lucas",
+   "performers": [
+    "lucas"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    },
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:oleg",
+   "name": "Oleg",
+   "key": "oleg",
+   "performers": [
+    "oleg"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:tsubi",
+   "name": "Tsubi",
+   "key": "tsubi",
+   "performers": [
+    "tsubi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:rinkadink",
+   "name": "Rinkadink",
+   "key": "rinkadink",
+   "performers": [
+    "rinkadink"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:regan",
+   "name": "Regan",
+   "key": "regan",
+   "performers": [
+    "regan"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:shane-gobi",
+   "name": "Shane Gobi",
+   "key": "shane-gobi",
+   "performers": [
+    "shane-gobi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:space-tribe",
+   "name": "Space Tribe",
+   "key": "space-tribe",
+   "performers": [
+    "space-tribe"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:swarup",
+   "name": "Swarup",
+   "key": "swarup",
+   "performers": [
+    "swarup"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:the-first-stone",
+   "name": "The First Stone",
+   "key": "the-first-stone",
+   "performers": [
+    "the-first-stone"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:dj-thatha",
+   "name": "DJ Thatha",
+   "key": "dj-thatha",
+   "performers": [
+    "dj-thatha"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:tristan",
+   "name": "Tristan",
+   "key": "tristan",
+   "performers": [
+    "tristan"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:u-recken",
+   "name": "U-Recken",
+   "key": "u-recken",
+   "performers": [
+    "u-recken"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:zen-mechanics",
+   "name": "Zen Mechanics",
+   "key": "zen-mechanics",
+   "performers": [
+    "zen-mechanics"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:andrei",
+   "name": "Andrei",
+   "key": "andrei",
+   "performers": [
+    "andrei"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:ashirvad",
+   "name": "Ashirvad",
+   "key": "ashirvad",
+   "performers": [
+    "ashirvad"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:astropilot",
+   "name": "Astropilot",
+   "key": "astropilot",
+   "performers": [
+    "astropilot"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:brujo-s-bowl",
+   "name": "Brujo's Bowl",
+   "key": "brujo-s-bowl",
+   "performers": [
+    "brujo-s-bowl"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    },
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:chillumafia",
+   "name": "Chillumafia",
+   "key": "chillumafia",
+   "performers": [
+    "chillumafia"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:cosmosophy",
+   "name": "Cosmosophy",
+   "key": "cosmosophy",
+   "performers": [
+    "cosmosophy"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:dj-shahar",
+   "name": "Dj Shahar",
+   "key": "dj-shahar",
+   "performers": [
+    "dj-shahar"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:elektra",
+   "name": "Elektra",
+   "key": "elektra",
+   "performers": [
+    "elektra"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:elve",
+   "name": "Elve",
+   "key": "elve",
+   "performers": [
+    "elve"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:floating-machine",
+   "name": "Floating Machine",
+   "key": "floating-machine",
+   "performers": [
+    "floating-machine"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:goatika-creative-lab-feat-kliment",
+   "name": "Goatika Creative Lab. feat. Kliment",
+   "key": "goatika-creative-lab-feat-kliment",
+   "performers": [
+    "goatika-creative-lab-feat-kliment"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:hataken",
+   "name": "Hataken",
+   "key": "hataken",
+   "performers": [
+    "hataken"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:henriq",
+   "name": "Henriq",
+   "key": "henriq",
+   "performers": [
+    "henriq"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:iain-dub",
+   "name": "Iain Dub",
+   "key": "iain-dub",
+   "performers": [
+    "iain-dub"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:johnny-blue",
+   "name": "Johnny Blue",
+   "key": "johnny-blue",
+   "performers": [
+    "johnny-blue"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:kangding-ray",
+   "name": "Kangding Ray",
+   "key": "kangding-ray",
+   "performers": [
+    "kangding-ray"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    },
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:kliment",
+   "name": "Kliment",
+   "key": "kliment",
+   "performers": [
+    "kliment"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:konpiuta",
+   "name": "Konpiuta",
+   "key": "konpiuta",
+   "performers": [
+    "konpiuta"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:liese",
+   "name": "Liese",
+   "key": "liese",
+   "performers": [
+    "liese"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:master-margherita",
+   "name": "Master Margherita",
+   "key": "master-margherita",
+   "performers": [
+    "master-margherita"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:mimicof",
+   "name": "Mimicof",
+   "key": "mimicof",
+   "performers": [
+    "mimicof"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:mixmaster-morris",
+   "name": "Mixmaster Morris",
+   "key": "mixmaster-morris",
+   "performers": [
+    "mixmaster-morris"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:new-composers",
+   "name": "New Composers",
+   "key": "new-composers",
+   "performers": [
+    "new-composers"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:naasko",
+   "name": "Naasko",
+   "key": "naasko",
+   "performers": [
+    "naasko"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    },
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:nova",
+   "name": "Nova",
+   "key": "nova",
+   "performers": [
+    "nova"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:pineal-and-organic-shapes",
+   "name": "Pineal & Organic Shapes",
+   "key": "pineal-and-organic-shapes",
+   "performers": [
+    "pineal-and-organic-shapes"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:prisma",
+   "name": "Prisma",
+   "key": "prisma",
+   "performers": [
+    "prisma"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:samadhi",
+   "name": "Samadhi",
+   "key": "samadhi",
+   "performers": [
+    "samadhi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:sarana",
+   "name": "Sarana",
+   "key": "sarana",
+   "performers": [
+    "sarana"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:sofus-forsberg",
+   "name": "Sofus Forsberg",
+   "key": "sofus-forsberg",
+   "performers": [
+    "sofus-forsberg"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:star-gazing-with-sona",
+   "name": "Star Gazing With Sona",
+   "key": "star-gazing-with-sona",
+   "performers": [
+    "star-gazing-with-sona"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:tengri",
+   "name": "Tengri",
+   "key": "tengri",
+   "performers": [
+    "tengri"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:the-ebertbrothers",
+   "name": "The Ebertbrothers",
+   "key": "the-ebertbrothers",
+   "performers": [
+    "the-ebertbrothers"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:the-positronics",
+   "name": "The Positronics",
+   "key": "the-positronics",
+   "performers": [
+    "the-positronics"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:the-source",
+   "name": "The Source",
+   "key": "the-source",
+   "performers": [
+    "the-source"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:tor-ma-in-dub",
+   "name": "Tor.Ma In Dub",
+   "key": "tor-ma-in-dub",
+   "performers": [
+    "tor-ma-in-dub"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:val-vashar",
+   "name": "Val Vashar",
+   "key": "val-vashar",
+   "performers": [
+    "val-vashar"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    },
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:void-controler",
+   "name": "Void Controler",
+   "key": "void-controler",
+   "performers": [
+    "void-controler"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:walterwell",
+   "name": "Walterwell",
+   "key": "walterwell",
+   "performers": [
+    "walterwell"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:yumii",
+   "name": "Yumii",
+   "key": "yumii",
+   "performers": [
+    "yumii"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:zemi17",
+   "name": "Zemi17",
+   "key": "zemi17",
+   "performers": [
+    "zemi17"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:ambient-source"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:gala-drop",
+   "name": "Gala Drop",
+   "key": "gala-drop",
+   "performers": [
+    "gala-drop"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:lakay",
+   "name": "Lakay",
+   "key": "lakay",
+   "performers": [
+    "lakay"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:alex-r",
+   "name": "Alex R",
+   "key": "alex-r",
+   "performers": [
+    "alex-r"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:alex-tolstey",
+   "name": "Alex Tolstey",
+   "key": "alex-tolstey",
+   "performers": [
+    "alex-tolstey"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:aliji",
+   "name": "Aliji",
+   "key": "aliji",
+   "performers": [
+    "aliji"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:banel",
+   "name": "Banel",
+   "key": "banel",
+   "performers": [
+    "banel"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:bird-of-prey",
+   "name": "Bird Of Prey",
+   "key": "bird-of-prey",
+   "performers": [
+    "bird-of-prey"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:brando-lupi",
+   "name": "Brando Lupi",
+   "key": "brando-lupi",
+   "performers": [
+    "brando-lupi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:claudio-prc",
+   "name": "Claudio Prc",
+   "key": "claudio-prc",
+   "performers": [
+    "claudio-prc"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:cubixx",
+   "name": "Cubixx",
+   "key": "cubixx",
+   "performers": [
+    "cubixx"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:david-rodrigues",
+   "name": "David Rodrigues",
+   "key": "david-rodrigues",
+   "performers": [
+    "david-rodrigues"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:deestant-rockers",
+   "name": "Deestant Rockers",
+   "key": "deestant-rockers",
+   "performers": [
+    "deestant-rockers"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:diogo-ribeiro",
+   "name": "Diogo Ribeiro",
+   "key": "diogo-ribeiro",
+   "performers": [
+    "diogo-ribeiro"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:emok",
+   "name": "Emok",
+   "key": "emok",
+   "performers": [
+    "emok"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:expander",
+   "name": "Expander",
+   "key": "expander",
+   "performers": [
+    "expander"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:extrawelt",
+   "name": "Extrawelt",
+   "key": "extrawelt",
+   "performers": [
+    "extrawelt"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:freshkitos",
+   "name": "Freshkitos",
+   "key": "freshkitos",
+   "performers": [
+    "freshkitos"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:gaudi",
+   "name": "Gaudi",
+   "key": "gaudi",
+   "performers": [
+    "gaudi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:gorgo",
+   "name": "Gorgo",
+   "key": "gorgo",
+   "performers": [
+    "gorgo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:grouch",
+   "name": "Grouch",
+   "key": "grouch",
+   "performers": [
+    "grouch"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:heavenly-father",
+   "name": "Heavenly Father",
+   "key": "heavenly-father",
+   "performers": [
+    "heavenly-father"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:hedflux",
+   "name": "Hedflux",
+   "key": "hedflux",
+   "performers": [
+    "hedflux"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:huda-g",
+   "name": "Huda-G",
+   "key": "huda-g",
+   "performers": [
+    "huda-g"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:hypogeo",
+   "name": "Hypogeo",
+   "key": "hypogeo",
+   "performers": [
+    "hypogeo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:john-e",
+   "name": "John-E",
+   "key": "john-e",
+   "performers": [
+    "john-e"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:jurek-przezdziecki",
+   "name": "Jurek Przezdziecki",
+   "key": "jurek-przezdziecki",
+   "performers": [
+    "jurek-przezdziecki"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:kaminanda",
+   "name": "Kaminanda",
+   "key": "kaminanda",
+   "performers": [
+    "kaminanda"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:manu",
+   "name": "Manu",
+   "key": "manu",
+   "performers": [
+    "manu"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:manuel-lobo",
+   "name": "Manuel Lobo",
+   "key": "manuel-lobo",
+   "performers": [
+    "manuel-lobo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:mindwave",
+   "name": "Mindwave",
+   "key": "mindwave",
+   "performers": [
+    "mindwave"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:mr-gasparov",
+   "name": "Mr Gasparov",
+   "key": "mr-gasparov",
+   "performers": [
+    "mr-gasparov"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:nsekt",
+   "name": "Nsekt",
+   "key": "nsekt",
+   "performers": [
+    "nsekt"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:osho",
+   "name": "Osho",
+   "key": "osho",
+   "performers": [
+    "osho"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:pedro-pimenta-and-miguel-soares",
+   "name": "Pedro Pimenta & Miguel Soares",
+   "key": "pedro-pimenta-and-miguel-soares",
+   "performers": [
+    "pedro-pimenta-and-miguel-soares"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:pena",
+   "name": "Pena",
+   "key": "pena",
+   "performers": [
+    "pena"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:perfect-stranger",
+   "name": "Perfect Stranger",
+   "key": "perfect-stranger",
+   "performers": [
+    "perfect-stranger"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:protonica",
+   "name": "Protonica",
+   "key": "protonica",
+   "performers": [
+    "protonica"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:radioactive-cake",
+   "name": "Radioactive.Cake",
+   "key": "radioactive-cake",
+   "performers": [
+    "radioactive-cake"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:rocky",
+   "name": "Rocky",
+   "key": "rocky",
+   "performers": [
+    "rocky"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:roberdo-raval",
+   "name": "Roberdo Raval",
+   "key": "roberdo-raval",
+   "performers": [
+    "roberdo-raval"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:sheff",
+   "name": "Sheff",
+   "key": "sheff",
+   "performers": [
+    "sheff"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:sensient",
+   "name": "Sensient",
+   "key": "sensient",
+   "performers": [
+    "sensient"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:switchst-d-ance",
+   "name": "Switchst(D)ance",
+   "key": "switchst-d-ance",
+   "performers": [
+    "switchst-d-ance"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:the-human-experience",
+   "name": "The Human Experience",
+   "key": "the-human-experience",
+   "performers": [
+    "the-human-experience"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:thinkfreak",
+   "name": "Thinkfreak",
+   "key": "thinkfreak",
+   "performers": [
+    "thinkfreak"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:tom-cosm",
+   "name": "Tom Cosm",
+   "key": "tom-cosm",
+   "performers": [
+    "tom-cosm"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:tom-real",
+   "name": "Tom Real",
+   "key": "tom-real",
+   "performers": [
+    "tom-real"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:tripswitch",
+   "name": "Tripswitch",
+   "key": "tripswitch",
+   "performers": [
+    "tripswitch"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:twofold",
+   "name": "Twofold",
+   "key": "twofold",
+   "performers": [
+    "twofold"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:uone",
+   "name": "Uone",
+   "key": "uone",
+   "performers": [
+    "uone"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2012:zeitgeist",
+   "name": "Zeitgeist",
+   "key": "zeitgeist",
+   "performers": [
+    "zeitgeist"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2012:alchemy-circle"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "festivalticker.de",
+   "url": "https://www.festivalticker.de/2012/festivals/boom_festival/programm/",
+   "title": "Das Programm von: Boom Festival 2012 - 28.07. - 04.08.2012",
+   "publisher": "Festivalticker",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "416187445743d7c8b1f50892dc3d2cdc8e3bfdfcbf9e7d3547f0b6f22a62b63a",
+   "bytes": 4724
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.festivalticker.de/2012/festivals/boom_festival/programm/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "416187445743d7c8b1f50892dc3d2cdc8e3bfdfcbf9e7d3547f0b6f22a62b63a"
+   }
+  ]
+ }
+}

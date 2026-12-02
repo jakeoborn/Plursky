@@ -1,0 +1,822 @@
+{
+ "id": "dwp-2024",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2024",
+ "year": 2024,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-12-13",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2024-12-14",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2024-12-15",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2024:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:zedd",
+   "name": "ZEDD",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:beauz",
+   "name": "BEAUZ",
+   "key": "beauz",
+   "performers": [
+    "beauz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:cosmic-gate",
+   "name": "COSMIC GATE",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:dipha-barus",
+   "name": "DIPHA BARUS",
+   "key": "dipha-barus",
+   "performers": [
+    "dipha-barus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:dubvision",
+   "name": "DUBVISION",
+   "key": "dubvision",
+   "performers": [
+    "dubvision"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:gryffin",
+   "name": "GRYFFIN",
+   "key": "gryffin",
+   "performers": [
+    "gryffin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:maddix",
+   "name": "MADDIX",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:marlo",
+   "name": "MARLO",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:merow",
+   "name": "MEROW",
+   "key": "merow",
+   "performers": [
+    "merow"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:v3nom",
+   "name": "V3NOM",
+   "key": "v3nom",
+   "performers": [
+    "v3nom"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:chris-phillip",
+   "name": "CHRIS PHILLIP",
+   "key": "chris-phillip",
+   "performers": [
+    "chris-phillip"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:evan-virgan",
+   "name": "EVAN VIRGAN",
+   "key": "evan-virgan",
+   "performers": [
+    "evan-virgan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:jidho",
+   "name": "JIDHO",
+   "key": "jidho",
+   "performers": [
+    "jidho"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:jody-mhr",
+   "name": "JODY MHR",
+   "key": "jody-mhr",
+   "performers": [
+    "jody-mhr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:joybox",
+   "name": "JOYBOX",
+   "key": "joybox",
+   "performers": [
+    "joybox"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:kimm",
+   "name": "KIMM",
+   "key": "kimm",
+   "performers": [
+    "kimm"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:ltn",
+   "name": "LTN",
+   "key": "ltn",
+   "performers": [
+    "ltn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:matrick",
+   "name": "MATRICK",
+   "key": "matrick",
+   "performers": [
+    "matrick"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:six-pratama",
+   "name": "SIX PRATAMA",
+   "key": "six-pratama",
+   "performers": [
+    "six-pratama"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:armin-van-buuren",
+   "name": "ARMIN VAN BUUREN",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:timmy-trumpet",
+   "name": "TIMMY TRUMPET",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:argy",
+   "name": "ARGY",
+   "key": "argy",
+   "performers": [
+    "argy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:mau-p",
+   "name": "MAU P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:porter-robinson",
+   "name": "PORTER ROBINSON",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:rivo",
+   "name": "RIVO",
+   "key": "rivo",
+   "performers": [
+    "rivo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:whisnu-santika",
+   "name": "WHISNU SANTIKA",
+   "key": "whisnu-santika",
+   "performers": [
+    "whisnu-santika"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:devarra",
+   "name": "DEVARRA",
+   "key": "devarra",
+   "performers": [
+    "devarra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:dj-sally",
+   "name": "DJ SALLY",
+   "key": "dj-sally",
+   "performers": [
+    "dj-sally"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:hathoris",
+   "name": "HATHORIS",
+   "key": "hathoris",
+   "performers": [
+    "hathoris"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:keebo",
+   "name": "KEEBO",
+   "key": "keebo",
+   "performers": [
+    "keebo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:kiara",
+   "name": "KIARA",
+   "key": "kiara",
+   "performers": [
+    "kiara"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:liquid-silva",
+   "name": "LIQUID SILVA",
+   "key": "liquid-silva",
+   "performers": [
+    "liquid-silva"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:nikki-frazeta",
+   "name": "NIKKI FRAZETA",
+   "key": "nikki-frazeta",
+   "performers": [
+    "nikki-frazeta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:pixiee",
+   "name": "PIXIEE",
+   "key": "pixiee",
+   "performers": [
+    "pixiee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:ride",
+   "name": "RIDE",
+   "key": "ride",
+   "performers": [
+    "ride"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:w-w",
+   "name": "W.W",
+   "key": "w-w",
+   "performers": [
+    "w-w"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:zippy",
+   "name": "ZIPPY",
+   "key": "zippy",
+   "performers": [
+    "zippy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:anyma-presents-geneys",
+   "name": "ANYMA presents GENEYS",
+   "key": "anyma-presents-geneys",
+   "performers": [
+    "anyma-presents-geneys"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:steve-aoki",
+   "name": "STEVE AOKI",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:alison-wonderland",
+   "name": "ALISON WONDERLAND",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:autograf",
+   "name": "AUTOGRAF",
+   "key": "autograf",
+   "performers": [
+    "autograf"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:hyo",
+   "name": "HYO",
+   "key": "hyo",
+   "performers": [
+    "hyo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:k-d",
+   "name": "K?D",
+   "key": "k-d",
+   "performers": [
+    "k-d"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:radical-redemption",
+   "name": "RADICAL REDEMPTION",
+   "key": "radical-redemption",
+   "performers": [
+    "radical-redemption"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:san-holo",
+   "name": "SAN HOLO",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:adnan-veron-x-hbrp",
+   "name": "ADNAN VERON X HBRP",
+   "key": "adnan-veron-x-hbrp",
+   "performers": [
+    "adnan-veron-x-hbrp"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:back-in-the-days",
+   "name": "BACK IN THE DAYS",
+   "key": "back-in-the-days",
+   "performers": [
+    "back-in-the-days"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:brett-allen-and-hannah-x",
+   "name": "BRETT ALLEN & HANNAH X",
+   "key": "brett-allen-and-hannah-x",
+   "performers": [
+    "brett-allen-and-hannah-x"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:curzon",
+   "name": "CURZON",
+   "key": "curzon",
+   "performers": [
+    "curzon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:gil-glaze",
+   "name": "GIL GLAZE",
+   "key": "gil-glaze",
+   "performers": [
+    "gil-glaze"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:kenny-gabriel",
+   "name": "KENNY GABRIEL",
+   "key": "kenny-gabriel",
+   "performers": [
+    "kenny-gabriel"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:nathalie",
+   "name": "NATHALIE",
+   "key": "nathalie",
+   "performers": [
+    "nathalie"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:robstee",
+   "name": "ROBSTEE",
+   "key": "robstee",
+   "performers": [
+    "robstee"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:suarapelago",
+   "name": "SUARAPELAGO",
+   "key": "suarapelago",
+   "performers": [
+    "suarapelago"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:teddy-doox",
+   "name": "TEDDY DOOX",
+   "key": "teddy-doox",
+   "performers": [
+    "teddy-doox"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:thincut",
+   "name": "THINCUT",
+   "key": "thincut",
+   "performers": [
+    "thincut"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:yaksa",
+   "name": "YAKSA",
+   "key": "yaksa",
+   "performers": [
+    "yaksa"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2024:cyberjapan",
+   "name": "CYBERJAPAN",
+   "key": "cyberjapan",
+   "performers": [
+    "cyberjapan"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "sukabumiupdate.com",
+   "url": "https://www.sukabumiupdate.com/musik/150892/ada-hyoyeon-girls-generation-berikut-lineup-lengkap-dwp-2024",
+   "title": "Ada Hyoyeon Girls' Generation, Berikut Lineup Lengkap DWP 2024",
+   "publisher": "Sukabumi Update",
+   "published": "2024-12-08",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "5ed6453beb35912ca5d62f8b53faa792fc05832bd3849ad01a6d48001a1d0830",
+   "bytes": 2076
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.sukabumiupdate.com/musik/150892/ada-hyoyeon-girls-generation-berikut-lineup-lengkap-dwp-2024",
+    "fetchedAt": "2026-12-02",
+    "sha256": "5ed6453beb35912ca5d62f8b53faa792fc05832bd3849ad01a6d48001a1d0830"
+   }
+  ]
+ }
+}

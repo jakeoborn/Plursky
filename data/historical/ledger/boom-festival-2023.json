@@ -1,0 +1,51 @@
+{
+  "id": "boom-festival-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "raveradar.com.br",
+    "url": "https://www.raveradar.com.br/pt/events/boom-festival-2023",
+    "title": "Boom Festival 2023 — Rave Radar",
+    "publisher": "Rave Radar",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "eb9c2636caeb453b8e8149c930f6cf9129fef3aefdf294c5f3838c59d7623fdc",
+    "bytes": 3042
+  },
+  "printed": {
+    "days": {
+      "1": "Qui 20 Jul",
+      "2": "Sex 21 Jul",
+      "3": "Sáb 22 Jul",
+      "4": "Dom 23 Jul",
+      "5": "Seg 24 Jul",
+      "6": "Ter 25 Jul",
+      "7": "Qua 26 Jul"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "boom-festival",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-07-20..2023-07-27",
+    "evidence": "https://www.jn.pt/justica/artigo/detidas-112-pessoas-e-apreendidas-milhares-de-doses-de-droga-durante-o-boom-festival/17763287",
+    "published": "2023-08-01"
+  },
+  "note": "A Brazilian event listing's timetable by stage and day (set times are not kept), with no publication date on the page, taken from the search excerpt Exa returned; the excerpt leaves out some sets and most of the Sacred Fire and The Gardens, flags are dropped, and \"Eat Static Live by Eat Static\" and \"GMS & Dickster by G.M.S b2b Dickster\" are listed as Eat Static and GMS & Dickster.",
+  "emptyDays": [
+    "2023-07-27"
+  ],
+  "verified": {
+    "billings": 81,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Dance Temple",
+    "Alchemy Circle",
+    "Sacred Fire"
+  ],
+  "dropped": []
+}

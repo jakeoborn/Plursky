@@ -1,0 +1,43 @@
+{
+  "id": "kappa-futurfestival-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "radiowebitalia.it",
+    "url": "https://www.radiowebitalia.it/59504/in-news/eventi/manifestazioni-in-eventi/kappa-futurfestival-2015-ecco-la-line-up-completa.html",
+    "title": "Kappa FuturFestival 2015: ecco la line up completa",
+    "publisher": "Radio Web Italia",
+    "published": "2015-05-21",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "214a7ed49d2c7068f985a1ac5603776be36552f284bc97ee0df086fd474a6ad5",
+    "bytes": 4085
+  },
+  "printed": {
+    "days": {
+      "1": "SABATO 11 LUGLIO",
+      "2": "DOMENICA 12 LUGLIO"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-07-11..2015-07-12",
+    "evidence": "https://www.wired.it/play/musica/2015/07/15/kappa-futur-festival/",
+    "published": "2015-07-15"
+  },
+  "note": "Radio Web Italia article printing the lineup by day, as announced on 21 May 2015; later changes are not shown. Only the Bass Stage (Saturday) and Techno Stage (Sunday) acts carry a stage; group billings are kept as one act with their members in brackets, as printed.",
+  "verified": {
+    "billings": 28,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "BASS STAGE",
+    "TECHNO STAGE"
+  ],
+  "dropped": []
+}

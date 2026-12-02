@@ -1,0 +1,41 @@
+{
+  "id": "iii-points-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/iii-points-2019-full-lineup-by-day-sza-tyler-the-creator-asap-rocky-beach-house-10948775/",
+    "title": "III Points 2019 Daily Lineup Revealed",
+    "publisher": "Miami New Times",
+    "published": "2018-12-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "83af397747e18a02048662d665a79d8720ec76e5bb5ed3f7648e3a4943178646",
+    "bytes": 2916
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, February 15",
+      "2": "Saturday, February 16",
+      "3": "Sunday, February 17"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "iii-points",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-02-15..2019-02-17",
+    "evidence": "https://www.bocamag.com/festival-review-iii-points-2019-in-miami/",
+    "published": "2019-02-19"
+  },
+  "note": "Miami New Times's copy of the full daily lineup released on 11 December 2018; later changes are not shown. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 110,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

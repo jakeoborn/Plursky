@@ -1,0 +1,783 @@
+{
+ "id": "governors-ball-2022",
+ "festivalId": "governors-ball",
+ "name": "Governors Ball 2022",
+ "year": 2022,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-06-10",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2022-06-11",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2022-06-12",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "governors-ball-2022:plastic-picnic",
+   "name": "Plastic Picnic",
+   "key": "plastic-picnic",
+   "performers": [
+    "plastic-picnic"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:between-friends",
+   "name": "BETWEEN FRIENDS",
+   "key": "between-friends",
+   "performers": [
+    "between-friends"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:julia-wolf",
+   "name": "Julia Wolf",
+   "key": "julia-wolf",
+   "performers": [
+    "julia-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:aly-and-aj",
+   "name": "Aly & AJ",
+   "key": "aly-and-aj",
+   "performers": [
+    "aly-and-aj"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:paris-texas",
+   "name": "Paris Texas",
+   "key": "paris-texas",
+   "performers": [
+    "paris-texas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:samia",
+   "name": "Samia",
+   "key": "samia",
+   "performers": [
+    "samia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:blu-detiger",
+   "name": "Blu DeTiger",
+   "key": "blu-detiger",
+   "performers": [
+    "blu-detiger"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:coi-leray",
+   "name": "Coi Leray",
+   "key": "coi-leray",
+   "performers": [
+    "coi-leray"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:kaleena-zanders",
+   "name": "Kaleena Zanders",
+   "key": "kaleena-zanders",
+   "performers": [
+    "kaleena-zanders"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:beabadoobee",
+   "name": "Beabadoobee",
+   "key": "beabadoobee",
+   "performers": [
+    "beabadoobee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:channel-tres",
+   "name": "Channel Tres",
+   "key": "channel-tres",
+   "performers": [
+    "channel-tres"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:jpegmafia",
+   "name": "JPEGMAFIA",
+   "key": "jpegmafia",
+   "performers": [
+    "jpegmafia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:black-pumas",
+   "name": "Black Pumas",
+   "key": "black-pumas",
+   "performers": [
+    "black-pumas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:skepta",
+   "name": "Skepta",
+   "key": "skepta",
+   "performers": [
+    "skepta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:the-knocks",
+   "name": "The Knocks",
+   "key": "the-knocks",
+   "performers": [
+    "the-knocks"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:a-ap-ferg",
+   "name": "A$AP Ferg",
+   "key": "a-ap-ferg",
+   "performers": [
+    "a-ap-ferg"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:quinn-xcii",
+   "name": "Quinn XCII",
+   "key": "quinn-xcii",
+   "performers": [
+    "quinn-xcii"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:jack-harlow",
+   "name": "Jack Harlow",
+   "key": "jack-harlow",
+   "performers": [
+    "jack-harlow"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:louis-the-child",
+   "name": "Louis the Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:kid-cudi",
+   "name": "Kid Cudi",
+   "key": "kid-cudi",
+   "performers": [
+    "kid-cudi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:octavio-the-dweeb",
+   "name": "OCTAVIO the Dweeb",
+   "key": "octavio-the-dweeb",
+   "performers": [
+    "octavio-the-dweeb"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:dehd",
+   "name": "Dehd",
+   "key": "dehd",
+   "performers": [
+    "dehd"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:millington",
+   "name": "Millington",
+   "key": "millington",
+   "performers": [
+    "millington"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:almost-monday",
+   "name": "almost monday",
+   "key": "almost-monday",
+   "performers": [
+    "almost-monday"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:valley",
+   "name": "Valley",
+   "key": "valley",
+   "performers": [
+    "valley"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:tom-odell",
+   "name": "Tom Odell",
+   "key": "tom-odell",
+   "performers": [
+    "tom-odell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:benee",
+   "name": "BENEE",
+   "key": "benee",
+   "performers": [
+    "benee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:peach-tree-rascals",
+   "name": "Peach Tree Rascals",
+   "key": "peach-tree-rascals",
+   "performers": [
+    "peach-tree-rascals"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:gus-dapperton",
+   "name": "Gus Dapperton",
+   "key": "gus-dapperton",
+   "performers": [
+    "gus-dapperton"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:tove-lo",
+   "name": "Tove Lo",
+   "key": "tove-lo",
+   "performers": [
+    "tove-lo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:yg",
+   "name": "YG",
+   "key": "yg",
+   "performers": [
+    "yg"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:diesel-a-k-a-shaq",
+   "name": "Diesel a.k.a. Shaq",
+   "key": "diesel-a-k-a-shaq",
+   "performers": [
+    "diesel-a-k-a-shaq"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:still-woozy",
+   "name": "Still Woozy",
+   "key": "still-woozy",
+   "performers": [
+    "still-woozy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:chelsea-cutler",
+   "name": "Chelsea Cutler",
+   "key": "chelsea-cutler",
+   "performers": [
+    "chelsea-cutler"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:denzel-curry",
+   "name": "Denzel Curry",
+   "key": "denzel-curry",
+   "performers": [
+    "denzel-curry"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:joji",
+   "name": "Joji",
+   "key": "joji",
+   "performers": [
+    "joji"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:ashnikko",
+   "name": "Ashnikko",
+   "key": "ashnikko",
+   "performers": [
+    "ashnikko"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:flume",
+   "name": "Flume",
+   "key": "flume",
+   "performers": [
+    "flume"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:halsey",
+   "name": "Halsey",
+   "key": "halsey",
+   "performers": [
+    "halsey"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:jax",
+   "name": "Jax",
+   "key": "jax",
+   "performers": [
+    "jax"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:the-brummies",
+   "name": "The Brummies",
+   "key": "the-brummies",
+   "performers": [
+    "the-brummies"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:ken-car-on",
+   "name": "Ken Car$on",
+   "key": "ken-car-on",
+   "performers": [
+    "ken-car-on"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:del-water-gap",
+   "name": "Del Water Gap",
+   "key": "del-water-gap",
+   "performers": [
+    "del-water-gap"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:duckwrth",
+   "name": "Duckwrth",
+   "key": "duckwrth",
+   "performers": [
+    "duckwrth"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:soccer-mommy",
+   "name": "Soccer Mommy",
+   "key": "soccer-mommy",
+   "performers": [
+    "soccer-mommy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:j-i-d",
+   "name": "J.I.D.",
+   "key": "j-i-d",
+   "performers": [
+    "j-i-d"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:coin",
+   "name": "COIN",
+   "key": "coin",
+   "performers": [
+    "coin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:100-gecs",
+   "name": "100 gecs",
+   "key": "100-gecs",
+   "performers": [
+    "100-gecs"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:clairo",
+   "name": "Clairo",
+   "key": "clairo",
+   "performers": [
+    "clairo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:becky-g",
+   "name": "Becky G",
+   "key": "becky-g",
+   "performers": [
+    "becky-g"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:japanese-breakfast",
+   "name": "Japanese Breakfast",
+   "key": "japanese-breakfast",
+   "performers": [
+    "japanese-breakfast"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:glass-animals",
+   "name": "Glass Animals",
+   "key": "glass-animals",
+   "performers": [
+    "glass-animals"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:jazmine-sullivan",
+   "name": "Jazmine Sullivan",
+   "key": "jazmine-sullivan",
+   "performers": [
+    "jazmine-sullivan"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:j-cole",
+   "name": "J. Cole",
+   "key": "j-cole",
+   "performers": [
+    "j-cole"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2022:playboi-carti",
+   "name": "Playboi Carti",
+   "key": "playboi-carti",
+   "performers": [
+    "playboi-carti"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "vulture.com",
+   "url": "https://www.vulture.com/2022/06/gov-ball-2022-review-every-performance.html",
+   "title": "A Review of Every Single Act at Gov Ball 2022",
+   "publisher": "Vulture",
+   "published": "2022-06-15",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6e1def33a1152226bfe9e21b996bc00b0790d06ac4f8cfce5faf7681086b3e43",
+   "bytes": 20826
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.vulture.com/2022/06/gov-ball-2022-review-every-performance.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "6e1def33a1152226bfe9e21b996bc00b0790d06ac4f8cfce5faf7681086b3e43"
+   }
+  ]
+ }
+}

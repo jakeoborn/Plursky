@@ -1,0 +1,775 @@
+{
+ "id": "dwp-2025",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2025",
+ "year": 2025,
+ "timezone": "Asia/Makassar",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-12-12",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2025-12-13",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2025-12-14",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2025:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:hugel",
+   "name": "Hugel",
+   "key": "hugel",
+   "performers": [
+    "hugel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:odd-mob",
+   "name": "Odd Mob",
+   "key": "odd-mob",
+   "performers": [
+    "odd-mob"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:space-92",
+   "name": "Space 92",
+   "key": "space-92",
+   "performers": [
+    "space-92"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:b455",
+   "name": "B455",
+   "key": "b455",
+   "performers": [
+    "b455"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:blijbeast",
+   "name": "Blijbeast",
+   "key": "blijbeast",
+   "performers": [
+    "blijbeast"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:brett-allen",
+   "name": "Brett Allen",
+   "key": "brett-allen",
+   "performers": [
+    "brett-allen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:deokeyz",
+   "name": "Deokeyz",
+   "key": "deokeyz",
+   "performers": [
+    "deokeyz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:gil-glaze",
+   "name": "Gil Glaze",
+   "key": "gil-glaze",
+   "performers": [
+    "gil-glaze"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:hbrp",
+   "name": "HBRP",
+   "key": "hbrp",
+   "performers": [
+    "hbrp"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:liquid-silva-x-mukarakat",
+   "name": "Liquid Silva x Mukarakat",
+   "key": "liquid-silva-x-mukarakat",
+   "performers": [
+    "liquid-silva-x-mukarakat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:nikki-frazetta",
+   "name": "Nikki Frazetta",
+   "key": "nikki-frazetta",
+   "performers": [
+    "nikki-frazetta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:rey-putra",
+   "name": "Rey Putra",
+   "key": "rey-putra",
+   "performers": [
+    "rey-putra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:ride-x-misslee",
+   "name": "Ride x Misslee",
+   "key": "ride-x-misslee",
+   "performers": [
+    "ride-x-misslee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:sihk-b2b-oschie",
+   "name": "SIHK b2b Oschie",
+   "key": "sihk-b2b-oschie",
+   "performers": [
+    "sihk",
+    "oschie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:sphinix",
+   "name": "Sphinix",
+   "key": "sphinix",
+   "performers": [
+    "sphinix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:tomsky",
+   "name": "Tomsky",
+   "key": "tomsky",
+   "performers": [
+    "tomsky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:moji-b2b-tane",
+   "name": "Moji b2b Tane",
+   "key": "moji-b2b-tane",
+   "performers": [
+    "moji",
+    "tane"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:w-w",
+   "name": "W.W",
+   "key": "w-w",
+   "performers": [
+    "w-w"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:charlotte-de-witte",
+   "name": "Charlotte de Witte",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:dubvision-b2b-matisse-and-sadko-b2b-third-party",
+   "name": "DubVision b2b Matisse & Sadko b2b Third Party",
+   "key": "dubvision-b2b-matisse-and-sadko-b2b-third-party",
+   "performers": [
+    "dubvision",
+    "matisse-and-sadko",
+    "third-party"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:dipha-barus",
+   "name": "Dipha Barus",
+   "key": "dipha-barus",
+   "performers": [
+    "dipha-barus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:nifra",
+   "name": "Nifra",
+   "key": "nifra",
+   "performers": [
+    "nifra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:paul-van-dyk",
+   "name": "Paul Van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:sander-van-doorn",
+   "name": "Sander van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:whisnu-santika",
+   "name": "Whisnu Santika",
+   "key": "whisnu-santika",
+   "performers": [
+    "whisnu-santika"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:broertjes",
+   "name": "Broertjes",
+   "key": "broertjes",
+   "performers": [
+    "broertjes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:dj-roots",
+   "name": "DJ Roots",
+   "key": "dj-roots",
+   "performers": [
+    "dj-roots"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:dj-ten",
+   "name": "DJ Ten",
+   "key": "dj-ten",
+   "performers": [
+    "dj-ten"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:east-blake-x-robstee",
+   "name": "East Blake x Robstee",
+   "key": "east-blake-x-robstee",
+   "performers": [
+    "east-blake-x-robstee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:evan-virgan",
+   "name": "Evan Virgan",
+   "key": "evan-virgan",
+   "performers": [
+    "evan-virgan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:gish",
+   "name": "Gish",
+   "key": "gish",
+   "performers": [
+    "gish"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:jabi",
+   "name": "Jabi",
+   "key": "jabi",
+   "performers": [
+    "jabi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:kimm",
+   "name": "Kimm",
+   "key": "kimm",
+   "performers": [
+    "kimm"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:ltn",
+   "name": "LTN",
+   "key": "ltn",
+   "performers": [
+    "ltn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:rba",
+   "name": "RBA",
+   "key": "rba",
+   "performers": [
+    "rba"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:stan",
+   "name": "Stan",
+   "key": "stan",
+   "performers": [
+    "stan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:xyra",
+   "name": "XYRA",
+   "key": "xyra",
+   "performers": [
+    "xyra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:sammy-virji",
+   "name": "Sammy Virji",
+   "key": "sammy-virji",
+   "performers": [
+    "sammy-virji"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:cyril",
+   "name": "Cyril",
+   "key": "cyril",
+   "performers": [
+    "cyril"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:u-uke-yuk1matsu",
+   "name": "¥ØU$UKE YUK1MATSU",
+   "key": "u-uke-yuk1matsu",
+   "performers": [
+    "u-uke-yuk1matsu"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:adnan-veron",
+   "name": "Adnan Veron",
+   "key": "adnan-veron",
+   "performers": [
+    "adnan-veron"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:devarra",
+   "name": "Devarra",
+   "key": "devarra",
+   "performers": [
+    "devarra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:flip-farb",
+   "name": "Flip Farb",
+   "key": "flip-farb",
+   "performers": [
+    "flip-farb"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:fvder",
+   "name": "FVDER",
+   "key": "fvder",
+   "performers": [
+    "fvder"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:jayjax",
+   "name": "Jayjax",
+   "key": "jayjax",
+   "performers": [
+    "jayjax"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:jody-mhr",
+   "name": "Jody MHR",
+   "key": "jody-mhr",
+   "performers": [
+    "jody-mhr"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:k3nli",
+   "name": "K3NLI",
+   "key": "k3nli",
+   "performers": [
+    "k3nli"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:lukas-and-frank-live-mansa",
+   "name": "Lukas and Frank (LIVE MANSA)",
+   "key": "lukas-and-frank-live-mansa",
+   "performers": [
+    "lukas-and-frank-live-mansa"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:ozan-dede",
+   "name": "Ozan Dede",
+   "key": "ozan-dede",
+   "performers": [
+    "ozan-dede"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:thincut",
+   "name": "Thincut",
+   "key": "thincut",
+   "performers": [
+    "thincut"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2025:yaksa-b2b-tjo",
+   "name": "Yaksa b2b TJO",
+   "key": "yaksa-b2b-tjo",
+   "performers": [
+    "yaksa",
+    "tjo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "detik.com",
+   "url": "https://www.detik.com/bali/berita/d-8254757/dwp-2025-di-bali-lineup-jadwal-harga-tiket-dan-cara-membeli",
+   "title": "DWP 2025 di Bali: Lineup, Jadwal, Harga Tiket, dan Cara Membeli",
+   "publisher": "detikBali",
+   "published": "2025-12-12",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "c7e593407301fc2c825769a9cfb66f4850fd3018aee69d1f2a76332ebb1d1c5c",
+   "bytes": 4246
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.detik.com/bali/berita/d-8254757/dwp-2025-di-bali-lineup-jadwal-harga-tiket-dan-cara-membeli",
+    "fetchedAt": "2026-12-02",
+    "sha256": "c7e593407301fc2c825769a9cfb66f4850fd3018aee69d1f2a76332ebb1d1c5c"
+   }
+  ]
+ }
+}

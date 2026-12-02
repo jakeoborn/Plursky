@@ -1,0 +1,41 @@
+{
+  "id": "kappa-futurfestival-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "billboard.it",
+    "url": "https://billboard.it/eventi/kappa-futurfestival-line-up-definitiva/2022/03/0885331/",
+    "title": "Kappa FuturFestival, annunciata la line up definitiva",
+    "publisher": "Billboard Italia",
+    "published": "2022-03-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0aa5dab15fbbd42e9647a4ee1e63b64bca447d8a32a152a5067534232a728e19",
+    "bytes": 3386
+  },
+  "printed": {
+    "days": {
+      "1": "Venerdì 1 luglio",
+      "2": "Sabato 2 luglio",
+      "3": "Domenica 3 luglio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-07-01..2022-07-03",
+    "evidence": "https://www.ansa.it/piemonte/notizie/2022/07/04/kappa-futurfestival-85.000-persone-a-torino-da-105-nazioni_e333ca2d-3cb3-4032-8f9a-b1a2a8758243.html",
+    "published": "2022-07-04"
+  },
+  "note": "Billboard Italia article printing the final lineup split by day, as announced on 8 March 2022; later changes are not shown. No stages printed. Names the article joins with \" I \" (e.g. Camelphat I Craig Richards) and the acts of the Nyege Nyege showcase are listed separately.",
+  "verified": {
+    "billings": 61,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

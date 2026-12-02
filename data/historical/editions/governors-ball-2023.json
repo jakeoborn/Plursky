@@ -1,0 +1,894 @@
+{
+ "id": "governors-ball-2023",
+ "festivalId": "governors-ball",
+ "name": "Governors Ball 2023",
+ "year": 2023,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-06-09",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2023-06-10",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2023-06-11",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "governors-ball-2023:govballnyc-stage",
+   "name": "GovBallNYC Stage"
+  },
+  {
+   "id": "governors-ball-2023:gopuff-stage",
+   "name": "GoPuff Stage"
+  },
+  {
+   "id": "governors-ball-2023:bacardi-stage",
+   "name": "Bacardi Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "governors-ball-2023:kaycyy",
+   "name": "Kaycyy",
+   "key": "kaycyy",
+   "performers": [
+    "kaycyy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:school-of-rock-queens",
+   "name": "School Of Rock Queens",
+   "key": "school-of-rock-queens",
+   "performers": [
+    "school-of-rock-queens"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:maxo-kream",
+   "name": "Maxo Kream",
+   "key": "maxo-kream",
+   "performers": [
+    "maxo-kream"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:saba",
+   "name": "Saba",
+   "key": "saba",
+   "performers": [
+    "saba"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:pj-morton",
+   "name": "PJ Morton",
+   "key": "pj-morton",
+   "performers": [
+    "pj-morton"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:alexander-23",
+   "name": "Alexander 23",
+   "key": "alexander-23",
+   "performers": [
+    "alexander-23"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:michelle",
+   "name": "Michelle",
+   "key": "michelle",
+   "performers": [
+    "michelle"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:eladio-carrion",
+   "name": "Eladio Carrión",
+   "key": "eladio-carrion",
+   "performers": [
+    "eladio-carrion"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:070-shake",
+   "name": "070 Shake",
+   "key": "070-shake",
+   "performers": [
+    "070-shake"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:tai-verdes",
+   "name": "Tai Verdes",
+   "key": "tai-verdes",
+   "performers": [
+    "tai-verdes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:joey-badass",
+   "name": "Joey Badass",
+   "key": "joey-badass",
+   "performers": [
+    "joey-badass"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:remi-wolf",
+   "name": "Remi Wolf",
+   "key": "remi-wolf",
+   "performers": [
+    "remi-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:haim",
+   "name": "Haim",
+   "key": "haim",
+   "performers": [
+    "haim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:ice-spice",
+   "name": "Ice Spice",
+   "key": "ice-spice",
+   "performers": [
+    "ice-spice"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:metro-boomin",
+   "name": "Metro Boomin",
+   "key": "metro-boomin",
+   "performers": [
+    "metro-boomin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:kim-petras",
+   "name": "Kim Petras",
+   "key": "kim-petras",
+   "performers": [
+    "kim-petras"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:lil-uzi-vert",
+   "name": "Lil Uzi Vert",
+   "key": "lil-uzi-vert",
+   "performers": [
+    "lil-uzi-vert"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:lizzo",
+   "name": "Lizzo",
+   "key": "lizzo",
+   "performers": [
+    "lizzo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:the-amazons",
+   "name": "The Amazons",
+   "key": "the-amazons",
+   "performers": [
+    "the-amazons"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:zolita",
+   "name": "Zolita",
+   "key": "zolita",
+   "performers": [
+    "zolita"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:flipturn",
+   "name": "Flipturn",
+   "key": "flipturn",
+   "performers": [
+    "flipturn"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:lovejoy",
+   "name": "Lovejoy",
+   "key": "lovejoy",
+   "performers": [
+    "lovejoy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:sarah-kinsley",
+   "name": "Sarah Kinsley",
+   "key": "sarah-kinsley",
+   "performers": [
+    "sarah-kinsley"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:evan-giia",
+   "name": "Evan Giia",
+   "key": "evan-giia",
+   "performers": [
+    "evan-giia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:suki-waterhouse",
+   "name": "Suki Waterhouse",
+   "key": "suki-waterhouse",
+   "performers": [
+    "suki-waterhouse"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:kennyhoopla",
+   "name": "Kennyhoopla",
+   "key": "kennyhoopla",
+   "performers": [
+    "kennyhoopla"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:syd",
+   "name": "Syd",
+   "key": "syd",
+   "performers": [
+    "syd"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:amber-mark",
+   "name": "Amber Mark",
+   "key": "amber-mark",
+   "performers": [
+    "amber-mark"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:koffee",
+   "name": "Koffee",
+   "key": "koffee",
+   "performers": [
+    "koffee"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:snail-mail",
+   "name": "Snail Mail",
+   "key": "snail-mail",
+   "performers": [
+    "snail-mail"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:rina-sawayama",
+   "name": "Rina Sawayama",
+   "key": "rina-sawayama",
+   "performers": [
+    "rina-sawayama"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:finneas",
+   "name": "Finneas",
+   "key": "finneas",
+   "performers": [
+    "finneas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:kenny-beats",
+   "name": "Kenny Beats",
+   "key": "kenny-beats",
+   "performers": [
+    "kenny-beats"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:aespa",
+   "name": "Aespa",
+   "key": "aespa",
+   "performers": [
+    "aespa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:oliver-tree",
+   "name": "Oliver Tree",
+   "key": "oliver-tree",
+   "performers": [
+    "oliver-tree"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:lauv",
+   "name": "Lauv",
+   "key": "lauv",
+   "performers": [
+    "lauv"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:lil-baby",
+   "name": "Lil Baby",
+   "key": "lil-baby",
+   "performers": [
+    "lil-baby"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:odesza",
+   "name": "Odesza",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:haiku-hands",
+   "name": "Haiku Hands",
+   "key": "haiku-hands",
+   "performers": [
+    "haiku-hands"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:phatjazz",
+   "name": "PhatJazz",
+   "key": "phatjazz",
+   "performers": [
+    "phatjazz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:ella-jane",
+   "name": "Ella Jane",
+   "key": "ella-jane",
+   "performers": [
+    "ella-jane"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:school-of-rock-brooklyn",
+   "name": "School Of Rock Brooklyn",
+   "key": "school-of-rock-brooklyn",
+   "performers": [
+    "school-of-rock-brooklyn"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:charlie-burg",
+   "name": "Charlie Burg",
+   "key": "charlie-burg",
+   "performers": [
+    "charlie-burg"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:coast-contra",
+   "name": "Coast Contra",
+   "key": "coast-contra",
+   "performers": [
+    "coast-contra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:cat-burns",
+   "name": "Cat Burns",
+   "key": "cat-burns",
+   "performers": [
+    "cat-burns"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:phony-ppl",
+   "name": "Phony Ppl",
+   "key": "phony-ppl",
+   "performers": [
+    "phony-ppl"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:maude-latour",
+   "name": "Maude Latour",
+   "key": "maude-latour",
+   "performers": [
+    "maude-latour"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:black-midi",
+   "name": "Black Midi",
+   "key": "black-midi",
+   "performers": [
+    "black-midi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:pinkpantheress",
+   "name": "PinkPantheress",
+   "key": "pinkpantheress",
+   "performers": [
+    "pinkpantheress"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:sabrina-claudio",
+   "name": "Sabrina Claudio",
+   "key": "sabrina-claudio",
+   "performers": [
+    "sabrina-claudio"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:central-cee",
+   "name": "Central Cee",
+   "key": "central-cee",
+   "performers": [
+    "central-cee"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:tems",
+   "name": "Tems",
+   "key": "tems",
+   "performers": [
+    "tems"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:pusha-t",
+   "name": "Pusha T",
+   "key": "pusha-t",
+   "performers": [
+    "pusha-t"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:sofi-tucker",
+   "name": "Sofi Tucker",
+   "key": "sofi-tucker",
+   "performers": [
+    "sofi-tucker"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:giveon",
+   "name": "Giveon",
+   "key": "giveon",
+   "performers": [
+    "giveon"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:lil-nas-x",
+   "name": "Lil Nas X",
+   "key": "lil-nas-x",
+   "performers": [
+    "lil-nas-x"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:gopuff-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:girl-in-red",
+   "name": "Girl In Red",
+   "key": "girl-in-red",
+   "performers": [
+    "girl-in-red"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:bacardi-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2023:kendrick-lamar",
+   "name": "Kendrick Lamar",
+   "key": "kendrick-lamar",
+   "performers": [
+    "kendrick-lamar"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "governors-ball-2023:govballnyc-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "uproxx.com",
+   "url": "https://uproxx.com/music/governors-ball-set-times-2023/",
+   "title": "Here Are The Governors Ball Set Times For 2023",
+   "publisher": "Uproxx",
+   "published": "2023-06-09",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "b76321c05d2e87d2a5f3428f2c8a61a1bbda85c93495c953616b8ebced96eb32",
+   "bytes": 3389
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://uproxx.com/music/governors-ball-set-times-2023/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b76321c05d2e87d2a5f3428f2c8a61a1bbda85c93495c953616b8ebced96eb32"
+   }
+  ]
+ }
+}
