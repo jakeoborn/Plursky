@@ -1928,6 +1928,11 @@ function _festivalEventDates(cfg) {
     start: ymd(x[1], x[2], x[3]),
     end: ymd(x[4], x[5], x[6])
   };
+  var xm = /^([A-Z][a-z]{2}) (\d+) ?[–-] ?([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
+  if (xm && MONTHS[xm[1]] && MONTHS[xm[3]] && MONTHS[xm[1]] < MONTHS[xm[3]]) return {
+    start: ymd(xm[1], xm[2], xm[5]),
+    end: ymd(xm[3], xm[4], xm[5])
+  };
   var one = /^([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
   if (one && MONTHS[one[1]]) return {
     start: ymd(one[1], one[2], one[3]),
