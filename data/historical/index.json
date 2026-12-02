@@ -5112,6 +5112,150 @@
    }
   },
   {
+   "id": "lost-lands-2025",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2025",
+   "year": 2025,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-09-19",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-09-20",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-09-21",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 179,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2024",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2024",
+   "year": 2024,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-09-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-09-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-09-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 180,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2023",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2023",
+   "year": 2023,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-09-22",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-09-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-09-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 175,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2022",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2022",
+   "year": 2022,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-09-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-09-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-09-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 160,
+    "sets": 0
+   }
+  },
+  {
    "id": "movement-2025",
    "festivalId": "movement",
    "festivalName": "Movement",

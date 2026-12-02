@@ -1,0 +1,90 @@
+{
+  "lost-lands-2025": {
+    "festivalId": "lost-lands",
+    "name": "Lost Lands 2025",
+    "year": 2025,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-09-19",
+        "Friday"
+      ],
+      [
+        "2025-09-20",
+        "Saturday"
+      ],
+      [
+        "2025-09-21",
+        "Sunday"
+      ]
+    ]
+  },
+  "lost-lands-2024": {
+    "festivalId": "lost-lands",
+    "name": "Lost Lands 2024",
+    "year": 2024,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-09-20",
+        "Friday"
+      ],
+      [
+        "2024-09-21",
+        "Saturday"
+      ],
+      [
+        "2024-09-22",
+        "Sunday"
+      ]
+    ]
+  },
+  "lost-lands-2023": {
+    "festivalId": "lost-lands",
+    "name": "Lost Lands 2023",
+    "year": 2023,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-09-22",
+        "Friday"
+      ],
+      [
+        "2023-09-23",
+        "Saturday"
+      ],
+      [
+        "2023-09-24",
+        "Sunday"
+      ]
+    ]
+  },
+  "lost-lands-2022": {
+    "festivalId": "lost-lands",
+    "name": "Lost Lands 2022",
+    "year": 2022,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-09-23",
+        "Friday"
+      ],
+      [
+        "2022-09-24",
+        "Saturday"
+      ],
+      [
+        "2022-09-25",
+        "Sunday"
+      ]
+    ]
+  }
+}
