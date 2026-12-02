@@ -117,7 +117,7 @@ create table if not exists paywall_events (
   product_id  text check (product_id is null or product_id ~ '^[a-z0-9_.]{1,80}$'),
   offer_id    text check (offer_id is null or offer_id ~ '^[a-z0-9_.]{1,40}$'),
   platform    text not null check (platform in ('ios','web')),
-  app_version text check (app_version is null or app_version ~ '^v[0-9]{1,5}$'),
+  app_version text check (app_version is null or app_version ~ '^v([0-9]{1,5}|[0-9a-f]{10})$'),
   created_at  timestamptz not null default now()
 );
 create index if not exists paywall_events_ts_idx on paywall_events (created_at desc);
@@ -159,7 +159,7 @@ function _paywallEventRow(event, { surface, productId, offerId } = {}) {
   const s = _paywallSlug(surface);
   if (!s) return null;
   const id = v => (typeof v === "string" && /^[a-z0-9_.]{1,80}$/.test(v) ? v : null);
-  const ver = typeof APP_VERSION === "string" && /^v\d{1,5}$/.test(APP_VERSION) ? APP_VERSION : null;
+  const ver = typeof APP_VERSION === "string" && /^v(?:\d{1,5}|[0-9a-f]{10})$/.test(APP_VERSION) ? APP_VERSION : null;
   const offer = id(offerId);
   return {
     event, surface: s,

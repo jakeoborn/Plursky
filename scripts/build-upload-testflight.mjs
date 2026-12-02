@@ -245,11 +245,12 @@ const cleanup = () => {
 process.on("exit", cleanup);
 say(`building ${REF} @ ${sha} in ${WT}`);
 
-const webVer = (fs.readFileSync(path.join(WT, "index.html"), "utf8").match(/\?v=v?(\d+)/) || [])[1] || "?";
 
 // ── 2. web bundle → native project ──────────────────────────────────────────
 run("npm-ci", "npm", ["ci"], WT);
 run("web-build", "node", ["scripts/build.mjs"], WT);
+// build.mjs stamps the content-hash version into dist/; that is the version shipped.
+const webVer = (fs.readFileSync(path.join(WT, "dist", "index.html"), "utf8").match(/const APP_VERSION = '(v[0-9a-f]+)'/) || [])[1] || "?";
 run("cap-sync", "npx", ["cap", "sync", "ios"], WT);
 // The full gate on the exact tree being shipped, after the bundle is built and
 // before anything is archived. A red gate stops the run; there is no bypass.
@@ -295,7 +296,7 @@ pbx = pbx
   .replace(/MARKETING_VERSION = [\d.]+;/g, `MARKETING_VERSION = ${marketing};`)
   .replace(/CURRENT_PROJECT_VERSION = \d+;/g, `CURRENT_PROJECT_VERSION = ${build};`);
 fs.writeFileSync(PBX, pbx);
-say(`version ${marketing} (${build}) · web v${webVer}`);
+say(`version ${marketing} (${build}) · web ${webVer}`);
 
 // ── 4. archive ──────────────────────────────────────────────────────────────
 // A real run archives where Xcode Organizer lists it; a dry run's provisional
@@ -368,7 +369,7 @@ if (problems.length) die(`internal-only guard: ${marketing} (${build}) — ${pro
 say(`internal-only guard: ${marketing} (${build}) is in ${buildGroups.length} group(s), none external`);
 
 console.log(`\n✓ Plursky ${marketing} (${build}) is in App Store Connect — ${state}`);
-console.log(`  source ${REF} @ ${sha} · web v${webVer}`);
+console.log(`  source ${REF} @ ${sha} · web ${webVer}`);
 console.log(`  archive ${ARCHIVE}`);
 console.log(`  logs    ${LOG_DIR}`);
 if (marketing !== mkts[0] || build !== Number(blds[0])) {

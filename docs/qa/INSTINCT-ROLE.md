@@ -81,12 +81,9 @@ Every flip verdict states, explicitly:
    installs will land on after the flip, and what it displaces. (Worked example:
    the Portola flip moved fresh installs from ACL Oct 2 to Portola Sep 26,
    until Sep 27.)
-3. **Cache-bust collision / re-bump check.** A merged flip consumes a version
-   number. Any in-flight branch that bumped to the same version is now
-   colliding — shipped vs unshipped builds with one version, so cached clients
-   never fetch the second. Name the colliding branches; they re-bump via
-   `bump.mjs --next` (never hand-sed). (Worked example: qaMode re-bumped
-   v283 → v284 after #106 took v283.)
+3. **Cache-bust version.** Retired as a check: the deploy stamps the version
+   from the app's content (RELEASE.md §2), so two branches can no longer claim
+   the same number. Flag any branch that writes a `vNNN` by hand.
 4. **Generated-page regeneration.** A flip changes what the crawlable
    `/f/<id>/` pages and sitemap on plursky.com should say, and nothing re-runs
    the generator on its own. After any registry flip, re-run

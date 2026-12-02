@@ -163,12 +163,13 @@ export function liveSources({ handoffDir, inboxStore, inboxKey }) {
     out.push(guard("main", () => {
       if (!fetched) throw new Error("git fetch origin main failed; origin/main may be stale");
       const sha = git(["rev-parse", "origin/main"]);
-      const ver = (git(["show", "origin/main:sw.js"]).match(/APP_VER\s*=\s*'(v\d+)'/) || [])[1];
+      const ver = (git(["show", "origin/main:sw.js"]).match(/APP_VER\s*=\s*'(v[0-9a-f]+)'/) || [])[1];
       const pbx = git(["show", "origin/main:ios/App/App.xcodeproj/project.pbxproj"]);
       const mv = (pbx.match(/MARKETING_VERSION = ([\d.]+);/) || [])[1];
       const bn = (pbx.match(/CURRENT_PROJECT_VERSION = (\d+);/) || [])[1];
       if (!ver || !mv) throw new Error("version not found on origin/main");
-      return { line: `main \`${short(sha)}\` · web ${ver} (sw.js) · native ${mv} (${bn}) per pbxproj on main` };
+      const web = ver === "v0000000000" ? "web version stamped at deploy" : `web ${ver} (sw.js)`;
+      return { line: `main \`${short(sha)}\` · ${web} · native ${mv} (${bn}) per pbxproj on main` };
     }));
     out.push(guard("open PRs", () => {
       const prs = gh(["pr", "list", "--state", "open", "--limit", "100", "--json", "number,headRefOid,isDraft,baseRefName"])

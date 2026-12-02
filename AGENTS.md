@@ -114,11 +114,11 @@ describe it in full: that is what the "born from" comments are for.
    (`#root` has children, key fns are `typeof function`) **+** a screenshot for
    UI changes. (Claude Code has a `plursky-verify` skill for exactly this.)
 
-3. **Cache-bust `vNNN` moves in lockstep.** On any *shipped JS change*, bump the
-   version across **`index.html` + `sw.js` + `app.jsx`** together (sed one-liner
-   in `RELEASE.md`). A new `.jsx` file must be added to **both** the
-   `index.html` `<script>` tags **and** the `sw.js` precache list. Docs-only
-   changes (like this file) do **not** bump the version.
+3. **The cache-bust version is stamped at deploy.** The repo keeps the
+   placeholder `v0000000000`; the Pages deploy and `scripts/build.mjs` replace
+   it with a hash of the app shell, so nobody bumps a `vNNN` by hand (RELEASE.md
+   §2). A new `.jsx` file must be added to **both** the `index.html` `<script>`
+   tags **and** the `sw.js` precache list (each with `?v=`).
 
 4. **No bundler — everything is global across `<script>`s.** Top-level
    `function`/`const` declarations become global; cross-file calls work by bare
@@ -153,8 +153,7 @@ Full ship flow + the pre-submit checklist live in **`RELEASE.md`**.
 ## 4. Definition of done
 
 A change is "done" when: source `.jsx` edited → verify gate passed (Babel +
-mount probe + screenshot) → `vNNN` bumped in lockstep (if it's a shipped JS
-change) → committed to `main` → (for iOS) `build.mjs` + `cap sync ios` run.
+mount probe + screenshot) → committed to `main` → (for iOS) `build.mjs` + `cap sync ios` run.
 Reporting status = stating what was *measured on the artifact*, not what was
 intended.
 
@@ -177,7 +176,6 @@ folder, **not a git repo** — so nothing in it is readable by a lane. If a lane
 needs to read it, it has to become a real private GitHub repo first; until
 then, treat "private" as "founder's eyes on this machine only".
 
-Docs-only, so no `vNNN` bump (§2 rule 3).
 
 ### Builder contract (issue #300, Jake approved 2026-10-12 and 2026-11-22)
 

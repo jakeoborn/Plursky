@@ -30,9 +30,11 @@ plursky.com on **push to main**, but reach iOS only on a rebuild
 (`node scripts/build.mjs && npx cap sync ios`). Don't assume a web fix is on
 iOS. See RELEASE.md.
 
-## 4. Cache-bust `vNNN` moves in lockstep
-Bump across `index.html` + `sw.js` + `app.jsx` together (sed one-liner in
-RELEASE.md) on any shipped JS change. A NEW `.jsx` file must be added to
+## 4. The cache-bust version is stamped at deploy, never bumped by hand
+The repo carries the placeholder `v0000000000` in `index.html`, `sw.js`,
+`app.jsx` and `build/app.js`. The Pages deploy and `scripts/build.mjs` replace it
+with a hash of the app shell, so leave it alone: no `vNNN` bumps
+(`node scripts/bump.mjs --check` fails on a hand-written one). A NEW `.jsx` file must be added to
 **both** the `index.html` `<script>` tags **and** the `sw.js` LOCAL precache
 list (each with `?v=`), and must load **before `spotify.jsx`**.
 
