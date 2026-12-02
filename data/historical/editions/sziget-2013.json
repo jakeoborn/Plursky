@@ -1,0 +1,1454 @@
+{
+ "id": "sziget-2013",
+ "festivalId": "sziget",
+ "name": "Sziget 2013",
+ "year": 2013,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-08-07",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2013-08-08",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2013-08-09",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2013-08-10",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2013-08-11",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "sziget-2013:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "sziget-2013:arena-tent",
+   "name": "Arena Tent"
+  },
+  {
+   "id": "sziget-2013:a38-stage",
+   "name": "A38 stage"
+  },
+  {
+   "id": "sziget-2013:world-music-stage",
+   "name": "World Music Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "sziget-2013:alex-clare",
+   "name": "Alex Clare",
+   "key": "alex-clare",
+   "performers": [
+    "alex-clare"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:die-arzte",
+   "name": "Die Arzte",
+   "key": "die-arzte",
+   "performers": [
+    "die-arzte"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:nick-cave-and-the-bad-seeds",
+   "name": "Nick Cave & The Bad Seeds",
+   "key": "nick-cave-and-the-bad-seeds",
+   "performers": [
+    "nick-cave-and-the-bad-seeds"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:skunk-anansie",
+   "name": "Skunk Anansie",
+   "key": "skunk-anansie",
+   "performers": [
+    "skunk-anansie"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:afterhours",
+   "name": "Afterhours",
+   "key": "afterhours",
+   "performers": [
+    "afterhours"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:blaudzun",
+   "name": "Blaudzun",
+   "key": "blaudzun",
+   "performers": [
+    "blaudzun"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:deichkind",
+   "name": "Deichkind",
+   "key": "deichkind",
+   "performers": [
+    "deichkind"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:oscar-mulero",
+   "name": "Oscar Mulero",
+   "key": "oscar-mulero",
+   "performers": [
+    "oscar-mulero"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:the-joy-formidable",
+   "name": "The Joy Formidable",
+   "key": "the-joy-formidable",
+   "performers": [
+    "the-joy-formidable"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:bat-for-lashes",
+   "name": "Bat For Lashes",
+   "key": "bat-for-lashes",
+   "performers": [
+    "bat-for-lashes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:everything-everything",
+   "name": "Everything Everything",
+   "key": "everything-everything",
+   "performers": [
+    "everything-everything"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:feed-me-dj-set",
+   "name": "Feed Me (DJ Set)",
+   "key": "feed-me-dj-set",
+   "performers": [
+    "feed-me-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:flogging-molly",
+   "name": "Flogging Molly",
+   "key": "flogging-molly",
+   "performers": [
+    "flogging-molly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:hoffmaestro",
+   "name": "Hoffmaestro",
+   "key": "hoffmaestro",
+   "performers": [
+    "hoffmaestro"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:totally-enormous-extinct-dinosaurs",
+   "name": "Totally Enormous Extinct Dinosaurs",
+   "key": "totally-enormous-extinct-dinosaurs",
+   "performers": [
+    "totally-enormous-extinct-dinosaurs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:csik-band",
+   "name": "Csik Band",
+   "key": "csik-band",
+   "performers": [
+    "csik-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:dubioza-kolektiv",
+   "name": "Dubioza Kolektiv",
+   "key": "dubioza-kolektiv",
+   "performers": [
+    "dubioza-kolektiv"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:la-pegatina",
+   "name": "La Pegatina",
+   "key": "la-pegatina",
+   "performers": [
+    "la-pegatina"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:moana-and-the-tribe",
+   "name": "Moana and the Tribe",
+   "key": "moana-and-the-tribe",
+   "performers": [
+    "moana-and-the-tribe"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:tako-lako",
+   "name": "Tako Lako",
+   "key": "tako-lako",
+   "performers": [
+    "tako-lako"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:biffy-clyro",
+   "name": "Biffy Clyro",
+   "key": "biffy-clyro",
+   "performers": [
+    "biffy-clyro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:dizzee-rascal",
+   "name": "Dizzee Rascal",
+   "key": "dizzee-rascal",
+   "performers": [
+    "dizzee-rascal"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:regina-spektor",
+   "name": "Regina Spektor",
+   "key": "regina-spektor",
+   "performers": [
+    "regina-spektor"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:ska-p",
+   "name": "Ska-P",
+   "key": "ska-p",
+   "performers": [
+    "ska-p"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:nero",
+   "name": "Nero",
+   "key": "nero",
+   "performers": [
+    "nero"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:bad-religion",
+   "name": "Bad Religion",
+   "key": "bad-religion",
+   "performers": [
+    "bad-religion"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:donots",
+   "name": "Donots",
+   "key": "donots",
+   "performers": [
+    "donots"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:dop",
+   "name": "dOP",
+   "key": "dop",
+   "performers": [
+    "dop"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:dub-fx",
+   "name": "Dub FX",
+   "key": "dub-fx",
+   "performers": [
+    "dub-fx"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:michael-kiwanuka",
+   "name": "Michael Kiwanuka",
+   "key": "michael-kiwanuka",
+   "performers": [
+    "michael-kiwanuka"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:triggerfinger",
+   "name": "Triggerfinger",
+   "key": "triggerfinger",
+   "performers": [
+    "triggerfinger"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:wax-tailor",
+   "name": "Wax Tailor",
+   "key": "wax-tailor",
+   "performers": [
+    "wax-tailor"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:pannonia-all-stars-ska-orchestra",
+   "name": "Pannonia All-Stars Ska Orchestra",
+   "key": "pannonia-all-stars-ska-orchestra",
+   "performers": [
+    "pannonia-all-stars-ska-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:parno-graszt-and-latcho-drom",
+   "name": "Parno Graszt & Latcho Drom",
+   "key": "parno-graszt-and-latcho-drom",
+   "performers": [
+    "parno-graszt-and-latcho-drom"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:rachid-taha",
+   "name": "Rachid Taha",
+   "key": "rachid-taha",
+   "performers": [
+    "rachid-taha"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:warsaw-village-band",
+   "name": "Warsaw Village Band",
+   "key": "warsaw-village-band",
+   "performers": [
+    "warsaw-village-band"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:blur",
+   "name": "Blur",
+   "key": "blur",
+   "performers": [
+    "blur"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:chk-chk-chk",
+   "name": "!!! (chk chk chk)",
+   "key": "chk-chk-chk",
+   "performers": [
+    "chk-chk-chk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:mystery-jets",
+   "name": "Mystery Jets",
+   "key": "mystery-jets",
+   "performers": [
+    "mystery-jets"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:seeed",
+   "name": "Seeed",
+   "key": "seeed",
+   "performers": [
+    "seeed"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:booka-shade",
+   "name": "Booka Shade",
+   "key": "booka-shade",
+   "performers": [
+    "booka-shade"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:left-boy",
+   "name": "Left Boy",
+   "key": "left-boy",
+   "performers": [
+    "left-boy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:monophona",
+   "name": "Monophona",
+   "key": "monophona",
+   "performers": [
+    "monophona"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:sebastian-ingrosso",
+   "name": "Sebastian Ingrosso",
+   "key": "sebastian-ingrosso",
+   "performers": [
+    "sebastian-ingrosso"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:little-boots",
+   "name": "Little Boots",
+   "key": "little-boots",
+   "performers": [
+    "little-boots"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:peter-bjorn-and-john",
+   "name": "Peter, Bjorn and John",
+   "key": "peter-bjorn-and-john",
+   "performers": [
+    "peter-bjorn-and-john"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:rangleklods",
+   "name": "Rangleklods",
+   "key": "rangleklods",
+   "performers": [
+    "rangleklods"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:skip-and-die",
+   "name": "Skip & Die",
+   "key": "skip-and-die",
+   "performers": [
+    "skip-and-die"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:woodkid",
+   "name": "Woodkid",
+   "key": "woodkid",
+   "performers": [
+    "woodkid"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:calexico",
+   "name": "Calexico",
+   "key": "calexico",
+   "performers": [
+    "calexico"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:dakhabrakha",
+   "name": "DakhaBrakha",
+   "key": "dakhabrakha",
+   "performers": [
+    "dakhabrakha"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:emir-kusturica-and-the-no-smoking-orchestra",
+   "name": "Emir Kusturica & The No Smoking Orchestra",
+   "key": "emir-kusturica-and-the-no-smoking-orchestra",
+   "performers": [
+    "emir-kusturica-and-the-no-smoking-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:shutka-roma-rap",
+   "name": "Shutka Roma Rap",
+   "key": "shutka-roma-rap",
+   "performers": [
+    "shutka-roma-rap"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:editors",
+   "name": "Editors",
+   "key": "editors",
+   "performers": [
+    "editors"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:enter-shikari",
+   "name": "Enter Shikari",
+   "key": "enter-shikari",
+   "performers": [
+    "enter-shikari"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:mika",
+   "name": "Mika",
+   "key": "mika",
+   "performers": [
+    "mika"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:gesaffelstein",
+   "name": "Gesaffelstein",
+   "key": "gesaffelstein",
+   "performers": [
+    "gesaffelstein"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:hadouken",
+   "name": "Hadouken!",
+   "key": "hadouken",
+   "performers": [
+    "hadouken"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:parov-stelar",
+   "name": "Parov Stelar",
+   "key": "parov-stelar",
+   "performers": [
+    "parov-stelar"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:cankisou",
+   "name": "Cankisou",
+   "key": "cankisou",
+   "performers": [
+    "cankisou"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:leningrad",
+   "name": "Leningrad",
+   "key": "leningrad",
+   "performers": [
+    "leningrad"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:mokoomba",
+   "name": "Mokoomba",
+   "key": "mokoomba",
+   "performers": [
+    "mokoomba"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:sondorgo",
+   "name": "Sondorgo",
+   "key": "sondorgo",
+   "performers": [
+    "sondorgo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:daily-bread",
+   "name": "Daily Bread",
+   "key": "daily-bread",
+   "performers": [
+    "daily-bread"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:franz-ferdinand",
+   "name": "Franz Ferdinand",
+   "key": "franz-ferdinand",
+   "performers": [
+    "franz-ferdinand"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:les-tambours-du-bronx",
+   "name": "Les Tambours du Bronx",
+   "key": "les-tambours-du-bronx",
+   "performers": [
+    "les-tambours-du-bronx"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:empire-of-the-sun",
+   "name": "Empire Of The Sun",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:erol-alkan",
+   "name": "Erol Alkan",
+   "key": "erol-alkan",
+   "performers": [
+    "erol-alkan"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:felix-cartal",
+   "name": "Felix Cartal",
+   "key": "felix-cartal",
+   "performers": [
+    "felix-cartal"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:splendid",
+   "name": "Splendid",
+   "key": "splendid",
+   "performers": [
+    "splendid"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:camo-and-krooked-dj-set",
+   "name": "Camo & Krooked (DJ Set)",
+   "key": "camo-and-krooked-dj-set",
+   "performers": [
+    "camo-and-krooked-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:katy-b",
+   "name": "Katy B",
+   "key": "katy-b",
+   "performers": [
+    "katy-b"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:tame-impala",
+   "name": "Tame Impala",
+   "key": "tame-impala",
+   "performers": [
+    "tame-impala"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:the-bots",
+   "name": "The Bots",
+   "key": "the-bots",
+   "performers": [
+    "the-bots"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:the-cribs",
+   "name": "The Cribs",
+   "key": "the-cribs",
+   "performers": [
+    "the-cribs"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:zaz",
+   "name": "Zaz",
+   "key": "zaz",
+   "performers": [
+    "zaz"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:besh-o-drom",
+   "name": "Besh o droM",
+   "key": "besh-o-drom",
+   "performers": [
+    "besh-o-drom"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:fanfara-tirana-meets-transglobal-underground",
+   "name": "Fanfara Tirana meets Transglobal Underground",
+   "key": "fanfara-tirana-meets-transglobal-underground",
+   "performers": [
+    "fanfara-tirana-meets-transglobal-underground"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:figli-di-madre-ignota",
+   "name": "Figli Di Madre Ignota",
+   "key": "figli-di-madre-ignota",
+   "performers": [
+    "figli-di-madre-ignota"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:r-u-t-a",
+   "name": "R.U.T.A.",
+   "key": "r-u-t-a",
+   "performers": [
+    "r-u-t-a"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2013:world-music-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:the-gaslight-anthem",
+   "name": "The Gaslight Anthem",
+   "key": "the-gaslight-anthem",
+   "performers": [
+    "the-gaslight-anthem"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:guy-j",
+   "name": "Guy J",
+   "key": "guy-j",
+   "performers": [
+    "guy-j"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:jozif",
+   "name": "Jozif",
+   "key": "jozif",
+   "performers": [
+    "jozif"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:rubik",
+   "name": "Rubik",
+   "key": "rubik",
+   "performers": [
+    "rubik"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:balthazar",
+   "name": "Balthazar",
+   "key": "balthazar",
+   "performers": [
+    "balthazar"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:arena-tent"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:emiliana-torrini",
+   "name": "Emiliana Torrini",
+   "key": "emiliana-torrini",
+   "performers": [
+    "emiliana-torrini"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:nneka",
+   "name": "Nneka",
+   "key": "nneka",
+   "performers": [
+    "nneka"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:noisia",
+   "name": "Noisia",
+   "key": "noisia",
+   "performers": [
+    "noisia"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:timbuktu",
+   "name": "Timbuktu",
+   "key": "timbuktu",
+   "performers": [
+    "timbuktu"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2013:dry-the-river",
+   "name": "Dry The River",
+   "key": "dry-the-river",
+   "performers": [
+    "dry-the-river"
+   ],
+   "appearances": [
+    {
+     "stageId": "sziget-2013:a38-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "efestivals.co.uk",
+   "url": "https://www.efestivals.co.uk/festivals/sziget/2013/lineup.shtml",
+   "title": "Sziget Festival 2013 Line-up And Rumours",
+   "publisher": "eFestivals",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "16f3e7367b16981c60ad9f80a878c3214142eb4cf0d61a80920259dd45e26ce5",
+   "bytes": 2821
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.efestivals.co.uk/festivals/sziget/2013/lineup.shtml",
+    "fetchedAt": "2026-11-27",
+    "sha256": "16f3e7367b16981c60ad9f80a878c3214142eb4cf0d61a80920259dd45e26ce5"
+   }
+  ]
+ }
+}

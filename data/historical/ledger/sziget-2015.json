@@ -1,0 +1,36 @@
+{
+  "id": "sziget-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "efestivals.co.uk",
+    "url": "https://www.efestivals.co.uk/festivals/sziget/2015/lineup.shtml",
+    "title": "Sziget Festival 2015 Line-up And Rumours",
+    "publisher": "eFestivals",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "5bb0db3c2ab6b1d1b6b7ae2d4b200e84763b55e5fca467ed4392c60e27ad2fa1",
+    "bytes": 3768
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sziget",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-08-10..2015-08-17",
+    "evidence": "https://bbj.hu/budapest/culture/awards/sziget-festival-sees-record-attendance-of-441-000/",
+    "published": "2015-08-18"
+  },
+  "note": "eFestivals lineup page, with no publication date; it dates only five of the eight days and lists most acts under DAY UNKNOWN, so the lineup is carried without days.",
+  "verified": {
+    "billings": 185,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
