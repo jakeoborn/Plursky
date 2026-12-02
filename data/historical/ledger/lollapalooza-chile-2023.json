@@ -1,0 +1,47 @@
+{
+  "id": "lollapalooza-chile-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2023",
+    "title": "Lollapalooza Chile 2023",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2026-07-29",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "5d63538b789b8c9f8a5449a04aec88104a74b35c7b9903c86282e722f7125030",
+    "bytes": 4183
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes 17 de marzo",
+      "2": "Sábado 18 de marzo",
+      "3": "Domingo 19 de marzo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-03-17..2023-03-19",
+    "evidence": "https://www.futuro.cl/2023/03/lollapalooza-chile-2023-lo-bueno-lo-malo-y-lo-feo/",
+    "published": "2023-03-20"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 29 July 2026), with Twenty One Pilots in place of Blink-182 and Pettinellis in place of Willow; the Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 91,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Costanera Center Stage",
+    "Banco de Chile Stage",
+    "Axe Stage",
+    "Perry's Stage by Costanera Center",
+    "Aldea Verde Stage"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,1122 @@
+{
+ "id": "lollapalooza-argentina-2025",
+ "festivalId": "lollapalooza-argentina",
+ "name": "Lollapalooza Argentina 2025",
+ "year": 2025,
+ "timezone": "America/Argentina/Buenos_Aires",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-03-21",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2025-03-22",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2025-03-23",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-argentina-2025:escenario-flow",
+   "name": "Escenario Flow"
+  },
+  {
+   "id": "lollapalooza-argentina-2025:escenario-samsung",
+   "name": "Escenario Samsung"
+  },
+  {
+   "id": "lollapalooza-argentina-2025:escenario-alternative",
+   "name": "Escenario Alternative"
+  },
+  {
+   "id": "lollapalooza-argentina-2025:escenario-perry-s",
+   "name": "Escenario Perry’s"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-argentina-2025:queralt-lahoz",
+   "name": "Queralt Lahoz",
+   "key": "queralt-lahoz",
+   "performers": [
+    "queralt-lahoz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:ana-mena",
+   "name": "Ana Mena",
+   "key": "ana-mena",
+   "performers": [
+    "ana-mena"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:los-angeles-azules",
+   "name": "Los Ángeles Azules",
+   "key": "los-angeles-azules",
+   "performers": [
+    "los-angeles-azules"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:foster-the-people",
+   "name": "Foster the people",
+   "key": "foster-the-people",
+   "performers": [
+    "foster-the-people"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:justin-timberlake",
+   "name": "Justin Timberlake",
+   "key": "justin-timberlake",
+   "performers": [
+    "justin-timberlake"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:milk-shake",
+   "name": "Milk Shake",
+   "key": "milk-shake",
+   "performers": [
+    "milk-shake"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:pablopablo",
+   "name": "Pablopablo",
+   "key": "pablopablo",
+   "performers": [
+    "pablopablo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:parcels",
+   "name": "Parcels",
+   "key": "parcels",
+   "performers": [
+    "parcels"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:ca7riel-and-paco-amoroso",
+   "name": "Ca7riel & Paco Amoroso",
+   "key": "ca7riel-and-paco-amoroso",
+   "performers": [
+    "ca7riel-and-paco-amoroso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:alanis-morissette",
+   "name": "Alanis Morissette",
+   "key": "alanis-morissette",
+   "performers": [
+    "alanis-morissette"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:charlotte-de-witte",
+   "name": "Charlotte de Witte",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:vinocio",
+   "name": "Vinocio",
+   "key": "vinocio",
+   "performers": [
+    "vinocio"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:darumas",
+   "name": "Darumas",
+   "key": "darumas",
+   "performers": [
+    "darumas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:nessa-barrett",
+   "name": "Nessa Barrett",
+   "key": "nessa-barrett",
+   "performers": [
+    "nessa-barrett"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:lasso",
+   "name": "Lasso",
+   "key": "lasso",
+   "performers": [
+    "lasso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:mon-laferte",
+   "name": "Mon Laferte",
+   "key": "mon-laferte",
+   "performers": [
+    "mon-laferte"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:la-cintia",
+   "name": "La Cintia",
+   "key": "la-cintia",
+   "performers": [
+    "la-cintia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:planta",
+   "name": "Planta",
+   "key": "planta",
+   "performers": [
+    "planta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:spreen-x-matute",
+   "name": "Spreen x matute",
+   "key": "spreen-x-matute",
+   "performers": [
+    "spreen-x-matute"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:micro-tdh",
+   "name": "Micro tdh",
+   "key": "micro-tdh",
+   "performers": [
+    "micro-tdh"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:boble-p",
+   "name": "Boble P",
+   "key": "boble-p",
+   "performers": [
+    "boble-p"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:barry-can-t-swim",
+   "name": "Barry can’t swim",
+   "key": "barry-can-t-swim",
+   "performers": [
+    "barry-can-t-swim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:blond-ish",
+   "name": "Blond:ish",
+   "key": "blond-ish",
+   "performers": [
+    "blond-ish"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:juana-aguirre",
+   "name": "Juana Aguirre",
+   "key": "juana-aguirre",
+   "performers": [
+    "juana-aguirre"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:luz-gaggi",
+   "name": "Luz Gaggi",
+   "key": "luz-gaggi",
+   "performers": [
+    "luz-gaggi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:arde-bogota",
+   "name": "Arde Bogotá",
+   "key": "arde-bogota",
+   "performers": [
+    "arde-bogota"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:the-marias",
+   "name": "The Marías",
+   "key": "the-marias",
+   "performers": [
+    "the-marias"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:tate-mcrae",
+   "name": "Tate Mcrae",
+   "key": "tate-mcrae",
+   "performers": [
+    "tate-mcrae"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:shawn-mendes",
+   "name": "Shawn Mendes",
+   "key": "shawn-mendes",
+   "performers": [
+    "shawn-mendes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:dum-chica",
+   "name": "Dum Chica",
+   "key": "dum-chica",
+   "performers": [
+    "dum-chica"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:nanpa-basico",
+   "name": "Nanpa Básico",
+   "key": "nanpa-basico",
+   "performers": [
+    "nanpa-basico"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:inhaler",
+   "name": "Inhaler",
+   "key": "inhaler",
+   "performers": [
+    "inhaler"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:wos",
+   "name": "Wos",
+   "key": "wos",
+   "performers": [
+    "wos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:tool",
+   "name": "Tool",
+   "key": "tool",
+   "performers": [
+    "tool"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:juan-lopez",
+   "name": "Juan López",
+   "key": "juan-lopez",
+   "performers": [
+    "juan-lopez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:balthvs",
+   "name": "Balthvs",
+   "key": "balthvs",
+   "performers": [
+    "balthvs"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:artemas",
+   "name": "Artemas",
+   "key": "artemas",
+   "performers": [
+    "artemas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:wave-to-earth",
+   "name": "Wave to earth",
+   "key": "wave-to-earth",
+   "performers": [
+    "wave-to-earth"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:sepultura",
+   "name": "Sepultura",
+   "key": "sepultura",
+   "performers": [
+    "sepultura"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:teddy-swims",
+   "name": "Teddy Swims",
+   "key": "teddy-swims",
+   "performers": [
+    "teddy-swims"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:samurai",
+   "name": "Samuraï",
+   "key": "samurai",
+   "performers": [
+    "samurai"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:soulfia",
+   "name": "Soulfía",
+   "key": "soulfia",
+   "performers": [
+    "soulfia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:elena-rose",
+   "name": "Elena Rose",
+   "key": "elena-rose",
+   "performers": [
+    "elena-rose"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:doly-flackko",
+   "name": "Doly Flackko",
+   "key": "doly-flackko",
+   "performers": [
+    "doly-flackko"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:ponte-perro",
+   "name": "Ponte Perro",
+   "key": "ponte-perro",
+   "performers": [
+    "ponte-perro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:salastkbron",
+   "name": "Salastkbron",
+   "key": "salastkbron",
+   "performers": [
+    "salastkbron"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:kasablanca",
+   "name": "Kasablanca",
+   "key": "kasablanca",
+   "performers": [
+    "kasablanca"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:la-k-onga",
+   "name": "La K’onga",
+   "key": "la-k-onga",
+   "performers": [
+    "la-k-onga"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:estratosfera",
+   "name": "Estratosfera",
+   "key": "estratosfera",
+   "performers": [
+    "estratosfera"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:lara-project",
+   "name": "Lara Project",
+   "key": "lara-project",
+   "performers": [
+    "lara-project"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:chita",
+   "name": "Chita",
+   "key": "chita",
+   "performers": [
+    "chita"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:girl-in-red",
+   "name": "Girl in red",
+   "key": "girl-in-red",
+   "performers": [
+    "girl-in-red"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:benson-boone",
+   "name": "Benson Boone",
+   "key": "benson-boone",
+   "performers": [
+    "benson-boone"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:olivia-rodrigo",
+   "name": "Olivia Rodrigo",
+   "key": "olivia-rodrigo",
+   "performers": [
+    "olivia-rodrigo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:francisco-victoria",
+   "name": "Francisco Victoria",
+   "key": "francisco-victoria",
+   "performers": [
+    "francisco-victoria"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:marina-reche",
+   "name": "Marina Reche",
+   "key": "marina-reche",
+   "performers": [
+    "marina-reche"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:michael-kiwanuka",
+   "name": "Michael Kiwanuka",
+   "key": "michael-kiwanuka",
+   "performers": [
+    "michael-kiwanuka"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:nathy-peluso",
+   "name": "Nathy Peluso",
+   "key": "nathy-peluso",
+   "performers": [
+    "nathy-peluso"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:tan-bionica",
+   "name": "Tan Biónica",
+   "key": "tan-bionica",
+   "performers": [
+    "tan-bionica"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:rufus-du-sol",
+   "name": "Rüfüs du sol",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:lichi",
+   "name": "Lichi",
+   "key": "lichi",
+   "performers": [
+    "lichi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:bb-asul",
+   "name": "bb asul",
+   "key": "bb-asul",
+   "performers": [
+    "bb-asul"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:little-jesus",
+   "name": "Little Jesus",
+   "key": "little-jesus",
+   "performers": [
+    "little-jesus"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:rawayana",
+   "name": "Rawayana",
+   "key": "rawayana",
+   "performers": [
+    "rawayana"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:caribou",
+   "name": "Caribou",
+   "key": "caribou",
+   "performers": [
+    "caribou"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:deyco",
+   "name": "Deyco",
+   "key": "deyco",
+   "performers": [
+    "deyco"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:lil-pani",
+   "name": "Lil pani",
+   "key": "lil-pani",
+   "performers": [
+    "lil-pani"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:central-norte-crew",
+   "name": "Central norte crew",
+   "key": "central-norte-crew",
+   "performers": [
+    "central-norte-crew"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:aron",
+   "name": "Aron",
+   "key": "aron",
+   "performers": [
+    "aron"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:el-malilla",
+   "name": "El malilla",
+   "key": "el-malilla",
+   "performers": [
+    "el-malilla"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:disco-lines",
+   "name": "Disco lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:jpegmafia",
+   "name": "Jpegmafia",
+   "key": "jpegmafia",
+   "performers": [
+    "jpegmafia"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2025:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2025:escenario-perry-s"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "infobae.com",
+   "url": "https://www.infobae.com/teleshow/2025/02/04/lollapalooza-argentina-2025-la-grilla-completa-con-los-horarios-y-escenarios-del-festival-mas-esperado/",
+   "title": "Lollapalooza Argentina 2025: la grilla completa con los horarios y escenarios del festival más esperado",
+   "publisher": "Infobae",
+   "published": "2025-02-04",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "d8ab5c6593a72ae5d473b321202ad0e097a815da887a477a078c52f2e975dbb3",
+   "bytes": 5731
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.infobae.com/teleshow/2025/02/04/lollapalooza-argentina-2025-la-grilla-completa-con-los-horarios-y-escenarios-del-festival-mas-esperado/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d8ab5c6593a72ae5d473b321202ad0e097a815da887a477a078c52f2e975dbb3"
+   }
+  ]
+ }
+}

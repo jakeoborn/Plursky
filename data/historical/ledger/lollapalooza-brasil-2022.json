@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-brasil-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "g1.globo.com",
+    "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2022/noticia/2022/03/10/lollapalooza-brasil-2022-programacao-completa-e-horarios-de-shows-do-festival.ghtml",
+    "title": "Lollapalooza Brasil 2022 anuncia programação completa e horários de shows do festival",
+    "publisher": "g1",
+    "published": "2022-03-10",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "30d196619296e1ef9c8240fd4e2f11680b5bf4d0009fc5a14cc43c42472d3d55",
+    "bytes": 6636
+  },
+  "printed": {
+    "days": {
+      "1": "Sexta-feira (25)",
+      "2": "Sábado (26)",
+      "3": "Domingo (27)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-03-25..2022-03-27",
+    "evidence": "https://g1.globo.com/pop-arte/musica/lollapalooza/2022/noticia/2022/03/28/lolla-2022-teve-publico-total-de-302-mil-pessoas-nos-tres-dias-veja-o-que-deu-certo-e-o-que-deu-errado.ghtml",
+    "published": "2022-03-28"
+  },
+  "note": "g1's day-by-day schedule by stage as published on 10 March 2022 and updated for Two Feet (in for King Gizzard & the Lizard Wizard) and The Libertines (in for Jane's Addiction); set times not kept. Foo Fighters, printed as the Sunday Budweiser headliner, are left out: their show was cancelled after their drummer died two days before, and this article names no replacement. The Friday Onix opening slot, printed only as the radio station 89 FM with no act named, is left out. Shared Perry's slots are split into separate acts: WC No Beat and Kevin o Chris + Haikaiss + PK + Felp 22 + MC TH + Hyperanhas into seven, FractaLL x Rocksted into two. The stage printed as Palco adidas is kept as printed.",
+  "verified": {
+    "billings": 76,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Palco Budweiser",
+    "Palco Onix",
+    "Palco adidas",
+    "Palco Perry’s by Doritos"
+  ],
+  "dropped": []
+}

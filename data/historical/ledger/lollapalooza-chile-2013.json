@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-chile-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2013",
+    "title": "Lollapalooza Chile 2013",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2025-05-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "34660ce02c64fadede9b773a84518eab4b0dfede3f621e56499a0c2f85ea822e",
+    "bytes": 3756
+  },
+  "printed": {
+    "days": {
+      "1": "Sábado 6 de abril",
+      "2": "Domingo 7 de abril"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-04-06..2013-04-07",
+    "evidence": "https://www.telemetro.com/cine/2013/04/08/mil-espectadores-festival-lollapalooza-chile/1883908.html",
+    "published": "2013-04-08"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 8 May 2025); one table cell prints Two Door Cinema Club and Foster the People together, listed here as two acts, and the Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 55,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Claro Stage",
+    "Coca-Cola Stage",
+    "PlayStation Stage",
+    "LG Optimus Stage",
+    "Lotus Stage"
+  ],
+  "dropped": []
+}

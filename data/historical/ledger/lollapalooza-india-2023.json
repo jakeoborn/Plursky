@@ -1,0 +1,45 @@
+{
+  "id": "lollapalooza-india-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "rollingstoneindia.com",
+    "url": "https://rollingstoneindia.com/festival-report-lollapalooza-india-2023/",
+    "title": "Festival Report: Lollapalooza India Shone a Light on Indian Indie and Showcased Top-Notch International Acts",
+    "publisher": "Rolling Stone India",
+    "published": "2023-01-30",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "edd4be6f7589a156c1b5b4ba6b2c1bb508eb5e812482a0a8a27f7dd144651eab",
+    "bytes": 13932
+  },
+  "printed": {
+    "days": {
+      "1": "day one",
+      "2": "day two"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-india",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-01-28..2023-01-29",
+    "evidence": "https://www.thehindu.com/entertainment/lollapalooza-india-enthrals-mumbai-to-return-in-2024/article66450262.ece",
+    "published": "2023-01-30"
+  },
+  "note": "Rolling Stone India's report on both days, published the day after the festival. Only the 29 acts it says performed are kept, each on the day and stage the report gives; the report gives no stage for Raveena. The bill had about 40 acts, so the scope is partial. Guests who joined other sets (KAVYA with Sandunes; Kayan, Hanumankind, Burrah and Rashmeet Kaur with House of Hashbass) are not billed as acts, though Kayan's own set is. Names are kept as printed, including Cheslea Cutler (Chelsea Cutler).",
+  "verified": {
+    "billings": 29,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "NEXA Stage",
+    "BUDX Stage",
+    "Perry’s X Budweiser Beats Stage",
+    "Walkers & Co Stage"
+  ],
+  "dropped": []
+}

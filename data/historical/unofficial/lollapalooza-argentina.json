@@ -1,0 +1,181 @@
+{
+  "lollapalooza-argentina-2014": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2014",
+    "year": 2014,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2014-04-01",
+        "Tuesday"
+      ],
+      [
+        "2014-04-02",
+        "Wednesday"
+      ]
+    ]
+  },
+  "lollapalooza-argentina-2017": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2017",
+    "year": 2017,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2017-03-31",
+        "Friday"
+      ],
+      [
+        "2017-04-01",
+        "Saturday"
+      ]
+    ]
+  },
+  "lollapalooza-argentina-2018": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2018",
+    "year": 2018,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2018-03-16",
+        "Friday"
+      ],
+      [
+        "2018-03-17",
+        "Saturday"
+      ]
+    ],
+    "cancelledDays": [
+      {
+        "date": "2018-03-18",
+        "weekday": "Sunday",
+        "reason": "storm flooded the grounds",
+        "quote": "un temporal dañó varios de los equipos de sonido e inundó el predio, por lo que se tuvo que acortar la segunda jornada y suspender la tercera",
+        "source": {
+          "url": "https://www.clarin.com/espectaculos/musica/lollapalooza-2019-lineup-artistas-horarios_0_WxO0sFotY.html",
+          "title": "Lollapalooza 2019: el line up con todos los artistas y horarios",
+          "publisher": "Clarín",
+          "published": "2019-03-28",
+          "fetchedAt": "2026-12-02"
+        }
+      }
+    ]
+  },
+  "lollapalooza-argentina-2019": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2019",
+    "year": 2019,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2019-03-29",
+        "Friday"
+      ],
+      [
+        "2019-03-30",
+        "Saturday"
+      ],
+      [
+        "2019-03-31",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-argentina-2022": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2022",
+    "year": 2022,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-03-18",
+        "Friday"
+      ],
+      [
+        "2022-03-19",
+        "Saturday"
+      ],
+      [
+        "2022-03-20",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-argentina-2023": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2023",
+    "year": 2023,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-03-17",
+        "Friday"
+      ],
+      [
+        "2023-03-18",
+        "Saturday"
+      ],
+      [
+        "2023-03-19",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-argentina-2024": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2024",
+    "year": 2024,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-03-15",
+        "Friday"
+      ],
+      [
+        "2024-03-16",
+        "Saturday"
+      ],
+      [
+        "2024-03-17",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-argentina-2025": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2025",
+    "year": 2025,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-03-21",
+        "Friday"
+      ],
+      [
+        "2025-03-22",
+        "Saturday"
+      ],
+      [
+        "2025-03-23",
+        "Sunday"
+      ]
+    ]
+  }
+}

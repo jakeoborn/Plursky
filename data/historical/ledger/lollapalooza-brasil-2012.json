@@ -1,0 +1,45 @@
+{
+  "id": "lollapalooza-brasil-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "rollingstone.com.br",
+    "url": "https://rollingstone.com.br/noticia/lollapalooza-divulga-horarios-e-palcos-dos-shows/",
+    "title": "Lollapalooza divulga horários e palcos dos shows",
+    "publisher": "Rolling Stone Brasil",
+    "published": "2012-02-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "b67b41a2b71fd375b1fa2ca5c8a9fe472d3663bbbf577c6f262b9c05fac1d20e",
+    "bytes": 2719
+  },
+  "printed": {
+    "days": {
+      "1": "Primeiro dia – 7 de abril",
+      "2": "Segundo dia – 8 de abril"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-04-07..2012-04-08",
+    "evidence": "https://vejasp.abril.com.br/cidades/lollapalooza-balanco/",
+    "published": "2012-04-09"
+  },
+  "note": "Rolling Stone Brasil's day-by-day schedule by stage as announced on 6 February 2012, two months before the festival (set times not kept); later changes are not shown. Kidzapalooza acts had not been announced.",
+  "verified": {
+    "billings": 43,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Palco Cidade Jardim",
+    "Palco Butantã",
+    "Palco Alternativo",
+    "Palco Perry"
+  ],
+  "dropped": []
+}

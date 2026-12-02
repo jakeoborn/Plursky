@@ -1,0 +1,56 @@
+{
+  "lollapalooza-india-2023": {
+    "festivalId": "lollapalooza-india",
+    "name": "Lollapalooza India 2023",
+    "year": 2023,
+    "timezone": "Asia/Kolkata",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-01-28",
+        "Saturday"
+      ],
+      [
+        "2023-01-29",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-india-2024": {
+    "festivalId": "lollapalooza-india",
+    "name": "Lollapalooza India 2024",
+    "year": 2024,
+    "timezone": "Asia/Kolkata",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-01-27",
+        "Saturday"
+      ],
+      [
+        "2024-01-28",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-india-2025": {
+    "festivalId": "lollapalooza-india",
+    "name": "Lollapalooza India 2025",
+    "year": 2025,
+    "timezone": "Asia/Kolkata",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-03-08",
+        "Saturday"
+      ],
+      [
+        "2025-03-09",
+        "Sunday"
+      ]
+    ]
+  }
+}

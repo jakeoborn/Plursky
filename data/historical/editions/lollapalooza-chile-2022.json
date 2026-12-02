@@ -1,0 +1,1438 @@
+{
+ "id": "lollapalooza-chile-2022",
+ "festivalId": "lollapalooza-chile",
+ "name": "Lollapalooza Chile 2022",
+ "year": 2022,
+ "timezone": "America/Santiago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-03-18",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2022-03-19",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2022-03-20",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-chile-2022:vtr-stage",
+   "name": "VTR Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2022:banco-de-chile-stage",
+   "name": "Banco de Chile Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2022:axe-stage",
+   "name": "Axe Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2022:perry-s-stage-by-vtr",
+   "name": "Perry's Stage by VTR"
+  },
+  {
+   "id": "lollapalooza-chile-2022:lotus-stage",
+   "name": "Lotus Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2022:aldea-verde-stage-by-engie",
+   "name": "Aldea Verde Stage by Engie"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-chile-2022:foo-fighters",
+   "name": "Foo Fighters",
+   "key": "foo-fighters",
+   "performers": [
+    "foo-fighters"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:jhay-cortez",
+   "name": "Jhay Cortez",
+   "key": "jhay-cortez",
+   "performers": [
+    "jhay-cortez"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:idles",
+   "name": "IDLES",
+   "key": "idles",
+   "performers": [
+    "idles"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:the-wombats",
+   "name": "The Wombats",
+   "key": "the-wombats",
+   "performers": [
+    "the-wombats"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:the-alive",
+   "name": "The Alive",
+   "key": "the-alive",
+   "performers": [
+    "the-alive"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:cultura-profetica",
+   "name": "Cultura Profética",
+   "key": "cultura-profetica",
+   "performers": [
+    "cultura-profetica"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:marky-ramone",
+   "name": "Marky Ramone",
+   "key": "marky-ramone",
+   "performers": [
+    "marky-ramone"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:bocho",
+   "name": "Bocho",
+   "key": "bocho",
+   "performers": [
+    "bocho"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:flor-de-rap",
+   "name": "Flor de Rap",
+   "key": "flor-de-rap",
+   "performers": [
+    "flor-de-rap"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:justin-quiles",
+   "name": "Justin Quiles",
+   "key": "justin-quiles",
+   "performers": [
+    "justin-quiles"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:alexisonfire",
+   "name": "Alexisonfire",
+   "key": "alexisonfire",
+   "performers": [
+    "alexisonfire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:alessia-cara",
+   "name": "Alessia Cara",
+   "key": "alessia-cara",
+   "performers": [
+    "alessia-cara"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:remi-wolf",
+   "name": "Remi Wolf",
+   "key": "remi-wolf",
+   "performers": [
+    "remi-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:fernando-milagros",
+   "name": "Fernando Milagros",
+   "key": "fernando-milagros",
+   "performers": [
+    "fernando-milagros"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:channel-tres",
+   "name": "Channel Tres",
+   "key": "channel-tres",
+   "performers": [
+    "channel-tres"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:polima-westcoast-and-galee-galee",
+   "name": "Polimá WestCoast & Galee Galee",
+   "key": "polima-westcoast-and-galee-galee",
+   "performers": [
+    "polima-westcoast-and-galee-galee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:trueno",
+   "name": "Trueno",
+   "key": "trueno",
+   "performers": [
+    "trueno"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:harry-nach",
+   "name": "Harry Nach",
+   "key": "harry-nach",
+   "performers": [
+    "harry-nach"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:pabllo-vittar",
+   "name": "Pabllo Vittar",
+   "key": "pabllo-vittar",
+   "performers": [
+    "pabllo-vittar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:kidd-tetoon",
+   "name": "Kidd Tetoon",
+   "key": "kidd-tetoon",
+   "performers": [
+    "kidd-tetoon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:camila-moreno",
+   "name": "Camila Moreno",
+   "key": "camila-moreno",
+   "performers": [
+    "camila-moreno"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:paula-cendejas",
+   "name": "Paula Cendejas",
+   "key": "paula-cendejas",
+   "performers": [
+    "paula-cendejas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:toto-la-momposina",
+   "name": "Totó la Momposina",
+   "key": "toto-la-momposina",
+   "performers": [
+    "toto-la-momposina"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:dulce-y-agraz",
+   "name": "Dulce y Agraz",
+   "key": "dulce-y-agraz",
+   "performers": [
+    "dulce-y-agraz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:delic",
+   "name": "Delic",
+   "key": "delic",
+   "performers": [
+    "delic"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:saiko",
+   "name": "Saiko",
+   "key": "saiko",
+   "performers": [
+    "saiko"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:francisco-victoria",
+   "name": "Francisco Victoria",
+   "key": "francisco-victoria",
+   "performers": [
+    "francisco-victoria"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:temple-agents",
+   "name": "Temple Agents",
+   "key": "temple-agents",
+   "performers": [
+    "temple-agents"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:antonima",
+   "name": "Antónima",
+   "key": "antonima",
+   "performers": [
+    "antonima"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:miley-cyrus",
+   "name": "Miley Cyrus",
+   "key": "miley-cyrus",
+   "performers": [
+    "miley-cyrus"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:cami",
+   "name": "Cami",
+   "key": "cami",
+   "performers": [
+    "cami"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:turnstile",
+   "name": "Turnstile",
+   "key": "turnstile",
+   "performers": [
+    "turnstile"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:javiera-y-los-imposibles",
+   "name": "Javiera y los Imposibles",
+   "key": "javiera-y-los-imposibles",
+   "performers": [
+    "javiera-y-los-imposibles"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:tiro-de-gracia",
+   "name": "Tiro de Gracia",
+   "key": "tiro-de-gracia",
+   "performers": [
+    "tiro-de-gracia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:a-ap-rocky",
+   "name": "A$AP Rocky",
+   "key": "a-ap-rocky",
+   "performers": [
+    "a-ap-rocky"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:a-day-to-remember",
+   "name": "A Day to Remember",
+   "key": "a-day-to-remember",
+   "performers": [
+    "a-day-to-remember"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:tai-verdes",
+   "name": "Tai Verdes",
+   "key": "tai-verdes",
+   "performers": [
+    "tai-verdes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:rawayana",
+   "name": "Rawayana",
+   "key": "rawayana",
+   "performers": [
+    "rawayana"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:soul-de-lua",
+   "name": "Soul de Lua",
+   "key": "soul-de-lua",
+   "performers": [
+    "soul-de-lua"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:tiago-pzk",
+   "name": "Tiago PZK",
+   "key": "tiago-pzk",
+   "performers": [
+    "tiago-pzk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:marina",
+   "name": "Marina",
+   "key": "marina",
+   "performers": [
+    "marina"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:beto-cuevas",
+   "name": "Beto Cuevas",
+   "key": "beto-cuevas",
+   "performers": [
+    "beto-cuevas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:bbs-paranoicos",
+   "name": "Bbs Paranoicos",
+   "key": "bbs-paranoicos",
+   "performers": [
+    "bbs-paranoicos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:slowkiss",
+   "name": "Slowkiss",
+   "key": "slowkiss",
+   "performers": [
+    "slowkiss"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:goldfish",
+   "name": "Goldfish",
+   "key": "goldfish",
+   "performers": [
+    "goldfish"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:pablo-chill-e",
+   "name": "Pablo Chill-E",
+   "key": "pablo-chill-e",
+   "performers": [
+    "pablo-chill-e"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:ceaese",
+   "name": "Ceaese",
+   "key": "ceaese",
+   "performers": [
+    "ceaese"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:boombox-cartel",
+   "name": "Boombox Cartel",
+   "key": "boombox-cartel",
+   "performers": [
+    "boombox-cartel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:jesse-baez",
+   "name": "Jesse Báez",
+   "key": "jesse-baez",
+   "performers": [
+    "jesse-baez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:jotape-psycho",
+   "name": "Jotape Psycho",
+   "key": "jotape-psycho",
+   "performers": [
+    "jotape-psycho"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:javiera-mena",
+   "name": "Javiera Mena",
+   "key": "javiera-mena",
+   "performers": [
+    "javiera-mena"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:pedropiedra",
+   "name": "Pedropiedra",
+   "key": "pedropiedra",
+   "performers": [
+    "pedropiedra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:rubio",
+   "name": "Rubio",
+   "key": "rubio",
+   "performers": [
+    "rubio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:hoppo",
+   "name": "Hoppo!",
+   "key": "hoppo",
+   "performers": [
+    "hoppo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:soulfia",
+   "name": "Soulfia",
+   "key": "soulfia",
+   "performers": [
+    "soulfia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:pascuala-ilabaca-y-fauna",
+   "name": "Pascuala Ilabaca y Fauna",
+   "key": "pascuala-ilabaca-y-fauna",
+   "performers": [
+    "pascuala-ilabaca-y-fauna"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:yorka",
+   "name": "Yorka",
+   "key": "yorka",
+   "performers": [
+    "yorka"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:red-bull-batalla-de-gallos",
+   "name": "Red Bull Batalla de Gallos",
+   "key": "red-bull-batalla-de-gallos",
+   "performers": [
+    "red-bull-batalla-de-gallos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:catana",
+   "name": "Catana",
+   "key": "catana",
+   "performers": [
+    "catana"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:liz-santibanez",
+   "name": "Liz Santibáñez",
+   "key": "liz-santibanez",
+   "performers": [
+    "liz-santibanez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
+   "performers": [
+    "the-strokes"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:machine-gun-kelly",
+   "name": "Machine Gun Kelly",
+   "key": "machine-gun-kelly",
+   "performers": [
+    "machine-gun-kelly"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:lp",
+   "name": "LP",
+   "key": "lp",
+   "performers": [
+    "lp"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:stefan-kramer",
+   "name": "Stefan Kramer",
+   "key": "stefan-kramer",
+   "performers": [
+    "stefan-kramer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:drefquila",
+   "name": "Drefquila",
+   "key": "drefquila",
+   "performers": [
+    "drefquila"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:doja-cat",
+   "name": "Doja Cat",
+   "key": "doja-cat",
+   "performers": [
+    "doja-cat"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:nicki-nicole",
+   "name": "Nicki Nicole",
+   "key": "nicki-nicole",
+   "performers": [
+    "nicki-nicole"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:jxdn",
+   "name": "Jxdn",
+   "key": "jxdn",
+   "performers": [
+    "jxdn"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:mariel-mariel",
+   "name": "Mariel Mariel",
+   "key": "mariel-mariel",
+   "performers": [
+    "mariel-mariel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:micro-tdh",
+   "name": "Micro TDH",
+   "key": "micro-tdh",
+   "performers": [
+    "micro-tdh"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:jack-harlow",
+   "name": "Jack Harlow",
+   "key": "jack-harlow",
+   "performers": [
+    "jack-harlow"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:two-feet",
+   "name": "Two Feet",
+   "key": "two-feet",
+   "performers": [
+    "two-feet"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:kehlani",
+   "name": "Kehlani",
+   "key": "kehlani",
+   "performers": [
+    "kehlani"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:070-shake",
+   "name": "070 Shake",
+   "key": "070-shake",
+   "performers": [
+    "070-shake"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:marc-segui",
+   "name": "Marc Seguí",
+   "key": "marc-segui",
+   "performers": [
+    "marc-segui"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:cimafunk",
+   "name": "Cimafunk",
+   "key": "cimafunk",
+   "performers": [
+    "cimafunk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:axe-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:ashnikko",
+   "name": "Ashnikko",
+   "key": "ashnikko",
+   "performers": [
+    "ashnikko"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:marcianeke",
+   "name": "Marcianeke",
+   "key": "marcianeke",
+   "performers": [
+    "marcianeke"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:princesa-alba",
+   "name": "Princesa Alba",
+   "key": "princesa-alba",
+   "performers": [
+    "princesa-alba"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:power-peralta",
+   "name": "Power Peralta",
+   "key": "power-peralta",
+   "performers": [
+    "power-peralta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:ghetto-kids",
+   "name": "Ghetto Kids",
+   "key": "ghetto-kids",
+   "performers": [
+    "ghetto-kids"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:inti-historico-quilapayun",
+   "name": "Inti Histórico Quilapayún",
+   "key": "inti-historico-quilapayun",
+   "performers": [
+    "inti-historico-quilapayun"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:lucybell",
+   "name": "Lucybell",
+   "key": "lucybell",
+   "performers": [
+    "lucybell"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:c-funk",
+   "name": "C-Funk",
+   "key": "c-funk",
+   "performers": [
+    "c-funk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:bitman",
+   "name": "Bitman",
+   "key": "bitman",
+   "performers": [
+    "bitman"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:girl-ultra",
+   "name": "Girl Ultra",
+   "key": "girl-ultra",
+   "performers": [
+    "girl-ultra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:golden-dawn-arkestra",
+   "name": "Golden Dawn Arkestra",
+   "key": "golden-dawn-arkestra",
+   "performers": [
+    "golden-dawn-arkestra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:bmf-squad",
+   "name": "BMF Squad",
+   "key": "bmf-squad",
+   "performers": [
+    "bmf-squad"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:silvestre-y-la-naranja",
+   "name": "Silvestre y la Naranja",
+   "key": "silvestre-y-la-naranja",
+   "performers": [
+    "silvestre-y-la-naranja"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2022:nakeye",
+   "name": "Nakeye",
+   "key": "nakeye",
+   "performers": [
+    "nakeye"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2022:aldea-verde-stage-by-engie"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "es.wikipedia.org",
+   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2022",
+   "title": "Lollapalooza Chile 2022",
+   "publisher": "Wikipedia (Spanish)",
+   "published": "2026-09-02",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "47d01cd33a5de463b84f62a76d39afd51c6acc44686b640586f672fbea8c482a",
+   "bytes": 4449
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2022",
+    "fetchedAt": "2026-12-02",
+    "sha256": "47d01cd33a5de463b84f62a76d39afd51c6acc44686b640586f672fbea8c482a"
+   }
+  ]
+ }
+}

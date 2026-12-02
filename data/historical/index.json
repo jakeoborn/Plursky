@@ -5933,6 +5933,248 @@
    }
   },
   {
+   "id": "lollapalooza-argentina-2025",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2025",
+   "year": 2025,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "infobae.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-03-21",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-03-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-03-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 75,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-argentina-2024",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2024",
+   "year": 2024,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "infobae.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-03-15",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-03-16",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-03-17",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 90,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-argentina-2023",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2023",
+   "year": 2023,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "es.rollingstone.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-03-17",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-03-18",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-03-19",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 89,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-argentina-2022",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2022",
+   "year": 2022,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tycsports.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-03-18",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-03-19",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-03-20",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 91,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-argentina-2019",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2019",
+   "year": 2019,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "clarin.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-03-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-03-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-03-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 91,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-argentina-2018",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2018",
+   "year": 2018,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tn.com.ar",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-03-16",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-03-17",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 57,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-argentina-2017",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2017",
+   "year": 2017,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mdzol.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-03-31",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-04-01",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 54,
+    "sets": 0
+   }
+  },
+  {
    "id": "lollapalooza-argentina-2016",
    "festivalId": "lollapalooza-argentina",
    "festivalName": "Lollapalooza Argentina",
@@ -5981,6 +6223,181 @@
    "counts": {
     "stages": 0,
     "artists": 50,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-argentina-2014",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2014",
+   "year": 2014,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "lanacion.com.ar",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-04-01",
+     "label": "Tuesday"
+    },
+    {
+     "day": 2,
+     "date": "2014-04-02",
+     "label": "Wednesday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 50,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-brasil-2025",
+   "festivalId": "lollapalooza-brasil",
+   "festivalName": "Lollapalooza Brasil",
+   "name": "Lollapalooza Brasil 2025",
+   "year": 2025,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "g1.globo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-03-28",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-03-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-03-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 71,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-brasil-2024",
+   "festivalId": "lollapalooza-brasil",
+   "festivalName": "Lollapalooza Brasil",
+   "name": "Lollapalooza Brasil 2024",
+   "year": 2024,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "g1.globo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-03-22",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-03-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-03-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 80,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-brasil-2023",
+   "festivalId": "lollapalooza-brasil",
+   "festivalName": "Lollapalooza Brasil",
+   "name": "Lollapalooza Brasil 2023",
+   "year": 2023,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "g1.globo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-03-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-03-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-03-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 79,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-brasil-2022",
+   "festivalId": "lollapalooza-brasil",
+   "festivalName": "Lollapalooza Brasil",
+   "name": "Lollapalooza Brasil 2022",
+   "year": 2022,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "g1.globo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-03-25",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-03-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-03-27",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 76,
     "sets": 0
    }
   },
@@ -6151,6 +6568,320 @@
    }
   },
   {
+   "id": "lollapalooza-brasil-2013",
+   "festivalId": "lollapalooza-brasil",
+   "festivalName": "Lollapalooza Brasil",
+   "name": "Lollapalooza Brasil 2013",
+   "year": 2013,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstone.com.br",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-03-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2013-03-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2013-03-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 62,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-brasil-2012",
+   "festivalId": "lollapalooza-brasil",
+   "festivalName": "Lollapalooza Brasil",
+   "name": "Lollapalooza Brasil 2012",
+   "year": 2012,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstone.com.br",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-04-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2012-04-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 43,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2025",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2025",
+   "year": 2025,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-03-21",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-03-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-03-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 77,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2024",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2024",
+   "year": 2024,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-03-15",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-03-16",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-03-17",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 96,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2023",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2023",
+   "year": 2023,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-03-17",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-03-18",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-03-19",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 91,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2022",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2022",
+   "year": 2022,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-03-18",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-03-19",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-03-20",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 97,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2019",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2019",
+   "year": 2019,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-03-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-03-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-03-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 121,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2018",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2018",
+   "year": 2018,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-03-16",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-03-17",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-03-18",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 97,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2017",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2017",
+   "year": 2017,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-04-01",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-04-02",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 61,
+    "sets": 0
+   }
+  },
+  {
    "id": "lollapalooza-chile-2016",
    "festivalId": "lollapalooza-chile",
    "festivalName": "Lollapalooza Chile",
@@ -6225,6 +6956,192 @@
    "counts": {
     "stages": 0,
     "artists": 66,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2013",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2013",
+   "year": 2013,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-04-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2013-04-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 55,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2012",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2012",
+   "year": 2012,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-03-31",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2012-04-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 44,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2011",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2011",
+   "year": 2011,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-04-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2011-04-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 51,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-india-2025",
+   "festivalId": "lollapalooza-india",
+   "festivalName": "Lollapalooza India",
+   "name": "Lollapalooza India 2025",
+   "year": 2025,
+   "timezone": "Asia/Kolkata",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "telegraphindia.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-03-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2025-03-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 35,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-india-2024",
+   "festivalId": "lollapalooza-india",
+   "festivalName": "Lollapalooza India",
+   "name": "Lollapalooza India 2024",
+   "year": 2024,
+   "timezone": "Asia/Kolkata",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-01-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2024-01-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 38,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-india-2023",
+   "festivalId": "lollapalooza-india",
+   "festivalName": "Lollapalooza India",
+   "name": "Lollapalooza India 2023",
+   "year": 2023,
+   "timezone": "Asia/Kolkata",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstoneindia.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-01-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2023-01-29",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 29,
     "sets": 0
    }
   },

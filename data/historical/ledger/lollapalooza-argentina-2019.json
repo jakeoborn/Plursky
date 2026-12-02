@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-argentina-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "clarin.com",
+    "url": "https://www.clarin.com/espectaculos/musica/lollapalooza-2019-lineup-artistas-horarios_0_WxO0sFotY.html",
+    "title": "Lollapalooza 2019: el line up con todos los artistas y horarios",
+    "publisher": "Clarín",
+    "published": "2019-03-28",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "22d106bfc3f0674d0c36304864fb7c8ad3b8d9f657c234f02d7093a3c387f2cf",
+    "bytes": 4318
+  },
+  "printed": {
+    "days": {
+      "1": "viernes 29 de marzo",
+      "2": "sábado 30 de marzo",
+      "3": "domingo 31 de marzo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-03-29..2019-03-31",
+    "evidence": "https://www.perfil.com/noticias/lollapalooza/con-entradas-agotadas-lollapalooza-argentina-celebro-su-sexta-edicion-ante-300-mil-fanaticos.phtml",
+    "published": "2019-04-01"
+  },
+  "note": "Clarín's day-by-day schedule by stage published on 28 March 2019, the eve of the festival (set times not kept); shared slots printed with a hyphen (Seven Kayne-Bhavi; C.R.O. Neo Pistea-Lucho SSJ) are listed as separate acts, and the Veloso family's joint set is kept as one billing.",
+  "verified": {
+    "billings": 91,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage 1",
+    "Main Stage 2",
+    "Alternative",
+    "Perry's"
+  ],
+  "dropped": []
+}

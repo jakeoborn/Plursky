@@ -1,0 +1,45 @@
+{
+  "id": "lollapalooza-argentina-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mdzol.com",
+    "url": "https://www.mdzol.com/mdz-show/2017/3/17/los-dias-horarios-de-las-bandas-del-lollapalooza-argentina-1082081.html",
+    "title": "Los días y horarios de las bandas del Lollapalooza Argentina",
+    "publisher": "MDZ",
+    "published": "2017-03-17",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0bcdd47c6b7efedc4822685e250ba0268f72b178ad615dded55e6b0414ed0e1f",
+    "bytes": 2701
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes 31 de marzo",
+      "2": "Sábado 1 de abril"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-03-31..2017-04-01",
+    "evidence": "https://www.infobae.com/teleshow/infoshow/2017/04/03/200-mil-personas-disfrutaron-del-lollapalooza-argentina/",
+    "published": "2017-04-03"
+  },
+  "note": "MDZ's day-by-day schedule by stage as published on 17 March 2017, two weeks before the festival (set times not kept); later changes are not shown. Its Saturday slot printed as TDCC is listed under the full name the article gives, Two Door Cinema Club.",
+  "verified": {
+    "billings": 54,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage 1",
+    "Main Stage 2",
+    "Alternative",
+    "Perry's Stage"
+  ],
+  "dropped": []
+}

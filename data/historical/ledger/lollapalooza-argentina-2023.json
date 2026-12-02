@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-argentina-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "es.rollingstone.com",
+    "url": "https://es.rollingstone.com/arg-lollapalooza-argentina-2023-horarios/",
+    "title": "Lollapalooza Argentina 2023: esta es la grilla con todos los horarios del festival",
+    "publisher": "Rolling Stone en Español",
+    "published": "2023-03-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e82329c7ef5a90a87ce45e41e400230fce84de2ec2139e49118c1b658fcb1e9b",
+    "bytes": 3483
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes 17/3",
+      "2": "Sábado 18/3",
+      "3": "Domingo 19/3"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-03-17..2023-03-19",
+    "evidence": "https://www.infobae.com/teleshow/2023/03/21/lollapalooza-argentina-2023-mas-de-330-mil-personas-disfrutaron-de-una-edicion-historica-del-festival/",
+    "published": "2023-03-21"
+  },
+  "note": "Rolling Stone en Español's day-by-day grid by stage as published on 9 March 2023 (set times not kept); later changes are not shown. A Friday Flow-stage slot printed only as DANTE, at the same hour as Dante Spinetta's Alternative-stage set, is left out, and the shared slot RUSOWSKY, RAPLHIE CHOO is listed as two acts.",
+  "verified": {
+    "billings": 89,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "ESCENARIO FLOW",
+    "ESCENARIO SAMSUNG",
+    "ESCENARIO ALTERNATIVE",
+    "ESCENARIO PERRY´S"
+  ],
+  "dropped": []
+}

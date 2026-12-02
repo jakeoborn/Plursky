@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-argentina-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "infobae.com",
+    "url": "https://www.infobae.com/teleshow/2025/02/04/lollapalooza-argentina-2025-la-grilla-completa-con-los-horarios-y-escenarios-del-festival-mas-esperado/",
+    "title": "Lollapalooza Argentina 2025: la grilla completa con los horarios y escenarios del festival más esperado",
+    "publisher": "Infobae",
+    "published": "2025-02-04",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d8ab5c6593a72ae5d473b321202ad0e097a815da887a477a078c52f2e975dbb3",
+    "bytes": 5731
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes 21 de marzo",
+      "2": "Sábado 22 de marzo",
+      "3": "Domingo 23 de marzo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-03-21..2025-03-23",
+    "evidence": "https://www.lanacion.com.ar/que-sale/lollapalooza-argentina-2025-como-ver-de-nuevo-todos-los-shows-nid25032025/",
+    "published": "2025-03-25"
+  },
+  "note": "Infobae's day-by-day grid by stage as published on 4 February 2025 (set times not kept); later changes are not shown, except that Fontaines D.C., who called off their South American dates on 17 March 2025, are left out. The Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 75,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Escenario Flow",
+    "Escenario Samsung",
+    "Escenario Alternative",
+    "Escenario Perry’s"
+  ],
+  "dropped": []
+}
