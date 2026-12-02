@@ -1,0 +1,512 @@
+{
+ "id": "crssd-fall-2016",
+ "festivalId": "crssd-fall",
+ "name": "CRSSD Fest Fall 2016",
+ "year": 2016,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-10-01",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2016-10-02",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "crssd-fall-2016:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:alex-wax-and-fourzan",
+   "name": "Alex Wax & Fourzan",
+   "key": "alex-wax-and-fourzan",
+   "performers": [
+    "alex-wax-and-fourzan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:bakermat",
+   "name": "Bakermat",
+   "key": "bakermat",
+   "performers": [
+    "bakermat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:bearson",
+   "name": "Bearson",
+   "key": "bearson",
+   "performers": [
+    "bearson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:big-wild",
+   "name": "Big Wild",
+   "key": "big-wild",
+   "performers": [
+    "big-wild"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:bonobo-dj-set",
+   "name": "Bonobo DJ Set",
+   "key": "bonobo-dj-set",
+   "performers": [
+    "bonobo-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:boys-don-t-disco",
+   "name": "Boys Don't Disco",
+   "key": "boys-don-t-disco",
+   "performers": [
+    "boys-don-t-disco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:brodinski",
+   "name": "Brodinski",
+   "key": "brodinski",
+   "performers": [
+    "brodinski"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:cashmere-cat",
+   "name": "Cashmere Cat",
+   "key": "cashmere-cat",
+   "performers": [
+    "cashmere-cat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:charles-murdoch",
+   "name": "Charles Murdoch",
+   "key": "charles-murdoch",
+   "performers": [
+    "charles-murdoch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:colour-vision",
+   "name": "Colour Vision",
+   "key": "colour-vision",
+   "performers": [
+    "colour-vision"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:destructo-b2b-busy-p",
+   "name": "Destructo B2B Busy P",
+   "key": "destructo-b2b-busy-p",
+   "performers": [
+    "destructo",
+    "busy-p"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:dj-harvey",
+   "name": "DJ Harvey",
+   "key": "dj-harvey",
+   "performers": [
+    "dj-harvey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:dr-fresch",
+   "name": "Dr. Fresch",
+   "key": "dr-fresch",
+   "performers": [
+    "dr-fresch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:eagles-and-butterflies",
+   "name": "Eagles & Butterflies",
+   "key": "eagles-and-butterflies",
+   "performers": [
+    "eagles-and-butterflies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:fkj",
+   "name": "FKJ",
+   "key": "fkj",
+   "performers": [
+    "fkj"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:flight-facilities",
+   "name": "Flight Facilities",
+   "key": "flight-facilities",
+   "performers": [
+    "flight-facilities"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:huxley",
+   "name": "Huxley",
+   "key": "huxley",
+   "performers": [
+    "huxley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:klatch",
+   "name": "Klatch",
+   "key": "klatch",
+   "performers": [
+    "klatch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:kungs",
+   "name": "Kungs",
+   "key": "kungs",
+   "performers": [
+    "kungs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:landis-lapace",
+   "name": "Landis LaPace",
+   "key": "landis-lapace",
+   "performers": [
+    "landis-lapace"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:lee-burridge",
+   "name": "Lee Burridge",
+   "key": "lee-burridge",
+   "performers": [
+    "lee-burridge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:lee-foss-b2b-felix-da-housecat",
+   "name": "Lee Foss B2B Felix Da Housecat",
+   "key": "lee-foss-b2b-felix-da-housecat",
+   "performers": [
+    "lee-foss",
+    "felix-da-housecat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:lee-k",
+   "name": "Lee K",
+   "key": "lee-k",
+   "performers": [
+    "lee-k"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:leon-vynehall",
+   "name": "Leon Vynehall",
+   "key": "leon-vynehall",
+   "performers": [
+    "leon-vynehall"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:lido",
+   "name": "Lido",
+   "key": "lido",
+   "performers": [
+    "lido"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:m-a-n-d-y",
+   "name": "M.A.N.D.Y",
+   "key": "m-a-n-d-y",
+   "performers": [
+    "m-a-n-d-y"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:malaa",
+   "name": "Malaa",
+   "key": "malaa",
+   "performers": [
+    "malaa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:masego",
+   "name": "Masego",
+   "key": "masego",
+   "performers": [
+    "masego"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:matrixxman",
+   "name": "Matrixxman",
+   "key": "matrixxman",
+   "performers": [
+    "matrixxman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:metroplane",
+   "name": "Metroplane",
+   "key": "metroplane",
+   "performers": [
+    "metroplane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:miike-snow",
+   "name": "Miike Snow",
+   "key": "miike-snow",
+   "performers": [
+    "miike-snow"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:mnek",
+   "name": "MNEK",
+   "key": "mnek",
+   "performers": [
+    "mnek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:nora-en-pure",
+   "name": "Nora En Pure",
+   "key": "nora-en-pure",
+   "performers": [
+    "nora-en-pure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:riton",
+   "name": "Riton",
+   "key": "riton",
+   "performers": [
+    "riton"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:sam-feldt",
+   "name": "Sam Feldt",
+   "key": "sam-feldt",
+   "performers": [
+    "sam-feldt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:sophie",
+   "name": "SOPHIE",
+   "key": "sophie",
+   "performers": [
+    "sophie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:ta-ku",
+   "name": "Ta-Ku",
+   "key": "ta-ku",
+   "performers": [
+    "ta-ku"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:trippy-turtle",
+   "name": "Trippy Turtle",
+   "key": "trippy-turtle",
+   "performers": [
+    "trippy-turtle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:wave-racer",
+   "name": "Wave Racer",
+   "key": "wave-racer",
+   "performers": [
+    "wave-racer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:zhu",
+   "name": "ZHU",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2016:zimmer",
+   "name": "Zimmer",
+   "key": "zimmer",
+   "performers": [
+    "zimmer"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "thissongslaps.com",
+   "url": "https://www.thissongslaps.com/2016/08/crssd-phase-2/",
+   "title": "CRSSD Festival Reveals Fall Phase II Artists Including Kaytranada, MK, Rezz & More",
+   "publisher": "thissongslaps.com",
+   "published": "2016-08-02",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "f49fc54c2430cc7687710c02482da484dd41a088710458d542b5486deb95373c",
+   "bytes": 1958
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.thissongslaps.com/2016/08/crssd-phase-2/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "f49fc54c2430cc7687710c02482da484dd41a088710458d542b5486deb95373c"
+   }
+  ]
+ }
+}

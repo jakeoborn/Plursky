@@ -1,0 +1,36 @@
+{
+  "id": "electric-love-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "festivalticker.de",
+    "url": "https://www.festivalticker.de/festivals/electric_love_festival/archiv/",
+    "title": "Das Archiv von: Electric Love Festival",
+    "publisher": "Festivalticker",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "26a94cfdc27d4f9cd5adcd28960433bb1b2668ea5efa463f0cc0eb8a7e7d3725",
+    "bytes": 3970
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-07-09..2015-07-11",
+    "evidence": "https://salzburg.orf.at/v2/news/stories/2720923/",
+    "published": "2015-07-12"
+  },
+  "note": "Festivalticker's archive page, the first names of the 2015 bill (the list is cut off with '...'); no publication date. Axwell Λ Ingrosso is left out (non-Latin letter the validator refuses).",
+  "verified": {
+    "billings": 25,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

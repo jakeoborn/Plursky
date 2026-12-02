@@ -1,0 +1,40 @@
+{
+  "id": "electric-love-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/electric-love-festival-boutique-edition-2021",
+    "title": "Electric Love Boutique Edition 2021 Lineup - Aug 26 - 28, 2021",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "82ced606c975d8e080aed1a90af11fbe86a184ec40d8a45500498ae788bc7271",
+    "bytes": 2038
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 26, 2021",
+      "2": "Aug 27, 2021",
+      "3": "Aug 28, 2021"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-08-26..2021-08-28",
+    "evidence": "https://salzburg.orf.at/stories/3118954/",
+    "published": "2021-08-29"
+  },
+  "note": "JamBase festival listing page for the reduced Boutique Edition, lineup by day; no publication date.",
+  "verified": {
+    "billings": 78,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

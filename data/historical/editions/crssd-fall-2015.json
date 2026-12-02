@@ -1,0 +1,585 @@
+{
+ "id": "crssd-fall-2015",
+ "festivalId": "crssd-fall",
+ "name": "CRSSD Fest Fall 2015",
+ "year": 2015,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-10-10",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2015-10-11",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "crssd-fall-2015:alunageorge",
+   "name": "Alunageorge",
+   "key": "alunageorge",
+   "performers": [
+    "alunageorge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:andhim",
+   "name": "Andhim",
+   "key": "andhim",
+   "performers": [
+    "andhim"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:anna-lunoe",
+   "name": "Anna Lunoe",
+   "key": "anna-lunoe",
+   "performers": [
+    "anna-lunoe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:autograf",
+   "name": "Autograf",
+   "key": "autograf",
+   "performers": [
+    "autograf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:baio",
+   "name": "Baio",
+   "key": "baio",
+   "performers": [
+    "baio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:banks",
+   "name": "Banks",
+   "key": "banks",
+   "performers": [
+    "banks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:ben-klock",
+   "name": "Ben Klock",
+   "key": "ben-klock",
+   "performers": [
+    "ben-klock"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:bicep",
+   "name": "Bicep",
+   "key": "bicep",
+   "performers": [
+    "bicep"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:big-data",
+   "name": "Big Data",
+   "key": "big-data",
+   "performers": [
+    "big-data"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:blonde",
+   "name": "Blonde",
+   "key": "blonde",
+   "performers": [
+    "blonde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:bonobo-dj-set",
+   "name": "Bonobo (DJ Set)",
+   "key": "bonobo-dj-set",
+   "performers": [
+    "bonobo-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:cashmere-cat-b2b-trippy-turtle",
+   "name": "Cashmere Cat B2b Trippy Turtle",
+   "key": "cashmere-cat-b2b-trippy-turtle",
+   "performers": [
+    "cashmere-cat",
+    "trippy-turtle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:classixx-b2b-holy-ghost",
+   "name": "Classixx B2b Holy Ghost",
+   "key": "classixx-b2b-holy-ghost",
+   "performers": [
+    "classixx",
+    "holy-ghost"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:client-liaison",
+   "name": "Client Liaison",
+   "key": "client-liaison",
+   "performers": [
+    "client-liaison"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:coyote-kisses",
+   "name": "Coyote Kisses",
+   "key": "coyote-kisses",
+   "performers": [
+    "coyote-kisses"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:cut-snake",
+   "name": "Cut Snake",
+   "key": "cut-snake",
+   "performers": [
+    "cut-snake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:detroit-swindle",
+   "name": "Detroit Swindle",
+   "key": "detroit-swindle",
+   "performers": [
+    "detroit-swindle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:gallant",
+   "name": "Gallant",
+   "key": "gallant",
+   "performers": [
+    "gallant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:giorgio-moroder",
+   "name": "Giorgio Moroder",
+   "key": "giorgio-moroder",
+   "performers": [
+    "giorgio-moroder"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:golden-features",
+   "name": "Golden Features",
+   "key": "golden-features",
+   "performers": [
+    "golden-features"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:goldroom-b2b-le-youth",
+   "name": "Goldroom B2b Le Youth",
+   "key": "goldroom-b2b-le-youth",
+   "performers": [
+    "goldroom",
+    "le-youth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:hayden-james",
+   "name": "Hayden James",
+   "key": "hayden-james",
+   "performers": [
+    "hayden-james"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:hercules-and-love-affair",
+   "name": "Hercules & Love Affair",
+   "key": "hercules-and-love-affair",
+   "performers": [
+    "hercules-and-love-affair"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:humans",
+   "name": "Humans",
+   "key": "humans",
+   "performers": [
+    "humans"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:jacques-greene",
+   "name": "Jacques Greene",
+   "key": "jacques-greene",
+   "performers": [
+    "jacques-greene"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:jai-wolf",
+   "name": "Jai Wolf",
+   "key": "jai-wolf",
+   "performers": [
+    "jai-wolf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:jamie-xx",
+   "name": "Jamie Xx",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:jonas-rathsman",
+   "name": "Jonas Rathsman",
+   "key": "jonas-rathsman",
+   "performers": [
+    "jonas-rathsman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:justin-jay",
+   "name": "Justin Jay",
+   "key": "justin-jay",
+   "performers": [
+    "justin-jay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:klatch",
+   "name": "Klatch",
+   "key": "klatch",
+   "performers": [
+    "klatch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:kygo",
+   "name": "Kygo",
+   "key": "kygo",
+   "performers": [
+    "kygo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:lee-k",
+   "name": "Lee K",
+   "key": "lee-k",
+   "performers": [
+    "lee-k"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:mano-le-tough",
+   "name": "Mano Le Tough",
+   "key": "mano-le-tough",
+   "performers": [
+    "mano-le-tough"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:matoma",
+   "name": "Matoma",
+   "key": "matoma",
+   "performers": [
+    "matoma"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:monakr",
+   "name": "Monakr",
+   "key": "monakr",
+   "performers": [
+    "monakr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:monkey-safari",
+   "name": "Monkey Safari",
+   "key": "monkey-safari",
+   "performers": [
+    "monkey-safari"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:nicolas-jaar-dj-set",
+   "name": "Nicolas Jaar (DJ Set)",
+   "key": "nicolas-jaar-dj-set",
+   "performers": [
+    "nicolas-jaar-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:oliver-nelson",
+   "name": "Oliver Nelson",
+   "key": "oliver-nelson",
+   "performers": [
+    "oliver-nelson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:panda-bear",
+   "name": "Panda Bear",
+   "key": "panda-bear",
+   "performers": [
+    "panda-bear"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:playmode",
+   "name": "Playmode",
+   "key": "playmode",
+   "performers": [
+    "playmode"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:redlight",
+   "name": "Redlight",
+   "key": "redlight",
+   "performers": [
+    "redlight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:route-94",
+   "name": "Route 94",
+   "key": "route-94",
+   "performers": [
+    "route-94"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:snbrn",
+   "name": "Snbrn",
+   "key": "snbrn",
+   "performers": [
+    "snbrn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:st-lucia",
+   "name": "St. Lucia",
+   "key": "st-lucia",
+   "performers": [
+    "st-lucia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:swimm",
+   "name": "Swimm",
+   "key": "swimm",
+   "performers": [
+    "swimm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:todd-terje",
+   "name": "Todd Terje",
+   "key": "todd-terje",
+   "performers": [
+    "todd-terje"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:totally-enormous-extinct-dinosaurs-dj-set",
+   "name": "Totally Enormous Extinct Dinosaurs (DJ Set)",
+   "key": "totally-enormous-extinct-dinosaurs-dj-set",
+   "performers": [
+    "totally-enormous-extinct-dinosaurs-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:touch-sensitive",
+   "name": "Touch Sensitive",
+   "key": "touch-sensitive",
+   "performers": [
+    "touch-sensitive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:toyboy-and-robin",
+   "name": "Toyboy & Robin",
+   "key": "toyboy-and-robin",
+   "performers": [
+    "toyboy-and-robin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:tv-on-the-radio",
+   "name": "TV On The Radio",
+   "key": "tv-on-the-radio",
+   "performers": [
+    "tv-on-the-radio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:wax-motif",
+   "name": "Wax Motif",
+   "key": "wax-motif",
+   "performers": [
+    "wax-motif"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:wild-nothing",
+   "name": "Wild Nothing",
+   "key": "wild-nothing",
+   "performers": [
+    "wild-nothing"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2015:zhu",
+   "name": "Zhu",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "music.mxdwn.com",
+   "url": "https://music.mxdwn.com/2015/09/19/news/crssd-festival-2015-lineup-announced-featuring-the-flaming-lips-tv-on-the-radio-and-banks/",
+   "title": "CRSSD Festival 2015 Lineup Announced Featuring The Flaming Lips, TV On The Radio And Banks",
+   "publisher": "mxdwn Music",
+   "published": "2015-09-19",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "ef59757f8b1a9b6dfc34c3a349e257a0277539b7d7ed7ef1f50038c0b7171546",
+   "bytes": 2243
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://music.mxdwn.com/2015/09/19/news/crssd-festival-2015-lineup-announced-featuring-the-flaming-lips-tv-on-the-radio-and-banks/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "ef59757f8b1a9b6dfc34c3a349e257a0277539b7d7ed7ef1f50038c0b7171546"
+   }
+  ]
+ }
+}

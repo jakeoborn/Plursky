@@ -1,0 +1,408 @@
+{
+ "id": "day-zero-tulum-2024",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2024",
+ "year": 2024,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-01-12",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2024:acid-pauli",
+   "name": "Acid Pauli",
+   "key": "acid-pauli",
+   "performers": [
+    "acid-pauli"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:airrica",
+   "name": "Airrica",
+   "key": "airrica",
+   "performers": [
+    "airrica"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:bartolomeo",
+   "name": "Bartolomeo",
+   "key": "bartolomeo",
+   "performers": [
+    "bartolomeo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:binh",
+   "name": "BINH",
+   "key": "binh",
+   "performers": [
+    "binh"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:cabizbajo",
+   "name": "Cabizbajo",
+   "key": "cabizbajo",
+   "performers": [
+    "cabizbajo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:chloe-caillet",
+   "name": "Chloe Caillet",
+   "key": "chloe-caillet",
+   "performers": [
+    "chloe-caillet"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:dan-ghenacia",
+   "name": "Dan Ghenacia",
+   "key": "dan-ghenacia",
+   "performers": [
+    "dan-ghenacia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:dennis-cruz",
+   "name": "Dennis Cruz",
+   "key": "dennis-cruz",
+   "performers": [
+    "dennis-cruz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:joeski",
+   "name": "Joeski",
+   "key": "joeski",
+   "performers": [
+    "joeski"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:kalexis-nocheydia",
+   "name": "Kalexis Nocheydia",
+   "key": "kalexis-nocheydia",
+   "performers": [
+    "kalexis-nocheydia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:los-eclipses-live",
+   "name": "Los Eclipses (live)",
+   "key": "los-eclipses-live",
+   "performers": [
+    "los-eclipses-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:mandrake",
+   "name": "Mandrake",
+   "key": "mandrake",
+   "performers": [
+    "mandrake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:metrika-live",
+   "name": "Metrika (live)",
+   "key": "metrika-live",
+   "performers": [
+    "metrika-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:mimi-x-fy",
+   "name": "Mimi x Fy",
+   "key": "mimi-x-fy",
+   "performers": [
+    "mimi-x-fy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:mystery-affair",
+   "name": "Mystery Affair",
+   "key": "mystery-affair",
+   "performers": [
+    "mystery-affair"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:nicholas-lutz",
+   "name": "Nicholas Lutz",
+   "key": "nicholas-lutz",
+   "performers": [
+    "nicholas-lutz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:oceanvs-orientalis-live",
+   "name": "Oceanvs Orientalis (live)",
+   "key": "oceanvs-orientalis-live",
+   "performers": [
+    "oceanvs-orientalis-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:patrick-mason",
+   "name": "Patrick Mason",
+   "key": "patrick-mason",
+   "performers": [
+    "patrick-mason"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:shiro-schwarz-live",
+   "name": "Shiro Schwarz (live)",
+   "key": "shiro-schwarz-live",
+   "performers": [
+    "shiro-schwarz-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:sidartha-siliceo-live",
+   "name": "Sidartha Siliceo (live)",
+   "key": "sidartha-siliceo-live",
+   "performers": [
+    "sidartha-siliceo-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:skream",
+   "name": "Skream",
+   "key": "skream",
+   "performers": [
+    "skream"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:sooscaveman",
+   "name": "Sooscaveman",
+   "key": "sooscaveman",
+   "performers": [
+    "sooscaveman"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:tibi-dabo",
+   "name": "Tibi Dabo",
+   "key": "tibi-dabo",
+   "performers": [
+    "tibi-dabo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2024:whomadewho-hybrid-dj-set",
+   "name": "WhoMadeWho (Hybrid DJ Set)",
+   "key": "whomadewho-hybrid-dj-set",
+   "performers": [
+    "whomadewho-hybrid-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "musicfestivalwizard.com",
+   "url": "https://www.musicfestivalwizard.com/festivals/day-zero-tulum-2024/",
+   "title": "Day Zero Tulum 2024",
+   "publisher": "Music Festival Wizard",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "3b40dc975add29e79f01004224ce2efcdfe917c8561e277a9cf8e9a58f1aafde",
+   "bytes": 1298
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.musicfestivalwizard.com/festivals/day-zero-tulum-2024/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "3b40dc975add29e79f01004224ce2efcdfe917c8561e277a9cf8e9a58f1aafde"
+   }
+  ]
+ }
+}

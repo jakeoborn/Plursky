@@ -1,0 +1,434 @@
+{
+ "id": "day-zero-tulum-2023",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2023",
+ "year": 2023,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-01-09",
+   "label": "Monday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "day-zero-tulum-2023:el-teatro",
+   "name": "El Teatro"
+  }
+ ],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2023:sidartha-siliceo-and-gajda",
+   "name": "Sidartha Siliceo & Gajda",
+   "key": "sidartha-siliceo-and-gajda",
+   "performers": [
+    "sidartha-siliceo-and-gajda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:bedouin",
+   "name": "Bedouin",
+   "key": "bedouin",
+   "performers": [
+    "bedouin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:major-lazer-sound-system",
+   "name": "Major Lazer Sound System",
+   "key": "major-lazer-sound-system",
+   "performers": [
+    "major-lazer-sound-system"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:danny-tenaglia",
+   "name": "Danny Tenaglia",
+   "key": "danny-tenaglia",
+   "performers": [
+    "danny-tenaglia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:carlita",
+   "name": "Carlita",
+   "key": "carlita",
+   "performers": [
+    "carlita"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:chloe-caillet",
+   "name": "Chloé Caillet",
+   "key": "chloe-caillet",
+   "performers": [
+    "chloe-caillet"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:layla-benitez",
+   "name": "Layla Benitez",
+   "key": "layla-benitez",
+   "performers": [
+    "layla-benitez"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:red-axes",
+   "name": "Red Axes",
+   "key": "red-axes",
+   "performers": [
+    "red-axes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:major-league-djs",
+   "name": "Major League Djs",
+   "key": "major-league-djs",
+   "performers": [
+    "major-league-djs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:ameme",
+   "name": "Amémé",
+   "key": "ameme",
+   "performers": [
+    "ameme"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:dennis-cruz",
+   "name": "Dennis Cruz",
+   "key": "dennis-cruz",
+   "performers": [
+    "dennis-cruz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:serge-devant",
+   "name": "Serge Devant",
+   "key": "serge-devant",
+   "performers": [
+    "serge-devant"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:sabo",
+   "name": "Sabo",
+   "key": "sabo",
+   "performers": [
+    "sabo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:desiree",
+   "name": "Desiree",
+   "key": "desiree",
+   "performers": [
+    "desiree"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:yulia-niko",
+   "name": "Yulia Niko",
+   "key": "yulia-niko",
+   "performers": [
+    "yulia-niko"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:zombies-in-miami",
+   "name": "Zombies In Miami",
+   "key": "zombies-in-miami",
+   "performers": [
+    "zombies-in-miami"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:theus-mago",
+   "name": "Theus Mago",
+   "key": "theus-mago",
+   "performers": [
+    "theus-mago"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:jan-blomqvist",
+   "name": "Jan Blomqvist",
+   "key": "jan-blomqvist",
+   "performers": [
+    "jan-blomqvist"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:pale-blue",
+   "name": "Pale Blue",
+   "key": "pale-blue",
+   "performers": [
+    "pale-blue"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:inigo-vontier",
+   "name": "Iñigo Vontier",
+   "key": "inigo-vontier",
+   "performers": [
+    "inigo-vontier"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2023:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:maria-nocheydia",
+   "name": "Maria Nocheydia",
+   "key": "maria-nocheydia",
+   "performers": [
+    "maria-nocheydia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2023:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:robbie-akbal",
+   "name": "Robbie Akbal",
+   "key": "robbie-akbal",
+   "performers": [
+    "robbie-akbal"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2023:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:dramian",
+   "name": "Dramian",
+   "key": "dramian",
+   "performers": [
+    "dramian"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2023:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:rubinskee",
+   "name": "Rubinskee",
+   "key": "rubinskee",
+   "performers": [
+    "rubinskee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2023:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:metrika",
+   "name": "Métrika",
+   "key": "metrika",
+   "performers": [
+    "metrika"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2023:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2023:xwnia-wolf",
+   "name": "Xwnia Wölf",
+   "key": "xwnia-wolf",
+   "performers": [
+    "xwnia-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2023:el-teatro"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "decodedmagazine.com",
+   "url": "https://www.decodedmagazine.com/damian-lazarus-announces-complete-lineup-for-day-zero-tulum/",
+   "title": "Damian Lazarus announces complete lineup for Day Zero Tulum",
+   "publisher": "Decoded Magazine",
+   "published": "2022-10-10",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "f3b3ea803f257a98179527dfcd9b669b8d1d8b5cf13154e00a2c00eeae6268b2",
+   "bytes": 4073
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.decodedmagazine.com/damian-lazarus-announces-complete-lineup-for-day-zero-tulum/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "f3b3ea803f257a98179527dfcd9b669b8d1d8b5cf13154e00a2c00eeae6268b2"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1107 @@
+{
+ "id": "electric-love-2021",
+ "festivalId": "electric-love",
+ "name": "Electric Love 2021",
+ "year": 2021,
+ "timezone": "Europe/Vienna",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-08-26",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2021-08-27",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2021-08-28",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "electric-love-2021:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:bianco-becky",
+   "name": "Bianco Becky",
+   "key": "bianco-becky",
+   "performers": [
+    "bianco-becky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:blechhutte",
+   "name": "Blechhütte",
+   "key": "blechhutte",
+   "performers": [
+    "blechhutte"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:bibiza",
+   "name": "Bibiza",
+   "key": "bibiza",
+   "performers": [
+    "bibiza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:concept-art",
+   "name": "Concept Art",
+   "key": "concept-art",
+   "performers": [
+    "concept-art"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dj-budapest",
+   "name": "DJ Budapest",
+   "key": "dj-budapest",
+   "performers": [
+    "dj-budapest"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dj-selecta",
+   "name": "DJ Selecta",
+   "key": "dj-selecta",
+   "performers": [
+    "dj-selecta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:fedde-le-grand",
+   "name": "Fedde Le Grand",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:fourty",
+   "name": "Fourty",
+   "key": "fourty",
+   "performers": [
+    "fourty"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:jamule",
+   "name": "Jamule",
+   "key": "jamule",
+   "performers": [
+    "jamule"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:joscy",
+   "name": "Joscy",
+   "key": "joscy",
+   "performers": [
+    "joscy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:mozhart",
+   "name": "Mozhart",
+   "key": "mozhart",
+   "performers": [
+    "mozhart"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:lost-identity",
+   "name": "Lost Identity",
+   "key": "lost-identity",
+   "performers": [
+    "lost-identity"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:mc-dl",
+   "name": "MC DL",
+   "key": "mc-dl",
+   "performers": [
+    "mc-dl"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:neba",
+   "name": "Neba",
+   "key": "neba",
+   "performers": [
+    "neba"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:primeshock",
+   "name": "Primeshock",
+   "key": "primeshock",
+   "performers": [
+    "primeshock"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:prodbypengg",
+   "name": "Prodbypengg",
+   "key": "prodbypengg",
+   "performers": [
+    "prodbypengg"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:ran-d",
+   "name": "Ran-D",
+   "key": "ran-d",
+   "performers": [
+    "ran-d"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:sefa",
+   "name": "Sefa",
+   "key": "sefa",
+   "performers": [
+    "sefa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:toby-romeo",
+   "name": "Toby Romeo",
+   "key": "toby-romeo",
+   "performers": [
+    "toby-romeo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:tungevaag",
+   "name": "Tungevaag",
+   "key": "tungevaag",
+   "performers": [
+    "tungevaag"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:vize",
+   "name": "Vize",
+   "key": "vize",
+   "performers": [
+    "vize"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:warface",
+   "name": "Warface",
+   "key": "warface",
+   "performers": [
+    "warface"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dan-lee",
+   "name": "Dan Lee",
+   "key": "dan-lee",
+   "performers": [
+    "dan-lee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:subsurface",
+   "name": "Subsurface",
+   "key": "subsurface",
+   "performers": [
+    "subsurface"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dan-rider",
+   "name": "Dan Rider",
+   "key": "dan-rider",
+   "performers": [
+    "dan-rider"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:deadly-guns",
+   "name": "Deadly Guns",
+   "key": "deadly-guns",
+   "performers": [
+    "deadly-guns"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dial1808",
+   "name": "Dial1808",
+   "key": "dial1808",
+   "performers": [
+    "dial1808"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:die-grille",
+   "name": "Die Grille",
+   "key": "die-grille",
+   "performers": [
+    "die-grille"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dj-diamond",
+   "name": "DJ Diamond",
+   "key": "dj-diamond",
+   "performers": [
+    "dj-diamond"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:hardy-x",
+   "name": "Hardy X",
+   "key": "hardy-x",
+   "performers": [
+    "hardy-x"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:jay-reeve",
+   "name": "Jay Reeve",
+   "key": "jay-reeve",
+   "performers": [
+    "jay-reeve"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:kasimir1441",
+   "name": "Kasimir1441",
+   "key": "kasimir1441",
+   "performers": [
+    "kasimir1441"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:lugatti-and-9ine",
+   "name": "Lugatti & 9ine",
+   "key": "lugatti-and-9ine",
+   "performers": [
+    "lugatti-and-9ine"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:neelix",
+   "name": "Neelix",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:ostblockschlampen",
+   "name": "Ostblockschlampen",
+   "key": "ostblockschlampen",
+   "performers": [
+    "ostblockschlampen"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:rene-rodrigezz",
+   "name": "Rene Rodrigezz",
+   "key": "rene-rodrigezz",
+   "performers": [
+    "rene-rodrigezz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:scale",
+   "name": "Scale",
+   "key": "scale",
+   "performers": [
+    "scale"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:sephyx",
+   "name": "Sephyx",
+   "key": "sephyx",
+   "performers": [
+    "sephyx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:slav",
+   "name": "Slav",
+   "key": "slav",
+   "performers": [
+    "slav"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:spitnoise",
+   "name": "Spitnoise",
+   "key": "spitnoise",
+   "performers": [
+    "spitnoise"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:traya",
+   "name": "Traya",
+   "key": "traya",
+   "performers": [
+    "traya"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:snice1",
+   "name": "Snice1",
+   "key": "snice1",
+   "performers": [
+    "snice1"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:two-kinx",
+   "name": "Two Kinx",
+   "key": "two-kinx",
+   "performers": [
+    "two-kinx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:vicetone",
+   "name": "Vicetone",
+   "key": "vicetone",
+   "performers": [
+    "vicetone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:aftershock",
+   "name": "Aftershock",
+   "key": "aftershock",
+   "performers": [
+    "aftershock"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:alkan-torres",
+   "name": "Alkan Torres",
+   "key": "alkan-torres",
+   "performers": [
+    "alkan-torres"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:anodyze",
+   "name": "Anodyze",
+   "key": "anodyze",
+   "performers": [
+    "anodyze"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:anwar-massi",
+   "name": "Anwar Massi",
+   "key": "anwar-massi",
+   "performers": [
+    "anwar-massi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:averro",
+   "name": "Averro",
+   "key": "averro",
+   "performers": [
+    "averro"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dj-johanna",
+   "name": "DJ Johanna",
+   "key": "dj-johanna",
+   "performers": [
+    "dj-johanna"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dj-ryno",
+   "name": "DJ Ryno",
+   "key": "dj-ryno",
+   "performers": [
+    "dj-ryno"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:dominique-jardin",
+   "name": "Dominique Jardin",
+   "key": "dominique-jardin",
+   "performers": [
+    "dominique-jardin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:eternate",
+   "name": "Eternate",
+   "key": "eternate",
+   "performers": [
+    "eternate"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:felice",
+   "name": "Felice",
+   "key": "felice",
+   "performers": [
+    "felice"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:flip-capella",
+   "name": "Flip Capella",
+   "key": "flip-capella",
+   "performers": [
+    "flip-capella"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:hvme",
+   "name": "HVME",
+   "key": "hvme",
+   "performers": [
+    "hvme"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:mausio",
+   "name": "Mausio",
+   "key": "mausio",
+   "performers": [
+    "mausio"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:molly-pocket",
+   "name": "Molly Pocket",
+   "key": "molly-pocket",
+   "performers": [
+    "molly-pocket"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:motrip",
+   "name": "MoTrip",
+   "key": "motrip",
+   "performers": [
+    "motrip"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:paul-elstak",
+   "name": "Paul Elstak",
+   "key": "paul-elstak",
+   "performers": [
+    "paul-elstak"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:t-ser",
+   "name": "T-ser",
+   "key": "t-ser",
+   "performers": [
+    "t-ser"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:wildstylez",
+   "name": "Wildstylez",
+   "key": "wildstylez",
+   "performers": [
+    "wildstylez"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2021:yugo",
+   "name": "Yugo",
+   "key": "yugo",
+   "performers": [
+    "yugo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/electric-love-festival-boutique-edition-2021",
+   "title": "Electric Love Boutique Edition 2021 Lineup - Aug 26 - 28, 2021",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "82ced606c975d8e080aed1a90af11fbe86a184ec40d8a45500498ae788bc7271",
+   "bytes": 2038
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/electric-love-festival-boutique-edition-2021",
+    "fetchedAt": "2026-12-02",
+    "sha256": "82ced606c975d8e080aed1a90af11fbe86a184ec40d8a45500498ae788bc7271"
+   }
+  ]
+ }
+}

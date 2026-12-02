@@ -1,0 +1,36 @@
+{
+  "id": "electric-love-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "de.wikipedia.org",
+    "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+    "title": "Electric Love",
+    "publisher": "Wikipedia (de)",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a",
+    "bytes": 11288
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-07-12..2013-07-14",
+    "evidence": "https://www.festivalhopper.de/news/2013/07/23/so-war-premiere-electric-love-festival/",
+    "published": "2013-07-23"
+  },
+  "note": "German Wikipedia's editions table, a selection of the first edition's lineup (Line-Up (Auswahl)); no revision date read.",
+  "verified": {
+    "billings": 14,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

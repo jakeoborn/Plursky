@@ -1,0 +1,40 @@
+{
+  "id": "electric-love-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/electric-love-festival-2024",
+    "title": "Electric Love 2024 Lineup - Jul 3 - 6, 2024",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e66fa4db0998414cbe6d785a1e481972a563fc84df49f390fe198b912db67a7f",
+    "bytes": 3477
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 4, 2024",
+      "2": "Jul 5, 2024",
+      "3": "Jul 6, 2024"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-07-04..2024-07-06",
+    "evidence": "https://www.salzburg24.at/themen/electric-love-festival/rueckblick-in-bildern-das-war-das-electric-love-festival-2024-161427019",
+    "published": "2024-07-08"
+  },
+  "note": "JamBase festival listing page with the lineup by day; no publication date. The 21 acts it lists for Jul 3 (the warm-up party before the census run) are left out.",
+  "verified": {
+    "billings": 181,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

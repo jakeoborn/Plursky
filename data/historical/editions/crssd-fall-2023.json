@@ -1,0 +1,298 @@
+{
+ "id": "crssd-fall-2023",
+ "festivalId": "crssd-fall",
+ "name": "CRSSD Fest Fall 2023",
+ "year": 2023,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-09-23",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2023-09-24",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "crssd-fall-2023:underworld",
+   "name": "Underworld",
+   "key": "underworld",
+   "performers": [
+    "underworld"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:royksopp",
+   "name": "Röyksopp",
+   "key": "royksopp",
+   "performers": [
+    "royksopp"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:the-blaze",
+   "name": "The Blaze",
+   "key": "the-blaze",
+   "performers": [
+    "the-blaze"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:elderbrook",
+   "name": "Elderbrook",
+   "key": "elderbrook",
+   "performers": [
+    "elderbrook"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:ladytron",
+   "name": "Ladytron",
+   "key": "ladytron",
+   "performers": [
+    "ladytron"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:eliza-rose",
+   "name": "Eliza Rose",
+   "key": "eliza-rose",
+   "performers": [
+    "eliza-rose"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:emmit-fenn",
+   "name": "Emmit Fenn",
+   "key": "emmit-fenn",
+   "performers": [
+    "emmit-fenn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:winston-surfshirt",
+   "name": "Winston Surfshirt",
+   "key": "winston-surfshirt",
+   "performers": [
+    "winston-surfshirt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:chris-lake-b2b-cloonee",
+   "name": "Chris Lake b2b Cloonee",
+   "key": "chris-lake-b2b-cloonee",
+   "performers": [
+    "chris-lake",
+    "cloonee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:interplanetary-criminal",
+   "name": "Interplanetary Criminal",
+   "key": "interplanetary-criminal",
+   "performers": [
+    "interplanetary-criminal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:chris-stussy",
+   "name": "Chris Stussy",
+   "key": "chris-stussy",
+   "performers": [
+    "chris-stussy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:etienne-de-crecy-b3b-dj-falcon-b3b-boombass",
+   "name": "Étienne de Crécy b3b DJ Falcon b3b Boombass",
+   "key": "etienne-de-crecy-b3b-dj-falcon-b3b-boombass",
+   "performers": [
+    "etienne-de-crecy",
+    "dj-falcon",
+    "boombass"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:todd-terje",
+   "name": "Todd Terje",
+   "key": "todd-terje",
+   "performers": [
+    "todd-terje"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:jayda-g",
+   "name": "Jayda G",
+   "key": "jayda-g",
+   "performers": [
+    "jayda-g"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:blackchild",
+   "name": "Blackchild",
+   "key": "blackchild",
+   "performers": [
+    "blackchild"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:salute",
+   "name": "salute",
+   "key": "salute",
+   "performers": [
+    "salute"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:sweet-like-chocolate",
+   "name": "Sweet Like Chocolate",
+   "key": "sweet-like-chocolate",
+   "performers": [
+    "sweet-like-chocolate"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:fjaak",
+   "name": "FJAAK",
+   "key": "fjaak",
+   "performers": [
+    "fjaak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:farrago",
+   "name": "Farrago",
+   "key": "farrago",
+   "performers": [
+    "farrago"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:will-clarke-b2b-dj-minx",
+   "name": "Will Clarke b2b DJ Minx",
+   "key": "will-clarke-b2b-dj-minx",
+   "performers": [
+    "will-clarke",
+    "dj-minx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:objekt-b2b-call-super",
+   "name": "Objekt b2b Call Super",
+   "key": "objekt-b2b-call-super",
+   "performers": [
+    "objekt",
+    "call-super"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:haai",
+   "name": "HAAi",
+   "key": "haai",
+   "performers": [
+    "haai"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:nikki-nair",
+   "name": "Nikki Nair",
+   "key": "nikki-nair",
+   "performers": [
+    "nikki-nair"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:yu-su",
+   "name": "Yu Su",
+   "key": "yu-su",
+   "performers": [
+    "yu-su"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2023:laura-peck",
+   "name": "Laura Peck",
+   "key": "laura-peck",
+   "performers": [
+    "laura-peck"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+   "title": "CRSSD Festival",
+   "publisher": "Wikipedia (en)",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
+   "bytes": 9519
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c"
+   }
+  ]
+ }
+}
