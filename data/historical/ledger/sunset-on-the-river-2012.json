@@ -1,0 +1,36 @@
+{
+  "id": "sunset-on-the-river-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "theuntz.com",
+    "url": "https://www.theuntz.com/events/sunset-music-festival/",
+    "title": "Sunset Music Festival",
+    "publisher": "The Untz",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "c91ffd08f9cfc4a37c7aa2ced1518481139aa47ace70c4980419c557051373c2",
+    "bytes": 791
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sunset-on-the-river",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-05-26..2012-05-26",
+    "evidence": "https://tampasports.granicus.com/DocumentViewer.php?file=tampasports_f50c6d02af858b318882ed08ba89d1b6.pdf&view=1",
+    "published": "2016-09-12"
+  },
+  "note": "A music site's event listing with the early lineup announcement (\"more to be announced\"); no publication date. Acts added later, such as Paul van Dyk and Gabriel & Dresden, are not on it, so the lineup is partial and without days.",
+  "verified": {
+    "billings": 11,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

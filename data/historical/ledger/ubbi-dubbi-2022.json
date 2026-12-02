@@ -1,0 +1,57 @@
+{
+  "id": "ubbi-dubbi-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2022",
+    "title": "Ubbi Dubbi Festival 2022 Lineup - Apr 23 - 24, 2022",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "68724359dec067b06c595a4e908f64a44dbaaac6e0a4ed69faf9c5c0e2c253a7",
+    "bytes": 1114
+  },
+  "printed": {
+    "days": {
+      "1": "Apr 23, 2022",
+      "2": "Apr 24, 2022"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ubbi-dubbi",
+    "year": 2022,
+    "lifecycle": "partly_canceled",
+    "dates": "2022-04-23..2022-04-24",
+    "evidence": "https://pantherislandpavilion.com/festivals/ubbi-dubbi-festival/",
+    "published": "2022-04-26"
+  },
+  "note": "JamBase's festival listing page, which prints the daily lineup; no publication date. Pairs billed together (Au5 and Chime, Minnesota and Buku) are listed singly, as printed. Sunday's acts are dropped because day 2 was cancelled.",
+  "cancelledDays": [
+    {
+      "date": "2022-04-24",
+      "weekday": "Sunday",
+      "reason": "forecast hail, high winds and lightning",
+      "quote": "Ubbi Dubbi is devastated to announce that the second day of Ubbi Dubbi 2022 (Sunday, April 24, 2022) is canceled",
+      "source": {
+        "url": "https://www.edmtunes.com/2022/04/24/ubbi-dubbi-cancels-day-2-weather/",
+        "site": "edmtunes.com",
+        "title": "Ubbi Dubbi Cancels Day 2 Due to Severe Weather Threat",
+        "publisher": "EDMTunes",
+        "published": "2022-04-24",
+        "fetchedAt": "2026-12-02",
+        "sha256": "6f28e3e6eebf5927c1ad94f6e4bf042a86dda5ea45e99864e94247c61390b953"
+      },
+      "dropped": 26
+    }
+  ],
+  "verified": {
+    "billings": 28,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

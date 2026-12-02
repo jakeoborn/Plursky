@@ -1,6 +1,181 @@
 {
  "editions": [
   {
+   "id": "arc-2025",
+   "festivalId": "arc",
+   "festivalName": "ARC Music Festival",
+   "name": "ARC Music Festival 2025",
+   "year": 2025,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "5mag.net",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-08-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-08-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-08-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 93,
+    "sets": 0
+   }
+  },
+  {
+   "id": "arc-2024",
+   "festivalId": "arc",
+   "festivalName": "ARC Music Festival",
+   "name": "ARC Music Festival 2024",
+   "year": 2024,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "5mag.net",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-08-30",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-08-31",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-09-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 69,
+    "sets": 0
+   }
+  },
+  {
+   "id": "arc-2023",
+   "festivalId": "arc",
+   "festivalName": "ARC Music Festival",
+   "name": "ARC Music Festival 2023",
+   "year": 2023,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "5mag.net",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-09-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-09-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-09-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 64,
+    "sets": 0
+   }
+  },
+  {
+   "id": "arc-2022",
+   "festivalId": "arc",
+   "festivalName": "ARC Music Festival",
+   "name": "ARC Music Festival 2022",
+   "year": 2022,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-09-02",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-09-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-09-04",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 93,
+    "sets": 0
+   }
+  },
+  {
+   "id": "arc-2021",
+   "festivalId": "arc",
+   "festivalName": "ARC Music Festival",
+   "name": "ARC Music Festival 2021",
+   "year": 2021,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "urbanmatter.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-09-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2021-09-05",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 48,
+    "sets": 0
+   }
+  },
+  {
    "id": "acl-2025",
    "festivalId": "acl",
    "festivalName": "Austin City Limits",
@@ -14988,6 +15163,337 @@
    }
   },
   {
+   "id": "sunset-on-the-river-2023",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2023",
+   "year": 2023,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dgspeaks.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-05-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2023-05-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 44,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2022",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2022",
+   "year": 2022,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-05-27",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-05-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-05-29",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 83,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2021",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2021",
+   "year": 2021,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "edmunplugged.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-05-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2021-05-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 55,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2019",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2019",
+   "year": 2019,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-05-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2019-05-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 44,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2018",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2018",
+   "year": 2018,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "groovecruisechris.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-05-26",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 25,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2017",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2017",
+   "year": 2017,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "groovecruisechris.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-05-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-05-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 44,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2016",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2016",
+   "year": 2016,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "groovecruisechris.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-05-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2016-05-29",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 49,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2015",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2015",
+   "year": 2015,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mor-tv.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-05-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2015-05-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 49,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2014",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2014",
+   "year": 2014,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thatdrop.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-05-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-05-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 47,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2013",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2013",
+   "year": 2013,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "liveforlivemusic.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-05-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 22,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sunset-on-the-river-2012",
+   "festivalId": "sunset-on-the-river",
+   "festivalName": "Sunset Music Festival",
+   "name": "Sunset Music Festival 2012",
+   "year": 2012,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "theuntz.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-05-26",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 11,
+    "sets": 0
+   }
+  },
+  {
    "id": "sziget-2025",
    "festivalId": "sziget",
    "festivalName": "Sziget",
@@ -16084,6 +16590,57 @@
    }
   },
   {
+   "id": "tomorrowland-2025",
+   "festivalId": "tomorrowland",
+   "festivalName": "Tomorrowland",
+   "name": "Tomorrowland 2025",
+   "year": 2025,
+   "timezone": "Europe/Brussels",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "djlifemag.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-07-18",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-07-19",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-07-20",
+     "label": "Weekend 1 · Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2025-07-25",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 5,
+     "date": "2025-07-26",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 6,
+     "date": "2025-07-27",
+     "label": "Weekend 2 · Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 129,
+    "sets": 0
+   }
+  },
+  {
    "id": "tomorrowland-2024",
    "festivalId": "tomorrowland",
    "festivalName": "Tomorrowland",
@@ -17053,6 +17610,187 @@
    "counts": {
     "stages": 0,
     "artists": 102,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ubbi-dubbi-2025",
+   "festivalId": "ubbi-dubbi",
+   "festivalName": "Ubbi Dubbi",
+   "name": "Ubbi Dubbi 2025",
+   "year": 2025,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-04-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2025-04-27",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 42,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ubbi-dubbi-2024",
+   "festivalId": "ubbi-dubbi",
+   "festivalName": "Ubbi Dubbi",
+   "name": "Ubbi Dubbi 2024",
+   "year": 2024,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thespacelab.tv",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-05-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2024-05-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 42,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ubbi-dubbi-2023",
+   "festivalId": "ubbi-dubbi",
+   "festivalName": "Ubbi Dubbi",
+   "name": "Ubbi Dubbi 2023",
+   "year": 2023,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-04-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2023-04-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 47,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ubbi-dubbi-2022",
+   "festivalId": "ubbi-dubbi",
+   "festivalName": "Ubbi Dubbi",
+   "name": "Ubbi Dubbi 2022",
+   "year": 2022,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-04-23",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 28,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ubbi-dubbi-2021",
+   "festivalId": "ubbi-dubbi",
+   "festivalName": "Ubbi Dubbi",
+   "name": "Ubbi Dubbi 2021",
+   "year": 2021,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "edmunplugged.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-04-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2021-04-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 43,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ubbi-dubbi-2019",
+   "festivalId": "ubbi-dubbi",
+   "festivalName": "Ubbi Dubbi",
+   "name": "Ubbi Dubbi 2019",
+   "year": 2019,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-04-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2019-04-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 56,
     "sets": 0
    }
   },

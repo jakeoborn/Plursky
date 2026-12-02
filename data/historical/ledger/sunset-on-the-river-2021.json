@@ -1,0 +1,37 @@
+{
+  "id": "sunset-on-the-river-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmunplugged.com",
+    "url": "https://edmunplugged.com/2021/05/02/sunset-music-festival-2021-reveals-its-daily-lineups/",
+    "title": "Sunset Music Festival 2021 reveals its daily lineups",
+    "publisher": "EDMunplugged",
+    "published": "2021-05-02",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e228357de1a138cf892ad1d2ef20e76497a53519f77f9cf9bc4900c8e4e75090",
+    "bytes": 1702
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sunset-on-the-river",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-05-29..2021-05-30",
+    "evidence": "https://fohonline.com/featured/pk-sound-powers-bass-heavy-eclipse-stage-at-tampas-sunset-music-festival-2021/",
+    "published": "2021-08-26"
+  },
+  "note": "The complete lineup as published on 2 May 2021; the article's daily split is in an image, so the acts are shown without days. Later changes are not shown.",
+  "verified": {
+    "billings": 55,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
