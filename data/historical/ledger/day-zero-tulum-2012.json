@@ -1,0 +1,39 @@
+{
+  "id": "day-zero-tulum-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "vice.com",
+    "url": "https://www.vice.com/en/article/end-your-pointless-existence-at-the-day-zero-music-festival/",
+    "title": "End Your Pointless Existence at the Day Zero Music Festival",
+    "publisher": "Noisey (Vice)",
+    "published": "2012-12-14",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "3517b33e2650d2718d4dd45686c7d591e7897cfd6afb462790fe675ef993f5f3",
+    "bytes": 2716
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "day-zero-tulum",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-12-20..2012-12-21",
+    "evidence": "https://crackmagazine.net/article/news/day-zero/",
+    "published": "2013-01-07"
+  },
+  "note": "Noisey's preview with the full list it printed under 'Stage 1' for DEC 20 – DEC 21; one list over the whole run, so the edition is undated.",
+  "verified": {
+    "billings": 17,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Stage 1"
+  ],
+  "dropped": []
+}

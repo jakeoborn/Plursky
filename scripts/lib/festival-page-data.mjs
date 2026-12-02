@@ -58,6 +58,11 @@ export function sourceDate(edition) {
     label: pv.unofficial ? 'Unofficial source read' : latest ? 'Latest official source' : 'Official source archived' };
 }
 
+function emptyDaysOf(id, root) {
+  const f = path.join(root, 'data', 'historical', 'ledger', `${id}.json`);
+  return existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')).emptyDays || []).length : 0;
+}
+
 export function pastEditionsFor(id, root = ROOT) {
   const idx = path.join(root, 'data', 'historical', 'index.json');
   if (!existsSync(idx)) return [];
@@ -76,6 +81,10 @@ export function pastEditionsFor(id, root = ROOT) {
         ...(e.missingStages && { missingStages: e.missingStages }),
         // An unofficial lineup names its source; only such an edition adds the key.
         ...(e.unofficialSource && { unofficial: e.unofficialSource.name }),
+        // Days the census dates but the source listed no acts for (the ledger's
+        // emptyDays). Printing the listed days alone would pass a part of the
+        // run off as all of it. Only such an edition adds the key.
+        ...((n => n && { listedDays: { n: e.days?.length ?? 0, of: (e.days?.length ?? 0) + n } })(emptyDaysOf(e.id, root))),
         first: e.days?.[0]?.date ?? null, last: e.days?.[e.days.length - 1]?.date ?? null,
         stages: lineupOnly ? null : e.counts?.stages ?? null,
         artists: e.counts?.artists ?? null,

@@ -1,0 +1,201 @@
+{
+ "id": "day-zero-tulum-2014",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2014",
+ "year": 2014,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-01-11",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2014:thievery-corporation-live",
+   "name": "Thievery Corporation (Live)",
+   "key": "thievery-corporation-live",
+   "performers": [
+    "thievery-corporation-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:simian-mobile-disco",
+   "name": "Simian Mobile Disco",
+   "key": "simian-mobile-disco",
+   "performers": [
+    "simian-mobile-disco"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:totally-enormous-extinct-dinosaurs",
+   "name": "Totally Enormous Extinct Dinosaurs",
+   "key": "totally-enormous-extinct-dinosaurs",
+   "performers": [
+    "totally-enormous-extinct-dinosaurs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:francesca-lombardo",
+   "name": "Francesca Lombardo",
+   "key": "francesca-lombardo",
+   "performers": [
+    "francesca-lombardo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:infinity-ink",
+   "name": "Infinity Ink",
+   "key": "infinity-ink",
+   "performers": [
+    "infinity-ink"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:tiga",
+   "name": "Tiga",
+   "key": "tiga",
+   "performers": [
+    "tiga"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:magda",
+   "name": "Magda",
+   "key": "magda",
+   "performers": [
+    "magda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:acid-pauli",
+   "name": "Acid Pauli",
+   "key": "acid-pauli",
+   "performers": [
+    "acid-pauli"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:fur-coat",
+   "name": "Fur Coat",
+   "key": "fur-coat",
+   "performers": [
+    "fur-coat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:mathew-jonson",
+   "name": "Mathew Jonson",
+   "key": "mathew-jonson",
+   "performers": [
+    "mathew-jonson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2014:metrika",
+   "name": "Metrika",
+   "key": "metrika",
+   "performers": [
+    "metrika"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "datatransmission.co",
+   "url": "https://datatransmission.co/blog/day-zero-announces-line-2014/",
+   "title": "Day Zero announces Line-up for 2014",
+   "publisher": "Data Transmission",
+   "published": "2013-11-06",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "92a5c554bd538d00d1a3bff90ceda9ffb234f6086af65d7c2d09250c85379a24",
+   "bytes": 1235
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://datatransmission.co/blog/day-zero-announces-line-2014/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "92a5c554bd538d00d1a3bff90ceda9ffb234f6086af65d7c2d09250c85379a24"
+   }
+  ]
+ }
+}
