@@ -1,0 +1,1406 @@
+{
+ "id": "world-club-dome-2019",
+ "festivalId": "world-club-dome",
+ "name": "World Club Dome 2019",
+ "year": 2019,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-06-07",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-06-08",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2019-06-09",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "world-club-dome-2019:mainstage-indoor",
+   "name": "Mainstage Indoor"
+  },
+  {
+   "id": "world-club-dome-2019:mainstage-outdoor",
+   "name": "Mainstage Outdoor"
+  },
+  {
+   "id": "world-club-dome-2019:zombie-stage",
+   "name": "Zombie Stage"
+  },
+  {
+   "id": "world-club-dome-2019:pool-sessions",
+   "name": "Pool Sessions"
+  },
+  {
+   "id": "world-club-dome-2019:pool-stage",
+   "name": "Pool Stage"
+  },
+  {
+   "id": "world-club-dome-2019:forest-stage",
+   "name": "Forest Stage"
+  },
+  {
+   "id": "world-club-dome-2019:elrow",
+   "name": "elrow"
+  },
+  {
+   "id": "world-club-dome-2019:cocoon",
+   "name": "Cocoon"
+  },
+  {
+   "id": "world-club-dome-2019:ants",
+   "name": "ANTS"
+  },
+  {
+   "id": "world-club-dome-2019:frankfurter-berg",
+   "name": "Frankfurter Berg"
+  }
+ ],
+ "artists": [
+  {
+   "id": "world-club-dome-2019:curbi",
+   "name": "Curbi",
+   "key": "curbi",
+   "performers": [
+    "curbi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:le-shuuk",
+   "name": "Le Shuuk",
+   "key": "le-shuuk",
+   "performers": [
+    "le-shuuk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:plastik-funk",
+   "name": "Plastik Funk",
+   "key": "plastik-funk",
+   "performers": [
+    "plastik-funk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:ummet-ozcan",
+   "name": "Ummet Ozcan",
+   "key": "ummet-ozcan",
+   "performers": [
+    "ummet-ozcan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:timmy-trumpe-t",
+   "name": "Timmy Trumpe t",
+   "key": "timmy-trumpe-t",
+   "performers": [
+    "timmy-trumpe-t"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:steve-aoki-feat-timbaland",
+   "name": "Steve Aoki feat. Timbaland",
+   "key": "steve-aoki-feat-timbaland",
+   "performers": [
+    "steve-aoki-feat-timbaland"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:mike-williams",
+   "name": "Mike Williams",
+   "key": "mike-williams",
+   "performers": [
+    "mike-williams"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:firebeatz",
+   "name": "Firebeatz",
+   "key": "firebeatz",
+   "performers": [
+    "firebeatz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-indoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:lovra",
+   "name": "Lovra",
+   "key": "lovra",
+   "performers": [
+    "lovra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:zonderling",
+   "name": "Zonderling",
+   "key": "zonderling",
+   "performers": [
+    "zonderling"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:hugel",
+   "name": "Hugel",
+   "key": "hugel",
+   "performers": [
+    "hugel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:sam-feldt-live",
+   "name": "Sam Feldt (live)",
+   "key": "sam-feldt-live",
+   "performers": [
+    "sam-feldt-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:gestort-aber-geil",
+   "name": "Gestört aber Geil",
+   "key": "gestort-aber-geil",
+   "performers": [
+    "gestort-aber-geil"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:tinie-tempah",
+   "name": "Tinie Tempah",
+   "key": "tinie-tempah",
+   "performers": [
+    "tinie-tempah"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:jason-derulo",
+   "name": "Jason Derulo",
+   "key": "jason-derulo",
+   "performers": [
+    "jason-derulo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:karol-tip-b2b-lari-luke",
+   "name": "Karol Tip B2B Lari Luke",
+   "key": "karol-tip-b2b-lari-luke",
+   "performers": [
+    "karol-tip",
+    "lari-luke"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:drunken-masters-b2b-eskei83-feat-ali-as",
+   "name": "Drunken Masters B2B Eskei83 feat. Ali As",
+   "key": "drunken-masters-b2b-eskei83-feat-ali-as",
+   "performers": [
+    "drunken-masters",
+    "eskei83-feat-ali-as"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:chefboss",
+   "name": "Chefboss",
+   "key": "chefboss",
+   "performers": [
+    "chefboss"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:miami-yacine",
+   "name": "Miami Yacine",
+   "key": "miami-yacine",
+   "performers": [
+    "miami-yacine"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:capital-bra",
+   "name": "Capital Bra",
+   "key": "capital-bra",
+   "performers": [
+    "capital-bra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:nghtmre-b2b-slander",
+   "name": "NGHTMRE B2B Slander",
+   "key": "nghtmre-b2b-slander",
+   "performers": [
+    "nghtmre",
+    "slander"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:clean-bandit",
+   "name": "Clean Bandit",
+   "key": "clean-bandit",
+   "performers": [
+    "clean-bandit"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:mainstage-outdoor"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:bebo",
+   "name": "Bebo",
+   "key": "bebo",
+   "performers": [
+    "bebo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:dr-rude",
+   "name": "Dr. Rude",
+   "key": "dr-rude",
+   "performers": [
+    "dr-rude"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:mandy",
+   "name": "Mandy",
+   "key": "mandy",
+   "performers": [
+    "mandy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:le-shuuk-hardstyle-set",
+   "name": "Le Shuuk (Hardstyle Set)",
+   "key": "le-shuuk-hardstyle-set",
+   "performers": [
+    "le-shuuk-hardstyle-set"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:jebroer",
+   "name": "Jebroer",
+   "key": "jebroer",
+   "performers": [
+    "jebroer"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
+   "performers": [
+    "bassjackers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:dj-bl3nd",
+   "name": "DJ Bl3nd",
+   "key": "dj-bl3nd",
+   "performers": [
+    "dj-bl3nd"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:ran-d",
+   "name": "Ran-D",
+   "key": "ran-d",
+   "performers": [
+    "ran-d"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:wildstylez",
+   "name": "Wildstylez",
+   "key": "wildstylez",
+   "performers": [
+    "wildstylez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:cyrus-7",
+   "name": "Cyrus 7",
+   "key": "cyrus-7",
+   "performers": [
+    "cyrus-7"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:berg",
+   "name": "Berg",
+   "key": "berg",
+   "performers": [
+    "berg"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:neelix",
+   "name": "Neelix",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:digital-punk",
+   "name": "Digital Punk",
+   "key": "digital-punk",
+   "performers": [
+    "digital-punk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:korsakoff",
+   "name": "Korsakoff",
+   "key": "korsakoff",
+   "performers": [
+    "korsakoff"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:radical-redemption",
+   "name": "Radical Redemption",
+   "key": "radical-redemption",
+   "performers": [
+    "radical-redemption"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:angerfist",
+   "name": "Angerfist",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:simin-grigoriu",
+   "name": "Simin Grigoriu",
+   "key": "simin-grigoriu",
+   "performers": [
+    "simin-grigoriu"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:pool-sessions"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:boys-novize",
+   "name": "Boys Novize",
+   "key": "boys-novize",
+   "performers": [
+    "boys-novize"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:pool-sessions"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:pool-sessions"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2019:pool-sessions"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:juan-manuel",
+   "name": "Juan Manuel",
+   "key": "juan-manuel",
+   "performers": [
+    "juan-manuel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:jan-blomqvist",
+   "name": "Jan Blomqvist",
+   "key": "jan-blomqvist",
+   "performers": [
+    "jan-blomqvist"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:la-fleur",
+   "name": "La Fleur",
+   "key": "la-fleur",
+   "performers": [
+    "la-fleur"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:marco-faraone",
+   "name": "Marco Faraone",
+   "key": "marco-faraone",
+   "performers": [
+    "marco-faraone"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:pleasurekraft",
+   "name": "Pleasurekraft",
+   "key": "pleasurekraft",
+   "performers": [
+    "pleasurekraft"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:dave-clarke",
+   "name": "Dave Clarke",
+   "key": "dave-clarke",
+   "performers": [
+    "dave-clarke"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:musti-nero",
+   "name": "Musti Nero",
+   "key": "musti-nero",
+   "performers": [
+    "musti-nero"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:stefan-filippelli",
+   "name": "Stefan Filippelli",
+   "key": "stefan-filippelli",
+   "performers": [
+    "stefan-filippelli"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:lexy-and-k-paul",
+   "name": "Lexy & K-Paul",
+   "key": "lexy-and-k-paul",
+   "performers": [
+    "lexy-and-k-paul"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:maxim-lany",
+   "name": "Maxim Lany",
+   "key": "maxim-lany",
+   "performers": [
+    "maxim-lany"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:chris-tietjen",
+   "name": "Chris Tietjen",
+   "key": "chris-tietjen",
+   "performers": [
+    "chris-tietjen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:anna-reusch",
+   "name": "Anna Reusch",
+   "key": "anna-reusch",
+   "performers": [
+    "anna-reusch"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:ask-me",
+   "name": "ASK:ME",
+   "key": "ask-me",
+   "performers": [
+    "ask-me"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:elrow"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:eddy-m",
+   "name": "Eddy M",
+   "key": "eddy-m",
+   "performers": [
+    "eddy-m"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:elrow"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:andhim",
+   "name": "Andhim",
+   "key": "andhim",
+   "performers": [
+    "andhim"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:elrow"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:elrow"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:cuartero-b2b-hector-couto",
+   "name": "Cuartero B2B Hector Couto",
+   "key": "cuartero-b2b-hector-couto",
+   "performers": [
+    "cuartero",
+    "hector-couto"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:elrow"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:marc-maya",
+   "name": "Marc Maya",
+   "key": "marc-maya",
+   "performers": [
+    "marc-maya"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:elrow"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2019:elrow"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:fabe",
+   "name": "Fabe",
+   "key": "fabe",
+   "performers": [
+    "fabe"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:cocoon"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:gregor-tresher",
+   "name": "Gregor Tresher",
+   "key": "gregor-tresher",
+   "performers": [
+    "gregor-tresher"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:cocoon"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:cocoon"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:len-faki",
+   "name": "Len Faki",
+   "key": "len-faki",
+   "performers": [
+    "len-faki"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:cocoon"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:cocoon"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:francisco-allendes",
+   "name": "Francisco Allendes",
+   "key": "francisco-allendes",
+   "performers": [
+    "francisco-allendes"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:ants"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:uner",
+   "name": "Uner",
+   "key": "uner",
+   "performers": [
+    "uner"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:ants"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:heidi",
+   "name": "Heidi",
+   "key": "heidi",
+   "performers": [
+    "heidi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:ants"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:davide-squillace",
+   "name": "Davide Squillace",
+   "key": "davide-squillace",
+   "performers": [
+    "davide-squillace"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:ants"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:joris-voorn",
+   "name": "Joris Voorn",
+   "key": "joris-voorn",
+   "performers": [
+    "joris-voorn"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:ants"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:nic-fanciulli",
+   "name": "Nic Fanciulli",
+   "key": "nic-fanciulli",
+   "performers": [
+    "nic-fanciulli"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:ants"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:andrea-oliva",
+   "name": "Andrea Oliva",
+   "key": "andrea-oliva",
+   "performers": [
+    "andrea-oliva"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:ants"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:sven-louis",
+   "name": "Sven Louis",
+   "key": "sven-louis",
+   "performers": [
+    "sven-louis"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:frankfurter-berg"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:yard",
+   "name": "Yard",
+   "key": "yard",
+   "performers": [
+    "yard"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:frankfurter-berg"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:sidney-spaeth",
+   "name": "Sidney Spaeth",
+   "key": "sidney-spaeth",
+   "performers": [
+    "sidney-spaeth"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:frankfurter-berg"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:reboot",
+   "name": "Reboot",
+   "key": "reboot",
+   "performers": [
+    "reboot"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:frankfurter-berg"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2019:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2019:frankfurter-berg"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "djmag.de",
+   "url": "https://www.djmag.de/einzelnews/krasser-kontrast-jason-derulo-und-capital-bra-neben-edm-stars-beim-wcd",
+   "title": "Krasser Kontrast: Jason Derulo und Capital Bra neben EDM-Stars beim WCD!",
+   "publisher": "DJ Mag Germany",
+   "published": "2019-06-04",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "2f33ee2ba3dae3e714a964abb037f0a5289d18ea8b4b1d85d5859282cd76649f",
+   "bytes": 6964
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.djmag.de/einzelnews/krasser-kontrast-jason-derulo-und-capital-bra-neben-edm-stars-beim-wcd",
+    "fetchedAt": "2026-11-27",
+    "sha256": "2f33ee2ba3dae3e714a964abb037f0a5289d18ea8b4b1d85d5859282cd76649f"
+   }
+  ]
+ }
+}

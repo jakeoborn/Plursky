@@ -9201,6 +9201,387 @@
     "artists": 64,
     "sets": 0
    }
+  },
+  {
+   "id": "world-club-dome-2025",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2025",
+   "year": 2025,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "technoszene.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 49,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2024",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2024",
+   "year": 2024,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "swp.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-09-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-09-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-09-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 164,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2023",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2023",
+   "year": 2023,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "yagaloo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-11",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 236,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2022",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2022",
+   "year": 2022,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "swp.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-03",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-06-05",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 17,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2019",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2019",
+   "year": 2019,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "djmag.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-06-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-06-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-06-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 93,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2018",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2018",
+   "year": 2018,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-06-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-06-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-06-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 88,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2017",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2017",
+   "year": 2017,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-06-02",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-06-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-06-04",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2016",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2016",
+   "year": 2016,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-06-03",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-06-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2016-06-05",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 32,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2015",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2015",
+   "year": 2015,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-06-05",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-06-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-06-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 89,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2014",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2014",
+   "year": 2014,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "stadtleben.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-05-31",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-06-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 15,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2013",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2013",
+   "year": 2013,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-06-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 13,
+    "sets": 0
+   }
   }
  ]
 }

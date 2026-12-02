@@ -1,0 +1,37 @@
+{
+  "id": "world-club-dome-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "yagaloo.com",
+    "url": "https://yagaloo.com/bigcitybeats-world-club-dome-praesentiert-das-full-line-up-und-exklusiv-marshmello/music/",
+    "title": "BigCityBeats WORLD CLUB DOME präsentiert das Full Line Up und exklusiv MARSHMELLO",
+    "publisher": "YAGALOO music & entertainment",
+    "published": "2023-05-17",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0610564639bbe48bf60eb8c525785f888ca2f935058c831f1f25fdf2fbb0c574",
+    "bytes": 5219
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "world-club-dome",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-06-09..2023-06-11",
+    "evidence": "https://www.fazemag.de/besucherrekord-200000-gaeste-beim-world-club-dome/",
+    "published": "2023-06-17"
+  },
+  "note": "The final full lineup of the Atlantis Edition, printed A to Z without days on 17 May 2023, about three weeks before the festival; later changes are not shown. Two places where the list runs two names together without a dash (KACY KELVYN COLT, MARK SIXMA MARK WITH A K) are listed as two acts each.",
+  "verified": {
+    "billings": 236,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

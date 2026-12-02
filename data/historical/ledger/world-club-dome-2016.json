@@ -1,0 +1,37 @@
+{
+  "id": "world-club-dome-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "fazemag.de",
+    "url": "https://www.fazemag.de/world-club-dome-2016-fuer-jeden-was-dabei/",
+    "title": "World Club Dome 2016 – für jeden was dabei",
+    "publisher": "FAZEmag",
+    "published": "2016-06-03",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "6379e494441ed3ff8fd4197b2167e4898bd1a1c13e4bd77422df89bbc950b461",
+    "bytes": 1067
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "world-club-dome",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-06-03..2016-06-05",
+    "evidence": "https://www.museek.de/so-war-der-bigcitybeats-world-club-dome-2016/",
+    "published": "2016-06-07"
+  },
+  "note": "FAZEmag's opening-day preview, listing about 30 of the more than 150 DJs without days or stages; Solomun and Sven Väth appear twice in its list and are counted once.",
+  "verified": {
+    "billings": 32,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
