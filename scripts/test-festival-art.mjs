@@ -24,17 +24,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
 
-const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 484 * 1024;   // 72 tiles at ~6.7 KB (2026-12-01: 10 letter-tile festivals got art; was 432 KiB for 55)
+const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 492 * 1024;   // 75 tiles at ~6.7 KB (2026-12-01: the last 3 letter-tile festivals got art; was 484 KiB for 72, 432 for 55)
 // Every listed festival carries art (Jake 2026-10-18: "a visual based app,
 // lots of photos"). A festival allowed the tinted letter tile goes here, with
 // why. None today.
-const FALLBACK = {
-  // 2027 previews added by #622 (2026-12-01); each needs an official tile in
-  // data/festival-art.js before its flip.
-  "veld-2027": "official art not fetched yet; tile owed before the flip",
-  "ilesoniq-2027": "official art not fetched yet; tile owed before the flip",
-  "wobbleland-2027": "official art not fetched yet; tile owed before the flip",
-};
+const FALLBACK = {};
 // Sat Oct 17, 4 pm ET: III Points is live, so all three chip kinds are on the page.
 const AT = "2026-10-17T20:00:00Z";
 
