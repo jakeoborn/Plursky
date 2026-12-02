@@ -1,0 +1,42 @@
+{
+  "id": "electric-forest-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "upnorthlive.com",
+    "url": "https://upnorthlive.com/news/local/lineup-announced-for-2024-electric-forest-music-festival",
+    "title": "Lineup announced for 2024 Electric Forest music festival",
+    "publisher": "UpNorthLive (WPBN/WGTU)",
+    "published": "2023-12-05",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "490735eca3e1f5338cd315173c6c4e7108ae6176b4f2b79d0ef863a242a8813d",
+    "bytes": 1140
+  },
+  "printed": {
+    "days": {
+      "1": "June 20:",
+      "2": "June 21:",
+      "3": "June 22:",
+      "4": "June 23:"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-forest",
+    "year": 2024,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2024-06-20..2024-06-23",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
+    "published": "2026-11-04T04:09:15Z rev 1383684089"
+  },
+  "note": "A northern-Michigan TV station's report of the initial lineup on 5 December 2023, listing only each day's headliners; the undercard and later changes are not shown, and names are kept as the station printed them (e.g. Subtonics).",
+  "verified": {
+    "billings": 15,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

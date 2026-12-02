@@ -1,0 +1,372 @@
+{
+ "id": "electric-forest-2023",
+ "festivalId": "electric-forest",
+ "name": "Electric Forest 2023",
+ "year": 2023,
+ "timezone": "America/Detroit",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-06-22",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2023-06-23",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2023-06-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2023-06-25",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "electric-forest-2023:odesza",
+   "name": "ODESZA",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:jamie-xx",
+   "name": "Jamie xx",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:sofi-tukker",
+   "name": "Sofi Tukker",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:illenium",
+   "name": "ILLENIUM",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:gryffin",
+   "name": "Gryffin",
+   "key": "gryffin",
+   "performers": [
+    "gryffin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:lane-8",
+   "name": "Lane 8",
+   "key": "lane-8",
+   "performers": [
+    "lane-8"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:chromeo",
+   "name": "Chromeo",
+   "key": "chromeo",
+   "performers": [
+    "chromeo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:goose",
+   "name": "Goose",
+   "key": "goose",
+   "performers": [
+    "goose"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2023:the-string-cheese-incident",
+   "name": "The String Cheese Incident",
+   "key": "the-string-cheese-incident",
+   "performers": [
+    "the-string-cheese-incident"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:channel-tres",
+   "name": "Channel Tres",
+   "key": "channel-tres",
+   "performers": [
+    "channel-tres"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:opiuo",
+   "name": "Opiuo",
+   "key": "opiuo",
+   "performers": [
+    "opiuo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:peekaboo",
+   "name": "PEEKABOO",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:sg-lewis",
+   "name": "SG Lewis",
+   "key": "sg-lewis",
+   "performers": [
+    "sg-lewis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:svdden-death-presets-void",
+   "name": "SVDDEN DEATH Presets: VOID",
+   "key": "svdden-death-presets-void",
+   "performers": [
+    "svdden-death-presets-void"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:daily-bread",
+   "name": "Daily Bread",
+   "key": "daily-bread",
+   "performers": [
+    "daily-bread"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:j-worra",
+   "name": "J. Worra",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:jantsen",
+   "name": "Jantsen",
+   "key": "jantsen",
+   "performers": [
+    "jantsen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:rossy",
+   "name": "ROSSY",
+   "key": "rossy",
+   "performers": [
+    "rossy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:satin-jackets",
+   "name": "Satin Jackets",
+   "key": "satin-jackets",
+   "performers": [
+    "satin-jackets"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2023:space-wizard",
+   "name": "Space Wizard",
+   "key": "space-wizard",
+   "performers": [
+    "space-wizard"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "grooveist.com",
+   "url": "https://grooveist.com/news/electric-forest-2023-lineup-announced/",
+   "title": "Electric Forest 2023 Lineup Announced",
+   "publisher": "Grooveist",
+   "published": "2022-12-02",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "da3800877d41be82b0d36711baddeae576574e18c913c4ce149ba50887d5df04",
+   "bytes": 1191
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://grooveist.com/news/electric-forest-2023-lineup-announced/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "da3800877d41be82b0d36711baddeae576574e18c913c4ce149ba50887d5df04"
+   }
+  ]
+ }
+}

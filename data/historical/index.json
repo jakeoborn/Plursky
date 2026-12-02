@@ -3540,6 +3540,211 @@
    }
   },
   {
+   "id": "electric-forest-2025",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2025",
+   "year": 2025,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mlive.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-19",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-20",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2025-06-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 16,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2024",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2024",
+   "year": 2024,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "upnorthlive.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-06-20",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2024-06-21",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2024-06-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2024-06-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 15,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2023",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2023",
+   "year": 2023,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "grooveist.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-22",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-23",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2023-06-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 28,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2022",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2022",
+   "year": 2022,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "exronmusic.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-23",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-24",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2022-06-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2022-06-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 118,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2019",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2019",
+   "year": 2019,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "liveforlivemusic.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-06-27",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2019-06-28",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2019-06-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2019-06-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 31,
+    "sets": 0
+   }
+  },
+  {
    "id": "electric-forest-2016",
    "festivalId": "electric-forest",
    "festivalName": "Electric Forest",
