@@ -1,0 +1,44 @@
+{
+  "id": "creamfields-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "liverpoolworld.uk",
+    "url": "https://www.liverpoolworld.uk/whats-on/creamfields-north-2023-dates-tickets-full-lineup-weather-4245572",
+    "title": "Creamfields North 2023: Full line-up, tickets and weather forecast for Daresbury festival",
+    "publisher": "LiverpoolWorld",
+    "published": "2023-08-07",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "edd2792c269e219c89ba6a2be2947161a4ef661e037104157798dfbd2710feec",
+    "bytes": 3459
+  },
+  "printed": {
+    "days": {
+      "2": "Friday, August 25",
+      "3": "Saturday, August 26",
+      "4": "Sunday, August 27"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-08-24..2023-08-27",
+    "evidence": "https://www.bbc.co.uk/news/uk-england-merseyside-66665009",
+    "published": "2023-08-30"
+  },
+  "note": "The daily lineup for the three main days as LiverpoolWorld printed it (published 7 August 2023, updated 21 August); the Thursday campers' opening night is not listed, and later changes are not shown.",
+  "emptyDays": [
+    "2023-08-24"
+  ],
+  "verified": {
+    "billings": 177,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

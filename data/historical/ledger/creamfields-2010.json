@@ -1,0 +1,40 @@
+{
+  "id": "creamfields-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "ra.co",
+    "url": "https://ra.co/news/11940",
+    "title": "Creamfields 2010 line-up announced",
+    "publisher": "Resident Advisor",
+    "published": "2010-03-29",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "b2a68d02b36c69128c3f6a5daf94a407f7016c2f2f32b6140f21619c93158ebb",
+    "bytes": 3101
+  },
+  "printed": {
+    "days": {
+      "1": "Creamfields 2010 Saturday",
+      "2": "Creamfields 2010 Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-08-28..2010-08-29",
+    "evidence": "https://www.warrington-worldwide.co.uk/2010/09/01/pop-festival-draws-an-extra-10000/",
+    "published": "2010-09-01"
+  },
+  "note": "Resident Advisor's news story of the first line-up announcement (29 March 2010) with its two day listings; those listings leave out some acts the story itself names (Andy C, Joker) and later additions, so the lineup is partial.",
+  "verified": {
+    "billings": 81,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

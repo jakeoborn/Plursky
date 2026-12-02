@@ -1,0 +1,44 @@
+{
+  "id": "tomorrowland-brasil-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "itu.com.br",
+    "url": "https://www.itu.com.br/entretenimento/noticia/tomorrowland-brasil-divulga-line-up-completo-para-a-edicao-2016-20160301",
+    "title": "Tomorrowland Brasil divulga line up completo para a edição 2016",
+    "publisher": "Itu.com.br",
+    "published": "2016-03-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "088cbf07a5d08b9d3a0d62bf1608c8fe0af4c7c3b51ad2214fd70467ce6b2e65",
+    "bytes": 4984
+  },
+  "printed": {
+    "days": {
+      "1": "Dia 21 de abril (quinta-feira)",
+      "2": "Dia 22 de abril (sexta-feira)",
+      "3": "Dia 23 de abril (sábado)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland-brasil",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-04-21..2016-04-23",
+    "evidence": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Tomorrowland_Brasil&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-10-25T22:56:10Z rev 73292673"
+  },
+  "note": "The local news site's copy of the lineup as announced on 1 March 2016, split by day in alphabetical order with no stages; names run together in one paragraph per day and are split here at each act. Featured MCs printed in brackets (DJ Marky and Patife, each feat. Stamina MC) are kept as Stamina MC's own billing, which the day also lists alone; one garbled name printed as \"L_Cio\" is left out. Spellings are kept as printed (Sickddlliz, Armin Van Buuren). Exa reports the page date as 3 January 2016, a day-month swap of the printed 1 March.",
+  "spellings": {
+    "Aka Aka Feat. Thalstroem": "Aka Aka Feat Thalstroem"
+  },
+  "verified": {
+    "billings": 135,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

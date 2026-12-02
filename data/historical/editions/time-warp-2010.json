@@ -1,0 +1,602 @@
+{
+ "id": "time-warp-2010",
+ "festivalId": "time-warp",
+ "name": "Time Warp Germany 2010",
+ "year": 2010,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-03-27",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "time-warp-2010:floor-1",
+   "name": "Floor 1"
+  },
+  {
+   "id": "time-warp-2010:floor-2",
+   "name": "Floor 2"
+  },
+  {
+   "id": "time-warp-2010:floor-3",
+   "name": "Floor 3"
+  },
+  {
+   "id": "time-warp-2010:floor-4",
+   "name": "Floor 4"
+  },
+  {
+   "id": "time-warp-2010:floor-5",
+   "name": "Floor 5"
+  },
+  {
+   "id": "time-warp-2010:chill-out",
+   "name": "Chill-Out"
+  }
+ ],
+ "artists": [
+  {
+   "id": "time-warp-2010:steffen-baumann",
+   "name": "Steffen Baumann",
+   "key": "steffen-baumann",
+   "performers": [
+    "steffen-baumann"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:lexy",
+   "name": "Lexy",
+   "key": "lexy",
+   "performers": [
+    "lexy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:the-disco-boys",
+   "name": "The Disco Boys",
+   "key": "the-disco-boys",
+   "performers": [
+    "the-disco-boys"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:monika-kruse",
+   "name": "Monika Kruse",
+   "key": "monika-kruse",
+   "performers": [
+    "monika-kruse"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:speedy-j",
+   "name": "Speedy J",
+   "key": "speedy-j",
+   "performers": [
+    "speedy-j"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-1"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:seebase",
+   "name": "Seebase",
+   "key": "seebase",
+   "performers": [
+    "seebase"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:michel-de-hey",
+   "name": "Michel de Hey",
+   "key": "michel-de-hey",
+   "performers": [
+    "michel-de-hey"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:ellen-allien",
+   "name": "Ellen Allien",
+   "key": "ellen-allien",
+   "performers": [
+    "ellen-allien"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:martin-buttrich",
+   "name": "Martin Buttrich",
+   "key": "martin-buttrich",
+   "performers": [
+    "martin-buttrich"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:plasikman",
+   "name": "Plasikman",
+   "key": "plasikman",
+   "performers": [
+    "plasikman"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:richardo-villalobos-marco-carola-and-loco-dice",
+   "name": "Richardo Villalobos, Marco Carola & Loco Dice",
+   "key": "richardo-villalobos-marco-carola-and-loco-dice",
+   "performers": [
+    "richardo-villalobos-marco-carola-and-loco-dice"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-2"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:sasch-bbc",
+   "name": "Sasch BBC",
+   "key": "sasch-bbc",
+   "performers": [
+    "sasch-bbc"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:turntablerocker",
+   "name": "Turntablerocker",
+   "key": "turntablerocker",
+   "performers": [
+    "turntablerocker"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:tobi-neumann",
+   "name": "Tobi Neumann",
+   "key": "tobi-neumann",
+   "performers": [
+    "tobi-neumann"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:richardo-villalobos",
+   "name": "Richardo Villalobos",
+   "key": "richardo-villalobos",
+   "performers": [
+    "richardo-villalobos"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:reboot",
+   "name": "Reboot",
+   "key": "reboot",
+   "performers": [
+    "reboot"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:magda",
+   "name": "Magda",
+   "key": "magda",
+   "performers": [
+    "magda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-3"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:blast-sl",
+   "name": "Blast SL",
+   "key": "blast-sl",
+   "performers": [
+    "blast-sl"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:stefano-libelle",
+   "name": "Stefano Libelle",
+   "key": "stefano-libelle",
+   "performers": [
+    "stefano-libelle"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:frederico-molinari",
+   "name": "Frederico Molinari",
+   "key": "frederico-molinari",
+   "performers": [
+    "frederico-molinari"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:nekes",
+   "name": "Nekes",
+   "key": "nekes",
+   "performers": [
+    "nekes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:dorian-paic",
+   "name": "Dorian Paic",
+   "key": "dorian-paic",
+   "performers": [
+    "dorian-paic"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:chris-tietjen",
+   "name": "Chris Tietjen",
+   "key": "chris-tietjen",
+   "performers": [
+    "chris-tietjen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:robert-dietz",
+   "name": "Robert Dietz",
+   "key": "robert-dietz",
+   "performers": [
+    "robert-dietz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:arian",
+   "name": "Arian",
+   "key": "arian",
+   "performers": [
+    "arian"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:livio-and-roby",
+   "name": "Livio & Roby",
+   "key": "livio-and-roby",
+   "performers": [
+    "livio-and-roby"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-4"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:gerd-janson",
+   "name": "Gerd Janson",
+   "key": "gerd-janson",
+   "performers": [
+    "gerd-janson"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:karotte",
+   "name": "Karotte",
+   "key": "karotte",
+   "performers": [
+    "karotte"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:laurent-garnier-and-scan-x",
+   "name": "Laurent Garnier & Scan X",
+   "key": "laurent-garnier-and-scan-x",
+   "performers": [
+    "laurent-garnier-and-scan-x"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:floor-5"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:subsonic-park",
+   "name": "Subsonic Park",
+   "key": "subsonic-park",
+   "performers": [
+    "subsonic-park"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:chill-out"
+    }
+   ]
+  },
+  {
+   "id": "time-warp-2010:matthew-hawtin",
+   "name": "Matthew Hawtin",
+   "key": "matthew-hawtin",
+   "performers": [
+    "matthew-hawtin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "time-warp-2010:chill-out"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "technoszene.com",
+   "url": "https://www.technoszene.com/timewarp/2010/03/26/",
+   "title": "Time Warp 2010: Time Table",
+   "publisher": "technoszene.com",
+   "published": "2010-03-26",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "7a68b37a8e546d5b7a7c38f1c05919ccb486caa5ab19d7e760129e41bbb05a1f",
+   "bytes": 2216
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.technoszene.com/timewarp/2010/03/26/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "7a68b37a8e546d5b7a7c38f1c05919ccb486caa5ab19d7e760129e41bbb05a1f"
+   }
+  ]
+ }
+}

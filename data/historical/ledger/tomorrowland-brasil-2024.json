@@ -1,0 +1,47 @@
+{
+  "id": "tomorrowland-brasil-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "portallineup.com.br",
+    "url": "https://portallineup.com.br/shows-no-brasil/tomorrowland-brasil-2024-veja-todos-os-horarios-de-shows-desta-edicao/",
+    "title": "Tomorrowland Brasil 2024: veja todos os horários de shows desta edição",
+    "publisher": "Portal Lineup",
+    "published": "2024-10-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7f4d5af93ce52ca63d6cc05f019fb40ccace9c46f045a033b69e2d84e550b489",
+    "bytes": 6645
+  },
+  "printed": {
+    "days": {
+      "1": "Sexta-feira, 11 de outubro",
+      "2": "Sábado, 12 de outubro",
+      "3": "Domingo, 13 de outubro"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland-brasil",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-10-11..2024-10-13",
+    "evidence": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Tomorrowland_Brasil&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-10-25T22:56:10Z rev 73292673"
+  },
+  "note": "Portal Lineup's timetable for the five stages, published on the opening day (updated 15 October); only the acts are kept, without their times. Set notes ((DJ Set), (Live), (No Redemption)) are dropped, the Sunday Youphoria slot printed only as SURPRISE is left out, and the Saturday Tulip closer printed as \"Rampage b2b\" with no partner is kept as Rampage. b2b and duo sets are kept as one billing each, as printed.",
+  "verified": {
+    "billings": 123,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage",
+    "Core",
+    "Tulip",
+    "Youphoria",
+    "Freedom"
+  ],
+  "dropped": []
+}

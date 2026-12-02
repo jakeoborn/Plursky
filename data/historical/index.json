@@ -2098,6 +2098,42 @@
    }
   },
   {
+   "id": "creamfields-2023",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2023",
+   "year": 2023,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "liverpoolworld.uk",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-08-25",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-08-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-08-27",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 177,
+    "sets": 0
+   }
+  },
+  {
    "id": "creamfields-2022",
    "festivalId": "creamfields",
    "festivalName": "Creamfields",
@@ -2274,6 +2310,238 @@
    "counts": {
     "stages": 27,
     "artists": 250,
+    "sets": 0
+   }
+  },
+  {
+   "id": "creamfields-2016",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2016",
+   "year": 2016,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-08-25",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2016-08-26",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2016-08-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2016-08-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 23,
+    "artists": 209,
+    "sets": 0
+   }
+  },
+  {
+   "id": "creamfields-2015",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2015",
+   "year": 2015,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-08-28",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-08-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-08-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 19,
+    "artists": 199,
+    "sets": 0
+   }
+  },
+  {
+   "id": "creamfields-2014",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2014",
+   "year": 2014,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-08-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-08-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 17,
+    "artists": 143,
+    "sets": 0
+   }
+  },
+  {
+   "id": "creamfields-2013",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2013",
+   "year": 2013,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-08-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2013-08-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2013-08-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 17,
+    "artists": 121,
+    "sets": 0
+   }
+  },
+  {
+   "id": "creamfields-2012",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2012",
+   "year": 2012,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-08-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 75,
+    "sets": 0
+   }
+  },
+  {
+   "id": "creamfields-2011",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2011",
+   "year": 2011,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-08-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2011-08-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 18,
+    "artists": 152,
+    "sets": 0
+   }
+  },
+  {
+   "id": "creamfields-2010",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2010",
+   "year": 2010,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Resident Advisor",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-08-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2010-08-29",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 81,
     "sets": 0
    }
   },
@@ -9968,6 +10236,58 @@
    }
   },
   {
+   "id": "time-warp-2011",
+   "festivalId": "time-warp",
+   "festivalName": "Time Warp Germany",
+   "name": "Time Warp Germany 2011",
+   "year": 2011,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "technoszene.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-04-02",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 42,
+    "sets": 0
+   }
+  },
+  {
+   "id": "time-warp-2010",
+   "festivalId": "time-warp",
+   "festivalName": "Time Warp Germany",
+   "name": "Time Warp Germany 2010",
+   "year": 2010,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "technoszene.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-03-27",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 38,
+    "sets": 0
+   }
+  },
+  {
    "id": "tomorrowland-2024",
    "festivalId": "tomorrowland",
    "festivalName": "Tomorrowland",
@@ -10483,6 +10803,461 @@
     "stages": 25,
     "artists": 225,
     "sets": 227
+   }
+  },
+  {
+   "id": "tomorrowland-brasil-2025",
+   "festivalId": "tomorrowland-brasil",
+   "festivalName": "Tomorrowland Brasil",
+   "name": "Tomorrowland Brasil 2025",
+   "year": 2025,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "veja.abril.com.br",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-10-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-10-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-10-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 111,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-brasil-2024",
+   "festivalId": "tomorrowland-brasil",
+   "festivalName": "Tomorrowland Brasil",
+   "name": "Tomorrowland Brasil 2024",
+   "year": 2024,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "portallineup.com.br",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-10-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-10-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-10-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 123,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-brasil-2023",
+   "festivalId": "tomorrowland-brasil",
+   "festivalName": "Tomorrowland Brasil",
+   "name": "Tomorrowland Brasil 2023",
+   "year": 2023,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "g1.globo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-10-12",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-10-14",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 83,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-brasil-2016",
+   "festivalId": "tomorrowland-brasil",
+   "festivalName": "Tomorrowland Brasil",
+   "name": "Tomorrowland Brasil 2016",
+   "year": 2016,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "itu.com.br",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-04-21",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2016-04-22",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2016-04-23",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 135,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-brasil-2015",
+   "festivalId": "tomorrowland-brasil",
+   "festivalName": "Tomorrowland Brasil",
+   "name": "Tomorrowland Brasil 2015",
+   "year": 2015,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "guiadasemana.com.br",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-05-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-05-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-05-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 18,
+    "artists": 157,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-winter-2025",
+   "festivalId": "tomorrowland-winter",
+   "festivalName": "Tomorrowland Winter",
+   "name": "Tomorrowland Winter 2025",
+   "year": 2025,
+   "timezone": "Europe/Paris",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-03-15",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2025-03-16",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2025-03-17",
+     "label": "Monday"
+    },
+    {
+     "day": 4,
+     "date": "2025-03-18",
+     "label": "Tuesday"
+    },
+    {
+     "day": 5,
+     "date": "2025-03-19",
+     "label": "Wednesday"
+    },
+    {
+     "day": 6,
+     "date": "2025-03-20",
+     "label": "Thursday"
+    },
+    {
+     "day": 7,
+     "date": "2025-03-21",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 119,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-winter-2024",
+   "festivalId": "tomorrowland-winter",
+   "festivalName": "Tomorrowland Winter",
+   "name": "Tomorrowland Winter 2024",
+   "year": 2024,
+   "timezone": "Europe/Paris",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-03-16",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2024-03-17",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2024-03-18",
+     "label": "Monday"
+    },
+    {
+     "day": 4,
+     "date": "2024-03-19",
+     "label": "Tuesday"
+    },
+    {
+     "day": 5,
+     "date": "2024-03-20",
+     "label": "Wednesday"
+    },
+    {
+     "day": 6,
+     "date": "2024-03-21",
+     "label": "Thursday"
+    },
+    {
+     "day": 7,
+     "date": "2024-03-22",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 79,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-winter-2023",
+   "festivalId": "tomorrowland-winter",
+   "festivalName": "Tomorrowland Winter",
+   "name": "Tomorrowland Winter 2023",
+   "year": 2023,
+   "timezone": "Europe/Paris",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-03-18",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2023-03-19",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2023-03-20",
+     "label": "Monday"
+    },
+    {
+     "day": 4,
+     "date": "2023-03-21",
+     "label": "Tuesday"
+    },
+    {
+     "day": 5,
+     "date": "2023-03-22",
+     "label": "Wednesday"
+    },
+    {
+     "day": 6,
+     "date": "2023-03-23",
+     "label": "Thursday"
+    },
+    {
+     "day": 7,
+     "date": "2023-03-24",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 100,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-winter-2022",
+   "festivalId": "tomorrowland-winter",
+   "festivalName": "Tomorrowland Winter",
+   "name": "Tomorrowland Winter 2022",
+   "year": 2022,
+   "timezone": "Europe/Paris",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-03-19",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2022-03-20",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2022-03-21",
+     "label": "Monday"
+    },
+    {
+     "day": 4,
+     "date": "2022-03-22",
+     "label": "Tuesday"
+    },
+    {
+     "day": 5,
+     "date": "2022-03-23",
+     "label": "Wednesday"
+    },
+    {
+     "day": 6,
+     "date": "2022-03-24",
+     "label": "Thursday"
+    },
+    {
+     "day": 7,
+     "date": "2022-03-25",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 114,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-winter-2019",
+   "festivalId": "tomorrowland-winter",
+   "festivalName": "Tomorrowland Winter",
+   "name": "Tomorrowland Winter 2019",
+   "year": 2019,
+   "timezone": "Europe/Paris",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-03-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2019-03-10",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2019-03-11",
+     "label": "Monday"
+    },
+    {
+     "day": 4,
+     "date": "2019-03-12",
+     "label": "Tuesday"
+    },
+    {
+     "day": 5,
+     "date": "2019-03-13",
+     "label": "Wednesday"
+    },
+    {
+     "day": 6,
+     "date": "2019-03-14",
+     "label": "Thursday"
+    },
+    {
+     "day": 7,
+     "date": "2019-03-15",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 102,
+    "sets": 0
    }
   },
   {

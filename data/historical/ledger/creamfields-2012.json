@@ -1,0 +1,72 @@
+{
+  "id": "creamfields-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/List_of_Creamfields_line-ups",
+    "title": "List of Creamfields line-ups",
+    "publisher": "Wikipedia",
+    "published": "2025-04-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "5e412fe4ead93a3ec24700eec1896947270b71aa6920f5cd2c526bc58b9159dd",
+    "bytes": 2523
+  },
+  "printed": {
+    "days": {
+      "2": "Saturday",
+      "3": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2012,
+    "lifecycle": "partly_canceled",
+    "dates": "2012-08-24..2012-08-26",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Creamfields&oldid=1383678897",
+    "published": "2026-11-04T03:20:05Z rev 1383678897"
+  },
+  "note": "Wikipedia's stage-by-stage table for 2012, citing list.co.uk; the page's other years are trimmed from the saved text. Friday was the campers' arrival day with no acts listed, and Sunday was called off for flooding, so only Saturday's acts are shown. Billing notes such as \"(Exclusive)\" and \"Special Guest:\" are left off the names, and the percussion and saxophone accompanists are not listed.",
+  "cancelledDays": [
+    {
+      "date": "2012-08-26",
+      "weekday": "Sunday",
+      "reason": "site flooded after heavy rain",
+      "quote": "Dance festival Creamfields has been cancelled on its final day after heavy rain flooded the site.",
+      "source": {
+        "url": "https://www.bbc.com/news/uk-england-merseyside-19385096",
+        "site": "bbc.com",
+        "title": "Creamfields music festival called off after flooding",
+        "publisher": "BBC News",
+        "published": "2012-08-26",
+        "fetchedAt": "2026-12-02",
+        "sha256": "a009dbbaab6f1b1ca3a2ee4bae87564ac45d85ef9b32487593adab163932045a"
+      },
+      "dropped": 0
+    }
+  ],
+  "emptyDays": [
+    "2012-08-24"
+  ],
+  "verified": {
+    "billings": 75,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "South Stage",
+    "North Stage",
+    "Cream in Association with MixMag",
+    "Size Matters",
+    "Pryda Friends",
+    "BBC Radio 1 Xtra",
+    "Annie Mac Presents",
+    "Fire it Up",
+    "Hed Kandi Hospitality",
+    "Nation Stage"
+  ],
+  "dropped": []
+}

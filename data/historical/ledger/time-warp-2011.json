@@ -1,0 +1,49 @@
+{
+  "id": "time-warp-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "technoszene.com",
+    "url": "https://www.technoszene.com/timewarp2011/2011/02/02/",
+    "title": "Time Warp 2011",
+    "publisher": "technoszene.com",
+    "published": "2011-02-02",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "de30912f2457ce76648f2d3723d6aa9a0c000c224c0558d2804bfa07cc032839",
+    "bytes": 2844
+  },
+  "printed": {
+    "days": {
+      "1": "02. April 2011"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "time-warp",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-04-02..2011-04-03",
+    "evidence": "https://www.soundwall.it/se-un-brutto-posto-vale-un-gran-festival-time-warp-2011/",
+    "published": "2011-04-06"
+  },
+  "note": "The techno blog's post prints the announced DJ and live lists and then the timetable floor by floor for the Saturday night of 2 April 2011, which ran on into Sunday morning; only the acts are kept, without their times, all under the Saturday. Marek Hemmann, Pulshar and Fimo feat. Manolos Indub are in the live list but on no floor, so they are kept without a stage. Notes on billings (live!, b2b, tour names) are dropped. Sunday 3 April has no separate lineup and is left out of the dates.",
+  "emptyDays": [
+    "2011-04-03"
+  ],
+  "verified": {
+    "billings": 42,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4",
+    "Floor 5",
+    "Chill Out Floor"
+  ],
+  "dropped": []
+}

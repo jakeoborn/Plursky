@@ -1,0 +1,61 @@
+{
+  "id": "creamfields-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/List_of_Creamfields_line-ups",
+    "title": "List of Creamfields line-ups",
+    "publisher": "Wikipedia",
+    "published": "2025-04-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "665a6f28027c01e9367d672cb1094d78bc1b5c0de6d16225c0285d3d2d9c589d",
+    "bytes": 3474
+  },
+  "printed": {
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-08-28..2015-08-30",
+    "evidence": "https://www.liverpoolecho.co.uk/news/liverpool-news/creamfields-total-76-arrests-over-9960620",
+    "published": "2015-08-31"
+  },
+  "note": "Wikipedia's stage-by-stage table for 2015, citing the Liverpool Echo's full line-up of 4 August 2015; the page's other years are trimmed from the saved text, and later changes are not shown. Axwell and Ingrosso's billing is left out: the page writes it with the Greek letter Λ, which the look-alike check does not allow, and no Latin spelling of it is in the saved text.",
+  "verified": {
+    "billings": 199,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Rebel Sound",
+    "Armada",
+    "Revealed",
+    "Paradise",
+    "Pepsi Max Arena",
+    "Cream Hospitality",
+    "South Stage",
+    "North Stage",
+    "Cream",
+    "Size",
+    "All Gone Pete Tong",
+    "Ants",
+    "Mistajam Presents Speakerbox",
+    "Tidy",
+    "Fatboy Slim Presents Smile High Club",
+    "MK Area 10",
+    "Pryda",
+    "Don't Let Daddy Know",
+    "Goodgreef Xtra Hard"
+  ],
+  "dropped": []
+}
