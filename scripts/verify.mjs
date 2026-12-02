@@ -11,7 +11,8 @@
 //
 // Exits non-zero on the first failure.
 
-import { readFileSync, existsSync, readdirSync, statfsSync } from "node:fs";
+import * as fs from "node:fs";
+import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -31,8 +32,9 @@ const fail = m => { console.error(`\n✗ ${m}`); process.exit(1); };
 // VERIFY_MIN_FREE_GB overrides the floor (and lets the fail path be tested).
 {
   const minGb = Number(process.env.VERIFY_MIN_FREE_GB ?? 2);
-  for (const dir of [...new Set([ROOT, tmpdir()])]) {
-    const s = statfsSync(dir);
+  // Node before 18.15 has no statfsSync (package.json allows >=18): skip, never crash.
+  for (const dir of typeof fs.statfsSync === "function" ? [...new Set([ROOT, tmpdir()])] : []) {
+    const s = fs.statfsSync(dir);
     const freeGb = (s.bavail * s.bsize) / 2 ** 30;
     if (freeGb < minGb) {
       fail(`Disk preflight: ${freeGb.toFixed(1)} GB free on the volume holding ${dir}; ` +
