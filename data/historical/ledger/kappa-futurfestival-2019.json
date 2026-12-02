@@ -1,0 +1,37 @@
+{
+  "id": "kappa-futurfestival-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "exhimusic.com",
+    "url": "https://www.exhimusic.com/magazine/2019/06/13/kappa-futurfestival-2019-il-6-e-7-luglio-al-parco-dora-di-torino-30-000-presenze-da-oltre-80-nazioni-diverse/",
+    "title": "KAPPA FUTURFESTIVAL 2019 – il 6 e 7 luglio al Parco Dora di Torino – 30.000 presenze da oltre 80 nazioni diverse",
+    "publisher": "Exhimusic",
+    "published": "2019-06-13",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0d4e1886b659e531f8fa165bd03ffa463ab652db7a9d7a51eca5269c2aa5b3e2",
+    "bytes": 1396
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-07-06..2019-07-07",
+    "evidence": "https://www.gqitalia.it/show/article/kappa-futurfestival-torino-festival-musica-elettronica",
+    "published": "2019-07-10"
+  },
+  "note": "Exhimusic magazine reprint of the festival press release three weeks before the event, printing the complete bill without days or stages; later changes are not shown. The page runs two names together without a separator (ENZO SIRAGUSA GERD JANSON B2B PRINS THOMAS); they are listed as two acts.",
+  "verified": {
+    "billings": 41,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

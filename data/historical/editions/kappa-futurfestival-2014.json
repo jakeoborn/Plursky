@@ -1,0 +1,505 @@
+{
+ "id": "kappa-futurfestival-2014",
+ "festivalId": "kappa-futurfestival",
+ "name": "Kappa FuturFestival 2014",
+ "year": 2014,
+ "timezone": "Europe/Rome",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-07-05",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2014-07-06",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "kappa-futurfestival-2014:marco-carola",
+   "name": "MARCO CAROLA",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:the-bloody-beetroots-live",
+   "name": "THE BLOODY BEETROOTS live",
+   "key": "the-bloody-beetroots-live",
+   "performers": [
+    "the-bloody-beetroots-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:len-faki",
+   "name": "LEN FAKI",
+   "key": "len-faki",
+   "performers": [
+    "len-faki"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:maceo-plex",
+   "name": "MACEO PLEX",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:kevin-sauderson",
+   "name": "KEVIN SAUDERSON",
+   "key": "kevin-sauderson",
+   "performers": [
+    "kevin-sauderson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:soul-clap",
+   "name": "SOUL CLAP",
+   "key": "soul-clap",
+   "performers": [
+    "soul-clap"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:tony-humphries",
+   "name": "TONY HUMPHRIES",
+   "key": "tony-humphries",
+   "performers": [
+    "tony-humphries"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:alan-fitzpatrick",
+   "name": "ALAN FITZPATRICK",
+   "key": "alan-fitzpatrick",
+   "performers": [
+    "alan-fitzpatrick"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:leon",
+   "name": "LEON",
+   "key": "leon",
+   "performers": [
+    "leon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:lnripley-live",
+   "name": "LNRIPLEY live",
+   "key": "lnripley-live",
+   "performers": [
+    "lnripley-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:omar-s",
+   "name": "OMAR S",
+   "key": "omar-s",
+   "performers": [
+    "omar-s"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:88-bros",
+   "name": "88 BROS",
+   "key": "88-bros",
+   "performers": [
+    "88-bros"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:canblaster",
+   "name": "CANBLASTER",
+   "key": "canblaster",
+   "performers": [
+    "canblaster"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:ckrono-and-slesh-live",
+   "name": "CKRONO & SLESH live",
+   "key": "ckrono-and-slesh-live",
+   "performers": [
+    "ckrono-and-slesh-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:icebreaker",
+   "name": "ICEBREAKER",
+   "key": "icebreaker",
+   "performers": [
+    "icebreaker"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:just-a-mood",
+   "name": "JUST A MOOD",
+   "key": "just-a-mood",
+   "performers": [
+    "just-a-mood"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:karmatic-live",
+   "name": "KARMATIC live",
+   "key": "karmatic-live",
+   "performers": [
+    "karmatic-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:pink-holy-days-live",
+   "name": "PINK HOLY DAYS live",
+   "key": "pink-holy-days-live",
+   "performers": [
+    "pink-holy-days-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:razihel",
+   "name": "RAZIHEL",
+   "key": "razihel",
+   "performers": [
+    "razihel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:rude",
+   "name": "RUDE",
+   "key": "rude",
+   "performers": [
+    "rude"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:richie-hawtin",
+   "name": "RICHIE HAWTIN",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:disclosure-live",
+   "name": "DISCLOSURE live",
+   "key": "disclosure-live",
+   "performers": [
+    "disclosure-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:adam-beyer",
+   "name": "ADAM BEYER",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:derrick-may",
+   "name": "DERRICK MAY",
+   "key": "derrick-may",
+   "performers": [
+    "derrick-may"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:dj-sneak",
+   "name": "DJ SNEAK",
+   "key": "dj-sneak",
+   "performers": [
+    "dj-sneak"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:tale-of-us",
+   "name": "TALE OF US",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:the-martinez-brothers",
+   "name": "THE MARTINEZ BROTHERS",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:jackmaster",
+   "name": "JACKMASTER",
+   "key": "jackmaster",
+   "performers": [
+    "jackmaster"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:mano-le-tough",
+   "name": "MANO LE TOUGH",
+   "key": "mano-le-tough",
+   "performers": [
+    "mano-le-tough"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:raffaele-attanasio-live",
+   "name": "RAFFAELE ATTANASIO live",
+   "key": "raffaele-attanasio-live",
+   "performers": [
+    "raffaele-attanasio-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:edanticof-live",
+   "name": "EDANTICOF live",
+   "key": "edanticof-live",
+   "performers": [
+    "edanticof-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:gandalf",
+   "name": "GANDALF",
+   "key": "gandalf",
+   "performers": [
+    "gandalf"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:giorgio-gigli",
+   "name": "GIORGIO GIGLI",
+   "key": "giorgio-gigli",
+   "performers": [
+    "giorgio-gigli"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:lollino",
+   "name": "LOLLINO",
+   "key": "lollino",
+   "performers": [
+    "lollino"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2014:lucy-live",
+   "name": "LUCY live",
+   "key": "lucy-live",
+   "performers": [
+    "lucy-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "rockon.it",
+   "url": "https://www.rockon.it/concerti/festival/kappa-futurfestival-terza-edizione-5-6-luglio-parco-dora-torino/",
+   "title": "Kappa FuturFestival: la terza edizione il 5 e 6 Luglio al Parco Dora di Torino",
+   "publisher": "Rockon.it",
+   "published": "2014-07-01",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "58245c9758e8ebb754c572c121a724d1aa9876b19a5adc1103d676c4ee442397",
+   "bytes": 1509
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.rockon.it/concerti/festival/kappa-futurfestival-terza-edizione-5-6-luglio-parco-dora-torino/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "58245c9758e8ebb754c572c121a724d1aa9876b19a5adc1103d676c4ee442397"
+   }
+  ]
+ }
+}

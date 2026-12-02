@@ -1,0 +1,41 @@
+{
+  "id": "kappa-futurfestival-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "insidemusic.it",
+    "url": "https://www.insidemusic.it/kappa-futurfestival-annunciata-la-line-up/",
+    "title": "KAPPA FUTURFESTIVAL: ANNUNCIATA LA LINE-UP",
+    "publisher": "Inside Music",
+    "published": "2024-03-20",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "4fab772e48c4c69b09938a2bc7f7579a164cda9fb76e2190c9b16585b86f5683",
+    "bytes": 2404
+  },
+  "printed": {
+    "days": {
+      "1": "il 5 luglio",
+      "2": "Il 6 luglio",
+      "3": "Il 7 luglio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-07-05..2024-07-07",
+    "evidence": "https://www.ansa.it/sito/notizie/cultura/musica/2024/07/11/kappa-futurfestival-a-torino-115mila-persone-da-157-nazioni_e8836ff9-d307-466b-83de-8d69d382a9a5.html",
+    "published": "2024-07-11"
+  },
+  "note": "Inside Music article printing the full lineup split by day, as announced on 20 March 2024; later changes are not shown. Stages are named in the article but acts are not assigned to them.",
+  "verified": {
+    "billings": 94,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

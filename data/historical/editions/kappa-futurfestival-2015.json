@@ -1,0 +1,432 @@
+{
+ "id": "kappa-futurfestival-2015",
+ "festivalId": "kappa-futurfestival",
+ "name": "Kappa FuturFestival 2015",
+ "year": 2015,
+ "timezone": "Europe/Rome",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-07-11",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2015-07-12",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "kappa-futurfestival-2015:bass-stage",
+   "name": "BASS STAGE"
+  },
+  {
+   "id": "kappa-futurfestival-2015:techno-stage",
+   "name": "TECHNO STAGE"
+  }
+ ],
+ "artists": [
+  {
+   "id": "kappa-futurfestival-2015:marcel-dettmann-and-ben-klock",
+   "name": "Marcel Dettmann & Ben Klock",
+   "key": "marcel-dettmann-and-ben-klock",
+   "performers": [
+    "marcel-dettmann-and-ben-klock"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:solomun",
+   "name": "Solomun",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:siriusmodeselektor",
+   "name": "Siriusmodeselektor",
+   "key": "siriusmodeselektor",
+   "performers": [
+    "siriusmodeselektor"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:pan-pot",
+   "name": "Pan-Pot",
+   "key": "pan-pot",
+   "performers": [
+    "pan-pot"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:kings-of-house-david-morales-louie-vega-tony-humphries",
+   "name": "Kings of House (David Morales, Louie Vega, Tony Humphries)",
+   "key": "kings-of-house-david-morales-louie-vega-tony-humphries",
+   "performers": [
+    "kings-of-house-david-morales-louie-vega-tony-humphries"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:tale-of-us",
+   "name": "Tale of us",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:calyx-and-teebee",
+   "name": "Calyx & Teebee",
+   "key": "calyx-and-teebee",
+   "performers": [
+    "calyx-and-teebee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2015:bass-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:alix-perez",
+   "name": "Alix Perez",
+   "key": "alix-perez",
+   "performers": [
+    "alix-perez"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2015:bass-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:rockwell",
+   "name": "Rockwell",
+   "key": "rockwell",
+   "performers": [
+    "rockwell"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2015:bass-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:ivy-lab",
+   "name": "Ivy Lab",
+   "key": "ivy-lab",
+   "performers": [
+    "ivy-lab"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2015:bass-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:victor-chissano-aka-kwality-mc-and-the-dreamers",
+   "name": "Victor Chissano aka Kwality Mc & The Dreamers",
+   "key": "victor-chissano-aka-kwality-mc-and-the-dreamers",
+   "performers": [
+    "victor-chissano-aka-kwality-mc-and-the-dreamers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2015:bass-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:die-antwoord",
+   "name": "Die Antwoord",
+   "key": "die-antwoord",
+   "performers": [
+    "die-antwoord"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:ten-walls",
+   "name": "Ten Walls",
+   "key": "ten-walls",
+   "performers": [
+    "ten-walls"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:recondite-live",
+   "name": "Recondite (live)",
+   "key": "recondite-live",
+   "performers": [
+    "recondite-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:pillowtalk-live",
+   "name": "Pillowtalk (live)",
+   "key": "pillowtalk-live",
+   "performers": [
+    "pillowtalk-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:harvey-s-discoteque-dj-harvey-daniele-baldelli-prins-thomas-young-marco",
+   "name": "Harvey’s Discoteque (Dj Harvey, Daniele Baldelli, Prins Thomas, Young Marco)",
+   "key": "harvey-s-discoteque-dj-harvey-daniele-baldelli-prins-thomas-young-marco",
+   "performers": [
+    "harvey-s-discoteque-dj-harvey-daniele-baldelli-prins-thomas-young-marco"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:oscar-mulero",
+   "name": "Oscar Mulero",
+   "key": "oscar-mulero",
+   "performers": [
+    "oscar-mulero"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2015:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:jonas-kopp-live",
+   "name": "Jonas Kopp (live)",
+   "key": "jonas-kopp-live",
+   "performers": [
+    "jonas-kopp-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2015:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:alex-bau",
+   "name": "Alex Bau",
+   "key": "alex-bau",
+   "performers": [
+    "alex-bau"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2015:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2015:discrete-circuit",
+   "name": "Discrete Circuit",
+   "key": "discrete-circuit",
+   "performers": [
+    "discrete-circuit"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2015:techno-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "radiowebitalia.it",
+   "url": "https://www.radiowebitalia.it/59504/in-news/eventi/manifestazioni-in-eventi/kappa-futurfestival-2015-ecco-la-line-up-completa.html",
+   "title": "Kappa FuturFestival 2015: ecco la line up completa",
+   "publisher": "Radio Web Italia",
+   "published": "2015-05-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "214a7ed49d2c7068f985a1ac5603776be36552f284bc97ee0df086fd474a6ad5",
+   "bytes": 4085
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.radiowebitalia.it/59504/in-news/eventi/manifestazioni-in-eventi/kappa-futurfestival-2015-ecco-la-line-up-completa.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "214a7ed49d2c7068f985a1ac5603776be36552f284bc97ee0df086fd474a6ad5"
+   }
+  ]
+ }
+}

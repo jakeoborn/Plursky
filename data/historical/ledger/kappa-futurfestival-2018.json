@@ -1,0 +1,45 @@
+{
+  "id": "kappa-futurfestival-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "lapresse.it",
+    "url": "https://www.lapresse.it/spettacoli/2018/07/06/torino-tutto-pronto-per-il-kappa-futurfestival-2018-attese-50mila-persone/",
+    "title": "Torino, tutto pronto per il Kappa FuturFestival 2018: attese 50mila persone",
+    "publisher": "LaPresse",
+    "published": "2018-07-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "8c8a6c3be06f65484847c15f15de7171799dd08d7b620735cacf8f4e71c730fb",
+    "bytes": 4342
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1 – Sabato 7 luglio",
+      "2": "Day 2 – Domenica 8 luglio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-07-07..2018-07-08",
+    "evidence": "https://billboard.it/eventi/lesperienza-al-kappa-futurfestival-2018/2018/07/1111220/",
+    "published": "2018-07-11"
+  },
+  "note": "LaPresse article from the eve of the festival printing the full lineup by day and stage; later changes are not shown.",
+  "verified": {
+    "billings": 43,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "JAGER STAGE",
+    "BURN STAGE",
+    "FUTUR STAGE",
+    "DORA STAGE"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kappa-futurfestival-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mole24.it",
+    "url": "https://mole24.it/2013/07/08/kappa-futur-festival/",
+    "title": "Conto alla rovescia per il Kappa Futur Festival 2013",
+    "publisher": "Mole24",
+    "published": "2013-07-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "df391bf5d3bec884a99fe117453a8f696662251d9cead463cc96aaae48dc0bba",
+    "bytes": 5210
+  },
+  "printed": {
+    "days": {
+      "1": "sabato 13 luglio",
+      "2": "Domenica 14 luglio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-07-13..2013-07-14",
+    "evidence": "https://www.lastampa.it/torino/2013/07/15/news/investiti-all-uscita-del-concerto-1.36073164",
+    "published": "2013-07-15"
+  },
+  "note": "Mole24 preview five days before the festival that names the main acts of each day in running text; the local support DJs of the roughly 25-act bill are not named, so the list is partial. Stages are not used.",
+  "verified": {
+    "billings": 17,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

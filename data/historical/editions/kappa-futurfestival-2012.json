@@ -1,0 +1,195 @@
+{
+ "id": "kappa-futurfestival-2012",
+ "festivalId": "kappa-futurfestival",
+ "name": "Kappa FuturFestival 2012",
+ "year": 2012,
+ "timezone": "Europe/Rome",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-06-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2012-07-01",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "kappa-futurfestival-2012:deadmau5",
+   "name": "DEADMAU5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:fat-boy-slim",
+   "name": "FAT BOY SLIM",
+   "key": "fat-boy-slim",
+   "performers": [
+    "fat-boy-slim"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:carl-cox",
+   "name": "CARL COX",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:john-digweed",
+   "name": "JOHN DIGWEED",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:matthias-tanzmann",
+   "name": "MATTHIAS TANZMANN",
+   "key": "matthias-tanzmann",
+   "performers": [
+    "matthias-tanzmann"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:davide-squillace",
+   "name": "DAVIDE SQUILLACE",
+   "key": "davide-squillace",
+   "performers": [
+    "davide-squillace"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:dyed-soundorom",
+   "name": "DYED SOUNDOROM",
+   "key": "dyed-soundorom",
+   "performers": [
+    "dyed-soundorom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:agoria",
+   "name": "AGORIA",
+   "key": "agoria",
+   "performers": [
+    "agoria"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:acid-pauli",
+   "name": "ACID PAULI",
+   "key": "acid-pauli",
+   "performers": [
+    "acid-pauli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:mcde",
+   "name": "MCDE",
+   "key": "mcde",
+   "performers": [
+    "mcde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:lollino",
+   "name": "LOLLINO",
+   "key": "lollino",
+   "performers": [
+    "lollino"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:old-and-young",
+   "name": "OLD AND YOUNG",
+   "key": "old-and-young",
+   "performers": [
+    "old-and-young"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:marcelo-tag",
+   "name": "MARCELO TAG",
+   "key": "marcelo-tag",
+   "performers": [
+    "marcelo-tag"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:gandalf",
+   "name": "GANDALF",
+   "key": "gandalf",
+   "performers": [
+    "gandalf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:original-fakes",
+   "name": "ORIGINAL FAKES",
+   "key": "original-fakes",
+   "performers": [
+    "original-fakes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "kappa-futurfestival-2012:rudemates-live",
+   "name": "RUDEMATES live",
+   "key": "rudemates-live",
+   "performers": [
+    "rudemates-live"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "soundsblog.it",
+   "url": "https://www.soundsblog.it/post/festival-estivi-in-italia-i-nuovi-nomi-del-traffic-festival-e-del-futurfestival-a-torino-e-il-cast-della-milano-arena-music-arts",
+   "title": "Festival estivi in Italia: i nuovi nomi del “Traffic Festival” e del “FuturFestival” a Torino e il cast della Milano Arena Music & Arts",
+   "publisher": "Soundsblog",
+   "published": "2012-04-25",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "344af2b8e79d52f3c739a6bb72469ab50c42f5851366d799a87d1112f3acaa7d",
+   "bytes": 2833
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.soundsblog.it/post/festival-estivi-in-italia-i-nuovi-nomi-del-traffic-festival-e-del-futurfestival-a-torino-e-il-cast-della-milano-arena-music-arts",
+    "fetchedAt": "2026-12-02",
+    "sha256": "344af2b8e79d52f3c739a6bb72469ab50c42f5851366d799a87d1112f3acaa7d"
+   }
+  ]
+ }
+}
