@@ -1,0 +1,50 @@
+{
+  "id": "sonar-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dodmagazine.es",
+    "url": "https://www.dodmagazine.es/sonar-2013-horarios/",
+    "title": "Sónar 2013 - Horarios",
+    "publisher": "DOD Magazine",
+    "published": "2013-05-21",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d8b650c24d328d004502fe7af02907a070f30ff306e2934ec9491fb4e7bbf437",
+    "bytes": 3923
+  },
+  "printed": {
+    "days": {
+      "1": "Jueves 13",
+      "2": "Viernes 14",
+      "3": "Sábado 15"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sonar",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-06-13..2013-06-15",
+    "evidence": "https://www.catalannews.com/culture/item/barcelonas-electronic-music-festival-sonar-breaks-all-records-in-its-20th-anniversary-edition",
+    "published": "2013-06-17"
+  },
+  "note": "DOD Magazine's copy of the festival's day-by-day, stage-by-stage timetable as released on 21 May 2013; later changes are not shown and its slot times are not used. Label showcases it prints under a stage (Red Bull Music Academy, Ed Banger 10, Suara and others) are kept on that stage; Thursday had no Sónar by Night. Four acts the fetched text runs into the next slot time (Krystal Klear, Oddisee, Ulf Eriksson, Metro Area) cannot be matched in the saved text and are left out.",
+  "verified": {
+    "billings": 123,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "SonarHall",
+    "SonarVillage by Estrella Damm",
+    "SonarDôme",
+    "SonarComplex",
+    "SonarClub",
+    "SonarPub",
+    "SonarLab",
+    "SonarCar"
+  ],
+  "dropped": []
+}

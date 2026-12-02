@@ -8108,6 +8108,114 @@
    }
   },
   {
+   "id": "sonar-2025",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2025",
+   "year": 2025,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thepartae.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-12",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-13",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-14",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 117,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2024",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2024",
+   "year": 2024,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "elperiodico.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-06-13",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2024-06-14",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2024-06-15",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 112,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2023",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2023",
+   "year": 2023,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "highxtar.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-15",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-16",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-17",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 114,
+    "sets": 0
+   }
+  },
+  {
    "id": "sonar-2022",
    "festivalId": "sonar",
    "festivalName": "Sónar Barcelona",
@@ -8280,6 +8388,222 @@
     "stages": 9,
     "artists": 116,
     "sets": 118
+   }
+  },
+  {
+   "id": "sonar-2015",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2015",
+   "year": 2015,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "hennesy.cc",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-06-18",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2015-06-19",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2015-06-20",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 143,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2014",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2014",
+   "year": 2014,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "altafidelidad.org",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-06-12",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2014-06-13",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2014-06-14",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 141,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2013",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2013",
+   "year": 2013,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-06-13",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2013-06-14",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2013-06-15",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 123,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2012",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2012",
+   "year": 2012,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-06-14",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2012-06-15",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2012-06-16",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 116,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2011",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2011",
+   "year": 2011,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-06-16",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2011-06-17",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2011-06-18",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 101,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2010",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2010",
+   "year": 2010,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "altafidelidad.org",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-06-17",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2010-06-18",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2010-06-19",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 127,
+    "sets": 0
    }
   },
   {

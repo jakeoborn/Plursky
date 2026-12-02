@@ -1,0 +1,1344 @@
+{
+ "id": "sonar-2015",
+ "festivalId": "sonar",
+ "name": "Sónar Barcelona 2015",
+ "year": 2015,
+ "timezone": "Europe/Madrid",
+ "rolloverHour": 10,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-06-18",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2015-06-19",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2015-06-20",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "sonar-2015:the-chemical-brothers",
+   "name": "the chemical brothers",
+   "key": "the-chemical-brothers",
+   "performers": [
+    "the-chemical-brothers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:skrillex",
+   "name": "skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:duran-duran",
+   "name": "duran duran",
+   "key": "duran-duran",
+   "performers": [
+    "duran-duran"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:die-antwoord",
+   "name": "die antwoord",
+   "key": "die-antwoord",
+   "performers": [
+    "die-antwoord"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:a-ap-rocky",
+   "name": "a$ap rocky",
+   "key": "a-ap-rocky",
+   "performers": [
+    "a-ap-rocky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:fka-twigs",
+   "name": "fka twigs",
+   "key": "fka-twigs",
+   "performers": [
+    "fka-twigs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:flying-lotus",
+   "name": "flying lotus",
+   "key": "flying-lotus",
+   "performers": [
+    "flying-lotus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:roisin-murphy",
+   "name": "róisín murphy",
+   "key": "roisin-murphy",
+   "performers": [
+    "roisin-murphy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:hot-chip",
+   "name": "hot chip",
+   "key": "hot-chip",
+   "performers": [
+    "hot-chip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:jamie-xx",
+   "name": "jamie xx",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:arca-and-jesse-kanda",
+   "name": "arca & jesse kanda",
+   "key": "arca-and-jesse-kanda",
+   "performers": [
+    "arca-and-jesse-kanda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:squarepusher",
+   "name": "squarepusher",
+   "key": "squarepusher",
+   "performers": [
+    "squarepusher"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:siriusmodeselektor",
+   "name": "siriusmodeselektor",
+   "key": "siriusmodeselektor",
+   "performers": [
+    "siriusmodeselektor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:seth-troxler",
+   "name": "seth troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:autechre",
+   "name": "autechre",
+   "key": "autechre",
+   "performers": [
+    "autechre"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:owen-pallett",
+   "name": "owen pallett",
+   "key": "owen-pallett",
+   "performers": [
+    "owen-pallett"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:kindness",
+   "name": "kindness",
+   "key": "kindness",
+   "performers": [
+    "kindness"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:laurent-garnier",
+   "name": "laurent garnier",
+   "key": "laurent-garnier",
+   "performers": [
+    "laurent-garnier"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:dubfire-live-hybrid",
+   "name": "dubfire:live hybrid",
+   "key": "dubfire-live-hybrid",
+   "performers": [
+    "dubfire-live-hybrid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:tiga-live",
+   "name": "tiga live",
+   "key": "tiga-live",
+   "performers": [
+    "tiga-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:jamie-jones",
+   "name": "jamie jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:maya-jane-coles",
+   "name": "maya jane coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:skepta-and-jme",
+   "name": "skepta & jme",
+   "key": "skepta-and-jme",
+   "performers": [
+    "skepta-and-jme"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:rl-grime",
+   "name": "rl grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:adam-beyer",
+   "name": "adam beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:totally-enormous-extinct-dinosaurs",
+   "name": "totally enormous extinct dinosaurs",
+   "key": "totally-enormous-extinct-dinosaurs",
+   "performers": [
+    "totally-enormous-extinct-dinosaurs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:pxxr-gvng",
+   "name": "pxxr gvng",
+   "key": "pxxr-gvng",
+   "performers": [
+    "pxxr-gvng"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:evian-christ",
+   "name": "evian christ",
+   "key": "evian-christ",
+   "performers": [
+    "evian-christ"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:annie-mac",
+   "name": "annie mac",
+   "key": "annie-mac",
+   "performers": [
+    "annie-mac"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:cashmere-cat",
+   "name": "cashmere cat",
+   "key": "cashmere-cat",
+   "performers": [
+    "cashmere-cat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:erol-alkan",
+   "name": "erol alkan",
+   "key": "erol-alkan",
+   "performers": [
+    "erol-alkan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:floating-points",
+   "name": "floating points",
+   "key": "floating-points",
+   "performers": [
+    "floating-points"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:ktl",
+   "name": "ktl",
+   "key": "ktl",
+   "performers": [
+    "ktl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:daniel-avery",
+   "name": "daniel avery",
+   "key": "daniel-avery",
+   "performers": [
+    "daniel-avery"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:ten-walls",
+   "name": "ten walls",
+   "key": "ten-walls",
+   "performers": [
+    "ten-walls"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:rone",
+   "name": "rone",
+   "key": "rone",
+   "performers": [
+    "rone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:scuba",
+   "name": "scuba",
+   "key": "scuba",
+   "performers": [
+    "scuba"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:arthur-baker",
+   "name": "arthur baker",
+   "key": "arthur-baker",
+   "performers": [
+    "arthur-baker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:henrik-schwarz",
+   "name": "henrik schwarz",
+   "key": "henrik-schwarz",
+   "performers": [
+    "henrik-schwarz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:the-2-bears",
+   "name": "the 2 bears",
+   "key": "the-2-bears",
+   "performers": [
+    "the-2-bears"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:sophie",
+   "name": "sophie",
+   "key": "sophie",
+   "performers": [
+    "sophie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:roman-flugel",
+   "name": "roman flügel",
+   "key": "roman-flugel",
+   "performers": [
+    "roman-flugel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:black-coffee",
+   "name": "black coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:special-request",
+   "name": "special request",
+   "key": "special-request",
+   "performers": [
+    "special-request"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:francesco-tristano",
+   "name": "francesco tristano",
+   "key": "francesco-tristano",
+   "performers": [
+    "francesco-tristano"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:dj-tennis",
+   "name": "dj tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:pional",
+   "name": "pional",
+   "key": "pional",
+   "performers": [
+    "pional"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:dj-fresh",
+   "name": "dj fresh",
+   "key": "dj-fresh",
+   "performers": [
+    "dj-fresh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:lcc",
+   "name": "lcc",
+   "key": "lcc",
+   "performers": [
+    "lcc"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:holly-herndon",
+   "name": "holly herndon",
+   "key": "holly-herndon",
+   "performers": [
+    "holly-herndon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:the-bug",
+   "name": "the bug",
+   "key": "the-bug",
+   "performers": [
+    "the-bug"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:j-e-t-s-jimmy-edgar-and-machinedrum",
+   "name": "j.e.t.s. (jimmy edgar & machinedrum)",
+   "key": "j-e-t-s-jimmy-edgar-and-machinedrum",
+   "performers": [
+    "j-e-t-s-jimmy-edgar-and-machinedrum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:gramatik",
+   "name": "gramatik",
+   "key": "gramatik",
+   "performers": [
+    "gramatik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:ralph-lawson",
+   "name": "ralph lawson",
+   "key": "ralph-lawson",
+   "performers": [
+    "ralph-lawson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:dorian-concept",
+   "name": "dorian concept",
+   "key": "dorian-concept",
+   "performers": [
+    "dorian-concept"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:kiasmos",
+   "name": "kiasmos",
+   "key": "kiasmos",
+   "performers": [
+    "kiasmos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:kate-tempest",
+   "name": "kate tempest",
+   "key": "kate-tempest",
+   "performers": [
+    "kate-tempest"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:yung-lean-and-sad-boys",
+   "name": "yung lean & sad boys",
+   "key": "yung-lean-and-sad-boys",
+   "performers": [
+    "yung-lean-and-sad-boys"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:paranoid-london",
+   "name": "paranoid london",
+   "key": "paranoid-london",
+   "performers": [
+    "paranoid-london"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:double-vision-atom-tm-robin-fox",
+   "name": "double vision: atom tm + robin fox",
+   "key": "double-vision-atom-tm-robin-fox",
+   "performers": [
+    "double-vision-atom-tm-robin-fox"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:just-blaze",
+   "name": "just blaze",
+   "key": "just-blaze",
+   "performers": [
+    "just-blaze"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:vessel",
+   "name": "vessel",
+   "key": "vessel",
+   "performers": [
+    "vessel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:bomba-estereo",
+   "name": "bomba estéreo",
+   "key": "bomba-estereo",
+   "performers": [
+    "bomba-estereo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:kasper-bj-rke",
+   "name": "kasper bjørke",
+   "key": "kasper-bj-rke",
+   "performers": [
+    "kasper-bj-rke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:xosar",
+   "name": "xosar",
+   "key": "xosar",
+   "performers": [
+    "xosar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:badbadnotgood",
+   "name": "badbadnotgood",
+   "key": "badbadnotgood",
+   "performers": [
+    "badbadnotgood"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:tourist",
+   "name": "tourist",
+   "key": "tourist",
+   "performers": [
+    "tourist"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:zebra-katz",
+   "name": "zebra katz",
+   "key": "zebra-katz",
+   "performers": [
+    "zebra-katz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:salva",
+   "name": "salva",
+   "key": "salva",
+   "performers": [
+    "salva"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:russell-haswell",
+   "name": "russell haswell",
+   "key": "russell-haswell",
+   "performers": [
+    "russell-haswell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:felix-dickinson",
+   "name": "felix dickinson",
+   "key": "felix-dickinson",
+   "performers": [
+    "felix-dickinson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:meneo",
+   "name": "meneo",
+   "key": "meneo",
+   "performers": [
+    "meneo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:redinho",
+   "name": "redinho",
+   "key": "redinho",
+   "performers": [
+    "redinho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:cabo-san-roque",
+   "name": "cabo san roque",
+   "key": "cabo-san-roque",
+   "performers": [
+    "cabo-san-roque"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:mumdance-and-novelist-feat-the-square",
+   "name": "mumdance & novelist feat. the square",
+   "key": "mumdance-and-novelist-feat-the-square",
+   "performers": [
+    "mumdance-and-novelist-feat-the-square"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:desert-djs",
+   "name": "desert djs",
+   "key": "desert-djs",
+   "performers": [
+    "desert-djs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:koreless-emmanuel-biard-the-well",
+   "name": "koreless + emmanuel biard: the well",
+   "key": "koreless-emmanuel-biard-the-well",
+   "performers": [
+    "koreless-emmanuel-biard-the-well"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:mika-vainio",
+   "name": "mika vainio",
+   "key": "mika-vainio",
+   "performers": [
+    "mika-vainio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:lee-gamble",
+   "name": "lee gamble",
+   "key": "lee-gamble",
+   "performers": [
+    "lee-gamble"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:helena-hauff",
+   "name": "helena hauff",
+   "key": "helena-hauff",
+   "performers": [
+    "helena-hauff"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:angel-molina",
+   "name": "angel molina",
+   "key": "angel-molina",
+   "performers": [
+    "angel-molina"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:voices-from-the-lake",
+   "name": "voices from the lake",
+   "key": "voices-from-the-lake",
+   "performers": [
+    "voices-from-the-lake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:nyloid",
+   "name": "nyloïd",
+   "key": "nyloid",
+   "performers": [
+    "nyloid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:nazoranai",
+   "name": "nazoranai",
+   "key": "nazoranai",
+   "performers": [
+    "nazoranai"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:viktor-flores",
+   "name": "viktor flores",
+   "key": "viktor-flores",
+   "performers": [
+    "viktor-flores"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:nino",
+   "name": "niño",
+   "key": "nino",
+   "performers": [
+    "nino"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:randomer",
+   "name": "randomer",
+   "key": "randomer",
+   "performers": [
+    "randomer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:powell",
+   "name": "powell",
+   "key": "powell",
+   "performers": [
+    "powell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:lorenzo-senni",
+   "name": "lorenzo senni",
+   "key": "lorenzo-senni",
+   "performers": [
+    "lorenzo-senni"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:nick-hook",
+   "name": "nick hook",
+   "key": "nick-hook",
+   "performers": [
+    "nick-hook"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:dj-sliink",
+   "name": "dj sliink",
+   "key": "dj-sliink",
+   "performers": [
+    "dj-sliink"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:jimi-tenor-and-jori-hulkkonen-play-nuntius",
+   "name": "jimi tenor & jori hulkkonen play nuntius",
+   "key": "jimi-tenor-and-jori-hulkkonen-play-nuntius",
+   "performers": [
+    "jimi-tenor-and-jori-hulkkonen-play-nuntius"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:x",
+   "name": "¥€$Ø",
+   "key": "x",
+   "performers": [
+    "x"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:swindle",
+   "name": "swindle",
+   "key": "swindle",
+   "performers": [
+    "swindle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:southern-hospitality",
+   "name": "southern hospitality",
+   "key": "southern-hospitality",
+   "performers": [
+    "southern-hospitality"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:dj-raff",
+   "name": "dj raff",
+   "key": "dj-raff",
+   "performers": [
+    "dj-raff"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:fernando-lagreca",
+   "name": "fernando lagreca",
+   "key": "fernando-lagreca",
+   "performers": [
+    "fernando-lagreca"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:evol",
+   "name": "evol",
+   "key": "evol",
+   "performers": [
+    "evol"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:klara-lewis",
+   "name": "klara lewis",
+   "key": "klara-lewis",
+   "performers": [
+    "klara-lewis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:blastto",
+   "name": "blastto",
+   "key": "blastto",
+   "performers": [
+    "blastto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:jupiter-lion",
+   "name": "jupiter lion",
+   "key": "jupiter-lion",
+   "performers": [
+    "jupiter-lion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:joanie-lemercier-and-james-ginzburg-blueprint",
+   "name": "joanie lemercier & james ginzburg: blueprint",
+   "key": "joanie-lemercier-and-james-ginzburg-blueprint",
+   "performers": [
+    "joanie-lemercier-and-james-ginzburg-blueprint"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:courtesy",
+   "name": "courtesy",
+   "key": "courtesy",
+   "performers": [
+    "courtesy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:headbirds",
+   "name": "headbirds",
+   "key": "headbirds",
+   "performers": [
+    "headbirds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:dj-detweiler",
+   "name": "dj detweiler",
+   "key": "dj-detweiler",
+   "performers": [
+    "dj-detweiler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:palms-trax",
+   "name": "palms trax",
+   "key": "palms-trax",
+   "performers": [
+    "palms-trax"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:bosaina",
+   "name": "bosaina",
+   "key": "bosaina",
+   "performers": [
+    "bosaina"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:sta",
+   "name": "sta",
+   "key": "sta",
+   "performers": [
+    "sta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:olde-gods",
+   "name": "olde gods",
+   "key": "olde-gods",
+   "performers": [
+    "olde-gods"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:nv",
+   "name": "nv",
+   "key": "nv",
+   "performers": [
+    "nv"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:ossie",
+   "name": "ossie",
+   "key": "ossie",
+   "performers": [
+    "ossie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:larry-gus",
+   "name": "larry gus",
+   "key": "larry-gus",
+   "performers": [
+    "larry-gus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:torus",
+   "name": "torus",
+   "key": "torus",
+   "performers": [
+    "torus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:brigitte-laverne",
+   "name": "brigitte laverne",
+   "key": "brigitte-laverne",
+   "performers": [
+    "brigitte-laverne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:mans-o",
+   "name": "mans o",
+   "key": "mans-o",
+   "performers": [
+    "mans-o"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:el-nino-de-elche-vs-los-voluble",
+   "name": "el niño de elche vs los voluble",
+   "key": "el-nino-de-elche-vs-los-voluble",
+   "performers": [
+    "el-nino-de-elche-vs-los-voluble"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:lost-twin",
+   "name": "lost twin",
+   "key": "lost-twin",
+   "performers": [
+    "lost-twin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:baldo",
+   "name": "baldo",
+   "key": "baldo",
+   "performers": [
+    "baldo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:exoteric-continent",
+   "name": "exotèric continent",
+   "key": "exoteric-continent",
+   "performers": [
+    "exoteric-continent"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:la-mverte",
+   "name": "la mverte",
+   "key": "la-mverte",
+   "performers": [
+    "la-mverte"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:mickey-de-grand-iv",
+   "name": "mickey de grand IV",
+   "key": "mickey-de-grand-iv",
+   "performers": [
+    "mickey-de-grand-iv"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:teengirl-fantasy",
+   "name": "teengirl fantasy",
+   "key": "teengirl-fantasy",
+   "performers": [
+    "teengirl-fantasy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:alejandro-paz",
+   "name": "alejandro paz",
+   "key": "alejandro-paz",
+   "performers": [
+    "alejandro-paz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:valesuchi",
+   "name": "valesuchi",
+   "key": "valesuchi",
+   "performers": [
+    "valesuchi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:lao",
+   "name": "lao",
+   "key": "lao",
+   "performers": [
+    "lao"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:noir-noir",
+   "name": "noir noir",
+   "key": "noir-noir",
+   "performers": [
+    "noir-noir"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:will-blake",
+   "name": "will blake",
+   "key": "will-blake",
+   "performers": [
+    "will-blake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:adda-kaleh",
+   "name": "adda kaleh",
+   "key": "adda-kaleh",
+   "performers": [
+    "adda-kaleh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:cascales",
+   "name": "cascales",
+   "key": "cascales",
+   "performers": [
+    "cascales"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:innercut",
+   "name": "innercut",
+   "key": "innercut",
+   "performers": [
+    "innercut"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:render-b2b-veski",
+   "name": "render b2b veski",
+   "key": "render-b2b-veski",
+   "performers": [
+    "render",
+    "veski"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:skygaze",
+   "name": "skygaze",
+   "key": "skygaze",
+   "performers": [
+    "skygaze"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:colectivo-0",
+   "name": "colectivo +0",
+   "key": "colectivo-0",
+   "performers": [
+    "colectivo-0"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:wife",
+   "name": "wife",
+   "key": "wife",
+   "performers": [
+    "wife"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:davic-nod",
+   "name": "davic nod",
+   "key": "davic-nod",
+   "performers": [
+    "davic-nod"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:ah-kosmos",
+   "name": "ah kosmos",
+   "key": "ah-kosmos",
+   "performers": [
+    "ah-kosmos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:pedro-vian",
+   "name": "pedro vian",
+   "key": "pedro-vian",
+   "performers": [
+    "pedro-vian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:sumorai",
+   "name": "sumorai",
+   "key": "sumorai",
+   "performers": [
+    "sumorai"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:downites",
+   "name": "downites",
+   "key": "downites",
+   "performers": [
+    "downites"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:olefonken",
+   "name": "olefonken",
+   "key": "olefonken",
+   "performers": [
+    "olefonken"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:uroz",
+   "name": "uroz",
+   "key": "uroz",
+   "performers": [
+    "uroz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:christian-kroupa",
+   "name": "christian kroupa",
+   "key": "christian-kroupa",
+   "performers": [
+    "christian-kroupa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sonar-2015:carreno-is-lb",
+   "name": "carreno is lb",
+   "key": "carreno-is-lb",
+   "performers": [
+    "carreno-is-lb"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "hennesy.cc",
+   "url": "https://hennesy.cc/sonar-2015-reveals-times-stages-last-minute-surprise-owen-pallett-arthur-baker-complete-the-line-up/",
+   "title": "SÓNAR 2015 REVEALS TIMES & STAGES + LAST MINUTE SURPRISE: OWEN PALLETT & ARTHUR BAKER COMPLETE THE LINE UP",
+   "publisher": "HENNESY.CC",
+   "published": "2015-05-07",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "f2ef4ac4c057d42774e70287d92d3b88bdd6cdaae37895485aa54b5429221a87",
+   "bytes": 2682
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://hennesy.cc/sonar-2015-reveals-times-stages-last-minute-surprise-owen-pallett-arthur-baker-complete-the-line-up/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "f2ef4ac4c057d42774e70287d92d3b88bdd6cdaae37895485aa54b5429221a87"
+   }
+  ]
+ }
+}
