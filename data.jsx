@@ -2063,7 +2063,10 @@ function _resolveDefaultFestivalId(now) {
 // why pages read `dates` and not startMs/endMs) and the festival switcher.
 // Handles "Sep 18–20, 2026" and "Oct 2–4 & 9–11, 2026". A span that crosses a
 // month or a year names both ends in full ("Dec 31, 2026 – Jan 1, 2027",
-// Countdown NYE); without that branch it parsed as NO DATES (#109). Anything
+// Countdown NYE); without that branch it parsed as NO DATES (#109). A span
+// that crosses a month inside one year may print the year once ("Jul 30 –
+// Aug 1, 2027", VELD); a span printed that way whose end month comes first
+// would cross a year, so it is ambiguous and parses as nothing. Anything
 // else falls back to dayDates.
 function _festivalEventDates(cfg) {
   const MONTHS = { Jan:1, Feb:2, Mar:3, Apr:4, May:5, Jun:6, Jul:7, Aug:8, Sep:9, Oct:10, Nov:11, Dec:12 };
@@ -2072,6 +2075,8 @@ function _festivalEventDates(cfg) {
   if (m) return { start: ymd(m[1], m[2], m[6]), end: ymd(m[1], m[5] || m[3], m[6]) };
   const x = /^([A-Z][a-z]{2}) (\d+), (\d{4}) [–-] ([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
   if (x && MONTHS[x[1]] && MONTHS[x[4]]) return { start: ymd(x[1], x[2], x[3]), end: ymd(x[4], x[5], x[6]) };
+  const xm = /^([A-Z][a-z]{2}) (\d+) ?[–-] ?([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
+  if (xm && MONTHS[xm[1]] && MONTHS[xm[3]] && MONTHS[xm[1]] < MONTHS[xm[3]]) return { start: ymd(xm[1], xm[2], xm[5]), end: ymd(xm[3], xm[4], xm[5]) };
   // One-night events print one date ("Apr 3, 2027").
   const one = /^([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
   if (one && MONTHS[one[1]]) return { start: ymd(one[1], one[2], one[3]), end: ymd(one[1], one[2], one[3]) };
