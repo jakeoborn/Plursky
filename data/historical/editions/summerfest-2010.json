@@ -1,0 +1,7252 @@
+{
+ "id": "summerfest-2010",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2010",
+ "year": 2010,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-06-24",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2010-06-25",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2010-06-26",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2010-06-27",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2010-06-28",
+   "label": "Monday"
+  },
+  {
+   "day": 6,
+   "date": "2010-06-29",
+   "label": "Tuesday"
+  },
+  {
+   "day": 7,
+   "date": "2010-06-30",
+   "label": "Wednesday"
+  },
+  {
+   "day": 8,
+   "date": "2010-07-01",
+   "label": "Thursday"
+  },
+  {
+   "day": 9,
+   "date": "2010-07-02",
+   "label": "Friday"
+  },
+  {
+   "day": 10,
+   "date": "2010-07-03",
+   "label": "Saturday"
+  },
+  {
+   "day": 11,
+   "date": "2010-07-04",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "summerfest-2010:marcus-amphitheater",
+   "name": "MARCUS AMPHITHEATER"
+  },
+  {
+   "id": "summerfest-2010:miller-lite-oasis",
+   "name": "MILLER LITE OASIS"
+  },
+  {
+   "id": "summerfest-2010:harley-davidson-roadhouse",
+   "name": "HARLEY-DAVIDSON ROADHOUSE"
+  },
+  {
+   "id": "summerfest-2010:briggs-and-stratton-big-backyard",
+   "name": "BRIGGS & STRATTON BIG BACKYARD"
+  },
+  {
+   "id": "summerfest-2010:the-cooltv-rock-stage",
+   "name": "THE COOLTV ROCK STAGE"
+  },
+  {
+   "id": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion",
+   "name": "POTAWATOMI BINGO CASINO STAGE & PAVILION"
+  },
+  {
+   "id": "summerfest-2010:m-and-i-bank-classic-rock-stage",
+   "name": "M&I BANK CLASSIC ROCK STAGE"
+  },
+  {
+   "id": "summerfest-2010:u-s-cellular-connection-stage",
+   "name": "U.S. CELLULAR CONNECTION STAGE"
+  },
+  {
+   "id": "summerfest-2010:jo-jo-s-martini-lounge",
+   "name": "JO JO’S MARTINI LOUNGE"
+  },
+  {
+   "id": "summerfest-2010:cascio-interstate-music-groove-garage",
+   "name": "CASCIO INTERSTATE MUSIC GROOVE GARAGE"
+  }
+ ],
+ "artists": [
+  {
+   "id": "summerfest-2010:tim-mcgraw",
+   "name": "Tim McGraw",
+   "key": "tim-mcgraw",
+   "performers": [
+    "tim-mcgraw"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lady-antebellum",
+   "name": "Lady Antebellum",
+   "key": "lady-antebellum",
+   "performers": [
+    "lady-antebellum"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:love-and-theft",
+   "name": "Love and Theft",
+   "key": "love-and-theft",
+   "performers": [
+    "love-and-theft"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:miller-rhythm-and-brews",
+   "name": "Miller Rhythm & Brews",
+   "key": "miller-rhythm-and-brews",
+   "performers": [
+    "miller-rhythm-and-brews"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:76-juliet",
+   "name": "76 Juliet",
+   "key": "76-juliet",
+   "performers": [
+    "76-juliet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:king-solomon",
+   "name": "King Solomon",
+   "key": "king-solomon",
+   "performers": [
+    "king-solomon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lynhurst",
+   "name": "Lynhurst",
+   "key": "lynhurst",
+   "performers": [
+    "lynhurst"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:tyrone-wells",
+   "name": "Tyrone Wells",
+   "key": "tyrone-wells",
+   "performers": [
+    "tyrone-wells"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sheryl-crow",
+   "name": "Sheryl Crow",
+   "key": "sheryl-crow",
+   "performers": [
+    "sheryl-crow"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:knock-on-wood",
+   "name": "Knock on Wood",
+   "key": "knock-on-wood",
+   "performers": [
+    "knock-on-wood"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jazz-orgy",
+   "name": "Jazz Orgy",
+   "key": "jazz-orgy",
+   "performers": [
+    "jazz-orgy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-bel-airs",
+   "name": "The Bel-Airs",
+   "key": "the-bel-airs",
+   "performers": [
+    "the-bel-airs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:davis-family",
+   "name": "Davis Family",
+   "key": "davis-family",
+   "performers": [
+    "davis-family"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-tempters",
+   "name": "The Tempters",
+   "key": "the-tempters",
+   "performers": [
+    "the-tempters"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kool-and-the-gang",
+   "name": "Kool and the Gang",
+   "key": "kool-and-the-gang",
+   "performers": [
+    "kool-and-the-gang"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dianna-jones",
+   "name": "Dianna Jones",
+   "key": "dianna-jones",
+   "performers": [
+    "dianna-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:siren",
+   "name": "Siren",
+   "key": "siren",
+   "performers": [
+    "siren"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-briggs-bluesbusters",
+   "name": "The Briggs Bluesbusters",
+   "key": "the-briggs-bluesbusters",
+   "performers": [
+    "the-briggs-bluesbusters"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jason-reeves",
+   "name": "Jason Reeves",
+   "key": "jason-reeves",
+   "performers": [
+    "jason-reeves"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:colbie-caillat",
+   "name": "Colbie Caillat",
+   "key": "colbie-caillat",
+   "performers": [
+    "colbie-caillat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:pat-mccurdy",
+   "name": "Pat McCurdy",
+   "key": "pat-mccurdy",
+   "performers": [
+    "pat-mccurdy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:nefarious-fat-cats",
+   "name": "Nefarious Fat Cats",
+   "key": "nefarious-fat-cats",
+   "performers": [
+    "nefarious-fat-cats"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:boxkar",
+   "name": "Boxkar",
+   "key": "boxkar",
+   "performers": [
+    "boxkar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:9mm-solution",
+   "name": "9mm Solution",
+   "key": "9mm-solution",
+   "performers": [
+    "9mm-solution"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:american-motherload",
+   "name": "American Motherload",
+   "key": "american-motherload",
+   "performers": [
+    "american-motherload"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:beatallica",
+   "name": "Beatallica",
+   "key": "beatallica",
+   "performers": [
+    "beatallica"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lovehammers",
+   "name": "Lovehammers",
+   "key": "lovehammers",
+   "performers": [
+    "lovehammers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:urban-empress-and-the-urbanites",
+   "name": "Urban Empress and the UrbanItes",
+   "key": "urban-empress-and-the-urbanites",
+   "performers": [
+    "urban-empress-and-the-urbanites"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:r-a-s-movement",
+   "name": "R.A.S. Movement",
+   "key": "r-a-s-movement",
+   "performers": [
+    "r-a-s-movement"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-aggrolites",
+   "name": "The Aggrolites",
+   "key": "the-aggrolites",
+   "performers": [
+    "the-aggrolites"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-wailers",
+   "name": "The Wailers",
+   "key": "the-wailers",
+   "performers": [
+    "the-wailers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:stray-voltage",
+   "name": "Stray Voltage",
+   "key": "stray-voltage",
+   "performers": [
+    "stray-voltage"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:piles-of-rhythm-featuring-mike-miller",
+   "name": "Piles of Rhythm Featuring Mike Miller",
+   "key": "piles-of-rhythm-featuring-mike-miller",
+   "performers": [
+    "piles-of-rhythm-featuring-mike-miller"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:ronnie-nyles-and-tallulah-who",
+   "name": "Ronnie Nyles and Tallulah Who",
+   "key": "ronnie-nyles-and-tallulah-who",
+   "performers": [
+    "ronnie-nyles-and-tallulah-who"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:night-ranger",
+   "name": "Night Ranger",
+   "key": "night-ranger",
+   "performers": [
+    "night-ranger"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:led-zeppelin-2",
+   "name": "Led Zeppelin 2",
+   "key": "led-zeppelin-2",
+   "performers": [
+    "led-zeppelin-2"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:asteria",
+   "name": "Asteria",
+   "key": "asteria",
+   "performers": [
+    "asteria"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:mechanical-kids",
+   "name": "Mechanical Kids",
+   "key": "mechanical-kids",
+   "performers": [
+    "mechanical-kids"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dynasty-electric",
+   "name": "Dynasty Electric",
+   "key": "dynasty-electric",
+   "performers": [
+    "dynasty-electric"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:tv-tv",
+   "name": "TV TV",
+   "key": "tv-tv",
+   "performers": [
+    "tv-tv"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:tokyo-police-club",
+   "name": "Tokyo Police Club",
+   "key": "tokyo-police-club",
+   "performers": [
+    "tokyo-police-club"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:passion-pit",
+   "name": "Passion Pit",
+   "key": "passion-pit",
+   "performers": [
+    "passion-pit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:nashville-pipeline",
+   "name": "Nashville Pipeline",
+   "key": "nashville-pipeline",
+   "performers": [
+    "nashville-pipeline"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sweet-tarts",
+   "name": "Sweet Tarts",
+   "key": "sweet-tarts",
+   "performers": [
+    "sweet-tarts"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:blake-thomas-and-josh-harty",
+   "name": "Blake Thomas and Josh Harty",
+   "key": "blake-thomas-and-josh-harty",
+   "performers": [
+    "blake-thomas-and-josh-harty"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:daniel-and-the-lion",
+   "name": "Daniel & The Lion",
+   "key": "daniel-and-the-lion",
+   "performers": [
+    "daniel-and-the-lion"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:herman-astro",
+   "name": "Herman Astro",
+   "key": "herman-astro",
+   "performers": [
+    "herman-astro"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jeremiah-nelson-and-the-achilles-heel",
+   "name": "Jeremiah Nelson & The Achilles Heel",
+   "key": "jeremiah-nelson-and-the-achilles-heel",
+   "performers": [
+    "jeremiah-nelson-and-the-achilles-heel"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:elsinore",
+   "name": "Elsinore",
+   "key": "elsinore",
+   "performers": [
+    "elsinore"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:collections-of-colonies-of-bees",
+   "name": "Collections of Colonies of Bees",
+   "key": "collections-of-colonies-of-bees",
+   "performers": [
+    "collections-of-colonies-of-bees"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:tom-petty-and-the-heartbreakers",
+   "name": "Tom Petty and the Heartbreakers",
+   "key": "tom-petty-and-the-heartbreakers",
+   "performers": [
+    "tom-petty-and-the-heartbreakers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:zz-top",
+   "name": "ZZ Top",
+   "key": "zz-top",
+   "performers": [
+    "zz-top"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:adam-taylor",
+   "name": "Adam Taylor",
+   "key": "adam-taylor",
+   "performers": [
+    "adam-taylor"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:shayna-zaid-and-the-catch",
+   "name": "Shayna Zaid & The Catch",
+   "key": "shayna-zaid-and-the-catch",
+   "performers": [
+    "shayna-zaid-and-the-catch"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-heroes",
+   "name": "The Heroes",
+   "key": "the-heroes",
+   "performers": [
+    "the-heroes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:pepper",
+   "name": "Pepper",
+   "key": "pepper",
+   "performers": [
+    "pepper"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:311",
+   "name": "311",
+   "key": "311",
+   "performers": [
+    "311"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:mean-tooth-grin",
+   "name": "Mean Tooth Grin",
+   "key": "mean-tooth-grin",
+   "performers": [
+    "mean-tooth-grin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:hoodoo",
+   "name": "Hoodoo",
+   "key": "hoodoo",
+   "performers": [
+    "hoodoo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sue-dabaco-and-wise-fools",
+   "name": "Sue DaBaco and Wise Fools",
+   "key": "sue-dabaco-and-wise-fools",
+   "performers": [
+    "sue-dabaco-and-wise-fools"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:greg-koch-trio",
+   "name": "Greg Koch Trio",
+   "key": "greg-koch-trio",
+   "performers": [
+    "greg-koch-trio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jeff-beck",
+   "name": "Jeff Beck",
+   "key": "jeff-beck",
+   "performers": [
+    "jeff-beck"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:whiskey-belles",
+   "name": "Whiskey Belles",
+   "key": "whiskey-belles",
+   "performers": [
+    "whiskey-belles"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:crossfire",
+   "name": "Crossfire",
+   "key": "crossfire",
+   "performers": [
+    "crossfire"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:madison-county",
+   "name": "Madison County",
+   "key": "madison-county",
+   "performers": [
+    "madison-county"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cowboy-troy-with-cross-county-junction",
+   "name": "Cowboy Troy with Cross County Junction",
+   "key": "cowboy-troy-with-cross-county-junction",
+   "performers": [
+    "cowboy-troy-with-cross-county-junction"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dierks-bentley",
+   "name": "Dierks Bentley",
+   "key": "dierks-bentley",
+   "performers": [
+    "dierks-bentley"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:icarus-drifting",
+   "name": "Icarus / Drifting",
+   "key": "icarus-drifting",
+   "performers": [
+    "icarus-drifting"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:fuzee",
+   "name": "Fuzee",
+   "key": "fuzee",
+   "performers": [
+    "fuzee"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jukebox-the-ghost",
+   "name": "Jukebox the Ghost",
+   "key": "jukebox-the-ghost",
+   "performers": [
+    "jukebox-the-ghost"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:steel-train",
+   "name": "Steel Train",
+   "key": "steel-train",
+   "performers": [
+    "steel-train"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-gracious-few",
+   "name": "The Gracious Few",
+   "key": "the-gracious-few",
+   "performers": [
+    "the-gracious-few"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:miss-lee-and-her-gentlemen-callers",
+   "name": "Miss Lee and Her Gentlemen Callers",
+   "key": "miss-lee-and-her-gentlemen-callers",
+   "performers": [
+    "miss-lee-and-her-gentlemen-callers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:liam-ford-band",
+   "name": "Liam Ford Band",
+   "key": "liam-ford-band",
+   "performers": [
+    "liam-ford-band"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jason-d-williams",
+   "name": "Jason D. Williams",
+   "key": "jason-d-williams",
+   "performers": [
+    "jason-d-williams"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:james-intveld",
+   "name": "James Intveld",
+   "key": "james-intveld",
+   "performers": [
+    "james-intveld"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cowboy-mouth",
+   "name": "Cowboy Mouth",
+   "key": "cowboy-mouth",
+   "performers": [
+    "cowboy-mouth"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cheap-rick",
+   "name": "Cheap Rick",
+   "key": "cheap-rick",
+   "performers": [
+    "cheap-rick"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:abraxas",
+   "name": "Abraxas",
+   "key": "abraxas",
+   "performers": [
+    "abraxas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:substitute-tales-of-the-who",
+   "name": "Substitute-Tales of the Who",
+   "key": "substitute-tales-of-the-who",
+   "performers": [
+    "substitute-tales-of-the-who"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:light-up",
+   "name": "Light-Up",
+   "key": "light-up",
+   "performers": [
+    "light-up"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:think-floyd-usa",
+   "name": "Think Floyd USA",
+   "key": "think-floyd-usa",
+   "performers": [
+    "think-floyd-usa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:erin-martin",
+   "name": "Erin Martin",
+   "key": "erin-martin",
+   "performers": [
+    "erin-martin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:20-reasons-taken",
+   "name": "20 Reasons Taken",
+   "key": "20-reasons-taken",
+   "performers": [
+    "20-reasons-taken"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-lab-experiment",
+   "name": "The Lab Experiment",
+   "key": "the-lab-experiment",
+   "performers": [
+    "the-lab-experiment"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:god-des-and-she",
+   "name": "God-Des & She",
+   "key": "god-des-and-she",
+   "performers": [
+    "god-des-and-she"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:malik-yusef",
+   "name": "Malik Yusef",
+   "key": "malik-yusef",
+   "performers": [
+    "malik-yusef"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:public-enemy",
+   "name": "Public Enemy",
+   "key": "public-enemy",
+   "performers": [
+    "public-enemy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:hot-sauce",
+   "name": "Hot Sauce",
+   "key": "hot-sauce",
+   "performers": [
+    "hot-sauce"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-love-monkeys",
+   "name": "The Love Monkeys",
+   "key": "the-love-monkeys",
+   "performers": [
+    "the-love-monkeys"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-fatty-acids",
+   "name": "The Fatty Acids",
+   "key": "the-fatty-acids",
+   "performers": [
+    "the-fatty-acids"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sun-rock-man",
+   "name": "Sun Rock Man",
+   "key": "sun-rock-man",
+   "performers": [
+    "sun-rock-man"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:super-custom-deluxe",
+   "name": "Super Custom Deluxe",
+   "key": "super-custom-deluxe",
+   "performers": [
+    "super-custom-deluxe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:at-latl",
+   "name": "At Latl",
+   "key": "at-latl",
+   "performers": [
+    "at-latl"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:surgeons-in-heat",
+   "name": "Surgeons in Heat",
+   "key": "surgeons-in-heat",
+   "performers": [
+    "surgeons-in-heat"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-vega-star",
+   "name": "The Vega Star",
+   "key": "the-vega-star",
+   "performers": [
+    "the-vega-star"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:rabid-aardvarks",
+   "name": "Rabid Aardvarks",
+   "key": "rabid-aardvarks",
+   "performers": [
+    "rabid-aardvarks"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:left-on-sunset",
+   "name": "Left On Sunset",
+   "key": "left-on-sunset",
+   "performers": [
+    "left-on-sunset"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:nikhil-korula-band",
+   "name": "Nikhil Korula Band",
+   "key": "nikhil-korula-band",
+   "performers": [
+    "nikhil-korula-band"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:thievery-corporation",
+   "name": "Thievery Corporation",
+   "key": "thievery-corporation",
+   "performers": [
+    "thievery-corporation"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:twang-dragons",
+   "name": "Twang Dragons",
+   "key": "twang-dragons",
+   "performers": [
+    "twang-dragons"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:grand-union",
+   "name": "Grand Union",
+   "key": "grand-union",
+   "performers": [
+    "grand-union"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:big-bob-and-the-ballroom-blitz-w-sam-mccue",
+   "name": "Big Bob and the Ballroom Blitz w/ Sam McCue",
+   "key": "big-bob-and-the-ballroom-blitz-w-sam-mccue",
+   "performers": [
+    "big-bob-and-the-ballroom-blitz-w-sam-mccue"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-brandon-james-band",
+   "name": "The Brandon James Band",
+   "key": "the-brandon-james-band",
+   "performers": [
+    "the-brandon-james-band"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-lost-trailers",
+   "name": "The Lost Trailers",
+   "key": "the-lost-trailers",
+   "performers": [
+    "the-lost-trailers"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:mark-shurilla-and-his-greatest-hits",
+   "name": "Mark Shurilla & His Greatest Hits",
+   "key": "mark-shurilla-and-his-greatest-hits",
+   "performers": [
+    "mark-shurilla-and-his-greatest-hits"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-run-around",
+   "name": "The Run Around",
+   "key": "the-run-around",
+   "performers": [
+    "the-run-around"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:this-is-energy",
+   "name": "This Is Energy!",
+   "key": "this-is-energy",
+   "performers": [
+    "this-is-energy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:gavin-degraw",
+   "name": "Gavin DeGraw",
+   "key": "gavin-degraw",
+   "performers": [
+    "gavin-degraw"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:vaders-mistress",
+   "name": "Vaders Mistress",
+   "key": "vaders-mistress",
+   "performers": [
+    "vaders-mistress"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:miclordz-and-sauce-funky",
+   "name": "MicLordz & Sauce Funky",
+   "key": "miclordz-and-sauce-funky",
+   "performers": [
+    "miclordz-and-sauce-funky"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:litmus-vinyl",
+   "name": "Litmus Vinyl",
+   "key": "litmus-vinyl",
+   "performers": [
+    "litmus-vinyl"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:12-stones",
+   "name": "12 Stones",
+   "key": "12-stones",
+   "performers": [
+    "12-stones"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:red",
+   "name": "RED",
+   "key": "red",
+   "performers": [
+    "red"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:skillet",
+   "name": "Skillet",
+   "key": "skillet",
+   "performers": [
+    "skillet"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:wang-chung",
+   "name": "Wang Chung",
+   "key": "wang-chung",
+   "performers": [
+    "wang-chung"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:andrew-gelles",
+   "name": "Andrew Gelles",
+   "key": "andrew-gelles",
+   "performers": [
+    "andrew-gelles"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:freddie-lee-band",
+   "name": "Freddie Lee Band",
+   "key": "freddie-lee-band",
+   "performers": [
+    "freddie-lee-band"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-constellations",
+   "name": "The Constellations",
+   "key": "the-constellations",
+   "performers": [
+    "the-constellations"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:brother-louie-with-velo-sonic",
+   "name": "Brother Louie with Velo Sonic",
+   "key": "brother-louie-with-velo-sonic",
+   "performers": [
+    "brother-louie-with-velo-sonic"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:savoy-brown",
+   "name": "Savoy Brown",
+   "key": "savoy-brown",
+   "performers": [
+    "savoy-brown"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:rockerfellers",
+   "name": "Rockerfellers",
+   "key": "rockerfellers",
+   "performers": [
+    "rockerfellers"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:u2-zoo",
+   "name": "U2 Zoo",
+   "key": "u2-zoo",
+   "performers": [
+    "u2-zoo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:uriah-heep",
+   "name": "Uriah Heep",
+   "key": "uriah-heep",
+   "performers": [
+    "uriah-heep"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-memphis-rascals",
+   "name": "The Memphis Rascals",
+   "key": "the-memphis-rascals",
+   "performers": [
+    "the-memphis-rascals"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-ferocious-few",
+   "name": "The Ferocious Few",
+   "key": "the-ferocious-few",
+   "performers": [
+    "the-ferocious-few"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-london-souls",
+   "name": "The London Souls",
+   "key": "the-london-souls",
+   "performers": [
+    "the-london-souls"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jonathan-tyler-and-the-northern-lights",
+   "name": "Jonathan Tyler & the Northern Lights",
+   "key": "jonathan-tyler-and-the-northern-lights",
+   "performers": [
+    "jonathan-tyler-and-the-northern-lights"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:violent-soho",
+   "name": "Violent Soho",
+   "key": "violent-soho",
+   "performers": [
+    "violent-soho"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cage-the-elephant",
+   "name": "Cage the Elephant",
+   "key": "cage-the-elephant",
+   "performers": [
+    "cage-the-elephant"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:marcel",
+   "name": "Marcel",
+   "key": "marcel",
+   "performers": [
+    "marcel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:rhythm-kings",
+   "name": "Rhythm Kings",
+   "key": "rhythm-kings",
+   "performers": [
+    "rhythm-kings"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dairyland-youth",
+   "name": "Dairyland Youth",
+   "key": "dairyland-youth",
+   "performers": [
+    "dairyland-youth"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:arkady",
+   "name": "Arkady",
+   "key": "arkady",
+   "performers": [
+    "arkady"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:death-ships",
+   "name": "Death Ships",
+   "key": "death-ships",
+   "performers": [
+    "death-ships"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:flight",
+   "name": "Flight",
+   "key": "flight",
+   "performers": [
+    "flight"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:canyons-of-static",
+   "name": "Canyons of Static",
+   "key": "canyons-of-static",
+   "performers": [
+    "canyons-of-static"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-wildbirds",
+   "name": "The Wildbirds",
+   "key": "the-wildbirds",
+   "performers": [
+    "the-wildbirds"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:justin-bieber",
+   "name": "Justin Bieber",
+   "key": "justin-bieber",
+   "performers": [
+    "justin-bieber"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sean-kingston",
+   "name": "Sean Kingston",
+   "key": "sean-kingston",
+   "performers": [
+    "sean-kingston"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:april-smith-and-the-great-picture-show",
+   "name": "April Smith and the Great Picture Show",
+   "key": "april-smith-and-the-great-picture-show",
+   "performers": [
+    "april-smith-and-the-great-picture-show"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dread-zeppelin",
+   "name": "Dread Zeppelin",
+   "key": "dread-zeppelin",
+   "performers": [
+    "dread-zeppelin"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:flatfoot-56",
+   "name": "Flatfoot 56",
+   "key": "flatfoot-56",
+   "performers": [
+    "flatfoot-56"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:less-than-jake",
+   "name": "Less Than Jake",
+   "key": "less-than-jake",
+   "performers": [
+    "less-than-jake"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:eric-mckinney-and-friends",
+   "name": "Eric McKinney & Friends",
+   "key": "eric-mckinney-and-friends",
+   "performers": [
+    "eric-mckinney-and-friends"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:velvetatones",
+   "name": "Velvetatones",
+   "key": "velvetatones",
+   "performers": [
+    "velvetatones"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:ken-saydak",
+   "name": "Ken Saydak",
+   "key": "ken-saydak",
+   "performers": [
+    "ken-saydak"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:semi-twang",
+   "name": "Semi Twang",
+   "key": "semi-twang",
+   "performers": [
+    "semi-twang"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:camera-can-t-lie",
+   "name": "Camera Can’t Lie",
+   "key": "camera-can-t-lie",
+   "performers": [
+    "camera-can-t-lie"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-gufs",
+   "name": "The Gufs",
+   "key": "the-gufs",
+   "performers": [
+    "the-gufs"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:fallout",
+   "name": "Fallout",
+   "key": "fallout",
+   "performers": [
+    "fallout"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:junkmale",
+   "name": "Junkmale",
+   "key": "junkmale",
+   "performers": [
+    "junkmale"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:leroy-airmaster",
+   "name": "Leroy Airmaster",
+   "key": "leroy-airmaster",
+   "performers": [
+    "leroy-airmaster"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kings-go-forth",
+   "name": "Kings Go Forth",
+   "key": "kings-go-forth",
+   "performers": [
+    "kings-go-forth"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:robert-randolph-and-the-family-band",
+   "name": "Robert Randolph and The Family Band",
+   "key": "robert-randolph-and-the-family-band",
+   "performers": [
+    "robert-randolph-and-the-family-band"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lizard-kingz",
+   "name": "Lizard Kingz",
+   "key": "lizard-kingz",
+   "performers": [
+    "lizard-kingz"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bad-side",
+   "name": "Bad Side",
+   "key": "bad-side",
+   "performers": [
+    "bad-side"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-heroes-lie",
+   "name": "The Heroes Lie",
+   "key": "the-heroes-lie",
+   "performers": [
+    "the-heroes-lie"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lazarus-a-d",
+   "name": "Lazarus A.D.",
+   "key": "lazarus-a-d",
+   "performers": [
+    "lazarus-a-d"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:a-new-revolution",
+   "name": "A New Revolution",
+   "key": "a-new-revolution",
+   "performers": [
+    "a-new-revolution"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:nonpoint",
+   "name": "Nonpoint",
+   "key": "nonpoint",
+   "performers": [
+    "nonpoint"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:salt-creek",
+   "name": "Salt Creek",
+   "key": "salt-creek",
+   "performers": [
+    "salt-creek"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:liberty-bluegrass",
+   "name": "Liberty Bluegrass",
+   "key": "liberty-bluegrass",
+   "performers": [
+    "liberty-bluegrass"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:stealin-strings",
+   "name": "Stealin’ Strings",
+   "key": "stealin-strings",
+   "performers": [
+    "stealin-strings"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:del-mccoury",
+   "name": "Del McCoury",
+   "key": "del-mccoury",
+   "performers": [
+    "del-mccoury"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lukyn-skywyrd",
+   "name": "Lukyn Skywyrd",
+   "key": "lukyn-skywyrd",
+   "performers": [
+    "lukyn-skywyrd"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:moshe-skier-band",
+   "name": "Moshe Skier Band",
+   "key": "moshe-skier-band",
+   "performers": [
+    "moshe-skier-band"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:reverend-raven-and-the-chain-smoking-altar-boys",
+   "name": "Reverend Raven and the Chain Smoking Altar Boys",
+   "key": "reverend-raven-and-the-chain-smoking-altar-boys",
+   "performers": [
+    "reverend-raven-and-the-chain-smoking-altar-boys"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jon-paris",
+   "name": "Jon Paris",
+   "key": "jon-paris",
+   "performers": [
+    "jon-paris"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bb-king",
+   "name": "BB King",
+   "key": "bb-king",
+   "performers": [
+    "bb-king"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-wooldridge-brothers",
+   "name": "The Wooldridge Brothers",
+   "key": "the-wooldridge-brothers",
+   "performers": [
+    "the-wooldridge-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-mike-benign-compulsion",
+   "name": "The Mike Benign Compulsion",
+   "key": "the-mike-benign-compulsion",
+   "performers": [
+    "the-mike-benign-compulsion"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-color-truth",
+   "name": "The Color Truth",
+   "key": "the-color-truth",
+   "performers": [
+    "the-color-truth"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bronze-radio-return",
+   "name": "Bronze Radio Return",
+   "key": "bronze-radio-return",
+   "performers": [
+    "bronze-radio-return"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:evaline",
+   "name": "Evaline",
+   "key": "evaline",
+   "performers": [
+    "evaline"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:civil-twilight",
+   "name": "Civil Twilight",
+   "key": "civil-twilight",
+   "performers": [
+    "civil-twilight"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:paper-tongues",
+   "name": "Paper Tongues",
+   "key": "paper-tongues",
+   "performers": [
+    "paper-tongues"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:neon-trees",
+   "name": "Neon Trees",
+   "key": "neon-trees",
+   "performers": [
+    "neon-trees"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:spoiled-rotten",
+   "name": "Spoiled Rotten",
+   "key": "spoiled-rotten",
+   "performers": [
+    "spoiled-rotten"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:rhythm-method",
+   "name": "Rhythm Method",
+   "key": "rhythm-method",
+   "performers": [
+    "rhythm-method"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-right-now",
+   "name": "The Right Now",
+   "key": "the-right-now",
+   "performers": [
+    "the-right-now"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:geronimo",
+   "name": "Geronimo!",
+   "key": "geronimo",
+   "performers": [
+    "geronimo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:disguised-as-birds",
+   "name": "Disguised as Birds",
+   "key": "disguised-as-birds",
+   "performers": [
+    "disguised-as-birds"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-trusty-knife",
+   "name": "The Trusty Knife",
+   "key": "the-trusty-knife",
+   "performers": [
+    "the-trusty-knife"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:revision-text",
+   "name": "Revision Text",
+   "key": "revision-text",
+   "performers": [
+    "revision-text"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kid-you-ll-move-mountains",
+   "name": "Kid you’ll move mountains",
+   "key": "kid-you-ll-move-mountains",
+   "performers": [
+    "kid-you-ll-move-mountains"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:eric-clapton",
+   "name": "Eric Clapton",
+   "key": "eric-clapton",
+   "performers": [
+    "eric-clapton"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:roger-daltrey",
+   "name": "Roger Daltrey",
+   "key": "roger-daltrey",
+   "performers": [
+    "roger-daltrey"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jonnie-and-brookie-teen-pop-singers",
+   "name": "Jonnie and Brookie Teen Pop Singers",
+   "key": "jonnie-and-brookie-teen-pop-singers",
+   "performers": [
+    "jonnie-and-brookie-teen-pop-singers"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:upside-groove-coalition",
+   "name": "Upside Groove Coalition",
+   "key": "upside-groove-coalition",
+   "performers": [
+    "upside-groove-coalition"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-us-project",
+   "name": "The US Project",
+   "key": "the-us-project",
+   "performers": [
+    "the-us-project"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dot-dot-dot",
+   "name": "Dot Dot Dot",
+   "key": "dot-dot-dot",
+   "performers": [
+    "dot-dot-dot"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:gavin-rossdale",
+   "name": "Gavin Rossdale",
+   "key": "gavin-rossdale",
+   "performers": [
+    "gavin-rossdale"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-acoustix",
+   "name": "The Acoustix",
+   "key": "the-acoustix",
+   "performers": [
+    "the-acoustix"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:iberia-and-soul-city",
+   "name": "Iberia and Soul City",
+   "key": "iberia-and-soul-city",
+   "performers": [
+    "iberia-and-soul-city"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kinto-sol",
+   "name": "Kinto Sol",
+   "key": "kinto-sol",
+   "performers": [
+    "kinto-sol"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:pitbull",
+   "name": "Pitbull",
+   "key": "pitbull",
+   "performers": [
+    "pitbull"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:glen-hills-middle-school-jazz-ensemble",
+   "name": "Glen Hills Middle School Jazz Ensemble",
+   "key": "glen-hills-middle-school-jazz-ensemble",
+   "performers": [
+    "glen-hills-middle-school-jazz-ensemble"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:black-earth-plus-featuring-du-jon",
+   "name": "Black Earth Plus Featuring Du Jon",
+   "key": "black-earth-plus-featuring-du-jon",
+   "performers": [
+    "black-earth-plus-featuring-du-jon"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:terry-sims",
+   "name": "Terry Sims",
+   "key": "terry-sims",
+   "performers": [
+    "terry-sims"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:mint-condition",
+   "name": "Mint Condition",
+   "key": "mint-condition",
+   "performers": [
+    "mint-condition"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:john-kocher",
+   "name": "John Kocher",
+   "key": "john-kocher",
+   "performers": [
+    "john-kocher"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:3-pill-morning",
+   "name": "3 Pill Morning",
+   "key": "3-pill-morning",
+   "performers": [
+    "3-pill-morning"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:blackbox",
+   "name": "Blackbox",
+   "key": "blackbox",
+   "performers": [
+    "blackbox"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:fashion-bomb",
+   "name": "Fashion Bomb",
+   "key": "fashion-bomb",
+   "performers": [
+    "fashion-bomb"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:shaman-s-harvest",
+   "name": "Shaman’s Harvest",
+   "key": "shaman-s-harvest",
+   "performers": [
+    "shaman-s-harvest"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:saliva",
+   "name": "Saliva",
+   "key": "saliva",
+   "performers": [
+    "saliva"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:young-deucez",
+   "name": "Young DeuceZ",
+   "key": "young-deucez",
+   "performers": [
+    "young-deucez"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bob-kames-foundation-high-school-jazz-all-stars",
+   "name": "Bob Kames Foundation High School Jazz All-Stars",
+   "key": "bob-kames-foundation-high-school-jazz-all-stars",
+   "performers": [
+    "bob-kames-foundation-high-school-jazz-all-stars"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:october-soul",
+   "name": "October Soul",
+   "key": "october-soul",
+   "performers": [
+    "october-soul"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:paul-cebar-tomorrow-sound",
+   "name": "Paul Cebar Tomorrow Sound",
+   "key": "paul-cebar-tomorrow-sound",
+   "performers": [
+    "paul-cebar-tomorrow-sound"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:terrance-simien",
+   "name": "Terrance Simien",
+   "key": "terrance-simien",
+   "performers": [
+    "terrance-simien"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-tallan-noble-latz-band",
+   "name": "The Tallan Noble Latz Band",
+   "key": "the-tallan-noble-latz-band",
+   "performers": [
+    "the-tallan-noble-latz-band"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bad-medicine",
+   "name": "Bad Medicine",
+   "key": "bad-medicine",
+   "performers": [
+    "bad-medicine"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:metal-men",
+   "name": "Metal Men",
+   "key": "metal-men",
+   "performers": [
+    "metal-men"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:blue-oyster-cult",
+   "name": "Blue Oyster Cult",
+   "key": "blue-oyster-cult",
+   "performers": [
+    "blue-oyster-cult"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:andrew-belle",
+   "name": "Andrew Belle",
+   "key": "andrew-belle",
+   "performers": [
+    "andrew-belle"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:reluctant-hero",
+   "name": "Reluctant Hero",
+   "key": "reluctant-hero",
+   "performers": [
+    "reluctant-hero"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:filligar",
+   "name": "Filligar",
+   "key": "filligar",
+   "performers": [
+    "filligar"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:britney-christian",
+   "name": "Britney Christian",
+   "key": "britney-christian",
+   "performers": [
+    "britney-christian"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-alumni-club",
+   "name": "The Alumni Club",
+   "key": "the-alumni-club",
+   "performers": [
+    "the-alumni-club"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:new-medicine",
+   "name": "New Medicine",
+   "key": "new-medicine",
+   "performers": [
+    "new-medicine"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:hawthorne-heights",
+   "name": "Hawthorne Heights",
+   "key": "hawthorne-heights",
+   "performers": [
+    "hawthorne-heights"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:off-tha-hook",
+   "name": "Off Tha Hook",
+   "key": "off-tha-hook",
+   "performers": [
+    "off-tha-hook"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-crisis",
+   "name": "The Crisis",
+   "key": "the-crisis",
+   "performers": [
+    "the-crisis"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:me-and-my-arrow",
+   "name": "Me and My Arrow",
+   "key": "me-and-my-arrow",
+   "performers": [
+    "me-and-my-arrow"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-selfish-gene",
+   "name": "The Selfish Gene",
+   "key": "the-selfish-gene",
+   "performers": [
+    "the-selfish-gene"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:el-valiente",
+   "name": "El Valiente",
+   "key": "el-valiente",
+   "performers": [
+    "el-valiente"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dub-district",
+   "name": "Dub District",
+   "key": "dub-district",
+   "performers": [
+    "dub-district"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:fresh-cut-collective",
+   "name": "Fresh Cut Collective",
+   "key": "fresh-cut-collective",
+   "performers": [
+    "fresh-cut-collective"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-etiquette",
+   "name": "The Etiquette",
+   "key": "the-etiquette",
+   "performers": [
+    "the-etiquette"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lynyrd-skynyrd",
+   "name": "Lynyrd Skynyrd",
+   "key": "lynyrd-skynyrd",
+   "performers": [
+    "lynyrd-skynyrd"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:38-special",
+   "name": ".38 Special",
+   "key": "38-special",
+   "performers": [
+    "38-special"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-d-b-bryant-band",
+   "name": "The D.B. Bryant Band",
+   "key": "the-d-b-bryant-band",
+   "performers": [
+    "the-d-b-bryant-band"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:black-frog",
+   "name": "Black Frog",
+   "key": "black-frog",
+   "performers": [
+    "black-frog"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-personnel",
+   "name": "The Personnel",
+   "key": "the-personnel",
+   "performers": [
+    "the-personnel"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:crazy-man-s-basement",
+   "name": "Crazy Man’s Basement",
+   "key": "crazy-man-s-basement",
+   "performers": [
+    "crazy-man-s-basement"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:mt-olive",
+   "name": "Mt Olive",
+   "key": "mt-olive",
+   "performers": [
+    "mt-olive"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:boom-box",
+   "name": "Boom Box",
+   "key": "boom-box",
+   "performers": [
+    "boom-box"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sts9",
+   "name": "STS9",
+   "key": "sts9",
+   "performers": [
+    "sts9"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:perry-weber-and-the-devilles",
+   "name": "Perry Weber & The Devilles",
+   "key": "perry-weber-and-the-devilles",
+   "performers": [
+    "perry-weber-and-the-devilles"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:matt-morris",
+   "name": "Matt Morris",
+   "key": "matt-morris",
+   "performers": [
+    "matt-morris"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:alpha-rev",
+   "name": "Alpha Rev",
+   "key": "alpha-rev",
+   "performers": [
+    "alpha-rev"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:guster",
+   "name": "Guster",
+   "key": "guster",
+   "performers": [
+    "guster"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:alter-ego",
+   "name": "Alter Ego",
+   "key": "alter-ego",
+   "performers": [
+    "alter-ego"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:boys-and-toys",
+   "name": "Boys & Toys",
+   "key": "boys-and-toys",
+   "performers": [
+    "boys-and-toys"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:tim-castle-and-young-southern",
+   "name": "Tim Castle and Young Southern",
+   "key": "tim-castle-and-young-southern",
+   "performers": [
+    "tim-castle-and-young-southern"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lukas-nelson",
+   "name": "Lukas Nelson",
+   "key": "lukas-nelson",
+   "performers": [
+    "lukas-nelson"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kellie-pickler",
+   "name": "Kellie Pickler",
+   "key": "kellie-pickler",
+   "performers": [
+    "kellie-pickler"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:autumn-sater",
+   "name": "Autumn Sater",
+   "key": "autumn-sater",
+   "performers": [
+    "autumn-sater"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:pan-am",
+   "name": "Pan Am",
+   "key": "pan-am",
+   "performers": [
+    "pan-am"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:texas-in-july",
+   "name": "Texas In July",
+   "key": "texas-in-july",
+   "performers": [
+    "texas-in-july"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:some-hear-explosions",
+   "name": "Some Hear Explosions",
+   "key": "some-hear-explosions",
+   "performers": [
+    "some-hear-explosions"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-last-vegas",
+   "name": "The Last Vegas",
+   "key": "the-last-vegas",
+   "performers": [
+    "the-last-vegas"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:papa-roach",
+   "name": "Papa Roach",
+   "key": "papa-roach",
+   "performers": [
+    "papa-roach"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kyle-feerick",
+   "name": "Kyle Feerick",
+   "key": "kyle-feerick",
+   "performers": [
+    "kyle-feerick"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:brittney-mitchell",
+   "name": "Brittney Mitchell",
+   "key": "brittney-mitchell",
+   "performers": [
+    "brittney-mitchell"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:ethan-keller",
+   "name": "Ethan Keller",
+   "key": "ethan-keller",
+   "performers": [
+    "ethan-keller"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:willy-porter",
+   "name": "Willy Porter",
+   "key": "willy-porter",
+   "performers": [
+    "willy-porter"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:fever-marlene",
+   "name": "Fever Marlene",
+   "key": "fever-marlene",
+   "performers": [
+    "fever-marlene"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dr-woo",
+   "name": "Dr. Woo",
+   "key": "dr-woo",
+   "performers": [
+    "dr-woo"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:yadda-yadda",
+   "name": "Yadda Yadda",
+   "key": "yadda-yadda",
+   "performers": [
+    "yadda-yadda"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-unxpected",
+   "name": "The UnXpected",
+   "key": "the-unxpected",
+   "performers": [
+    "the-unxpected"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:tyler-traband",
+   "name": "Tyler Traband",
+   "key": "tyler-traband",
+   "performers": [
+    "tyler-traband"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:weird-al-yankovic",
+   "name": "Weird Al Yankovic",
+   "key": "weird-al-yankovic",
+   "performers": [
+    "weird-al-yankovic"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:captain-midnight-band",
+   "name": "Captain Midnight Band",
+   "key": "captain-midnight-band",
+   "performers": [
+    "captain-midnight-band"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sleeperstar",
+   "name": "Sleeperstar",
+   "key": "sleeperstar",
+   "performers": [
+    "sleeperstar"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:picture-me-broken",
+   "name": "Picture Me Broken",
+   "key": "picture-me-broken",
+   "performers": [
+    "picture-me-broken"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:earl-greyhound",
+   "name": "Earl Greyhound",
+   "key": "earl-greyhound",
+   "performers": [
+    "earl-greyhound"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cypress-hill",
+   "name": "Cypress Hill",
+   "key": "cypress-hill",
+   "performers": [
+    "cypress-hill"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:red-clover",
+   "name": "Red Clover",
+   "key": "red-clover",
+   "performers": [
+    "red-clover"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:midnight-groove",
+   "name": "Midnight Groove",
+   "key": "midnight-groove",
+   "performers": [
+    "midnight-groove"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:faux-fir",
+   "name": "Faux Fir",
+   "key": "faux-fir",
+   "performers": [
+    "faux-fir"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:moxie-motive",
+   "name": "Moxie Motive",
+   "key": "moxie-motive",
+   "performers": [
+    "moxie-motive"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:fahri",
+   "name": "Fahri",
+   "key": "fahri",
+   "performers": [
+    "fahri"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-felix-culpa",
+   "name": "The Felix Culpa",
+   "key": "the-felix-culpa",
+   "performers": [
+    "the-felix-culpa"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:ifihadahifi",
+   "name": "IfIHadAHiFI",
+   "key": "ifihadahifi",
+   "performers": [
+    "ifihadahifi"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:john-the-savage",
+   "name": "John The Savage",
+   "key": "john-the-savage",
+   "performers": [
+    "john-the-savage"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:usher",
+   "name": "Usher",
+   "key": "usher",
+   "performers": [
+    "usher"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-remainders",
+   "name": "The Remainders",
+   "key": "the-remainders",
+   "performers": [
+    "the-remainders"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:7th-heaven",
+   "name": "7th Heaven",
+   "key": "7th-heaven",
+   "performers": [
+    "7th-heaven"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:benjy-davis",
+   "name": "Benjy Davis",
+   "key": "benjy-davis",
+   "performers": [
+    "benjy-davis"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:ponderosa",
+   "name": "Ponderosa",
+   "key": "ponderosa",
+   "performers": [
+    "ponderosa"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:357-string-band",
+   "name": ".357 String Band",
+   "key": "357-string-band",
+   "performers": [
+    "357-string-band"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:umphrey-s-mcgee",
+   "name": "Umphrey’s McGee",
+   "key": "umphrey-s-mcgee",
+   "performers": [
+    "umphrey-s-mcgee"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:temperaments",
+   "name": "Temperaments",
+   "key": "temperaments",
+   "performers": [
+    "temperaments"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-jimmy-s",
+   "name": "The Jimmy’s",
+   "key": "the-jimmy-s",
+   "performers": [
+    "the-jimmy-s"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:tyler-bryant",
+   "name": "Tyler Bryant",
+   "key": "tyler-bryant",
+   "performers": [
+    "tyler-bryant"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:emphatic",
+   "name": "Emphatic",
+   "key": "emphatic",
+   "performers": [
+    "emphatic"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:puddle-of-mudd",
+   "name": "Puddle of Mudd",
+   "key": "puddle-of-mudd",
+   "performers": [
+    "puddle-of-mudd"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bsg",
+   "name": "BSG",
+   "key": "bsg",
+   "performers": [
+    "bsg"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:boney-fingers",
+   "name": "Boney Fingers",
+   "key": "boney-fingers",
+   "performers": [
+    "boney-fingers"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:ryan-sallis",
+   "name": "Ryan Sallis",
+   "key": "ryan-sallis",
+   "performers": [
+    "ryan-sallis"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:purgatory-hill",
+   "name": "Purgatory Hill",
+   "key": "purgatory-hill",
+   "performers": [
+    "purgatory-hill"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dark-star-orchestra",
+   "name": "Dark Star Orchestra",
+   "key": "dark-star-orchestra",
+   "performers": [
+    "dark-star-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-kepler-mission",
+   "name": "The Kepler Mission",
+   "key": "the-kepler-mission",
+   "performers": [
+    "the-kepler-mission"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lost-angels",
+   "name": "Lost Angels",
+   "key": "lost-angels",
+   "performers": [
+    "lost-angels"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:planeside",
+   "name": "Planeside",
+   "key": "planeside",
+   "performers": [
+    "planeside"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:pop-evil",
+   "name": "Pop Evil",
+   "key": "pop-evil",
+   "performers": [
+    "pop-evil"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:janus",
+   "name": "Janus",
+   "key": "janus",
+   "performers": [
+    "janus"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cavo",
+   "name": "Cavo",
+   "key": "cavo",
+   "performers": [
+    "cavo"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kevin-hayden",
+   "name": "Kevin Hayden",
+   "key": "kevin-hayden",
+   "performers": [
+    "kevin-hayden"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:spanglish",
+   "name": "Spanglish",
+   "key": "spanglish",
+   "performers": [
+    "spanglish"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:gabriel-sanchez-and-the-prince-experience",
+   "name": "Gabriel Sanchez and the Prince Experience",
+   "key": "gabriel-sanchez-and-the-prince-experience",
+   "performers": [
+    "gabriel-sanchez-and-the-prince-experience"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:in-black-and-white",
+   "name": "In Black & White",
+   "key": "in-black-and-white",
+   "performers": [
+    "in-black-and-white"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:war",
+   "name": "War",
+   "key": "war",
+   "performers": [
+    "war"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:joy-ride",
+   "name": "Joy Ride",
+   "key": "joy-ride",
+   "performers": [
+    "joy-ride"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sonic-circus",
+   "name": "Sonic Circus",
+   "key": "sonic-circus",
+   "performers": [
+    "sonic-circus"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sig-snopek",
+   "name": "Sig Snopek",
+   "key": "sig-snopek",
+   "performers": [
+    "sig-snopek"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:speakeasy",
+   "name": "Speakeasy",
+   "key": "speakeasy",
+   "performers": [
+    "speakeasy"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-moody-blues",
+   "name": "The Moody Blues",
+   "key": "the-moody-blues",
+   "performers": [
+    "the-moody-blues"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-willowz",
+   "name": "The Willowz",
+   "key": "the-willowz",
+   "performers": [
+    "the-willowz"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-blakes",
+   "name": "The Blakes",
+   "key": "the-blakes",
+   "performers": [
+    "the-blakes"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:shorelines-end",
+   "name": "Shorelines End",
+   "key": "shorelines-end",
+   "performers": [
+    "shorelines-end"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cinder-road",
+   "name": "Cinder Road",
+   "key": "cinder-road",
+   "performers": [
+    "cinder-road"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:chevelle",
+   "name": "Chevelle",
+   "key": "chevelle",
+   "performers": [
+    "chevelle"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dirty-boogie",
+   "name": "Dirty Boogie",
+   "key": "dirty-boogie",
+   "performers": [
+    "dirty-boogie"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:eddie-butts",
+   "name": "Eddie Butts",
+   "key": "eddie-butts",
+   "performers": [
+    "eddie-butts"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:reaching-scarlet",
+   "name": "Reaching Scarlet",
+   "key": "reaching-scarlet",
+   "performers": [
+    "reaching-scarlet"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:crumpler",
+   "name": "Crumpler",
+   "key": "crumpler",
+   "performers": [
+    "crumpler"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:zach-vinson",
+   "name": "Zach Vinson",
+   "key": "zach-vinson",
+   "performers": [
+    "zach-vinson"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:certain-stars",
+   "name": "Certain Stars",
+   "key": "certain-stars",
+   "performers": [
+    "certain-stars"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-jeanna-salzer-band",
+   "name": "The Jeanna Salzer Band",
+   "key": "the-jeanna-salzer-band",
+   "performers": [
+    "the-jeanna-salzer-band"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:i-m-not-a-pilot",
+   "name": "I’m Not a Pilot",
+   "key": "i-m-not-a-pilot",
+   "performers": [
+    "i-m-not-a-pilot"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:santana",
+   "name": "Santana",
+   "key": "santana",
+   "performers": [
+    "santana"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:steve-winwood",
+   "name": "Steve Winwood",
+   "key": "steve-winwood",
+   "performers": [
+    "steve-winwood"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:altered-five",
+   "name": "Altered Five",
+   "key": "altered-five",
+   "performers": [
+    "altered-five"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:random-maxx",
+   "name": "Random Maxx",
+   "key": "random-maxx",
+   "performers": [
+    "random-maxx"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:katie-todd",
+   "name": "Katie Todd",
+   "key": "katie-todd",
+   "performers": [
+    "katie-todd"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:green-river-ordinance",
+   "name": "Green River Ordinance",
+   "key": "green-river-ordinance",
+   "performers": [
+    "green-river-ordinance"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:o-a-r",
+   "name": "O.A.R.",
+   "key": "o-a-r",
+   "performers": [
+    "o-a-r"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    },
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:naughty-monkey",
+   "name": "Naughty Monkey",
+   "key": "naughty-monkey",
+   "performers": [
+    "naughty-monkey"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:barbeez",
+   "name": "Barbeez",
+   "key": "barbeez",
+   "performers": [
+    "barbeez"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:terrible-things",
+   "name": "Terrible Things",
+   "key": "terrible-things",
+   "performers": [
+    "terrible-things"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-offspring",
+   "name": "The Offspring",
+   "key": "the-offspring",
+   "performers": [
+    "the-offspring"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:rosewood-and-steel",
+   "name": "Rosewood and Steel",
+   "key": "rosewood-and-steel",
+   "performers": [
+    "rosewood-and-steel"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:back-alley-band",
+   "name": "Back Alley Band",
+   "key": "back-alley-band",
+   "performers": [
+    "back-alley-band"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:shag",
+   "name": "Shag",
+   "key": "shag",
+   "performers": [
+    "shag"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lubriphonic",
+   "name": "Lubriphonic",
+   "key": "lubriphonic",
+   "performers": [
+    "lubriphonic"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:nappy-roots",
+   "name": "Nappy Roots",
+   "key": "nappy-roots",
+   "performers": [
+    "nappy-roots"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-roots",
+   "name": "The Roots",
+   "key": "the-roots",
+   "performers": [
+    "the-roots"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:billy-shakes",
+   "name": "Billy Shakes",
+   "key": "billy-shakes",
+   "performers": [
+    "billy-shakes"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jaill",
+   "name": "Jaill",
+   "key": "jaill",
+   "performers": [
+    "jaill"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sick-of-sarah",
+   "name": "Sick of Sarah",
+   "key": "sick-of-sarah",
+   "performers": [
+    "sick-of-sarah"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-melismatics",
+   "name": "The Melismatics",
+   "key": "the-melismatics",
+   "performers": [
+    "the-melismatics"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:shooting-star",
+   "name": "Shooting Star",
+   "key": "shooting-star",
+   "performers": [
+    "shooting-star"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:joan-jett-and-the-blackhearts",
+   "name": "Joan Jett and the Blackhearts",
+   "key": "joan-jett-and-the-blackhearts",
+   "performers": [
+    "joan-jett-and-the-blackhearts"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:maple-road-blues-band",
+   "name": "Maple Road Blues Band",
+   "key": "maple-road-blues-band",
+   "performers": [
+    "maple-road-blues-band"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:charles-walker",
+   "name": "Charles Walker",
+   "key": "charles-walker",
+   "performers": [
+    "charles-walker"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:george-stancell-and-the-wonderful-ones",
+   "name": "George Stancell and the Wonderful Ones",
+   "key": "george-stancell-and-the-wonderful-ones",
+   "performers": [
+    "george-stancell-and-the-wonderful-ones"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:harvey-scales",
+   "name": "Harvey Scales",
+   "key": "harvey-scales",
+   "performers": [
+    "harvey-scales"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cameo",
+   "name": "Cameo",
+   "key": "cameo",
+   "performers": [
+    "cameo"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:everyday-kings",
+   "name": "Everyday Kings",
+   "key": "everyday-kings",
+   "performers": [
+    "everyday-kings"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:2nd-wave",
+   "name": "2nd Wave",
+   "key": "2nd-wave",
+   "performers": [
+    "2nd-wave"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:southbound",
+   "name": "Southbound",
+   "key": "southbound",
+   "performers": [
+    "southbound"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:gomeroke",
+   "name": "Gomeroke",
+   "key": "gomeroke",
+   "performers": [
+    "gomeroke"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-b-52s",
+   "name": "the B-52s",
+   "key": "the-b-52s",
+   "performers": [
+    "the-b-52s"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:more-than-me",
+   "name": "More Than Me",
+   "key": "more-than-me",
+   "performers": [
+    "more-than-me"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:eytan-and-the-embassy",
+   "name": "Eytan & The Embassy",
+   "key": "eytan-and-the-embassy",
+   "performers": [
+    "eytan-and-the-embassy"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:amanda-kaletsky",
+   "name": "Amanda Kaletsky",
+   "key": "amanda-kaletsky",
+   "performers": [
+    "amanda-kaletsky"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:deas-vail",
+   "name": "Deas Vail",
+   "key": "deas-vail",
+   "performers": [
+    "deas-vail"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:22-20s",
+   "name": "22-20s",
+   "key": "22-20s",
+   "performers": [
+    "22-20s"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-hold-steady",
+   "name": "The Hold Steady",
+   "key": "the-hold-steady",
+   "performers": [
+    "the-hold-steady"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:joe-hite",
+   "name": "Joe Hite",
+   "key": "joe-hite",
+   "performers": [
+    "joe-hite"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:5-card-studs",
+   "name": "5 Card Studs",
+   "key": "5-card-studs",
+   "performers": [
+    "5-card-studs"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:returning-forward",
+   "name": "Returning Forward",
+   "key": "returning-forward",
+   "performers": [
+    "returning-forward"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-record-low",
+   "name": "The Record Low",
+   "key": "the-record-low",
+   "performers": [
+    "the-record-low"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:union-pulse",
+   "name": "Union Pulse",
+   "key": "union-pulse",
+   "performers": [
+    "union-pulse"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sleepcomesdown",
+   "name": "sleepcomesdown",
+   "key": "sleepcomesdown",
+   "performers": [
+    "sleepcomesdown"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:ikarus-down",
+   "name": "Ikarus Down",
+   "key": "ikarus-down",
+   "performers": [
+    "ikarus-down"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:fable-and-the-world-flat",
+   "name": "Fable & the World Flat",
+   "key": "fable-and-the-world-flat",
+   "performers": [
+    "fable-and-the-world-flat"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:star-69",
+   "name": "Star 69",
+   "key": "star-69",
+   "performers": [
+    "star-69"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:joe-d-urso-and-stone-caravan",
+   "name": "Joe D’Urso and Stone Caravan",
+   "key": "joe-d-urso-and-stone-caravan",
+   "performers": [
+    "joe-d-urso-and-stone-caravan"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bobby-friss",
+   "name": "Bobby Friss",
+   "key": "bobby-friss",
+   "performers": [
+    "bobby-friss"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    },
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:prophetic",
+   "name": "Prophetic",
+   "key": "prophetic",
+   "performers": [
+    "prophetic"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:n-e-r-d",
+   "name": "N.E.R.D.",
+   "key": "n-e-r-d",
+   "performers": [
+    "n-e-r-d"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:a-line-between",
+   "name": "A Line Between",
+   "key": "a-line-between",
+   "performers": [
+    "a-line-between"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:alex-wilson-band",
+   "name": "Alex Wilson Band",
+   "key": "alex-wilson-band",
+   "performers": [
+    "alex-wilson-band"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bad-boy",
+   "name": "Bad Boy",
+   "key": "bad-boy",
+   "performers": [
+    "bad-boy"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:johnny-wad",
+   "name": "Johnny Wad",
+   "key": "johnny-wad",
+   "performers": [
+    "johnny-wad"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:scorpions",
+   "name": "Scorpions",
+   "key": "scorpions",
+   "performers": [
+    "scorpions"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-sandcarvers",
+   "name": "The Sandcarvers",
+   "key": "the-sandcarvers",
+   "performers": [
+    "the-sandcarvers"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:pink-flamingoes",
+   "name": "Pink Flamingoes",
+   "key": "pink-flamingoes",
+   "performers": [
+    "pink-flamingoes"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cerfus-project",
+   "name": "Cerfus Project",
+   "key": "cerfus-project",
+   "performers": [
+    "cerfus-project"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:needtobreathe",
+   "name": "needtobreathe",
+   "key": "needtobreathe",
+   "performers": [
+    "needtobreathe"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sleep-serapis-sleep",
+   "name": "Sleep Serapis Sleep",
+   "key": "sleep-serapis-sleep",
+   "performers": [
+    "sleep-serapis-sleep"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-sky-and-the-execution",
+   "name": "The Sky & The Execution",
+   "key": "the-sky-and-the-execution",
+   "performers": [
+    "the-sky-and-the-execution"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:miss-may-i",
+   "name": "Miss May I",
+   "key": "miss-may-i",
+   "performers": [
+    "miss-may-i"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:an-early-ending",
+   "name": "An Early Ending",
+   "key": "an-early-ending",
+   "performers": [
+    "an-early-ending"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:august-burns-red",
+   "name": "August Burns Red",
+   "key": "august-burns-red",
+   "performers": [
+    "august-burns-red"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-devil-wears-prada",
+   "name": "The Devil Wears Prada",
+   "key": "the-devil-wears-prada",
+   "performers": [
+    "the-devil-wears-prada"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lil-debbie-and-the-tone-gods",
+   "name": "Lil Debbie and the Tone Gods",
+   "key": "lil-debbie-and-the-tone-gods",
+   "performers": [
+    "lil-debbie-and-the-tone-gods"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:reelin-in-the-years",
+   "name": "Reelin' in the Years",
+   "key": "reelin-in-the-years",
+   "performers": [
+    "reelin-in-the-years"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:shinobi-ninja",
+   "name": "Shinobi Ninja",
+   "key": "shinobi-ninja",
+   "performers": [
+    "shinobi-ninja"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:slightly-stoopid",
+   "name": "Slightly Stoopid",
+   "key": "slightly-stoopid",
+   "performers": [
+    "slightly-stoopid"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:shattered",
+   "name": "Shattered",
+   "key": "shattered",
+   "performers": [
+    "shattered"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:half-empty",
+   "name": "Half Empty",
+   "key": "half-empty",
+   "performers": [
+    "half-empty"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:bobby-way-and-the-wayouts",
+   "name": "Bobby Way and the Wayouts",
+   "key": "bobby-way-and-the-wayouts",
+   "performers": [
+    "bobby-way-and-the-wayouts"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:secret-society-of-starfish",
+   "name": "Secret Society of Starfish",
+   "key": "secret-society-of-starfish",
+   "performers": [
+    "secret-society-of-starfish"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:yes",
+   "name": "YES",
+   "key": "yes",
+   "performers": [
+    "yes"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:mia-leblon",
+   "name": "Mia LeBlon",
+   "key": "mia-leblon",
+   "performers": [
+    "mia-leblon"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-friendly-lens",
+   "name": "The Friendly Lens",
+   "key": "the-friendly-lens",
+   "performers": [
+    "the-friendly-lens"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:greymarket",
+   "name": "GreyMarket",
+   "key": "greymarket",
+   "performers": [
+    "greymarket"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:hypernova",
+   "name": "Hypernova",
+   "key": "hypernova",
+   "performers": [
+    "hypernova"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kinch",
+   "name": "Kinch",
+   "key": "kinch",
+   "performers": [
+    "kinch"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:carney",
+   "name": "Carney",
+   "key": "carney",
+   "performers": [
+    "carney"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-heavy",
+   "name": "The Heavy",
+   "key": "the-heavy",
+   "performers": [
+    "the-heavy"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-bravery",
+   "name": "The Bravery",
+   "key": "the-bravery",
+   "performers": [
+    "the-bravery"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:first-kiss",
+   "name": "First Kiss",
+   "key": "first-kiss",
+   "performers": [
+    "first-kiss"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:boogie-men",
+   "name": "Boogie Men",
+   "key": "boogie-men",
+   "performers": [
+    "boogie-men"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:martha-berner",
+   "name": "Martha Berner",
+   "key": "martha-berner",
+   "performers": [
+    "martha-berner"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:aktar-aktar",
+   "name": "Aktar Aktar",
+   "key": "aktar-aktar",
+   "performers": [
+    "aktar-aktar"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-che-arthur-three",
+   "name": "The Che Arthur Three",
+   "key": "the-che-arthur-three",
+   "performers": [
+    "the-che-arthur-three"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:brief-candles",
+   "name": "Brief Candles",
+   "key": "brief-candles",
+   "performers": [
+    "brief-candles"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:group-of-the-altos",
+   "name": "Group of the Altos",
+   "key": "group-of-the-altos",
+   "performers": [
+    "group-of-the-altos"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:worrier",
+   "name": "Worrier",
+   "key": "worrier",
+   "performers": [
+    "worrier"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:rush",
+   "name": "RUSH",
+   "key": "rush",
+   "performers": [
+    "rush"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:blue-moon-swamp",
+   "name": "Blue Moon Swamp",
+   "key": "blue-moon-swamp",
+   "performers": [
+    "blue-moon-swamp"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:here-come-the-mummies",
+   "name": "Here Come the Mummies",
+   "key": "here-come-the-mummies",
+   "performers": [
+    "here-come-the-mummies"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:avi-buffalo",
+   "name": "Avi Buffalo",
+   "key": "avi-buffalo",
+   "performers": [
+    "avi-buffalo"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:modest-mouse",
+   "name": "Modest Mouse",
+   "key": "modest-mouse",
+   "performers": [
+    "modest-mouse"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:world-minus-one",
+   "name": "World Minus One",
+   "key": "world-minus-one",
+   "performers": [
+    "world-minus-one"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:something-to-do",
+   "name": "Something to Do",
+   "key": "something-to-do",
+   "performers": [
+    "something-to-do"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:nick-howard",
+   "name": "Nick Howard",
+   "key": "nick-howard",
+   "performers": [
+    "nick-howard"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:katzenjammer",
+   "name": "Katzenjammer",
+   "key": "katzenjammer",
+   "performers": [
+    "katzenjammer"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    },
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:counting-crows",
+   "name": "Counting Crows",
+   "key": "counting-crows",
+   "performers": [
+    "counting-crows"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:green-means-go",
+   "name": "Green Means Go",
+   "key": "green-means-go",
+   "performers": [
+    "green-means-go"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-blueheels",
+   "name": "The Blueheels",
+   "key": "the-blueheels",
+   "performers": [
+    "the-blueheels"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:h2-oh",
+   "name": "h2-oh",
+   "key": "h2-oh",
+   "performers": [
+    "h2-oh"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:john-sieger-and-the-sub-continentals",
+   "name": "John Sieger and the Sub-Continentals",
+   "key": "john-sieger-and-the-sub-continentals",
+   "performers": [
+    "john-sieger-and-the-sub-continentals"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:slumpbuster-featuring-kb",
+   "name": "Slumpbuster featuring KB",
+   "key": "slumpbuster-featuring-kb",
+   "performers": [
+    "slumpbuster-featuring-kb"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:john-hiatt",
+   "name": "John Hiatt",
+   "key": "john-hiatt",
+   "performers": [
+    "john-hiatt"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:2nd-thought",
+   "name": "2nd Thought",
+   "key": "2nd-thought",
+   "performers": [
+    "2nd-thought"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:holding-mercury",
+   "name": "Holding Mercury",
+   "key": "holding-mercury",
+   "performers": [
+    "holding-mercury"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-veer-union",
+   "name": "The Veer Union",
+   "key": "the-veer-union",
+   "performers": [
+    "the-veer-union"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:alexa-carter",
+   "name": "Alexa Carter",
+   "key": "alexa-carter",
+   "performers": [
+    "alexa-carter"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:framing-hanley",
+   "name": "Framing Hanley",
+   "key": "framing-hanley",
+   "performers": [
+    "framing-hanley"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:flyleaf",
+   "name": "Flyleaf",
+   "key": "flyleaf",
+   "performers": [
+    "flyleaf"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:usaf-hot-brass",
+   "name": "USAF Hot Brass",
+   "key": "usaf-hot-brass",
+   "performers": [
+    "usaf-hot-brass"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    },
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dar-williams",
+   "name": "Dar Williams",
+   "key": "dar-williams",
+   "performers": [
+    "dar-williams"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sarah-watkins",
+   "name": "Sarah Watkins",
+   "key": "sarah-watkins",
+   "performers": [
+    "sarah-watkins"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:james-hunter",
+   "name": "James Hunter",
+   "key": "james-hunter",
+   "performers": [
+    "james-hunter"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:levon-helm-band",
+   "name": "Levon Helm Band",
+   "key": "levon-helm-band",
+   "performers": [
+    "levon-helm-band"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:animation",
+   "name": "Animation",
+   "key": "animation",
+   "performers": [
+    "animation"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:streetlife",
+   "name": "Streetlife",
+   "key": "streetlife",
+   "performers": [
+    "streetlife"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:peter-frampton",
+   "name": "Peter Frampton",
+   "key": "peter-frampton",
+   "performers": [
+    "peter-frampton"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:conrad-plymouth",
+   "name": "Conrad Plymouth",
+   "key": "conrad-plymouth",
+   "performers": [
+    "conrad-plymouth"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:lisa-gatewood",
+   "name": "Lisa Gatewood",
+   "key": "lisa-gatewood",
+   "performers": [
+    "lisa-gatewood"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:via-audio",
+   "name": "Via Audio",
+   "key": "via-audio",
+   "performers": [
+    "via-audio"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-maybenauts",
+   "name": "The Maybenauts",
+   "key": "the-maybenauts",
+   "performers": [
+    "the-maybenauts"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:see-jane-rock",
+   "name": "See Jane Rock",
+   "key": "see-jane-rock",
+   "performers": [
+    "see-jane-rock"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:of-verona",
+   "name": "Of Verona",
+   "key": "of-verona",
+   "performers": [
+    "of-verona"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:new-politics",
+   "name": "New Politics",
+   "key": "new-politics",
+   "performers": [
+    "new-politics"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-dirty-heads",
+   "name": "The Dirty Heads",
+   "key": "the-dirty-heads",
+   "performers": [
+    "the-dirty-heads"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:cold-sweat",
+   "name": "Cold Sweat",
+   "key": "cold-sweat",
+   "performers": [
+    "cold-sweat"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-toys",
+   "name": "The Toys",
+   "key": "the-toys",
+   "performers": [
+    "the-toys"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:longacre",
+   "name": "Longacre",
+   "key": "longacre",
+   "performers": [
+    "longacre"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-up-and-atoms",
+   "name": "The Up & Atoms",
+   "key": "the-up-and-atoms",
+   "performers": [
+    "the-up-and-atoms"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-danglers",
+   "name": "The Danglers",
+   "key": "the-danglers",
+   "performers": [
+    "the-danglers"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:spiral-trance",
+   "name": "Spiral Trance",
+   "key": "spiral-trance",
+   "performers": [
+    "spiral-trance"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-hannah-ford-band",
+   "name": "The Hannah Ford Band",
+   "key": "the-hannah-ford-band",
+   "performers": [
+    "the-hannah-ford-band"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-invaders",
+   "name": "The Invaders",
+   "key": "the-invaders",
+   "performers": [
+    "the-invaders"
+   ],
+   "appearances": [
+    {
+     "day": 10,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:carrie-underwood",
+   "name": "Carrie Underwood",
+   "key": "carrie-underwood",
+   "performers": [
+    "carrie-underwood"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sons-of-sylvia",
+   "name": "Sons of Sylvia",
+   "key": "sons-of-sylvia",
+   "performers": [
+    "sons-of-sylvia"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:three-beers-til-dubuque",
+   "name": "Three Beers ‘Til Dubuque",
+   "key": "three-beers-til-dubuque",
+   "performers": [
+    "three-beers-til-dubuque"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:your-villian-my-hero",
+   "name": "Your Villian My Hero",
+   "key": "your-villian-my-hero",
+   "performers": [
+    "your-villian-my-hero"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:devo",
+   "name": "DEVO",
+   "key": "devo",
+   "performers": [
+    "devo"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:d-calle-son",
+   "name": "D’Calle Son",
+   "key": "d-calle-son",
+   "performers": [
+    "d-calle-son"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:de-la-buena",
+   "name": "De La Buena",
+   "key": "de-la-buena",
+   "performers": [
+    "de-la-buena"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:s-tilo-bachata",
+   "name": "S-Tilo Bachata",
+   "key": "s-tilo-bachata",
+   "performers": [
+    "s-tilo-bachata"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:tito-nieves",
+   "name": "Tito Nieves",
+   "key": "tito-nieves",
+   "performers": [
+    "tito-nieves"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:little-vito-and-the-torpedoes",
+   "name": "Little Vito and the Torpedoes",
+   "key": "little-vito-and-the-torpedoes",
+   "performers": [
+    "little-vito-and-the-torpedoes"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:rocky-mountain-beaver-pond",
+   "name": "Rocky Mountain Beaver Pond",
+   "key": "rocky-mountain-beaver-pond",
+   "performers": [
+    "rocky-mountain-beaver-pond"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:chasin-mason",
+   "name": "Chasin’ Mason",
+   "key": "chasin-mason",
+   "performers": [
+    "chasin-mason"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sophia-s-heart-choir",
+   "name": "Sophia’s Heart Choir",
+   "key": "sophia-s-heart-choir",
+   "performers": [
+    "sophia-s-heart-choir"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:danny-gokey",
+   "name": "Danny Gokey",
+   "key": "danny-gokey",
+   "performers": [
+    "danny-gokey"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:va-jam-band",
+   "name": "VA Jam Band",
+   "key": "va-jam-band",
+   "performers": [
+    "va-jam-band"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    },
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:slo-fi",
+   "name": "Slo-Fi",
+   "key": "slo-fi",
+   "performers": [
+    "slo-fi"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:madam-adam",
+   "name": "Madam Adam",
+   "key": "madam-adam",
+   "performers": [
+    "madam-adam"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:adelitas-way",
+   "name": "Adelitas Way",
+   "key": "adelitas-way",
+   "performers": [
+    "adelitas-way"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:sick-puppies",
+   "name": "Sick Puppies",
+   "key": "sick-puppies",
+   "performers": [
+    "sick-puppies"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:halestorm",
+   "name": "Halestorm",
+   "key": "halestorm",
+   "performers": [
+    "halestorm"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:the-cooltv-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:rectifier",
+   "name": "Rectifier",
+   "key": "rectifier",
+   "performers": [
+    "rectifier"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:kojo",
+   "name": "Kojo",
+   "key": "kojo",
+   "performers": [
+    "kojo"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:roots-collective",
+   "name": "Roots Collective",
+   "key": "roots-collective",
+   "performers": [
+    "roots-collective"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-supervillains",
+   "name": "The Supervillains",
+   "key": "the-supervillains",
+   "performers": [
+    "the-supervillains"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:steel-pulse",
+   "name": "Steel Pulse",
+   "key": "steel-pulse",
+   "performers": [
+    "steel-pulse"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-united-states-army-field-band-volunteers",
+   "name": "The United States Army Field Band Volunteers",
+   "key": "the-united-states-army-field-band-volunteers",
+   "performers": [
+    "the-united-states-army-field-band-volunteers"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:ahvantsoul-featuring-jon-pierre-gee-and-kat-webb",
+   "name": "Ahvantsoul featuring Jon Pierre Gee and Kat Webb",
+   "key": "ahvantsoul-featuring-jon-pierre-gee-and-kat-webb",
+   "performers": [
+    "ahvantsoul-featuring-jon-pierre-gee-and-kat-webb"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:average-white-band",
+   "name": "Average White Band",
+   "key": "average-white-band",
+   "performers": [
+    "average-white-band"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:m-and-i-bank-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:grimm-taylor",
+   "name": "Grimm Taylor",
+   "key": "grimm-taylor",
+   "performers": [
+    "grimm-taylor"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:jessica-rae",
+   "name": "Jessica Rae",
+   "key": "jessica-rae",
+   "performers": [
+    "jessica-rae"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:my-my-my",
+   "name": "My My My",
+   "key": "my-my-my",
+   "performers": [
+    "my-my-my"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:i-fight-dragons",
+   "name": "I Fight Dragons",
+   "key": "i-fight-dragons",
+   "performers": [
+    "i-fight-dragons"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:henry-clay-people",
+   "name": "Henry Clay People",
+   "key": "henry-clay-people",
+   "performers": [
+    "henry-clay-people"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:against-me",
+   "name": "Against Me!",
+   "key": "against-me",
+   "performers": [
+    "against-me"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:silversun-pickups",
+   "name": "Silversun Pickups",
+   "key": "silversun-pickups",
+   "performers": [
+    "silversun-pickups"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:penny-mae-dixon-band",
+   "name": "Penny Mae Dixon Band",
+   "key": "penny-mae-dixon-band",
+   "performers": [
+    "penny-mae-dixon-band"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:old-mil",
+   "name": "Old Mil",
+   "key": "old-mil",
+   "performers": [
+    "old-mil"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:whitney-mann",
+   "name": "Whitney Mann",
+   "key": "whitney-mann",
+   "performers": [
+    "whitney-mann"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dagenhardt-s-3-d",
+   "name": "Dagenhardt’s 3/D",
+   "key": "dagenhardt-s-3-d",
+   "performers": [
+    "dagenhardt-s-3-d"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:the-ragadors",
+   "name": "The Ragadors",
+   "key": "the-ragadors",
+   "performers": [
+    "the-ragadors"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:athas",
+   "name": "athas",
+   "key": "athas",
+   "performers": [
+    "athas"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:dante-s-bop",
+   "name": "Dante’s Bop",
+   "key": "dante-s-bop",
+   "performers": [
+    "dante-s-bop"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2010:whiskey-bound",
+   "name": "Whiskey Bound",
+   "key": "whiskey-bound",
+   "performers": [
+    "whiskey-bound"
+   ],
+   "appearances": [
+    {
+     "day": 11,
+     "stageId": "summerfest-2010:cascio-interstate-music-groove-garage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "archive.jsonline.com",
+   "url": "https://archive.jsonline.com/entertainment/musicandnightlife/95423524.html",
+   "title": "Summerfest schedule 2010",
+   "publisher": "Milwaukee Journal Sentinel",
+   "published": "2010-06-02",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "60a200a67cf6dc7f6a0d295ae9b24438d48c54710378fc1b653479d4bb3eecf8",
+   "bytes": 26443
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://archive.jsonline.com/entertainment/musicandnightlife/95423524.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "60a200a67cf6dc7f6a0d295ae9b24438d48c54710378fc1b653479d4bb3eecf8"
+   }
+  ]
+ }
+}

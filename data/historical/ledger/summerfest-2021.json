@@ -1,0 +1,58 @@
+{
+  "id": "summerfest-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "milwaukeerecord.com",
+    "url": "https://milwaukeerecord.com/music/okay-heres-the-full-summerfest-2021-lineup-for-every-day-and-every-stage/",
+    "title": "Here’s the full Summerfest 2021 lineup for every day and every stage",
+    "publisher": "Milwaukee Record",
+    "published": "2021-06-21",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9e3ebd36489f49f56b8165689394160d567aadc23d653b862804ddfaf1cb885e",
+    "bytes": 15786
+  },
+  "printed": {
+    "days": {
+      "1": "THURSDAY, SEPTEMBER 2",
+      "2": "FRIDAY, SEPTEMBER 3",
+      "3": "SATURDAY, SEPTEMBER 4",
+      "4": "THURSDAY, SEPTEMBER 9",
+      "5": "FRIDAY, SEPTEMBER 10",
+      "6": "SATURDAY, SEPTEMBER 11",
+      "7": "THURSDAY, SEPTEMBER 16",
+      "8": "FRIDAY, SEPTEMBER 17",
+      "9": "SATURDAY, SEPTEMBER 18"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2021,
+    "lifecycle": "scheduled_unverified",
+    "dates": "W1 2021-09-02..2021-09-04; W2 2021-09-09..2021-09-11; W3 2021-09-16..2021-09-18",
+    "evidence": "https://www.summerfest.com/artist/",
+    "published": ""
+  },
+  "note": "The stage-by-stage schedule printed on 21 June 2021, set times not kept; later changes are not shown. The three amphitheater-only Wednesday kick-off concerts (1, 8 and 15 September) fall outside the festival's dated run and are left out. Also left out: comedy (Dave Chappelle and two comedy bills), a military ceremony, the Golden Idols senior showcase and the unnamed Rockonsin contest slot. \"DJ Set\", \"On Harmonica\", \"(SHAQ!)\" and tribute descriptions are dropped from act names; \"Shonn Hinton @ Shotgun\" is kept as Shonn Hinton; amphitheater bills are split into their acts.",
+  "verified": {
+    "billings": 466,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "American Family Insurance Amphitheater",
+    "BMO Harris Pavilion",
+    "Briggs & Stratton Big Backyard",
+    "Generac Power Stage",
+    "JoJo’s Martini Lounge",
+    "Johnson Controls World Soundstage",
+    "Klement’s Sausage & Beer Garden",
+    "Miller Lite Oasis",
+    "Uline Warehouse",
+    "UScellular Connection Stage"
+  ],
+  "dropped": []
+}

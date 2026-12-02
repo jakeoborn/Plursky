@@ -1,0 +1,37 @@
+{
+  "id": "bumbershoot-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "ultra5280.com",
+    "url": "https://www.ultra5280.com/music/2019/6/22/bumbershoot-day-lineups-announced",
+    "title": "Bumbershoot Day Lineups Announced",
+    "publisher": "Ultra5280",
+    "published": "2019-06-22",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e5967d2f7775191ac4a5b9ff0f1903df853e847bf8194b19a30084a465ed0a2f",
+    "bytes": 2538
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-08-30..2019-09-01",
+    "evidence": "https://www.seattletimes.com/entertainment/music/review-bumbershoots-youth-movement-takes-center-stage-during-pivotal-rollercoaster-year/",
+    "published": "2019-09-02"
+  },
+  "note": "A Denver music blog's post of the music lineup as announced on 22 June 2019; its day headings were images, so no days are given. Later changes are not shown: Lizzo, added for Friday in July, cancelled on the day, and Alina Baraz dropped out. The unnamed act (*****), comedy and the five silent-disco billings are left out.",
+  "verified": {
+    "billings": 62,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

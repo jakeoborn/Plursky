@@ -1,0 +1,1187 @@
+{
+ "id": "summerfest-2016",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2016",
+ "year": 2016,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-06-29",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2016-06-30",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2016-07-01",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2016-07-02",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2016-07-03",
+   "label": "Sunday"
+  },
+  {
+   "day": 6,
+   "date": "2016-07-04",
+   "label": "Monday"
+  },
+  {
+   "day": 7,
+   "date": "2016-07-05",
+   "label": "Tuesday"
+  },
+  {
+   "day": 8,
+   "date": "2016-07-06",
+   "label": "Wednesday"
+  },
+  {
+   "day": 9,
+   "date": "2016-07-07",
+   "label": "Thursday"
+  },
+  {
+   "day": 10,
+   "date": "2016-07-08",
+   "label": "Friday"
+  },
+  {
+   "day": 11,
+   "date": "2016-07-09",
+   "label": "Saturday"
+  },
+  {
+   "day": 12,
+   "date": "2016-07-10",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "summerfest-2016:marcus-amphitheater",
+   "name": "Marcus Amphitheater"
+  }
+ ],
+ "artists": [
+  {
+   "id": "summerfest-2016:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:willie-nelson",
+   "name": "Willie Nelson",
+   "key": "willie-nelson",
+   "performers": [
+    "willie-nelson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:rise-against",
+   "name": "Rise Against",
+   "key": "rise-against",
+   "performers": [
+    "rise-against"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:passion-pit",
+   "name": "Passion Pit",
+   "key": "passion-pit",
+   "performers": [
+    "passion-pit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:hollywood-vampires",
+   "name": "Hollywood Vampires",
+   "key": "hollywood-vampires",
+   "performers": [
+    "hollywood-vampires"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:death-cab-for-cutie",
+   "name": "Death Cab for Cutie",
+   "key": "death-cab-for-cutie",
+   "performers": [
+    "death-cab-for-cutie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:jason-derulo",
+   "name": "Jason Derulo",
+   "key": "jason-derulo",
+   "performers": [
+    "jason-derulo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:garbage",
+   "name": "Garbage",
+   "key": "garbage",
+   "performers": [
+    "garbage"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:ryan-adams",
+   "name": "Ryan Adams",
+   "key": "ryan-adams",
+   "performers": [
+    "ryan-adams"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:hunter-hayes",
+   "name": "Hunter Hayes",
+   "key": "hunter-hayes",
+   "performers": [
+    "hunter-hayes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:the-decemberists",
+   "name": "The Decemberists",
+   "key": "the-decemberists",
+   "performers": [
+    "the-decemberists"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:the-roots",
+   "name": "The Roots",
+   "key": "the-roots",
+   "performers": [
+    "the-roots"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:ray-lamontagne",
+   "name": "Ray LaMontagne",
+   "key": "ray-lamontagne",
+   "performers": [
+    "ray-lamontagne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:rachel-platten",
+   "name": "Rachel Platten",
+   "key": "rachel-platten",
+   "performers": [
+    "rachel-platten"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:gavin-degraw",
+   "name": "Gavin DeGraw",
+   "key": "gavin-degraw",
+   "performers": [
+    "gavin-degraw"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:mike-d",
+   "name": "Mike D",
+   "key": "mike-d",
+   "performers": [
+    "mike-d"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:chase-rice",
+   "name": "Chase Rice",
+   "key": "chase-rice",
+   "performers": [
+    "chase-rice"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:nelly",
+   "name": "Nelly",
+   "key": "nelly",
+   "performers": [
+    "nelly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:fitz-and-the-tantrums",
+   "name": "Fitz and The Tantrums",
+   "key": "fitz-and-the-tantrums",
+   "performers": [
+    "fitz-and-the-tantrums"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:skillet",
+   "name": "Skillet",
+   "key": "skillet",
+   "performers": [
+    "skillet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:dustin-lynch",
+   "name": "Dustin Lynch",
+   "key": "dustin-lynch",
+   "performers": [
+    "dustin-lynch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:the-fray",
+   "name": "The Fray",
+   "key": "the-fray",
+   "performers": [
+    "the-fray"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:randy-houser",
+   "name": "Randy Houser",
+   "key": "randy-houser",
+   "performers": [
+    "randy-houser"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:barenaked-ladies",
+   "name": "Barenaked Ladies",
+   "key": "barenaked-ladies",
+   "performers": [
+    "barenaked-ladies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:billy-idol",
+   "name": "Billy Idol",
+   "key": "billy-idol",
+   "performers": [
+    "billy-idol"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:kirk-franklin",
+   "name": "Kirk Franklin",
+   "key": "kirk-franklin",
+   "performers": [
+    "kirk-franklin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:elle-king",
+   "name": "Elle King",
+   "key": "elle-king",
+   "performers": [
+    "elle-king"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:joan-jett-and-the-blackhearts",
+   "name": "Joan Jett & The Blackhearts",
+   "key": "joan-jett-and-the-blackhearts",
+   "performers": [
+    "joan-jett-and-the-blackhearts"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:andra-day",
+   "name": "Andra Day",
+   "key": "andra-day",
+   "performers": [
+    "andra-day"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:young-the-giant",
+   "name": "Young the Giant",
+   "key": "young-the-giant",
+   "performers": [
+    "young-the-giant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:commodores",
+   "name": "Commodores",
+   "key": "commodores",
+   "performers": [
+    "commodores"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:peter-bjorn-and-john",
+   "name": "Peter Bjorn and John",
+   "key": "peter-bjorn-and-john",
+   "performers": [
+    "peter-bjorn-and-john"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:jack-and-jack",
+   "name": "Jack & Jack",
+   "key": "jack-and-jack",
+   "performers": [
+    "jack-and-jack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:michael-franti-and-spearhead",
+   "name": "Michael Franti & Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:violent-femmes",
+   "name": "Violent Femmes",
+   "key": "violent-femmes",
+   "performers": [
+    "violent-femmes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:timeflies",
+   "name": "Timeflies",
+   "key": "timeflies",
+   "performers": [
+    "timeflies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:preservation-hall-jazz-band",
+   "name": "Preservation Hall Jazz Band",
+   "key": "preservation-hall-jazz-band",
+   "performers": [
+    "preservation-hall-jazz-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:st-paul-and-the-broken-bones",
+   "name": "St. Paul & The Broken Bones",
+   "key": "st-paul-and-the-broken-bones",
+   "performers": [
+    "st-paul-and-the-broken-bones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:stephen-marley",
+   "name": "Stephen Marley",
+   "key": "stephen-marley",
+   "performers": [
+    "stephen-marley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:cheap-trick",
+   "name": "Cheap Trick",
+   "key": "cheap-trick",
+   "performers": [
+    "cheap-trick"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:umphrey-s-mcgee",
+   "name": "Umphrey’s McGee",
+   "key": "umphrey-s-mcgee",
+   "performers": [
+    "umphrey-s-mcgee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:kris-kristofferson",
+   "name": "Kris Kristofferson",
+   "key": "kris-kristofferson",
+   "performers": [
+    "kris-kristofferson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:311",
+   "name": "311",
+   "key": "311",
+   "performers": [
+    "311"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:femi-kuti-and-the-positive-force",
+   "name": "Femi Kuti & The Positive Force",
+   "key": "femi-kuti-and-the-positive-force",
+   "performers": [
+    "femi-kuti-and-the-positive-force"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:joe-jackson",
+   "name": "Joe Jackson",
+   "key": "joe-jackson",
+   "performers": [
+    "joe-jackson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:brothers-osborne",
+   "name": "Brothers Osborne",
+   "key": "brothers-osborne",
+   "performers": [
+    "brothers-osborne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:bodeans",
+   "name": "BoDeans",
+   "key": "bodeans",
+   "performers": [
+    "bodeans"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:jana-kramer",
+   "name": "Jana Kramer",
+   "key": "jana-kramer",
+   "performers": [
+    "jana-kramer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:milky-chance",
+   "name": "Milky Chance",
+   "key": "milky-chance",
+   "performers": [
+    "milky-chance"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:taylor-dayne",
+   "name": "Taylor Dayne",
+   "key": "taylor-dayne",
+   "performers": [
+    "taylor-dayne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:ben-folds",
+   "name": "Ben Folds",
+   "key": "ben-folds",
+   "performers": [
+    "ben-folds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:indigo-girls",
+   "name": "Indigo Girls",
+   "key": "indigo-girls",
+   "performers": [
+    "indigo-girls"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:neil-finn",
+   "name": "Neil Finn",
+   "key": "neil-finn",
+   "performers": [
+    "neil-finn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:matisyahu",
+   "name": "Matisyahu",
+   "key": "matisyahu",
+   "performers": [
+    "matisyahu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:cam",
+   "name": "Cam",
+   "key": "cam",
+   "performers": [
+    "cam"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:kool-and-the-gang",
+   "name": "Kool and The Gang",
+   "key": "kool-and-the-gang",
+   "performers": [
+    "kool-and-the-gang"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:38-special",
+   "name": "38 Special",
+   "key": "38-special",
+   "performers": [
+    "38-special"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:bruce-hornsby-and-the-noisemakers",
+   "name": "Bruce Hornsby & The Noisemakers",
+   "key": "bruce-hornsby-and-the-noisemakers",
+   "performers": [
+    "bruce-hornsby-and-the-noisemakers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:o-a-r",
+   "name": "O.A.R.",
+   "key": "o-a-r",
+   "performers": [
+    "o-a-r"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:buckwheat-zydeco",
+   "name": "Buckwheat Zydeco",
+   "key": "buckwheat-zydeco",
+   "performers": [
+    "buckwheat-zydeco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:michael-ray",
+   "name": "Michael Ray",
+   "key": "michael-ray",
+   "performers": [
+    "michael-ray"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:the-wombats",
+   "name": "The Wombats",
+   "key": "the-wombats",
+   "performers": [
+    "the-wombats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:brian-fallon-and-the-crowes",
+   "name": "Brian Fallon & the Crowes",
+   "key": "brian-fallon-and-the-crowes",
+   "performers": [
+    "brian-fallon-and-the-crowes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:kane-brown",
+   "name": "Kane Brown",
+   "key": "kane-brown",
+   "performers": [
+    "kane-brown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:morris-day-and-the-time",
+   "name": "Morris Day and The Time",
+   "key": "morris-day-and-the-time",
+   "performers": [
+    "morris-day-and-the-time"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:weird-al-yankovic",
+   "name": "“Weird Al” Yankovic",
+   "key": "weird-al-yankovic",
+   "performers": [
+    "weird-al-yankovic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:charlie-aponte",
+   "name": "Charlie Aponte",
+   "key": "charlie-aponte",
+   "performers": [
+    "charlie-aponte"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:styx",
+   "name": "Styx",
+   "key": "styx",
+   "performers": [
+    "styx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:omd",
+   "name": "OMD",
+   "key": "omd",
+   "performers": [
+    "omd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:sir-mix-a-lot",
+   "name": "Sir Mix-A-Lot",
+   "key": "sir-mix-a-lot",
+   "performers": [
+    "sir-mix-a-lot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:granger-smith",
+   "name": "Granger Smith",
+   "key": "granger-smith",
+   "performers": [
+    "granger-smith"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:howard-jones",
+   "name": "Howard Jones",
+   "key": "howard-jones",
+   "performers": [
+    "howard-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:richard-marx",
+   "name": "Richard Marx",
+   "key": "richard-marx",
+   "performers": [
+    "richard-marx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:terrance-simien-and-the-zydeco-experience",
+   "name": "Terrance Simien & The Zydeco Experience",
+   "key": "terrance-simien-and-the-zydeco-experience",
+   "performers": [
+    "terrance-simien-and-the-zydeco-experience"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:blue-oyster-cult",
+   "name": "Blue Oyster Cult",
+   "key": "blue-oyster-cult",
+   "performers": [
+    "blue-oyster-cult"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:con-brio",
+   "name": "Con Brio",
+   "key": "con-brio",
+   "performers": [
+    "con-brio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:hippo-campus",
+   "name": "Hippo Campus",
+   "key": "hippo-campus",
+   "performers": [
+    "hippo-campus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:bobby-rush",
+   "name": "Bobby Rush",
+   "key": "bobby-rush",
+   "performers": [
+    "bobby-rush"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:coast-modern",
+   "name": "Coast Modern",
+   "key": "coast-modern",
+   "performers": [
+    "coast-modern"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:bahari",
+   "name": "Bahari",
+   "key": "bahari",
+   "performers": [
+    "bahari"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:coleman-hell",
+   "name": "Coleman Hell",
+   "key": "coleman-hell",
+   "performers": [
+    "coleman-hell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:otis-taylor",
+   "name": "Otis Taylor",
+   "key": "otis-taylor",
+   "performers": [
+    "otis-taylor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:the-grass-roots",
+   "name": "The Grass Roots",
+   "key": "the-grass-roots",
+   "performers": [
+    "the-grass-roots"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:black-violin",
+   "name": "Black Violin",
+   "key": "black-violin",
+   "performers": [
+    "black-violin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:brooke-eden",
+   "name": "Brooke Eden",
+   "key": "brooke-eden",
+   "performers": [
+    "brooke-eden"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:son-little",
+   "name": "Son Little",
+   "key": "son-little",
+   "performers": [
+    "son-little"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:mindi-abair",
+   "name": "Mindi Abair",
+   "key": "mindi-abair",
+   "performers": [
+    "mindi-abair"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:chris-lane",
+   "name": "Chris Lane",
+   "key": "chris-lane",
+   "performers": [
+    "chris-lane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:diane-coffee",
+   "name": "Diane Coffee",
+   "key": "diane-coffee",
+   "performers": [
+    "diane-coffee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:drew-baldridge",
+   "name": "Drew Baldridge",
+   "key": "drew-baldridge",
+   "performers": [
+    "drew-baldridge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:welshly-arms",
+   "name": "Welshly Arms",
+   "key": "welshly-arms",
+   "performers": [
+    "welshly-arms"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:lucky-chops",
+   "name": "Lucky Chops",
+   "key": "lucky-chops",
+   "performers": [
+    "lucky-chops"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:ruthie-collins",
+   "name": "Ruthie Collins",
+   "key": "ruthie-collins",
+   "performers": [
+    "ruthie-collins"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:the-ides-of-march",
+   "name": "The Ides of March",
+   "key": "the-ides-of-march",
+   "performers": [
+    "the-ides-of-march"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:lucie-silvas",
+   "name": "Lucie Silvas",
+   "key": "lucie-silvas",
+   "performers": [
+    "lucie-silvas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:brett-young",
+   "name": "Brett Young",
+   "key": "brett-young",
+   "performers": [
+    "brett-young"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2016:selena-gomez",
+   "name": "Selena Gomez",
+   "key": "selena-gomez",
+   "performers": [
+    "selena-gomez"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:blake-shelton",
+   "name": "Blake Shelton",
+   "key": "blake-shelton",
+   "performers": [
+    "blake-shelton"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:chris-stapleton",
+   "name": "Chris Stapleton",
+   "key": "chris-stapleton",
+   "performers": [
+    "chris-stapleton"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:alabama-shakes",
+   "name": "Alabama Shakes",
+   "key": "alabama-shakes",
+   "performers": [
+    "alabama-shakes"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:tim-mcgraw",
+   "name": "Tim McGraw",
+   "key": "tim-mcgraw",
+   "performers": [
+    "tim-mcgraw"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:kacey-musgraves",
+   "name": "Kacey Musgraves",
+   "key": "kacey-musgraves",
+   "performers": [
+    "kacey-musgraves"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:ryan-kinder",
+   "name": "Ryan Kinder",
+   "key": "ryan-kinder",
+   "performers": [
+    "ryan-kinder"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:def-leppard",
+   "name": "Def Leppard",
+   "key": "def-leppard",
+   "performers": [
+    "def-leppard"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:reo-speedwagon",
+   "name": "REO Speedwagon",
+   "key": "reo-speedwagon",
+   "performers": [
+    "reo-speedwagon"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:tesla",
+   "name": "Tesla",
+   "key": "tesla",
+   "performers": [
+    "tesla"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:luke-bryan",
+   "name": "Luke Bryan",
+   "key": "luke-bryan",
+   "performers": [
+    "luke-bryan"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:frankie-ballard",
+   "name": "Frankie Ballard",
+   "key": "frankie-ballard",
+   "performers": [
+    "frankie-ballard"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:weezer",
+   "name": "Weezer",
+   "key": "weezer",
+   "performers": [
+    "weezer"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:panic-at-the-disco",
+   "name": "Panic! At The Disco",
+   "key": "panic-at-the-disco",
+   "performers": [
+    "panic-at-the-disco"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:sting",
+   "name": "Sting",
+   "key": "sting",
+   "performers": [
+    "sting"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2016:peter-gabriel",
+   "name": "Peter Gabriel",
+   "key": "peter-gabriel",
+   "performers": [
+    "peter-gabriel"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2016:marcus-amphitheater"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "milwaukeemag.com",
+   "url": "https://www.milwaukeemag.com/the-2016-summerfest-grounds-stage-headliners-are-here/",
+   "title": "The 2016 Summerfest Grounds Stage Headliners Are Here",
+   "publisher": "Milwaukee Magazine",
+   "published": "2016-03-23",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "d7deaeed3fb11280bdcf7b4d48c21b4adcc491704d6f53e9a2f2350103b86fbb",
+   "bytes": 3045
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.milwaukeemag.com/the-2016-summerfest-grounds-stage-headliners-are-here/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d7deaeed3fb11280bdcf7b4d48c21b4adcc491704d6f53e9a2f2350103b86fbb"
+   }
+  ]
+ }
+}

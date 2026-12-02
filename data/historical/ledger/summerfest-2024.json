@@ -1,0 +1,59 @@
+{
+  "id": "summerfest-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "milwaukeerecord.com",
+    "url": "https://milwaukeerecord.com/music/hey-heres-the-2024-summerfest-lineup/",
+    "title": "Hey! Here’s the 2024 Summerfest lineup!",
+    "publisher": "Milwaukee Record",
+    "published": "2024-03-21",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "cca9a5e817080cfa2fa81deb84dbc4b9b6832f8783e6cb9c66ac0028447ca473",
+    "bytes": 14606
+  },
+  "printed": {
+    "days": {
+      "1": "THURSDAY, JUNE 20",
+      "2": "FRIDAY, JUNE 21",
+      "3": "SATURDAY, JUNE 22",
+      "4": "THURSDAY, JUNE 27",
+      "5": "FRIDAY, JUNE 28",
+      "6": "SATURDAY, JUNE 29",
+      "7": "THURSDAY, JULY 4",
+      "8": "FRIDAY, JULY 5",
+      "9": "SATURDAY, JULY 6"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2024,
+    "lifecycle": "scheduled_unverified",
+    "dates": "W1 2024-06-20..2024-06-22; W2 2024-06-27..2024-06-29; W3 2024-07-04..2024-07-06",
+    "evidence": "https://s3.summerfest.com/assets/files/2024/schedules/sf24-dailyschedulegraphics-final-060424-weekend1-thursday.jpg",
+    "published": ""
+  },
+  "note": "The stage-by-stage schedule printed on 21 March 2024, set times not kept; later changes are not shown. Left out as not named music acts: a dance showcase, a Simon Says show and the unnamed Rockonsin contest slots. Tags after an act's name (\"Formerly Of Boston\", \"A Led Zeppelin Tribute\") are dropped; amphitheater bills are split into their acts; the one \"ULINE WAREHOUSE\" heading on 22 June is filed under ULINE WAREHOUSE STAGE.",
+  "verified": {
+    "billings": 425,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "AMERICAN FAMILY INSURANCE AMPHITHEATER",
+    "BMO PAVILION",
+    "MILLER LITE OASIS STAGE",
+    "AURORA PAVILION",
+    "BRIGGS & STRATTON BIG BACKYARD",
+    "GENERAC POWER STAGE",
+    "ULINE WAREHOUSE STAGE",
+    "USCELLULAR CONNECTION STAGE",
+    "JOHNSONVILLE SUMMERVILLE",
+    "AMERICAN FAMILY INSURANCE HOUSE STAGE",
+    "SOUTH PARTY PAVILION"
+  ],
+  "dropped": []
+}

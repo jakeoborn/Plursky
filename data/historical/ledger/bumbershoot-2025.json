@@ -1,0 +1,40 @@
+{
+  "id": "bumbershoot-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "fox13seattle.com",
+    "url": "https://www.fox13seattle.com/news/bumbershoot-lineup",
+    "title": "Bumbershoot 2025 lineup announced. Here’s who’s coming to Seattle",
+    "publisher": "FOX 13 Seattle",
+    "published": "2025-05-07",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f7cf49f171a9590ab42b343f8a9c9ecc6f1ed5985731f4088bb69b441d146986",
+    "bytes": 2454
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, Aug. 30",
+      "2": "Sunday, Aug. 31"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-08-30..2025-08-31",
+    "evidence": "https://www.seattlemusicnews.com/2025/09/05/bumbershoot-2025/",
+    "published": "2025-09-05"
+  },
+  "note": "The full music lineup by day as announced on 7 May 2025, from the festival's press release; later changes are not shown. Arts programming is left out.",
+  "verified": {
+    "billings": 50,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
