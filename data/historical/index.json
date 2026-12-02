@@ -610,6 +610,357 @@
    }
   },
   {
+   "id": "awakenings-2025",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2025",
+   "year": 2025,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "festileaks.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-07-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-07-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-07-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 92,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2024",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2024",
+   "year": 2024,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thedjrevolution.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-07-05",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-07-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-07-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 116,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2023",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2023",
+   "year": 2023,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thedjrevolution.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-07-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-07-08",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 66,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2022",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2022",
+   "year": 2022,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thedjrevolution.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-07-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-07-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-07-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 131,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2019",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2019",
+   "year": 2019,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-06-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2019-06-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2018",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2018",
+   "year": 2018,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Resident Advisor",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-06-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2018-07-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2017",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2017",
+   "year": 2017,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Resident Advisor",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-06-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-06-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 97,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2016",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2016",
+   "year": 2016,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "3voor12.vpro.nl",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-06-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2016-06-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2015",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2015",
+   "year": 2015,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "3voor12.vpro.nl",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-06-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2015-06-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 93,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2014",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2014",
+   "year": 2014,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "medellinstyle.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-06-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-06-29",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 88,
+    "sets": 0
+   }
+  },
+  {
+   "id": "awakenings-2013",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2013",
+   "year": 2013,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "3voor12.vpro.nl",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-06-29",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 60,
+    "sets": 0
+   }
+  },
+  {
    "id": "awakenings-2012",
    "festivalId": "awakenings",
    "festivalName": "Awakenings Festival",
@@ -1927,6 +2278,314 @@
    }
   },
   {
+   "id": "defqon1-2025",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2025",
+   "year": 2025,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "hardstyle.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-26",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-27",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2025-06-29",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 14,
+    "artists": 329,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2024",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2024",
+   "year": 2024,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "hardstyle.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-06-27",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2024-06-28",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2024-06-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2024-06-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 13,
+    "artists": 344,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2023",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2023",
+   "year": 2023,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "hard-facts.de",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-22",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-23",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2023-06-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 13,
+    "artists": 342,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2022",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2022",
+   "year": 2022,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "hardstyle.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-23",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-24",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2022-06-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2022-06-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 315,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2019",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2019",
+   "year": 2019,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "hardnews.nl",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-06-28",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-06-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-06-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 209,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2018",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2018",
+   "year": 2018,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-06-22",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-06-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-06-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 225,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2017",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2017",
+   "year": 2017,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-06-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-06-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-06-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 209,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2016",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2016",
+   "year": 2016,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-06-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-06-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2016-06-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 211,
+    "sets": 0
+   }
+  },
+  {
    "id": "defqon1-2015",
    "festivalId": "defqon1",
    "festivalName": "Defqon.1",
@@ -2028,6 +2687,94 @@
    "counts": {
     "stages": 11,
     "artists": 158,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2012",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2012",
+   "year": 2012,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-06-21",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2012-06-22",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2012-06-23",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 13,
+    "artists": 174,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2011",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2011",
+   "year": 2011,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-06-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 12,
+    "artists": 115,
+    "sets": 0
+   }
+  },
+  {
+   "id": "defqon1-2010",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2010",
+   "year": 2010,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-06-12",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 99,
     "sets": 0
    }
   },
@@ -4588,6 +5335,150 @@
    }
   },
   {
+   "id": "movement-2025",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2025",
+   "year": 2025,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fox2detroit.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-05-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2025-05-25",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2025-05-26",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 116,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2024",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2024",
+   "year": 2024,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "5mag.net",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-05-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2024-05-26",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2024-05-27",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 115,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2023",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2023",
+   "year": 2023,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDMTunes",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-05-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2023-05-28",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2023-05-29",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 120,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2022",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2022",
+   "year": 2022,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "metrotimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-05-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2022-05-29",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2022-05-30",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 110,
+    "sets": 0
+   }
+  },
+  {
    "id": "movement-2019",
    "festivalId": "movement",
    "festivalName": "Movement",
@@ -4620,6 +5511,330 @@
    "counts": {
     "stages": 0,
     "artists": 89,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2018",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2018",
+   "year": 2018,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Dancing Astronaut",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-05-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2018-05-27",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2018-05-28",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 89,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2017",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2017",
+   "year": 2017,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "metrotimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-05-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-05-28",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2017-05-29",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 113,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2016",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2016",
+   "year": 2016,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "freep.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-05-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2016-05-29",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2016-05-30",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 123,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2015",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2015",
+   "year": 2015,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "freep.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-05-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2015-05-24",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2015-05-25",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 138,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2014",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2014",
+   "year": 2014,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "ihouseu.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-05-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-05-25",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2014-05-26",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 120,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2013",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2013",
+   "year": 2013,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "synthtopia.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-05-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2013-05-26",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2013-05-27",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 116,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2012",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2012",
+   "year": 2012,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "littlewhiteearbuds.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-05-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2012-05-27",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2012-05-28",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 107,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2011",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2011",
+   "year": 2011,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "metrotimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-05-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2011-05-29",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2011-05-30",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 101,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2010",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2010",
+   "year": 2010,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mlive.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-05-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2010-05-30",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2010-05-31",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 88,
     "sets": 0
    }
   },
@@ -6044,6 +7259,327 @@
    }
   },
   {
+   "id": "sziget-2025",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2025",
+   "year": 2025,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "youbeat.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-08-06",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2025-08-07",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2025-08-08",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2025-08-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2025-08-10",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2025-08-11",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 137,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2024",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2024",
+   "year": 2024,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-08-07",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2024-08-08",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2024-08-09",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2024-08-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2024-08-11",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2024-08-12",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 192,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2023",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2023",
+   "year": 2023,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-08-10",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-08-11",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-08-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2023-08-13",
+     "label": "Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2023-08-14",
+     "label": "Monday"
+    },
+    {
+     "day": 6,
+     "date": "2023-08-15",
+     "label": "Tuesday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 40,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2022",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2022",
+   "year": 2022,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "eska.pl",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-08-10",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2022-08-11",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2022-08-12",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2022-08-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2022-08-14",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2022-08-15",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 101,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2019",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2019",
+   "year": 2019,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-07",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-08",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2019-08-09",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2019-08-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2019-08-11",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2019-08-12",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2019-08-13",
+     "label": "Tuesday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 132,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2018",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2018",
+   "year": 2018,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "eFestivals",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-08",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2018-08-09",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2018-08-10",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2018-08-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2018-08-12",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2018-08-13",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2018-08-14",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2018-08-15",
+     "label": "Wednesday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 187,
+    "sets": 0
+   }
+  },
+  {
    "id": "sziget-2011",
    "festivalId": "sziget",
    "festivalName": "Sziget",
@@ -6964,6 +8500,361 @@
    }
   },
   {
+   "id": "ultra-europe-2025",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2025",
+   "year": 2025,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festtimetable.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-07-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-07-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-07-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 81,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2024",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2024",
+   "year": 2024,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "shiningbeats.pl",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-07-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-07-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-07-14",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 88,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2023",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2023",
+   "year": 2023,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festtimetable.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-07-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-07-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-07-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 78,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2022",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2022",
+   "year": 2022,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-07-08",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-07-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-07-10",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 2,
+    "artists": 85,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2019",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2019",
+   "year": 2019,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "journal.hr",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-07-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-07-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-07-14",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 2,
+    "artists": 38,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2018",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2018",
+   "year": 2018,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "total-croatia-news.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-07-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-07-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-07-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 39,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2017",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2017",
+   "year": 2017,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "total-croatia-news.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-07-14",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-07-15",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-07-16",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 61,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2016",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2016",
+   "year": 2016,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "bythewavs.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-07-16",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2016-07-17",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 64,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2015",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2015",
+   "year": 2015,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "europske.noviny.sk",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-07-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-07-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-07-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 91,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2014",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2014",
+   "year": 2014,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "eFestivals",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-07-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2014-07-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2014-07-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 62,
+    "sets": 0
+   }
+  },
+  {
    "id": "ultra-europe-2013",
    "festivalId": "ultra-europe",
    "festivalName": "Ultra Europe",
@@ -7275,6 +9166,334 @@
    "counts": {
     "stages": 8,
     "artists": 225,
+    "sets": 0
+   }
+  },
+  {
+   "id": "untold-2023",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2023",
+   "year": 2023,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "descoperabucurestiul.eu",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-08-03",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-08-04",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-08-05",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2023-08-06",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 223,
+    "sets": 0
+   }
+  },
+  {
+   "id": "untold-2022",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2022",
+   "year": 2022,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "infomusic.ro",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-08-04",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2022-08-05",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2022-08-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2022-08-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 178,
+    "sets": 0
+   }
+  },
+  {
+   "id": "untold-2021",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2021",
+   "year": 2021,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "monitorulcj.ro",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-09-09",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2021-09-10",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2021-09-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2021-09-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 102,
+    "sets": 0
+   }
+  },
+  {
+   "id": "untold-2019",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2019",
+   "year": 2019,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "infomusic.ro",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-01",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-02",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2019-08-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2019-08-04",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 44,
+    "sets": 0
+   }
+  },
+  {
+   "id": "untold-2018",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2018",
+   "year": 2018,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "ziarulunirea.ro",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-02",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2018-08-03",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2018-08-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2018-08-05",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 35,
+    "sets": 0
+   }
+  },
+  {
+   "id": "untold-2017",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2017",
+   "year": 2017,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "gherlainfo.ro",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-08-03",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2017-08-04",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2017-08-05",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2017-08-06",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 33,
+    "sets": 0
+   }
+  },
+  {
+   "id": "untold-2016",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2016",
+   "year": 2016,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "gazetadecluj.ro",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-08-04",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2016-08-05",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2016-08-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2016-08-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 28,
+    "sets": 0
+   }
+  },
+  {
+   "id": "untold-2015",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2015",
+   "year": 2015,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "infomusic.ro",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-07-30",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2015-07-31",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2015-08-01",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2015-08-02",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 64,
     "sets": 0
    }
   }

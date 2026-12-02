@@ -1490,7 +1490,7 @@ if (base && edc) {
     ok(untoldRows(utp, ["2024-08-09", "2024-08-10", "2024-08-11", "2024-08-12"]) === null, "an UNTOLD page printing another run proves nothing");
     ok(untoldRows(parseUntoldArtists(utPage({ entries: utEntries.slice(0, 4) }), { year: 2024 }), UT24) === null, "an UNTOLD page missing a day of the run proves nothing");
     ok(untoldRows(parseUntoldArtists(utPage({ entries: [...utEntries, utEntry("X", "Day 5", "2024-08-12", "Main")] }), { year: 2024 }), UT24) === null, "an UNTOLD page with a day past the run proves nothing");
-    ok(Object.keys(EDITIONS).filter(k => k.startsWith("untold-")).every(k => UNTOLD_EDITIONS.includes(k)), "every UNTOLD edition is one the extractor reads");
+    ok(Object.keys(EDITIONS).filter(k => k.startsWith("untold-") && EDITIONS[k].method !== "unofficial_lineup").every(k => UNTOLD_EDITIONS.includes(k)), "every official UNTOLD edition is one the extractor reads");
     const utMust = (what, html, year = 2024) => { let bad = false; try { parseUntoldArtists(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
     utMust("an UNTOLD 2024 page read as another year's", utPage(), 2025);
     utMust("an UNTOLD page with another title", utPage({ title: "Stages - Untold Festival" }));
