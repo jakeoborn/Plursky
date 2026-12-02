@@ -1377,6 +1377,90 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "fvded-2027",
+    officialEvent: {
+      website: "https://www.frontgatetickets.com/events/fvded-in-the-park",
+      observedAt: "2026-12-02"
+    },
+    name: "FVDED in the Park 2027",
+    shortName: "FVDED",
+    brand: "FVDED in the Park",
+    tagline: "Three days of electronic and hip-hop in Surrey's Holland Park",
+    location: "Holland Park · Surrey, BC",
+    locationShort: "Holland Park",
+    dates: "Jul 9–11, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://www.frontgatetickets.com/events/fvded-in-the-park",
+        observedAt: "2026-12-02"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#f472b6",
+  emoji: "🌲",
+  region: "North America"
+}, {
+  config: {
+    id: "feq-2027",
+    officialEvent: {
+      website: "https://www.feq.ca/en",
+      observedAt: "2026-12-02"
+    },
+    name: "Festival d'été de Québec 2027",
+    shortName: "FEQ",
+    brand: "Festival d'été de Québec",
+    tagline: "Eleven days of music in the heart of Quebec City",
+    location: "Plains of Abraham · Quebec City, QC",
+    locationShort: "Plains of Abraham",
+    dates: "Jul 8–18, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://www.feq.ca/en",
+        observedAt: "2026-12-02"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#60a5fa",
+  emoji: "⚜️",
+  region: "North America"
+}, {
+  config: {
+    id: "mysteryland-2027",
+    officialEvent: {
+      website: "https://www.mysteryland.nl/info",
+      observedAt: "2026-12-02"
+    },
+    name: "Mysteryland 2027",
+    shortName: "Mysteryland",
+    brand: "Mysteryland",
+    tagline: "The long-running Dutch dance festival returns with a new concept",
+    location: "Haarlemmermeer · near Amsterdam, Netherlands",
+    locationShort: "Haarlemmermeer",
+    dates: "Aug 27–29, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://www.mysteryland.nl/info",
+        observedAt: "2026-12-02"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#c084fc",
+  emoji: "🌀",
+  region: "Europe"
+}, {
+  config: {
     id: "lost-lands-2026",
     officialEvent: {
       website: "https://www.lostlandsfestival.com/",
