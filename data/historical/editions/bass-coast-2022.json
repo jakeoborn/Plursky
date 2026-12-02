@@ -1,0 +1,1555 @@
+{
+ "id": "bass-coast-2022",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2022",
+ "year": 2022,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-07-08",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2022-07-09",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2022-07-10",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2022:sinerise",
+   "name": "Sinerise",
+   "key": "sinerise",
+   "performers": [
+    "sinerise"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:vivek",
+   "name": "Vivek",
+   "key": "vivek",
+   "performers": [
+    "vivek"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:frumlater",
+   "name": "FrumLater",
+   "key": "frumlater",
+   "performers": [
+    "frumlater"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:a-ro-the-naut",
+   "name": "A-Ro the Naut",
+   "key": "a-ro-the-naut",
+   "performers": [
+    "a-ro-the-naut"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:drifting-dubs",
+   "name": "Drifting.Dubs",
+   "key": "drifting-dubs",
+   "performers": [
+    "drifting-dubs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:doza",
+   "name": "Doza",
+   "key": "doza",
+   "performers": [
+    "doza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:moxie",
+   "name": "Moxie",
+   "key": "moxie",
+   "performers": [
+    "moxie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:dane",
+   "name": "Däne",
+   "key": "dane",
+   "performers": [
+    "dane"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:lorne-b",
+   "name": "Lorne B",
+   "key": "lorne-b",
+   "performers": [
+    "lorne-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:shiny-things",
+   "name": "Shiny Things",
+   "key": "shiny-things",
+   "performers": [
+    "shiny-things"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:kampire",
+   "name": "Kampire",
+   "key": "kampire",
+   "performers": [
+    "kampire"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:miss-hazard",
+   "name": "Miss Hazard",
+   "key": "miss-hazard",
+   "performers": [
+    "miss-hazard"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:adam-2",
+   "name": "Adam 2",
+   "key": "adam-2",
+   "performers": [
+    "adam-2"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:xtine",
+   "name": "Xtine",
+   "key": "xtine",
+   "performers": [
+    "xtine"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:dj-murge",
+   "name": "DJ Murge",
+   "key": "dj-murge",
+   "performers": [
+    "dj-murge"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:dunmore-park",
+   "name": "Dunmore Park",
+   "key": "dunmore-park",
+   "performers": [
+    "dunmore-park"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:westerley",
+   "name": "Westerley",
+   "key": "westerley",
+   "performers": [
+    "westerley"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:huxley-anne",
+   "name": "Huxley Anne",
+   "key": "huxley-anne",
+   "performers": [
+    "huxley-anne"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:uniqu3",
+   "name": "Uniqu3",
+   "key": "uniqu3",
+   "performers": [
+    "uniqu3"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:jps",
+   "name": "JPS",
+   "key": "jps",
+   "performers": [
+    "jps"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:danny-corn",
+   "name": "Danny Corn",
+   "key": "danny-corn",
+   "performers": [
+    "danny-corn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:barisone",
+   "name": "Barisone",
+   "key": "barisone",
+   "performers": [
+    "barisone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:donna-dada",
+   "name": "Donna Dada",
+   "key": "donna-dada",
+   "performers": [
+    "donna-dada"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:tank-gyal-and-mandai",
+   "name": "Tank Gyal & Mandai",
+   "key": "tank-gyal-and-mandai",
+   "performers": [
+    "tank-gyal-and-mandai"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:young-dene",
+   "name": "Young Dene",
+   "key": "young-dene",
+   "performers": [
+    "young-dene"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:sorsari",
+   "name": "Sorsari",
+   "key": "sorsari",
+   "performers": [
+    "sorsari"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:big-poppa-pump",
+   "name": "Big Poppa Pump",
+   "key": "big-poppa-pump",
+   "performers": [
+    "big-poppa-pump"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:jubilee",
+   "name": "Jubilee",
+   "key": "jubilee",
+   "performers": [
+    "jubilee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:mikey-lion",
+   "name": "Mikey Lion",
+   "key": "mikey-lion",
+   "performers": [
+    "mikey-lion"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:skratch-bastid",
+   "name": "Skratch Bastid",
+   "key": "skratch-bastid",
+   "performers": [
+    "skratch-bastid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:lazy-syrup-orchestra",
+   "name": "Lazy Syrup Orchestra",
+   "key": "lazy-syrup-orchestra",
+   "performers": [
+    "lazy-syrup-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:an-ten-nae",
+   "name": "An-Ten-Nae",
+   "key": "an-ten-nae",
+   "performers": [
+    "an-ten-nae"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:el-papachango",
+   "name": "El Papachango",
+   "key": "el-papachango",
+   "performers": [
+    "el-papachango"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:the-gaff",
+   "name": "The Gaff",
+   "key": "the-gaff",
+   "performers": [
+    "the-gaff"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:just-sheila",
+   "name": "Just Sheila",
+   "key": "just-sheila",
+   "performers": [
+    "just-sheila"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:sam-steele",
+   "name": "Sam Steele",
+   "key": "sam-steele",
+   "performers": [
+    "sam-steele"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:danger-bay",
+   "name": "Danger Bay",
+   "key": "danger-bay",
+   "performers": [
+    "danger-bay"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:man-keen",
+   "name": "Man Keen",
+   "key": "man-keen",
+   "performers": [
+    "man-keen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:dj-kookum",
+   "name": "DJ Kookum",
+   "key": "dj-kookum",
+   "performers": [
+    "dj-kookum"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:sicaria-sound",
+   "name": "Sicaria Sound",
+   "key": "sicaria-sound",
+   "performers": [
+    "sicaria-sound"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:baby-t",
+   "name": "Baby T",
+   "key": "baby-t",
+   "performers": [
+    "baby-t"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:ultima-esuna",
+   "name": "Ultima Esuna",
+   "key": "ultima-esuna",
+   "performers": [
+    "ultima-esuna"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:leland-river",
+   "name": "Leland River",
+   "key": "leland-river",
+   "performers": [
+    "leland-river"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:eli-muro",
+   "name": "Eli Muro",
+   "key": "eli-muro",
+   "performers": [
+    "eli-muro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:willisist",
+   "name": "Willisist",
+   "key": "willisist",
+   "performers": [
+    "willisist"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:tim-reaper",
+   "name": "Tim Reaper",
+   "key": "tim-reaper",
+   "performers": [
+    "tim-reaper"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:greazu",
+   "name": "Greazu$",
+   "key": "greazu",
+   "performers": [
+    "greazu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:cherriep",
+   "name": "Cherriep",
+   "key": "cherriep",
+   "performers": [
+    "cherriep"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:handsome-tiger",
+   "name": "Handsome Tiger",
+   "key": "handsome-tiger",
+   "performers": [
+    "handsome-tiger"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:jake-roberts",
+   "name": "Jake Roberts",
+   "key": "jake-roberts",
+   "performers": [
+    "jake-roberts"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:footprints",
+   "name": "Footprints",
+   "key": "footprints",
+   "performers": [
+    "footprints"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:mark-woodyard",
+   "name": "Mark Woodyard",
+   "key": "mark-woodyard",
+   "performers": [
+    "mark-woodyard"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:lion-s",
+   "name": "Lion-S",
+   "key": "lion-s",
+   "performers": [
+    "lion-s"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:foxy-moron",
+   "name": "Foxy Moron",
+   "key": "foxy-moron",
+   "performers": [
+    "foxy-moron"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:leo-pol",
+   "name": "Leo Pol",
+   "key": "leo-pol",
+   "performers": [
+    "leo-pol"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:max-ulis",
+   "name": "Max Ulis",
+   "key": "max-ulis",
+   "performers": [
+    "max-ulis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:sergio-sp",
+   "name": "Sergio SP",
+   "key": "sergio-sp",
+   "performers": [
+    "sergio-sp"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:braue",
+   "name": "Braue",
+   "key": "braue",
+   "performers": [
+    "braue"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:ciel",
+   "name": "Ciel",
+   "key": "ciel",
+   "performers": [
+    "ciel"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:anz",
+   "name": "Anz",
+   "key": "anz",
+   "performers": [
+    "anz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:overland",
+   "name": "Overland",
+   "key": "overland",
+   "performers": [
+    "overland"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:aida",
+   "name": "Aida",
+   "key": "aida",
+   "performers": [
+    "aida"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:hubbz",
+   "name": "Hubbz",
+   "key": "hubbz",
+   "performers": [
+    "hubbz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:carissa-gem",
+   "name": "Carissa Gem",
+   "key": "carissa-gem",
+   "performers": [
+    "carissa-gem"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:smalltown-djs",
+   "name": "Smalltown DJs",
+   "key": "smalltown-djs",
+   "performers": [
+    "smalltown-djs"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:the-funk-hunters",
+   "name": "The Funk Hunters",
+   "key": "the-funk-hunters",
+   "performers": [
+    "the-funk-hunters"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:tor",
+   "name": "Tor",
+   "key": "tor",
+   "performers": [
+    "tor"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:garneau",
+   "name": "Garneau",
+   "key": "garneau",
+   "performers": [
+    "garneau"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:galcher-lustwerk",
+   "name": "Galcher Lustwerk",
+   "key": "galcher-lustwerk",
+   "performers": [
+    "galcher-lustwerk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:jesse-bru",
+   "name": "Jesse Bru",
+   "key": "jesse-bru",
+   "performers": [
+    "jesse-bru"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:unmarried-woman",
+   "name": "Unmarried Woman",
+   "key": "unmarried-woman",
+   "performers": [
+    "unmarried-woman"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:bassos-rancheros",
+   "name": "Bassos Rancheros",
+   "key": "bassos-rancheros",
+   "performers": [
+    "bassos-rancheros"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:sweet-anomaly",
+   "name": "Sweet Anomaly",
+   "key": "sweet-anomaly",
+   "performers": [
+    "sweet-anomaly"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:dj-shub",
+   "name": "DJ Shub",
+   "key": "dj-shub",
+   "performers": [
+    "dj-shub"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:sivz",
+   "name": "Sivz",
+   "key": "sivz",
+   "performers": [
+    "sivz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:tim-fuller",
+   "name": "Tim Fuller",
+   "key": "tim-fuller",
+   "performers": [
+    "tim-fuller"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:bronwyn",
+   "name": "Bronwyn",
+   "key": "bronwyn",
+   "performers": [
+    "bronwyn"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:lvt",
+   "name": "LVT",
+   "key": "lvt",
+   "performers": [
+    "lvt"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:seffrika",
+   "name": "Seffrika",
+   "key": "seffrika",
+   "performers": [
+    "seffrika"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:lamps",
+   "name": "Lamps",
+   "key": "lamps",
+   "performers": [
+    "lamps"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:soul-clap",
+   "name": "Soul Clap",
+   "key": "soul-clap",
+   "performers": [
+    "soul-clap"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:maayan-nidam",
+   "name": "Maayan Nidam",
+   "key": "maayan-nidam",
+   "performers": [
+    "maayan-nidam"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:acemoma",
+   "name": "AceMoMa",
+   "key": "acemoma",
+   "performers": [
+    "acemoma"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:priori",
+   "name": "Priori",
+   "key": "priori",
+   "performers": [
+    "priori"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:jacques-greene",
+   "name": "Jacques Greene",
+   "key": "jacques-greene",
+   "performers": [
+    "jacques-greene"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:dj-d-dee",
+   "name": "DJ D.Dee",
+   "key": "dj-d-dee",
+   "performers": [
+    "dj-d-dee"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:dj-express",
+   "name": "DJ Express",
+   "key": "dj-express",
+   "performers": [
+    "dj-express"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:mood-change",
+   "name": "Mood Change",
+   "key": "mood-change",
+   "performers": [
+    "mood-change"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:mothermary",
+   "name": "MOTHERMARY",
+   "key": "mothermary",
+   "performers": [
+    "mothermary"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:kut",
+   "name": "Küt",
+   "key": "kut",
+   "performers": [
+    "kut"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:michael-red",
+   "name": "Michael Red",
+   "key": "michael-red",
+   "performers": [
+    "michael-red"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:prsn",
+   "name": "PRSN",
+   "key": "prsn",
+   "performers": [
+    "prsn"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:monty",
+   "name": "Monty",
+   "key": "monty",
+   "performers": [
+    "monty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:fort-knox-five",
+   "name": "Fort Knox Five",
+   "key": "fort-knox-five",
+   "performers": [
+    "fort-knox-five"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:rumpus",
+   "name": "Rumpus",
+   "key": "rumpus",
+   "performers": [
+    "rumpus"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:longwalkshortdock",
+   "name": "Longwalkshortdock",
+   "key": "longwalkshortdock",
+   "performers": [
+    "longwalkshortdock"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:kasey-riot",
+   "name": "Kasey Riot",
+   "key": "kasey-riot",
+   "performers": [
+    "kasey-riot"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:sean-dimitrie",
+   "name": "Sean Dimitrie",
+   "key": "sean-dimitrie",
+   "performers": [
+    "sean-dimitrie"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:t-williams",
+   "name": "T. Williams",
+   "key": "t-williams",
+   "performers": [
+    "t-williams"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:jpod",
+   "name": "JPOD",
+   "key": "jpod",
+   "performers": [
+    "jpod"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:henry-c-and-jay-di",
+   "name": "Henry C & Jay Di",
+   "key": "henry-c-and-jay-di",
+   "performers": [
+    "henry-c-and-jay-di"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:ivy-lab",
+   "name": "Ivy Lab",
+   "key": "ivy-lab",
+   "performers": [
+    "ivy-lab"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:mat-the-alien",
+   "name": "Mat The Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:rochelle-jordan",
+   "name": "Rochelle Jordan",
+   "key": "rochelle-jordan",
+   "performers": [
+    "rochelle-jordan"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:oakk",
+   "name": "OAKK",
+   "key": "oakk",
+   "performers": [
+    "oakk"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:nikki-nair",
+   "name": "Nikki Nair",
+   "key": "nikki-nair",
+   "performers": [
+    "nikki-nair"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:anna-morgan",
+   "name": "Anna Morgan",
+   "key": "anna-morgan",
+   "performers": [
+    "anna-morgan"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:v-i-v-e-k",
+   "name": "V.I.V.E.K",
+   "key": "v-i-v-e-k",
+   "performers": [
+    "v-i-v-e-k"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:alter-echo-and-e3",
+   "name": "Alter Echo & E3",
+   "key": "alter-echo-and-e3",
+   "performers": [
+    "alter-echo-and-e3"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:tim-parker",
+   "name": "Tim Parker",
+   "key": "tim-parker",
+   "performers": [
+    "tim-parker"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:astrocolor",
+   "name": "Astrocolor",
+   "key": "astrocolor",
+   "performers": [
+    "astrocolor"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2022:j-to-the-u",
+   "name": "J To The U",
+   "key": "j-to-the-u",
+   "performers": [
+    "j-to-the-u"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/bass-coast-2022",
+   "title": "Bass Coast 2022 Lineup - Jul 7 - 11, 2022",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "bc5a4be328e01dd99f0aba73557464cf1a0250d83a0af60737b00c4697a346e4",
+   "bytes": 2102
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/bass-coast-2022",
+    "fetchedAt": "2026-12-02",
+    "sha256": "bc5a4be328e01dd99f0aba73557464cf1a0250d83a0af60737b00c4697a346e4"
+   }
+  ]
+ }
+}

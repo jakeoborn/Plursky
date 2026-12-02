@@ -1,0 +1,37 @@
+{
+  "id": "bass-canyon-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2018/03/15/bass-canyon-2018-lineup/",
+    "title": "Excision Announces Lineup For Inaugural Bass Canyon Festival [Additional Artists Announced]",
+    "publisher": "EDM Identity",
+    "published": "2018-03-15",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "36cc19331ccf4183b6e73530154fda78ef9d1f0289934400447bac2657c05204",
+    "bytes": 2431
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-canyon",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-08-24..2018-08-26",
+    "evidence": "https://www.dancemusicnw.com/bass-canyon-dmnw-review/",
+    "published": "2018-09-05"
+  },
+  "note": "EDM Identity's announcement of the first edition's initial lineup (published 15 March 2018, later updated with a few added names); it prints no days and says more acts were still to come, so later additions are not shown. The line \"2 Solo Sets from Excision\" is listed as Excision.",
+  "verified": {
+    "billings": 36,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

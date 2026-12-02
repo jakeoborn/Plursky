@@ -1,0 +1,876 @@
+{
+ "id": "bass-canyon-2024",
+ "festivalId": "bass-canyon",
+ "name": "Bass Canyon 2024",
+ "year": 2024,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-08-16",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2024-08-18",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-canyon-2024:ahee",
+   "name": "AHEE",
+   "key": "ahee",
+   "performers": [
+    "ahee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:bernzikial",
+   "name": "Bernzikial",
+   "key": "bernzikial",
+   "performers": [
+    "bernzikial"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:canabliss",
+   "name": "Canabliss",
+   "key": "canabliss",
+   "performers": [
+    "canabliss"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:celo",
+   "name": "CELO",
+   "key": "celo",
+   "performers": [
+    "celo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:computa",
+   "name": "Computa",
+   "key": "computa",
+   "performers": [
+    "computa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:dionysus",
+   "name": "Dionysus",
+   "key": "dionysus",
+   "performers": [
+    "dionysus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:eazybaked",
+   "name": "EAZYBAKED",
+   "key": "eazybaked",
+   "performers": [
+    "eazybaked"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:emorfik",
+   "name": "Emorfik",
+   "key": "emorfik",
+   "performers": [
+    "emorfik"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:gorillat",
+   "name": "GorillaT",
+   "key": "gorillat",
+   "performers": [
+    "gorillat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:the-heyz",
+   "name": "The Heyz",
+   "key": "the-heyz",
+   "performers": [
+    "the-heyz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:jon-casey",
+   "name": "Jon Casey",
+   "key": "jon-casey",
+   "performers": [
+    "jon-casey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:juelz",
+   "name": "Juelz",
+   "key": "juelz",
+   "performers": [
+    "juelz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:kliptic",
+   "name": "Kliptic",
+   "key": "kliptic",
+   "performers": [
+    "kliptic"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:levity",
+   "name": "Levity",
+   "key": "levity",
+   "performers": [
+    "levity"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:link",
+   "name": "Link",
+   "key": "link",
+   "performers": [
+    "link"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:muerte",
+   "name": "Muerte",
+   "key": "muerte",
+   "performers": [
+    "muerte"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:phaseone",
+   "name": "PhaseOne",
+   "key": "phaseone",
+   "performers": [
+    "phaseone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:funtcase",
+   "name": "FuntCase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:rated-r",
+   "name": "Rated R",
+   "key": "rated-r",
+   "performers": [
+    "rated-r"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:ravenscoon",
+   "name": "Ravenscoon",
+   "key": "ravenscoon",
+   "performers": [
+    "ravenscoon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:rzrkt",
+   "name": "RZRKT",
+   "key": "rzrkt",
+   "performers": [
+    "rzrkt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:smith",
+   "name": "smith.",
+   "key": "smith",
+   "performers": [
+    "smith"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:space-laces",
+   "name": "Space Laces",
+   "key": "space-laces",
+   "performers": [
+    "space-laces"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:subdocta",
+   "name": "SubDocta",
+   "key": "subdocta",
+   "performers": [
+    "subdocta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:subfiltronik",
+   "name": "Subfiltronik",
+   "key": "subfiltronik",
+   "performers": [
+    "subfiltronik"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:ujuu",
+   "name": "Ujuu",
+   "key": "ujuu",
+   "performers": [
+    "ujuu"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:xotix",
+   "name": "Xotix",
+   "key": "xotix",
+   "performers": [
+    "xotix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:yosuf",
+   "name": "Yosuf",
+   "key": "yosuf",
+   "performers": [
+    "yosuf"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:infekt",
+   "name": "INFEKT",
+   "key": "infekt",
+   "performers": [
+    "infekt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:a-hundred-drums",
+   "name": "A Hundred Drums",
+   "key": "a-hundred-drums",
+   "performers": [
+    "a-hundred-drums"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:alienpark",
+   "name": "AlienPark",
+   "key": "alienpark",
+   "performers": [
+    "alienpark"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:brainrack",
+   "name": "Brainrack",
+   "key": "brainrack",
+   "performers": [
+    "brainrack"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:cyclops",
+   "name": "Cyclops",
+   "key": "cyclops",
+   "performers": [
+    "cyclops"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:deadcrow",
+   "name": "Deadcrow",
+   "key": "deadcrow",
+   "performers": [
+    "deadcrow"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:distinct-motive",
+   "name": "Distinct Motive",
+   "key": "distinct-motive",
+   "performers": [
+    "distinct-motive"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:effin",
+   "name": "Effin",
+   "key": "effin",
+   "performers": [
+    "effin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:freaky",
+   "name": "Freaky",
+   "key": "freaky",
+   "performers": [
+    "freaky"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:hukae",
+   "name": "Hukae",
+   "key": "hukae",
+   "performers": [
+    "hukae"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:vory",
+   "name": "Vory",
+   "key": "vory",
+   "performers": [
+    "vory"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:chibs",
+   "name": "Chibs",
+   "key": "chibs",
+   "performers": [
+    "chibs"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:jake-shore",
+   "name": "Jake Shore",
+   "key": "jake-shore",
+   "performers": [
+    "jake-shore"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:lsdream",
+   "name": "LSDREAM",
+   "key": "lsdream",
+   "performers": [
+    "lsdream"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:clozee",
+   "name": "CloZee",
+   "key": "clozee",
+   "performers": [
+    "clozee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:mary-droppinz",
+   "name": "Mary Droppinz",
+   "key": "mary-droppinz",
+   "performers": [
+    "mary-droppinz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:prosecute",
+   "name": "Prosecute",
+   "key": "prosecute",
+   "performers": [
+    "prosecute"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:pushing-daizies",
+   "name": "Pushing Daizies",
+   "key": "pushing-daizies",
+   "performers": [
+    "pushing-daizies"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:ray-volpe",
+   "name": "Ray Volpe",
+   "key": "ray-volpe",
+   "performers": [
+    "ray-volpe"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:sabritaz",
+   "name": "Sabritaz",
+   "key": "sabritaz",
+   "performers": [
+    "sabritaz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:ship-wrek",
+   "name": "Ship Wrek",
+   "key": "ship-wrek",
+   "performers": [
+    "ship-wrek"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:steller",
+   "name": "Steller",
+   "key": "steller",
+   "performers": [
+    "steller"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:sunday-scaries",
+   "name": "Sunday Scaries",
+   "key": "sunday-scaries",
+   "performers": [
+    "sunday-scaries"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:trxggx",
+   "name": "TRXGGX",
+   "key": "trxggx",
+   "performers": [
+    "trxggx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:wasiu",
+   "name": "Wasiu",
+   "key": "wasiu",
+   "performers": [
+    "wasiu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:wiley",
+   "name": "Wiley",
+   "key": "wiley",
+   "performers": [
+    "wiley"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:ymir",
+   "name": "YMIR",
+   "key": "ymir",
+   "performers": [
+    "ymir"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:yookie",
+   "name": "YOOKiE",
+   "key": "yookie",
+   "performers": [
+    "yookie"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2024:zingara",
+   "name": "Zingara",
+   "key": "zingara",
+   "performers": [
+    "zingara"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/bass-canyon-2024",
+   "title": "Bass Canyon 2024 Lineup - Aug 16 - 18, 2024",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "db1c086b84a3f15aaeafc7c24ba82a503dfcef604754da07d43f580b00ad30e1",
+   "bytes": 1623
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/bass-canyon-2024",
+    "fetchedAt": "2026-12-02",
+    "sha256": "db1c086b84a3f15aaeafc7c24ba82a503dfcef604754da07d43f580b00ad30e1"
+   }
+  ],
+  "cancelledDays": [
+   {
+    "date": "2024-08-17",
+    "weekday": "Saturday",
+    "reason": "thunderstorm and high winds",
+    "quote": "Day two of the Bass Canyon EDM festival was canceled Saturday night after extreme weather made its way to the Gorge Amphitheatre.",
+    "source": {
+     "url": "https://www.fox13seattle.com/news/thunderstorm-bass-canyon-day-two-canceled",
+     "site": "fox13seattle.com",
+     "title": "Gorge Amphitheatre hit by thunderstorm, Bass Canyon day two canceled",
+     "publisher": "FOX 13 Seattle",
+     "published": "2024-08-19",
+     "fetchedAt": "2026-12-02",
+     "sha256": "83990fb27ef408891f189df4e7add66e71eb89c8692e4141f817ce2b5c36de58"
+    },
+    "dropped": 35
+   }
+  ]
+ }
+}

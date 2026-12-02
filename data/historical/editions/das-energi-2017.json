@@ -1,0 +1,443 @@
+{
+ "id": "das-energi-2017",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2017",
+ "year": 2017,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-08-18",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2017-08-19",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "das-energi-2017:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2017:knife-party",
+   "name": "Knife Party",
+   "key": "knife-party",
+   "performers": [
+    "knife-party"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2017:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2017:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2017:armnhmr",
+   "name": "ARMNHMR",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:bijou",
+   "name": "Bijou",
+   "key": "bijou",
+   "performers": [
+    "bijou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:billy-kenny",
+   "name": "Billy Kenny",
+   "key": "billy-kenny",
+   "performers": [
+    "billy-kenny"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:blackgummy",
+   "name": "BlackGummy",
+   "key": "blackgummy",
+   "performers": [
+    "blackgummy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:diesel-boy",
+   "name": "Diesel Boy",
+   "key": "diesel-boy",
+   "performers": [
+    "diesel-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:dubladz",
+   "name": "Dubladz",
+   "key": "dubladz",
+   "performers": [
+    "dubladz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:ephwurd",
+   "name": "Ephwurd",
+   "key": "ephwurd",
+   "performers": [
+    "ephwurd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:feed-me",
+   "name": "Feed Me",
+   "key": "feed-me",
+   "performers": [
+    "feed-me"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:fransis-derelle",
+   "name": "Fransis Derelle",
+   "key": "fransis-derelle",
+   "performers": [
+    "fransis-derelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:getter",
+   "name": "Getter",
+   "key": "getter",
+   "performers": [
+    "getter"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:headphone-activist",
+   "name": "Headphone Activist",
+   "key": "headphone-activist",
+   "performers": [
+    "headphone-activist"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:herobust",
+   "name": "HeRobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:jaykode",
+   "name": "JayKode",
+   "key": "jaykode",
+   "performers": [
+    "jaykode"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:jorgen-odegard",
+   "name": "Jorgen Odegard",
+   "key": "jorgen-odegard",
+   "performers": [
+    "jorgen-odegard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:meaux-green",
+   "name": "Meaux Green",
+   "key": "meaux-green",
+   "performers": [
+    "meaux-green"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:mija",
+   "name": "Mija",
+   "key": "mija",
+   "performers": [
+    "mija"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:protohype",
+   "name": "Protohype",
+   "key": "protohype",
+   "performers": [
+    "protohype"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:said-the-sky",
+   "name": "Said the Sky",
+   "key": "said-the-sky",
+   "performers": [
+    "said-the-sky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:slushii",
+   "name": "Slushii",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:stanton-warriors",
+   "name": "Stanton Warriors",
+   "key": "stanton-warriors",
+   "performers": [
+    "stanton-warriors"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:stylist-beats",
+   "name": "Stylist Beats",
+   "key": "stylist-beats",
+   "performers": [
+    "stylist-beats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:tydi",
+   "name": "tyDi",
+   "key": "tydi",
+   "performers": [
+    "tydi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:william-black",
+   "name": "William Black",
+   "key": "william-black",
+   "performers": [
+    "william-black"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:darkside",
+   "name": "Darkside",
+   "key": "darkside",
+   "performers": [
+    "darkside"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:canyon-cain",
+   "name": "Canyon Cain",
+   "key": "canyon-cain",
+   "performers": [
+    "canyon-cain"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:everettz",
+   "name": "Everettz",
+   "key": "everettz",
+   "performers": [
+    "everettz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:fuju",
+   "name": "Fuju",
+   "key": "fuju",
+   "performers": [
+    "fuju"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:gried",
+   "name": "Gried",
+   "key": "gried",
+   "performers": [
+    "gried"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:in2gr8",
+   "name": "In2gr8",
+   "key": "in2gr8",
+   "performers": [
+    "in2gr8"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:mikfix",
+   "name": "Mikfix",
+   "key": "mikfix",
+   "performers": [
+    "mikfix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:nate-lowpass",
+   "name": "Nate Lowpass",
+   "key": "nate-lowpass",
+   "performers": [
+    "nate-lowpass"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:nema515",
+   "name": "Nema515",
+   "key": "nema515",
+   "performers": [
+    "nema515"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:toothpick",
+   "name": "Toothpick",
+   "key": "toothpick",
+   "performers": [
+    "toothpick"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2017:yoko",
+   "name": "Yoko",
+   "key": "yoko",
+   "performers": [
+    "yoko"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/das-energi-2017",
+   "title": "Das Energi 2017 Lineup - Aug 18 - 19, 2017",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "4f4f5a61747375641ca631768ede5f1c16db32d962ceba641cb846c98c6a2fc0",
+   "bytes": 1040
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/das-energi-2017",
+    "fetchedAt": "2026-12-02",
+    "sha256": "4f4f5a61747375641ca631768ede5f1c16db32d962ceba641cb846c98c6a2fc0"
+   }
+  ]
+ }
+}

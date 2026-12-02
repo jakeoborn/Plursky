@@ -1,0 +1,37 @@
+{
+  "id": "bass-coast-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "merrittherald.com",
+    "url": "https://www.merrittherald.com/theme-first-wave-of-performers-unveiled-for-sold-out-bass-coast-festival/",
+    "title": "Theme, first wave of performers unveiled for sold out Bass Coast festival",
+    "publisher": "Merritt Herald",
+    "published": "2017-03-15",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "2852a91b69564c46077df52d8f2fb99ee144234efa862a502b453372515931ee",
+    "bytes": 407
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-07-07..2017-07-10",
+    "evidence": "https://www.straight.com/music/936681/bass-coast-festival-2017-was-out-world",
+    "published": "2017-07-13"
+  },
+  "note": "Local paper's article on the first wave of performers, announced the same day; it lists 27 acts with no days or stages, while the article says about 100 artists would play, so the edition is undated and partial. \"Critical Music Showcase:\" is a heading for the three acts under it (Enei, Kasra, Sam Binga) and is not listed as an act. Paul Woolford and Special Request are the same artist under two names and are listed as printed.",
+  "verified": {
+    "billings": 27,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

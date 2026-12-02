@@ -1060,6 +1060,766 @@
    }
   },
   {
+   "id": "bass-canyon-2025",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2025",
+   "year": 2025,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-08-15",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-08-16",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-08-17",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 97,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2024",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2024",
+   "year": 2024,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-08-16",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-08-18",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 62,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2023",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2023",
+   "year": 2023,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-08-18",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-08-19",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-08-20",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 92,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2022",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2022",
+   "year": 2022,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-08-19",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-08-20",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-08-21",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 133,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2021",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2021",
+   "year": 2021,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-08-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-08-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2021-08-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 65,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2019",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2019",
+   "year": 2019,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "emeraldcityedm.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-08-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 40,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2018",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-08-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-08-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 36,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2025",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2025",
+   "year": 2025,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-07-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-07-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-07-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 123,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2024",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2024",
+   "year": 2024,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-07-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-07-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-07-14",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 124,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2023",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2023",
+   "year": 2023,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-07-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-07-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-07-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 128,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2022",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2022",
+   "year": 2022,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-07-08",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-07-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-07-10",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 115,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2019",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2019",
+   "year": 2019,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-07-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-07-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-07-14",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2019-07-15",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 101,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2018",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2018",
+   "year": 2018,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-07-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-07-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-07-08",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2018-07-09",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 129,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2017",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2017",
+   "year": 2017,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "merrittherald.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-07-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-07-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-07-09",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2017-07-10",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 27,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2016",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2016",
+   "year": 2016,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "earmilk.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-07-08",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-07-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2016-07-10",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2016-07-11",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 103,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2015",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2015",
+   "year": 2015,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "vice.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-07-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-07-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-07-12",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2015-07-13",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2014",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2014",
+   "year": 2014,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "vice.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-08-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2014-08-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2014-08-03",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2014-08-04",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 15,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2013",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2013",
+   "year": 2013,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Resident Advisor",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-08-02",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2013-08-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2013-08-04",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2013-08-05",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 35,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2012",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2012",
+   "year": 2012,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Resident Advisor",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-08-03",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2012-08-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2012-08-05",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2012-08-06",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 31,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2011",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2011",
+   "year": 2011,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "squamishchief.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-07-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2011-07-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2011-07-31",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2011-08-01",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 12,
+    "sets": 0
+   }
+  },
+  {
    "id": "beyond-wonderland-gorge-2026",
    "festivalId": "beyond-wonderland-gorge",
    "festivalName": "Beyond Wonderland at The Gorge",
@@ -3552,229 +4312,167 @@
    }
   },
   {
-   "id": "decadence-arizona-2025",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2025",
+   "id": "das-energi-2025",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2025",
    "year": 2025,
-   "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "phoenixnewtimes.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2025-12-30",
-     "label": "Tuesday"
-    },
-    {
-     "day": 2,
-     "date": "2025-12-31",
-     "label": "Wednesday"
-    }
-   ],
-   "counts": {
-    "stages": 5,
-    "artists": 68,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-arizona-2024",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2024",
-   "year": 2024,
-   "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "phoenixnewtimes.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2024-12-30",
-     "label": "Monday"
-    },
-    {
-     "day": 2,
-     "date": "2024-12-31",
-     "label": "Tuesday"
-    }
-   ],
-   "counts": {
-    "stages": 4,
-    "artists": 48,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-arizona-2023",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2023",
-   "year": 2023,
-   "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "melophilemedia.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2023-12-30",
-     "label": "Saturday"
-    },
-    {
-     "day": 2,
-     "date": "2023-12-31",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 28,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-arizona-2022",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2022",
-   "year": 2022,
-   "timezone": "America/Phoenix",
+   "timezone": "America/Denver",
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "press",
     "name": "jambase.com",
-    "scope": "partial"
+    "scope": "full"
    },
    "days": [
     {
      "day": 1,
-     "date": "2022-12-30",
+     "date": "2025-08-08",
      "label": "Friday"
     },
     {
      "day": 2,
-     "date": "2022-12-31",
+     "date": "2025-08-09",
      "label": "Saturday"
     }
    ],
    "counts": {
     "stages": 0,
-    "artists": 35,
+    "artists": 56,
     "sets": 0
    }
   },
   {
-   "id": "decadence-arizona-2021",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2021",
-   "year": 2021,
-   "timezone": "America/Phoenix",
+   "id": "das-energi-2024",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2024",
+   "year": 2024,
+   "timezone": "America/Denver",
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "press",
-    "name": "EDM Identity",
+    "name": "jambase.com",
     "scope": "full"
    },
    "days": [
     {
      "day": 1,
-     "date": "2021-12-30",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2021-12-31",
+     "date": "2024-08-09",
      "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-08-10",
+     "label": "Saturday"
     }
    ],
    "counts": {
     "stages": 0,
-    "artists": 28,
+    "artists": 52,
     "sets": 0
    }
   },
   {
-   "id": "decadence-arizona-2019",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2019",
-   "year": 2019,
-   "timezone": "America/Phoenix",
+   "id": "das-energi-2023",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2023",
+   "year": 2023,
+   "timezone": "America/Denver",
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "press",
-    "name": "dancebreak.net",
+    "name": "jambase.com",
     "scope": "full"
    },
    "days": [
     {
      "day": 1,
-     "date": "2019-12-30",
-     "label": "Monday"
+     "date": "2023-08-11",
+     "label": "Friday"
     },
     {
      "day": 2,
-     "date": "2019-12-31",
-     "label": "Tuesday"
+     "date": "2023-08-12",
+     "label": "Saturday"
     }
    ],
    "counts": {
     "stages": 0,
-    "artists": 22,
+    "artists": 51,
     "sets": 0
    }
   },
   {
-   "id": "decadence-arizona-2018",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2018",
+   "id": "das-energi-2022",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2022",
+   "year": 2022,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-08-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-08-13",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 56,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2021",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2021",
+   "year": 2021,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-08-13",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-08-14",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 51,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2018",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2018",
    "year": 2018,
-   "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "Music Festival Wizard",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2018-12-30",
-     "label": "Sunday"
-    },
-    {
-     "day": 2,
-     "date": "2018-12-31",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 28,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-arizona-2017",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2017",
-   "year": 2017,
-   "timezone": "America/Phoenix",
+   "timezone": "America/Denver",
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "press",
@@ -3784,499 +4482,184 @@
    "days": [
     {
      "day": 1,
-     "date": "2017-12-30",
-     "label": "Saturday"
-    },
-    {
-     "day": 2,
-     "date": "2017-12-31",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 34,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-arizona-2016",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2016",
-   "year": 2016,
-   "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "Dancing Astronaut",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2016-12-30",
+     "date": "2018-08-17",
      "label": "Friday"
     },
     {
      "day": 2,
-     "date": "2016-12-31",
+     "date": "2018-08-18",
      "label": "Saturday"
     }
    ],
    "counts": {
     "stages": 0,
-    "artists": 29,
+    "artists": 49,
     "sets": 0
    }
   },
   {
-   "id": "decadence-arizona-2015",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2015",
-   "year": 2015,
-   "timezone": "America/Phoenix",
+   "id": "das-energi-2017",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2017",
+   "year": 2017,
+   "timezone": "America/Denver",
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "press",
-    "name": "phoenixnewtimes.com",
+    "name": "jambase.com",
     "scope": "full"
    },
    "days": [
     {
      "day": 1,
-     "date": "2015-12-30",
-     "label": "Wednesday"
+     "date": "2017-08-18",
+     "label": "Friday"
     },
     {
      "day": 2,
-     "date": "2015-12-31",
-     "label": "Thursday"
+     "date": "2017-08-19",
+     "label": "Saturday"
     }
    ],
    "counts": {
     "stages": 0,
-    "artists": 23,
+    "artists": 42,
     "sets": 0
    }
   },
   {
-   "id": "decadence-arizona-2014",
-   "festivalId": "decadence-arizona",
-   "festivalName": "Decadence Arizona",
-   "name": "Decadence Arizona 2014",
-   "year": 2014,
-   "timezone": "America/Phoenix",
+   "id": "das-energi-2016",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2016",
+   "year": 2016,
+   "timezone": "America/Denver",
    "completeness": "lineup_only",
    "unofficialSource": {
-    "kind": "fan_timetable",
-    "name": "setlist.fm (fan-made)",
+    "kind": "press",
+    "name": "bythewavs.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-08-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-08-13",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 51,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2015",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2015",
+   "year": 2015,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Your EDM",
     "scope": "partial"
    },
    "days": [
     {
      "day": 1,
-     "date": "2014-12-31",
-     "label": "Wednesday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 4,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2025",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2025",
-   "year": 2025,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "303magazine.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2025-12-30",
-     "label": "Tuesday"
-    },
-    {
-     "day": 2,
-     "date": "2025-12-31",
-     "label": "Wednesday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 22,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2024",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2024",
-   "year": 2024,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2024-12-30",
-     "label": "Monday"
-    },
-    {
-     "day": 2,
-     "date": "2024-12-31",
-     "label": "Tuesday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2023",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2023",
-   "year": 2023,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "westword.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2023-12-30",
-     "label": "Saturday"
-    },
-    {
-     "day": 2,
-     "date": "2023-12-31",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 23,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2022",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2022",
-   "year": 2022,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2022-12-30",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2022-12-31",
+     "date": "2015-08-15",
      "label": "Saturday"
     }
    ],
    "counts": {
     "stages": 0,
-    "artists": 24,
+    "artists": 10,
     "sets": 0
    }
   },
   {
-   "id": "decadence-colorado-2021",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2021",
-   "year": 2021,
+   "id": "das-energi-2014",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2014",
+   "year": 2014,
    "timezone": "America/Denver",
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
+    "name": "slugmag.com",
+    "scope": "partial"
    },
    "days": [
     {
      "day": 1,
-     "date": "2021-12-30",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2021-12-31",
-     "label": "Friday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 80,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2019",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2019",
-   "year": 2019,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "westword.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2019-12-30",
-     "label": "Monday"
-    },
-    {
-     "day": 2,
-     "date": "2019-12-31",
-     "label": "Tuesday"
+     "date": "2014-08-16",
+     "label": "Saturday"
     }
    ],
    "counts": {
     "stages": 2,
-    "artists": 31,
+    "artists": 9,
     "sets": 0
    }
   },
   {
-   "id": "decadence-colorado-2018",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2018",
-   "year": 2018,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2018-12-30",
-     "label": "Sunday"
-    },
-    {
-     "day": 2,
-     "date": "2018-12-31",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 21,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2016",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2016",
-   "year": 2016,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "westword.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2016-12-30",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2016-12-31",
-     "label": "Saturday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 16,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2015",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2015",
-   "year": 2015,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2015-12-30",
-     "label": "Wednesday"
-    },
-    {
-     "day": 2,
-     "date": "2015-12-31",
-     "label": "Thursday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 23,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2014",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2014",
-   "year": 2014,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "fan_timetable",
-    "name": "setlist.fm (fan-made)",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2014-12-30",
-     "label": "Tuesday"
-    },
-    {
-     "day": 2,
-     "date": "2014-12-31",
-     "label": "Wednesday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2013",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2013",
+   "id": "das-energi-2013",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2013",
    "year": 2013,
    "timezone": "America/Denver",
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronicmidwest.com",
+    "name": "theuntz.com",
     "scope": "partial"
    },
    "days": [
     {
      "day": 1,
-     "date": "2013-12-30",
-     "label": "Monday"
-    },
-    {
-     "day": 2,
-     "date": "2013-12-31",
-     "label": "Tuesday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 18,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2012",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2012",
-   "year": 2012,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "electronicmidwest.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2012-12-31",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 2,
-    "artists": 14,
-    "sets": 0
-   }
-  },
-  {
-   "id": "decadence-colorado-2011",
-   "festivalId": "decadence-colorado",
-   "festivalName": "Decadence Colorado",
-   "name": "Decadence Colorado 2011",
-   "year": 2011,
-   "timezone": "America/Denver",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "303magazine.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2011-12-31",
+     "date": "2013-08-17",
      "label": "Saturday"
     }
    ],
    "counts": {
     "stages": 0,
-    "artists": 13,
+    "artists": 5,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2012",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2012",
+   "year": 2012,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-05-26",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 3,
     "sets": 0
    }
   },
@@ -7178,661 +7561,6 @@
    }
   },
   {
-   "id": "groove-cruise-2025",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2025",
-   "year": 2025,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "thatdrop.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2025-01-23",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2025-01-24",
-     "label": "Friday"
-    },
-    {
-     "day": 3,
-     "date": "2025-01-25",
-     "label": "Saturday"
-    },
-    {
-     "day": 4,
-     "date": "2025-01-26",
-     "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2025-01-27",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 52,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2024",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2024",
-   "year": 2024,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "mp3-mag.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2024-01-24",
-     "label": "Wednesday"
-    },
-    {
-     "day": 2,
-     "date": "2024-01-25",
-     "label": "Thursday"
-    },
-    {
-     "day": 3,
-     "date": "2024-01-26",
-     "label": "Friday"
-    },
-    {
-     "day": 4,
-     "date": "2024-01-27",
-     "label": "Saturday"
-    },
-    {
-     "day": 5,
-     "date": "2024-01-28",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 70,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2023",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2023",
-   "year": 2023,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2023-01-19",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2023-01-20",
-     "label": "Friday"
-    },
-    {
-     "day": 3,
-     "date": "2023-01-21",
-     "label": "Saturday"
-    },
-    {
-     "day": 4,
-     "date": "2023-01-22",
-     "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2023-01-23",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 23,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2022",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2022",
-   "year": 2022,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2022-01-20",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2022-01-21",
-     "label": "Friday"
-    },
-    {
-     "day": 3,
-     "date": "2022-01-22",
-     "label": "Saturday"
-    },
-    {
-     "day": 4,
-     "date": "2022-01-23",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 136,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2020",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2020",
-   "year": 2020,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "travelpulse.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2020-01-09",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2020-01-10",
-     "label": "Friday"
-    },
-    {
-     "day": 3,
-     "date": "2020-01-11",
-     "label": "Saturday"
-    },
-    {
-     "day": 4,
-     "date": "2020-01-12",
-     "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2020-01-13",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 17,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2019",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2019",
-   "year": 2019,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2019-01-10",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2019-01-11",
-     "label": "Friday"
-    },
-    {
-     "day": 3,
-     "date": "2019-01-12",
-     "label": "Saturday"
-    },
-    {
-     "day": 4,
-     "date": "2019-01-13",
-     "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2019-01-14",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 40,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2018",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2018",
-   "year": 2018,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2018-01-26",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2018-01-27",
-     "label": "Saturday"
-    },
-    {
-     "day": 3,
-     "date": "2018-01-28",
-     "label": "Sunday"
-    },
-    {
-     "day": 4,
-     "date": "2018-01-29",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 47,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2017",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2017",
-   "year": 2017,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2017-01-23",
-     "label": "Monday"
-    },
-    {
-     "day": 2,
-     "date": "2017-01-24",
-     "label": "Tuesday"
-    },
-    {
-     "day": 3,
-     "date": "2017-01-25",
-     "label": "Wednesday"
-    },
-    {
-     "day": 4,
-     "date": "2017-01-26",
-     "label": "Thursday"
-    },
-    {
-     "day": 5,
-     "date": "2017-01-27",
-     "label": "Friday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 12,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2016",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2016",
-   "year": 2016,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "groovecruisechris.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2016-01-22",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2016-01-23",
-     "label": "Saturday"
-    },
-    {
-     "day": 3,
-     "date": "2016-01-24",
-     "label": "Sunday"
-    },
-    {
-     "day": 4,
-     "date": "2016-01-25",
-     "label": "Monday"
-    },
-    {
-     "day": 5,
-     "date": "2016-01-26",
-     "label": "Tuesday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 57,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2015",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2015",
-   "year": 2015,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "groovecruisechris.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2015-01-28",
-     "label": "Wednesday"
-    },
-    {
-     "day": 2,
-     "date": "2015-01-29",
-     "label": "Thursday"
-    },
-    {
-     "day": 3,
-     "date": "2015-01-30",
-     "label": "Friday"
-    },
-    {
-     "day": 4,
-     "date": "2015-01-31",
-     "label": "Saturday"
-    },
-    {
-     "day": 5,
-     "date": "2015-02-01",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 38,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2014",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2014",
-   "year": 2014,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "Dancing Astronaut",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2014-01-30",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2014-01-31",
-     "label": "Friday"
-    },
-    {
-     "day": 3,
-     "date": "2014-02-01",
-     "label": "Saturday"
-    },
-    {
-     "day": 4,
-     "date": "2014-02-02",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 29,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2013",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2013",
-   "year": 2013,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "miaminewtimes.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2013-01-25",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2013-01-26",
-     "label": "Saturday"
-    },
-    {
-     "day": 3,
-     "date": "2013-01-27",
-     "label": "Sunday"
-    },
-    {
-     "day": 4,
-     "date": "2013-01-28",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 5,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2012",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2012",
-   "year": 2012,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "DJ Mag",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2012-01-27",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2012-01-28",
-     "label": "Saturday"
-    },
-    {
-     "day": 3,
-     "date": "2012-01-29",
-     "label": "Sunday"
-    },
-    {
-     "day": 4,
-     "date": "2012-01-30",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 31,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2011",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2011",
-   "year": 2011,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "miaminewtimes.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2011-01-21",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2011-01-22",
-     "label": "Saturday"
-    },
-    {
-     "day": 3,
-     "date": "2011-01-23",
-     "label": "Sunday"
-    },
-    {
-     "day": 4,
-     "date": "2011-01-24",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 8,
-    "sets": 0
-   }
-  },
-  {
-   "id": "groove-cruise-2010",
-   "festivalId": "groove-cruise",
-   "festivalName": "Groove Cruise Miami",
-   "name": "Groove Cruise Miami 2010",
-   "year": 2010,
-   "timezone": "America/New_York",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "mvremix.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2010-01-29",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2010-01-30",
-     "label": "Saturday"
-    },
-    {
-     "day": 3,
-     "date": "2010-01-31",
-     "label": "Sunday"
-    },
-    {
-     "day": 4,
-     "date": "2010-02-01",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 13,
-    "sets": 0
-   }
-  },
-  {
    "id": "hard-summer-2025",
    "festivalId": "hard-summer",
    "festivalName": "HARD Summer",
@@ -9243,440 +8971,6 @@
    "counts": {
     "stages": 0,
     "artists": 78,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2025",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2025",
-   "year": 2025,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2025-12-30",
-     "label": "Tuesday"
-    },
-    {
-     "day": 2,
-     "date": "2025-12-31",
-     "label": "Wednesday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 70,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2024",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2024",
-   "year": 2024,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "gratefulweb.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2024-12-28",
-     "label": "Saturday"
-    },
-    {
-     "day": 2,
-     "date": "2024-12-29",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 60,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2023",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2023",
-   "year": 2023,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2023-12-30",
-     "label": "Saturday"
-    },
-    {
-     "day": 2,
-     "date": "2023-12-31",
-     "label": "Sunday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2022",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2022",
-   "year": 2022,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2022-12-29",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2022-12-30",
-     "label": "Friday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 60,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2021",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2021",
-   "year": 2021,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2021-12-30",
-     "label": "Thursday"
-    },
-    {
-     "day": 2,
-     "date": "2021-12-31",
-     "label": "Friday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 54,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2019",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2019",
-   "year": 2019,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2019-12-27",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2019-12-28",
-     "label": "Saturday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 28,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2018",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2018",
-   "year": 2018,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "EDM.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2018-12-28",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2018-12-29",
-     "label": "Saturday"
-    }
-   ],
-   "counts": {
-    "stages": 5,
-    "artists": 50,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2017",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2017",
-   "year": 2017,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2017-12-29",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2017-12-30",
-     "label": "Saturday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 27,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2016",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2016",
-   "year": 2016,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "broadwayworld.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2016-12-30",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2016-12-31",
-     "label": "Saturday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2014",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2014",
-   "year": 2014,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "infraredmag.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2014-12-26",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2014-12-27",
-     "label": "Saturday"
-    }
-   ],
-   "counts": {
-    "stages": 3,
-    "artists": 56,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2013",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2013",
-   "year": 2013,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "electronicmidwest.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2013-12-27",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2013-12-28",
-     "label": "Saturday"
-    }
-   ],
-   "counts": {
-    "stages": 2,
-    "artists": 30,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2012",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2012",
-   "year": 2012,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "electronicmidwest.com",
-    "scope": "partial"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2012-12-29",
-     "label": "Saturday"
-    },
-    {
-     "day": 2,
-     "date": "2012-12-30",
-     "label": "Sunday"
-    },
-    {
-     "day": 3,
-     "date": "2012-12-31",
-     "label": "Monday"
-    }
-   ],
-   "counts": {
-    "stages": 3,
-    "artists": 45,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2011",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2011",
-   "year": 2011,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "dfwhappenings.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2011-12-30",
-     "label": "Friday"
-    },
-    {
-     "day": 2,
-     "date": "2011-12-31",
-     "label": "Saturday"
-    }
-   ],
-   "counts": {
-    "stages": 3,
-    "artists": 35,
-    "sets": 0
-   }
-  },
-  {
-   "id": "lights-all-night-2010",
-   "festivalId": "lights-all-night",
-   "festivalName": "Lights All Night",
-   "name": "Lights All Night 2010",
-   "year": 2010,
-   "timezone": "America/Chicago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "full"
-   },
-   "days": [
-    {
-     "day": 1,
-     "date": "2010-12-31",
-     "label": "Friday"
-    }
-   ],
-   "counts": {
-    "stages": 0,
-    "artists": 5,
     "sets": 0
    }
   },
@@ -15012,6 +14306,211 @@
    }
   },
   {
+   "id": "shambhala-2023",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2023",
+   "year": 2023,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-07-20",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-07-21",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-07-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2023-07-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 236,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2022",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2022",
+   "year": 2022,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-07-22",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-07-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-07-24",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2022-07-25",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 213,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2019",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2019",
+   "year": 2019,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-08-11",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2019-08-12",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 88,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2018",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2018",
+   "year": 2018,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-08-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-08-12",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2018-08-13",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 141,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2017",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2017",
+   "year": 2017,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "vice.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-08-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-08-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-08-13",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2017-08-14",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 15,
+    "sets": 0
+   }
+  },
+  {
    "id": "shambhala-2016",
    "festivalId": "shambhala",
    "festivalName": "Shambhala",
@@ -15225,6 +14724,47 @@
     "stages": 6,
     "artists": 214,
     "sets": 230
+   }
+  },
+  {
+   "id": "shambhala-2010",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2010",
+   "year": 2010,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "sarahberms.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-08-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2010-08-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2010-08-08",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2010-08-09",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 15,
+    "sets": 0
    }
   },
   {

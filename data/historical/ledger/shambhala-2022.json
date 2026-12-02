@@ -1,0 +1,41 @@
+{
+  "id": "shambhala-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/shambhala-music-festival-2022",
+    "title": "Shambhala Music Festival 2022 Lineup - Jul 21 - 25, 2022",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d21731ce1e452946cd748781da837cab4e29be050914bd1022dfe55c83fa9a22",
+    "bytes": 4211
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 22, 2022",
+      "2": "Jul 23, 2022",
+      "3": "Jul 24, 2022",
+      "4": "Jul 25, 2022"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "shambhala",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-07-22..2022-07-25",
+    "evidence": "https://thefreepress.ca/2022/08/02/missing-man-was-on-way-to-shambhala-music-festival-rcmp/",
+    "published": "2022-08-02"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names some back-to-back sets as their separate artists; the page carries no publication date. Its Thursday, Jul 21 falls before the run the census gives (July 22 to 25), so the 23 acts listed under it are left out.",
+  "verified": {
+    "billings": 213,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

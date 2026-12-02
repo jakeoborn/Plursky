@@ -1,0 +1,506 @@
+{
+ "id": "das-energi-2018",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2018",
+ "year": 2018,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-08-17",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-08-18",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "das-energi-2018:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2018:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2018:deadmau5",
+   "name": "deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2018:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2018:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:andrew-bayer",
+   "name": "Andrew Bayer",
+   "key": "andrew-bayer",
+   "performers": [
+    "andrew-bayer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:anna-lunoe",
+   "name": "Anna Lunoe",
+   "key": "anna-lunoe",
+   "performers": [
+    "anna-lunoe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:bonnie-x-clyde",
+   "name": "Bonnie X Clyde",
+   "key": "bonnie-x-clyde",
+   "performers": [
+    "bonnie-x-clyde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:born-dirty",
+   "name": "Born Dirty",
+   "key": "born-dirty",
+   "performers": [
+    "born-dirty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:camo-and-krooked",
+   "name": "Camo & Krooked",
+   "key": "camo-and-krooked",
+   "performers": [
+    "camo-and-krooked"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:decadon",
+   "name": "Decadon",
+   "key": "decadon",
+   "performers": [
+    "decadon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:fransis-derelle",
+   "name": "Fransis Derelle",
+   "key": "fransis-derelle",
+   "performers": [
+    "fransis-derelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:fury-and-dknow",
+   "name": "Fury & Dknow",
+   "key": "fury-and-dknow",
+   "performers": [
+    "fury-and-dknow"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:haywyre",
+   "name": "Haywyre",
+   "key": "haywyre",
+   "performers": [
+    "haywyre"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:joyryde",
+   "name": "Joyryde",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:k-d",
+   "name": "K?D",
+   "key": "k-d",
+   "performers": [
+    "k-d"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:krane",
+   "name": "Krane",
+   "key": "krane",
+   "performers": [
+    "krane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:mad-zach",
+   "name": "Mad Zach",
+   "key": "mad-zach",
+   "performers": [
+    "mad-zach"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:midnight-tyrannosaurus",
+   "name": "Midnight Tyrannosaurus",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:morgan-page",
+   "name": "Morgan Page",
+   "key": "morgan-page",
+   "performers": [
+    "morgan-page"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:planet-of-the-drums",
+   "name": "Planet of The Drums",
+   "key": "planet-of-the-drums",
+   "performers": [
+    "planet-of-the-drums"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:quix",
+   "name": "Quix",
+   "key": "quix",
+   "performers": [
+    "quix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:rabbit-in-the-moon",
+   "name": "Rabbit in the Moon",
+   "key": "rabbit-in-the-moon",
+   "performers": [
+    "rabbit-in-the-moon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:ray-volpe",
+   "name": "Ray Volpe",
+   "key": "ray-volpe",
+   "performers": [
+    "ray-volpe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:rusko",
+   "name": "Rusko",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:sam-feldt",
+   "name": "Sam Feldt",
+   "key": "sam-feldt",
+   "performers": [
+    "sam-feldt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:sharps",
+   "name": "SHARPS",
+   "key": "sharps",
+   "performers": [
+    "sharps"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:spencer-brown",
+   "name": "Spencer Brown",
+   "key": "spencer-brown",
+   "performers": [
+    "spencer-brown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:um",
+   "name": "Um..",
+   "key": "um",
+   "performers": [
+    "um"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:vanic",
+   "name": "Vanic",
+   "key": "vanic",
+   "performers": [
+    "vanic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
+   "performers": [
+    "what-so-not"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:ydg",
+   "name": "YDG",
+   "key": "ydg",
+   "performers": [
+    "ydg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:2be",
+   "name": "2BE",
+   "key": "2be",
+   "performers": [
+    "2be"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:brian-blurr",
+   "name": "Brian Blurr",
+   "key": "brian-blurr",
+   "performers": [
+    "brian-blurr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:bt5k",
+   "name": "bt5k",
+   "key": "bt5k",
+   "performers": [
+    "bt5k"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:mdeff",
+   "name": "Mdeff",
+   "key": "mdeff",
+   "performers": [
+    "mdeff"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:johnny-law",
+   "name": "Johnny Law",
+   "key": "johnny-law",
+   "performers": [
+    "johnny-law"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:loki-and-steez",
+   "name": "Loki & Steez",
+   "key": "loki-and-steez",
+   "performers": [
+    "loki-and-steez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:pulse-regime",
+   "name": "Pulse Regime",
+   "key": "pulse-regime",
+   "performers": [
+    "pulse-regime"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:snstr",
+   "name": "SNSTR",
+   "key": "snstr",
+   "performers": [
+    "snstr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:sosay",
+   "name": "Sosay",
+   "key": "sosay",
+   "performers": [
+    "sosay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2018:toothpick",
+   "name": "Toothpick",
+   "key": "toothpick",
+   "performers": [
+    "toothpick"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/das-energi-2018",
+   "title": "Das Energi 2018 Lineup - Aug 17 - 18, 2018",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "d7f0a6c3f37bb820e147249a40e187c9d431ff035fccdda851678ba618797d05",
+   "bytes": 1153
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/das-energi-2018",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d7f0a6c3f37bb820e147249a40e187c9d431ff035fccdda851678ba618797d05"
+   }
+  ]
+ }
+}
