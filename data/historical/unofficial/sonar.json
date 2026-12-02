@@ -1,0 +1,201 @@
+{
+  "sonar-2025": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2025",
+    "year": 2025,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-06-12",
+        "Thursday"
+      ],
+      [
+        "2025-06-13",
+        "Friday"
+      ],
+      [
+        "2025-06-14",
+        "Saturday"
+      ]
+    ]
+  },
+  "sonar-2024": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2024",
+    "year": 2024,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-06-13",
+        "Thursday"
+      ],
+      [
+        "2024-06-14",
+        "Friday"
+      ],
+      [
+        "2024-06-15",
+        "Saturday"
+      ]
+    ]
+  },
+  "sonar-2023": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2023",
+    "year": 2023,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-06-15",
+        "Thursday"
+      ],
+      [
+        "2023-06-16",
+        "Friday"
+      ],
+      [
+        "2023-06-17",
+        "Saturday"
+      ]
+    ]
+  },
+  "sonar-2015": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2015",
+    "year": 2015,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2015-06-18",
+        "Thursday"
+      ],
+      [
+        "2015-06-19",
+        "Friday"
+      ],
+      [
+        "2015-06-20",
+        "Saturday"
+      ]
+    ]
+  },
+  "sonar-2014": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2014",
+    "year": 2014,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2014-06-12",
+        "Thursday"
+      ],
+      [
+        "2014-06-13",
+        "Friday"
+      ],
+      [
+        "2014-06-14",
+        "Saturday"
+      ]
+    ]
+  },
+  "sonar-2013": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2013",
+    "year": 2013,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2013-06-13",
+        "Thursday"
+      ],
+      [
+        "2013-06-14",
+        "Friday"
+      ],
+      [
+        "2013-06-15",
+        "Saturday"
+      ]
+    ]
+  },
+  "sonar-2012": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2012",
+    "year": 2012,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2012-06-14",
+        "Thursday"
+      ],
+      [
+        "2012-06-15",
+        "Friday"
+      ],
+      [
+        "2012-06-16",
+        "Saturday"
+      ]
+    ]
+  },
+  "sonar-2011": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2011",
+    "year": 2011,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2011-06-16",
+        "Thursday"
+      ],
+      [
+        "2011-06-17",
+        "Friday"
+      ],
+      [
+        "2011-06-18",
+        "Saturday"
+      ]
+    ]
+  },
+  "sonar-2010": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2010",
+    "year": 2010,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2010-06-17",
+        "Thursday"
+      ],
+      [
+        "2010-06-18",
+        "Friday"
+      ],
+      [
+        "2010-06-19",
+        "Saturday"
+      ]
+    ]
+  }
+}

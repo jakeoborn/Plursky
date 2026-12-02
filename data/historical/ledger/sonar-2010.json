@@ -1,0 +1,53 @@
+{
+  "id": "sonar-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "altafidelidad.org",
+    "url": "https://www.altafidelidad.org/sonar-2010-horarios/",
+    "title": "Sónar 2010: horarios",
+    "publisher": "AltaFidelidad.org",
+    "published": "2010-05-20",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "57b7aa2a399a354cfb0c34c7b8a0437a0211deedff4ad6873033cc207a4993ea",
+    "bytes": 7875
+  },
+  "printed": {
+    "days": {
+      "1": "JUEVES 17",
+      "2": "VIERNES 18",
+      "3": "SÁBADO 19"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sonar",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-06-17..2010-06-19",
+    "evidence": "https://www.catalannews.com/culture/item/the-sonar-festival-europes-cathedral-of-electronic-music",
+    "published": "2010-06-23"
+  },
+  "note": "AltaFidelidad's copy of the festival's day-by-day, stage-by-stage timetable for Barcelona as released on 20 May 2010; later changes are not shown, and its slot times and label tags are not used. A showcase it prints under a stage keeps that stage, an act repeated on the same stage and day is listed once, and the Sónar Galicia programme printed below it is left out.",
+  "verified": {
+    "billings": 127,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Sonar Village",
+    "Sonar Dome",
+    "Sonar Hall",
+    "Sonar Complex",
+    "Sónar Auditori – CCCB",
+    "Planetari CosmoCaixa",
+    "Nit Grec-Sónar (Teatre Grec)",
+    "L’Auditori",
+    "Sonar Club",
+    "Sonar Pub",
+    "Sonar Lab"
+  ],
+  "dropped": []
+}
