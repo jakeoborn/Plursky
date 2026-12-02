@@ -1,0 +1,231 @@
+{
+ "id": "das-energi-2019",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2019",
+ "year": 2019,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-08-16",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-08-17",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "das-energi-2019:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:gud-vibrations",
+   "name": "Gud Vibrations",
+   "key": "gud-vibrations",
+   "performers": [
+    "gud-vibrations"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:lane-8",
+   "name": "Lane 8",
+   "key": "lane-8",
+   "performers": [
+    "lane-8"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:phaseone",
+   "name": "PhaseOne",
+   "key": "phaseone",
+   "performers": [
+    "phaseone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:figure",
+   "name": "Figure",
+   "key": "figure",
+   "performers": [
+    "figure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:g-rex",
+   "name": "G-Rex",
+   "key": "g-rex",
+   "performers": [
+    "g-rex"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:i-o",
+   "name": "i_o",
+   "key": "i-o",
+   "performers": [
+    "i-o"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:lick",
+   "name": "Lick",
+   "key": "lick",
+   "performers": [
+    "lick"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:fransis-derelle",
+   "name": "Fransis Derelle",
+   "key": "fransis-derelle",
+   "performers": [
+    "fransis-derelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:option4",
+   "name": "option4",
+   "key": "option4",
+   "performers": [
+    "option4"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2019:notaker",
+   "name": "Notaker",
+   "key": "notaker",
+   "performers": [
+    "notaker"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2019/05/21/das-energi-2019-lineup/",
+   "title": "Das Energi Festival Delivers Explosive Lineup for 2019 Edition",
+   "publisher": "EDM Identity",
+   "published": "2019-05-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "7f9917928278a75602a57ec5cf7008ef1737d899b6d556f0e3cfc8cede938d88",
+   "bytes": 1539
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2019/05/21/das-energi-2019-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "7f9917928278a75602a57ec5cf7008ef1737d899b6d556f0e3cfc8cede938d88"
+   }
+  ]
+ }
+}

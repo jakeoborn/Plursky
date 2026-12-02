@@ -1,0 +1,277 @@
+{
+ "id": "day-zero-tulum-2012",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2012",
+ "year": 2012,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-12-20",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2012-12-21",
+   "label": "Friday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "day-zero-tulum-2012:stage-1",
+   "name": "Stage 1"
+  }
+ ],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2012:3d-massive-attack-vs-james-lavelle-unkle",
+   "name": "3D (Massive Attack) vs James Lavelle (UNKLE)",
+   "key": "3d-massive-attack-vs-james-lavelle-unkle",
+   "performers": [
+    "3d-massive-attack-vs-james-lavelle-unkle"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:acid-pauli",
+   "name": "Acid Pauli",
+   "key": "acid-pauli",
+   "performers": [
+    "acid-pauli"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:amirali-live",
+   "name": "Amirali (live)",
+   "key": "amirali-live",
+   "performers": [
+    "amirali-live"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:francesca-lombardo",
+   "name": "Francesca Lombardo",
+   "key": "francesca-lombardo",
+   "performers": [
+    "francesca-lombardo"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:fur-coat",
+   "name": "Fur Coat",
+   "key": "fur-coat",
+   "performers": [
+    "fur-coat"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:infinity-ink-live",
+   "name": "Infinity Ink (live)",
+   "key": "infinity-ink-live",
+   "performers": [
+    "infinity-ink-live"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:maayan-nidam",
+   "name": "Maayan Nidam",
+   "key": "maayan-nidam",
+   "performers": [
+    "maayan-nidam"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:matias-aguayo-live",
+   "name": "Matias Aguayo (live)",
+   "key": "matias-aguayo-live",
+   "performers": [
+    "matias-aguayo-live"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:metrika",
+   "name": "Metrika",
+   "key": "metrika",
+   "performers": [
+    "metrika"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:shaun-reeves",
+   "name": "Shaun Reeves",
+   "key": "shaun-reeves",
+   "performers": [
+    "shaun-reeves"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:subb-an",
+   "name": "Subb-an",
+   "key": "subb-an",
+   "performers": [
+    "subb-an"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:totally-enormous-extinct-dinosaurs-live",
+   "name": "Totally Enormous Extinct Dinosaurs (live)",
+   "key": "totally-enormous-extinct-dinosaurs-live",
+   "performers": [
+    "totally-enormous-extinct-dinosaurs-live"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:thugfucker",
+   "name": "Thugfucker",
+   "key": "thugfucker",
+   "performers": [
+    "thugfucker"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2012:trentem-ller",
+   "name": "Trentemøller",
+   "key": "trentem-ller",
+   "performers": [
+    "trentem-ller"
+   ],
+   "appearances": [
+    {
+     "stageId": "day-zero-tulum-2012:stage-1"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "vice.com",
+   "url": "https://www.vice.com/en/article/end-your-pointless-existence-at-the-day-zero-music-festival/",
+   "title": "End Your Pointless Existence at the Day Zero Music Festival",
+   "publisher": "Noisey (Vice)",
+   "published": "2012-12-14",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "3517b33e2650d2718d4dd45686c7d591e7897cfd6afb462790fe675ef993f5f3",
+   "bytes": 2716
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.vice.com/en/article/end-your-pointless-existence-at-the-day-zero-music-festival/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "3517b33e2650d2718d4dd45686c7d591e7897cfd6afb462790fe675ef993f5f3"
+   }
+  ]
+ }
+}

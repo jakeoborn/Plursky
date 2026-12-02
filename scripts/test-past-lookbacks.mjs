@@ -67,10 +67,24 @@ ok(stubs.length >= 6, `expected the gated stubs in the registry, found ${stubs.l
 ok(qualified.length >= 1, "no gated stub has a past edition in the library; this gate would pass vacuously");
 
 // ── 1. the /f/ pages ──
+let partial = 0;
 for (const f of REG) {
   const id = f.config.id, html = readFileSync(join(ROOT, `f/${id}/index.html`), "utf8");
   const listed = pastEditionsFor(id);
   ok(listed.every(e => e.year < yearOf(id)), `/f/${id}/ lists an edition from its own year or later: ${listed.map(e => e.id).join(", ")}`);
+  // A source that listed only part of the census's run must say so on the
+  // page, read straight from the ledger (not from pastEditionsFor, which is the
+  // code under test): "Jan 11, 2014" alone passes one day off as the whole run.
+  for (const e of listed) {
+    const lf = join(ROOT, "data/historical/ledger", `${e.id}.json`);
+    const empty = existsSync(lf) ? (JSON.parse(readFileSync(lf, "utf8")).emptyDays || []).length : 0;
+    // The past-years row, or the look-back panel's date line when it leads.
+    const li = (new RegExp(`<li><a href="/\\?tab=past&amp;edition=${e.id}">[^\\n]*`).exec(html) || [])[0]
+      || html.split("\n").find(l => l.includes(`chip-past">Past edition</span>${e.name} · `)) || "";
+    const n = H(`editions/${e.id}.json`).days.length, note = `(the source listed ${n} of the ${n + empty} days)`;
+    ok(empty ? li.includes(note) : !li.includes("(the source listed"), `/f/${id}/ ${e.id}: ${empty ? `missing "${note}"` : "claims a partial source with no empty day"}`);
+    if (empty) partial++;
+  }
   const lb = !f.available ? lookBackOf(id) : null;
   const section = (/<section class="lookback"[\s\S]*?<\/section>/.exec(html) || [])[0];
   if (!lb) { ok(!section, `/f/${id}/ has a look-back panel but no qualified past edition`); continue; }
@@ -284,4 +298,4 @@ try {
   server.kill("SIGTERM");
 }
 if (fails.length) { fails.forEach(f => console.error(`  ✗ ${f}`)); console.error(`  ${fails.length} of ${checks} past look-back checks failed`); process.exit(1); }
-console.log(`  ✓ Past look-backs: ${qualified.length} of ${stubs.length} gated stubs open a past edition (${qualified.map(f => f.config.id).join(", ")}), ${unqualified.length} stay gated, ${checks} checks`);
+console.log(`  ✓ Past look-backs: ${qualified.length} of ${stubs.length} gated stubs open a past edition (${qualified.map(f => f.config.id).join(", ")}), ${unqualified.length} stay gated, ${partial} partial-source past years say so, ${checks} checks`);
