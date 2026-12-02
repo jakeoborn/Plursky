@@ -1,0 +1,181 @@
+{
+ "id": "electric-love-2013",
+ "festivalId": "electric-love",
+ "name": "Electric Love 2013",
+ "year": 2013,
+ "timezone": "Europe/Vienna",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-07-12",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2013-07-13",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2013-07-14",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "electric-love-2013:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:dyro",
+   "name": "Dyro",
+   "key": "dyro",
+   "performers": [
+    "dyro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:moonbootica",
+   "name": "Moonbootica",
+   "key": "moonbootica",
+   "performers": [
+    "moonbootica"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2013:joachim-garraud",
+   "name": "Joachim Garraud",
+   "key": "joachim-garraud",
+   "performers": [
+    "joachim-garraud"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "de.wikipedia.org",
+   "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+   "title": "Electric Love",
+   "publisher": "Wikipedia (de)",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a",
+   "bytes": 11288
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a"
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "crssd-fall-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/crssd-festival-2025-2",
+    "title": "CRSSD Festival 2025",
+    "publisher": "JamBase",
+    "published": "2025-05-20",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "4dee0f7f4e80cb1921acb35aa89233539087c8a5280525eea176d3bbaae6b954",
+    "bytes": 1533
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "crssd-fall",
+    "year": 2025,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2025-09-27..2025-09-28",
+    "evidence": "https://web.archive.org/web/20251013221523/https://crssdfest.com/set-times/",
+    "published": "2025-10-13"
+  },
+  "note": "JamBase festival listing for Sep 27 - 28, 2025, one list with no day split, so the edition is undated; it carries the May lineup, not the acts added later. The saved text stops after the festival's own facts box (the page's advertising for other festivals and its sign-in form are cut). ¥ØU$UK€ ¥UK1MAT$U is left out (currency signs and a non-English letter the validator refuses).",
+  "verified": {
+    "billings": 44,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

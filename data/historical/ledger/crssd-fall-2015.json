@@ -1,0 +1,37 @@
+{
+  "id": "crssd-fall-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "music.mxdwn.com",
+    "url": "https://music.mxdwn.com/2015/09/19/news/crssd-festival-2015-lineup-announced-featuring-the-flaming-lips-tv-on-the-radio-and-banks/",
+    "title": "CRSSD Festival 2015 Lineup Announced Featuring The Flaming Lips, TV On The Radio And Banks",
+    "publisher": "mxdwn Music",
+    "published": "2015-09-19",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ef59757f8b1a9b6dfc34c3a349e257a0277539b7d7ed7ef1f50038c0b7171546",
+    "bytes": 2243
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "crssd-fall",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-10-10..2015-10-11",
+    "evidence": "https://listensd.com/crssd-festival-fall-2015-waterfront-park/",
+    "published": "2015-10-13"
+  },
+  "note": "The completed lineup for the October 10 and 11 edition, printed run together in one alphabetical list with no day split, so the edition is undated.",
+  "verified": {
+    "billings": 59,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

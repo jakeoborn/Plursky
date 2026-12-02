@@ -1,0 +1,471 @@
+{
+ "id": "electric-love-2019",
+ "festivalId": "electric-love",
+ "name": "Electric Love 2019",
+ "year": 2019,
+ "timezone": "Europe/Vienna",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-07-04",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2019-07-05",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2019-07-06",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "electric-love-2019:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "electric-love-2019:club-circus",
+   "name": "Club Circus"
+  },
+  {
+   "id": "electric-love-2019:honeycomb",
+   "name": "Honeycomb"
+  }
+ ],
+ "artists": [
+  {
+   "id": "electric-love-2019:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:chocolate-puma",
+   "name": "Chocolate Puma",
+   "key": "chocolate-puma",
+   "performers": [
+    "chocolate-puma"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:maurice-west",
+   "name": "Maurice West",
+   "key": "maurice-west",
+   "performers": [
+    "maurice-west"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:kill-the-buzz",
+   "name": "Kill The Buzz",
+   "key": "kill-the-buzz",
+   "performers": [
+    "kill-the-buzz"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:nwyr",
+   "name": "NWYR",
+   "key": "nwyr",
+   "performers": [
+    "nwyr"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:tchami-x-malaa",
+   "name": "Tchami x Malaa",
+   "key": "tchami-x-malaa",
+   "performers": [
+    "tchami-x-malaa"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:slushii",
+   "name": "Slushii",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:shippo",
+   "name": "Shippo",
+   "key": "shippo",
+   "performers": [
+    "shippo"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:cesqeaux",
+   "name": "Cesqeaux",
+   "key": "cesqeaux",
+   "performers": [
+    "cesqeaux"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:garmiani",
+   "name": "Garmiani",
+   "key": "garmiani",
+   "performers": [
+    "garmiani"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:jauz",
+   "name": "Jauz",
+   "key": "jauz",
+   "performers": [
+    "jauz"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:subsurface",
+   "name": "Subsurface",
+   "key": "subsurface",
+   "performers": [
+    "subsurface"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:paul-elstak",
+   "name": "Paul Elstak",
+   "key": "paul-elstak",
+   "performers": [
+    "paul-elstak"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:salvatore-ganacci",
+   "name": "Salvatore Ganacci",
+   "key": "salvatore-ganacci",
+   "performers": [
+    "salvatore-ganacci"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:honeycomb"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:klaudia-gawlas",
+   "name": "Klaudia Gawlas",
+   "key": "klaudia-gawlas",
+   "performers": [
+    "klaudia-gawlas"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:honeycomb"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:pan-pot",
+   "name": "Pan-Pot",
+   "key": "pan-pot",
+   "performers": [
+    "pan-pot"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:honeycomb"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:honeycomb"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2019:umek",
+   "name": "Umek",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2019:honeycomb"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "de.wikipedia.org",
+   "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+   "title": "Electric Love",
+   "publisher": "Wikipedia (de)",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a",
+   "bytes": 11288
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a"
+   }
+  ]
+ }
+}

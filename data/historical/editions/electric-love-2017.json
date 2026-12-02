@@ -1,0 +1,467 @@
+{
+ "id": "electric-love-2017",
+ "festivalId": "electric-love",
+ "name": "Electric Love 2017",
+ "year": 2017,
+ "timezone": "Europe/Vienna",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-07-06",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2017-07-07",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2017-07-08",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "electric-love-2017:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "electric-love-2017:club-circus",
+   "name": "Club Circus"
+  }
+ ],
+ "artists": [
+  {
+   "id": "electric-love-2017:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:dirtcaps",
+   "name": "Dirtcaps",
+   "key": "dirtcaps",
+   "performers": [
+    "dirtcaps"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:kryder",
+   "name": "Kryder",
+   "key": "kryder",
+   "performers": [
+    "kryder"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:lny-tnz",
+   "name": "LNY TNZ",
+   "key": "lny-tnz",
+   "performers": [
+    "lny-tnz"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:shapov",
+   "name": "Shapov",
+   "key": "shapov",
+   "performers": [
+    "shapov"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:project-one",
+   "name": "Project One",
+   "key": "project-one",
+   "performers": [
+    "project-one"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:chase-and-status-dj-set",
+   "name": "Chase & Status Dj Set",
+   "key": "chase-and-status-dj-set",
+   "performers": [
+    "chase-and-status-dj-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:the-prophet",
+   "name": "The Prophet",
+   "key": "the-prophet",
+   "performers": [
+    "the-prophet"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:subsurface",
+   "name": "Subsurface",
+   "key": "subsurface",
+   "performers": [
+    "subsurface"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:paul-elstak",
+   "name": "Paul Elstak",
+   "key": "paul-elstak",
+   "performers": [
+    "paul-elstak"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:pendulum-dj-set",
+   "name": "Pendulum (DJ Set)",
+   "key": "pendulum-dj-set",
+   "performers": [
+    "pendulum-dj-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:technoboy",
+   "name": "Technoboy",
+   "key": "technoboy",
+   "performers": [
+    "technoboy"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2017:umek",
+   "name": "Umek",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2017:club-circus"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "de.wikipedia.org",
+   "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+   "title": "Electric Love",
+   "publisher": "Wikipedia (de)",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a",
+   "bytes": 11288
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a"
+   }
+  ]
+ }
+}

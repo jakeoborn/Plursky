@@ -1,0 +1,40 @@
+{
+  "id": "electric-love-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/electric-love-festival-2023",
+    "title": "Electric Love 2023 Lineup - Jul 5 - 8, 2023",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "78474fe0190c34dcbd9d27360c6306677e860abee9d6265d0ef040a881db257b",
+    "bytes": 2792
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 6, 2023",
+      "2": "Jul 7, 2023",
+      "3": "Jul 8, 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-07-06..2023-07-08",
+    "evidence": "https://salzburg.orf.at/stories/3215172/",
+    "published": "2023-07-09"
+  },
+  "note": "JamBase festival listing page with the lineup by day; no publication date. The 8 acts it lists for Jul 5 (the warm-up party before the census run) are left out.",
+  "verified": {
+    "billings": 146,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
