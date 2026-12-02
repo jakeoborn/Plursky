@@ -1,0 +1,414 @@
+{
+ "id": "kappa-futurfestival-2017",
+ "festivalId": "kappa-futurfestival",
+ "name": "Kappa FuturFestival 2017",
+ "year": 2017,
+ "timezone": "Europe/Rome",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-07-08",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2017-07-09",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "kappa-futurfestival-2017:jagermeister-stage",
+   "name": "Jägermeister Stage"
+  },
+  {
+   "id": "kappa-futurfestival-2017:burn-stage",
+   "name": "Burn Stage"
+  },
+  {
+   "id": "kappa-futurfestival-2017:house-stage",
+   "name": "House Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "kappa-futurfestival-2017:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:ilario-alicante",
+   "name": "Ilario Alicante",
+   "key": "ilario-alicante",
+   "performers": [
+    "ilario-alicante"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:sasha-and-john-digweed",
+   "name": "Sasha & John Digweed",
+   "key": "sasha-and-john-digweed",
+   "performers": [
+    "sasha-and-john-digweed"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:honey-dijon",
+   "name": "Honey Dijon",
+   "key": "honey-dijon",
+   "performers": [
+    "honey-dijon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:jackmaster",
+   "name": "Jackmaster",
+   "key": "jackmaster",
+   "performers": [
+    "jackmaster"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:the-black-madonna",
+   "name": "The Black Madonna",
+   "key": "the-black-madonna",
+   "performers": [
+    "the-black-madonna"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:seth-troxler-b2b-the-martinez-brothers",
+   "name": "Seth Troxler B2B The Martinez Brothers",
+   "key": "seth-troxler-b2b-the-martinez-brothers",
+   "performers": [
+    "seth-troxler",
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:boo-williams",
+   "name": "Boo Williams",
+   "key": "boo-williams",
+   "performers": [
+    "boo-williams"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:house-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:glenn-underground",
+   "name": "Glenn Underground",
+   "key": "glenn-underground",
+   "performers": [
+    "glenn-underground"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:house-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:masters-at-work",
+   "name": "Masters at Work",
+   "key": "masters-at-work",
+   "performers": [
+    "masters-at-work"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "kappa-futurfestival-2017:house-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:marcel-dettmann",
+   "name": "Marcel Dettmann",
+   "key": "marcel-dettmann",
+   "performers": [
+    "marcel-dettmann"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:tale-of-us",
+   "name": "Tale of US",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:ame-live",
+   "name": "Âme (live)",
+   "key": "ame-live",
+   "performers": [
+    "ame-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:carola-pisaturo",
+   "name": "Carola Pisaturo",
+   "key": "carola-pisaturo",
+   "performers": [
+    "carola-pisaturo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:mano-le-tough",
+   "name": "Mano Le Tough",
+   "key": "mano-le-tough",
+   "performers": [
+    "mano-le-tough"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:burn-stage"
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:body-and-soul",
+   "name": "Body & Soul",
+   "key": "body-and-soul",
+   "performers": [
+    "body-and-soul"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "kappa-futurfestival-2017:house-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "lostingroove.com",
+   "url": "https://lostingroove.com/2017/06/21/kappa-futurfestival-2017-le-informazioni-sulla-line-up-completa-e-progetti-speciali/",
+   "title": "Kappa FuturFestival 2017 – Le informazioni sulla line up completa e progetti speciali",
+   "publisher": "Lost In Groove",
+   "published": "2017-06-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "e689b06dd7f46409ef6fe0e9144cb9bac8ae2477d44b493994182a3e28797725",
+   "bytes": 2913
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://lostingroove.com/2017/06/21/kappa-futurfestival-2017-le-informazioni-sulla-line-up-completa-e-progetti-speciali/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "e689b06dd7f46409ef6fe0e9144cb9bac8ae2477d44b493994182a3e28797725"
+   }
+  ]
+ }
+}

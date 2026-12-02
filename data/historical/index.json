@@ -4810,6 +4810,398 @@
    }
   },
   {
+   "id": "kappa-futurfestival-2025",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2025",
+   "year": 2025,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "billboard.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-07-04",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-07-05",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-07-06",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 104,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2024",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2024",
+   "year": 2024,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "insidemusic.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-07-05",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-07-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-07-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 94,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2023",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2023",
+   "year": 2023,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tgcom24.mediaset.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-30",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-07-01",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-07-02",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 94,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2022",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2022",
+   "year": 2022,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "billboard.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-07-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-07-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-07-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 61,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2019",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2019",
+   "year": 2019,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "exhimusic.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-07-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2019-07-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 41,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2018",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2018",
+   "year": 2018,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "lapresse.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-07-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2018-07-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 43,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2017",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2017",
+   "year": 2017,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "lostingroove.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-07-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-07-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 25,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2016",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2016",
+   "year": 2016,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rockambula.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-07-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2016-07-10",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 23,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2015",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2015",
+   "year": 2015,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "radiowebitalia.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-07-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2015-07-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 2,
+    "artists": 28,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2014",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2014",
+   "year": 2014,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rockon.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-07-05",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-07-06",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 35,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2013",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2013",
+   "year": 2013,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mole24.it",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-07-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2013-07-14",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 17,
+    "sets": 0
+   }
+  },
+  {
+   "id": "kappa-futurfestival-2012",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2012",
+   "year": 2012,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "soundsblog.it",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-06-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2012-07-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 16,
+    "sets": 0
+   }
+  },
+  {
    "id": "lightning-in-a-bottle-2025",
    "festivalId": "lightning-in-a-bottle",
    "festivalName": "Lightning in a Bottle",
@@ -7290,6 +7682,346 @@
    }
   },
   {
+   "id": "medusa-2025",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2025",
+   "year": 2025,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "houseandujar.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-08-07",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-08-08",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-08-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2025-08-10",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 152,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2024",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2024",
+   "year": 2024,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-08-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-08-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-08-11",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 154,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2023",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2023",
+   "year": 2023,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-08-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-08-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-08-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 135,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2022",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2022",
+   "year": 2022,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-08-12",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 43,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2019",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2019",
+   "year": 2019,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "lasprovincias.es",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-08-11",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 119,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2018",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2018",
+   "year": 2018,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-08-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-08-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 54,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2017",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2017",
+   "year": 2017,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-08-10",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2017-08-11",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2017-08-12",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 73,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2016",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2016",
+   "year": 2016,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-08-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-08-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2016-08-14",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 139,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2015",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2015",
+   "year": 2015,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-08-14",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-08-15",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 60,
+    "sets": 0
+   }
+  },
+  {
+   "id": "medusa-2014",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2014",
+   "year": 2014,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-08-16",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 41,
+    "sets": 0
+   }
+  },
+  {
    "id": "movement-2025",
    "festivalId": "movement",
    "festivalName": "Movement",
@@ -8537,6 +9269,320 @@
     "stages": 5,
     "artists": 55,
     "sets": 55
+   }
+  },
+  {
+   "id": "parookaville-2025",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2025",
+   "year": 2025,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festivalviewer.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-07-18",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-07-19",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-07-20",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 13,
+    "artists": 242,
+    "sets": 0
+   }
+  },
+  {
+   "id": "parookaville-2024",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2024",
+   "year": 2024,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-07-19",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-07-20",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-07-21",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 227,
+    "sets": 0
+   }
+  },
+  {
+   "id": "parookaville-2023",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2023",
+   "year": 2023,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festivalviewer.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-07-21",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-07-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-07-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 235,
+    "sets": 0
+   }
+  },
+  {
+   "id": "parookaville-2022",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2022",
+   "year": 2022,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festivalviewer.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-07-22",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-07-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-07-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 215,
+    "sets": 0
+   }
+  },
+  {
+   "id": "parookaville-2019",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2019",
+   "year": 2019,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festivalviewer.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-07-19",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-07-20",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-07-21",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 235,
+    "sets": 0
+   }
+  },
+  {
+   "id": "parookaville-2018",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2018",
+   "year": 2018,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festivalviewer.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-07-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-07-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-07-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 12,
+    "artists": 242,
+    "sets": 0
+   }
+  },
+  {
+   "id": "parookaville-2017",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2017",
+   "year": 2017,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festivalviewer.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-07-21",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-07-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-07-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 9,
+    "artists": 194,
+    "sets": 0
+   }
+  },
+  {
+   "id": "parookaville-2016",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2016",
+   "year": 2016,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festivalviewer.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-07-15",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-07-16",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 144,
+    "sets": 0
+   }
+  },
+  {
+   "id": "parookaville-2015",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2015",
+   "year": 2015,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "festivalviewer.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-07-17",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-07-18",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 90,
+    "sets": 0
    }
   },
   {

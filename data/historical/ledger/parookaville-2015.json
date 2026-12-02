@@ -1,0 +1,46 @@
+{
+  "id": "parookaville-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "festivalviewer.com",
+    "url": "https://festivalviewer.com/parookaville/lineup/2015",
+    "title": "Line-Up 2015 — Parookaville · festivalviewer.com",
+    "publisher": "Festival Viewer (festivalviewer.com)",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "71ae5be50e0b4db9ef1233a24218f1deff1b2a8e65f324588df98ad711f97543",
+    "bytes": 15552
+  },
+  "printed": {
+    "days": {
+      "1": "17 July | Friday",
+      "2": "18 July | Saturday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "parookaville",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-07-17..2015-07-18",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Parookaville&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-04T05:35:42Z rev 1383693571"
+  },
+  "note": "Community-sourced festival database table of every set (stage, date, time); the site says its data may not be fully accurate. Times are not used. Sets after midnight are dated with the festival night they belong to. Pre-party and arrival-day sets outside the festival days, and non-music items (ceremonies, comedy, games, contests, fitness shows, surprise slots) are left out.",
+  "verified": {
+    "billings": 90,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Cloud Factory",
+    "Gauloises-Stage",
+    "Mainstage",
+    "Power Plant",
+    "Tapuya Stage",
+    "Time Lab"
+  ],
+  "dropped": []
+}

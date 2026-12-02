@@ -1,0 +1,42 @@
+{
+  "id": "medusa-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Medusa_Sunbeach_Festival",
+    "title": "Medusa Sunbeach Festival",
+    "publisher": "Wikipedia (es)",
+    "published": "2026-11-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "5b83662f42ea8ff6ee4cc9f4361c086668083e70a159db018027baeba0a969cf",
+    "bytes": 65051
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "medusa",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-08-10..2018-08-12",
+    "evidence": "https://wikiedm.com/medusa-sunbeach-festival-la-electronica/",
+    "published": "2018-08-21"
+  },
+  "note": "Spanish Wikipedia article on the festival, whose table for 2018 lists the main acts by stage without days; the Area 51 stage named in its editions table has no acts listed, so the lineup is partial.",
+  "verified": {
+    "billings": 54,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage (Invaders)",
+    "Techno Stage",
+    "Beach Club",
+    "Symphony"
+  ],
+  "dropped": []
+}

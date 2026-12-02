@@ -1,0 +1,47 @@
+{
+  "id": "medusa-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dodmagazine.es",
+    "url": "https://www.dodmagazine.es/medusa-sunbeach-2015-cartel-por-dias/",
+    "title": "Medusa Sunbeach 2015 - Cartel por días",
+    "publisher": "DOD Magazine",
+    "published": "2015-08-05",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "a30a316c29a3c698b9eaf0d4c475a16b3d11dad9576616c4dc73dcdab6793711",
+    "bytes": 1602
+  },
+  "printed": {
+    "days": {
+      "2": "Viernes",
+      "3": "Sábado"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "medusa",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-08-13..2015-08-15",
+    "evidence": "https://www.europapress.es/comunitat-valenciana/noticia-medusa-sunbeach-festival-deja-impacto-tres-millones-euros-cullera-20150817172129.html",
+    "published": "2015-08-17"
+  },
+  "note": "DOD Magazine article a week before the festival printing the lineup by day for the indie, techno and EDM zones only; the Remember zone and the Thursday opening party are not listed, so the lineup is partial.",
+  "emptyDays": [
+    "2015-08-13"
+  ],
+  "verified": {
+    "billings": 60,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "ZONA INDIE",
+    "ZONA TECHNO",
+    "ZONA EDM"
+  ],
+  "dropped": []
+}

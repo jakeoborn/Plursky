@@ -1,0 +1,51 @@
+{
+  "id": "parookaville-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "festivalviewer.com",
+    "url": "https://festivalviewer.com/parookaville/lineup/2022",
+    "title": "Line-Up 2022 — Parookaville · festivalviewer.com",
+    "publisher": "Festival Viewer (festivalviewer.com)",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "43f3acfbeee9f5e0a768e163aa3eef180ad424f2546a9c2c1bc478c32e166b3d",
+    "bytes": 40617
+  },
+  "printed": {
+    "days": {
+      "1": "22 July | Friday",
+      "2": "23 July | Saturday",
+      "3": "24 July | Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "parookaville",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-07-22..2022-07-24",
+    "evidence": "https://de.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Parookaville&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-09T22:31:31Z rev 272028857"
+  },
+  "note": "Community-sourced festival database table of every set (stage, date, time); the site says its data may not be fully accurate. Times are not used. Sets after midnight are dated with the festival night they belong to. Pre-party and arrival-day sets outside the festival days, and non-music items (ceremonies, comedy, games, contests, fitness shows, surprise slots) are left out.",
+  "verified": {
+    "billings": 215,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Bill's Factory",
+    "Brainwash",
+    "Casa Bacardi",
+    "Cloud Factory",
+    "Desert Valley Stage",
+    "Mainstage",
+    "Penny DJ Tower",
+    "Power Plant",
+    "Time Lab",
+    "Wacky Shack"
+  ],
+  "dropped": []
+}

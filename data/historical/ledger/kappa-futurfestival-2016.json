@@ -1,0 +1,40 @@
+{
+  "id": "kappa-futurfestival-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "rockambula.com",
+    "url": "https://www.rockambula.com/kappa-futurfestival-2016/",
+    "title": "Kappa FuturFestival | l’edizione 2016 a Torino il 9 e il 10 luglio",
+    "publisher": "Rockambula",
+    "published": "2016-06-21",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "c5ae3bffa76445f3401a58e96708c1fa96de331112689fa570a177b9e683beea",
+    "bytes": 1399
+  },
+  "printed": {
+    "days": {
+      "1": "DAY 1 – Sabato 9 Luglio",
+      "2": "DAY 2 – Domenica 10 Luglio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-07-09..2016-07-10",
+    "evidence": "https://www.torinoggi.it/2016/07/14/leggi-notizia/argomenti/eventi-11/articolo/kappa-futurfestival-40-mila-le-presenze-nei-due-giorni-del-festival.html",
+    "published": "2016-07-14"
+  },
+  "note": "Rockambula article printing the headline acts by day, as announced on 21 June 2016; the festival billed about 40 DJs, so local support acts are missing and later changes are not shown. No stages printed; group billings are kept as one act with their members in brackets, as printed.",
+  "verified": {
+    "billings": 23,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

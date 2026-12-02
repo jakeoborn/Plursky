@@ -1,0 +1,74 @@
+{
+  "id": "medusa-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/medusa-festival-2022",
+    "title": "Medusa Festival 2022 Lineup - Aug 10 - 15, 2022",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e7b5b84e5de9f79b30171bfe87816fbec45dcca134c701be769bf144baa3a2c4",
+    "bytes": 2518
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 12, 2022",
+      "2": "Aug 13, 2022",
+      "3": "Aug 14, 2022"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "medusa",
+    "year": 2022,
+    "lifecycle": "partly_canceled",
+    "dates": "2022-08-12..2022-08-14",
+    "evidence": "https://efe.com/cultura/2022-09-15/el-medusa-festival-abre-este-viernes-el-plazo-de-devolucion-de-entradas-y-abonos/",
+    "published": "2022-09-15"
+  },
+  "note": "JamBase festival listing of the billed lineup by date, with no stages; the page carries no publish date. Acts listed for Aug 10 and 11 (pre-party days) are left out. Only Friday 12 August ran: a downburst toppled structures around 4am that night, during Friday's sets, and Saturday and Sunday were called off, so their billed acts are dropped.",
+  "cancelledDays": [
+    {
+      "date": "2022-08-13",
+      "weekday": "Saturday",
+      "reason": "storm damage and a fatal accident",
+      "quote": "debía haberse celebrado del 12 al 14 de agosto pero se suspendió tras la tragedia ocurrida la primera madrugada de conciertos",
+      "source": {
+        "url": "https://efe.com/cultura/2022-09-15/el-medusa-festival-abre-este-viernes-el-plazo-de-devolucion-de-entradas-y-abonos/",
+        "site": "efe.com",
+        "title": "El Medusa Festival abre este viernes el plazo de devolución de entradas y abonos",
+        "publisher": "EFE",
+        "published": "2022-09-15",
+        "fetchedAt": "2026-12-02",
+        "sha256": "4631d08c0b264f8556c1050fe2454f849ddb386bd83fcd01f1b1563f7e4e2cc5"
+      },
+      "dropped": 48
+    },
+    {
+      "date": "2022-08-14",
+      "weekday": "Sunday",
+      "reason": "storm damage and a fatal accident",
+      "quote": "debía haberse celebrado del 12 al 14 de agosto pero se suspendió tras la tragedia ocurrida la primera madrugada de conciertos",
+      "source": {
+        "url": "https://efe.com/cultura/2022-09-15/el-medusa-festival-abre-este-viernes-el-plazo-de-devolucion-de-entradas-y-abonos/",
+        "site": "efe.com",
+        "title": "El Medusa Festival abre este viernes el plazo de devolución de entradas y abonos",
+        "publisher": "EFE",
+        "published": "2022-09-15",
+        "fetchedAt": "2026-12-02",
+        "sha256": "4631d08c0b264f8556c1050fe2454f849ddb386bd83fcd01f1b1563f7e4e2cc5"
+      },
+      "dropped": 46
+    }
+  ],
+  "verified": {
+    "billings": 43,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
