@@ -1,0 +1,687 @@
+{
+ "id": "lightning-in-a-bottle-2025",
+ "festivalId": "lightning-in-a-bottle",
+ "name": "Lightning in a Bottle 2025",
+ "year": 2025,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-05-21",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2025-05-22",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2025-05-23",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2025-05-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2025-05-25",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lightning-in-a-bottle-2025:ahadadream",
+   "name": "AHADADREAM",
+   "key": "ahadadream",
+   "performers": [
+    "ahadadream"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:amaarae",
+   "name": "Amaarae",
+   "key": "amaarae",
+   "performers": [
+    "amaarae"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:andreasone-and-fmly-bzns",
+   "name": "AndreasOne & FMLY BZNS",
+   "key": "andreasone-and-fmly-bzns",
+   "performers": [
+    "andreasone-and-fmly-bzns"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:audrey-nuna",
+   "name": "Audrey Nuna",
+   "key": "audrey-nuna",
+   "performers": [
+    "audrey-nuna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:azzecca",
+   "name": "Azzecca",
+   "key": "azzecca",
+   "performers": [
+    "azzecca"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:bianca-oblivion",
+   "name": "Bianca Oblivion",
+   "key": "bianca-oblivion",
+   "performers": [
+    "bianca-oblivion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:biianco",
+   "name": "BIIANCO",
+   "key": "biianco",
+   "performers": [
+    "biianco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:black-house-radio",
+   "name": "Black House Radio",
+   "key": "black-house-radio",
+   "performers": [
+    "black-house-radio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:bou",
+   "name": "Bou",
+   "key": "bou",
+   "performers": [
+    "bou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:brijean",
+   "name": "Brijean",
+   "key": "brijean",
+   "performers": [
+    "brijean"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:brownies-and-lemonade-all-stars",
+   "name": "Brownies & Lemonade All Stars",
+   "key": "brownies-and-lemonade-all-stars",
+   "performers": [
+    "brownies-and-lemonade-all-stars"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:cesco",
+   "name": "Cesco",
+   "key": "cesco",
+   "performers": [
+    "cesco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:channel-tres",
+   "name": "Channel Tres",
+   "key": "channel-tres",
+   "performers": [
+    "channel-tres"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:chloe-caillet",
+   "name": "Chloé Caillet",
+   "key": "chloe-caillet",
+   "performers": [
+    "chloe-caillet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:coco-and-breezy",
+   "name": "Coco & Breezy",
+   "key": "coco-and-breezy",
+   "performers": [
+    "coco-and-breezy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:dimond-saints",
+   "name": "Dimond Saints",
+   "key": "dimond-saints",
+   "performers": [
+    "dimond-saints"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:dust-and-beau",
+   "name": "Dust and Beau",
+   "key": "dust-and-beau",
+   "performers": [
+    "dust-and-beau"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:eli-and-fur",
+   "name": "Eli & Fur",
+   "key": "eli-and-fur",
+   "performers": [
+    "eli-and-fur"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:episcool",
+   "name": "EPISCOOL",
+   "key": "episcool",
+   "performers": [
+    "episcool"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:flowdan",
+   "name": "Flowdan",
+   "key": "flowdan",
+   "performers": [
+    "flowdan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:four-tet",
+   "name": "Four Tet",
+   "key": "four-tet",
+   "performers": [
+    "four-tet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:francis-mercier",
+   "name": "Francis Mercier",
+   "key": "francis-mercier",
+   "performers": [
+    "francis-mercier"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:girl-math-vnssa-and-nala",
+   "name": "Girl Math (VNSSA & NALA)",
+   "key": "girl-math-vnssa-and-nala",
+   "performers": [
+    "girl-math-vnssa-and-nala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:gru-di",
+   "name": "Gru.di",
+   "key": "gru-di",
+   "performers": [
+    "gru-di"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:hybrid-minds",
+   "name": "Hybrid Minds",
+   "key": "hybrid-minds",
+   "performers": [
+    "hybrid-minds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:interplanetary-criminal",
+   "name": "Interplanetary Criminal",
+   "key": "interplanetary-criminal",
+   "performers": [
+    "interplanetary-criminal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:jade-cicada",
+   "name": "Jade Cicada",
+   "key": "jade-cicada",
+   "performers": [
+    "jade-cicada"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:jaguar",
+   "name": "Jaguar",
+   "key": "jaguar",
+   "performers": [
+    "jaguar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:jamie-xx",
+   "name": "Jamie xx",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:jo-jones",
+   "name": "Jo Jones",
+   "key": "jo-jones",
+   "performers": [
+    "jo-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:joy-orbison",
+   "name": "Joy Orbison",
+   "key": "joy-orbison",
+   "performers": [
+    "joy-orbison"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:just-her",
+   "name": "Just Her",
+   "key": "just-her",
+   "performers": [
+    "just-her"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:khruangbin",
+   "name": "Khruangbin",
+   "key": "khruangbin",
+   "performers": [
+    "khruangbin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:kiasmos",
+   "name": "Kiasmos",
+   "key": "kiasmos",
+   "performers": [
+    "kiasmos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:kilimanjaro",
+   "name": "KILIMANJARO",
+   "key": "kilimanjaro",
+   "performers": [
+    "kilimanjaro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:kngsprngs",
+   "name": "KNGSPRNGS",
+   "key": "kngsprngs",
+   "performers": [
+    "kngsprngs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:kito",
+   "name": "Kito",
+   "key": "kito",
+   "performers": [
+    "kito"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:leisan",
+   "name": "LEISAN",
+   "key": "leisan",
+   "performers": [
+    "leisan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:magdalena-bay",
+   "name": "Magdalena Bay",
+   "key": "magdalena-bay",
+   "performers": [
+    "magdalena-bay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:mary-droppinz",
+   "name": "Mary Droppinz",
+   "key": "mary-droppinz",
+   "performers": [
+    "mary-droppinz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:mira",
+   "name": "Mira",
+   "key": "mira",
+   "performers": [
+    "mira"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:mntra",
+   "name": "MNTRA",
+   "key": "mntra",
+   "performers": [
+    "mntra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:monolink",
+   "name": "Monolink",
+   "key": "monolink",
+   "performers": [
+    "monolink"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:o-snap",
+   "name": "O’Snap",
+   "key": "o-snap",
+   "performers": [
+    "o-snap"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:peekaboo",
+   "name": "PEEKABOO",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:priya-ragu",
+   "name": "Priya Ragu",
+   "key": "priya-ragu",
+   "performers": [
+    "priya-ragu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:rafael",
+   "name": "Rafael",
+   "key": "rafael",
+   "performers": [
+    "rafael"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:reyna-tropical",
+   "name": "Reyna Tropical",
+   "key": "reyna-tropical",
+   "performers": [
+    "reyna-tropical"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:salute",
+   "name": "salute",
+   "key": "salute",
+   "performers": [
+    "salute"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:sama-abdulhadi",
+   "name": "Sama’ Abdulhadi",
+   "key": "sama-abdulhadi",
+   "performers": [
+    "sama-abdulhadi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:sammy-virji",
+   "name": "Sammy Virji",
+   "key": "sammy-virji",
+   "performers": [
+    "sammy-virji"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:shygirl-presents-club-shy",
+   "name": "Shygirl presents Club Shy",
+   "key": "shygirl-presents-club-shy",
+   "performers": [
+    "shygirl-presents-club-shy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:sicaria",
+   "name": "Sicaria",
+   "key": "sicaria",
+   "performers": [
+    "sicaria"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:sofia-kourtesis",
+   "name": "Sofia Kourtesis",
+   "key": "sofia-kourtesis",
+   "performers": [
+    "sofia-kourtesis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:sultan-shepard-dj-set",
+   "name": "Sultan + Shepard (DJ set)",
+   "key": "sultan-shepard-dj-set",
+   "performers": [
+    "sultan-shepard-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:syreeta",
+   "name": "SYREETA",
+   "key": "syreeta",
+   "performers": [
+    "syreeta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:taiki-nulight",
+   "name": "Taiki Nulight",
+   "key": "taiki-nulight",
+   "performers": [
+    "taiki-nulight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:tape-b",
+   "name": "TAPE B",
+   "key": "tape-b",
+   "performers": [
+    "tape-b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:the-blessed-madonna",
+   "name": "The Blessed Madonna",
+   "key": "the-blessed-madonna",
+   "performers": [
+    "the-blessed-madonna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:tinlicker",
+   "name": "Tinlicker",
+   "key": "tinlicker",
+   "performers": [
+    "tinlicker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:tinzo-jojo",
+   "name": "Tinzo + Jojo",
+   "key": "tinzo-jojo",
+   "performers": [
+    "tinzo-jojo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:underworld",
+   "name": "Underworld",
+   "key": "underworld",
+   "performers": [
+    "underworld"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2025:yaw-appiah",
+   "name": "Yaw Appiah",
+   "key": "yaw-appiah",
+   "performers": [
+    "yaw-appiah"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "liveforlivemusic.com",
+   "url": "https://liveforlivemusic.com/news/lightning-in-a-bottle-festival-2025-lineup/",
+   "title": "Lightning In A Bottle Sets 2025 Lineup: Khruangbin, John Summit, Four Tet, Channel Tres, More",
+   "publisher": "Live for Live Music",
+   "published": "2024-12-03",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "3565fc4218fb92753c3bc749e896234d8760df774300f68710caa352664f8475",
+   "bytes": 1650
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://liveforlivemusic.com/news/lightning-in-a-bottle-festival-2025-lineup/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "3565fc4218fb92753c3bc749e896234d8760df774300f68710caa352664f8475"
+   }
+  ]
+ }
+}
