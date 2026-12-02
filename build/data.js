@@ -1293,6 +1293,90 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "veld-2027",
+    officialEvent: {
+      website: "https://veld.frontgatetickets.com/",
+      observedAt: "2026-11-25"
+    },
+    name: "VELD Music Festival 2027",
+    shortName: "VELD",
+    brand: "VELD",
+    tagline: "Three days of electronic music at Downsview Park",
+    location: "Downsview Park · Toronto, ON",
+    locationShort: "Downsview Park",
+    dates: "Jul 30 – Aug 1, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://veld.frontgatetickets.com/",
+        observedAt: "2026-11-25"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#22d3ee",
+  emoji: "🍁",
+  region: "North America"
+}, {
+  config: {
+    id: "ilesoniq-2027",
+    officialEvent: {
+      website: "https://ilesoniq.com/en",
+      observedAt: "2026-11-27"
+    },
+    name: "îLESONIQ 2027",
+    shortName: "îLESONIQ",
+    brand: "îLESONIQ",
+    tagline: "Montreal's electronic music festival on Île Sainte-Hélène",
+    location: "Parc Jean-Drapeau · Montreal, QC",
+    locationShort: "Parc Jean-Drapeau",
+    dates: "Aug 7–8, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://ilesoniq.com/en",
+        observedAt: "2026-11-27"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#34d399",
+  emoji: "🏝️",
+  region: "North America"
+}, {
+  config: {
+    id: "wobbleland-2027",
+    officialEvent: {
+      website: "https://wobbleland.com/",
+      observedAt: "2026-11-27"
+    },
+    name: "Wobbleland 2027",
+    shortName: "Wobbleland",
+    brand: "Wobbleland",
+    tagline: "Two nights of bass music in downtown San Jose",
+    location: "San Jose Convention Center · San Jose, CA",
+    locationShort: "San Jose Convention Center",
+    dates: "Aug 20–21, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://wobbleland.com/",
+        observedAt: "2026-11-27"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#a3e635",
+  emoji: "🔊",
+  region: "North America"
+}, {
+  config: {
     id: "lost-lands-2026",
     officialEvent: {
       website: "https://www.lostlandsfestival.com/",
@@ -3601,6 +3685,99 @@ function applyScheduleReview(review, saved) {
   _schedOverlaysWrite(all);
   var drop = new Set(review.dropSaved || []);
   return (saved || []).filter(id => !drop.has(id));
+}
+var _SCHED_WATCH_KEY = "plursky_schedule_watch_v1";
+var SCHED_WATCH_EVERY_MS = 30 * 60000;
+var SCHED_WATCH_LEAD_MS = 30 * 86400000;
+function scheduleWatchState() {
+  try {
+    var o = JSON.parse(localStorage.getItem(_SCHED_WATCH_KEY) || "{}");
+    return o && typeof o === "object" ? o : {};
+  } catch {
+    return {};
+  }
+}
+function scheduleWatchWrite(fid, rec) {
+  var all = scheduleWatchState();
+  all[fid] = rec;
+  try {
+    localStorage.setItem(_SCHED_WATCH_KEY, JSON.stringify(all));
+  } catch {}
+}
+function scheduleWatchDue(cfg, rec, now, force) {
+  if (!cfg || cfg.startMs == null || cfg.endMs == null) return false;
+  if (now < cfg.startMs - SCHED_WATCH_LEAD_MS || now > cfg.endMs) return false;
+  if (!rec || !rec.attemptAt) return true;
+  if (force && rec.failedAt && rec.failedAt >= rec.attemptAt) return true;
+  return now - rec.attemptAt >= SCHED_WATCH_EVERY_MS;
+}
+function scheduleWatchDecide(review, rec, now) {
+  var prev = rec || {};
+  if (!review || review.error) return {
+    alert: null,
+    rec: {
+      ...prev,
+      attemptAt: now,
+      failedAt: now
+    }
+  };
+  var next = {
+    ...prev,
+    attemptAt: now,
+    checkedAt: now,
+    failedAt: null
+  };
+  if (review.upToDate) return {
+    alert: null,
+    rec: next
+  };
+  var saved = review.savedChanges.length,
+    clashes = review.clashes.length;
+  var key = review.fid + ":" + review.feedHash;
+  if (!(saved + clashes) || prev.alertedKey === key) return {
+    alert: null,
+    rec: next
+  };
+  return {
+    alert: {
+      key,
+      saved,
+      clashes,
+      cancelled: (review.dropSaved || []).length
+    },
+    rec: {
+      ...next,
+      alertedKey: key
+    }
+  };
+}
+function scheduleWatchText(alert, cfg) {
+  var name = cfg && (cfg.shortName || cfg.brand) || "The festival";
+  var parts = [];
+  if (alert.saved) parts.push(`${alert.saved} of your saved set${alert.saved === 1 ? "" : "s"} changed`);
+  if (alert.clashes) parts.push(`${alert.clashes} new clash${alert.clashes === 1 ? "" : "es"}`);
+  return {
+    title: `${name} schedule update`,
+    body: parts.join(" · ") + ". Review before anything changes."
+  };
+}
+var SCHED_WATCH_TAP_PARAM = "schedule-review";
+var _SCHED_WATCH_PENDING_KEY = "plursky_schedule_review_pending";
+function scheduleWatchTapUrl(fid) {
+  return "/?" + SCHED_WATCH_TAP_PARAM + "=" + encodeURIComponent(fid);
+}
+function scheduleWatchTapTarget(from) {
+  var fid = null;
+  try {
+    if (typeof from === "string") fid = new URL(from, "https://plursky.com").searchParams.get(SCHED_WATCH_TAP_PARAM);else fid = from && from.notification && from.notification.extra && from.notification.extra.scheduleReview;
+  } catch {
+    fid = null;
+  }
+  return typeof fid === "string" && _DATA_SETS[fid] ? fid : null;
+}
+function scheduleWatchTapRoute(target, activeFid) {
+  if (!target) return null;
+  return target === activeFid ? "open" : "switch";
 }
 function _daysFor(cfg) {
   var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

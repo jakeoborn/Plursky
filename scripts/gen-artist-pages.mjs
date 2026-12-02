@@ -33,6 +33,8 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import vm from 'node:vm';
 import { loadRegistry } from './lib/load-registry.mjs';
+import { pageEligible } from './lib/artist-pages.mjs';
+import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 
 const ROOT = process.cwd();
 const CHECK = process.argv.includes('--check');
@@ -62,19 +64,11 @@ const dayLabel = d => { const [y, m, dd] = String(d).split('-').map(Number); ret
 const clock = t => { if (!t) return ''; const [h, m] = t.split(':').map(Number); return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
 const nameOf = k => careers.artists[k]?.n || careers.names[k] || k;
 
-// Rule 2 and rule 3.
-function pageEligible(key, a) {
-  if (!a || a.pending) return { ok: false, why: 'under review' };
-  const bs = a.b.map(B);
-  const timed26 = bs.some(b => b.fest?.year === 2026 && b.start);
-  const editions = new Set(bs.map(b => b.fest?.id)).size;
-  return timed26 || editions >= 2 ? { ok: true } : { ok: false, why: 'one edition, no timed 2026 set' };
-}
-
+// Rule 2 and rule 3, shared with gen-festival-pages.mjs (scripts/lib/artist-pages.mjs).
 const keys = Object.keys(careers.artists).sort();
 const pages = [], skipped = { 'under review': 0, 'one edition, no timed 2026 set': 0 };
 for (const k of keys) {
-  const e = pageEligible(k, careers.artists[k]);
+  const e = pageEligible(careers.artists[k], careers.festivals);
   if (e.ok) pages.push(k); else skipped[e.why]++;
 }
 const onSite = new Set(pages);
@@ -110,7 +104,7 @@ function artistPage(key) {
     ? `${name} is billed at ${fest26.map(f => f.name.replace(/ 2026$/, '')).join(', ').replace(/, ([^,]*)$/, ' and $1')} in 2026.`
     : years.length
       // Count only the past editions inside the past year range; upcoming ones are named apart.
-      ? `${name} is billed at ${pastEds} past festival edition${pastEds === 1 ? '' : 's'} in Plursky's records, ${Math.min(...years)} to ${Math.max(...years)}${laterEds ? `, and ${laterEds} upcoming` : ''}.`
+      ? `${name} is billed at ${pastEds} past festival edition${pastEds === 1 ? '' : 's'} in Plursky's records, ${Math.min(...years) === Math.max(...years) ? `${pastEds === 1 ? '' : 'all '}in ${years[0]}` : `${Math.min(...years)} to ${Math.max(...years)}`}${laterEds ? `, and ${laterEds} upcoming` : ''}.`
       : `${name} is billed at ${eds} upcoming festival editions in Plursky's records.`;
 
   // 1. 2026 sets, one block per festival, with its zone and source line.
@@ -190,7 +184,7 @@ ${also.length ? `  <p class="note">Also billed as ${also.map(link).join(', ')}.<
   </div></div>
 </div></div>
 <div class="wrap">
-${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></p></footer>
+${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
 </div>
 </main>`;
   return { title, desc: intro, url, ld: [ld, crumbs], body };
@@ -198,13 +192,17 @@ ${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}<
 
 function link(k) { return onSite.has(k) ? `<a href="/artists/${esc(k)}/">${esc(nameOf(k))}</a>` : esc(nameOf(k)); }
 
+// iOS Safari's Smart App Banner, the same tag the festival pages and the home
+// page carry. It is page chrome, not page content, so the lastmod fingerprint
+// leaves it out: adding it must not restamp every page's <lastmod>.
+const APP_BANNER = appBannerMeta('web-artist') + '\n';
 function shell({ title, desc, url, ld, body }, lastmod) {
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(title)}</title>
+${APP_BANNER}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
 <meta property="og:type" content="website">
@@ -220,7 +218,7 @@ function shell({ title, desc, url, ld, body }, lastmod) {
 ${ld.map(x => `<script type="application/ld+json">\n${JSON.stringify(x, null, 2)}\n</script>`).join('\n')}
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="lnk" href="/artists/">Artists</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="lnk" href="/artists/">Artists</a><a class="btn primary" href="${appStoreHref('web-artist')}">Get the app</a></nav></div></header>
 ${body.replace('<footer><p>', `<footer>${lastmod ? `<p class="note">Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p>`)}
 </body>
 </html>
@@ -249,7 +247,7 @@ ${order.map(g => `  <section aria-labelledby="l-${g === '#' ? 'num' : g}">
 ${groups.get(g).sort((x, y) => nameOf(x).localeCompare(nameOf(y), 'en', { sensitivity: 'base' }) || x.localeCompare(y)).map(k => `      <li><a href="/artists/${esc(k)}/">${esc(nameOf(k))}</a></li>`).join('\n')}
     </ul>
   </section>`).join('\n')}
-  <footer><p><a href="/welcome/#festivals">All festivals</a> · <a href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></p></footer>
+  <footer><p><a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
 </div>
 </main>`;
   return { title: 'Festival artists · Plursky', desc: `${pages.length} festival artists with their billings, set times where published, and festival history in Plursky's records.`,
@@ -315,7 +313,7 @@ const nextLedger = {};
 const files = new Map();
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const emitPage = (rel, model, k) => {
-  const h = hash(shell(model, null));
+  const h = hash(shell(model, null).replace(APP_BANNER, ''));
   const prev = ledger[k];
   const lastmod = prev && prev.h === h ? prev.d : TODAY;
   nextLedger[k] = { h, d: lastmod };
