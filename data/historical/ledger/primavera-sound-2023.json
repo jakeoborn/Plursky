@@ -1,0 +1,57 @@
+{
+  "id": "primavera-sound-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Primavera_Sound_2023",
+    "title": "Primavera Sound 2023",
+    "publisher": "Wikipedia",
+    "published": "2026-11-04",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "eee5b367a53897ddb7bacfc37225b3abb09b2a8a691d85bf9002bd5c6709c16f",
+    "bytes": 5337
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday, 1 June 2023",
+      "2": "Friday, 2 June 2023",
+      "3": "Saturday, 3 June 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "primavera-sound",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-06-01..2023-06-03",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound_2023&oldid=1383699551",
+    "published": "2026-11-04T06:32:56Z rev 1383699551"
+  },
+  "note": "The article's Line-up section for the Barcelona Parc del Fòrum stages, by stage and day, as revised on 4 November 2026 (cited to LOS40's daily timetables). Its tables print each stage's acts in one cell with no separators, so the names are split by hand (the Night Pro and Aperol names checked against the festival's showcase programme and press). The Madrid edition, the Wednesday welcome day, the Sunday closing party and the Primavera a la Ciutat shows are left out.",
+  "verified": {
+    "billings": 243,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Estrella Damm",
+    "Santander",
+    "Amazon Music",
+    "Cupra",
+    "Plenitude",
+    "Ron Brugal",
+    "Auditori Santander",
+    "Dice",
+    "Pull&Bear",
+    "Stone Island Sound at the Warehouse",
+    "Night Pro",
+    "Boiler Room × Cupra",
+    "Aperol Island of Joy",
+    "The Vision by Pull&Bear",
+    "Barcelona Sona by Estrella Damm"
+  ],
+  "dropped": []
+}

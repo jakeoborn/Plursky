@@ -1,0 +1,50 @@
+{
+  "id": "primavera-sound-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Primavera_Sound_2024",
+    "title": "Primavera Sound 2024",
+    "publisher": "Wikipedia",
+    "published": "2026-11-04",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "cf132bb46ce65a7860659955b55ed3af703a0b53af078dd8ffd1d7b59cbb959a",
+    "bytes": 3011
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday, 30 May 2024",
+      "2": "Friday, 31 May 2024",
+      "3": "Saturday, 1 June 2024"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "primavera-sound",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-05-30..2024-06-01",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound_2024&oldid=1383700005",
+    "published": "2026-11-04T06:38:04Z rev 1383700005"
+  },
+  "note": "The article's Line-up section for the Parc del Fòrum stages, by stage and day, as revised on 4 November 2026 (cited to LOS40's timetable). Its tables print each stage's acts in one cell with no separators, so the names are split by hand; the Shellac listening party on Thursday is left out as not a performance, as are the Wednesday opening, the Sunday brunch and the Primavera a la Ciutat shows.",
+  "verified": {
+    "billings": 122,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Estrella Damm",
+    "Santander",
+    "Amazon Music",
+    "Pull&Bear",
+    "Cupra",
+    "Plenitude",
+    "Steve Albini",
+    "Auditori Rockdelux"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "primavera-sound-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dodmagazine.es",
+    "url": "https://www.dodmagazine.es/primavera-sound-2013-cartel-por-dias/",
+    "title": "Primavera Sound 2013 - Cartel por días",
+    "publisher": "DOD Magazine",
+    "published": "2013-03-21",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ebe3b905123593c99905efb07a5177d66931750d485e17fe6b54cee6fee68c0a",
+    "bytes": 6018
+  },
+  "printed": {
+    "days": {
+      "1": "23 de mayo",
+      "2": "24 de mayo",
+      "3": "25 de mayo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "primavera-sound",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-05-23..2013-05-25",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound&oldid=1383682106",
+    "published": "2026-11-04T03:51:18Z rev 1383682106"
+  },
+  "note": "The Spanish magazine's day-by-day listing of the full lineup as presented on 21 March 2013; later changes are not shown. Only the Thursday to Saturday Parc del Fòrum days are used; the Wednesday opening and the city club shows are left out.",
+  "verified": {
+    "billings": 127,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
