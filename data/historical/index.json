@@ -3745,6 +3745,128 @@
    }
   },
   {
+   "id": "electric-forest-2018",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2018",
+   "year": 2018,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mlive.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-06-21",
+     "label": "Weekend 1 · Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2018-06-22",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 3,
+     "date": "2018-06-23",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2018-06-24",
+     "label": "Weekend 1 · Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2018-06-28",
+     "label": "Weekend 2 · Thursday"
+    },
+    {
+     "day": 6,
+     "date": "2018-06-29",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 7,
+     "date": "2018-06-30",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 8,
+     "date": "2018-07-01",
+     "label": "Weekend 2 · Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 211,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2017",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2017",
+   "year": 2017,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mlive.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-06-22",
+     "label": "Weekend 1 · Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2017-06-23",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 3,
+     "date": "2017-06-24",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2017-06-25",
+     "label": "Weekend 1 · Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2017-06-29",
+     "label": "Weekend 2 · Thursday"
+    },
+    {
+     "day": 6,
+     "date": "2017-06-30",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 7,
+     "date": "2017-07-01",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 8,
+     "date": "2017-07-02",
+     "label": "Weekend 2 · Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
    "id": "electric-forest-2016",
    "festivalId": "electric-forest",
    "festivalName": "Electric Forest",
@@ -7605,6 +7727,57 @@
    "counts": {
     "stages": 15,
     "artists": 243,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2022",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2022",
+   "year": 2022,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-02",
+     "label": "Weekend 1 · Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-03",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 3,
+     "date": "2022-06-04",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2022-06-09",
+     "label": "Weekend 2 · Thursday"
+    },
+    {
+     "day": 5,
+     "date": "2022-06-10",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 6,
+     "date": "2022-06-11",
+     "label": "Weekend 2 · Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 15,
+    "artists": 423,
     "sets": 0
    }
   },

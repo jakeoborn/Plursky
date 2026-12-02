@@ -52,7 +52,7 @@ import { parseAwakeningsLineup, awakeningsRows, printedDate as awPrintedDate } f
 import { parseCreamfieldsArtists, creamfieldsRows } from "./historical/creamfields-artists.mjs";
 import { parseEfLineup, printedRun as efPrintedRun } from "./historical/ef-lineup.mjs";
 import { censusRow, runDates, CENSUS as CREAMFIELDS_CENSUS } from "./historical/extract-creamfields.mjs";
-import { METHOD as UNOFFICIAL_METHOD, billedIn, clashfinderDay, parseClashfinder, sourceProblems } from "./historical/unofficial.mjs";
+import { METHOD as UNOFFICIAL_METHOD, billedIn, censusRun, clashfinderDay, parseClashfinder, sourceProblems } from "./historical/unofficial.mjs";
 import { parseCreamfieldsLineup, creamfieldsLineupRows, printedDate } from "./historical/creamfields-lineup.mjs";
 import { RESPELLED as CREAMFIELDS_RESPELLED } from "./historical/extract-creamfields-lineup.mjs";
 import { parseUltraEuropeArtists, countdownDate as ueCountdownDate } from "./historical/ultra-europe-artists.mjs";
@@ -2018,14 +2018,17 @@ for (const [id, e] of Object.entries(editions)) {
       // must also name this date (its weekday, day and month).
       // Days the festival cancelled (with their saved article) and an empty
       // first or last day are left out; the ledger names both.
-      const cen = censusRow(led.datesFrom?.family, e.year), full = cen ? runDates(cen.range) : [];
+      // A festival held over several weekends runs over each weekend's days
+      // only, and each day's label names its weekend.
+      const cen = censusRow(led.datesFrom?.family, e.year), cr = censusRun(cen), full = cr.dates;
       const off = new Set([...(led.cancelledDays || []).map(c => c.date), ...(led.emptyDays || [])]);
       const run = full.filter(x => !off.has(x));
       ok((led.emptyDays || []).every(x => x === full[0] || x === full.at(-1)), `${id}: an empty day other than the run's first or last is left out`);
       ok(led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.dates === led.datesFrom.dates
         && ["occurred", "scheduled_unverified", "partly_canceled"].includes(cen?.lifecycle) && run.length === e.days.length && run[d.day - 1] === d.date
+        && (cr.weekends > 1 ? d.label === cr.labels[full.indexOf(d.date)] : !/^Weekend /.test(d.label))
         && (led.format !== "clashfinder" || led.printed.days.some(h => clashfinderDay(h, full) === full.indexOf(d.date) + 1)),
-        `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}), or no timetable day heading names it`);
+        `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}), its label "${d.label}" is not that day's, or no timetable day heading names it`);
     } else if (led.method === "official_lineup_html" && led.format === "ef-lineup") {
       // Electric Forest's lineup page prints no days. The dates are the run
       // the chosen capture's own title prints (2011), or else the census's

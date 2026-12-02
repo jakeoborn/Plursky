@@ -35,8 +35,8 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { EDITIONS } from "./editions.mjs";
 import { sha256 } from "./wayback.mjs";
-import { censusRow, runDates, CENSUS } from "./extract-creamfields.mjs";
-import { METHOD, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay } from "./unofficial.mjs";
+import { censusRow, CENSUS } from "./extract-creamfields.mjs";
+import { METHOD, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, censusRun } from "./unofficial.mjs";
 import { slug } from "./lib.mjs";
 
 const readSheet = file => {
@@ -87,7 +87,7 @@ export function extract(id) {
   const { meta, text, dir } = readSource(id);
   const cen = censusRow(ed.festivalId, ed.year);
   if (!cen || !["occurred", "scheduled_unverified", "partly_canceled"].includes(cen.lifecycle) || !cen.dates) throw new Error(`${id}: the census has no dated ${ed.year} run for ${ed.festivalId}`);
-  const run = runDates(cen.range);
+  const { dates: run, labels, weekends } = censusRun(cen);
   // `dates` below is the whole run: source day numbers count over it.
   const dates = run;
   const cancelled = cancelledDays(id, ed, run);
@@ -97,6 +97,11 @@ export function extract(id) {
   const kept = ed.dates.map(([d]) => d);
   const trims = [ran, ran.slice(1), ran.slice(0, -1), ran.slice(1, -1)];
   if (!ed.undated && !trims.some(t => t.length && JSON.stringify(t) === JSON.stringify(kept))) throw new Error(`${id}: registry dates ${kept.join(",")} are not the census run ${cen.dates}${cancelled.length ? ` without its cancelled days` : ""} (only an empty first or last day may be left out)`);
+  // A festival held over several weekends labels each day with its weekend,
+  // as the census run does; a single run carries no labels of its own.
+  const want = kept.map(d => labels[run.indexOf(d)]);
+  if (weekends > 1 && JSON.stringify(ed.dayLabels || []) !== JSON.stringify(want)) throw new Error(`${id}: the census run has ${weekends} weekends, so the registry's dayLabels must be ${JSON.stringify(want)}`);
+  if (weekends <= 1 && ed.dayLabels) throw new Error(`${id}: dayLabels are only for a festival held over several weekends`);
   const source = { kind: meta.kind, site: hostOf(meta.url), url: meta.url, title: meta.title, ...(meta.publisher && { publisher: meta.publisher }),
     ...(meta.published && { published: meta.published }), fetchedAt: meta.fetchedAt, fetchedVia: meta.fetchedVia, scope: meta.scope,
     sha256: sha256(Buffer.from(text, "utf8")), bytes: Buffer.byteLength(text, "utf8") };
