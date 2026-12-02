@@ -214,5 +214,5 @@ any flip session:
 - PRs only; no direct pushes to `main` (AGENTS.md §0–§1).
 - `verify.mjs` (parse gate + anchor gate + mount probe) must pass before
   any merge; a flip PR is its own PR, never agent-merged (AGENTS.md §4).
-- Docs-only changes do not bump `vNNN`; any `.jsx`/asset change does, across
-  `index.html` + `sw.js` + `app.jsx` via `scripts/bump.mjs`.
+- Nobody bumps a version: the deploy stamps it from the app shell, so a
+  `.jsx`/asset change moves it and a docs-only change does not (RELEASE.md §2).

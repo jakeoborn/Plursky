@@ -1,0 +1,64 @@
+name: pages
+
+# Publishes plursky.com from main. Pages used to serve main's files as committed
+# ("deploy from a branch"); this job serves the same tracked files, with one
+# difference: the app version is stamped in here instead of hand-bumped in the
+# repo. See scripts/lib/app-version.mjs for why.
+#
+# Requires Settings → Pages → Source = "GitHub Actions". Until that is set, the
+# deploy step fails and the old branch deploy keeps serving main as committed,
+# which still works: the placeholder version is a valid cache key.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time, and never cancel one halfway: a newer push queues
+# behind it and then publishes the newer tree.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Exactly the tracked tree, as the branch deploy served it.
+      - name: Copy the tracked files
+        run: |
+          mkdir _site
+          git archive HEAD | tar -x -C _site
+
+      - name: Stamp the app version
+        run: |
+          v=$(node scripts/stamp-version.mjs _site)
+          echo "app version $v"
+          # Belt and braces: nothing served may still carry the placeholder,
+          # and the stamped files must agree with each other.
+          if grep -rl --include='*.html' --include='*.js' --include='*.jsx' 'v0000000000' _site; then
+            echo "::error::placeholder version left in the files above"; exit 1
+          fi
+          for f in index.html sw.js; do
+            grep -q "$v" "_site/$f" || { echo "::error::$f does not carry $v"; exit 1; }
+          done
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
