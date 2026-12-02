@@ -15,6 +15,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { CACHE_DIR } from "./wayback.mjs";
+import { parseDates, expandDays } from "./build-scan-calendar.mjs";
 
 export const METHOD = "unofficial_lineup";
 export const sourceDir = id => join(CACHE_DIR, "unofficial", id);
@@ -68,6 +69,17 @@ export const billedIn = (text, billing) => {
   const b = fold(billing);
   return !!b && ` ${fold(text)} `.includes(` ${b} `);
 };
+
+// The census's dated run for a year, every day in order with its label. A
+// festival held over two or more weekends ("W1 a..b; W2 c..d") runs over the
+// days of each weekend only, each labelled "Weekend N · <weekday>"; a single
+// run's days are labelled with their weekday.
+export function censusRun(cen) {
+  const blocks = cen?.dates ? parseDates(cen.dates) : null;
+  if (!blocks) return { dates: [], labels: [], weekends: 0 };
+  const days = expandDays(blocks);
+  return { dates: days.map(d => d.date), labels: days.map(d => d.label), weekends: blocks.length };
+}
 
 export function readSource(id) {
   const dir = sourceDir(id), meta = join(dir, "source.json"), txt = join(dir, "source.txt");

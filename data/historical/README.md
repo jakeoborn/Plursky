@@ -1017,6 +1017,10 @@ text, with `days` giving the words the source prints for each day. Every
 billing, printed day and stage must appear in the saved text; the dates come
 from the census's dated run for that year; day numbers count over that whole
 run, and its first or last day may be empty (an arrival or departure day). A
+festival held over several weekends (census dates `W1 a..b; W2 c..d`) runs
+over each weekend's days only, numbered on across the weekends, and its
+registry entry carries `dayLabels` ("Weekend 1 · Friday", ...) for the days it
+keeps; a single run carries none. A
 day the festival cancelled goes in the registry's `cancelledDays` (date,
 weekday, reason, a quote and its source, the article saved as
 `cancelled-<date>.txt` beside the lineup source): it is left out of the
