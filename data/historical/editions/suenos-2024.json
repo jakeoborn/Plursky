@@ -1,0 +1,362 @@
+{
+ "id": "suenos-2024",
+ "festivalId": "suenos",
+ "name": "Sueños Music Festival 2024",
+ "year": 2024,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-05-25",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2024-05-26",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "suenos-2024:rauw-alejandro",
+   "name": "Rauw Alejandro",
+   "key": "rauw-alejandro",
+   "performers": [
+    "rauw-alejandro"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:young-miko",
+   "name": "Young Miko",
+   "key": "young-miko",
+   "performers": [
+    "young-miko"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:bizarrap",
+   "name": "Bizarrap",
+   "key": "bizarrap",
+   "performers": [
+    "bizarrap"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:rels-b",
+   "name": "Rels B",
+   "key": "rels-b",
+   "performers": [
+    "rels-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:xavi",
+   "name": "Xavi",
+   "key": "xavi",
+   "performers": [
+    "xavi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:alvaro-diaz",
+   "name": "Alvaro Diaz",
+   "key": "alvaro-diaz",
+   "performers": [
+    "alvaro-diaz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:latin-mafia",
+   "name": "Latin Mafia",
+   "key": "latin-mafia",
+   "performers": [
+    "latin-mafia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:elena-rose",
+   "name": "Elena Rose",
+   "key": "elena-rose",
+   "performers": [
+    "elena-rose"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:sorry-papi",
+   "name": "Sorry Papi",
+   "key": "sorry-papi",
+   "performers": [
+    "sorry-papi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:dj-miriam",
+   "name": "DJ Miriam",
+   "key": "dj-miriam",
+   "performers": [
+    "dj-miriam"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:red-bull-batalla",
+   "name": "Red Bull Batalla",
+   "key": "red-bull-batalla",
+   "performers": [
+    "red-bull-batalla"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:peso-pluma",
+   "name": "Peso Pluma",
+   "key": "peso-pluma",
+   "performers": [
+    "peso-pluma"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:maluma",
+   "name": "Maluma",
+   "key": "maluma",
+   "performers": [
+    "maluma"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:mora",
+   "name": "Mora",
+   "key": "mora",
+   "performers": [
+    "mora"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:jowell-y-randy",
+   "name": "Jowell y Randy",
+   "key": "jowell-y-randy",
+   "performers": [
+    "jowell-y-randy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:manuel-turizo",
+   "name": "Manuel Turizo",
+   "key": "manuel-turizo",
+   "performers": [
+    "manuel-turizo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:gabito-ballesteros",
+   "name": "Gabito Ballesteros",
+   "key": "gabito-ballesteros",
+   "performers": [
+    "gabito-ballesteros"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:bad-gyal",
+   "name": "Bad Gyal",
+   "key": "bad-gyal",
+   "performers": [
+    "bad-gyal"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:alexis-y-fido",
+   "name": "Alexis y Fido",
+   "key": "alexis-y-fido",
+   "performers": [
+    "alexis-y-fido"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:dani-flow",
+   "name": "Dani Flow",
+   "key": "dani-flow",
+   "performers": [
+    "dani-flow"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:delilah",
+   "name": "Delilah",
+   "key": "delilah",
+   "performers": [
+    "delilah"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:dj-fredy-fresco",
+   "name": "DJ Fredy Fresco",
+   "key": "dj-fredy-fresco",
+   "performers": [
+    "dj-fredy-fresco"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:dynamiq",
+   "name": "Dynamiq",
+   "key": "dynamiq",
+   "performers": [
+    "dynamiq"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2024:ivan-cornejo",
+   "name": "Ivan Cornejo",
+   "key": "ivan-cornejo",
+   "performers": [
+    "ivan-cornejo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "cbsnews.com",
+   "url": "https://www.cbsnews.com/chicago/news/suenos-festival-lineup-2024/",
+   "title": "Lineup announced for Sueños, Chicago's Latino music festival",
+   "publisher": "CBS Chicago",
+   "published": "2024-01-23",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6ce06821f09f16c9f4bb1b9c69d62eb35b82bc896d09fe5a2eea3dad4ce4c22d",
+   "bytes": 769
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.cbsnews.com/chicago/news/suenos-festival-lineup-2024/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "6ce06821f09f16c9f4bb1b9c69d62eb35b82bc896d09fe5a2eea3dad4ce4c22d"
+   }
+  ]
+ }
+}

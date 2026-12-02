@@ -1,0 +1,40 @@
+{
+  "id": "suenos-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "grooveist.com",
+    "url": "https://grooveist.com/news/suenos-festival-2022-inaugural-lineup-announced/",
+    "title": "Sueños Festival 2022 Inaugural Lineup Announced",
+    "publisher": "Grooveist",
+    "published": "2022-02-15",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "42598fe2c203459c0735b2e1dd553bda01eb33ed62ee6cd4753cc1027f0c68c3",
+    "bytes": 481
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday",
+      "2": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "suenos",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-05-28..2022-05-29",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Sue%C3%B1os_(music_festival)&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-05-24T19:44:41Z rev 1355931267"
+  },
+  "note": "Grooveist's summary of the inaugural lineup as announced in February 2022, split by Saturday and Sunday; later additions (Farruko, Lyanno) are not shown. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 20,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

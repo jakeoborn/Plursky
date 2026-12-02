@@ -1,0 +1,853 @@
+{
+ "id": "bottlerock-2013",
+ "festivalId": "bottlerock",
+ "name": "BottleRock Napa Valley 2013",
+ "year": 2013,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-05-09",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2013-05-10",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2013-05-11",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2013-05-12",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bottlerock-2013:the-avett-brothers",
+   "name": "The Avett Brothers",
+   "key": "the-avett-brothers",
+   "performers": [
+    "the-avett-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-black-crowes",
+   "name": "The Black Crowes",
+   "key": "the-black-crowes",
+   "performers": [
+    "the-black-crowes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:alo",
+   "name": "ALO",
+   "key": "alo",
+   "performers": [
+    "alo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:moonalice",
+   "name": "Moonalice",
+   "key": "moonalice",
+   "performers": [
+    "moonalice"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:ray-bertolino-and-the-forget-me-nots",
+   "name": "Ray Bertolino and The Forget Me Nots",
+   "key": "ray-bertolino-and-the-forget-me-nots",
+   "performers": [
+    "ray-bertolino-and-the-forget-me-nots"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:primus",
+   "name": "Primus",
+   "key": "primus",
+   "performers": [
+    "primus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:cafe-tacuba",
+   "name": "Café Tacuba",
+   "key": "cafe-tacuba",
+   "performers": [
+    "cafe-tacuba"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:joan-jett-and-the-blackhearts",
+   "name": "Joan Jett and the Blackhearts",
+   "key": "joan-jett-and-the-blackhearts",
+   "performers": [
+    "joan-jett-and-the-blackhearts"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-refusers",
+   "name": "The Refusers",
+   "key": "the-refusers",
+   "performers": [
+    "the-refusers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:cosmos-percussion-orchestra",
+   "name": "Cosmos Percussion Orchestra",
+   "key": "cosmos-percussion-orchestra",
+   "performers": [
+    "cosmos-percussion-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:violent-femmes",
+   "name": "Violent Femmes",
+   "key": "violent-femmes",
+   "performers": [
+    "violent-femmes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:richard-thompson-electric-trio",
+   "name": "Richard Thompson Electric Trio",
+   "key": "richard-thompson-electric-trio",
+   "performers": [
+    "richard-thompson-electric-trio"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:delta-spirit",
+   "name": "Delta Spirit",
+   "key": "delta-spirit",
+   "performers": [
+    "delta-spirit"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-iron-heart",
+   "name": "The Iron Heart",
+   "key": "the-iron-heart",
+   "performers": [
+    "the-iron-heart"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-silverado-pickups",
+   "name": "The Silverado Pickups",
+   "key": "the-silverado-pickups",
+   "performers": [
+    "the-silverado-pickups"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-black-keys",
+   "name": "The Black Keys",
+   "key": "the-black-keys",
+   "performers": [
+    "the-black-keys"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-shins",
+   "name": "The Shins",
+   "key": "the-shins",
+   "performers": [
+    "the-shins"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:alabama-shakes",
+   "name": "Alabama Shakes",
+   "key": "alabama-shakes",
+   "performers": [
+    "alabama-shakes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:vintage-trouble",
+   "name": "Vintage Trouble",
+   "key": "vintage-trouble",
+   "performers": [
+    "vintage-trouble"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:flagship",
+   "name": "Flagship",
+   "key": "flagship",
+   "performers": [
+    "flagship"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:andrew-bird",
+   "name": "Andrew Bird",
+   "key": "andrew-bird",
+   "performers": [
+    "andrew-bird"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:dirty-projectors",
+   "name": "Dirty Projectors",
+   "key": "dirty-projectors",
+   "performers": [
+    "dirty-projectors"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:allah-las",
+   "name": "Allah-Las",
+   "key": "allah-las",
+   "performers": [
+    "allah-las"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:they-went-ghost",
+   "name": "They Went Ghost",
+   "key": "they-went-ghost",
+   "performers": [
+    "they-went-ghost"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:matt-nathanson",
+   "name": "Matt Nathanson",
+   "key": "matt-nathanson",
+   "performers": [
+    "matt-nathanson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:blues-traveler",
+   "name": "Blues Traveler",
+   "key": "blues-traveler",
+   "performers": [
+    "blues-traveler"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:justin-townes-earle",
+   "name": "Justin Townes Earle",
+   "key": "justin-townes-earle",
+   "performers": [
+    "justin-townes-earle"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:tristan-prettyman",
+   "name": "Tristan Prettyman",
+   "key": "tristan-prettyman",
+   "performers": [
+    "tristan-prettyman"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-whiskey-sisters",
+   "name": "The Whiskey Sisters",
+   "key": "the-whiskey-sisters",
+   "performers": [
+    "the-whiskey-sisters"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:kings-of-leon",
+   "name": "Kings Of Leon",
+   "key": "kings-of-leon",
+   "performers": [
+    "kings-of-leon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:jane-s-addiction",
+   "name": "Jane’s Addiction",
+   "key": "jane-s-addiction",
+   "performers": [
+    "jane-s-addiction"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:bad-religion",
+   "name": "Bad Religion",
+   "key": "bad-religion",
+   "performers": [
+    "bad-religion"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:rndm",
+   "name": "RNDM",
+   "key": "rndm",
+   "performers": [
+    "rndm"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:best-coast",
+   "name": "Best Coast",
+   "key": "best-coast",
+   "performers": [
+    "best-coast"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:ben-harper-and-charlie-musselwhite",
+   "name": "Ben Harper & Charlie Musselwhite",
+   "key": "ben-harper-and-charlie-musselwhite",
+   "performers": [
+    "ben-harper-and-charlie-musselwhite"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:edward-sharpe-and-the-magnetic-zeros",
+   "name": "Edward Sharpe and the Magnetic Zeros",
+   "key": "edward-sharpe-and-the-magnetic-zeros",
+   "performers": [
+    "edward-sharpe-and-the-magnetic-zeros"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:dwight-yoakam",
+   "name": "Dwight Yoakam",
+   "key": "dwight-yoakam",
+   "performers": [
+    "dwight-yoakam"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:allen-stone",
+   "name": "Allen Stone",
+   "key": "allen-stone",
+   "performers": [
+    "allen-stone"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:sharon-van-etten",
+   "name": "Sharon Van Etten",
+   "key": "sharon-van-etten",
+   "performers": [
+    "sharon-van-etten"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:iron-and-wine",
+   "name": "Iron & Wine",
+   "key": "iron-and-wine",
+   "performers": [
+    "iron-and-wine"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:jackson-browne",
+   "name": "Jackson Browne",
+   "key": "jackson-browne",
+   "performers": [
+    "jackson-browne"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:donavon-frankenreiter",
+   "name": "Donavon Frankenreiter",
+   "key": "donavon-frankenreiter",
+   "performers": [
+    "donavon-frankenreiter"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:carolina-chocolate-drops",
+   "name": "Carolina Chocolate Drops",
+   "key": "carolina-chocolate-drops",
+   "performers": [
+    "carolina-chocolate-drops"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:tift-merritt",
+   "name": "Tift Merritt",
+   "key": "tift-merritt",
+   "performers": [
+    "tift-merritt"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:martin-harley",
+   "name": "Martin Harley",
+   "key": "martin-harley",
+   "performers": [
+    "martin-harley"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:zac-brown-band",
+   "name": "Zac Brown Band",
+   "key": "zac-brown-band",
+   "performers": [
+    "zac-brown-band"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:train",
+   "name": "Train",
+   "key": "train",
+   "performers": [
+    "train"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:michael-franti-and-spearhead",
+   "name": "Michael Franti and Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:kacey-musgraves",
+   "name": "Kacey Musgraves",
+   "key": "kacey-musgraves",
+   "performers": [
+    "kacey-musgraves"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-secret-sisters",
+   "name": "The Secret Sisters",
+   "key": "the-secret-sisters",
+   "performers": [
+    "the-secret-sisters"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:cake",
+   "name": "Cake",
+   "key": "cake",
+   "performers": [
+    "cake"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:the-wallflowers",
+   "name": "The Wallflowers",
+   "key": "the-wallflowers",
+   "performers": [
+    "the-wallflowers"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:grouplove",
+   "name": "Grouplove",
+   "key": "grouplove",
+   "performers": [
+    "grouplove"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:rogue-wave",
+   "name": "Rogue Wave",
+   "key": "rogue-wave",
+   "performers": [
+    "rogue-wave"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:girls-and-boys",
+   "name": "Girls and Boys",
+   "key": "girls-and-boys",
+   "performers": [
+    "girls-and-boys"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:rodrigo-y-gabriela",
+   "name": "Rodrigo y Gabriela",
+   "key": "rodrigo-y-gabriela",
+   "performers": [
+    "rodrigo-y-gabriela"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:brandi-carlile",
+   "name": "Brandi Carlile",
+   "key": "brandi-carlile",
+   "performers": [
+    "brandi-carlile"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:mavis-staples",
+   "name": "Mavis Staples",
+   "key": "mavis-staples",
+   "performers": [
+    "mavis-staples"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:charlie-musselwhite",
+   "name": "Charlie Musselwhite",
+   "key": "charlie-musselwhite",
+   "performers": [
+    "charlie-musselwhite"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:erin-o-hara",
+   "name": "Erin O’Hara",
+   "key": "erin-o-hara",
+   "performers": [
+    "erin-o-hara"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "sfstation.com",
+   "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/",
+   "title": "The BottleRock Napa Festival Schedule, Giveaway",
+   "publisher": "SF Station",
+   "published": "2013-05-08",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "83fac8ea3c8e169d560d499730d6b7e058563c9781f1a339ac08f7c88ef60eb6",
+   "bytes": 3523
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "83fac8ea3c8e169d560d499730d6b7e058563c9781f1a339ac08f7c88ef60eb6"
+   }
+  ]
+ }
+}
