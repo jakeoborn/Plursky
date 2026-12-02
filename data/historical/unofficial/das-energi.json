@@ -89,6 +89,25 @@
       ]
     ]
   },
+  "das-energi-2019": {
+    "festivalId": "das-energi",
+    "name": "Das Energi 2019",
+    "year": 2019,
+    "timezone": "America/Denver",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2019-08-16",
+        "Friday"
+      ],
+      [
+        "2019-08-17",
+        "Saturday"
+      ]
+    ]
+  },
   "das-energi-2018": {
     "festivalId": "das-energi",
     "name": "Das Energi 2018",
