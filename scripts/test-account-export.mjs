@@ -68,7 +68,11 @@ function run(src, log) {
   const rules = Object.entries(ctx.__classes).flatMap(([cls, gs]) => gs.map(g => [cls, g]));
   // 1. coverage
   for (const g of globs) c(ctx.__cls(sample(g)) != null, `source key ${g} is sorted into a class`);
-  for (const [cls, g] of rules) c(globs.includes(g), `rule ${cls}:${g} matches a key the source names`);
+  // A rule is live when it IS a scanned key or, as a glob, matches one: an
+  // `artist_images_v*` rule stays live for the `artist_images_v1` key that only
+  // chrome.jsx may name (Spotify image compliance gate).
+  const globRe = g => new RegExp(`^${g.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*")}$`);
+  for (const [cls, g] of rules) c(globs.some(k => k === g || globRe(g).test(k)), `rule ${cls}:${g} matches a key the source names`);
   const seen = new Map();
   for (const [cls, g] of rules) { c(!seen.has(g), `${g} is sorted once (${seen.get(g)} and ${cls})`); seen.set(g, cls); }
   for (const g of globs) if (NEVER.test(sample(g))) c(!exported.has(ctx.__cls(sample(g))), `${g} is never exported`);

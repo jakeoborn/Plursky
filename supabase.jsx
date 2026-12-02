@@ -686,7 +686,7 @@ const _STORAGE_KEY_CLASSES = {
   ],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
   cache: [
-    "artist_images_v1", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1",
+    "artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1",
     "setlist_*_v3", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
   ],
   internal: [
