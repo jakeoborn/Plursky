@@ -22,7 +22,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SB_BUILD = readFileSync(join(ROOT, "build", "supabase.js"), "utf8");
 const SB_SRC = readFileSync(join(ROOT, "supabase.jsx"), "utf8");
 const SP_BUILD = readFileSync(join(ROOT, "build", "spotify.js"), "utf8");
-const APP_VERSION = (readFileSync(join(ROOT, "index.html"), "utf8").match(/const APP_VERSION = '(v\d+)'/) || [])[1];
+const APP_VERSION = (readFileSync(join(ROOT, "index.html"), "utf8").match(/const APP_VERSION = '(v[0-9a-f]+)'/) || [])[1];
 
 const ROW_KEYS = ["event", "surface", "product_id", "offer_id", "platform", "app_version"];
 const IDENTIFYING = /user|device|pid|crew|name|email|token|idfa|ip/i;
@@ -126,6 +126,18 @@ async function run(sbBuild, sbSrc, spBuild) {
   const cols = [...tbl.matchAll(/^\s+([a-z_]+)\s+(?:text|bigint|timestamptz)/gm)].map(m => m[1]);
   check(JSON.stringify(cols.filter(c => c !== "id" && c !== "created_at").sort()) === JSON.stringify([...ROW_KEYS].sort()), `SQL columns match the row (${cols})`);
   check(!cols.some(c => IDENTIFYING.test(c)), `no identifying column (${cols})`);
+  // The client sends app_version only in a shape the table accepts: the repo
+  // placeholder, a deploy stamp (v + 10 hex) and an old vNNN all pass both
+  // the client and the SQL check; anything else goes as null, never a reject.
+  const sqlVer = (tbl.match(/app_version ~ '([^']+)'/) || [])[1];
+  check(!!sqlVer, "positive control: app_version check found in the SQL");
+  const sqlVerRe = sqlVer ? new RegExp(sqlVer) : /$^/;
+  const probe = load(sbBuild);
+  for (const [v, sent] of [[APP_VERSION, true], ["v3f9a2c10ab", true], ["v697", true], ["vzz", false], ["v3F9A2C10AB", false]]) {
+    probe.ctx.APP_VERSION = v;
+    const got = probe.row("offer_shown", { surface: "x" })?.app_version;
+    check(sent ? got === v && sqlVerRe.test(v) : got === null, `app_version ${v}: client ${sent ? "sends it and the SQL accepts it" : "sends null"} (got ${got}, SQL ${sqlVer})`);
+  }
   check(/alter table paywall_events enable row level security;/.test(sbSrc), "RLS enabled on paywall_events");
   const pol = [...sbSrc.matchAll(/create policy "[^"]*" on paywall_events\s+for (\w+)/g)].map(m => m[1]);
   check(pol.length === 1 && pol[0] === "insert", `clients get INSERT only (policies: ${pol.join(",") || "none"})`);

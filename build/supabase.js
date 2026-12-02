@@ -15,7 +15,7 @@ function _paywallEventRow(event, {
   var s = _paywallSlug(surface);
   if (!s) return null;
   var id = v => typeof v === "string" && /^[a-z0-9_.]{1,80}$/.test(v) ? v : null;
-  var ver = typeof APP_VERSION === "string" && /^v\d{1,5}$/.test(APP_VERSION) ? APP_VERSION : null;
+  var ver = typeof APP_VERSION === "string" && /^v(?:\d{1,5}|[0-9a-f]{10})$/.test(APP_VERSION) ? APP_VERSION : null;
   var offer = id(offerId);
   return {
     event,
