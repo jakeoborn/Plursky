@@ -1,0 +1,60 @@
+{
+  "id": "tomorrowland-brasil-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "guiadasemana.com.br",
+    "url": "https://www.guiadasemana.com.br/shows/noticia/confira-as-atracoes-confirmadas-do-tomorrowland-brasil-2015",
+    "title": "Confira as atrações confirmadas do Tomorrowland Brasil 2015",
+    "publisher": "Guia da Semana",
+    "published": "2015-02-03",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "28d399d3b9ff79e47fc1098f66262e53f82293621cfd219e99c5f87b1396323d",
+    "bytes": 4207
+  },
+  "printed": {
+    "days": {
+      "1": "1 de maio de 2015",
+      "2": "2 de maio de 2015",
+      "3": "3 de maio de 2015"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland-brasil",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-05-01..2015-05-03",
+    "evidence": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Tomorrowland_Brasil&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-10-25T22:56:10Z rev 73292673"
+  },
+  "note": "Guia da Semana's lineup by day and stage as announced in February 2015 (the page was last updated 30 March 2015), before set times were out, so later changes are not shown. On 1 May the page prints the same seven names under both Full On and UP Club; this is read as a repeated block and only the Full On copy, Ferry Corsten's stage brand, is kept. The billing note on Just Be (Bushwacka!) is dropped. MCs listed with DJ Marky & Friends and on the Main Stage are kept as listed.",
+  "verified": {
+    "billings": 157,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Full On",
+    "Super You&Me",
+    "Paradise",
+    "DJ Marky & Friends",
+    "Q-dance",
+    "Diynamic",
+    "Psytrance",
+    "Revealed",
+    "Dim Mak",
+    "Warung Savage",
+    "Colab 011",
+    "Awakenings",
+    "Buum vs Ganza",
+    "Smash The House",
+    "Anzu CLub",
+    "Belgian Stage",
+    "Luv N Beats"
+  ],
+  "dropped": []
+}

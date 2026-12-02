@@ -1,0 +1,30 @@
+{
+  "time-warp-2010": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2010",
+    "year": 2010,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2010-03-27",
+        "Saturday"
+      ]
+    ]
+  },
+  "time-warp-2011": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2011",
+    "year": 2011,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2011-04-02",
+        "Saturday"
+      ]
+    ]
+  }
+}

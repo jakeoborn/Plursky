@@ -1,0 +1,47 @@
+{
+  "id": "tomorrowland-winter-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/tomorrowland-winter-fest-2024",
+    "title": "Tomorrowland Winter 2024 Lineup - Mar 16 - 23, 2024",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "8d10b3a2338eea1a5d09cd884a9c99e31f03b09fef7861b9a3c37f768fef2e17",
+    "bytes": 2114
+  },
+  "printed": {
+    "days": {
+      "1": "Mar 16, 2024",
+      "2": "Mar 17, 2024",
+      "3": "Mar 18, 2024",
+      "4": "Mar 19, 2024",
+      "5": "Mar 20, 2024",
+      "6": "Mar 21, 2024",
+      "7": "Mar 22, 2024"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland-winter",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-03-16..2024-03-23",
+    "evidence": "https://press.winter.tomorrowland.com/relive-the-magic-of-tomorrowland-winter-2024",
+    "published": "2024-03-25"
+  },
+  "note": "JamBase's festival listing page, which prints the lineup date by date for 16 to 22 March; it lists nothing for the closing day, 23 March, and b2b pairings are shown as separate names. The page carries no publication date.",
+  "emptyDays": [
+    "2024-03-23"
+  ],
+  "verified": {
+    "billings": 79,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

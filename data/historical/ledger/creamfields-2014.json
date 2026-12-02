@@ -1,0 +1,61 @@
+{
+  "id": "creamfields-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/List_of_Creamfields_line-ups",
+    "title": "List of Creamfields line-ups",
+    "publisher": "Wikipedia",
+    "published": "2025-04-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6ec40da71af3408ff561fc3fc756ba1230895bab02419fd17a068c8abd1da2c3",
+    "bytes": 2765
+  },
+  "printed": {
+    "days": {
+      "2": "Saturday",
+      "3": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-08-22..2014-08-24",
+    "evidence": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-arrest-66-revellers-creamfields-7672623",
+    "published": "2014-08-26"
+  },
+  "note": "Wikipedia's stage-by-stage table for 2014, citing Getintothis (26 February 2014); the page's other years are trimmed from the saved text. Friday was the campers' arrival day with no acts listed, and the MC credit \"(MC Juma)\" is not listed as an act. Axwell and Ingrosso's billing is left out: the page writes it with the Greek letter Λ, which the look-alike check does not allow, and no Latin spelling of it is in the saved text.",
+  "emptyDays": [
+    "2014-08-22"
+  ],
+  "verified": {
+    "billings": 143,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "South Stage",
+    "North Stage",
+    "A State of Trance",
+    "Size Matters",
+    "Revealed",
+    "Pryda",
+    "AMP Arena",
+    "All Gone Pete Tong",
+    "MixMag presents The Residents",
+    "Hed Kandi Hospitality",
+    "Departures",
+    "MixMag presents",
+    "Cream Arena",
+    "Super You&Me",
+    "LWE Arena",
+    "Mistajam presents Speakerbox",
+    "Goodgreef Xtra Hard"
+  ],
+  "dropped": []
+}

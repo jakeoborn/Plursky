@@ -1,0 +1,47 @@
+{
+  "id": "tomorrowland-winter-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/tomorrowland-winter-fest-2023",
+    "title": "Tomorrowland Winter 2023 Lineup - Mar 18 - 25, 2023",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "232a5c36a9c5b7d44f99cf0f8b09e55984891ee5e07b58b20bd2a67cfc03f35f",
+    "bytes": 2404
+  },
+  "printed": {
+    "days": {
+      "1": "Mar 18, 2023",
+      "2": "Mar 19, 2023",
+      "3": "Mar 20, 2023",
+      "4": "Mar 21, 2023",
+      "5": "Mar 22, 2023",
+      "6": "Mar 23, 2023",
+      "7": "Mar 24, 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland-winter",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-03-18..2023-03-25",
+    "evidence": "https://press.winter.tomorrowland.com/relive-the-magic-of-tomorrowland-winter-2023-with-the-official-aftermovie",
+    "published": "2023-04-26"
+  },
+  "note": "JamBase's festival listing page, which prints the lineup date by date for 18 to 24 March; it lists nothing for the closing day, 25 March, b2b pairings are shown as separate names, and its own spellings (Medusa beside Meduza, Offenbach beside Ofenbach) are kept as printed. The page carries no publication date.",
+  "emptyDays": [
+    "2023-03-25"
+  ],
+  "verified": {
+    "billings": 100,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
