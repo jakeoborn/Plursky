@@ -744,10 +744,12 @@ Ordered by impact-per-engineering-hour.
       moments per `FESTIVAL_CONFIG.id` and let users tap back to past
       recaps. Right now the recap only ever represents "this
       festival."
-- [ ] **Account data export** — Apple is starting to ask. JSON dump
-      of `state.saved`, `plursky_attended_v1`, `plursky_moments_v1`
-      (metadata only, not blobs), Memories photo IDs, and any cloud
-      pull. Trigger from Me → Cloud account card → "Export my data".
+- [x] **Account data export** — DONE 2026-12-02: Me → Cloud account →
+      "Export my data", signed in or not. Every stored key is sorted
+      (`_STORAGE_KEY_CLASSES` in supabase.jsx); only the person's own data
+      and settings leave, never tokens, crew codes, other people's data or
+      caches, and photo files stay on the phone. Gate:
+      `scripts/test-account-export.mjs` fails on any unsorted key.
 - [ ] **Smart search bar** — natural-language lineup queries
       ("something like Lane 8 but darker"). Replaces the removed v97
       BYOK chat. Needs a server-side LLM proxy Edge Function +
