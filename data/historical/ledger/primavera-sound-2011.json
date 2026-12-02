@@ -1,0 +1,50 @@
+{
+  "id": "primavera-sound-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "altafidelidad.org",
+    "url": "https://www.altafidelidad.org/san-miguel-primavera-sound-2011-horarios/",
+    "title": "San Miguel Primavera Sound 2011: horarios",
+    "publisher": "AltaFidelidad.org",
+    "published": "2011-05-13",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "092c1dbaec919480d07c31ef23c0bdd3e9d90d4e66042089f0a5cad5bfeea1f1",
+    "bytes": 9465
+  },
+  "printed": {
+    "days": {
+      "1": "jueves 26 de mayo",
+      "2": "viernes 27 de mayo",
+      "3": "sábado 28 de mayo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "primavera-sound",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-05-26..2011-05-28",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound&oldid=1383682106",
+    "published": "2026-11-04T03:51:18Z rev 1383682106"
+  },
+  "note": "The Spanish music site's timetable as published on 13 May 2011, two weeks before the festival; later changes are not shown and set times are not used. Only the Parc del Fòrum stages (those printed as Escenario ...) are listed; the city shows, the Minimúsica and Salón Myspace Smint lists, whose venue the page does not say, are left out, and the saved text omits the page's city sections.",
+  "verified": {
+    "billings": 153,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Escenario ATP",
+    "Escenario San Miguel",
+    "Escenario Llevant",
+    "Escenario Ray-Ban",
+    "Escenario Rockdelux (Auditori)",
+    "Escenario Pitchfork",
+    "Escenario Jägermeister Vice",
+    "Escenario adidas Originals"
+  ],
+  "dropped": []
+}

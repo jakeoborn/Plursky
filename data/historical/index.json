@@ -6362,6 +6362,114 @@
    }
   },
   {
+   "id": "primavera-sound-2025",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2025",
+   "year": 2025,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-05",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-06",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-07",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 14,
+    "artists": 204,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2024",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2024",
+   "year": 2024,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-05-30",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2024-05-31",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2024-06-01",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 122,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2023",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2023",
+   "year": 2023,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-01",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-02",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-03",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 15,
+    "artists": 243,
+    "sets": 0
+   }
+  },
+  {
    "id": "primavera-sound-2019",
    "festivalId": "primavera-sound",
    "festivalName": "Primavera Sound",
@@ -6542,6 +6650,78 @@
    }
   },
   {
+   "id": "primavera-sound-2014",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2014",
+   "year": 2014,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "stereogum.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-05-29",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2014-05-30",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2014-05-31",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 144,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2013",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2013",
+   "year": 2013,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-05-23",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2013-05-24",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2013-05-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 127,
+    "sets": 0
+   }
+  },
+  {
    "id": "primavera-sound-2012",
    "festivalId": "primavera-sound",
    "festivalName": "Primavera Sound",
@@ -6570,6 +6750,78 @@
     "stages": 10,
     "artists": 179,
     "sets": 191
+   }
+  },
+  {
+   "id": "primavera-sound-2011",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2011",
+   "year": 2011,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "altafidelidad.org",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-05-26",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2011-05-27",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2011-05-28",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 153,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2010",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2010",
+   "year": 2010,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "altafidelidad.org",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-05-27",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2010-05-28",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2010-05-29",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 109,
+    "sets": 0
    }
   },
   {
