@@ -1,0 +1,42 @@
+{
+  "id": "world-club-dome-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dance-charts.de",
+    "url": "https://www.dance-charts.de/201704238548/world-club-dome-2017-line-up-infos",
+    "title": "World Club Dome 2017: Line-Up & Infos",
+    "publisher": "Dance-Charts",
+    "published": "2017-04-23",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "78cba963862e4ac3c1f9b68bb80cd6a8e162de446755a2b5bf09f206d6cf4901",
+    "bytes": 4909
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "world-club-dome",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-06-02..2017-06-04",
+    "evidence": "https://www.dance-charts.de/201706268811/world-club-dome-2017-review",
+    "published": "2017-06-26"
+  },
+  "note": "The lineup as confirmed by 23 April 2017, sorted by stage and marked by the article itself as not complete (\"nicht vollständig\"); it prints no days, and acts added later are not shown. Fedde Le Grand and Sigala were not yet placed on a stage.",
+  "verified": {
+    "billings": 95,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage",
+    "Skyline Stage",
+    "Pool Stage",
+    "Q-Dance Stage"
+  ],
+  "dropped": []
+}

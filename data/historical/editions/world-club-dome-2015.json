@@ -1,0 +1,1078 @@
+{
+ "id": "world-club-dome-2015",
+ "festivalId": "world-club-dome",
+ "name": "World Club Dome 2015",
+ "year": 2015,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-06-05",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2015-06-06",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2015-06-07",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "world-club-dome-2015:space-ibiza-stage",
+   "name": "Space Ibiza Stage"
+  },
+  {
+   "id": "world-club-dome-2015:tonspiel-tent",
+   "name": "Tonspiel Tent"
+  },
+  {
+   "id": "world-club-dome-2015:musical-madness-stage",
+   "name": "Musical Madness Stage"
+  },
+  {
+   "id": "world-club-dome-2015:hypercat-stage",
+   "name": "Hypercat Stage"
+  },
+  {
+   "id": "world-club-dome-2015:bootshaus-stage",
+   "name": "Bootshaus Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "world-club-dome-2015:avicii",
+   "name": "Avicii",
+   "key": "avicii",
+   "performers": [
+    "avicii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:faithless-live",
+   "name": "Faithless (live)",
+   "key": "faithless-live",
+   "performers": [
+    "faithless-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:krewella-live",
+   "name": "Krewella (live)",
+   "key": "krewella-live",
+   "performers": [
+    "krewella-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:sigma-live",
+   "name": "Sigma (live)",
+   "key": "sigma-live",
+   "performers": [
+    "sigma-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:the-bloody-beetroots-sbcr-dj-set",
+   "name": "The Bloody Beetroots (SBCR DJ Set)",
+   "key": "the-bloody-beetroots-sbcr-dj-set",
+   "performers": [
+    "the-bloody-beetroots-sbcr-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:deep-dish",
+   "name": "Deep Dish",
+   "key": "deep-dish",
+   "performers": [
+    "deep-dish"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:ame",
+   "name": "Âme",
+   "key": "ame",
+   "performers": [
+    "ame"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:dj-koze",
+   "name": "DJ Koze",
+   "key": "dj-koze",
+   "performers": [
+    "dj-koze"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:carl-craig",
+   "name": "Carl Craig",
+   "key": "carl-craig",
+   "performers": [
+    "carl-craig"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:klangkarussell",
+   "name": "Klangkarussell",
+   "key": "klangkarussell",
+   "performers": [
+    "klangkarussell"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:joris-voorn",
+   "name": "Joris Voorn",
+   "key": "joris-voorn",
+   "performers": [
+    "joris-voorn"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:matthias-tanzmann",
+   "name": "Matthias Tanzmann",
+   "key": "matthias-tanzmann",
+   "performers": [
+    "matthias-tanzmann"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:anja-schneider",
+   "name": "Anja Schneider",
+   "key": "anja-schneider",
+   "performers": [
+    "anja-schneider"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:route-94",
+   "name": "Route 94",
+   "key": "route-94",
+   "performers": [
+    "route-94"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:ask-me",
+   "name": "Ask:Me",
+   "key": "ask-me",
+   "performers": [
+    "ask-me"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:javi-bora",
+   "name": "Javi Bora",
+   "key": "javi-bora",
+   "performers": [
+    "javi-bora"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:space-ibiza-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:teemid",
+   "name": "Teemid",
+   "key": "teemid",
+   "performers": [
+    "teemid"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:faul-and-wad-ad",
+   "name": "Faul & Wad Ad",
+   "key": "faul-and-wad-ad",
+   "performers": [
+    "faul-and-wad-ad"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:nico-pusch",
+   "name": "Nico Pusch",
+   "key": "nico-pusch",
+   "performers": [
+    "nico-pusch"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:maniezzl",
+   "name": "Maniezzl",
+   "key": "maniezzl",
+   "performers": [
+    "maniezzl"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:peer-kursiv",
+   "name": "Peer Kursiv",
+   "key": "peer-kursiv",
+   "performers": [
+    "peer-kursiv"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:vario-volinski",
+   "name": "Vario Volinski",
+   "key": "vario-volinski",
+   "performers": [
+    "vario-volinski"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:stil-and-bense",
+   "name": "Stil & Bense",
+   "key": "stil-and-bense",
+   "performers": [
+    "stil-and-bense"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:david-k",
+   "name": "David K",
+   "key": "david-k",
+   "performers": [
+    "david-k"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:flicflac",
+   "name": "FlicFlac",
+   "key": "flicflac",
+   "performers": [
+    "flicflac"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:pingpong",
+   "name": "PingPong",
+   "key": "pingpong",
+   "performers": [
+    "pingpong"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:a2a",
+   "name": "A2a",
+   "key": "a2a",
+   "performers": [
+    "a2a"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:tonspiel-tent"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:atmozfears",
+   "name": "Atmozfears",
+   "key": "atmozfears",
+   "performers": [
+    "atmozfears"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:omegatypez",
+   "name": "Omegatypez",
+   "key": "omegatypez",
+   "performers": [
+    "omegatypez"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:g-style-brothers",
+   "name": "G-Style Brothers",
+   "key": "g-style-brothers",
+   "performers": [
+    "g-style-brothers"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:a-s-y-s",
+   "name": "A*S*Y*S",
+   "key": "a-s-y-s",
+   "performers": [
+    "a-s-y-s"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:d-liciouz",
+   "name": "D-Liciouz",
+   "key": "d-liciouz",
+   "performers": [
+    "d-liciouz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:audiotricz",
+   "name": "Audiotricz",
+   "key": "audiotricz",
+   "performers": [
+    "audiotricz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:sounic",
+   "name": "Sounic",
+   "key": "sounic",
+   "performers": [
+    "sounic"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:peacekeeper",
+   "name": "Peacekeeper",
+   "key": "peacekeeper",
+   "performers": [
+    "peacekeeper"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:beyond-recorvery",
+   "name": "Beyond Recorvery",
+   "key": "beyond-recorvery",
+   "performers": [
+    "beyond-recorvery"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:sonic-illusion",
+   "name": "Sonic Illusion",
+   "key": "sonic-illusion",
+   "performers": [
+    "sonic-illusion"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:benjamin-r",
+   "name": "Benjamin R",
+   "key": "benjamin-r",
+   "performers": [
+    "benjamin-r"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:musical-madness-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:le-shuuk",
+   "name": "Le Shuuk",
+   "key": "le-shuuk",
+   "performers": [
+    "le-shuuk"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:hypercat-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:dj-moestwanted",
+   "name": "DJ Moestwanted",
+   "key": "dj-moestwanted",
+   "performers": [
+    "dj-moestwanted"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:hypercat-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:arya-reddy",
+   "name": "Arya Reddy",
+   "key": "arya-reddy",
+   "performers": [
+    "arya-reddy"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:hypercat-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:the-ironix",
+   "name": "The Ironix",
+   "key": "the-ironix",
+   "performers": [
+    "the-ironix"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:hypercat-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:bebo",
+   "name": "Bebo",
+   "key": "bebo",
+   "performers": [
+    "bebo"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:hypercat-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:clubbusters",
+   "name": "Clubbusters",
+   "key": "clubbusters",
+   "performers": [
+    "clubbusters"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:hypercat-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:lost-identity",
+   "name": "Lost Identity",
+   "key": "lost-identity",
+   "performers": [
+    "lost-identity"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:hypercat-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:sascha-braemer",
+   "name": "Sascha Braemer",
+   "key": "sascha-braemer",
+   "performers": [
+    "sascha-braemer"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:bootshaus-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:lexer",
+   "name": "Lexer",
+   "key": "lexer",
+   "performers": [
+    "lexer"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:bootshaus-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:antipolar",
+   "name": "Antipolar",
+   "key": "antipolar",
+   "performers": [
+    "antipolar"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:bootshaus-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:maxcherry",
+   "name": "Maxcherry",
+   "key": "maxcherry",
+   "performers": [
+    "maxcherry"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:bootshaus-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:etwas-anders",
+   "name": "Etwas Anders",
+   "key": "etwas-anders",
+   "performers": [
+    "etwas-anders"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:bootshaus-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:marco-franica",
+   "name": "Marco Franica",
+   "key": "marco-franica",
+   "performers": [
+    "marco-franica"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2015:bootshaus-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2015:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:dj-blend",
+   "name": "DJ Blend",
+   "key": "dj-blend",
+   "performers": [
+    "dj-blend"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:kryder",
+   "name": "Kryder",
+   "key": "kryder",
+   "performers": [
+    "kryder"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:michael-calfan",
+   "name": "Michael Calfan",
+   "key": "michael-calfan",
+   "performers": [
+    "michael-calfan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:mynoorey",
+   "name": "Mynoorey",
+   "key": "mynoorey",
+   "performers": [
+    "mynoorey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:ummet-ozcan",
+   "name": "Ummet Ozcan",
+   "key": "ummet-ozcan",
+   "performers": [
+    "ummet-ozcan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:watermat",
+   "name": "Watermät",
+   "key": "watermat",
+   "performers": [
+    "watermat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:ayra-reddy",
+   "name": "Ayra Reddy",
+   "key": "ayra-reddy",
+   "performers": [
+    "ayra-reddy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:bedurd",
+   "name": "Bedurd",
+   "key": "bedurd",
+   "performers": [
+    "bedurd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:b-vivant",
+   "name": "B.Vivant",
+   "key": "b-vivant",
+   "performers": [
+    "b-vivant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:camilo-franco",
+   "name": "Camilo Franco",
+   "key": "camilo-franco",
+   "performers": [
+    "camilo-franco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:gestort-aber-geil",
+   "name": "Gestört Aber Geil",
+   "key": "gestort-aber-geil",
+   "performers": [
+    "gestort-aber-geil"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:jerome",
+   "name": "Jerome",
+   "key": "jerome",
+   "performers": [
+    "jerome"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:julian-smith",
+   "name": "Julian Smith",
+   "key": "julian-smith",
+   "performers": [
+    "julian-smith"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:marco-petralia",
+   "name": "Marco Petralia",
+   "key": "marco-petralia",
+   "performers": [
+    "marco-petralia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:markus-gardeweg",
+   "name": "Markus Gardeweg",
+   "key": "markus-gardeweg",
+   "performers": [
+    "markus-gardeweg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:mousse-t",
+   "name": "Mousse T",
+   "key": "mousse-t",
+   "performers": [
+    "mousse-t"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:paul-lomax",
+   "name": "Paul Lomax",
+   "key": "paul-lomax",
+   "performers": [
+    "paul-lomax"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:sebastian-gnewkow",
+   "name": "Sebastian Gnewkow",
+   "key": "sebastian-gnewkow",
+   "performers": [
+    "sebastian-gnewkow"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:steve-blunt",
+   "name": "Steve Blunt",
+   "key": "steve-blunt",
+   "performers": [
+    "steve-blunt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:sidney-spaeth",
+   "name": "Sidney Spaeth",
+   "key": "sidney-spaeth",
+   "performers": [
+    "sidney-spaeth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:the-cliqque",
+   "name": "The Cliqque",
+   "key": "the-cliqque",
+   "performers": [
+    "the-cliqque"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2015:zappi",
+   "name": "Zappi",
+   "key": "zappi",
+   "performers": [
+    "zappi"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dance-charts.de",
+   "url": "https://www.dance-charts.de/201502124864/bigcitybeats-world-club-dome-2015-line-up",
+   "title": "BigCityBeats WorldClubDome 2015: Line Up",
+   "publisher": "Dance-Charts",
+   "published": "2015-02-12",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "79dad20b0b1e7f45b4f7235f53b8b70aaae6d6174edcfff54fe7db43ada5d3b7",
+   "bytes": 3843
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.dance-charts.de/201502124864/bigcitybeats-world-club-dome-2015-line-up",
+    "fetchedAt": "2026-11-27",
+    "sha256": "79dad20b0b1e7f45b4f7235f53b8b70aaae6d6174edcfff54fe7db43ada5d3b7"
+   }
+  ]
+ }
+}
