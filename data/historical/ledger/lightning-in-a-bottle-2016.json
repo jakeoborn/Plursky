@@ -1,0 +1,41 @@
+{
+  "id": "lightning-in-a-bottle-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "laweekly.com",
+    "url": "https://www.laweekly.com/lightning-in-a-bottle-2016-lineup-revealed-grimes-jamie-xx-chet-faker-headline/",
+    "title": "Lightning in a Bottle 2016 Lineup Revealed: Grimes, Jamie xx, Chet Faker Headline",
+    "publisher": "LA Weekly",
+    "published": "2016-01-20",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6e9a0ce5b8aae2ce84fb477d4798593d1a3d75a35784671bb6cbbd8b77c2d7d5",
+    "bytes": 2385
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-05-25..2016-05-30",
+    "evidence": "https://pasoroblesdailynews.com/lightning-bottle-festival-draws-20000/56013/",
+    "published": "2016-06-06"
+  },
+  "note": "The full lineup of the three music stages as announced on 20 January 2016, with no days; later changes are not shown.",
+  "verified": {
+    "billings": 70,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Lightning",
+    "Thunder",
+    "Woogie"
+  ],
+  "dropped": []
+}
