@@ -1,0 +1,726 @@
+{
+ "id": "lights-all-night-2015",
+ "festivalId": "lights-all-night",
+ "name": "Lights All Night 2015",
+ "year": 2015,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-12-31",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2016-01-01",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lights-all-night-2015:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:baauer",
+   "name": "Baauer",
+   "key": "baauer",
+   "performers": [
+    "baauer"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:jauz",
+   "name": "Jauz",
+   "key": "jauz",
+   "performers": [
+    "jauz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:colton-caryle",
+   "name": "Colton Caryle",
+   "key": "colton-caryle",
+   "performers": [
+    "colton-caryle"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:jackal",
+   "name": "Jackal",
+   "key": "jackal",
+   "performers": [
+    "jackal"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:kill-them-with-color",
+   "name": "Kill Them With Color",
+   "key": "kill-them-with-color",
+   "performers": [
+    "kill-them-with-color"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:michael-brun",
+   "name": "Michael Brun",
+   "key": "michael-brun",
+   "performers": [
+    "michael-brun"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:salva",
+   "name": "Salva",
+   "key": "salva",
+   "performers": [
+    "salva"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:lady-parts",
+   "name": "Lady Parts",
+   "key": "lady-parts",
+   "performers": [
+    "lady-parts"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:left-right",
+   "name": "Left/Right",
+   "key": "left-right",
+   "performers": [
+    "left-right"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:billy-the-kid",
+   "name": "Billy the Kid",
+   "key": "billy-the-kid",
+   "performers": [
+    "billy-the-kid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:black-frames",
+   "name": "Black Frames",
+   "key": "black-frames",
+   "performers": [
+    "black-frames"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:chriscross",
+   "name": "ChrisCross",
+   "key": "chriscross",
+   "performers": [
+    "chriscross"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:closed-caption",
+   "name": "Closed Caption",
+   "key": "closed-caption",
+   "performers": [
+    "closed-caption"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:hunter-vaughn",
+   "name": "Hunter Vaughn",
+   "key": "hunter-vaughn",
+   "performers": [
+    "hunter-vaughn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:mile-high",
+   "name": "Mile High",
+   "key": "mile-high",
+   "performers": [
+    "mile-high"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:no-parents-no-rules",
+   "name": "No Parents No Rules",
+   "key": "no-parents-no-rules",
+   "performers": [
+    "no-parents-no-rules"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:snow",
+   "name": "Snow",
+   "key": "snow",
+   "performers": [
+    "snow"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:toro",
+   "name": "Toro",
+   "key": "toro",
+   "performers": [
+    "toro"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:travis-traps",
+   "name": "Travis Traps",
+   "key": "travis-traps",
+   "performers": [
+    "travis-traps"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:vaccid",
+   "name": "Vaccid",
+   "key": "vaccid",
+   "performers": [
+    "vaccid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:zander",
+   "name": "Zander",
+   "key": "zander",
+   "performers": [
+    "zander"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:big-gigantic",
+   "name": "Big Gigantic",
+   "key": "big-gigantic",
+   "performers": [
+    "big-gigantic"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:dirty-south",
+   "name": "Dirty South",
+   "key": "dirty-south",
+   "performers": [
+    "dirty-south"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:myon-and-shane-54",
+   "name": "Myon & Shane 54",
+   "key": "myon-and-shane-54",
+   "performers": [
+    "myon-and-shane-54"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:prism",
+   "name": "Prism",
+   "key": "prism",
+   "performers": [
+    "prism"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:the-m-machine",
+   "name": "The M Machine",
+   "key": "the-m-machine",
+   "performers": [
+    "the-m-machine"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:clips-x-ahoy",
+   "name": "Clips x Ahoy",
+   "key": "clips-x-ahoy",
+   "performers": [
+    "clips-x-ahoy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:mscls",
+   "name": "MSCLS",
+   "key": "mscls",
+   "performers": [
+    "mscls"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:ab-floyd",
+   "name": "AB Floyd",
+   "key": "ab-floyd",
+   "performers": [
+    "ab-floyd"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:astra",
+   "name": "Astra",
+   "key": "astra",
+   "performers": [
+    "astra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:bombcat",
+   "name": "Bombcat",
+   "key": "bombcat",
+   "performers": [
+    "bombcat"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:cache-money",
+   "name": "Cache Money",
+   "key": "cache-money",
+   "performers": [
+    "cache-money"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:dream-child",
+   "name": "Dream Child",
+   "key": "dream-child",
+   "performers": [
+    "dream-child"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:gamma",
+   "name": "Gamma",
+   "key": "gamma",
+   "performers": [
+    "gamma"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:ghost-image",
+   "name": "Ghost Image",
+   "key": "ghost-image",
+   "performers": [
+    "ghost-image"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:mike-westin",
+   "name": "Mike Westin",
+   "key": "mike-westin",
+   "performers": [
+    "mike-westin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:poe-junior",
+   "name": "Poe Junior",
+   "key": "poe-junior",
+   "performers": [
+    "poe-junior"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:red-takeover",
+   "name": "Red Takeover",
+   "key": "red-takeover",
+   "performers": [
+    "red-takeover"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:trillwave-dallas",
+   "name": "Trillwave Dallas",
+   "key": "trillwave-dallas",
+   "performers": [
+    "trillwave-dallas"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2015:viviana",
+   "name": "Viviana",
+   "key": "viviana",
+   "performers": [
+    "viviana"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "broadwayworld.com",
+   "url": "https://www.broadwayworld.com/bwwmusic/article/Texas-Biggest-New-Years-Eve-Event-LIGHTS-ALL-NIGHT-Sets-Lineup-Tickets-on-Sale-20151110",
+   "title": "Texas' Biggest New Year's Eve Event LIGHTS ALL NIGHT Sets Lineup; Tickets on Sale!",
+   "publisher": "BroadwayWorld",
+   "published": "2015-11-10",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "ce593c71a9bc0ad5d1e181e907abe818bec46db2080d54359014ee78380e1cae",
+   "bytes": 1688
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.broadwayworld.com/bwwmusic/article/Texas-Biggest-New-Years-Eve-Event-LIGHTS-ALL-NIGHT-Sets-Lineup-Tickets-on-Sale-20151110",
+    "fetchedAt": "2026-12-02",
+    "sha256": "ce593c71a9bc0ad5d1e181e907abe818bec46db2080d54359014ee78380e1cae"
+   }
+  ]
+ }
+}

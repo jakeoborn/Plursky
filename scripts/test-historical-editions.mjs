@@ -100,6 +100,14 @@ if (base && edc) {
   mustFail("drop one set row", m => m.sets.pop());
   mustFail("alter the edition year", m => { m.year = 2024; });
   mustFail("shift a day's date into another year", m => { m.days[0].date = "2026-08-02"; });
+  // A New Year's Eve run may close on New Year's Day, and no later.
+  const lan15 = editions["lights-all-night-2015"];
+  if (lan15) {
+    ok(!validateEdition(clone(lan15), { expected: expected[lan15.id], review: reviewFor(lan15.id), dropped: clone(droppedFor(lan15.id)) }).some(x => /outside/.test(x)),
+      "Lights All Night 2015's New Year's Day is outside its year");
+    mustFail("a New Year's run that carries past the first week of January", m => { m.days[1].date = "2016-01-08"; }, lan15, undefined, /day 2 date 2016-01-08 is outside 2015/);
+    mustFail("a January day on an edition that does not start in December", m => { m.days[0].date = "2016-01-01"; }, lan15, undefined, /day 1 date 2016-01-01 is outside 2015/);
+  } else ok(false, "lights-all-night-2015 missing: the New Year's Day checks have no fixture");
   mustFail("duplicate a set id", m => { m.sets[1].id = m.sets[0].id; });
   mustFail("duplicate an artist-stage-start row", m => { m.sets.push({ ...m.sets[0], id: m.sets[0].id + "-dup" }); });
   mustFail("blank a start time", m => { m.sets[0].start = ""; });

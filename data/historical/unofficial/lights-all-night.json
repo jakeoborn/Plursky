@@ -89,6 +89,24 @@
       ]
     ]
   },
+  "lights-all-night-2015": {
+    "festivalId": "lights-all-night",
+    "name": "Lights All Night 2015",
+    "year": 2015,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2015-12-31",
+        "Thursday"
+      ],
+      [
+        "2016-01-01",
+        "Friday"
+      ]
+    ]
+  },
   "lights-all-night-2016": {
     "festivalId": "lights-all-night",
     "name": "Lights All Night 2016",
