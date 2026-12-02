@@ -100,8 +100,8 @@ Serve the repo (`python3 -m http.server 8765`) and use Playwright
    `_photoFestivalNight` window is 11:00→06:00 local since v228 — was 19:00
    and silently discarded all afternoon photos at daytime fests), outside
    window. Plus an EDC regression row.
-8. **Cache-bust**: read live vNNN first (broad regex), bump lockstep across
-   index.html + sw.js + app.jsx ONLY (not spotify.jsx historical comments),
+8. **Cache-bust**: nothing to bump. The deploy stamps the version from the app
+   shell (RELEASE.md §2); `node scripts/bump.mjs --check` must pass. Run
    `node scripts/build.mjs`. NEW .jsx files (rare) also go in index.html
    script tags + sw.js LOCAL precache, before spotify.jsx.
 

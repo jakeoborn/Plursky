@@ -10,6 +10,7 @@ import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { computeVersion, stampVersion } from './lib/app-version.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -147,4 +148,7 @@ for (const file of allFiles) {
   }
 }
 
-console.log(`[build] dist/ ready (${allFiles.length} files)`);
+// The repo carries a placeholder version; the native bundle gets the same
+// content-hash version the web deploy computes for this tree.
+const appVersion = stampVersion(dist, computeVersion(root));
+console.log(`[build] dist/ ready (${allFiles.length} files, version ${appVersion})`);
