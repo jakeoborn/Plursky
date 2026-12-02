@@ -640,6 +640,8 @@ function editionSummary(e) {
 // past edition, with its own dates and the date of its source (sourceDate), and
 // kept apart from everything this page says about the upcoming edition.
 // A dates-only year (no lineup in the library yet) is never the look-back.
+// A source that listed acts for only part of the run says so beside the dates.
+const listedNote = (e) => e.listedDays ? ` (the source listed ${e.listedDays.n} of the ${e.listedDays.of} days)` : '';
 const lookBackOf = (entry, editions) => entry.available ? null : editions.find(e => !e.datesOnly) || null;
 function lookBackSection(entry, editions) {
   const e = lookBackOf(entry, editions);
@@ -647,7 +649,7 @@ function lookBackSection(entry, editions) {
   return `
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: ${e.year}</h2>
-    <p class="meta"><span class="chip chip-past">Past edition</span>${esc(e.name)} · ${ymdLabel(e.first, e.last)}</p>
+    <p class="meta"><span class="chip chip-past">Past edition</span>${esc(e.name)} · ${ymdLabel(e.first, e.last)}${listedNote(e)}</p>
     <p>${editionSummary(e)}${e.archived ? ` <span class="note">${e.sourceLabel} ${ymdLabel(e.archived)}.</span>` : ''}</p>
     <p><a href="${editionHref(e)}">Open ${esc(e.name)} in Plursky</a></p>
     <p class="note">This is the ${e.year} edition. Nothing here is ${esc(entry.config.name)}'s lineup or schedule.</p>
@@ -666,7 +668,7 @@ function pastSection(entry, editions) {
     <ul>
 ${rest.map(e => e.datesOnly
     ? `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.venue ? `, ${esc(e.venue)}` : ''}, lineup coming</li>`
-    : `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, unofficial lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : ''}${e.missingStages ? ', selected stages' : ''}</li>`).join('\n')}
+    : `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, unofficial lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : ''}${e.missingStages ? ', selected stages' : ''}</li>`).join('\n')}
     </ul>
     <p class="note">Each link opens that edition in Past Festivals in Plursky.${datesOnly ? ' A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.' : ''}</p>
   </section>`;
