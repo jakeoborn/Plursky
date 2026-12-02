@@ -1,0 +1,37 @@
+{
+  "id": "sunset-on-the-river-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dgspeaks.com",
+    "url": "https://dgspeaks.com/get-ready-to-groove-the-11th-annual-sunset-music-festival-is-here-2/",
+    "title": "Get Ready to Groove: The 11th Annual Sunset Music Festival is Here!",
+    "publisher": "DG Speaks",
+    "published": "2023-03-28",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "49e8d3c0fcb68f4bf6f7c649c7db2ebb79336deae56865f46546f1594ba31394",
+    "bytes": 3720
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sunset-on-the-river",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-05-27..2023-05-28",
+    "evidence": "https://mp3-mag.com/mp3-takes-sunset-music-festival-2023/",
+    "published": "2023-05-30"
+  },
+  "note": "The lineup as printed after the phase-two announcement of 28 March 2023, without days; later changes are not shown. Its list leaves out some billed acts (Rezz and MYR are added from the article's own text; Zomboy, Nitti and Veil are not in it), and its line \"EFFIN EPTIC B2B SPACE LACES\" is read as two billings, Effin and Eptic b2b Space Laces.",
+  "verified": {
+    "billings": 44,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

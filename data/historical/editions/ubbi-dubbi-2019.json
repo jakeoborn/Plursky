@@ -1,0 +1,777 @@
+{
+ "id": "ubbi-dubbi-2019",
+ "festivalId": "ubbi-dubbi",
+ "name": "Ubbi Dubbi 2019",
+ "year": 2019,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-04-27",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2019-04-28",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "ubbi-dubbi-2019:boombox-cartel",
+   "name": "Boombox Cartel",
+   "key": "boombox-cartel",
+   "performers": [
+    "boombox-cartel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:cid",
+   "name": "Cid",
+   "key": "cid",
+   "performers": [
+    "cid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:devault",
+   "name": "Devault",
+   "key": "devault",
+   "performers": [
+    "devault"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:drezo",
+   "name": "Drezo",
+   "key": "drezo",
+   "performers": [
+    "drezo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:droeloe",
+   "name": "Droeloe",
+   "key": "droeloe",
+   "performers": [
+    "droeloe"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:golf-clap",
+   "name": "Golf Clap",
+   "key": "golf-clap",
+   "performers": [
+    "golf-clap"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:jaenga",
+   "name": "Jaenga",
+   "key": "jaenga",
+   "performers": [
+    "jaenga"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:joyryde",
+   "name": "Joyryde",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:keys-n-krates",
+   "name": "Keys N Krates",
+   "key": "keys-n-krates",
+   "performers": [
+    "keys-n-krates"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:lucati",
+   "name": "Lucati",
+   "key": "lucati",
+   "performers": [
+    "lucati"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:lucii",
+   "name": "Lucii",
+   "key": "lucii",
+   "performers": [
+    "lucii"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:omnom",
+   "name": "OMNOM",
+   "key": "omnom",
+   "performers": [
+    "omnom"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:pax-impera",
+   "name": "Pax Impera",
+   "key": "pax-impera",
+   "performers": [
+    "pax-impera"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:space-jesus",
+   "name": "Space Jesus",
+   "key": "space-jesus",
+   "performers": [
+    "space-jesus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:steve-darko",
+   "name": "Steve Darko",
+   "key": "steve-darko",
+   "performers": [
+    "steve-darko"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:xie",
+   "name": "Xie",
+   "key": "xie",
+   "performers": [
+    "xie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:pass-the-40",
+   "name": "Pass The 40",
+   "key": "pass-the-40",
+   "performers": [
+    "pass-the-40"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:milazzo",
+   "name": "Milazzo",
+   "key": "milazzo",
+   "performers": [
+    "milazzo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:sarah-tonin",
+   "name": "Sarah Tonin",
+   "key": "sarah-tonin",
+   "performers": [
+    "sarah-tonin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:zinnia",
+   "name": "Zinnia",
+   "key": "zinnia",
+   "performers": [
+    "zinnia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:black-frames",
+   "name": "Black Frames",
+   "key": "black-frames",
+   "performers": [
+    "black-frames"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:shree",
+   "name": "Shree",
+   "key": "shree",
+   "performers": [
+    "shree"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:armnhmr",
+   "name": "ARMNHMR",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:bear-grillz",
+   "name": "Bear Grillz",
+   "key": "bear-grillz",
+   "performers": [
+    "bear-grillz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:born-dirty",
+   "name": "Born Dirty",
+   "key": "born-dirty",
+   "performers": [
+    "born-dirty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:charles-meyer",
+   "name": "Charles Meyer",
+   "key": "charles-meyer",
+   "performers": [
+    "charles-meyer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:codeko",
+   "name": "Codeko",
+   "key": "codeko",
+   "performers": [
+    "codeko"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:codes",
+   "name": "Codes",
+   "key": "codes",
+   "performers": [
+    "codes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:decadon",
+   "name": "Decadon",
+   "key": "decadon",
+   "performers": [
+    "decadon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:dion-timmer",
+   "name": "Dion Timmer",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:falcons",
+   "name": "Falcons",
+   "key": "falcons",
+   "performers": [
+    "falcons"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:franklyn-watts",
+   "name": "Franklyn Watts",
+   "key": "franklyn-watts",
+   "performers": [
+    "franklyn-watts"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:graves",
+   "name": "Graves",
+   "key": "graves",
+   "performers": [
+    "graves"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:habstrakt",
+   "name": "Habstrakt",
+   "key": "habstrakt",
+   "performers": [
+    "habstrakt"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:paz",
+   "name": "Paz",
+   "key": "paz",
+   "performers": [
+    "paz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:peekaboo",
+   "name": "Peekaboo",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:walker-and-royce",
+   "name": "Walker & Royce",
+   "key": "walker-and-royce",
+   "performers": [
+    "walker-and-royce"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:said-the-sky",
+   "name": "Said the Sky",
+   "key": "said-the-sky",
+   "performers": [
+    "said-the-sky"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:slander",
+   "name": "SLANDER",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:weiss",
+   "name": "Weiss",
+   "key": "weiss",
+   "performers": [
+    "weiss"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
+   "performers": [
+    "what-so-not"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2019:chris-schambacher",
+   "name": "Chris Schambacher",
+   "key": "chris-schambacher",
+   "performers": [
+    "chris-schambacher"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2019",
+   "title": "Ubbi Dubbi Festival 2019 Lineup - Apr 27 - 28, 2019",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "9198021993217701a1a8bec968e45525ecf663705c203bfc768b6654c129ac44",
+   "bytes": 1147
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2019",
+    "fetchedAt": "2026-12-02",
+    "sha256": "9198021993217701a1a8bec968e45525ecf663705c203bfc768b6654c129ac44"
+   }
+  ]
+ }
+}

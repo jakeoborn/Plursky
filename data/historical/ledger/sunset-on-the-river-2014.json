@@ -1,0 +1,39 @@
+{
+  "id": "sunset-on-the-river-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "thatdrop.com",
+    "url": "https://thatdrop.com/sunset-music-festival-announces-daily-schedules/",
+    "title": "Sunset Music Festival Announces Daily Schedules",
+    "publisher": "ThatDrop",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ebd499c784b367089374967267c5bdafa1c02d367eecc9b502e1bdbc082e74be",
+    "bytes": 1144
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, May 24",
+      "2": "Sunday, May 25"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sunset-on-the-river",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-05-24..2014-05-25",
+    "evidence": "https://www.edmtunes.com/2014/05/29/sunset-music-festival/",
+    "published": "2014-05-29"
+  },
+  "note": "A music news site's post of the festival's daily lineup; no publication date. Each day's acts are printed as one run-on line and were split by hand. Names are kept as printed, including Benny Bennassi; Paul van Dyk is billed as the special trance headliner.",
+  "verified": {
+    "billings": 47,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

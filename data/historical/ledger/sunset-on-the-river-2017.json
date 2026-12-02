@@ -1,0 +1,37 @@
+{
+  "id": "sunset-on-the-river-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "groovecruisechris.com",
+    "url": "https://www.groovecruisechris.com/official-lineup-announced-sunset-music-festival-2017/",
+    "title": "Official Lineup Announced for Sunset Music Festival 2017",
+    "publisher": "Groove Cruise Chris",
+    "published": "2017-03-28",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "8e622fc690b1c8281702a578c2d6481416a43c7c8353d985799be87cbc4c2be7",
+    "bytes": 1580
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sunset-on-the-river",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-05-27..2017-05-28",
+    "evidence": "https://abcnews.com/US/dozens-people-hospitalized-2017-sunset-music-festival/story?id=47706838",
+    "published": "2017-05-29"
+  },
+  "note": "A fan blog's copy of the official lineup announced on 28 March 2017, in alphabetical order and without days; later changes are not shown.",
+  "verified": {
+    "billings": 44,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

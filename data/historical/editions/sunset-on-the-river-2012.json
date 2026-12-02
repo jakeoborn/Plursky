@@ -1,0 +1,144 @@
+{
+ "id": "sunset-on-the-river-2012",
+ "festivalId": "sunset-on-the-river",
+ "name": "Sunset Music Festival 2012",
+ "year": 2012,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-05-26",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "sunset-on-the-river-2012:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:funtcase",
+   "name": "Funtcase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:morgan-page",
+   "name": "Morgan Page",
+   "key": "morgan-page",
+   "performers": [
+    "morgan-page"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:nadastrom",
+   "name": "Nadastrom",
+   "key": "nadastrom",
+   "performers": [
+    "nadastrom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:lazy-rich",
+   "name": "Lazy Rich",
+   "key": "lazy-rich",
+   "performers": [
+    "lazy-rich"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:revolvr",
+   "name": "Revolvr",
+   "key": "revolvr",
+   "performers": [
+    "revolvr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2012:sabo",
+   "name": "Sabo",
+   "key": "sabo",
+   "performers": [
+    "sabo"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "theuntz.com",
+   "url": "https://www.theuntz.com/events/sunset-music-festival/",
+   "title": "Sunset Music Festival",
+   "publisher": "The Untz",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "c91ffd08f9cfc4a37c7aa2ced1518481139aa47ace70c4980419c557051373c2",
+   "bytes": 791
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.theuntz.com/events/sunset-music-festival/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "c91ffd08f9cfc4a37c7aa2ced1518481139aa47ace70c4980419c557051373c2"
+   }
+  ]
+ }
+}

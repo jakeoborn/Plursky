@@ -1,0 +1,426 @@
+{
+ "id": "sunset-on-the-river-2018",
+ "festivalId": "sunset-on-the-river",
+ "name": "Sunset Music Festival 2018",
+ "year": 2018,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-05-26",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "sunset-on-the-river-2018:sunset-stage",
+   "name": "Sunset Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2018:eclipse-stage",
+   "name": "Eclipse Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2018:horizon-stage",
+   "name": "Horizon Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "sunset-on-the-river-2018:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:sunset-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:sunset-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:sunset-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:sunset-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:k-d",
+   "name": "K?D",
+   "key": "k-d",
+   "performers": [
+    "k-d"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:sunset-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:elephante",
+   "name": "Elephante",
+   "key": "elephante",
+   "performers": [
+    "elephante"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:sunset-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:two-friends",
+   "name": "Two Friends",
+   "key": "two-friends",
+   "performers": [
+    "two-friends"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:sunset-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:sunset-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:hippie-sabotage",
+   "name": "Hippie Sabotage",
+   "key": "hippie-sabotage",
+   "performers": [
+    "hippie-sabotage"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:space-jesus",
+   "name": "Space Jesus",
+   "key": "space-jesus",
+   "performers": [
+    "space-jesus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:bear-grillz",
+   "name": "Bear Grillz",
+   "key": "bear-grillz",
+   "performers": [
+    "bear-grillz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:squnto-megachop",
+   "name": "SQUNTO (Megachop)",
+   "key": "squnto-megachop",
+   "performers": [
+    "squnto-megachop"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:quix",
+   "name": "Quix",
+   "key": "quix",
+   "performers": [
+    "quix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:warez",
+   "name": "Warez",
+   "key": "warez",
+   "performers": [
+    "warez"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:winta",
+   "name": "Winta",
+   "key": "winta",
+   "performers": [
+    "winta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:eclipse-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:horizon-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:yo-gotti",
+   "name": "Yo Gotti",
+   "key": "yo-gotti",
+   "performers": [
+    "yo-gotti"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:horizon-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:anna-lunoe",
+   "name": "Anna Lunoe",
+   "key": "anna-lunoe",
+   "performers": [
+    "anna-lunoe"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:horizon-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:horizon-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:wax-motif",
+   "name": "Wax Motif",
+   "key": "wax-motif",
+   "performers": [
+    "wax-motif"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:horizon-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:habstrakt",
+   "name": "Habstrakt",
+   "key": "habstrakt",
+   "performers": [
+    "habstrakt"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:horizon-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:gypz",
+   "name": "Gypz",
+   "key": "gypz",
+   "performers": [
+    "gypz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:horizon-stage"
+    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:black-frames",
+   "name": "Black Frames",
+   "key": "black-frames",
+   "performers": [
+    "black-frames"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sunset-on-the-river-2018:horizon-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "groovecruisechris.com",
+   "url": "https://www.groovecruisechris.com/smf-tampa-2018-set-times-released-plan-your-weekend-now/",
+   "title": "SMF Tampa 2018 set times released, Plan your weekend now",
+   "publisher": "Groove Cruise Chris",
+   "published": "2018-04-09",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "f304f2f032526929362d4d64246f466e70022a394f96a65a424ccf245ac57f06",
+   "bytes": 2182
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.groovecruisechris.com/smf-tampa-2018-set-times-released-plan-your-weekend-now/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "f304f2f032526929362d4d64246f466e70022a394f96a65a424ccf245ac57f06"
+   }
+  ],
+  "cancelledDays": [
+   {
+    "date": "2018-05-27",
+    "weekday": "Sunday",
+    "reason": "Subtropical Storm Alberto",
+    "quote": "we are sad to announce the second day of Sunset Music Festival 2018 (Sunday, May 27, 2018) has been cancelled",
+    "source": {
+     "url": "https://www.youredm.com/2018/05/27/sunset-2nd-day-cancelled/",
+     "site": "youredm.com",
+     "title": "Sunset Music Festival’s 2nd Day Cancelled Due To Tropical Storm",
+     "publisher": "Your EDM",
+     "published": "2018-05-27",
+     "fetchedAt": "2026-12-02",
+     "sha256": "266e538ed386ae5b773d761747f6ee77dfd88339c780545ca44979409746ab91"
+    },
+    "dropped": 25
+   }
+  ]
+ }
+}
