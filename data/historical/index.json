@@ -610,6 +610,42 @@
    }
   },
   {
+   "id": "acl-2010",
+   "festivalId": "acl",
+   "festivalName": "Austin City Limits",
+   "name": "Austin City Limits 2010",
+   "year": 2010,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-10-08",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2010-10-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2010-10-10",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 128,
+    "sets": 0
+   }
+  },
+  {
    "id": "awakenings-2025",
    "festivalId": "awakenings",
    "festivalName": "Awakenings Festival",
@@ -1571,6 +1607,108 @@
    }
   },
   {
+   "id": "coachella-2019",
+   "festivalId": "coachella",
+   "festivalName": "Coachella",
+   "name": "Coachella 2019",
+   "year": 2019,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-04-12",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-04-13",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-04-14",
+     "label": "Weekend 1 · Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2019-04-19",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 5,
+     "date": "2019-04-20",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 6,
+     "date": "2019-04-21",
+     "label": "Weekend 2 · Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 186,
+    "sets": 0
+   }
+  },
+  {
+   "id": "coachella-2018",
+   "festivalId": "coachella",
+   "festivalName": "Coachella",
+   "name": "Coachella 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Pitchfork",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-04-13",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-04-14",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-04-15",
+     "label": "Weekend 1 · Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2018-04-20",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 5,
+     "date": "2018-04-21",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 6,
+     "date": "2018-04-22",
+     "label": "Weekend 2 · Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 188,
+    "sets": 0
+   }
+  },
+  {
    "id": "coachella-2017",
    "festivalId": "coachella",
    "festivalName": "Coachella",
@@ -1774,6 +1912,57 @@
     "stages": 7,
     "artists": 212,
     "sets": 391
+   }
+  },
+  {
+   "id": "coachella-2013",
+   "festivalId": "coachella",
+   "festivalName": "Coachella",
+   "name": "Coachella 2013",
+   "year": 2013,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "concertaddicts.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-04-12",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 2,
+     "date": "2013-04-13",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2013-04-14",
+     "label": "Weekend 1 · Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2013-04-19",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 5,
+     "date": "2013-04-20",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 6,
+     "date": "2013-04-21",
+     "label": "Weekend 2 · Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 175,
+    "sets": 0
    }
   },
   {
@@ -4359,6 +4548,114 @@
    }
   },
   {
+   "id": "governors-ball-2023",
+   "festivalId": "governors-ball",
+   "festivalName": "Governors Ball",
+   "name": "Governors Ball 2023",
+   "year": 2023,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "uproxx.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-11",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 59,
+    "sets": 0
+   }
+  },
+  {
+   "id": "governors-ball-2022",
+   "festivalId": "governors-ball",
+   "festivalName": "Governors Ball",
+   "name": "Governors Ball 2022",
+   "year": 2022,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "vulture.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-06-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 56,
+    "sets": 0
+   }
+  },
+  {
+   "id": "governors-ball-2021",
+   "festivalId": "governors-ball",
+   "festivalName": "Governors Ball",
+   "name": "Governors Ball 2021",
+   "year": 2021,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "avclub.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-09-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-09-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2021-09-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 60,
+    "sets": 0
+   }
+  },
+  {
    "id": "governors-ball-2019",
    "festivalId": "governors-ball",
    "festivalName": "Governors Ball",
@@ -4449,6 +4746,37 @@
     "stages": 4,
     "artists": 67,
     "sets": 67
+   }
+  },
+  {
+   "id": "governors-ball-2016",
+   "festivalId": "governors-ball",
+   "festivalName": "Governors Ball",
+   "name": "Governors Ball 2016",
+   "year": 2016,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-06-03",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-06-04",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 44,
+    "sets": 0
    }
   },
   {
@@ -5933,6 +6261,42 @@
    }
   },
   {
+   "id": "lollapalooza-2010",
+   "festivalId": "lollapalooza",
+   "festivalName": "Lollapalooza",
+   "name": "Lollapalooza 2010",
+   "year": 2010,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-08-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2010-08-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2010-08-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 145,
+    "sets": 0
+   }
+  },
+  {
    "id": "lollapalooza-argentina-2016",
    "festivalId": "lollapalooza-argentina",
    "festivalName": "Lollapalooza Argentina",
@@ -7315,6 +7679,42 @@
     "stages": 7,
     "artists": 112,
     "sets": 127
+   }
+  },
+  {
+   "id": "outside-lands-2021",
+   "festivalId": "outside-lands",
+   "festivalName": "Outside Lands",
+   "name": "Outside Lands 2021",
+   "year": 2021,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "riffmagazine.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-10-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-10-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2021-10-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 76,
+    "sets": 0
    }
   },
   {
@@ -11022,6 +11422,42 @@
    }
   },
   {
+   "id": "ultra-miami-2018",
+   "festivalId": "ultra-miami",
+   "festivalName": "Ultra Miami",
+   "name": "Ultra Miami 2018",
+   "year": 2018,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-03-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-03-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-03-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 9,
+    "artists": 198,
+    "sets": 0
+   }
+  },
+  {
    "id": "ultra-miami-2017",
    "festivalId": "ultra-miami",
    "festivalName": "Ultra Miami",
@@ -11081,6 +11517,232 @@
     "stages": 9,
     "artists": 214,
     "sets": 217
+   }
+  },
+  {
+   "id": "ultra-miami-2015",
+   "festivalId": "ultra-miami",
+   "festivalName": "Ultra Miami",
+   "name": "Ultra Miami 2015",
+   "year": 2015,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-03-27",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-03-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-03-29",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 191,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-miami-2014",
+   "festivalId": "ultra-miami",
+   "festivalName": "Ultra Miami",
+   "name": "Ultra Miami 2014",
+   "year": 2014,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-03-28",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2014-03-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2014-03-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 191,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-miami-2013",
+   "festivalId": "ultra-miami",
+   "festivalName": "Ultra Miami",
+   "name": "Ultra Miami 2013",
+   "year": 2013,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-03-15",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 2,
+     "date": "2013-03-16",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2013-03-17",
+     "label": "Weekend 1 · Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2013-03-22",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 5,
+     "date": "2013-03-23",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 6,
+     "date": "2013-03-24",
+     "label": "Weekend 2 · Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 9,
+    "artists": 300,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-miami-2012",
+   "festivalId": "ultra-miami",
+   "festivalName": "Ultra Miami",
+   "name": "Ultra Miami 2012",
+   "year": 2012,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-03-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2012-03-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2012-03-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 12,
+    "artists": 235,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-miami-2011",
+   "festivalId": "ultra-miami",
+   "festivalName": "Ultra Miami",
+   "name": "Ultra Miami 2011",
+   "year": 2011,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "music.mxdwn.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-03-25",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2011-03-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2011-03-27",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 122,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-miami-2010",
+   "festivalId": "ultra-miami",
+   "festivalName": "Ultra Miami",
+   "name": "Ultra Miami 2010",
+   "year": 2010,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "prnewswire.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-03-26",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2010-03-27",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 80,
+    "sets": 0
    }
   },
   {

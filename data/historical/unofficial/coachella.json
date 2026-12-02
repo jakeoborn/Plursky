@@ -1,0 +1,128 @@
+{
+  "coachella-2019": {
+    "festivalId": "coachella",
+    "name": "Coachella 2019",
+    "year": 2019,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2019-04-12",
+        "Friday"
+      ],
+      [
+        "2019-04-13",
+        "Saturday"
+      ],
+      [
+        "2019-04-14",
+        "Sunday"
+      ],
+      [
+        "2019-04-19",
+        "Friday"
+      ],
+      [
+        "2019-04-20",
+        "Saturday"
+      ],
+      [
+        "2019-04-21",
+        "Sunday"
+      ]
+    ],
+    "dayLabels": [
+      "Weekend 1 · Friday",
+      "Weekend 1 · Saturday",
+      "Weekend 1 · Sunday",
+      "Weekend 2 · Friday",
+      "Weekend 2 · Saturday",
+      "Weekend 2 · Sunday"
+    ]
+  },
+  "coachella-2018": {
+    "festivalId": "coachella",
+    "name": "Coachella 2018",
+    "year": 2018,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2018-04-13",
+        "Friday"
+      ],
+      [
+        "2018-04-14",
+        "Saturday"
+      ],
+      [
+        "2018-04-15",
+        "Sunday"
+      ],
+      [
+        "2018-04-20",
+        "Friday"
+      ],
+      [
+        "2018-04-21",
+        "Saturday"
+      ],
+      [
+        "2018-04-22",
+        "Sunday"
+      ]
+    ],
+    "dayLabels": [
+      "Weekend 1 · Friday",
+      "Weekend 1 · Saturday",
+      "Weekend 1 · Sunday",
+      "Weekend 2 · Friday",
+      "Weekend 2 · Saturday",
+      "Weekend 2 · Sunday"
+    ]
+  },
+  "coachella-2013": {
+    "festivalId": "coachella",
+    "name": "Coachella 2013",
+    "year": 2013,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2013-04-12",
+        "Friday"
+      ],
+      [
+        "2013-04-13",
+        "Saturday"
+      ],
+      [
+        "2013-04-14",
+        "Sunday"
+      ],
+      [
+        "2013-04-19",
+        "Friday"
+      ],
+      [
+        "2013-04-20",
+        "Saturday"
+      ],
+      [
+        "2013-04-21",
+        "Sunday"
+      ]
+    ],
+    "dayLabels": [
+      "Weekend 1 · Friday",
+      "Weekend 1 · Saturday",
+      "Weekend 1 · Sunday",
+      "Weekend 2 · Friday",
+      "Weekend 2 · Saturday",
+      "Weekend 2 · Sunday"
+    ]
+  }
+}

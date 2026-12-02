@@ -1,0 +1,2791 @@
+{
+ "id": "ultra-miami-2014",
+ "festivalId": "ultra-miami",
+ "name": "Ultra Miami 2014",
+ "year": 2014,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-03-28",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2014-03-29",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2014-03-30",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-miami-2014:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ultra-miami-2014:live-stage",
+   "name": "Live Stage"
+  },
+  {
+   "id": "ultra-miami-2014:carl-cox-and-friends-arena",
+   "name": "Carl Cox & Friends Arena"
+  },
+  {
+   "id": "ultra-miami-2014:underground-story",
+   "name": "Underground Story"
+  },
+  {
+   "id": "ultra-miami-2014:ultra-worldwide",
+   "name": "Ultra Worldwide"
+  },
+  {
+   "id": "ultra-miami-2014:umf-radio",
+   "name": "UMF Radio"
+  },
+  {
+   "id": "ultra-miami-2014:stage-7",
+   "name": "Stage 7"
+  },
+  {
+   "id": "ultra-miami-2014:a-state-of-trance",
+   "name": "A State of Trance"
+  },
+  {
+   "id": "ultra-miami-2014:ultra-ibiza",
+   "name": "Ultra Ibiza"
+  },
+  {
+   "id": "ultra-miami-2014:ultra-korea",
+   "name": "Ultra Korea"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-miami-2014:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:eric-prydz-presents-holo",
+   "name": "Eric Prydz Presents Holo",
+   "key": "eric-prydz-presents-holo",
+   "performers": [
+    "eric-prydz-presents-holo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:chainsmokers",
+   "name": "Chainsmokers",
+   "key": "chainsmokers",
+   "performers": [
+    "chainsmokers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:main-stage"
+    },
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:gesaffelstein",
+   "name": "Gesaffelstein",
+   "key": "gesaffelstein",
+   "performers": [
+    "gesaffelstein"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:mgmt",
+   "name": "MGMT",
+   "key": "mgmt",
+   "performers": [
+    "mgmt"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:m-i-a",
+   "name": "M.I.A.",
+   "key": "m-i-a",
+   "performers": [
+    "m-i-a"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:basement-jaxx",
+   "name": "Basement Jaxx",
+   "key": "basement-jaxx",
+   "performers": [
+    "basement-jaxx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:chance-the-rapper",
+   "name": "Chance the Rapper",
+   "key": "chance-the-rapper",
+   "performers": [
+    "chance-the-rapper"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:waka-flocka",
+   "name": "Waka Flocka",
+   "key": "waka-flocka",
+   "performers": [
+    "waka-flocka"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    },
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:luciano",
+   "name": "Luciano",
+   "key": "luciano",
+   "performers": [
+    "luciano"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:jon-rundell",
+   "name": "Jon Rundell",
+   "key": "jon-rundell",
+   "performers": [
+    "jon-rundell"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:lee-burridge",
+   "name": "Lee Burridge",
+   "key": "lee-burridge",
+   "performers": [
+    "lee-burridge"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:lee-foss",
+   "name": "Lee Foss",
+   "key": "lee-foss",
+   "performers": [
+    "lee-foss"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:soul-clap",
+   "name": "Soul Clap",
+   "key": "soul-clap",
+   "performers": [
+    "soul-clap"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:fur-coat",
+   "name": "Fur Coat",
+   "key": "fur-coat",
+   "performers": [
+    "fur-coat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:the-glitch-mob",
+   "name": "The Glitch Mob",
+   "key": "the-glitch-mob",
+   "performers": [
+    "the-glitch-mob"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:3lau",
+   "name": "3Lau",
+   "key": "3lau",
+   "performers": [
+    "3lau"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:kill-the-noise",
+   "name": "Kill the Noise",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:alvin-risk",
+   "name": "Alvin Risk",
+   "key": "alvin-risk",
+   "performers": [
+    "alvin-risk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:figure",
+   "name": "Figure",
+   "key": "figure",
+   "performers": [
+    "figure"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:paper-diamond",
+   "name": "Paper Diamond",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dvbbs",
+   "name": "Dvbbs",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:sluggers",
+   "name": "Sluggers",
+   "key": "sluggers",
+   "performers": [
+    "sluggers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:nate-campbell",
+   "name": "Nate Campbell",
+   "key": "nate-campbell",
+   "performers": [
+    "nate-campbell"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dks",
+   "name": "DKS",
+   "key": "dks",
+   "performers": [
+    "dks"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:stanton-warriors",
+   "name": "Stanton Warriors",
+   "key": "stanton-warriors",
+   "performers": [
+    "stanton-warriors"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dj-icey",
+   "name": "DJ Icey",
+   "key": "dj-icey",
+   "performers": [
+    "dj-icey"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:baby-anne",
+   "name": "Baby Anne",
+   "key": "baby-anne",
+   "performers": [
+    "baby-anne"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:proxxy-and-lantern",
+   "name": "Proxxy & Lantern",
+   "key": "proxxy-and-lantern",
+   "performers": [
+    "proxxy-and-lantern"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:metaphysical",
+   "name": "Metaphysical",
+   "key": "metaphysical",
+   "performers": [
+    "metaphysical"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:deadmau5",
+   "name": "Deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:rebecca-and-fiona",
+   "name": "Rebecca & Fiona",
+   "key": "rebecca-and-fiona",
+   "performers": [
+    "rebecca-and-fiona"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:moti",
+   "name": "Moti",
+   "key": "moti",
+   "performers": [
+    "moti"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:mykris",
+   "name": "Mykris",
+   "key": "mykris",
+   "performers": [
+    "mykris"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:main-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:empire-of-the-sun",
+   "name": "Empire of the Sun",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:2manydjs",
+   "name": "2ManyDJs",
+   "key": "2manydjs",
+   "performers": [
+    "2manydjs"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:trentemoller",
+   "name": "Trentemoller",
+   "key": "trentemoller",
+   "performers": [
+    "trentemoller"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:gramatik",
+   "name": "Gramatik",
+   "key": "gramatik",
+   "performers": [
+    "gramatik"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:riff-raff",
+   "name": "Riff Raff",
+   "key": "riff-raff",
+   "performers": [
+    "riff-raff"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:tourist",
+   "name": "Tourist",
+   "key": "tourist",
+   "performers": [
+    "tourist"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:goldfish",
+   "name": "Goldfish",
+   "key": "goldfish",
+   "performers": [
+    "goldfish"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:afrobeta",
+   "name": "Afrobeta",
+   "key": "afrobeta",
+   "performers": [
+    "afrobeta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:nic-fanciulli-b2b-carl-cox",
+   "name": "Nic Fanciulli B2B Carl Cox",
+   "key": "nic-fanciulli-b2b-carl-cox",
+   "performers": [
+    "nic-fanciulli",
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:umek",
+   "name": "Umek",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:pete-tong",
+   "name": "Pete Tong",
+   "key": "pete-tong",
+   "performers": [
+    "pete-tong"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:monika-kruze",
+   "name": "Monika Kruze",
+   "key": "monika-kruze",
+   "performers": [
+    "monika-kruze"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:carl-cox-and-friends-arena"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:solomun",
+   "name": "Solomun",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:tale-of-us",
+   "name": "Tale of Us",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:h-o-s-h",
+   "name": "H.O.S.H.",
+   "key": "h-o-s-h",
+   "performers": [
+    "h-o-s-h"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:j-phlip",
+   "name": "J.Phlip",
+   "key": "j-phlip",
+   "performers": [
+    "j-phlip"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:blond-ish",
+   "name": "Blond:ish",
+   "key": "blond-ish",
+   "performers": [
+    "blond-ish"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:kill-frenzy",
+   "name": "Kill Frenzy",
+   "key": "kill-frenzy",
+   "performers": [
+    "kill-frenzy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:hardline-b2b-danyelino-b2b-hugo-biano",
+   "name": "Hardline B2B Danyelino B2B Hugo Biano",
+   "key": "hardline-b2b-danyelino-b2b-hugo-biano",
+   "performers": [
+    "hardline",
+    "danyelino",
+    "hugo-biano"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:ms-mada-b2b-thunderpony",
+   "name": "Ms. Mada B2B Thunderpony",
+   "key": "ms-mada-b2b-thunderpony",
+   "performers": [
+    "ms-mada",
+    "thunderpony"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:underground-story"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:bro-safari",
+   "name": "Bro Safari",
+   "key": "bro-safari",
+   "performers": [
+    "bro-safari"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:been-trill",
+   "name": "Been Trill",
+   "key": "been-trill",
+   "performers": [
+    "been-trill"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:just-blaze",
+   "name": "Just Blaze",
+   "key": "just-blaze",
+   "performers": [
+    "just-blaze"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dirtyphonics",
+   "name": "Dirtyphonics",
+   "key": "dirtyphonics",
+   "performers": [
+    "dirtyphonics"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:craze",
+   "name": "Craze",
+   "key": "craze",
+   "performers": [
+    "craze"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:brillz",
+   "name": "Brillz",
+   "key": "brillz",
+   "performers": [
+    "brillz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:grandtheft",
+   "name": "Grandtheft",
+   "key": "grandtheft",
+   "performers": [
+    "grandtheft"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:ultra-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:cazzette",
+   "name": "Cazzette",
+   "key": "cazzette",
+   "performers": [
+    "cazzette"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dyro",
+   "name": "Dyro",
+   "key": "dyro",
+   "performers": [
+    "dyro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dannic",
+   "name": "Dannic",
+   "key": "dannic",
+   "performers": [
+    "dannic"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:ummet-ozcan",
+   "name": "Ummet Ozcan",
+   "key": "ummet-ozcan",
+   "performers": [
+    "ummet-ozcan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:syn-cole",
+   "name": "Syn Cole",
+   "key": "syn-cole",
+   "performers": [
+    "syn-cole"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:henry-fong",
+   "name": "Henry Fong",
+   "key": "henry-fong",
+   "performers": [
+    "henry-fong"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:candyland",
+   "name": "Candyland",
+   "key": "candyland",
+   "performers": [
+    "candyland"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:stafford-brothers",
+   "name": "Stafford Brothers",
+   "key": "stafford-brothers",
+   "performers": [
+    "stafford-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:pegboard-nerds",
+   "name": "Pegboard Nerds",
+   "key": "pegboard-nerds",
+   "performers": [
+    "pegboard-nerds"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:los-de-la-vega",
+   "name": "Los De La Vega",
+   "key": "los-de-la-vega",
+   "performers": [
+    "los-de-la-vega"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:sick-individuals",
+   "name": "Sick Individuals",
+   "key": "sick-individuals",
+   "performers": [
+    "sick-individuals"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:plastik-funk",
+   "name": "Plastik Funk",
+   "key": "plastik-funk",
+   "performers": [
+    "plastik-funk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:white-noize",
+   "name": "White Noize",
+   "key": "white-noize",
+   "performers": [
+    "white-noize"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:sydney-blu",
+   "name": "Sydney Blu",
+   "key": "sydney-blu",
+   "performers": [
+    "sydney-blu"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:riotgear",
+   "name": "Riotgear",
+   "key": "riotgear",
+   "performers": [
+    "riotgear"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    },
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:stefano-noferini",
+   "name": "Stefano Noferini",
+   "key": "stefano-noferini",
+   "performers": [
+    "stefano-noferini"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:phunk-investigation",
+   "name": "Phunk Investigation",
+   "key": "phunk-investigation",
+   "performers": [
+    "phunk-investigation"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:rod-b-and-re-dupre",
+   "name": "Rod B & Re Dupre",
+   "key": "rod-b-and-re-dupre",
+   "performers": [
+    "rod-b-and-re-dupre"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:miss-melera",
+   "name": "Miss Melera",
+   "key": "miss-melera",
+   "performers": [
+    "miss-melera"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:kito-and-takshak",
+   "name": "Kito & Takshak",
+   "key": "kito-and-takshak",
+   "performers": [
+    "kito-and-takshak"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:jack-u",
+   "name": "Jack U",
+   "key": "jack-u",
+   "performers": [
+    "jack-u"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:sander-van-doorn",
+   "name": "Sander Van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
+   "performers": [
+    "sunnery-james-and-ryan-marciano"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:tommie-sunshine",
+   "name": "Tommie Sunshine",
+   "key": "tommie-sunshine",
+   "performers": [
+    "tommie-sunshine"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:michael-brun",
+   "name": "Michael Brun",
+   "key": "michael-brun",
+   "performers": [
+    "michael-brun"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:subfocus-live",
+   "name": "Subfocus (Live)",
+   "key": "subfocus-live",
+   "performers": [
+    "subfocus-live"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:netsky-live",
+   "name": "Netsky (Live)",
+   "key": "netsky-live",
+   "performers": [
+    "netsky-live"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:example",
+   "name": "Example",
+   "key": "example",
+   "performers": [
+    "example"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:cut-copy",
+   "name": "Cut Copy",
+   "key": "cut-copy",
+   "performers": [
+    "cut-copy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dizzie-rascal",
+   "name": "Dizzie Rascal",
+   "key": "dizzie-rascal",
+   "performers": [
+    "dizzie-rascal"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:pusha-t",
+   "name": "Pusha T",
+   "key": "pusha-t",
+   "performers": [
+    "pusha-t"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:i-see-monstas",
+   "name": "I See Monstas",
+   "key": "i-see-monstas",
+   "performers": [
+    "i-see-monstas"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:eons",
+   "name": "Eons",
+   "key": "eons",
+   "performers": [
+    "eons"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:live-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:paul-van-dyk",
+   "name": "Paul Van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:gaia",
+   "name": "Gaia",
+   "key": "gaia",
+   "performers": [
+    "gaia"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:new-world-punx",
+   "name": "New World Punx",
+   "key": "new-world-punx",
+   "performers": [
+    "new-world-punx"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:aly-and-fila-b2b-john-o-callaghan",
+   "name": "Aly & Fila B2B John O’Callaghan",
+   "key": "aly-and-fila-b2b-john-o-callaghan",
+   "performers": [
+    "aly-and-fila",
+    "john-o-callaghan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:myon-and-shane-54",
+   "name": "Myon & Shane 54",
+   "key": "myon-and-shane-54",
+   "performers": [
+    "myon-and-shane-54"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:orjan-nilsen",
+   "name": "Orjan Nilsen",
+   "key": "orjan-nilsen",
+   "performers": [
+    "orjan-nilsen"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:jochen-miller",
+   "name": "Jochen Miller",
+   "key": "jochen-miller",
+   "performers": [
+    "jochen-miller"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:a-state-of-trance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:cirez-d",
+   "name": "Cirez D",
+   "key": "cirez-d",
+   "performers": [
+    "cirez-d"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dusky",
+   "name": "Dusky",
+   "key": "dusky",
+   "performers": [
+    "dusky"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:cajmere",
+   "name": "Cajmere",
+   "key": "cajmere",
+   "performers": [
+    "cajmere"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:andrea-oliva",
+   "name": "Andrea Oliva",
+   "key": "andrea-oliva",
+   "performers": [
+    "andrea-oliva"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:danny-marquez",
+   "name": "Danny Marquez",
+   "key": "danny-marquez",
+   "performers": [
+    "danny-marquez"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:rony-seikaly",
+   "name": "Rony Seikaly",
+   "key": "rony-seikaly",
+   "performers": [
+    "rony-seikaly"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-ibiza"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:fedde-le-grand",
+   "name": "Fedde Le Grand",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
+   "performers": [
+    "cedric-gervais"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:mat-zo",
+   "name": "Mat Zo",
+   "key": "mat-zo",
+   "performers": [
+    "mat-zo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:danny-avila",
+   "name": "Danny Avila",
+   "key": "danny-avila",
+   "performers": [
+    "danny-avila"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:clockwork",
+   "name": "Clockwork",
+   "key": "clockwork",
+   "performers": [
+    "clockwork"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:makj",
+   "name": "Makj",
+   "key": "makj",
+   "performers": [
+    "makj"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:tjr",
+   "name": "TJR",
+   "key": "tjr",
+   "performers": [
+    "tjr"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:sandro-silva",
+   "name": "Sandro Silva",
+   "key": "sandro-silva",
+   "performers": [
+    "sandro-silva"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:dj-koo",
+   "name": "DJ Koo",
+   "key": "dj-koo",
+   "performers": [
+    "dj-koo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:justin-oh",
+   "name": "Justin Oh",
+   "key": "justin-oh",
+   "performers": [
+    "justin-oh"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:ultra-korea"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:rac",
+   "name": "Rac",
+   "key": "rac",
+   "performers": [
+    "rac"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:oliver",
+   "name": "Oliver",
+   "key": "oliver",
+   "performers": [
+    "oliver"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:moon-boots",
+   "name": "Moon Boots",
+   "key": "moon-boots",
+   "performers": [
+    "moon-boots"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:julio-bashmore",
+   "name": "Julio Bashmore",
+   "key": "julio-bashmore",
+   "performers": [
+    "julio-bashmore"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:cyril-hahn",
+   "name": "Cyril Hahn",
+   "key": "cyril-hahn",
+   "performers": [
+    "cyril-hahn"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:goldroom",
+   "name": "Goldroom",
+   "key": "goldroom",
+   "performers": [
+    "goldroom"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:jonas-rathsman",
+   "name": "Jonas Rathsman",
+   "key": "jonas-rathsman",
+   "performers": [
+    "jonas-rathsman"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:perseus",
+   "name": "Perseus",
+   "key": "perseus",
+   "performers": [
+    "perseus"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:isaac-tichauer",
+   "name": "Isaac Tichauer",
+   "key": "isaac-tichauer",
+   "performers": [
+    "isaac-tichauer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:viceroy",
+   "name": "Viceroy",
+   "key": "viceroy",
+   "performers": [
+    "viceroy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:amtrac",
+   "name": "Amtrac",
+   "key": "amtrac",
+   "performers": [
+    "amtrac"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:posso",
+   "name": "Posso",
+   "key": "posso",
+   "performers": [
+    "posso"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:rodrigo-vieira",
+   "name": "Rodrigo Vieira",
+   "key": "rodrigo-vieira",
+   "performers": [
+    "rodrigo-vieira"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:fresh-vs-euphonik",
+   "name": "Fresh vs. Euphonik",
+   "key": "fresh-vs-euphonik",
+   "performers": [
+    "fresh-vs-euphonik"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:antz",
+   "name": "Antz",
+   "key": "antz",
+   "performers": [
+    "antz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:elio-riso",
+   "name": "Elio Riso",
+   "key": "elio-riso",
+   "performers": [
+    "elio-riso"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:kryoman",
+   "name": "Kryoman",
+   "key": "kryoman",
+   "performers": [
+    "kryoman"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:casey-kiss",
+   "name": "Casey Kiss",
+   "key": "casey-kiss",
+   "performers": [
+    "casey-kiss"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:ideal-and-j-break",
+   "name": "Ideal & J-Break",
+   "key": "ideal-and-j-break",
+   "performers": [
+    "ideal-and-j-break"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:pedro-m",
+   "name": "Pedro M",
+   "key": "pedro-m",
+   "performers": [
+    "pedro-m"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:ranidu-presents-bailatronic",
+   "name": "Ranidu Presents Bailatronic",
+   "key": "ranidu-presents-bailatronic",
+   "performers": [
+    "ranidu-presents-bailatronic"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:tommy-walker",
+   "name": "Tommy Walker",
+   "key": "tommy-walker",
+   "performers": [
+    "tommy-walker"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "ultra-miami-2014:peter-holman",
+   "name": "Peter Holman",
+   "key": "peter-holman",
+   "performers": [
+    "peter-holman"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-miami-2014:stage-7"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "miaminewtimes.com",
+   "url": "https://www.miaminewtimes.com/music/ultra-2014s-full-lineup-and-set-times-6469189/",
+   "title": "Ultra 2014’s Full Lineup and Set Times",
+   "publisher": "Miami New Times",
+   "published": "2014-03-20",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6a791350877bcacd728fbe1440f8abae16c67ad7026711d982f5bf49c855ef8c",
+   "bytes": 7672
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.miaminewtimes.com/music/ultra-2014s-full-lineup-and-set-times-6469189/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "6a791350877bcacd728fbe1440f8abae16c67ad7026711d982f5bf49c855ef8c"
+   }
+  ]
+ }
+}

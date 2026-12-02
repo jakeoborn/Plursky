@@ -1,0 +1,1043 @@
+{
+ "id": "outside-lands-2021",
+ "festivalId": "outside-lands",
+ "name": "Outside Lands 2021",
+ "year": 2021,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-10-29",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2021-10-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2021-10-31",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "outside-lands-2021:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
+   "performers": [
+    "the-strokes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:tyler-the-creator",
+   "name": "Tyler, the Creator",
+   "key": "tyler-the-creator",
+   "performers": [
+    "tyler-the-creator"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:glass-animals",
+   "name": "Glass Animals",
+   "key": "glass-animals",
+   "performers": [
+    "glass-animals"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:khruangbin",
+   "name": "Khruangbin",
+   "key": "khruangbin",
+   "performers": [
+    "khruangbin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:earthgang",
+   "name": "EARTHGANG",
+   "key": "earthgang",
+   "performers": [
+    "earthgang"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:sharon-van-etten",
+   "name": "Sharon Van Etten",
+   "key": "sharon-van-etten",
+   "performers": [
+    "sharon-van-etten"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:sg-lewis",
+   "name": "SG Lewis",
+   "key": "sg-lewis",
+   "performers": [
+    "sg-lewis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:flo-milli",
+   "name": "Flo Milli",
+   "key": "flo-milli",
+   "performers": [
+    "flo-milli"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:jpegmafia",
+   "name": "JPEGMAFIA",
+   "key": "jpegmafia",
+   "performers": [
+    "jpegmafia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:drama",
+   "name": "DRAMA",
+   "key": "drama",
+   "performers": [
+    "drama"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:070-shake",
+   "name": "070 Shake",
+   "key": "070-shake",
+   "performers": [
+    "070-shake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:trevor-daniel",
+   "name": "Trevor Daniel",
+   "key": "trevor-daniel",
+   "performers": [
+    "trevor-daniel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:moses-sumney",
+   "name": "Moses Sumney",
+   "key": "moses-sumney",
+   "performers": [
+    "moses-sumney"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:the-hu",
+   "name": "The HU",
+   "key": "the-hu",
+   "performers": [
+    "the-hu"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:yung-bae",
+   "name": "Yung Bae",
+   "key": "yung-bae",
+   "performers": [
+    "yung-bae"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:the-soul-rebels",
+   "name": "The Soul Rebels",
+   "key": "the-soul-rebels",
+   "performers": [
+    "the-soul-rebels"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:crooked-colours",
+   "name": "Crooked Colours",
+   "key": "crooked-colours",
+   "performers": [
+    "crooked-colours"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:buscabulla",
+   "name": "Buscabulla",
+   "key": "buscabulla",
+   "performers": [
+    "buscabulla"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:q",
+   "name": "Q",
+   "key": "q",
+   "performers": [
+    "q"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:sofia-valdes",
+   "name": "Sofía Valdés",
+   "key": "sofia-valdes",
+   "performers": [
+    "sofia-valdes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:bartees-strange",
+   "name": "Bartees Strange",
+   "key": "bartees-strange",
+   "performers": [
+    "bartees-strange"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:amy-allen",
+   "name": "Amy Allen",
+   "key": "amy-allen",
+   "performers": [
+    "amy-allen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:noga-erez",
+   "name": "Noga Erez",
+   "key": "noga-erez",
+   "performers": [
+    "noga-erez"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:madeline-kenney",
+   "name": "Madeline Kenney",
+   "key": "madeline-kenney",
+   "performers": [
+    "madeline-kenney"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:shilan",
+   "name": "Shilan",
+   "key": "shilan",
+   "performers": [
+    "shilan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:lizzo",
+   "name": "Lizzo",
+   "key": "lizzo",
+   "performers": [
+    "lizzo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:vampire-weekend",
+   "name": "Vampire Weekend",
+   "key": "vampire-weekend",
+   "performers": [
+    "vampire-weekend"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:zhu",
+   "name": "ZHU",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:young-thug",
+   "name": "Young Thug",
+   "key": "young-thug",
+   "performers": [
+    "young-thug"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:lord-huron",
+   "name": "Lord Huron",
+   "key": "lord-huron",
+   "performers": [
+    "lord-huron"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:melanie-martinez",
+   "name": "Melanie Martinez",
+   "key": "melanie-martinez",
+   "performers": [
+    "melanie-martinez"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:24kgoldn",
+   "name": "24kGoldn",
+   "key": "24kgoldn",
+   "performers": [
+    "24kgoldn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:angel-olsen",
+   "name": "Angel Olsen",
+   "key": "angel-olsen",
+   "performers": [
+    "angel-olsen"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:marc-rebillet",
+   "name": "Marc Rebillet",
+   "key": "marc-rebillet",
+   "performers": [
+    "marc-rebillet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:a-r-i-z-o-n-a",
+   "name": "A R I Z O N A",
+   "key": "a-r-i-z-o-n-a",
+   "performers": [
+    "a-r-i-z-o-n-a"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:rico-nasty",
+   "name": "Rico Nasty",
+   "key": "rico-nasty",
+   "performers": [
+    "rico-nasty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:dr-dog",
+   "name": "Dr. Dog",
+   "key": "dr-dog",
+   "performers": [
+    "dr-dog"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:andrew-mcmahon-in-the-wilderness",
+   "name": "Andrew McMahon in the Wilderness",
+   "key": "andrew-mcmahon-in-the-wilderness",
+   "performers": [
+    "andrew-mcmahon-in-the-wilderness"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:the-midnight",
+   "name": "The Midnight",
+   "key": "the-midnight",
+   "performers": [
+    "the-midnight"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:dijon",
+   "name": "Dijon",
+   "key": "dijon",
+   "performers": [
+    "dijon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:bakar",
+   "name": "Bakar",
+   "key": "bakar",
+   "performers": [
+    "bakar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:hinds",
+   "name": "Hinds",
+   "key": "hinds",
+   "performers": [
+    "hinds"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:julia-jacklin",
+   "name": "Julia Jacklin",
+   "key": "julia-jacklin",
+   "performers": [
+    "julia-jacklin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:remi-wolf",
+   "name": "Remi Wolf",
+   "key": "remi-wolf",
+   "performers": [
+    "remi-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:rexx-life-raj",
+   "name": "Rexx Life Raj",
+   "key": "rexx-life-raj",
+   "performers": [
+    "rexx-life-raj"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:jessia",
+   "name": "JESSIA",
+   "key": "jessia",
+   "performers": [
+    "jessia"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:brijean",
+   "name": "Brijean",
+   "key": "brijean",
+   "performers": [
+    "brijean"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:odie",
+   "name": "ODIE",
+   "key": "odie",
+   "performers": [
+    "odie"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:post-animal",
+   "name": "Post Animal",
+   "key": "post-animal",
+   "performers": [
+    "post-animal"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:nap-eyes",
+   "name": "Nap Eyes",
+   "key": "nap-eyes",
+   "performers": [
+    "nap-eyes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:tame-impala",
+   "name": "Tame Impala",
+   "key": "tame-impala",
+   "performers": [
+    "tame-impala"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:j-balvin",
+   "name": "J Balvin",
+   "key": "j-balvin",
+   "performers": [
+    "j-balvin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:rufus-du-sol",
+   "name": "Rüfüs Du Sol",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:kehlani",
+   "name": "Kehlani",
+   "key": "kehlani",
+   "performers": [
+    "kehlani"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:nelly",
+   "name": "Nelly",
+   "key": "nelly",
+   "performers": [
+    "nelly"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:brittany-howard",
+   "name": "Brittany Howard",
+   "key": "brittany-howard",
+   "performers": [
+    "brittany-howard"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:burna-boy",
+   "name": "Burna Boy",
+   "key": "burna-boy",
+   "performers": [
+    "burna-boy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:sofi-tukker",
+   "name": "SOFI TUKKER",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:boy-pablo",
+   "name": "Boy Pablo",
+   "key": "boy-pablo",
+   "performers": [
+    "boy-pablo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:mxmtoon",
+   "name": "mxmtoon",
+   "key": "mxmtoon",
+   "performers": [
+    "mxmtoon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:caroline-polachek",
+   "name": "Caroline Polachek",
+   "key": "caroline-polachek",
+   "performers": [
+    "caroline-polachek"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:yves-tumor-and-its-band",
+   "name": "Yves Tumor and Its Band",
+   "key": "yves-tumor-and-its-band",
+   "performers": [
+    "yves-tumor-and-its-band"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:scarypoolparty",
+   "name": "Scarypoolparty",
+   "key": "scarypoolparty",
+   "performers": [
+    "scarypoolparty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:j-phlip",
+   "name": "J.Phlip",
+   "key": "j-phlip",
+   "performers": [
+    "j-phlip"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:marc-e-bassy",
+   "name": "Marc E. Bassy",
+   "key": "marc-e-bassy",
+   "performers": [
+    "marc-e-bassy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:goth-babe",
+   "name": "Goth Babe",
+   "key": "goth-babe",
+   "performers": [
+    "goth-babe"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:cam",
+   "name": "Cam",
+   "key": "cam",
+   "performers": [
+    "cam"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:neil-frances",
+   "name": "Neil Frances",
+   "key": "neil-frances",
+   "performers": [
+    "neil-frances"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:cannons",
+   "name": "Cannons",
+   "key": "cannons",
+   "performers": [
+    "cannons"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:resistance-revival-chorus",
+   "name": "Resistance Revival Chorus",
+   "key": "resistance-revival-chorus",
+   "performers": [
+    "resistance-revival-chorus"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:claud",
+   "name": "Claud",
+   "key": "claud",
+   "performers": [
+    "claud"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:evann-mcintosh",
+   "name": "Evann McIntosh",
+   "key": "evann-mcintosh",
+   "performers": [
+    "evann-mcintosh"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:neal-francis",
+   "name": "Neal Francis",
+   "key": "neal-francis",
+   "performers": [
+    "neal-francis"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "riffmagazine.com",
+   "url": "https://riffmagazine.com/festivals/outside-lands-2021-daily-lineups/",
+   "title": "Outside Lands reveals daily lineups, 1-day tickets on sale Thursday",
+   "publisher": "RIFF Magazine",
+   "published": "2021-04-27",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "96e492df92d60e883545ae0d46a353e2f2bc0a212c7c8938b3324dfbeb97f553",
+   "bytes": 1774
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://riffmagazine.com/festivals/outside-lands-2021-daily-lineups/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "96e492df92d60e883545ae0d46a353e2f2bc0a212c7c8938b3324dfbeb97f553"
+   }
+  ]
+ }
+}
