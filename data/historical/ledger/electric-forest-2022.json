@@ -1,0 +1,37 @@
+{
+  "id": "electric-forest-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "exronmusic.com",
+    "url": "https://exronmusic.com/2022/04/01/electric-forest-finalizes-2022-lineup/",
+    "title": "Electric Forest Finalizes 2022 Lineup with Porter Robinson’s Air2Earth Project, Fred Again…,The Knocks, and more",
+    "publisher": "Exron",
+    "published": "2022-04-01",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "22d5c3864a52beb54333f5f7ec248b03e3d14d30c0db6b51135e69700caaa888",
+    "bytes": 2958
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-forest",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-06-23..2022-06-26",
+    "evidence": "https://www.billboard.com/music/music-news/electric-forest-2022-mom-review-1235107958/",
+    "published": "2022-06-29"
+  },
+  "note": "Exron's A-Z list of 118 acts with no days or stages; it matches the lineup first announced on 7 December 2021 and leaves out acts added later that its own headline names (Air2Earth, Fred again.., The Knocks), so later additions and changes are not shown.",
+  "verified": {
+    "billings": 118,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
