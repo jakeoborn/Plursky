@@ -189,6 +189,17 @@ function earlyNextYear(ts, e) {
   return cap > end && cap - end <= 31 * 864e5;
 }
 
+// A day belongs to the edition's year. The one exception is a New Year's
+// Eve run that carries on into New Year's Day (Lights All Night 2015 ran
+// 31 December and 1 January): a day in the next year counts only when the
+// edition's first day is in its own year and the day falls in the first
+// week of January.
+export function inEditionYear(date, e) {
+  if (date?.startsWith(String(e.year))) return true;
+  const first = (e.days || [])[0]?.date;
+  return !!date?.startsWith(`${e.year + 1}-01-`) && +date.slice(8, 10) <= 7 && !!first?.startsWith(`${e.year}-12-`);
+}
+
 export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   const p = [];
   const meta = EDITIONS[e.id];
@@ -199,7 +210,7 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   e.days.forEach((d, i) => {
     const [date, wd] = meta.dates[i] || [];
     if (d.day !== i + 1 || d.date !== date) p.push(`${e.id}: day ${d.day} is ${d.date}, expected day ${i + 1} = ${date}`);
-    if (!d.date?.startsWith(String(e.year))) p.push(`${e.id}: day ${d.day} date ${d.date} is outside ${e.year}`);
+    if (!inEditionYear(d.date, e)) p.push(`${e.id}: day ${d.day} date ${d.date} is outside ${e.year}`);
     if (d.date && weekdayOf(d.date) !== wd?.toLowerCase()) p.push(`${e.id}: ${d.date} is not a ${wd}`);
     if (!!d.untimed !== (meta.untimedDays || []).includes(d.day)) p.push(`${e.id}: day ${d.day} untimed is ${!!d.untimed}, the edition registry says ${!d.untimed}`);
   });
