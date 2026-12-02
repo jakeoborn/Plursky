@@ -1,0 +1,45 @@
+{
+  "id": "bottlerock-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "sfstation.com",
+    "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/",
+    "title": "The BottleRock Napa Festival Schedule, Giveaway",
+    "publisher": "SF Station",
+    "published": "2013-05-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "83fac8ea3c8e169d560d499730d6b7e058563c9781f1a339ac08f7c88ef60eb6",
+    "bytes": 3523
+  },
+  "printed": {
+    "days": {
+      "2": "Thursday",
+      "3": "Friday",
+      "4": "Saturday",
+      "5": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bottlerock",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-05-08..2013-05-12",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-04T05:11:56Z rev 1383690942"
+  },
+  "note": "SF Station's day-by-day schedule for Thursday to Sunday (9 to 12 May 2013), updated after Furthur withdrew; Wednesday's preview show is not in it, so that day is left out. Stages are not kept (the Saturday list omits one stage heading), the comedy and burlesque acts are left out, and the band X is left out because a one-letter name cannot be checked against the text.",
+  "emptyDays": [
+    "2013-05-08"
+  ],
+  "verified": {
+    "billings": 61,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

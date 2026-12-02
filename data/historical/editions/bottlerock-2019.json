@@ -1,0 +1,1082 @@
+{
+ "id": "bottlerock-2019",
+ "festivalId": "bottlerock",
+ "name": "BottleRock Napa Valley 2019",
+ "year": 2019,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-05-24",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-05-25",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2019-05-26",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bottlerock-2019:imagine-dragons",
+   "name": "Imagine Dragons",
+   "key": "imagine-dragons",
+   "performers": [
+    "imagine-dragons"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:logic",
+   "name": "Logic",
+   "key": "logic",
+   "performers": [
+    "logic"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:onerepublic",
+   "name": "OneRepublic",
+   "key": "onerepublic",
+   "performers": [
+    "onerepublic"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:sylvan-esso",
+   "name": "Sylvan Esso",
+   "key": "sylvan-esso",
+   "performers": [
+    "sylvan-esso"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:flogging-molly",
+   "name": "Flogging Molly",
+   "key": "flogging-molly",
+   "performers": [
+    "flogging-molly"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:jenny-lewis",
+   "name": "Jenny Lewis",
+   "key": "jenny-lewis",
+   "performers": [
+    "jenny-lewis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:ajr",
+   "name": "AJR",
+   "key": "ajr",
+   "performers": [
+    "ajr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:anderson-east",
+   "name": "Anderson East",
+   "key": "anderson-east",
+   "performers": [
+    "anderson-east"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-dandy-warhols",
+   "name": "The Dandy Warhols",
+   "key": "the-dandy-warhols",
+   "performers": [
+    "the-dandy-warhols"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:lovelytheband",
+   "name": "lovelytheband",
+   "key": "lovelytheband",
+   "performers": [
+    "lovelytheband"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:alec-benjamin",
+   "name": "Alec Benjamin",
+   "key": "alec-benjamin",
+   "performers": [
+    "alec-benjamin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:neon-trees",
+   "name": "Neon Trees",
+   "key": "neon-trees",
+   "performers": [
+    "neon-trees"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:midland",
+   "name": "Midland",
+   "key": "midland",
+   "performers": [
+    "midland"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:vintage-trouble",
+   "name": "Vintage Trouble",
+   "key": "vintage-trouble",
+   "performers": [
+    "vintage-trouble"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-war-and-treaty",
+   "name": "The War and Treaty",
+   "key": "the-war-and-treaty",
+   "performers": [
+    "the-war-and-treaty"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:just-loud",
+   "name": "Just Loud",
+   "key": "just-loud",
+   "performers": [
+    "just-loud"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:shannon-shaw",
+   "name": "Shannon Shaw",
+   "key": "shannon-shaw",
+   "performers": [
+    "shannon-shaw"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:flora-cash",
+   "name": "flora cash",
+   "key": "flora-cash",
+   "performers": [
+    "flora-cash"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:yoke-lore",
+   "name": "Yoke Lore",
+   "key": "yoke-lore",
+   "performers": [
+    "yoke-lore"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:halfnoise",
+   "name": "HalfNoise",
+   "key": "halfnoise",
+   "performers": [
+    "halfnoise"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-dip",
+   "name": "The Dip",
+   "key": "the-dip",
+   "performers": [
+    "the-dip"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:dessa",
+   "name": "Dessa",
+   "key": "dessa",
+   "performers": [
+    "dessa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:liz-cooper-and-the-stampede",
+   "name": "Liz Cooper & The Stampede",
+   "key": "liz-cooper-and-the-stampede",
+   "performers": [
+    "liz-cooper-and-the-stampede"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:valley-queen",
+   "name": "Valley Queen",
+   "key": "valley-queen",
+   "performers": [
+    "valley-queen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:jack-west",
+   "name": "Jack West",
+   "key": "jack-west",
+   "performers": [
+    "jack-west"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:forgotten-dreamers",
+   "name": "Forgotten Dreamers",
+   "key": "forgotten-dreamers",
+   "performers": [
+    "forgotten-dreamers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:neil-young-promise-of-the-real",
+   "name": "Neil Young + Promise of the Real",
+   "key": "neil-young-promise-of-the-real",
+   "performers": [
+    "neil-young-promise-of-the-real"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:pharrell-williams",
+   "name": "Pharrell Williams",
+   "key": "pharrell-williams",
+   "performers": [
+    "pharrell-williams"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:nathaniel-rateliff-and-the-night-sweats",
+   "name": "Nathaniel Rateliff & The Night Sweats",
+   "key": "nathaniel-rateliff-and-the-night-sweats",
+   "performers": [
+    "nathaniel-rateliff-and-the-night-sweats"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:gary-clark-jr",
+   "name": "Gary Clark Jr.",
+   "key": "gary-clark-jr",
+   "performers": [
+    "gary-clark-jr"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:juanes",
+   "name": "Juanes",
+   "key": "juanes",
+   "performers": [
+    "juanes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:cypress-hill",
+   "name": "Cypress Hill",
+   "key": "cypress-hill",
+   "performers": [
+    "cypress-hill"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:elle-king",
+   "name": "Elle King",
+   "key": "elle-king",
+   "performers": [
+    "elle-king"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:marian-hill",
+   "name": "Marian Hill",
+   "key": "marian-hill",
+   "performers": [
+    "marian-hill"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:sir-sly",
+   "name": "Sir Sly",
+   "key": "sir-sly",
+   "performers": [
+    "sir-sly"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:chevy-metal",
+   "name": "Chevy Metal",
+   "key": "chevy-metal",
+   "performers": [
+    "chevy-metal"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:against-me",
+   "name": "Against Me!",
+   "key": "against-me",
+   "performers": [
+    "against-me"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:madison-beer",
+   "name": "Madison Beer",
+   "key": "madison-beer",
+   "performers": [
+    "madison-beer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:pink-sweat",
+   "name": "Pink Sweat$",
+   "key": "pink-sweat",
+   "performers": [
+    "pink-sweat"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:shannon-and-the-clams",
+   "name": "Shannon & the Clams",
+   "key": "shannon-and-the-clams",
+   "performers": [
+    "shannon-and-the-clams"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-regrettes",
+   "name": "The Regrettes",
+   "key": "the-regrettes",
+   "performers": [
+    "the-regrettes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:elley-duhe",
+   "name": "Elley Duhé",
+   "key": "elley-duhe",
+   "performers": [
+    "elley-duhe"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:wilderado",
+   "name": "Wilderado",
+   "key": "wilderado",
+   "performers": [
+    "wilderado"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:magic-city-hippies",
+   "name": "Magic City Hippies",
+   "key": "magic-city-hippies",
+   "performers": [
+    "magic-city-hippies"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:moonalice",
+   "name": "Moonalice",
+   "key": "moonalice",
+   "performers": [
+    "moonalice"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:we-banjo-3",
+   "name": "We Banjo 3",
+   "key": "we-banjo-3",
+   "performers": [
+    "we-banjo-3"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:slothrust",
+   "name": "Slothrust",
+   "key": "slothrust",
+   "performers": [
+    "slothrust"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:jared-and-the-mill",
+   "name": "Jared & The Mill",
+   "key": "jared-and-the-mill",
+   "performers": [
+    "jared-and-the-mill"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:royal-jelly-jive",
+   "name": "Royal Jelly Jive",
+   "key": "royal-jelly-jive",
+   "performers": [
+    "royal-jelly-jive"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:rebecca-jade-and-the-cold-fact",
+   "name": "Rebecca Jade & The Cold Fact",
+   "key": "rebecca-jade-and-the-cold-fact",
+   "performers": [
+    "rebecca-jade-and-the-cold-fact"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-blue-stones",
+   "name": "The Blue Stones",
+   "key": "the-blue-stones",
+   "performers": [
+    "the-blue-stones"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-silverado-pickups",
+   "name": "The Silverado Pickups",
+   "key": "the-silverado-pickups",
+   "performers": [
+    "the-silverado-pickups"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:napa-valley-youth-symphony",
+   "name": "Napa Valley Youth Symphony",
+   "key": "napa-valley-youth-symphony",
+   "performers": [
+    "napa-valley-youth-symphony"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:mumford-and-sons",
+   "name": "Mumford & Sons",
+   "key": "mumford-and-sons",
+   "performers": [
+    "mumford-and-sons"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:santana",
+   "name": "Santana",
+   "key": "santana",
+   "performers": [
+    "santana"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:tash-sultana",
+   "name": "Tash Sultana",
+   "key": "tash-sultana",
+   "performers": [
+    "tash-sultana"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:lord-huron",
+   "name": "Lord Huron",
+   "key": "lord-huron",
+   "performers": [
+    "lord-huron"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:michael-franti-and-spearhead",
+   "name": "Michael Franti & Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:big-boi",
+   "name": "Big Boi",
+   "key": "big-boi",
+   "performers": [
+    "big-boi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:citizen-cope",
+   "name": "Citizen Cope",
+   "key": "citizen-cope",
+   "performers": [
+    "citizen-cope"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:bishop-briggs",
+   "name": "Bishop Briggs",
+   "key": "bishop-briggs",
+   "performers": [
+    "bishop-briggs"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:gang-of-youths",
+   "name": "Gang of Youths",
+   "key": "gang-of-youths",
+   "performers": [
+    "gang-of-youths"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:too-hort",
+   "name": "Too $hort",
+   "key": "too-hort",
+   "performers": [
+    "too-hort"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:turkuaz",
+   "name": "Turkuaz",
+   "key": "turkuaz",
+   "performers": [
+    "turkuaz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:skylar-grey",
+   "name": "Skylar Grey",
+   "key": "skylar-grey",
+   "performers": [
+    "skylar-grey"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:jeff-goldblum-and-the-mildred-snitzer-orchestra",
+   "name": "Jeff Goldblum & The Mildred Snitzer Orchestra",
+   "key": "jeff-goldblum-and-the-mildred-snitzer-orchestra",
+   "performers": [
+    "jeff-goldblum-and-the-mildred-snitzer-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:houses",
+   "name": "Houses",
+   "key": "houses",
+   "performers": [
+    "houses"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:con-brio",
+   "name": "Con Brio",
+   "key": "con-brio",
+   "performers": [
+    "con-brio"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-soul-rebels",
+   "name": "The Soul Rebels",
+   "key": "the-soul-rebels",
+   "performers": [
+    "the-soul-rebels"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:shaed",
+   "name": "SHAED",
+   "key": "shaed",
+   "performers": [
+    "shaed"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:welles",
+   "name": "Welles",
+   "key": "welles",
+   "performers": [
+    "welles"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-teskey-brothers",
+   "name": "The Teskey Brothers",
+   "key": "the-teskey-brothers",
+   "performers": [
+    "the-teskey-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:harry-hudson",
+   "name": "Harry Hudson",
+   "key": "harry-hudson",
+   "performers": [
+    "harry-hudson"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:ocean-alley",
+   "name": "Ocean Alley",
+   "key": "ocean-alley",
+   "performers": [
+    "ocean-alley"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:sweet-crude",
+   "name": "Sweet Crude",
+   "key": "sweet-crude",
+   "performers": [
+    "sweet-crude"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:john-craigie",
+   "name": "John Craigie",
+   "key": "john-craigie",
+   "performers": [
+    "john-craigie"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:dustbowl-revival",
+   "name": "Dustbowl Revival",
+   "key": "dustbowl-revival",
+   "performers": [
+    "dustbowl-revival"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:jes-frances",
+   "name": "Jes Frances",
+   "key": "jes-frances",
+   "performers": [
+    "jes-frances"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2019:the-alive",
+   "name": "The Alive",
+   "key": "the-alive",
+   "performers": [
+    "the-alive"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "variety.com",
+   "url": "https://variety.com/2019/music/news/bottlerock-napa-valley-festival-neil-young-imagine-dragons-mumford-sons-1203101201/",
+   "title": "BottleRock Taps Neil Young, Imagine Dragons, Mumford, Pharrell as 2019 Headliners",
+   "publisher": "Variety",
+   "published": "2019-01-07",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "624e554ffa2b36fdfa9f5105547565845955746a4ca2a07f7622ee74dfe4ee3d",
+   "bytes": 2253
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://variety.com/2019/music/news/bottlerock-napa-valley-festival-neil-young-imagine-dragons-mumford-sons-1203101201/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "624e554ffa2b36fdfa9f5105547565845955746a4ca2a07f7622ee74dfe4ee3d"
+   }
+  ]
+ }
+}

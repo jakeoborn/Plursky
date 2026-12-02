@@ -1,0 +1,440 @@
+{
+ "id": "suenos-2025",
+ "festivalId": "suenos",
+ "name": "Sueños Music Festival 2025",
+ "year": 2025,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-05-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2025-05-25",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "suenos-2025:shakira",
+   "name": "Shakira",
+   "key": "shakira",
+   "performers": [
+    "shakira"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:peso-pluma",
+   "name": "Peso Pluma",
+   "key": "peso-pluma",
+   "performers": [
+    "peso-pluma"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:arcangel",
+   "name": "Arcangel",
+   "key": "arcangel",
+   "performers": [
+    "arcangel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:el-alfa",
+   "name": "El Alfa",
+   "key": "el-alfa",
+   "performers": [
+    "el-alfa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:oscar-maydon",
+   "name": "Oscar Maydon",
+   "key": "oscar-maydon",
+   "performers": [
+    "oscar-maydon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:gordo",
+   "name": "Gordo",
+   "key": "gordo",
+   "performers": [
+    "gordo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:dei-v",
+   "name": "Dei V",
+   "key": "dei-v",
+   "performers": [
+    "dei-v"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:maria-becerra",
+   "name": "Maria Becerra",
+   "key": "maria-becerra",
+   "performers": [
+    "maria-becerra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:el-malilla",
+   "name": "El Malilla",
+   "key": "el-malilla",
+   "performers": [
+    "el-malilla"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:nsqk",
+   "name": "NSQK",
+   "key": "nsqk",
+   "performers": [
+    "nsqk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:dj-luian",
+   "name": "DJ Luian",
+   "key": "dj-luian",
+   "performers": [
+    "dj-luian"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:caleb-calloway",
+   "name": "Caleb Calloway",
+   "key": "caleb-calloway",
+   "performers": [
+    "caleb-calloway"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:reggaetonlandia",
+   "name": "Reggaetonlandia",
+   "key": "reggaetonlandia",
+   "performers": [
+    "reggaetonlandia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:chan",
+   "name": "Chan",
+   "key": "chan",
+   "performers": [
+    "chan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:dj-fredy-fresco",
+   "name": "DJ Fredy Fresco",
+   "key": "dj-fredy-fresco",
+   "performers": [
+    "dj-fredy-fresco"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:don-omar",
+   "name": "Don Omar",
+   "key": "don-omar",
+   "performers": [
+    "don-omar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:grupo-frontera",
+   "name": "Grupo Frontera",
+   "key": "grupo-frontera",
+   "performers": [
+    "grupo-frontera"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:wisin",
+   "name": "Wisin",
+   "key": "wisin",
+   "performers": [
+    "wisin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:tito-double-p",
+   "name": "Tito Double P",
+   "key": "tito-double-p",
+   "performers": [
+    "tito-double-p"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:jhayco",
+   "name": "Jhayco",
+   "key": "jhayco",
+   "performers": [
+    "jhayco"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:kapo",
+   "name": "Kapo",
+   "key": "kapo",
+   "performers": [
+    "kapo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:omar-courtz",
+   "name": "Omar Courtz",
+   "key": "omar-courtz",
+   "performers": [
+    "omar-courtz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:bellakath",
+   "name": "Bellakath",
+   "key": "bellakath",
+   "performers": [
+    "bellakath"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:gonzy",
+   "name": "Gonzy",
+   "key": "gonzy",
+   "performers": [
+    "gonzy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:legallyrxxx",
+   "name": "Legallyrxxx",
+   "key": "legallyrxxx",
+   "performers": [
+    "legallyrxxx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:sorry-papi",
+   "name": "Sorry Papi",
+   "key": "sorry-papi",
+   "performers": [
+    "sorry-papi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:3ballmty",
+   "name": "3BallMTY",
+   "key": "3ballmty",
+   "performers": [
+    "3ballmty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:victor-cardenas",
+   "name": "Victor Cardenas",
+   "key": "victor-cardenas",
+   "performers": [
+    "victor-cardenas"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2025:dynamiqo",
+   "name": "Dynamiqo",
+   "key": "dynamiqo",
+   "performers": [
+    "dynamiqo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "fox32chicago.com",
+   "url": "https://www.fox32chicago.com/news/suenos-music-festival-lineup-2025-shakira-peso-pluma",
+   "title": "Sueños Music Festival lineup announced: Shakira, Peso Pluma among headliners",
+   "publisher": "FOX 32 Chicago",
+   "published": "2025-02-04",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "e7899b9a509ca0bea0974337deb83f18c9cb84ed76902c2c44598d8ad8b9438b",
+   "bytes": 1029
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.fox32chicago.com/news/suenos-music-festival-lineup-2025-shakira-peso-pluma",
+    "fetchedAt": "2026-12-02",
+    "sha256": "e7899b9a509ca0bea0974337deb83f18c9cb84ed76902c2c44598d8ad8b9438b"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "portola-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/portola-2023",
+    "title": "Portola 2023 Lineup - Sep 30 - Oct 1, 2023",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "08795c84775f16e630a7ddab355258131b79b6cafe50c449b2d381f81636b166",
+    "bytes": 1264
+  },
+  "printed": {
+    "days": {
+      "1": "Sep 30, 2023",
+      "2": "Oct 1, 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "portola",
+    "year": 2023,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2023-09-30..2023-10-01",
+    "evidence": "https://web.archive.org/web/20230925230633/https://portolamusicfestival.com/set-times/",
+    "published": "2023-09-25"
+  },
+  "note": "JamBase's festival listing, which prints the lineup under each date and names back-to-back sets as their separate artists (Chris Lake and Armand Van Helden played together); the page carries no publication date and later changes are not shown. Text saved from Exa's search extract of the page.",
+  "verified": {
+    "billings": 62,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

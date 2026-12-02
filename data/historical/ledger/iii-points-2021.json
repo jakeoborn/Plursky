@@ -1,0 +1,39 @@
+{
+  "id": "iii-points-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/iii-points-2021",
+    "title": "III Points 2021 Lineup - Oct 22 - 23, 2021",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6b5076f0dec164ff21fce7113161e66b89ba16b751c208170d71811c5d525eff",
+    "bytes": 2577
+  },
+  "printed": {
+    "days": {
+      "1": "Oct 22, 2021",
+      "2": "Oct 23, 2021"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "iii-points",
+    "year": 2021,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2021-10-22..2021-10-23",
+    "evidence": "https://i.redd.it/a07wvludrwu71.jpg",
+    "published": ""
+  },
+  "note": "JamBase's festival listing for the edition moved from spring to October 2021, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date. Text saved from Exa's search extract of the page.",
+  "verified": {
+    "billings": 151,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

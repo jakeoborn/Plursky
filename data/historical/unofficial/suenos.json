@@ -1,0 +1,74 @@
+{
+  "suenos-2022": {
+    "festivalId": "suenos",
+    "name": "Sueños Music Festival 2022",
+    "year": 2022,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-05-28",
+        "Saturday"
+      ],
+      [
+        "2022-05-29",
+        "Sunday"
+      ]
+    ]
+  },
+  "suenos-2023": {
+    "festivalId": "suenos",
+    "name": "Sueños Music Festival 2023",
+    "year": 2023,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-05-27",
+        "Saturday"
+      ],
+      [
+        "2023-05-28",
+        "Sunday"
+      ]
+    ]
+  },
+  "suenos-2024": {
+    "festivalId": "suenos",
+    "name": "Sueños Music Festival 2024",
+    "year": 2024,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-05-25",
+        "Saturday"
+      ],
+      [
+        "2024-05-26",
+        "Sunday"
+      ]
+    ]
+  },
+  "suenos-2025": {
+    "festivalId": "suenos",
+    "name": "Sueños Music Festival 2025",
+    "year": 2025,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-05-24",
+        "Saturday"
+      ],
+      [
+        "2025-05-25",
+        "Sunday"
+      ]
+    ]
+  }
+}

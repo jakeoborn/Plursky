@@ -1,0 +1,74 @@
+{
+  "portola-2022": {
+    "festivalId": "portola",
+    "name": "Portola 2022",
+    "year": 2022,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-09-24",
+        "Saturday"
+      ],
+      [
+        "2022-09-25",
+        "Sunday"
+      ]
+    ]
+  },
+  "portola-2023": {
+    "festivalId": "portola",
+    "name": "Portola 2023",
+    "year": 2023,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-09-30",
+        "Saturday"
+      ],
+      [
+        "2023-10-01",
+        "Sunday"
+      ]
+    ]
+  },
+  "portola-2024": {
+    "festivalId": "portola",
+    "name": "Portola 2024",
+    "year": 2024,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-09-28",
+        "Saturday"
+      ],
+      [
+        "2024-09-29",
+        "Sunday"
+      ]
+    ]
+  },
+  "portola-2025": {
+    "festivalId": "portola",
+    "name": "Portola 2025",
+    "year": 2025,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-09-20",
+        "Saturday"
+      ],
+      [
+        "2025-09-21",
+        "Sunday"
+      ]
+    ]
+  }
+}

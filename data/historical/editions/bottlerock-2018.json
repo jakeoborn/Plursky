@@ -1,0 +1,1173 @@
+{
+ "id": "bottlerock-2018",
+ "festivalId": "bottlerock",
+ "name": "BottleRock Napa Valley 2018",
+ "year": 2018,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-05-25",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-05-26",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2018-05-27",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bottlerock-2018:muse",
+   "name": "Muse",
+   "key": "muse",
+   "performers": [
+    "muse"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:incubus",
+   "name": "Incubus",
+   "key": "incubus",
+   "performers": [
+    "incubus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:earth-wind-and-fire",
+   "name": "Earth, Wind & Fire",
+   "key": "earth-wind-and-fire",
+   "performers": [
+    "earth-wind-and-fire"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:phantogram",
+   "name": "Phantogram",
+   "key": "phantogram",
+   "performers": [
+    "phantogram"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:mike-d-dj-set",
+   "name": "Mike D (DJ set)",
+   "key": "mike-d-dj-set",
+   "performers": [
+    "mike-d-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:st-paul-and-the-broken-bones",
+   "name": "St. Paul & The Broken Bones",
+   "key": "st-paul-and-the-broken-bones",
+   "performers": [
+    "st-paul-and-the-broken-bones"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:trombone-shorty-and-orleans-avenue",
+   "name": "Trombone Shorty & Orleans Avenue",
+   "key": "trombone-shorty-and-orleans-avenue",
+   "performers": [
+    "trombone-shorty-and-orleans-avenue"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:shakey-graves",
+   "name": "Shakey Graves",
+   "key": "shakey-graves",
+   "performers": [
+    "shakey-graves"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:nahko-and-medicine-for-the-people",
+   "name": "Nahko and Medicine for the People",
+   "key": "nahko-and-medicine-for-the-people",
+   "performers": [
+    "nahko-and-medicine-for-the-people"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:bomba-estereo",
+   "name": "Bomba Estéreo",
+   "key": "bomba-estereo",
+   "performers": [
+    "bomba-estereo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:lany",
+   "name": "LANY",
+   "key": "lany",
+   "performers": [
+    "lany"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-struts",
+   "name": "The Struts",
+   "key": "the-struts",
+   "performers": [
+    "the-struts"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:coin",
+   "name": "COIN",
+   "key": "coin",
+   "performers": [
+    "coin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:tank-and-the-bangas",
+   "name": "Tank and The Bangas",
+   "key": "tank-and-the-bangas",
+   "performers": [
+    "tank-and-the-bangas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:nombe",
+   "name": "NoMBe",
+   "key": "nombe",
+   "performers": [
+    "nombe"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:welshly-arms",
+   "name": "Welshly Arms",
+   "key": "welshly-arms",
+   "performers": [
+    "welshly-arms"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:alex-lahey",
+   "name": "Alex Lahey",
+   "key": "alex-lahey",
+   "performers": [
+    "alex-lahey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:flor",
+   "name": "flor",
+   "key": "flor",
+   "performers": [
+    "flor"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:moonalice",
+   "name": "Moonalice",
+   "key": "moonalice",
+   "performers": [
+    "moonalice"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:caitlyn-smith",
+   "name": "Caitlyn Smith",
+   "key": "caitlyn-smith",
+   "performers": [
+    "caitlyn-smith"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:jukebox-the-ghost",
+   "name": "Jukebox the Ghost",
+   "key": "jukebox-the-ghost",
+   "performers": [
+    "jukebox-the-ghost"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:billy-raffoul",
+   "name": "Billy Raffoul",
+   "key": "billy-raffoul",
+   "performers": [
+    "billy-raffoul"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:hundred-handed",
+   "name": "Hundred Handed",
+   "key": "hundred-handed",
+   "performers": [
+    "hundred-handed"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:pony-bradshaw",
+   "name": "Pony Bradshaw",
+   "key": "pony-bradshaw",
+   "performers": [
+    "pony-bradshaw"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:rivvrs",
+   "name": "RIVVRS",
+   "key": "rivvrs",
+   "performers": [
+    "rivvrs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:david-luning",
+   "name": "David Luning",
+   "key": "david-luning",
+   "performers": [
+    "david-luning"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-knitts",
+   "name": "The Knitts",
+   "key": "the-knitts",
+   "performers": [
+    "the-knitts"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:sanho-the-indian",
+   "name": "Sanho The Indian",
+   "key": "sanho-the-indian",
+   "performers": [
+    "sanho-the-indian"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-killers",
+   "name": "The Killers",
+   "key": "the-killers",
+   "performers": [
+    "the-killers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:snoop-dogg",
+   "name": "Snoop Dogg",
+   "key": "snoop-dogg",
+   "performers": [
+    "snoop-dogg"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-head-and-the-heart",
+   "name": "The Head and the Heart",
+   "key": "the-head-and-the-heart",
+   "performers": [
+    "the-head-and-the-heart"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:billy-idol",
+   "name": "Billy Idol",
+   "key": "billy-idol",
+   "performers": [
+    "billy-idol"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:bleachers",
+   "name": "Bleachers",
+   "key": "bleachers",
+   "performers": [
+    "bleachers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:e-40",
+   "name": "E-40",
+   "key": "e-40",
+   "performers": [
+    "e-40"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:michael-franti-and-spearhead",
+   "name": "Michael Franti & Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:oh-wonder",
+   "name": "Oh Wonder",
+   "key": "oh-wonder",
+   "performers": [
+    "oh-wonder"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:natalia-lafourcade",
+   "name": "Natalia Lafourcade",
+   "key": "natalia-lafourcade",
+   "performers": [
+    "natalia-lafourcade"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-record-company",
+   "name": "The Record Company",
+   "key": "the-record-company",
+   "performers": [
+    "the-record-company"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:jacob-banks",
+   "name": "Jacob Banks",
+   "key": "jacob-banks",
+   "performers": [
+    "jacob-banks"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:missio",
+   "name": "MISSIO",
+   "key": "missio",
+   "performers": [
+    "missio"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:lukas-nelson-and-promise-of-the-real",
+   "name": "Lukas Nelson & Promise of the Real",
+   "key": "lukas-nelson-and-promise-of-the-real",
+   "performers": [
+    "lukas-nelson-and-promise-of-the-real"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:pokey-lafarge",
+   "name": "Pokey LaFarge",
+   "key": "pokey-lafarge",
+   "performers": [
+    "pokey-lafarge"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:dhani-harrison",
+   "name": "Dhani Harrison",
+   "key": "dhani-harrison",
+   "performers": [
+    "dhani-harrison"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-districts",
+   "name": "The Districts",
+   "key": "the-districts",
+   "performers": [
+    "the-districts"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:ghost-of-paul-revere",
+   "name": "Ghost of Paul Revere",
+   "key": "ghost-of-paul-revere",
+   "performers": [
+    "ghost-of-paul-revere"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-aces",
+   "name": "The Aces",
+   "key": "the-aces",
+   "performers": [
+    "the-aces"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:low-cut-connie",
+   "name": "Low Cut Connie",
+   "key": "low-cut-connie",
+   "performers": [
+    "low-cut-connie"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-night-game",
+   "name": "The Night Game",
+   "key": "the-night-game",
+   "performers": [
+    "the-night-game"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:ayokay",
+   "name": "ayokay",
+   "key": "ayokay",
+   "performers": [
+    "ayokay"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:dan-luke-and-the-raid",
+   "name": "Dan Luke and The Raid",
+   "key": "dan-luke-and-the-raid",
+   "performers": [
+    "dan-luke-and-the-raid"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:matt-maeson",
+   "name": "Matt Maeson",
+   "key": "matt-maeson",
+   "performers": [
+    "matt-maeson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:hamish-anderson",
+   "name": "Hamish Anderson",
+   "key": "hamish-anderson",
+   "performers": [
+    "hamish-anderson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-alive",
+   "name": "The Alive",
+   "key": "the-alive",
+   "performers": [
+    "the-alive"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:anchor-bell",
+   "name": "Anchor + Bell",
+   "key": "anchor-bell",
+   "performers": [
+    "anchor-bell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:tommy-odetto",
+   "name": "Tommy Odetto",
+   "key": "tommy-odetto",
+   "performers": [
+    "tommy-odetto"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:dani-bell-and-the-tarantist",
+   "name": "Dani Bell & The Tarantist",
+   "key": "dani-bell-and-the-tarantist",
+   "performers": [
+    "dani-bell-and-the-tarantist"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:napa-valley-youth-symphony",
+   "name": "Napa Valley Youth Symphony",
+   "key": "napa-valley-youth-symphony",
+   "performers": [
+    "napa-valley-youth-symphony"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:bruno-mars",
+   "name": "Bruno Mars",
+   "key": "bruno-mars",
+   "performers": [
+    "bruno-mars"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:halsey",
+   "name": "Halsey",
+   "key": "halsey",
+   "performers": [
+    "halsey"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:thievery-corporation",
+   "name": "Thievery Corporation",
+   "key": "thievery-corporation",
+   "performers": [
+    "thievery-corporation"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-revivalists",
+   "name": "The Revivalists",
+   "key": "the-revivalists",
+   "performers": [
+    "the-revivalists"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:soja",
+   "name": "SOJA",
+   "key": "soja",
+   "performers": [
+    "soja"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:lake-street-dive",
+   "name": "Lake Street Dive",
+   "key": "lake-street-dive",
+   "performers": [
+    "lake-street-dive"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:manchester-orchestra",
+   "name": "Manchester Orchestra",
+   "key": "manchester-orchestra",
+   "performers": [
+    "manchester-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:alice-merton",
+   "name": "Alice Merton",
+   "key": "alice-merton",
+   "performers": [
+    "alice-merton"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:new-politics",
+   "name": "New Politics",
+   "key": "new-politics",
+   "performers": [
+    "new-politics"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:allen-stone",
+   "name": "Allen Stone",
+   "key": "allen-stone",
+   "performers": [
+    "allen-stone"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:watsky",
+   "name": "Watsky",
+   "key": "watsky",
+   "performers": [
+    "watsky"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-white-panda",
+   "name": "The White Panda",
+   "key": "the-white-panda",
+   "performers": [
+    "the-white-panda"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-motet",
+   "name": "The Motet",
+   "key": "the-motet",
+   "performers": [
+    "the-motet"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:j-roddy-walston-and-the-business",
+   "name": "J. Roddy Walston And The Business",
+   "key": "j-roddy-walston-and-the-business",
+   "performers": [
+    "j-roddy-walston-and-the-business"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:mondo-cozmo",
+   "name": "Mondo Cozmo",
+   "key": "mondo-cozmo",
+   "performers": [
+    "mondo-cozmo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:allan-rayman",
+   "name": "Allan Rayman",
+   "key": "allan-rayman",
+   "performers": [
+    "allan-rayman"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:durand-jones-and-the-indications",
+   "name": "Durand Jones & The Indications",
+   "key": "durand-jones-and-the-indications",
+   "performers": [
+    "durand-jones-and-the-indications"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:magic-giant",
+   "name": "MAGIC GIANT",
+   "key": "magic-giant",
+   "performers": [
+    "magic-giant"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:amy-shark",
+   "name": "Amy Shark",
+   "key": "amy-shark",
+   "performers": [
+    "amy-shark"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:liz-huett",
+   "name": "Liz Huett",
+   "key": "liz-huett",
+   "performers": [
+    "liz-huett"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:marty-o-reilly-and-the-old-soul-orchestra",
+   "name": "Marty O’Reilly & The Old Soul Orchestra",
+   "key": "marty-o-reilly-and-the-old-soul-orchestra",
+   "performers": [
+    "marty-o-reilly-and-the-old-soul-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:mt-joy",
+   "name": "Mt. Joy",
+   "key": "mt-joy",
+   "performers": [
+    "mt-joy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-wrecks",
+   "name": "The Wrecks",
+   "key": "the-wrecks",
+   "performers": [
+    "the-wrecks"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:dean-lewis",
+   "name": "Dean Lewis",
+   "key": "dean-lewis",
+   "performers": [
+    "dean-lewis"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:jon-and-roy",
+   "name": "Jon and Roy",
+   "key": "jon-and-roy",
+   "performers": [
+    "jon-and-roy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-brevet",
+   "name": "The Brevet",
+   "key": "the-brevet",
+   "performers": [
+    "the-brevet"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:ethan-tucker",
+   "name": "Ethan Tucker",
+   "key": "ethan-tucker",
+   "performers": [
+    "ethan-tucker"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2018:the-silverado-pickups",
+   "name": "The Silverado Pickups",
+   "key": "the-silverado-pickups",
+   "performers": [
+    "the-silverado-pickups"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "napavalleyregister.com",
+   "url": "https://napavalleyregister.com/arts-and-entertainment/bottlerock-announces-2018-daily-lineup-single-day-ticket-prices/article_186177e8-e8e5-535c-bb0c-b2e9c0af0869.html",
+   "title": "BottleRock announces 2018 daily lineup, single-day ticket prices",
+   "publisher": "Napa Valley Register",
+   "published": "2018-01-16",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "83ade2ed4a84412c62ecc1c6bf64d34b25b1ff5af5f9b34a76f7cda89a8b4a5e",
+   "bytes": 1791
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://napavalleyregister.com/arts-and-entertainment/bottlerock-announces-2018-daily-lineup-single-day-ticket-prices/article_186177e8-e8e5-535c-bb0c-b2e9c0af0869.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "83ade2ed4a84412c62ecc1c6bf64d34b25b1ff5af5f9b34a76f7cda89a8b4a5e"
+   }
+  ]
+ }
+}

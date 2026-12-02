@@ -1,0 +1,40 @@
+{
+  "id": "suenos-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "cbsnews.com",
+    "url": "https://www.cbsnews.com/chicago/news/suenos-festival-lineup-2024/",
+    "title": "Lineup announced for Sueños, Chicago's Latino music festival",
+    "publisher": "CBS Chicago",
+    "published": "2024-01-23",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6ce06821f09f16c9f4bb1b9c69d62eb35b82bc896d09fe5a2eea3dad4ce4c22d",
+    "bytes": 769
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, May 25",
+      "2": "Sunday May, 26"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "suenos",
+    "year": 2024,
+    "lifecycle": "partly_canceled",
+    "dates": "2024-05-25..2024-05-26",
+    "evidence": "https://chicago.suntimes.com/music/suenos-music-festival-chicago/2024/05/28/suenos-fest-attendees-respond-to-ticket-refunds-for-sundays-partial-rain-out",
+    "published": "2024-05-28"
+  },
+  "note": "CBS Chicago's copy of the full lineup announced on 23 January 2024, split by day; Ivan Cornejo is named after the lists as a special Saturday performance and is placed on day 1. On Sunday 26 May storms delayed the day and the park was evacuated during Maluma's set, so Peso Pluma did not play; the day itself went ahead and both days are kept as billed. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 24,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

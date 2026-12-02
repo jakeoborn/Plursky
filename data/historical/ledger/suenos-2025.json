@@ -1,0 +1,40 @@
+{
+  "id": "suenos-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "fox32chicago.com",
+    "url": "https://www.fox32chicago.com/news/suenos-music-festival-lineup-2025-shakira-peso-pluma",
+    "title": "Sueños Music Festival lineup announced: Shakira, Peso Pluma among headliners",
+    "publisher": "FOX 32 Chicago",
+    "published": "2025-02-04",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e7899b9a509ca0bea0974337deb83f18c9cb84ed76902c2c44598d8ad8b9438b",
+    "bytes": 1029
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday",
+      "2": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "suenos",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-05-24..2025-05-25",
+    "evidence": "https://los40.us/2025/suenos-festival-2025-recap-from-shakira-to-peso-pluma-34151.html",
+    "published": "2025-05-26"
+  },
+  "note": "FOX 32's copy of the final lineup announced on 4 February 2025, split by Saturday and Sunday; later additions are not shown. In the Exa text the last Sunday act runs into the article's next sentence; the row keeps only the name Dynamiqo. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 30,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
