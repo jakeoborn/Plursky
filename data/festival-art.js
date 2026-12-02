@@ -508,7 +508,7 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     kind: "photo", sourcePage: "https://www.insomniac.com/photos/beyond-wonderland-chicago-2026/",
     assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/2026/06/24213941/BWCHI2026_0606_210908-04348_DIV_720h.jpg",
     credit: "Insomniac photo gallery, Beyond Wonderland Chicago 2026: Mad Hatter's Castle stage and crowd at night, BWCHI2026_0606_210908-04348_DIV", retrieved: "2026-12-02",
-    license: "Organiser's official photo gallery (\u00a92026 Insomniac); reuse terms not stated for this app. Interim card art, replacing the 2027 key-art background.",
+    license: "Organiser's official photo gallery (\u00a92026 Insomniac), credited. Approved 2026-12-02 for use as interim card art, replacing the 2027 key-art background; this photo only.",
   },
   "lost-in-dreams-2027": {
     tile: "festival-art/tiles/lost-in-dreams-2027.webp", card: "festival-art/lost-in-dreams-2027.webp", width: 168, height: 168,
