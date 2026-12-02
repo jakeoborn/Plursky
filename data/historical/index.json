@@ -5405,6 +5405,37 @@
    }
   },
   {
+   "id": "das-energi-2019",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2019",
+   "year": 2019,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-16",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-17",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 20,
+    "sets": 0
+   }
+  },
+  {
    "id": "das-energi-2018",
    "festivalId": "das-energi",
    "festivalName": "Das Energi",
@@ -5811,6 +5842,89 @@
    "counts": {
     "stages": 0,
     "artists": 12,
+    "sets": 0
+   }
+  },
+  {
+   "id": "day-zero-tulum-2015",
+   "festivalId": "day-zero-tulum",
+   "festivalName": "Day Zero Tulum",
+   "name": "Day Zero Tulum 2015",
+   "year": 2015,
+   "timezone": "America/Cancun",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "lifeboxset.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-01-10",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 11,
+    "sets": 0
+   }
+  },
+  {
+   "id": "day-zero-tulum-2014",
+   "festivalId": "day-zero-tulum",
+   "festivalName": "Day Zero Tulum",
+   "name": "Day Zero Tulum 2014",
+   "year": 2014,
+   "timezone": "America/Cancun",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "datatransmission.co",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-01-11",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 12,
+    "sets": 0
+   }
+  },
+  {
+   "id": "day-zero-tulum-2012",
+   "festivalId": "day-zero-tulum",
+   "festivalName": "Day Zero Tulum",
+   "name": "Day Zero Tulum 2012",
+   "year": 2012,
+   "timezone": "America/Cancun",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "vice.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-12-20",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2012-12-21",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 17,
     "sets": 0
    }
   },
@@ -12217,6 +12331,37 @@
    "counts": {
     "stages": 0,
     "artists": 43,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lights-all-night-2015",
+   "festivalId": "lights-all-night",
+   "festivalName": "Lights All Night",
+   "name": "Lights All Night 2015",
+   "year": 2015,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "broadwayworld.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-12-31",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2016-01-01",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 52,
     "sets": 0
    }
   },

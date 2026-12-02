@@ -115,5 +115,52 @@
         "Saturday"
       ]
     ]
+  },
+  "day-zero-tulum-2015": {
+    "festivalId": "day-zero-tulum",
+    "name": "Day Zero Tulum 2015",
+    "year": 2015,
+    "timezone": "America/Cancun",
+    "rolloverHour": 12,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2015-01-10",
+        "Saturday"
+      ]
+    ]
+  },
+  "day-zero-tulum-2014": {
+    "festivalId": "day-zero-tulum",
+    "name": "Day Zero Tulum 2014",
+    "year": 2014,
+    "timezone": "America/Cancun",
+    "rolloverHour": 12,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2014-01-11",
+        "Saturday"
+      ]
+    ]
+  },
+  "day-zero-tulum-2012": {
+    "festivalId": "day-zero-tulum",
+    "name": "Day Zero Tulum 2012",
+    "year": 2012,
+    "timezone": "America/Cancun",
+    "rolloverHour": 12,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2012-12-20",
+        "Thursday"
+      ],
+      [
+        "2012-12-21",
+        "Friday"
+      ]
+    ]
   }
 }

@@ -1,0 +1,188 @@
+{
+ "id": "day-zero-tulum-2015",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2015",
+ "year": 2015,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-01-10",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2015:audiofly",
+   "name": "Audiofly",
+   "key": "audiofly",
+   "performers": [
+    "audiofly"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:citizen",
+   "name": "Citizen",
+   "key": "citizen",
+   "performers": [
+    "citizen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:damian-lazarus-and-the-ancient-moons-live",
+   "name": "Damian Lazarus & The Ancient Moons (live)",
+   "key": "damian-lazarus-and-the-ancient-moons-live",
+   "performers": [
+    "damian-lazarus-and-the-ancient-moons-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:dj-harvey",
+   "name": "DJ Harvey",
+   "key": "dj-harvey",
+   "performers": [
+    "dj-harvey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:dj-three",
+   "name": "DJ Three",
+   "key": "dj-three",
+   "performers": [
+    "dj-three"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:francesca-lombardo",
+   "name": "Francesca Lombardo",
+   "key": "francesca-lombardo",
+   "performers": [
+    "francesca-lombardo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:fur-coat",
+   "name": "Fur Coat",
+   "key": "fur-coat",
+   "performers": [
+    "fur-coat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:laura-jones",
+   "name": "Laura Jones",
+   "key": "laura-jones",
+   "performers": [
+    "laura-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:matthew-dear",
+   "name": "Matthew Dear",
+   "key": "matthew-dear",
+   "performers": [
+    "matthew-dear"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:mathew-jonson-live",
+   "name": "Mathew Jonson (live)",
+   "key": "mathew-jonson-live",
+   "performers": [
+    "mathew-jonson-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2015:metrika-live",
+   "name": "Metrika (live)",
+   "key": "metrika-live",
+   "performers": [
+    "metrika-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "lifeboxset.com",
+   "url": "https://www.lifeboxset.com/musica/day-zero-2014-playa-del-carmen-cartel-completo/",
+   "title": "Day Zero 2015 en Playa del Carmen: Cartel completo",
+   "publisher": "Lifeboxset",
+   "published": "2014-11-20",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "aebab778231db67c252669569d128eca2ae78b78be84c365f42c2513acb6337c",
+   "bytes": 959
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.lifeboxset.com/musica/day-zero-2014-playa-del-carmen-cartel-completo/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "aebab778231db67c252669569d128eca2ae78b78be84c365f42c2513acb6337c"
+   }
+  ]
+ }
+}

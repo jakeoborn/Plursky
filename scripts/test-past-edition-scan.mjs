@@ -14,12 +14,14 @@
 //   away   3 km from Grant Park, 17:20                     → skipped
 //   nogps  no fix, 17:20                                   → skipped
 //   early  on site, 11:30 (first set 12:00, window 11:45)  → skipped
-// and Das Energi 2019 night 1 (Fri 2019-08-16, The Great Saltair, America/
-// Denver), a year whose lineup is not in the library, found through
-// data/historical/scan-calendar.json (Jake 2026-11-11):
-//   das    on site, 22:00 MDT                               → imported
+// and EDC Mexico 2019 day 1 (Sat 2019-02-23, Autódromo Hermanos Rodríguez,
+// America/Mexico_City), a year whose lineup is not in the library, found
+// through data/historical/scan-calendar.json (Jake 2026-11-11). Insomniac
+// years are left out of the past-lineup backfill, so it stays calendar-only
+// (Das Energi 2019 was the fixture until its lineup was added):
+//   cal    on site, 22:00 CST                               → imported
 // Checks: 3 moments, 2 stamped lollapalooza-2025 (never the active ACL) and
-// 1 stamped das-energi-2019 with no act; the Das Energi year opens its own
+// 1 stamped edc-mexico-2019 with no act; the calendar-only year opens its own
 // photos page and is listed under "Your photos from other years";
 // the card names the edition and opens its page, the page lists exactly its
 // own photos, overlapping-set guesses are labelled as guesses, and a second
@@ -165,10 +167,10 @@ async function run(browser, build, { shots = false } = {}) {
         ["nogps", at(17, 24), null, null, null],
         ["early", at(11, 30), g.lat, g.lng, 10],
       ];
-      // Das Energi 2019: calendar-only, so it has no edition file and no sets.
+      // EDC Mexico 2019: calendar-only, so it has no edition file and no sets.
       const cal = await _histFetch("scan-calendar.json");
-      const das = _histScanTargets(index, null, cal).find(x => x.entry.id === "das-energi-2019");
-      if (das && !das.inLibrary) rows.push(["das", das.cfg.dayDates[1].midnightUtc + 22 * 3600000, das.cfg.gps.lat, das.cfg.gps.lng, 10]);
+      const calOnly = _histScanTargets(index, null, cal).find(x => x.entry.id === "edc-mexico-2019");
+      if (calOnly && !calOnly.inLibrary) rows.push(["cal", calOnly.cfg.dayDates[1].midnightUtc + 22 * 3600000, calOnly.cfg.gps.lat, calOnly.cfg.gps.lng, 10]);
       for (let i = 0; i < rows.length; i++) {
         const [id, createdMs, lat, lng, acc] = rows[i];
         window.__blobs[id] = URL.createObjectURL(await jpeg(i));
@@ -177,7 +179,7 @@ async function run(browser, build, { shots = false } = {}) {
       return window.__lib.length;
     }, ED);
     const lib = await makeLib();
-    t(lib === 6, `fixture: library ${lib} (want 6: Das Energi 2019 must be a calendar-only year)`);
+    t(lib === 6, `fixture: library ${lib} (want 6: EDC Mexico 2019 must be a calendar-only year)`);
 
     const store = () => page.evaluate(() => JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"));
     const flat = (all) => Object.values(all).flatMap(arr => Array.isArray(arr) ? arr : []);
@@ -207,13 +209,13 @@ async function run(browser, build, { shots = false } = {}) {
     const msg1 = await scanPast("card");
     const m1 = flat(await store());
     const mine = m1.filter(m => m.festivalId === ED);
-    const dasM = m1.filter(m => m.festivalId === "das-energi-2019");
+    const calM = m1.filter(m => m.festivalId === "edc-mexico-2019");
     t(/Imported 3 from past festivals/.test(msg1), `scan 1: card says "${msg1.slice(0, 160)}"`);
     t(m1.length === 3 && mine.length === 2, `scan 1: ${m1.length} moments stored, ${mine.length} stamped ${ED} (want 3 and 2)`);
-    t(dasM.length === 1 && dasM[0].festivalStampSource === "past-edition" && !dasM[0].artistId,
-      `scan 1: Das Energi 2019 moments ${JSON.stringify(dasM.map(m => ({ s: m.festivalStampSource, a: m.artistId })))} (want 1, past-edition, no act)`);
-    const dasBtn = page.locator('[data-scan-past-open="das-energi-2019"]');
-    t((await dasBtn.count()) === 1 && /Das Energi 2019 · 1/.test((await dasBtn.textContent()) || ""), "scan 1: no 'Das Energi 2019 · 1' button on the card");
+    t(calM.length === 1 && calM[0].festivalStampSource === "past-edition" && !calM[0].artistId,
+      `scan 1: EDC Mexico 2019 moments ${JSON.stringify(calM.map(m => ({ s: m.festivalStampSource, a: m.artistId })))} (want 1, past-edition, no act)`);
+    const calBtn = page.locator('[data-scan-past-open="edc-mexico-2019"]');
+    t((await calBtn.count()) === 1 && /EDC Mexico 2019 · 1/.test((await calBtn.textContent()) || ""), "scan 1: no 'EDC Mexico 2019 · 1' button on the card");
     t(mine.every(m => m.festivalStampSource === "past-edition"), `scan 1: stamp source ${mine.map(m => m.festivalStampSource).join(",")} (want past-edition)`);
     t(mine.every(m => !m.artistId || m.artistId.startsWith(`${ED}:`)), `scan 1: an act from another lineup ${mine.map(m => m.artistId).join(",")}`);
     const tylerMoment = mine.find(m => /[T ]21:3/.test(m.takenAt || "") || m.artistId === `${ED}:tyler-the-creator`);
@@ -261,14 +263,14 @@ async function run(browser, build, { shots = false } = {}) {
     await page.goto(`http://127.0.0.1:${PORT}/?tab=past`, { waitUntil: "domcontentloaded" });
     const other = page.locator("[data-photo-only-years]");
     await other.waitFor({ timeout: 30000 }).catch(() => {});
-    t((await other.count()) === 1 && /Das Energi 2019/.test((await other.textContent()) || ""), "library: Das Energi 2019 not under 'Your photos from other years'");
+    t((await other.count()) === 1 && /EDC Mexico 2019/.test((await other.textContent()) || ""), "library: EDC Mexico 2019 not under 'Your photos from other years'");
     if (await other.count()) {
-      await other.locator("button").filter({ hasText: "Das Energi 2019" }).first().click();
-      const yr = page.locator('[data-calendar-year="das-energi-2019"]');
+      await other.locator("button").filter({ hasText: "EDC Mexico 2019" }).first().click();
+      const yr = page.locator('[data-calendar-year="edc-mexico-2019"]');
       await yr.waitFor({ timeout: 30000 }).catch(() => {});
       const dtiles = await yr.locator("[data-edition-photo]").count();
       const dtext = (await yr.textContent()) || "";
-      t(dtiles === 1 && /The Great Saltair/.test(dtext) && /lineup isn't in Plursky yet/.test(dtext), `calendar year page: ${dtiles} tiles, "${dtext.slice(0, 160)}"`);
+      t(dtiles === 1 && /Autódromo Hermanos Rodríguez/.test(dtext) && /lineup isn't in Plursky yet/.test(dtext), `calendar year page: ${dtiles} tiles, "${dtext.slice(0, 160)}"`);
       if (shots && SHOT) await page.screenshot({ path: `${SHOT}/past-scan-calendar-year-393.png` });
     }
 
