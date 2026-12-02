@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-brasil-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "rollingstone.com.br",
+    "url": "https://rollingstone.com.br/noticia/anunciados-os-horarios-dos-shows-do-lollapalooza-brasil-2013/",
+    "title": "Anunciados os horários dos shows do Lollapalooza Brasil 2013",
+    "publisher": "Rolling Stone Brasil",
+    "published": "2013-01-21",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "204b85ad8d67ab07e7635d620a6aa10ea7e68b3b7abfcf3f62a2d0df9e056ac2",
+    "bytes": 3831
+  },
+  "printed": {
+    "days": {
+      "1": "Sexta-feira, 29 de março",
+      "2": "Sábado, 30 De Março",
+      "3": "Domingo, 21 De Março"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-03-29..2013-03-31",
+    "evidence": "https://rollingstone.com.br/artigo/passando-para-terceira-marcha/",
+    "published": "2013-04-11"
+  },
+  "note": "Rolling Stone Brasil's day-by-day schedule by stage as announced on 21 January 2013, two months before the festival (set times not kept); later changes are not shown. The third day is misprinted as Domingo, 21 De Março; it is Sunday 31 March. The Red Bull Technostalgia slot is billed as its two DJs, Dj Marky and Bid, and Lirinha + Eddie is split into two acts. Kidzapalooza acts had not been announced.",
+  "verified": {
+    "billings": 62,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Palco Alternativo",
+    "Palco Butantã",
+    "Palco Perry",
+    "Palco Cidade Jardim"
+  ],
+  "dropped": []
+}

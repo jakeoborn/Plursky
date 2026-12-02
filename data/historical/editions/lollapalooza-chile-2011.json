@@ -1,0 +1,781 @@
+{
+ "id": "lollapalooza-chile-2011",
+ "festivalId": "lollapalooza-chile",
+ "name": "Lollapalooza Chile 2011",
+ "year": 2011,
+ "timezone": "America/Santiago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-04-02",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2011-04-03",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-chile-2011:coca-cola-zero-stage",
+   "name": "Coca Cola Zero Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2011:claro-stage",
+   "name": "Claro Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2011:lg-stage",
+   "name": "LG Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2011:tech-stage",
+   "name": "Tech Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-chile-2011:the-killers",
+   "name": "The Killers",
+   "key": "the-killers",
+   "performers": [
+    "the-killers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:the-national",
+   "name": "The National",
+   "key": "the-national",
+   "performers": [
+    "the-national"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:james",
+   "name": "James",
+   "key": "james",
+   "performers": [
+    "james"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:los-bunkers",
+   "name": "Los Bunkers",
+   "key": "los-bunkers",
+   "performers": [
+    "los-bunkers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:deftones",
+   "name": "Deftones",
+   "key": "deftones",
+   "performers": [
+    "deftones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:ben-harper",
+   "name": "Ben Harper",
+   "key": "ben-harper",
+   "performers": [
+    "ben-harper"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:cypress-hill",
+   "name": "Cypress Hill",
+   "key": "cypress-hill",
+   "performers": [
+    "cypress-hill"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:steel-pulse",
+   "name": "Steel Pulse",
+   "key": "steel-pulse",
+   "performers": [
+    "steel-pulse"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:francisca-valenzuela",
+   "name": "Francisca Valenzuela",
+   "key": "francisca-valenzuela",
+   "performers": [
+    "francisca-valenzuela"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:empire-of-the-sun",
+   "name": "Empire of the Sun",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:perry-etty-v-s-chris-cox",
+   "name": "Perry Etty v/s Chris Cox",
+   "key": "perry-etty-v-s-chris-cox",
+   "performers": [
+    "perry-etty-v-s-chris-cox"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:joachim-garraud",
+   "name": "Joachim Garraud",
+   "key": "joachim-garraud",
+   "performers": [
+    "joachim-garraud"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:zeta-bosio",
+   "name": "Zeta Bosio",
+   "key": "zeta-bosio",
+   "performers": [
+    "zeta-bosio"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:latin-bitman",
+   "name": "Latin Bitman",
+   "key": "latin-bitman",
+   "performers": [
+    "latin-bitman"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:dj-raff",
+   "name": "DJ Raff",
+   "key": "dj-raff",
+   "performers": [
+    "dj-raff"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:new-kids-on-the-noise",
+   "name": "New Kids on the Noise",
+   "key": "new-kids-on-the-noise",
+   "performers": [
+    "new-kids-on-the-noise"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:ital",
+   "name": "Ital",
+   "key": "ital",
+   "performers": [
+    "ital"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:cansei-de-ser-sexy",
+   "name": "Cansei de Ser Sexy",
+   "key": "cansei-de-ser-sexy",
+   "performers": [
+    "cansei-de-ser-sexy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:datarock",
+   "name": "Datarock",
+   "key": "datarock",
+   "performers": [
+    "datarock"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:edward-sharpe-and-the-magnetic-zeros",
+   "name": "Edward Sharpe and the Magnetic Zeros",
+   "key": "edward-sharpe-and-the-magnetic-zeros",
+   "performers": [
+    "edward-sharpe-and-the-magnetic-zeros"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:bomba-estereo",
+   "name": "Bomba Estéreo",
+   "key": "bomba-estereo",
+   "performers": [
+    "bomba-estereo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:ana-tijoux",
+   "name": "Ana Tijoux",
+   "key": "ana-tijoux",
+   "performers": [
+    "ana-tijoux"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:denver",
+   "name": "Dënver",
+   "key": "denver",
+   "performers": [
+    "denver"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:astro",
+   "name": "Astro",
+   "key": "astro",
+   "performers": [
+    "astro"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:devil-presley",
+   "name": "Devil Presley",
+   "key": "devil-presley",
+   "performers": [
+    "devil-presley"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:kanye-west",
+   "name": "Kanye West",
+   "key": "kanye-west",
+   "performers": [
+    "kanye-west"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:30-seconds-to-mars",
+   "name": "30 Seconds to Mars",
+   "key": "30-seconds-to-mars",
+   "performers": [
+    "30-seconds-to-mars"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:311",
+   "name": "311",
+   "key": "311",
+   "performers": [
+    "311"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:mala-rodriguez",
+   "name": "Mala Rodríguez",
+   "key": "mala-rodriguez",
+   "performers": [
+    "mala-rodriguez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:coca-cola-zero-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:jane-s-addiction",
+   "name": "Jane's Addiction",
+   "key": "jane-s-addiction",
+   "performers": [
+    "jane-s-addiction"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:sublime",
+   "name": "Sublime",
+   "key": "sublime",
+   "performers": [
+    "sublime"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:chico-trujillo",
+   "name": "Chico Trujillo",
+   "key": "chico-trujillo",
+   "performers": [
+    "chico-trujillo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:todos-tus-muertos",
+   "name": "Todos tus muertos",
+   "key": "todos-tus-muertos",
+   "performers": [
+    "todos-tus-muertos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:quique-neira",
+   "name": "Quique Neira",
+   "key": "quique-neira",
+   "performers": [
+    "quique-neira"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:fischerspooner",
+   "name": "Fischerspooner",
+   "key": "fischerspooner",
+   "performers": [
+    "fischerspooner"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:ghostland-observatory",
+   "name": "Ghostland Observatory",
+   "key": "ghostland-observatory",
+   "performers": [
+    "ghostland-observatory"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:toy-selektah",
+   "name": "Toy Selektah",
+   "key": "toy-selektah",
+   "performers": [
+    "toy-selektah"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:javiera-mena",
+   "name": "Javiera Mena",
+   "key": "javiera-mena",
+   "performers": [
+    "javiera-mena"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:matanza",
+   "name": "Matanza",
+   "key": "matanza",
+   "performers": [
+    "matanza"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:lg-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:cold-war-kids",
+   "name": "Cold War Kids",
+   "key": "cold-war-kids",
+   "performers": [
+    "cold-war-kids"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:the-drums",
+   "name": "The Drums",
+   "key": "the-drums",
+   "performers": [
+    "the-drums"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:cat-power",
+   "name": "Cat Power",
+   "key": "cat-power",
+   "performers": [
+    "cat-power"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:devendra-banhart",
+   "name": "Devendra Banhart",
+   "key": "devendra-banhart",
+   "performers": [
+    "devendra-banhart"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:fother-muckers",
+   "name": "Fother Muckers",
+   "key": "fother-muckers",
+   "performers": [
+    "fother-muckers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:the-ganjas",
+   "name": "The Ganjas",
+   "key": "the-ganjas",
+   "performers": [
+    "the-ganjas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:como-asesinar-a-felipes",
+   "name": "Cómo Asesinar a Felipes",
+   "key": "como-asesinar-a-felipes",
+   "performers": [
+    "como-asesinar-a-felipes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2011:mundano",
+   "name": "Mundano",
+   "key": "mundano",
+   "performers": [
+    "mundano"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2011:tech-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "es.wikipedia.org",
+   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2011",
+   "title": "Lollapalooza Chile 2011",
+   "publisher": "Wikipedia (Spanish)",
+   "published": "2025-06-24",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "63189f5f496c76275e59f4c2c1b1f3d7619dc44dac56fdf98b013f7c9148f32b",
+   "bytes": 3953
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2011",
+    "fetchedAt": "2026-12-02",
+    "sha256": "63189f5f496c76275e59f4c2c1b1f3d7619dc44dac56fdf98b013f7c9148f32b"
+   }
+  ]
+ }
+}

@@ -1,0 +1,940 @@
+{
+ "id": "lollapalooza-brasil-2013",
+ "festivalId": "lollapalooza-brasil",
+ "name": "Lollapalooza Brasil 2013",
+ "year": 2013,
+ "timezone": "America/Sao_Paulo",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-03-29",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2013-03-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2013-03-31",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-brasil-2013:palco-alternativo",
+   "name": "Palco Alternativo"
+  },
+  {
+   "id": "lollapalooza-brasil-2013:palco-butanta",
+   "name": "Palco Butantã"
+  },
+  {
+   "id": "lollapalooza-brasil-2013:palco-perry",
+   "name": "Palco Perry"
+  },
+  {
+   "id": "lollapalooza-brasil-2013:palco-cidade-jardim",
+   "name": "Palco Cidade Jardim"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-brasil-2013:tokyo-savannah",
+   "name": "Tokyo Savannah",
+   "key": "tokyo-savannah",
+   "performers": [
+    "tokyo-savannah"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:copacabana-clube",
+   "name": "Copacabana Clube",
+   "key": "copacabana-clube",
+   "performers": [
+    "copacabana-clube"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:crystal-castles",
+   "name": "Crystal Castles",
+   "key": "crystal-castles",
+   "performers": [
+    "crystal-castles"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:passion-pit",
+   "name": "Passion Pit",
+   "key": "passion-pit",
+   "performers": [
+    "passion-pit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:holger",
+   "name": "Holger",
+   "key": "holger",
+   "performers": [
+    "holger"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:of-monsters-and-men",
+   "name": "Of Monsters And Men",
+   "key": "of-monsters-and-men",
+   "performers": [
+    "of-monsters-and-men"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:cake",
+   "name": "Cake",
+   "key": "cake",
+   "performers": [
+    "cake"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:deadmau5",
+   "name": "Deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:bruno-barudi",
+   "name": "Bruno Barudi",
+   "key": "bruno-barudi",
+   "performers": [
+    "bruno-barudi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:boss-in-drama",
+   "name": "Boss In Drama",
+   "key": "boss-in-drama",
+   "performers": [
+    "boss-in-drama"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:dirtyloud",
+   "name": "Dirtyloud",
+   "key": "dirtyloud",
+   "performers": [
+    "dirtyloud"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:feed-me",
+   "name": "Feed Me",
+   "key": "feed-me",
+   "performers": [
+    "feed-me"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:dj-marky",
+   "name": "Dj Marky",
+   "key": "dj-marky",
+   "performers": [
+    "dj-marky"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:bid",
+   "name": "Bid",
+   "key": "bid",
+   "performers": [
+    "bid"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:knife-party",
+   "name": "Knife Party",
+   "key": "knife-party",
+   "performers": [
+    "knife-party"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:perrosky",
+   "name": "Perrosky",
+   "key": "perrosky",
+   "performers": [
+    "perrosky"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:agridoce",
+   "name": "Agridoce",
+   "key": "agridoce",
+   "performers": [
+    "agridoce"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:the-temper-trap",
+   "name": "The Temper Trap",
+   "key": "the-temper-trap",
+   "performers": [
+    "the-temper-trap"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:the-killers",
+   "name": "The Killers",
+   "key": "the-killers",
+   "performers": [
+    "the-killers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:ludov",
+   "name": "Ludov",
+   "key": "ludov",
+   "performers": [
+    "ludov"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:gary-clark-jr",
+   "name": "Gary Clark, Jr.",
+   "key": "gary-clark-jr",
+   "performers": [
+    "gary-clark-jr"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:alabama-shakes",
+   "name": "Alabama Shakes",
+   "key": "alabama-shakes",
+   "performers": [
+    "alabama-shakes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:criolo",
+   "name": "Criolo",
+   "key": "criolo",
+   "performers": [
+    "criolo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:graforreia-xilarmonica",
+   "name": "Graforréia Xilarmônica",
+   "key": "graforreia-xilarmonica",
+   "performers": [
+    "graforreia-xilarmonica"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:tomahawk",
+   "name": "Tomahawk",
+   "key": "tomahawk",
+   "performers": [
+    "tomahawk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:franz-ferdinand",
+   "name": "Franz Ferdinand",
+   "key": "franz-ferdinand",
+   "performers": [
+    "franz-ferdinand"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:a-perfect-circle",
+   "name": "A Perfect Circle",
+   "key": "a-perfect-circle",
+   "performers": [
+    "a-perfect-circle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:classic",
+   "name": "Classic",
+   "key": "classic",
+   "performers": [
+    "classic"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:william-naraine",
+   "name": "William Naraine",
+   "key": "william-naraine",
+   "performers": [
+    "william-naraine"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:lennox",
+   "name": "Lennox",
+   "key": "lennox",
+   "performers": [
+    "lennox"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:nas",
+   "name": "Nas",
+   "key": "nas",
+   "performers": [
+    "nas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:stop-play-moon",
+   "name": "Stop Play Moon",
+   "key": "stop-play-moon",
+   "performers": [
+    "stop-play-moon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:toro-y-moi",
+   "name": "Toro Y Moi",
+   "key": "toro-y-moi",
+   "performers": [
+    "toro-y-moi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:two-door-cinema-club",
+   "name": "Two Door Cinema Club",
+   "key": "two-door-cinema-club",
+   "performers": [
+    "two-door-cinema-club"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:queens-of-the-stone-age",
+   "name": "Queens Of The Stone Age",
+   "key": "queens-of-the-stone-age",
+   "performers": [
+    "queens-of-the-stone-age"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:the-black-keys",
+   "name": "The Black Keys",
+   "key": "the-black-keys",
+   "performers": [
+    "the-black-keys"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:wannabe-jalva",
+   "name": "Wannabe Jalva",
+   "key": "wannabe-jalva",
+   "performers": [
+    "wannabe-jalva"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:republica",
+   "name": "República",
+   "key": "republica",
+   "performers": [
+    "republica"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:vanguart",
+   "name": "Vanguart",
+   "key": "vanguart",
+   "performers": [
+    "vanguart"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:hot-chip",
+   "name": "Hot Chip",
+   "key": "hot-chip",
+   "performers": [
+    "hot-chip"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:vivendo-do-ocio",
+   "name": "Vivendo Do Ócio",
+   "key": "vivendo-do-ocio",
+   "performers": [
+    "vivendo-do-ocio"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:foals",
+   "name": "Foals",
+   "key": "foals",
+   "performers": [
+    "foals"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:kaiser-chiefs",
+   "name": "Kaiser Chiefs",
+   "key": "kaiser-chiefs",
+   "performers": [
+    "kaiser-chiefs"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:planet-hemp",
+   "name": "Planet Hemp",
+   "key": "planet-hemp",
+   "performers": [
+    "planet-hemp"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:wehbba",
+   "name": "Wehbba",
+   "key": "wehbba",
+   "performers": [
+    "wehbba"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:database",
+   "name": "Database",
+   "key": "database",
+   "performers": [
+    "database"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:mix-hell",
+   "name": "Mix Hell",
+   "key": "mix-hell",
+   "performers": [
+    "mix-hell"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:gui-boratto",
+   "name": "Gui Boratto",
+   "key": "gui-boratto",
+   "performers": [
+    "gui-boratto"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:rusko",
+   "name": "Rusko",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:baia",
+   "name": "Baia",
+   "key": "baia",
+   "performers": [
+    "baia"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:lirinha",
+   "name": "Lirinha",
+   "key": "lirinha",
+   "performers": [
+    "lirinha"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:eddie",
+   "name": "Eddie",
+   "key": "eddie",
+   "performers": [
+    "eddie"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:puscifer",
+   "name": "Puscifer",
+   "key": "puscifer",
+   "performers": [
+    "puscifer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:the-hives",
+   "name": "The Hives",
+   "key": "the-hives",
+   "performers": [
+    "the-hives"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2013:pearl-jam",
+   "name": "Pearl Jam",
+   "key": "pearl-jam",
+   "performers": [
+    "pearl-jam"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2013:palco-cidade-jardim"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "rollingstone.com.br",
+   "url": "https://rollingstone.com.br/noticia/anunciados-os-horarios-dos-shows-do-lollapalooza-brasil-2013/",
+   "title": "Anunciados os horários dos shows do Lollapalooza Brasil 2013",
+   "publisher": "Rolling Stone Brasil",
+   "published": "2013-01-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "204b85ad8d67ab07e7635d620a6aa10ea7e68b3b7abfcf3f62a2d0df9e056ac2",
+   "bytes": 3831
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://rollingstone.com.br/noticia/anunciados-os-horarios-dos-shows-do-lollapalooza-brasil-2013/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "204b85ad8d67ab07e7635d620a6aa10ea7e68b3b7abfcf3f62a2d0df9e056ac2"
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-chile-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2012",
+    "title": "Lollapalooza Chile 2012",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2026-07-23",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "281d22f38ce94694feef5b1d0c6d20a089be43f159da9cb7e975f3cd3b8dceed",
+    "bytes": 2734
+  },
+  "printed": {
+    "days": {
+      "1": "Sábado 31 de marzo",
+      "2": "Domingo 1 de abril"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-03-31..2012-04-01",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:18:06Z rev 1386491244"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 23 July 2026); the Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 44,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Claro-LG Stage",
+    "Coca Cola Stage",
+    "Alternative Stage",
+    "Perry's Stage",
+    "Huntcha Stage"
+  ],
+  "dropped": []
+}

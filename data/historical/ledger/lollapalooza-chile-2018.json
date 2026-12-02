@@ -1,0 +1,48 @@
+{
+  "id": "lollapalooza-chile-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2018",
+    "title": "Lollapalooza Chile 2018",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2026-06-04",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "5d0ea8251c15d17ff3259f3a202e8103f30e0d61cb14157b6a515b83de6626ff",
+    "bytes": 5153
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes 16 de marzo",
+      "2": "Sábado 17 de marzo",
+      "3": "Domingo 18 de marzo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-03-16..2018-03-18",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:18:06Z rev 1386491244"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 4 June 2026), with Aurora in place of Tyler, the Creator; storm-delayed flights reshuffled some sets (Spoon changed day), which the table does not show. The Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 97,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "VTR Stage",
+    "Itaú Stage",
+    "Acer Stage",
+    "Perry's Stage by VTR",
+    "Lotus Stage",
+    "Aldea Verde Stage"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,1192 @@
+{
+ "id": "lollapalooza-brasil-2024",
+ "festivalId": "lollapalooza-brasil",
+ "name": "Lollapalooza Brasil 2024",
+ "year": 2024,
+ "timezone": "America/Sao_Paulo",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-03-22",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2024-03-23",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2024-03-24",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-brasil-2024:palco-budweiser",
+   "name": "Palco Budweiser"
+  },
+  {
+   "id": "lollapalooza-brasil-2024:palco-samsung-galaxy",
+   "name": "Palco Samsung Galaxy"
+  },
+  {
+   "id": "lollapalooza-brasil-2024:palco-alternativo",
+   "name": "Palco Alternativo"
+  },
+  {
+   "id": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker",
+   "name": "Palco Perry's By Johnnie Walker"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-brasil-2024:rancore",
+   "name": "Rancore",
+   "key": "rancore",
+   "performers": [
+    "rancore"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:lourena",
+   "name": "Lourena",
+   "key": "lourena",
+   "performers": [
+    "lourena"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:fletcher",
+   "name": "Fletcher",
+   "key": "fletcher",
+   "performers": [
+    "fletcher"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:the-offspring",
+   "name": "The Offspring",
+   "key": "the-offspring",
+   "performers": [
+    "the-offspring"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:blink-182",
+   "name": "Blink-182",
+   "key": "blink-182",
+   "performers": [
+    "blink-182"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:dexter-8o-anjo",
+   "name": "Dexter 8º anjo",
+   "key": "dexter-8o-anjo",
+   "performers": [
+    "dexter-8o-anjo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:luisa-sonza",
+   "name": "Luísa Sonza",
+   "key": "luisa-sonza",
+   "performers": [
+    "luisa-sonza"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:jungle",
+   "name": "Jungle",
+   "key": "jungle",
+   "performers": [
+    "jungle"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:arcade-fire",
+   "name": "Arcade Fire",
+   "key": "arcade-fire",
+   "performers": [
+    "arcade-fire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:nouvella",
+   "name": "Nouvella",
+   "key": "nouvella",
+   "performers": [
+    "nouvella"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:maneva",
+   "name": "Maneva",
+   "key": "maneva",
+   "performers": [
+    "maneva"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:marcelo-d2",
+   "name": "Marcelo D2",
+   "key": "marcelo-d2",
+   "performers": [
+    "marcelo-d2"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:baiana-system",
+   "name": "Baiana System",
+   "key": "baiana-system",
+   "performers": [
+    "baiana-system"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:the-blaze",
+   "name": "The Blaze",
+   "key": "the-blaze",
+   "performers": [
+    "the-blaze"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:ella-whatt",
+   "name": "Ella Whatt",
+   "key": "ella-whatt",
+   "performers": [
+    "ella-whatt"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:from-house-to-disco",
+   "name": "From House To Disco",
+   "key": "from-house-to-disco",
+   "performers": [
+    "from-house-to-disco"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:mary-mesk",
+   "name": "Mary Mesk",
+   "key": "mary-mesk",
+   "performers": [
+    "mary-mesk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:ratier",
+   "name": "Ratier",
+   "key": "ratier",
+   "performers": [
+    "ratier"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:mila-journee",
+   "name": "Mila Journée",
+   "key": "mila-journee",
+   "performers": [
+    "mila-journee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:classmatic",
+   "name": "Classmatic",
+   "key": "classmatic",
+   "performers": [
+    "classmatic"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:kittin",
+   "name": "Kittin",
+   "key": "kittin",
+   "performers": [
+    "kittin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:tulipa-ruiz",
+   "name": "Tulipa Ruiz",
+   "key": "tulipa-ruiz",
+   "performers": [
+    "tulipa-ruiz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:bk",
+   "name": "BK",
+   "key": "bk",
+   "performers": [
+    "bk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:jessie-reyez",
+   "name": "Jessie Reyez",
+   "key": "jessie-reyez",
+   "performers": [
+    "jessie-reyez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:thirty-seconds-to-mars",
+   "name": "Thirty Seconds to Mars",
+   "key": "thirty-seconds-to-mars",
+   "performers": [
+    "thirty-seconds-to-mars"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:kings-of-leon",
+   "name": "Kings Of Leon",
+   "key": "kings-of-leon",
+   "performers": [
+    "kings-of-leon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:supla",
+   "name": "Supla",
+   "key": "supla",
+   "performers": [
+    "supla"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:mc-luanna",
+   "name": "MC Luanna",
+   "key": "mc-luanna",
+   "performers": [
+    "mc-luanna"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:xama",
+   "name": "Xamã",
+   "key": "xama",
+   "performers": [
+    "xama"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:hozier",
+   "name": "Hozier",
+   "key": "hozier",
+   "performers": [
+    "hozier"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:limp-bizkit",
+   "name": "Limp Bizkit",
+   "key": "limp-bizkit",
+   "performers": [
+    "limp-bizkit"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:titas-encontro",
+   "name": "Titãs Encontro",
+   "key": "titas-encontro",
+   "performers": [
+    "titas-encontro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:stop-play-moon",
+   "name": "Stop Play Moon",
+   "key": "stop-play-moon",
+   "performers": [
+    "stop-play-moon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:day-limns",
+   "name": "Day Limns",
+   "key": "day-limns",
+   "performers": [
+    "day-limns"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:manu-gavassi",
+   "name": "Manu Gavassi",
+   "key": "manu-gavassi",
+   "performers": [
+    "manu-gavassi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:pierce-the-veil",
+   "name": "Pierce the veil",
+   "key": "pierce-the-veil",
+   "performers": [
+    "pierce-the-veil"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:kevin-o-chris",
+   "name": "Kevin O Chris",
+   "key": "kevin-o-chris",
+   "performers": [
+    "kevin-o-chris"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:king-gizzard-and-the-lizard-wizard",
+   "name": "King Gizzard & The Lizard Wizard",
+   "key": "king-gizzard-and-the-lizard-wizard",
+   "performers": [
+    "king-gizzard-and-the-lizard-wizard"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:marina-dias",
+   "name": "Marina Dias",
+   "key": "marina-dias",
+   "performers": [
+    "marina-dias"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:giu",
+   "name": "Giu",
+   "key": "giu",
+   "performers": [
+    "giu"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:riascode",
+   "name": "Riascode",
+   "key": "riascode",
+   "performers": [
+    "riascode"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:jessica-brankka",
+   "name": "Jessica Brankka",
+   "key": "jessica-brankka",
+   "performers": [
+    "jessica-brankka"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:sarah-stenzel",
+   "name": "Sarah Stenzel",
+   "key": "sarah-stenzel",
+   "performers": [
+    "sarah-stenzel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:curol",
+   "name": "Curol",
+   "key": "curol",
+   "performers": [
+    "curol"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:gabe",
+   "name": "Gabe",
+   "key": "gabe",
+   "performers": [
+    "gabe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:groove-delight",
+   "name": "Groove Delight",
+   "key": "groove-delight",
+   "performers": [
+    "groove-delight"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:benzie",
+   "name": "Benziê",
+   "key": "benzie",
+   "performers": [
+    "benzie"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:hungria",
+   "name": "Hungria",
+   "key": "hungria",
+   "performers": [
+    "hungria"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:nothing-but-thieves",
+   "name": "Nothing But Thieves",
+   "key": "nothing-but-thieves",
+   "performers": [
+    "nothing-but-thieves"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:phoenix",
+   "name": "Phoenix",
+   "key": "phoenix",
+   "performers": [
+    "phoenix"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:sza",
+   "name": "SZA",
+   "key": "sza",
+   "performers": [
+    "sza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-budweiser"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:yma",
+   "name": "YMA",
+   "key": "yma",
+   "performers": [
+    "yma"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:braza",
+   "name": "Braza",
+   "key": "braza",
+   "performers": [
+    "braza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:dayglow",
+   "name": "Dayglow",
+   "key": "dayglow",
+   "performers": [
+    "dayglow"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:gilberto-gil",
+   "name": "Gilberto Gil",
+   "key": "gilberto-gil",
+   "performers": [
+    "gilberto-gil"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:sam-smith",
+   "name": "Sam Smith",
+   "key": "sam-smith",
+   "performers": [
+    "sam-smith"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:greta-van-fleet",
+   "name": "Greta Van Fleet",
+   "key": "greta-van-fleet",
+   "performers": [
+    "greta-van-fleet"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:mc-daniel",
+   "name": "MC Daniel",
+   "key": "mc-daniel",
+   "performers": [
+    "mc-daniel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:ceu",
+   "name": "Céu",
+   "key": "ceu",
+   "performers": [
+    "ceu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:rael",
+   "name": "Rael",
+   "key": "rael",
+   "performers": [
+    "rael"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:omar-apollo",
+   "name": "Omar Apollo",
+   "key": "omar-apollo",
+   "performers": [
+    "omar-apollo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:the-driver-era",
+   "name": "The Driver Era",
+   "key": "the-driver-era",
+   "performers": [
+    "the-driver-era"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:dj-suburbia",
+   "name": "DJ Subúrbia",
+   "key": "dj-suburbia",
+   "performers": [
+    "dj-suburbia"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:mc-soffia",
+   "name": "MC Soffia",
+   "key": "mc-soffia",
+   "performers": [
+    "mc-soffia"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:vulgo-fk",
+   "name": "Vulgo FK",
+   "key": "vulgo-fk",
+   "performers": [
+    "vulgo-fk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:dricka",
+   "name": "Dricka",
+   "key": "dricka",
+   "performers": [
+    "dricka"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:tz-da-coronel",
+   "name": "TZ da Coronel",
+   "key": "tz-da-coronel",
+   "performers": [
+    "tz-da-coronel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:oruam",
+   "name": "Oruam",
+   "key": "oruam",
+   "performers": [
+    "oruam"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:livinho",
+   "name": "Livinho",
+   "key": "livinho",
+   "performers": [
+    "livinho"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:mc-davi",
+   "name": "MC Davi",
+   "key": "mc-davi",
+   "performers": [
+    "mc-davi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:j-worra",
+   "name": "J. Worra",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:zhu",
+   "name": "Zhu",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2024:medusa",
+   "name": "Medusa",
+   "key": "medusa",
+   "performers": [
+    "medusa"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-brasil-2024:palco-perry-s-by-johnnie-walker"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "g1.globo.com",
+   "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2024/noticia/2024/03/01/lollapalooza-2024-veja-horarios-de-cada-um-dos-shows-do-festival.ghtml",
+   "title": "Lollapalooza 2024: veja horários de cada um dos shows do festival",
+   "publisher": "g1",
+   "published": "2024-03-01",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "ddf5ac8d925fc8a104725bfcd14fa2c6f8753f04a862f77dcca91e4c0e2c9e6e",
+   "bytes": 3798
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2024/noticia/2024/03/01/lollapalooza-2024-veja-horarios-de-cada-um-dos-shows-do-festival.ghtml",
+    "fetchedAt": "2026-12-02",
+    "sha256": "ddf5ac8d925fc8a104725bfcd14fa2c6f8753f04a862f77dcca91e4c0e2c9e6e"
+   }
+  ]
+ }
+}

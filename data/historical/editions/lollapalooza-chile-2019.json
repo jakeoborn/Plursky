@@ -1,0 +1,1794 @@
+{
+ "id": "lollapalooza-chile-2019",
+ "festivalId": "lollapalooza-chile",
+ "name": "Lollapalooza Chile 2019",
+ "year": 2019,
+ "timezone": "America/Santiago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-03-29",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-03-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2019-03-31",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-chile-2019:vtr-stage",
+   "name": "VTR Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2019:banco-de-chile-stage",
+   "name": "Banco de Chile Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2019:acer-stage",
+   "name": "Acer Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2019:perry-s-stage-by-vtr",
+   "name": "Perry's Stage by VTR"
+  },
+  {
+   "id": "lollapalooza-chile-2019:lotus-stage",
+   "name": "Lotus Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2019:aldea-verde-stage",
+   "name": "Aldea Verde Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2019:heineken-lounge-stage",
+   "name": "Heineken Lounge Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-chile-2019:kendrick-lamar",
+   "name": "Kendrick Lamar",
+   "key": "kendrick-lamar",
+   "performers": [
+    "kendrick-lamar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:greta-van-fleet",
+   "name": "Greta Van Fleet",
+   "key": "greta-van-fleet",
+   "performers": [
+    "greta-van-fleet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:snow-patrol",
+   "name": "Snow Patrol",
+   "key": "snow-patrol",
+   "performers": [
+    "snow-patrol"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:francisca-valenzuela",
+   "name": "Francisca Valenzuela",
+   "key": "francisca-valenzuela",
+   "performers": [
+    "francisca-valenzuela"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:the-inspector-cluzo",
+   "name": "The Inspector Cluzo",
+   "key": "the-inspector-cluzo",
+   "performers": [
+    "the-inspector-cluzo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:lenny-kravitz",
+   "name": "Lenny Kravitz",
+   "key": "lenny-kravitz",
+   "performers": [
+    "lenny-kravitz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:vicentico",
+   "name": "Vicentico",
+   "key": "vicentico",
+   "performers": [
+    "vicentico"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:los-tres",
+   "name": "Los Tres",
+   "key": "los-tres",
+   "performers": [
+    "los-tres"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:lany",
+   "name": "LANY",
+   "key": "lany",
+   "performers": [
+    "lany"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:frank-s-white-canvas",
+   "name": "Frank's White Canvas",
+   "key": "frank-s-white-canvas",
+   "performers": [
+    "frank-s-white-canvas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:paulo-londra",
+   "name": "Paulo Londra",
+   "key": "paulo-londra",
+   "performers": [
+    "paulo-londra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:jorja-smith",
+   "name": "Jorja Smith",
+   "key": "jorja-smith",
+   "performers": [
+    "jorja-smith"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:clairo",
+   "name": "Clairo",
+   "key": "clairo",
+   "performers": [
+    "clairo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:bronko-yotte",
+   "name": "Bronko Yotte",
+   "key": "bronko-yotte",
+   "performers": [
+    "bronko-yotte"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:playa-gotica",
+   "name": "Playa Gótica",
+   "key": "playa-gotica",
+   "performers": [
+    "playa-gotica"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:fisher",
+   "name": "FISHER",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:kungs",
+   "name": "Kungs",
+   "key": "kungs",
+   "performers": [
+    "kungs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:gryffin",
+   "name": "Gryffin",
+   "key": "gryffin",
+   "performers": [
+    "gryffin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:kevinho",
+   "name": "Kevinho",
+   "key": "kevinho",
+   "performers": [
+    "kevinho"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:kidd-keo",
+   "name": "Kidd Keo",
+   "key": "kidd-keo",
+   "performers": [
+    "kidd-keo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:sistek",
+   "name": "Sistek",
+   "key": "sistek",
+   "performers": [
+    "sistek"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:tokyo-ska-paradise-orchestra",
+   "name": "Tokyo Ska Paradise Orchestra",
+   "key": "tokyo-ska-paradise-orchestra",
+   "performers": [
+    "tokyo-ska-paradise-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:caetano-moreno-zeca-and-tom-veloso",
+   "name": "Caetano Moreno Zeca & Tom Veloso",
+   "key": "caetano-moreno-zeca-and-tom-veloso",
+   "performers": [
+    "caetano-moreno-zeca-and-tom-veloso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:green-valley",
+   "name": "Green Valley",
+   "key": "green-valley",
+   "performers": [
+    "green-valley"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:amanitas",
+   "name": "Amanitas",
+   "key": "amanitas",
+   "performers": [
+    "amanitas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:drefquila",
+   "name": "DrefQuila",
+   "key": "drefquila",
+   "performers": [
+    "drefquila"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:satori",
+   "name": "Satori",
+   "key": "satori",
+   "performers": [
+    "satori"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    },
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:nicola-cruz",
+   "name": "Nicola Cruz",
+   "key": "nicola-cruz",
+   "performers": [
+    "nicola-cruz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:dj-raff",
+   "name": "DJ Raff",
+   "key": "dj-raff",
+   "performers": [
+    "dj-raff"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    },
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:chancha-via-circuito",
+   "name": "Chancha Vía Circuito",
+   "key": "chancha-via-circuito",
+   "performers": [
+    "chancha-via-circuito"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:elkin-robinson",
+   "name": "Elkin Robinson",
+   "key": "elkin-robinson",
+   "performers": [
+    "elkin-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:kaleema",
+   "name": "Kaleema",
+   "key": "kaleema",
+   "performers": [
+    "kaleema"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:tribu-huni-kuin",
+   "name": "Tribu Huni Kuin",
+   "key": "tribu-huni-kuin",
+   "performers": [
+    "tribu-huni-kuin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:melanie-ribbe",
+   "name": "Melanie Ribbe",
+   "key": "melanie-ribbe",
+   "performers": [
+    "melanie-ribbe"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:fernanda-arrau",
+   "name": "Fernanda Arrau",
+   "key": "fernanda-arrau",
+   "performers": [
+    "fernanda-arrau"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:red-rabbit",
+   "name": "Red Rabbit",
+   "key": "red-rabbit",
+   "performers": [
+    "red-rabbit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:dj-tressor",
+   "name": "DJ Tressor",
+   "key": "dj-tressor",
+   "performers": [
+    "dj-tressor"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:compadre",
+   "name": "Compadre",
+   "key": "compadre",
+   "performers": [
+    "compadre"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:drunvaloop",
+   "name": "Drunvaloop",
+   "key": "drunvaloop",
+   "performers": [
+    "drunvaloop"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:twenty-one-pilots",
+   "name": "Twenty One Pilots",
+   "key": "twenty-one-pilots",
+   "performers": [
+    "twenty-one-pilots"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:interpol",
+   "name": "Interpol",
+   "key": "interpol",
+   "performers": [
+    "interpol"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:bring-me-the-horizon",
+   "name": "Bring Me the Horizon",
+   "key": "bring-me-the-horizon",
+   "performers": [
+    "bring-me-the-horizon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:ziggy-marley",
+   "name": "Ziggy Marley",
+   "key": "ziggy-marley",
+   "performers": [
+    "ziggy-marley"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:monsieur-perine",
+   "name": "Monsieur Periné",
+   "key": "monsieur-perine",
+   "performers": [
+    "monsieur-perine"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:post-malone",
+   "name": "Post Malone",
+   "key": "post-malone",
+   "performers": [
+    "post-malone"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:years-and-years",
+   "name": "Years & Years",
+   "key": "years-and-years",
+   "performers": [
+    "years-and-years"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:portugal-the-man",
+   "name": "Portugal. The Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:kamasi-washington",
+   "name": "Kamasi Washington",
+   "key": "kamasi-washington",
+   "performers": [
+    "kamasi-washington"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:zaturno-and-sole",
+   "name": "Zaturno & Sole",
+   "key": "zaturno-and-sole",
+   "performers": [
+    "zaturno-and-sole"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:odesza",
+   "name": "Odesza",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:rufus-du-sol",
+   "name": "Rüfüs Du Sol",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:protoje-and-the-indignation",
+   "name": "Protoje & the Indignation",
+   "key": "protoje-and-the-indignation",
+   "performers": [
+    "protoje-and-the-indignation"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:fever-333",
+   "name": "Fever 333",
+   "key": "fever-333",
+   "performers": [
+    "fever-333"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:pillanes",
+   "name": "Pillanes",
+   "key": "pillanes",
+   "performers": [
+    "pillanes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:ases-falsos",
+   "name": "Ases Falsos",
+   "key": "ases-falsos",
+   "performers": [
+    "ases-falsos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:humboldt",
+   "name": "Humboldt",
+   "key": "humboldt",
+   "performers": [
+    "humboldt"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:dj-who",
+   "name": "DJ Who?",
+   "key": "dj-who",
+   "performers": [
+    "dj-who"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:hippie-sabotage",
+   "name": "Hippie Sabotage",
+   "key": "hippie-sabotage",
+   "performers": [
+    "hippie-sabotage"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:jet-lag",
+   "name": "Jet Lag",
+   "key": "jet-lag",
+   "performers": [
+    "jet-lag"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:bad-gyal",
+   "name": "Bad Gyal",
+   "key": "bad-gyal",
+   "performers": [
+    "bad-gyal"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:flak",
+   "name": "Flak",
+   "key": "flak",
+   "performers": [
+    "flak"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:americo",
+   "name": "Américo",
+   "key": "americo",
+   "performers": [
+    "americo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:paloma-mami",
+   "name": "Paloma Mami",
+   "key": "paloma-mami",
+   "performers": [
+    "paloma-mami"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:aleman",
+   "name": "Alemán",
+   "key": "aleman",
+   "performers": [
+    "aleman"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:tomasa-del-real",
+   "name": "Tomasa del Real",
+   "key": "tomasa-del-real",
+   "performers": [
+    "tomasa-del-real"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:gianluca",
+   "name": "Gianluca",
+   "key": "gianluca",
+   "performers": [
+    "gianluca"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:valesuchi",
+   "name": "Valesuchi",
+   "key": "valesuchi",
+   "performers": [
+    "valesuchi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:booka-shade",
+   "name": "Booka Shade",
+   "key": "booka-shade",
+   "performers": [
+    "booka-shade"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:nova-materia",
+   "name": "Nova Materia",
+   "key": "nova-materia",
+   "performers": [
+    "nova-materia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:rubio",
+   "name": "Rubio",
+   "key": "rubio",
+   "performers": [
+    "rubio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:a-chal",
+   "name": "A. Chal",
+   "key": "a-chal",
+   "performers": [
+    "a-chal"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:julio-victoria",
+   "name": "Julio Victoria",
+   "key": "julio-victoria",
+   "performers": [
+    "julio-victoria"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:kingo-roots-and-ras-kadhu",
+   "name": "Kingo Roots & Ras Kadhu",
+   "key": "kingo-roots-and-ras-kadhu",
+   "performers": [
+    "kingo-roots-and-ras-kadhu"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:entropica",
+   "name": "Entrópica",
+   "key": "entropica",
+   "performers": [
+    "entropica"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:pol-del-sur",
+   "name": "Pol del Sur",
+   "key": "pol-del-sur",
+   "performers": [
+    "pol-del-sur"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:isa-rojas",
+   "name": "Isa Rojas",
+   "key": "isa-rojas",
+   "performers": [
+    "isa-rojas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:golden-rat",
+   "name": "Golden Rat",
+   "key": "golden-rat",
+   "performers": [
+    "golden-rat"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:arctic-monkeys",
+   "name": "Arctic Monkeys",
+   "key": "arctic-monkeys",
+   "performers": [
+    "arctic-monkeys"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:the-1975",
+   "name": "The 1975",
+   "key": "the-1975",
+   "performers": [
+    "the-1975"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:juanes",
+   "name": "Juanes",
+   "key": "juanes",
+   "performers": [
+    "juanes"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:gepe",
+   "name": "Gepe",
+   "key": "gepe",
+   "performers": [
+    "gepe"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:fiskales-ad-hok",
+   "name": "Fiskales Ad-Hok",
+   "key": "fiskales-ad-hok",
+   "performers": [
+    "fiskales-ad-hok"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:vtr-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:sam-smith",
+   "name": "Sam Smith",
+   "key": "sam-smith",
+   "performers": [
+    "sam-smith"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:foals",
+   "name": "Foals",
+   "key": "foals",
+   "performers": [
+    "foals"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:troye-sivan",
+   "name": "Troye Sivan",
+   "key": "troye-sivan",
+   "performers": [
+    "troye-sivan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:la-vela-puerca",
+   "name": "La Vela Puerca",
+   "key": "la-vela-puerca",
+   "performers": [
+    "la-vela-puerca"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:adelaida",
+   "name": "Adelaida",
+   "key": "adelaida",
+   "performers": [
+    "adelaida"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:banco-de-chile-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:macklemore",
+   "name": "Macklemore",
+   "key": "macklemore",
+   "performers": [
+    "macklemore"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:st-vincent",
+   "name": "St. Vincent",
+   "key": "st-vincent",
+   "performers": [
+    "st-vincent"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:rosalia",
+   "name": "Rosalía",
+   "key": "rosalia",
+   "performers": [
+    "rosalia"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:jain",
+   "name": "Jain",
+   "key": "jain",
+   "performers": [
+    "jain"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:parcels",
+   "name": "Parcels",
+   "key": "parcels",
+   "performers": [
+    "parcels"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:caramelos-de-cianuro",
+   "name": "Caramelos de Cianuro",
+   "key": "caramelos-de-cianuro",
+   "performers": [
+    "caramelos-de-cianuro"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:cigar-box",
+   "name": "Cigar Box",
+   "key": "cigar-box",
+   "performers": [
+    "cigar-box"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:acer-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:zhu",
+   "name": "Zhu",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:khea",
+   "name": "Khea",
+   "key": "khea",
+   "performers": [
+    "khea"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:omar-varela",
+   "name": "Omar Varela",
+   "key": "omar-varela",
+   "performers": [
+    "omar-varela"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:polima-westcoast",
+   "name": "Polimá Westcoast",
+   "key": "polima-westcoast",
+   "performers": [
+    "polima-westcoast"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:perry-s-stage-by-vtr"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:la-floripondio",
+   "name": "La Floripondio",
+   "key": "la-floripondio",
+   "performers": [
+    "la-floripondio"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:joe-vasconcellos",
+   "name": "Joe Vasconcellos",
+   "key": "joe-vasconcellos",
+   "performers": [
+    "joe-vasconcellos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:c-tangana",
+   "name": "C. Tangana",
+   "key": "c-tangana",
+   "performers": [
+    "c-tangana"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:alika",
+   "name": "Alika",
+   "key": "alika",
+   "performers": [
+    "alika"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:ile",
+   "name": "iLe",
+   "key": "ile",
+   "performers": [
+    "ile"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:natalia-contesse",
+   "name": "Natalia Contesse",
+   "key": "natalia-contesse",
+   "performers": [
+    "natalia-contesse"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:ana-tijoux",
+   "name": "Ana Tijoux",
+   "key": "ana-tijoux",
+   "performers": [
+    "ana-tijoux"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:batalla-de-gallos-aczino-dtoke-pepe-grillo-elemental-dj-atenea-y-seo2",
+   "name": "Batalla de Gallos ( Aczino, Dtoke, Pepe Grillo, Elemental, DJ Atenea y Seo2)",
+   "key": "batalla-de-gallos-aczino-dtoke-pepe-grillo-elemental-dj-atenea-y-seo2",
+   "performers": [
+    "batalla-de-gallos-aczino-dtoke-pepe-grillo-elemental-dj-atenea-y-seo2"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:sita-abellan",
+   "name": "Sita Abellán",
+   "key": "sita-abellan",
+   "performers": [
+    "sita-abellan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:newen-afrobeat",
+   "name": "Newen Afrobeat",
+   "key": "newen-afrobeat",
+   "performers": [
+    "newen-afrobeat"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:keko-yoma",
+   "name": "Keko Yoma",
+   "key": "keko-yoma",
+   "performers": [
+    "keko-yoma"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:aldea-verde-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:fantasna",
+   "name": "Fantasna",
+   "key": "fantasna",
+   "performers": [
+    "fantasna"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:marcela-thais",
+   "name": "Marcela Thais",
+   "key": "marcela-thais",
+   "performers": [
+    "marcela-thais"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2019:jefe-indio",
+   "name": "Jefe Indio",
+   "key": "jefe-indio",
+   "performers": [
+    "jefe-indio"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-chile-2019:heineken-lounge-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "es.wikipedia.org",
+   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2019",
+   "title": "Lollapalooza Chile 2019",
+   "publisher": "Wikipedia (Spanish)",
+   "published": "2024-11-25",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "0c21c551c9e40ccb4f4cafa96122fa3c4fbd4c9d771d3a7ca0e26813fddd1ef3",
+   "bytes": 4394
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2019",
+    "fetchedAt": "2026-12-02",
+    "sha256": "0c21c551c9e40ccb4f4cafa96122fa3c4fbd4c9d771d3a7ca0e26813fddd1ef3"
+   }
+  ]
+ }
+}

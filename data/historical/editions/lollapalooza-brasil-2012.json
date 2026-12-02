@@ -1,0 +1,669 @@
+{
+ "id": "lollapalooza-brasil-2012",
+ "festivalId": "lollapalooza-brasil",
+ "name": "Lollapalooza Brasil 2012",
+ "year": 2012,
+ "timezone": "America/Sao_Paulo",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-04-07",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2012-04-08",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-brasil-2012:palco-cidade-jardim",
+   "name": "Palco Cidade Jardim"
+  },
+  {
+   "id": "lollapalooza-brasil-2012:palco-butanta",
+   "name": "Palco Butantã"
+  },
+  {
+   "id": "lollapalooza-brasil-2012:palco-alternativo",
+   "name": "Palco Alternativo"
+  },
+  {
+   "id": "lollapalooza-brasil-2012:palco-perry",
+   "name": "Palco Perry"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-brasil-2012:ritmo-machine",
+   "name": "Ritmo Machine",
+   "key": "ritmo-machine",
+   "performers": [
+    "ritmo-machine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:marcelo-nova",
+   "name": "Marcelo Nova",
+   "key": "marcelo-nova",
+   "performers": [
+    "marcelo-nova"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:o-rappa",
+   "name": "O Rappa",
+   "key": "o-rappa",
+   "performers": [
+    "o-rappa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:tv-on-the-radio",
+   "name": "TV On The Radio",
+   "key": "tv-on-the-radio",
+   "performers": [
+    "tv-on-the-radio"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:foo-fighters",
+   "name": "Foo Fighters",
+   "key": "foo-fighters",
+   "performers": [
+    "foo-fighters"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:wander-wildner",
+   "name": "Wander Wildner",
+   "key": "wander-wildner",
+   "performers": [
+    "wander-wildner"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:cage-the-elephant",
+   "name": "Cage The Elephant",
+   "key": "cage-the-elephant",
+   "performers": [
+    "cage-the-elephant"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:band-of-horses",
+   "name": "Band Of Horses",
+   "key": "band-of-horses",
+   "performers": [
+    "band-of-horses"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:joan-jett-and-the-blackhearts",
+   "name": "Joan Jett & The Blackhearts",
+   "key": "joan-jett-and-the-blackhearts",
+   "performers": [
+    "joan-jett-and-the-blackhearts"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:balls",
+   "name": "Balls",
+   "key": "balls",
+   "performers": [
+    "balls"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:daniel-belleza-e-os-coracoes-em-furia",
+   "name": "Daniel Belleza e os Corações em Fúria",
+   "key": "daniel-belleza-e-os-coracoes-em-furia",
+   "performers": [
+    "daniel-belleza-e-os-coracoes-em-furia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:tipo-uisque",
+   "name": "Tipo Uísque",
+   "key": "tipo-uisque",
+   "performers": [
+    "tipo-uisque"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:pavilhao-9",
+   "name": "Pavilhão 9",
+   "key": "pavilhao-9",
+   "performers": [
+    "pavilhao-9"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:marcio-techjun",
+   "name": "Márcio Techjun",
+   "key": "marcio-techjun",
+   "performers": [
+    "marcio-techjun"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:veiga-and-salazar",
+   "name": "Veiga & Salazar",
+   "key": "veiga-and-salazar",
+   "performers": [
+    "veiga-and-salazar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:rhythm-monks",
+   "name": "Rhythm Monks",
+   "key": "rhythm-monks",
+   "performers": [
+    "rhythm-monks"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:perryetty-vs-chris-cox",
+   "name": "PerryEtty Vs. Chris Cox",
+   "key": "perryetty-vs-chris-cox",
+   "performers": [
+    "perryetty-vs-chris-cox"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:peaches",
+   "name": "Peaches",
+   "key": "peaches",
+   "performers": [
+    "peaches"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:the-crystal-method",
+   "name": "The Crystal Method",
+   "key": "the-crystal-method",
+   "performers": [
+    "the-crystal-method"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:plebe-rude",
+   "name": "Plebe Rude",
+   "key": "plebe-rude",
+   "performers": [
+    "plebe-rude"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:thievery-corporation",
+   "name": "Thievery Corporation",
+   "key": "thievery-corporation",
+   "performers": [
+    "thievery-corporation"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:manchester-orchestra",
+   "name": "Manchester Orchestra",
+   "key": "manchester-orchestra",
+   "performers": [
+    "manchester-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:foster-the-people",
+   "name": "Foster The People",
+   "key": "foster-the-people",
+   "performers": [
+    "foster-the-people"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:arctic-monkeys",
+   "name": "Arctic Monkeys",
+   "key": "arctic-monkeys",
+   "performers": [
+    "arctic-monkeys"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-cidade-jardim"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:cascadura",
+   "name": "Cascadura",
+   "key": "cascadura",
+   "performers": [
+    "cascadura"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:gogol-bordello",
+   "name": "Gogol Bordello",
+   "key": "gogol-bordello",
+   "performers": [
+    "gogol-bordello"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:friendly-fires",
+   "name": "Friendly Fires",
+   "key": "friendly-fires",
+   "performers": [
+    "friendly-fires"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:mgmt",
+   "name": "MGMT",
+   "key": "mgmt",
+   "performers": [
+    "mgmt"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:jane-s-addiction",
+   "name": "Jane’s Addiction",
+   "key": "jane-s-addiction",
+   "performers": [
+    "jane-s-addiction"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-butanta"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:blubell",
+   "name": "Blubell",
+   "key": "blubell",
+   "performers": [
+    "blubell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:suvaca",
+   "name": "Suvaca",
+   "key": "suvaca",
+   "performers": [
+    "suvaca"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:black-drawing-chalks",
+   "name": "Black Drawing Chalks",
+   "key": "black-drawing-chalks",
+   "performers": [
+    "black-drawing-chalks"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:garage-fuzz",
+   "name": "Garage Fuzz",
+   "key": "garage-fuzz",
+   "performers": [
+    "garage-fuzz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:velhas-virgens",
+   "name": "Velhas Virgens",
+   "key": "velhas-virgens",
+   "performers": [
+    "velhas-virgens"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-alternativo"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:daniel-brandao",
+   "name": "Daniel Brandão",
+   "key": "daniel-brandao",
+   "performers": [
+    "daniel-brandao"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:kings-of-swingers",
+   "name": "Kings Of Swingers",
+   "key": "kings-of-swingers",
+   "performers": [
+    "kings-of-swingers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:killer-on-the-dancefloor",
+   "name": "Killer On The Dancefloor",
+   "key": "killer-on-the-dancefloor",
+   "performers": [
+    "killer-on-the-dancefloor"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:tinie-tempah",
+   "name": "Tinie Tempah",
+   "key": "tinie-tempah",
+   "performers": [
+    "tinie-tempah"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2012:racionais-mc-s",
+   "name": "Racionais MC’s",
+   "key": "racionais-mc-s",
+   "performers": [
+    "racionais-mc-s"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-brasil-2012:palco-perry"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "rollingstone.com.br",
+   "url": "https://rollingstone.com.br/noticia/lollapalooza-divulga-horarios-e-palcos-dos-shows/",
+   "title": "Lollapalooza divulga horários e palcos dos shows",
+   "publisher": "Rolling Stone Brasil",
+   "published": "2012-02-06",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "b67b41a2b71fd375b1fa2ca5c8a9fe472d3663bbbf577c6f262b9c05fac1d20e",
+   "bytes": 2719
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://rollingstone.com.br/noticia/lollapalooza-divulga-horarios-e-palcos-dos-shows/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b67b41a2b71fd375b1fa2ca5c8a9fe472d3663bbbf577c6f262b9c05fac1d20e"
+   }
+  ]
+ }
+}

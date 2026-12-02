@@ -1,0 +1,505 @@
+{
+ "id": "lollapalooza-india-2025",
+ "festivalId": "lollapalooza-india",
+ "name": "Lollapalooza India 2025",
+ "year": 2025,
+ "timezone": "Asia/Kolkata",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-03-08",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2025-03-09",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lollapalooza-india-2025:frizzell-d-souza",
+   "name": "Frizzell D'Souza",
+   "key": "frizzell-d-souza",
+   "performers": [
+    "frizzell-d-souza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:amrapali-shindhe",
+   "name": "Amrapali Shindhe",
+   "key": "amrapali-shindhe",
+   "performers": [
+    "amrapali-shindhe"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:philtersoup",
+   "name": "Philtersoup",
+   "key": "philtersoup",
+   "performers": [
+    "philtersoup"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:sid-vashi",
+   "name": "Sid Vashi",
+   "key": "sid-vashi",
+   "performers": [
+    "sid-vashi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:lullanas",
+   "name": "Lullanas",
+   "key": "lullanas",
+   "performers": [
+    "lullanas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:sahil-vasudeva",
+   "name": "Sahil Vasudeva",
+   "key": "sahil-vasudeva",
+   "performers": [
+    "sahil-vasudeva"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:dhanji",
+   "name": "Dhanji",
+   "key": "dhanji",
+   "performers": [
+    "dhanji"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:isabel-larosa",
+   "name": "Isabel LaRosa",
+   "key": "isabel-larosa",
+   "performers": [
+    "isabel-larosa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:talwiinder",
+   "name": "Talwiinder",
+   "key": "talwiinder",
+   "performers": [
+    "talwiinder"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:dot",
+   "name": "Dot.",
+   "key": "dot",
+   "performers": [
+    "dot"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:anushka",
+   "name": "Anushka",
+   "key": "anushka",
+   "performers": [
+    "anushka"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:jonita",
+   "name": "Jonita",
+   "key": "jonita",
+   "performers": [
+    "jonita"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:glass-animals",
+   "name": "Glass Animals",
+   "key": "glass-animals",
+   "performers": [
+    "glass-animals"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:cory-wong",
+   "name": "Cory Wong",
+   "key": "cory-wong",
+   "performers": [
+    "cory-wong"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:spryk",
+   "name": "SPRYK",
+   "key": "spryk",
+   "performers": [
+    "spryk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:shawn-mendes",
+   "name": "Shawn Mendes",
+   "key": "shawn-mendes",
+   "performers": [
+    "shawn-mendes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:raghav-meattle",
+   "name": "Raghav Meattle",
+   "key": "raghav-meattle",
+   "performers": [
+    "raghav-meattle"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:kamakshi-rai",
+   "name": "Kamakshi Rai",
+   "key": "kamakshi-rai",
+   "performers": [
+    "kamakshi-rai"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:samar-mehdi",
+   "name": "Samar Mehdi",
+   "key": "samar-mehdi",
+   "performers": [
+    "samar-mehdi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:niladri-kumar",
+   "name": "Niladri Kumar",
+   "key": "niladri-kumar",
+   "performers": [
+    "niladri-kumar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:raman-negi",
+   "name": "Raman Negi",
+   "key": "raman-negi",
+   "performers": [
+    "raman-negi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:green-park",
+   "name": "Green Park",
+   "key": "green-park",
+   "performers": [
+    "green-park"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:lisa-mishra",
+   "name": "Lisa Mishra",
+   "key": "lisa-mishra",
+   "performers": [
+    "lisa-mishra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:sudan",
+   "name": "Sudan",
+   "key": "sudan",
+   "performers": [
+    "sudan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:aurora",
+   "name": "Aurora",
+   "key": "aurora",
+   "performers": [
+    "aurora"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:wave-to-earth",
+   "name": "Wave to Earth",
+   "key": "wave-to-earth",
+   "performers": [
+    "wave-to-earth"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:raftaar",
+   "name": "Raftaar",
+   "key": "raftaar",
+   "performers": [
+    "raftaar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:kr-na",
+   "name": "KR$NA",
+   "key": "kr-na",
+   "performers": [
+    "kr-na"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:hanumankind",
+   "name": "Hanumankind",
+   "key": "hanumankind",
+   "performers": [
+    "hanumankind"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:louis-tomlinson",
+   "name": "Louis Tomlinson",
+   "key": "louis-tomlinson",
+   "performers": [
+    "louis-tomlinson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:nothing-but-thieves",
+   "name": "Nothing but Thieves",
+   "key": "nothing-but-thieves",
+   "performers": [
+    "nothing-but-thieves"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:green-day",
+   "name": "Green Day",
+   "key": "green-day",
+   "performers": [
+    "green-day"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2025:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "telegraphindia.com",
+   "url": "https://www.telegraphindia.com/entertainment/all-you-need-to-know-about-lollapalooza-india-2025-featuring-shawn-mendes-and-hanumankind/cid/2087806",
+   "title": "Everything you need to know about Lollapalooza India 2025 featuring Shawn Mendes and Hanumankind",
+   "publisher": "The Telegraph (India)",
+   "published": "2025-03-08",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b2e9fe842f3156a6f7472f0a9ec4544e25d3e6147270d3007fb7ee4c34c13ca4",
+   "bytes": 2594
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.telegraphindia.com/entertainment/all-you-need-to-know-about-lollapalooza-india-2025-featuring-shawn-mendes-and-hanumankind/cid/2087806",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b2e9fe842f3156a6f7472f0a9ec4544e25d3e6147270d3007fb7ee4c34c13ca4"
+   }
+  ]
+ }
+}
