@@ -1,0 +1,1745 @@
+{
+ "id": "sziget-2015",
+ "festivalId": "sziget",
+ "name": "Sziget 2015",
+ "year": 2015,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-08-10",
+   "label": "Monday"
+  },
+  {
+   "day": 2,
+   "date": "2015-08-11",
+   "label": "Tuesday"
+  },
+  {
+   "day": 3,
+   "date": "2015-08-12",
+   "label": "Wednesday"
+  },
+  {
+   "day": 4,
+   "date": "2015-08-13",
+   "label": "Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2015-08-14",
+   "label": "Friday"
+  },
+  {
+   "day": 6,
+   "date": "2015-08-15",
+   "label": "Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2015-08-16",
+   "label": "Sunday"
+  },
+  {
+   "day": 8,
+   "date": "2015-08-17",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "sziget-2015:robbie-williams",
+   "name": "Robbie Williams",
+   "key": "robbie-williams",
+   "performers": [
+    "robbie-williams"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:apollonia",
+   "name": "Apollonia",
+   "key": "apollonia",
+   "performers": [
+    "apollonia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:babel",
+   "name": "Babel",
+   "key": "babel",
+   "performers": [
+    "babel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:balaton-method",
+   "name": "Balaton Method",
+   "key": "balaton-method",
+   "performers": [
+    "balaton-method"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:cloud-9",
+   "name": "Cloud 9",
+   "key": "cloud-9",
+   "performers": [
+    "cloud-9"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:confuse-a-koala",
+   "name": "Confuse A Koala",
+   "key": "confuse-a-koala",
+   "performers": [
+    "confuse-a-koala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:contan",
+   "name": "Contan",
+   "key": "contan",
+   "performers": [
+    "contan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:corn-hard",
+   "name": "Corn Hard",
+   "key": "corn-hard",
+   "performers": [
+    "corn-hard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dead-bronco",
+   "name": "Dead Bronco",
+   "key": "dead-bronco",
+   "performers": [
+    "dead-bronco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dj-azou",
+   "name": "DJ Azou",
+   "key": "dj-azou",
+   "performers": [
+    "dj-azou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:djl",
+   "name": "DJL",
+   "key": "djl",
+   "performers": [
+    "djl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:drop-the-cheese",
+   "name": "Drop The Cheese",
+   "key": "drop-the-cheese",
+   "performers": [
+    "drop-the-cheese"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dtr-rabbit-dj-set",
+   "name": "DTR + Rabbit (DJ set)",
+   "key": "dtr-rabbit-dj-set",
+   "performers": [
+    "dtr-rabbit-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:ghost-of-you",
+   "name": "Ghost of You",
+   "key": "ghost-of-you",
+   "performers": [
+    "ghost-of-you"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:headbengs",
+   "name": "Headbengs",
+   "key": "headbengs",
+   "performers": [
+    "headbengs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:helsinki-lights",
+   "name": "Helsinki Lights",
+   "key": "helsinki-lights",
+   "performers": [
+    "helsinki-lights"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:housewarming-party",
+   "name": "Housewarming Party",
+   "key": "housewarming-party",
+   "performers": [
+    "housewarming-party"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:irie-maffia",
+   "name": "Irie Maffia",
+   "key": "irie-maffia",
+   "performers": [
+    "irie-maffia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:liza-the-fox-fairy",
+   "name": "Liza, The Fox-fairy",
+   "key": "liza-the-fox-fairy",
+   "performers": [
+    "liza-the-fox-fairy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:no-man-s-island",
+   "name": "No Man's Island",
+   "key": "no-man-s-island",
+   "performers": [
+    "no-man-s-island"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:ocho-macho",
+   "name": "Ocho Macho",
+   "key": "ocho-macho",
+   "performers": [
+    "ocho-macho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:pecco-billo",
+   "name": "Pecco Billo",
+   "key": "pecco-billo",
+   "performers": [
+    "pecco-billo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:peterfy-bori-and-love-band",
+   "name": "Peterfy Bori & Love Band",
+   "key": "peterfy-bori-and-love-band",
+   "performers": [
+    "peterfy-bori-and-love-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:polarize",
+   "name": "Polarize",
+   "key": "polarize",
+   "performers": [
+    "polarize"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:saturday-overnight",
+   "name": "Saturday Overnight",
+   "key": "saturday-overnight",
+   "performers": [
+    "saturday-overnight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:senor-grande-marchello-drbrs",
+   "name": "Senor Grande, Marchello, DrBRS",
+   "key": "senor-grande-marchello-drbrs",
+   "performers": [
+    "senor-grande-marchello-drbrs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:siren-and-the-wolf",
+   "name": "Siren and the Wolf",
+   "key": "siren-and-the-wolf",
+   "performers": [
+    "siren-and-the-wolf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:soul-surge",
+   "name": "Soul Surge",
+   "key": "soul-surge",
+   "performers": [
+    "soul-surge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:supernem",
+   "name": "Supernem",
+   "key": "supernem",
+   "performers": [
+    "supernem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-beatles-psychedelic-songs-by-the-blackbirds",
+   "name": "The Beatles Psychedelic Songs by The BlackBirds",
+   "key": "the-beatles-psychedelic-songs-by-the-blackbirds",
+   "performers": [
+    "the-beatles-psychedelic-songs-by-the-blackbirds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-biebers",
+   "name": "The Biebers",
+   "key": "the-biebers",
+   "performers": [
+    "the-biebers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-cosmic-carnival",
+   "name": "The Cosmic Carnival",
+   "key": "the-cosmic-carnival",
+   "performers": [
+    "the-cosmic-carnival"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-feral-trees",
+   "name": "The Feral Trees",
+   "key": "the-feral-trees",
+   "performers": [
+    "the-feral-trees"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:yok-oyle-kararli-seyler",
+   "name": "Yok Oyle Kararli Seyler",
+   "key": "yok-oyle-kararli-seyler",
+   "performers": [
+    "yok-oyle-kararli-seyler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:zoltans-of-swing",
+   "name": "Zoltans of Swing",
+   "key": "zoltans-of-swing",
+   "performers": [
+    "zoltans-of-swing"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:florence-the-machine",
+   "name": "Florence + The Machine",
+   "key": "florence-the-machine",
+   "performers": [
+    "florence-the-machine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:hernan-cattaneo",
+   "name": "Hernan Cattaneo",
+   "key": "hernan-cattaneo",
+   "performers": [
+    "hernan-cattaneo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:laura-jones",
+   "name": "Laura Jones",
+   "key": "laura-jones",
+   "performers": [
+    "laura-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:jungle",
+   "name": "Jungle",
+   "key": "jungle",
+   "performers": [
+    "jungle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:kensington",
+   "name": "Kensington",
+   "key": "kensington",
+   "performers": [
+    "kensington"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:a-caustic-fate",
+   "name": "A Caustic Fate",
+   "key": "a-caustic-fate",
+   "performers": [
+    "a-caustic-fate"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:asaf-avidan",
+   "name": "Asaf Avidan",
+   "key": "asaf-avidan",
+   "performers": [
+    "asaf-avidan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:babylon-circus",
+   "name": "Babylon Circus",
+   "key": "babylon-circus",
+   "performers": [
+    "babylon-circus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:blind-channel",
+   "name": "Blind Channel",
+   "key": "blind-channel",
+   "performers": [
+    "blind-channel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:collective-mashine",
+   "name": "Collective Mashine",
+   "key": "collective-mashine",
+   "performers": [
+    "collective-mashine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dj-iron-ic",
+   "name": "DJ Iron-Ic",
+   "key": "dj-iron-ic",
+   "performers": [
+    "dj-iron-ic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:future-islands",
+   "name": "Future Islands",
+   "key": "future-islands",
+   "performers": [
+    "future-islands"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:galgo",
+   "name": "Galgo",
+   "key": "galgo",
+   "performers": [
+    "galgo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:gentleman",
+   "name": "Gentleman",
+   "key": "gentleman",
+   "performers": [
+    "gentleman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:james-cole",
+   "name": "James Cole",
+   "key": "james-cole",
+   "performers": [
+    "james-cole"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:james-grow",
+   "name": "James Grow",
+   "key": "james-grow",
+   "performers": [
+    "james-grow"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:joe-bel",
+   "name": "Joe Bel",
+   "key": "joe-bel",
+   "performers": [
+    "joe-bel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:joe-victor",
+   "name": "Joe Victor",
+   "key": "joe-victor",
+   "performers": [
+    "joe-victor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:kistehen",
+   "name": "Kistehen",
+   "key": "kistehen",
+   "performers": [
+    "kistehen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:ladanybene-27",
+   "name": "Ladanybene 27",
+   "key": "ladanybene-27",
+   "performers": [
+    "ladanybene-27"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:le-boy-x-meppie",
+   "name": "Le Boy x Meppie",
+   "key": "le-boy-x-meppie",
+   "performers": [
+    "le-boy-x-meppie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:manic-freak",
+   "name": "Manic Freak",
+   "key": "manic-freak",
+   "performers": [
+    "manic-freak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:manoamano",
+   "name": "manoAmano",
+   "key": "manoamano",
+   "performers": [
+    "manoamano"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:middlemist-red",
+   "name": "Middlemist Red",
+   "key": "middlemist-red",
+   "performers": [
+    "middlemist-red"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:mindblowers",
+   "name": "Mindblowers",
+   "key": "mindblowers",
+   "performers": [
+    "mindblowers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:muruya",
+   "name": "Muruya",
+   "key": "muruya",
+   "performers": [
+    "muruya"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:onuka",
+   "name": "Onuka",
+   "key": "onuka",
+   "performers": [
+    "onuka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:palya-bea",
+   "name": "Palya Bea",
+   "key": "palya-bea",
+   "performers": [
+    "palya-bea"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:pat-duff",
+   "name": "Pat Duff",
+   "key": "pat-duff",
+   "performers": [
+    "pat-duff"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:quimby",
+   "name": "Quimby",
+   "key": "quimby",
+   "performers": [
+    "quimby"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:selah-sue",
+   "name": "Selah Sue",
+   "key": "selah-sue",
+   "performers": [
+    "selah-sue"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:shabaam",
+   "name": "Shabaam",
+   "key": "shabaam",
+   "performers": [
+    "shabaam"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:shut-up-donny",
+   "name": "Shut Up Donny",
+   "key": "shut-up-donny",
+   "performers": [
+    "shut-up-donny"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:skill-behaviour",
+   "name": "Skill Behaviour",
+   "key": "skill-behaviour",
+   "performers": [
+    "skill-behaviour"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:sobek",
+   "name": "Sobek",
+   "key": "sobek",
+   "performers": [
+    "sobek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:spanish-wax",
+   "name": "Spanish Wax",
+   "key": "spanish-wax",
+   "performers": [
+    "spanish-wax"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:stamusic",
+   "name": "Stamusic.",
+   "key": "stamusic",
+   "performers": [
+    "stamusic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:subscribe",
+   "name": "Subscribe",
+   "key": "subscribe",
+   "performers": [
+    "subscribe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-carbonfools",
+   "name": "The Carbonfools",
+   "key": "the-carbonfools",
+   "performers": [
+    "the-carbonfools"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-lighthouse",
+   "name": "The Lighthouse",
+   "key": "the-lighthouse",
+   "performers": [
+    "the-lighthouse"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:tigran",
+   "name": "Tigran",
+   "key": "tigran",
+   "performers": [
+    "tigran"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:tony-baboon",
+   "name": "Tony Baboon",
+   "key": "tony-baboon",
+   "performers": [
+    "tony-baboon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:tony-fratello",
+   "name": "Tony Fratello",
+   "key": "tony-fratello",
+   "performers": [
+    "tony-fratello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:tuliredl",
+   "name": "TuliRedl",
+   "key": "tuliredl",
+   "performers": [
+    "tuliredl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:walrus-in-the-sunshine",
+   "name": "Walrus in The Sunshine",
+   "key": "walrus-in-the-sunshine",
+   "performers": [
+    "walrus-in-the-sunshine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:what-ever-happened-to-timi",
+   "name": "What Ever Happened To Timi?",
+   "key": "what-ever-happened-to-timi",
+   "performers": [
+    "what-ever-happened-to-timi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:zup",
+   "name": "ZUP",
+   "key": "zup",
+   "performers": [
+    "zup"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:gogol-bordello",
+   "name": "Gogol Bordello",
+   "key": "gogol-bordello",
+   "performers": [
+    "gogol-bordello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:jaguar-skills",
+   "name": "Jaguar Skills",
+   "key": "jaguar-skills",
+   "performers": [
+    "jaguar-skills"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:enter-shikari",
+   "name": "Enter Shikari",
+   "key": "enter-shikari",
+   "performers": [
+    "enter-shikari"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:tyler-the-creator",
+   "name": "Tyler, the Creator",
+   "key": "tyler-the-creator",
+   "performers": [
+    "tyler-the-creator"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:canzoniere-grecanico-salentino",
+   "name": "Canzoniere Grecanico Salentino",
+   "key": "canzoniere-grecanico-salentino",
+   "performers": [
+    "canzoniere-grecanico-salentino"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:che-sudaka",
+   "name": "Che Sudaka",
+   "key": "che-sudaka",
+   "performers": [
+    "che-sudaka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:gui-boratto",
+   "name": "Gui Boratto",
+   "key": "gui-boratto",
+   "performers": [
+    "gui-boratto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:michael-mayer",
+   "name": "Michael Mayer",
+   "key": "michael-mayer",
+   "performers": [
+    "michael-mayer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:alt-j",
+   "name": "Alt-J",
+   "key": "alt-j",
+   "performers": [
+    "alt-j"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:cro",
+   "name": "Cro",
+   "key": "cro",
+   "performers": [
+    "cro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:halestorm",
+   "name": "Halestorm",
+   "key": "halestorm",
+   "performers": [
+    "halestorm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:soja",
+   "name": "Soja",
+   "key": "soja",
+   "performers": [
+    "soja"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:typhoon",
+   "name": "Typhoon",
+   "key": "typhoon",
+   "performers": [
+    "typhoon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:kings-of-leon",
+   "name": "Kings of Leon",
+   "key": "kings-of-leon",
+   "performers": [
+    "kings-of-leon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:ellie-goulding",
+   "name": "Ellie Goulding",
+   "key": "ellie-goulding",
+   "performers": [
+    "ellie-goulding"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:kasabian",
+   "name": "Kasabian",
+   "key": "kasabian",
+   "performers": [
+    "kasabian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
+   "performers": [
+    "bassjackers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:ellen-allien",
+   "name": "Ellen Allien",
+   "key": "ellen-allien",
+   "performers": [
+    "ellen-allien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:function",
+   "name": "Function",
+   "key": "function",
+   "performers": [
+    "function"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:julian-jordan",
+   "name": "Julian Jordan",
+   "key": "julian-jordan",
+   "performers": [
+    "julian-jordan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:lucas-and-steve",
+   "name": "Lucas & Steve",
+   "key": "lucas-and-steve",
+   "performers": [
+    "lucas-and-steve"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:sander-van-doorn",
+   "name": "Sander van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:sidney-samson",
+   "name": "Sidney Samson",
+   "key": "sidney-samson",
+   "performers": [
+    "sidney-samson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:stadium-x",
+   "name": "Stadium X",
+   "key": "stadium-x",
+   "performers": [
+    "stadium-x"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:camo-and-krooked",
+   "name": "Camo & Krooked",
+   "key": "camo-and-krooked",
+   "performers": [
+    "camo-and-krooked"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:danny-byrd",
+   "name": "Danny Byrd",
+   "key": "danny-byrd",
+   "performers": [
+    "danny-byrd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:ella-eyre",
+   "name": "Ella Eyre",
+   "key": "ella-eyre",
+   "performers": [
+    "ella-eyre"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:fred-v-and-grafix",
+   "name": "Fred V and Grafix",
+   "key": "fred-v-and-grafix",
+   "performers": [
+    "fred-v-and-grafix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:high-contrast",
+   "name": "High Contrast",
+   "key": "high-contrast",
+   "performers": [
+    "high-contrast"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:jett-rebel",
+   "name": "Jett Rebel",
+   "key": "jett-rebel",
+   "performers": [
+    "jett-rebel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:kraftklub",
+   "name": "Kraftklub",
+   "key": "kraftklub",
+   "performers": [
+    "kraftklub"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:mc-dynamite",
+   "name": "MC Dynamite",
+   "key": "mc-dynamite",
+   "performers": [
+    "mc-dynamite"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:milky-chance",
+   "name": "Milky Chance",
+   "key": "milky-chance",
+   "performers": [
+    "milky-chance"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:nero",
+   "name": "Nero",
+   "key": "nero",
+   "performers": [
+    "nero"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:passenger",
+   "name": "Passenger",
+   "key": "passenger",
+   "performers": [
+    "passenger"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:sigma",
+   "name": "Sigma",
+   "key": "sigma",
+   "performers": [
+    "sigma"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-ting-tings",
+   "name": "The Ting Tings",
+   "key": "the-ting-tings",
+   "performers": [
+    "the-ting-tings"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:antwerp-gipsy-ska-orkestra",
+   "name": "Antwerp Gipsy-Ska Orkestra",
+   "key": "antwerp-gipsy-ska-orkestra",
+   "performers": [
+    "antwerp-gipsy-ska-orkestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:besh-o-drom",
+   "name": "Besh o droM",
+   "key": "besh-o-drom",
+   "performers": [
+    "besh-o-drom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:boban-and-marko-markovic-gypsy-orkestar",
+   "name": "Boban & Marko Markovic Gypsy Orkestar",
+   "key": "boban-and-marko-markovic-gypsy-orkestar",
+   "performers": [
+    "boban-and-marko-markovic-gypsy-orkestar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dakhabrakha",
+   "name": "DakhaBrakha",
+   "key": "dakhabrakha",
+   "performers": [
+    "dakhabrakha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dhoad-gypsies-of-rajasthan",
+   "name": "Dhoad Gypsies of Rajasthan",
+   "key": "dhoad-gypsies-of-rajasthan",
+   "performers": [
+    "dhoad-gypsies-of-rajasthan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dj-borzin",
+   "name": "DJ Borzin",
+   "key": "dj-borzin",
+   "performers": [
+    "dj-borzin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dj-lord-sassafras",
+   "name": "DJ Lord Sassafras",
+   "key": "dj-lord-sassafras",
+   "performers": [
+    "dj-lord-sassafras"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dj-luca-vaga",
+   "name": "DJ Luca Vaga",
+   "key": "dj-luca-vaga",
+   "performers": [
+    "dj-luca-vaga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dj-tagada",
+   "name": "DJ Tagada",
+   "key": "dj-tagada",
+   "performers": [
+    "dj-tagada"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:goran-bregovic-wedding-and-funeral-band",
+   "name": "Goran Bregovic Wedding And Funeral Band",
+   "key": "goran-bregovic-wedding-and-funeral-band",
+   "performers": [
+    "goran-bregovic-wedding-and-funeral-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:gypsysoundsystem",
+   "name": "GypsySoundSystem",
+   "key": "gypsysoundsystem",
+   "performers": [
+    "gypsysoundsystem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:helsinki-cotonou-ensemble",
+   "name": "Helsinki-Cotonou Ensemble",
+   "key": "helsinki-cotonou-ensemble",
+   "performers": [
+    "helsinki-cotonou-ensemble"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:hk-and-les-saltimbanks",
+   "name": "HK & Les Saltimbanks",
+   "key": "hk-and-les-saltimbanks",
+   "performers": [
+    "hk-and-les-saltimbanks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:imam-baildi",
+   "name": "Imam Baildi",
+   "key": "imam-baildi",
+   "performers": [
+    "imam-baildi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:la-chiva-gantiva",
+   "name": "La Chiva Gantiva",
+   "key": "la-chiva-gantiva",
+   "performers": [
+    "la-chiva-gantiva"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:labrassbanda",
+   "name": "Labrassbanda",
+   "key": "labrassbanda",
+   "performers": [
+    "labrassbanda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:lb27",
+   "name": "LB27",
+   "key": "lb27",
+   "performers": [
+    "lb27"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:leningrad",
+   "name": "Leningrad",
+   "key": "leningrad",
+   "performers": [
+    "leningrad"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:mariza",
+   "name": "Mariza",
+   "key": "mariza",
+   "performers": [
+    "mariza"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:noura-mint-seymali",
+   "name": "Noura Mint Seymali",
+   "key": "noura-mint-seymali",
+   "performers": [
+    "noura-mint-seymali"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:pannonia-all-stars-ska-orchestra",
+   "name": "Pannonia All-Stars Ska Orchestra",
+   "key": "pannonia-all-stars-ska-orchestra",
+   "performers": [
+    "pannonia-all-stars-ska-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:parno-graszt",
+   "name": "Parno Graszt",
+   "key": "parno-graszt",
+   "performers": [
+    "parno-graszt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:romengo",
+   "name": "Romengo",
+   "key": "romengo",
+   "performers": [
+    "romengo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:roy-paci-and-aretuska",
+   "name": "Roy Paci & Aretuska",
+   "key": "roy-paci-and-aretuska",
+   "performers": [
+    "roy-paci-and-aretuska"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:she-koyokh",
+   "name": "She Koyokh",
+   "key": "she-koyokh",
+   "performers": [
+    "she-koyokh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:sondorgo",
+   "name": "Sondorgo",
+   "key": "sondorgo",
+   "performers": [
+    "sondorgo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:szalonna-es-bandaja",
+   "name": "Szalonna es Bandaja",
+   "key": "szalonna-es-bandaja",
+   "performers": [
+    "szalonna-es-bandaja"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:taraf-de-haidouks",
+   "name": "Taraf De Haidouks",
+   "key": "taraf-de-haidouks",
+   "performers": [
+    "taraf-de-haidouks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-egyptian-project",
+   "name": "The Egyptian Project",
+   "key": "the-egyptian-project",
+   "performers": [
+    "the-egyptian-project"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:marcel-dettmann",
+   "name": "Marcel Dettmann",
+   "key": "marcel-dettmann",
+   "performers": [
+    "marcel-dettmann"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:my-favorite-robot",
+   "name": "My Favorite Robot",
+   "key": "my-favorite-robot",
+   "performers": [
+    "my-favorite-robot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:avicii",
+   "name": "Avicii",
+   "key": "avicii",
+   "performers": [
+    "avicii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:awolnation",
+   "name": "AwolNation",
+   "key": "awolnation",
+   "performers": [
+    "awolnation"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:beatsteaks",
+   "name": "Beatsteaks",
+   "key": "beatsteaks",
+   "performers": [
+    "beatsteaks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dj-marky",
+   "name": "DJ Marky",
+   "key": "dj-marky",
+   "performers": [
+    "dj-marky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dotan",
+   "name": "Dotan",
+   "key": "dotan",
+   "performers": [
+    "dotan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:dropkick-murphys",
+   "name": "Dropkick Murphys",
+   "key": "dropkick-murphys",
+   "performers": [
+    "dropkick-murphys"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:fauve",
+   "name": "Fauve",
+   "key": "fauve",
+   "performers": [
+    "fauve"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:foals",
+   "name": "Foals",
+   "key": "foals",
+   "performers": [
+    "foals"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:foxes",
+   "name": "Foxes",
+   "key": "foxes",
+   "performers": [
+    "foxes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:hollywood-undead",
+   "name": "Hollywood Undead",
+   "key": "hollywood-undead",
+   "performers": [
+    "hollywood-undead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:interpol",
+   "name": "Interpol",
+   "key": "interpol",
+   "performers": [
+    "interpol"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:jamie-woon",
+   "name": "Jamie Woon",
+   "key": "jamie-woon",
+   "performers": [
+    "jamie-woon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:jose-gonzalez",
+   "name": "Jose Gonzalez",
+   "key": "jose-gonzalez",
+   "performers": [
+    "jose-gonzalez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:kadebostany",
+   "name": "Kadebostany",
+   "key": "kadebostany",
+   "performers": [
+    "kadebostany"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:knife-party",
+   "name": "Knife Party",
+   "key": "knife-party",
+   "performers": [
+    "knife-party"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:limp-bizkit",
+   "name": "Limp Bizkit",
+   "key": "limp-bizkit",
+   "performers": [
+    "limp-bizkit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:m",
+   "name": "MØ",
+   "key": "m",
+   "performers": [
+    "m"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:marina-and-the-diamonds",
+   "name": "Marina and the Diamonds",
+   "key": "marina-and-the-diamonds",
+   "performers": [
+    "marina-and-the-diamonds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:paloma-faith",
+   "name": "Paloma Faith",
+   "key": "paloma-faith",
+   "performers": [
+    "paloma-faith"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:sbtrkt",
+   "name": "SBTRKT",
+   "key": "sbtrkt",
+   "performers": [
+    "sbtrkt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:stamina-mc",
+   "name": "Stamina MC",
+   "key": "stamina-mc",
+   "performers": [
+    "stamina-mc"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-gaslight-anthem",
+   "name": "The Gaslight Anthem",
+   "key": "the-gaslight-anthem",
+   "performers": [
+    "the-gaslight-anthem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-maccabees",
+   "name": "The Maccabees",
+   "key": "the-maccabees",
+   "performers": [
+    "the-maccabees"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:the-subways",
+   "name": "The Subways",
+   "key": "the-subways",
+   "performers": [
+    "the-subways"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:vitalic",
+   "name": "Vitalic",
+   "key": "vitalic",
+   "performers": [
+    "vitalic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sziget-2015:william-fitzsimmons",
+   "name": "William Fitzsimmons",
+   "key": "william-fitzsimmons",
+   "performers": [
+    "william-fitzsimmons"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "efestivals.co.uk",
+   "url": "https://www.efestivals.co.uk/festivals/sziget/2015/lineup.shtml",
+   "title": "Sziget Festival 2015 Line-up And Rumours",
+   "publisher": "eFestivals",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "5bb0db3c2ab6b1d1b6b7ae2d4b200e84763b55e5fca467ed4392c60e27ad2fa1",
+   "bytes": 3768
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.efestivals.co.uk/festivals/sziget/2015/lineup.shtml",
+    "fetchedAt": "2026-11-27",
+    "sha256": "5bb0db3c2ab6b1d1b6b7ae2d4b200e84763b55e5fca467ed4392c60e27ad2fa1"
+   }
+  ]
+ }
+}

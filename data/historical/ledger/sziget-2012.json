@@ -1,0 +1,52 @@
+{
+  "id": "sziget-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jatekok.hu",
+    "url": "https://www.jatekok.hu/jatek-hirek-201207-177-sziget-2012-napi-bontas-szinpadok-szerint-html/",
+    "title": "Sziget 2012 – napi bontás színpadok szerint",
+    "publisher": "JÁTÉKOK magazin",
+    "published": "2012-07-16",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "c702d5b5756ea6eb89bdda0b2e39dabc079e34adcc2e192b3d4b0ec0a4353810",
+    "bytes": 5783
+  },
+  "printed": {
+    "days": {
+      "1": "augusztus 8. szerda",
+      "2": "augusztus 9. csütörtök",
+      "3": "augusztus 10. péntek",
+      "4": "augusztus 11. szombat",
+      "5": "augusztus 12. vasárnap"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sziget",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-08-08..2012-08-13",
+    "evidence": "https://www.efestivals.co.uk/festivals/sziget/2012/review-overview.shtml",
+    "published": "2012-08-14"
+  },
+  "note": "JÁTÉKOK magazin's day-by-stage tables for five stages, as announced on 16 July 2012; set times and the country tags after names are not carried, and later changes are not shown.",
+  "emptyDays": [
+    "2012-08-13"
+  ],
+  "verified": {
+    "billings": 160,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Nagyszínpad",
+    "OTP Bank Világzenei Party Nagyszínpad",
+    "A38 Színpad",
+    "Party Aréna",
+    "Magyar Nagyszínpad"
+  ],
+  "dropped": []
+}

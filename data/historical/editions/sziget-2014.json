@@ -1,0 +1,1190 @@
+{
+ "id": "sziget-2014",
+ "festivalId": "sziget",
+ "name": "Sziget 2014",
+ "year": 2014,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-08-11",
+   "label": "Monday"
+  },
+  {
+   "day": 2,
+   "date": "2014-08-12",
+   "label": "Tuesday"
+  },
+  {
+   "day": 3,
+   "date": "2014-08-13",
+   "label": "Wednesday"
+  },
+  {
+   "day": 4,
+   "date": "2014-08-14",
+   "label": "Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2014-08-15",
+   "label": "Friday"
+  },
+  {
+   "day": 6,
+   "date": "2014-08-16",
+   "label": "Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2014-08-17",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "sziget-2014:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "sziget-2014:a38-stage",
+   "name": "A38 Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "sziget-2014:ivan-and-the-parazol",
+   "name": "Ivan & The Parazol",
+   "key": "ivan-and-the-parazol",
+   "performers": [
+    "ivan-and-the-parazol"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:leningrad",
+   "name": "Leningrad",
+   "key": "leningrad",
+   "performers": [
+    "leningrad"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:the-1975",
+   "name": "The 1975",
+   "key": "the-1975",
+   "performers": [
+    "the-1975"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:tankcsapda",
+   "name": "Tankcsapda",
+   "key": "tankcsapda",
+   "performers": [
+    "tankcsapda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:blink-182",
+   "name": "Blink-182",
+   "key": "blink-182",
+   "performers": [
+    "blink-182"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:anti-flag",
+   "name": "Anti-Flag",
+   "key": "anti-flag",
+   "performers": [
+    "anti-flag"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:ska-p",
+   "name": "Ska-P",
+   "key": "ska-p",
+   "performers": [
+    "ska-p"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:queens-of-the-stone-age",
+   "name": "Queens of the Stone Age",
+   "key": "queens-of-the-stone-age",
+   "performers": [
+    "queens-of-the-stone-age"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:deadmau5",
+   "name": "Deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:jake-bugg",
+   "name": "Jake Bugg",
+   "key": "jake-bugg",
+   "performers": [
+    "jake-bugg"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:imagine-dragons",
+   "name": "Imagine Dragons",
+   "key": "imagine-dragons",
+   "performers": [
+    "imagine-dragons"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:placebo",
+   "name": "Placebo",
+   "key": "placebo",
+   "performers": [
+    "placebo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:mary-popkids",
+   "name": "Mary PopKids",
+   "key": "mary-popkids",
+   "performers": [
+    "mary-popkids"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:bastille",
+   "name": "Bastille",
+   "key": "bastille",
+   "performers": [
+    "bastille"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:lily-allen",
+   "name": "Lily Allen",
+   "key": "lily-allen",
+   "performers": [
+    "lily-allen"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:macklemore-and-ryan-lewis",
+   "name": "Macklemore & Ryan Lewis",
+   "key": "macklemore-and-ryan-lewis",
+   "performers": [
+    "macklemore-and-ryan-lewis"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:die-fantastischen-vier",
+   "name": "Die Fantastischen Vier",
+   "key": "die-fantastischen-vier",
+   "performers": [
+    "die-fantastischen-vier"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:ceelo-green",
+   "name": "CeeLo Green",
+   "key": "ceelo-green",
+   "performers": [
+    "ceelo-green"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:manic-street-preachers",
+   "name": "Manic Street Preachers",
+   "key": "manic-street-preachers",
+   "performers": [
+    "manic-street-preachers"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:korn",
+   "name": "Korn",
+   "key": "korn",
+   "performers": [
+    "korn"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:bombay-bicycle-club",
+   "name": "Bombay Bicycle Club",
+   "key": "bombay-bicycle-club",
+   "performers": [
+    "bombay-bicycle-club"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:punnany-massif",
+   "name": "Punnany Massif",
+   "key": "punnany-massif",
+   "performers": [
+    "punnany-massif"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:madness",
+   "name": "Madness",
+   "key": "madness",
+   "performers": [
+    "madness"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:the-prodigy",
+   "name": "The Prodigy",
+   "key": "the-prodigy",
+   "performers": [
+    "the-prodigy"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:triggerfinger",
+   "name": "Triggerfinger",
+   "key": "triggerfinger",
+   "performers": [
+    "triggerfinger"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:the-kooks",
+   "name": "The Kooks",
+   "key": "the-kooks",
+   "performers": [
+    "the-kooks"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:outkast",
+   "name": "Outkast",
+   "key": "outkast",
+   "performers": [
+    "outkast"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:brody-dalle",
+   "name": "Brody Dalle",
+   "key": "brody-dalle",
+   "performers": [
+    "brody-dalle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:a-day-to-remember",
+   "name": "A Day to Remember",
+   "key": "a-day-to-remember",
+   "performers": [
+    "a-day-to-remember"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:casper",
+   "name": "Casper",
+   "key": "casper",
+   "performers": [
+    "casper"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:jimmy-eat-world",
+   "name": "Jimmy Eat World",
+   "key": "jimmy-eat-world",
+   "performers": [
+    "jimmy-eat-world"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:the-bloody-beetroots",
+   "name": "The Bloody Beetroots",
+   "key": "the-bloody-beetroots",
+   "performers": [
+    "the-bloody-beetroots"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:deniz-koyu",
+   "name": "Deniz Koyu",
+   "key": "deniz-koyu",
+   "performers": [
+    "deniz-koyu"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:thomas-gold-dj",
+   "name": "Thomas Gold (DJ)",
+   "key": "thomas-gold-dj",
+   "performers": [
+    "thomas-gold-dj"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:sikztah",
+   "name": "Sikztah",
+   "key": "sikztah",
+   "performers": [
+    "sikztah"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:girls-in-hawaii",
+   "name": "Girls in Hawaii",
+   "key": "girls-in-hawaii",
+   "performers": [
+    "girls-in-hawaii"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:the-big-pink",
+   "name": "The Big Pink",
+   "key": "the-big-pink",
+   "performers": [
+    "the-big-pink"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:tom-odell",
+   "name": "Tom Odell",
+   "key": "tom-odell",
+   "performers": [
+    "tom-odell"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:miles-kane",
+   "name": "Miles Kane",
+   "key": "miles-kane",
+   "performers": [
+    "miles-kane"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:clean-bandit",
+   "name": "Clean Bandit",
+   "key": "clean-bandit",
+   "performers": [
+    "clean-bandit"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:andro",
+   "name": "Andro",
+   "key": "andro",
+   "performers": [
+    "andro"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:michael-kiwanuka",
+   "name": "Michael Kiwanuka",
+   "key": "michael-kiwanuka",
+   "performers": [
+    "michael-kiwanuka"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:fink",
+   "name": "Fink",
+   "key": "fink",
+   "performers": [
+    "fink"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:irie-maffia",
+   "name": "Irie Maffia",
+   "key": "irie-maffia",
+   "performers": [
+    "irie-maffia"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:bonobo",
+   "name": "Bonobo",
+   "key": "bonobo",
+   "performers": [
+    "bonobo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:stromae",
+   "name": "Stromae",
+   "key": "stromae",
+   "performers": [
+    "stromae"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:kavinsky-outrun-live",
+   "name": "Kavinsky (Outrun Live)",
+   "key": "kavinsky-outrun-live",
+   "performers": [
+    "kavinsky-outrun-live"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:axwell",
+   "name": "Axwell",
+   "key": "axwell",
+   "performers": [
+    "axwell"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:muzzaik",
+   "name": "Muzzaik",
+   "key": "muzzaik",
+   "performers": [
+    "muzzaik"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:palma-violets",
+   "name": "Palma Violets",
+   "key": "palma-violets",
+   "performers": [
+    "palma-violets"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:band-of-skulls",
+   "name": "Band of Skulls",
+   "key": "band-of-skulls",
+   "performers": [
+    "band-of-skulls"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:angel-haze",
+   "name": "Angel Haze",
+   "key": "angel-haze",
+   "performers": [
+    "angel-haze"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:kelis",
+   "name": "Kelis",
+   "key": "kelis",
+   "performers": [
+    "kelis"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:klaxons",
+   "name": "Klaxons",
+   "key": "klaxons",
+   "performers": [
+    "klaxons"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:sandro-silva",
+   "name": "Sandro Silva",
+   "key": "sandro-silva",
+   "performers": [
+    "sandro-silva"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:dave-martin",
+   "name": "Dave Martin",
+   "key": "dave-martin",
+   "performers": [
+    "dave-martin"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:starlight-girls",
+   "name": "Starlight Girls",
+   "key": "starlight-girls",
+   "performers": [
+    "starlight-girls"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:the-bosshoss",
+   "name": "The BossHoss",
+   "key": "the-bosshoss",
+   "performers": [
+    "the-bosshoss"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:jagwar-ma",
+   "name": "Jagwar Ma",
+   "key": "jagwar-ma",
+   "performers": [
+    "jagwar-ma"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:wild-beasts",
+   "name": "Wild Beasts",
+   "key": "wild-beasts",
+   "performers": [
+    "wild-beasts"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:crystal-fighters",
+   "name": "Crystal Fighters",
+   "key": "crystal-fighters",
+   "performers": [
+    "crystal-fighters"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:quentin-mosimann",
+   "name": "Quentin Mosimann",
+   "key": "quentin-mosimann",
+   "performers": [
+    "quentin-mosimann"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:fedde-le-grand",
+   "name": "Fedde le Grand",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:julia-carpenter",
+   "name": "Julia Carpenter",
+   "key": "julia-carpenter",
+   "performers": [
+    "julia-carpenter"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:invsn",
+   "name": "INVSN",
+   "key": "invsn",
+   "performers": [
+    "invsn"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:mount-kimbie",
+   "name": "Mount Kimbie",
+   "key": "mount-kimbie",
+   "performers": [
+    "mount-kimbie"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:nofx",
+   "name": "NOFX",
+   "key": "nofx",
+   "performers": [
+    "nofx"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:la-roux",
+   "name": "La Roux",
+   "key": "la-roux",
+   "performers": [
+    "la-roux"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:darkside",
+   "name": "Darkside",
+   "key": "darkside",
+   "performers": [
+    "darkside"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:djaikovski-ft-tk-wonder-and-mc-wasp",
+   "name": "DJAIKOVSKI ft. TK Wonder & MC Wasp",
+   "key": "djaikovski-ft-tk-wonder-and-mc-wasp",
+   "performers": [
+    "djaikovski-ft-tk-wonder-and-mc-wasp"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:ian-autorun",
+   "name": "Ian Autorun",
+   "key": "ian-autorun",
+   "performers": [
+    "ian-autorun"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:black-sun-empire",
+   "name": "Black Sun Empire",
+   "key": "black-sun-empire",
+   "performers": [
+    "black-sun-empire"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2014:jade",
+   "name": "Jade",
+   "key": "jade",
+   "performers": [
+    "jade"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "sziget-2014:a38-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Sziget_Festival",
+   "title": "Sziget Festival",
+   "publisher": "Wikipedia (English)",
+   "published": "2026-08-28",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "ecc36db25454ce090a2cde11b5f9edb9cfef250b895d1e75d6a64c706c0143b5",
+   "bytes": 1468
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://en.wikipedia.org/wiki/Sziget_Festival",
+    "fetchedAt": "2026-11-27",
+    "sha256": "ecc36db25454ce090a2cde11b5f9edb9cfef250b895d1e75d6a64c706c0143b5"
+   }
+  ]
+ }
+}
