@@ -1,0 +1,1115 @@
+{
+ "id": "ozora-2010",
+ "festivalId": "ozora",
+ "name": "O.Z.O.R.A. Festival 2010",
+ "year": 2010,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-08-03",
+   "label": "Tuesday"
+  },
+  {
+   "day": 2,
+   "date": "2010-08-04",
+   "label": "Wednesday"
+  },
+  {
+   "day": 3,
+   "date": "2010-08-05",
+   "label": "Thursday"
+  },
+  {
+   "day": 4,
+   "date": "2010-08-06",
+   "label": "Friday"
+  },
+  {
+   "day": 5,
+   "date": "2010-08-07",
+   "label": "Saturday"
+  },
+  {
+   "day": 6,
+   "date": "2010-08-08",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ozora-2010:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ozora-2010:chill-stage",
+   "name": "Chill Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ozora-2010:andromeda",
+   "name": "Andromeda",
+   "key": "andromeda",
+   "performers": [
+    "andromeda"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:antidote",
+   "name": "Antidote",
+   "key": "antidote",
+   "performers": [
+    "antidote"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:atriohm",
+   "name": "Atriohm",
+   "key": "atriohm",
+   "performers": [
+    "atriohm"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:blue-planet-corporation",
+   "name": "Blue Planet Corporation",
+   "key": "blue-planet-corporation",
+   "performers": [
+    "blue-planet-corporation"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    },
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:burn-in-noise",
+   "name": "Burn in Noise",
+   "key": "burn-in-noise",
+   "performers": [
+    "burn-in-noise"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:california-sunshine",
+   "name": "California Sunshine",
+   "key": "california-sunshine",
+   "performers": [
+    "california-sunshine"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:cosmo-circle",
+   "name": "Cosmo Circle",
+   "key": "cosmo-circle",
+   "performers": [
+    "cosmo-circle"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:dick-trevor",
+   "name": "Dick Trevor",
+   "key": "dick-trevor",
+   "performers": [
+    "dick-trevor"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:dickster",
+   "name": "Dickster",
+   "key": "dickster",
+   "performers": [
+    "dickster"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:dark-side",
+   "name": "Dark Side",
+   "key": "dark-side",
+   "performers": [
+    "dark-side"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:fearsome-engine",
+   "name": "Fearsome Engine",
+   "key": "fearsome-engine",
+   "performers": [
+    "fearsome-engine"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:green-nuns-of-revolution",
+   "name": "Green Nuns of Revolution",
+   "key": "green-nuns-of-revolution",
+   "performers": [
+    "green-nuns-of-revolution"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:irgum-burgum",
+   "name": "Irgum Burgum",
+   "key": "irgum-burgum",
+   "performers": [
+    "irgum-burgum"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:krama",
+   "name": "Krama",
+   "key": "krama",
+   "performers": [
+    "krama"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:liquid-soul",
+   "name": "Liquid Soul",
+   "key": "liquid-soul",
+   "performers": [
+    "liquid-soul"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:logic-bomb",
+   "name": "Logic Bomb",
+   "key": "logic-bomb",
+   "performers": [
+    "logic-bomb"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:mr-peculiar",
+   "name": "Mr. Peculiar",
+   "key": "mr-peculiar",
+   "performers": [
+    "mr-peculiar"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:man-with-no-name",
+   "name": "Man With No Name",
+   "key": "man-with-no-name",
+   "performers": [
+    "man-with-no-name"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:orestis",
+   "name": "Orestis",
+   "key": "orestis",
+   "performers": [
+    "orestis"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:pleiadians",
+   "name": "Pleiadians",
+   "key": "pleiadians",
+   "performers": [
+    "pleiadians"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:penta",
+   "name": "Penta",
+   "key": "penta",
+   "performers": [
+    "penta"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:prometheus",
+   "name": "Prometheus",
+   "key": "prometheus",
+   "performers": [
+    "prometheus"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:protoculture",
+   "name": "Protoculture",
+   "key": "protoculture",
+   "performers": [
+    "protoculture"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:psykovsky",
+   "name": "Psykovsky",
+   "key": "psykovsky",
+   "performers": [
+    "psykovsky"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:s-range",
+   "name": "S>Range",
+   "key": "s-range",
+   "performers": [
+    "s-range"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:solar-fields",
+   "name": "Solar Fields",
+   "key": "solar-fields",
+   "performers": [
+    "solar-fields"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    },
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:sun-control-species",
+   "name": "Sun Control Species",
+   "key": "sun-control-species",
+   "performers": [
+    "sun-control-species"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:shpongle",
+   "name": "Shpongle",
+   "key": "shpongle",
+   "performers": [
+    "shpongle"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:sensifeel",
+   "name": "Sensifeel",
+   "key": "sensifeel",
+   "performers": [
+    "sensifeel"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:sensient",
+   "name": "Sensient",
+   "key": "sensient",
+   "performers": [
+    "sensient"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:transwave",
+   "name": "Transwave",
+   "key": "transwave",
+   "performers": [
+    "transwave"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:tristan",
+   "name": "Tristan",
+   "key": "tristan",
+   "performers": [
+    "tristan"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:u-recken",
+   "name": "U-Recken",
+   "key": "u-recken",
+   "performers": [
+    "u-recken"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:union-jack",
+   "name": "Union Jack",
+   "key": "union-jack",
+   "performers": [
+    "union-jack"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:vibrasphere",
+   "name": "Vibrasphere",
+   "key": "vibrasphere",
+   "performers": [
+    "vibrasphere"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    },
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:wizzy-noise",
+   "name": "Wizzy Noise",
+   "key": "wizzy-noise",
+   "performers": [
+    "wizzy-noise"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:xenomorph",
+   "name": "Xenomorph",
+   "key": "xenomorph",
+   "performers": [
+    "xenomorph"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:younger-brother",
+   "name": "Younger Brother",
+   "key": "younger-brother",
+   "performers": [
+    "younger-brother"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:alpha",
+   "name": "Alpha",
+   "key": "alpha",
+   "performers": [
+    "alpha"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:absolum",
+   "name": "Absolum",
+   "key": "absolum",
+   "performers": [
+    "absolum"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:christof",
+   "name": "Christof",
+   "key": "christof",
+   "performers": [
+    "christof"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:dimitri",
+   "name": "Dimitri",
+   "key": "dimitri",
+   "performers": [
+    "dimitri"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:driss",
+   "name": "Driss",
+   "key": "driss",
+   "performers": [
+    "driss"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:doc",
+   "name": "Doc",
+   "key": "doc",
+   "performers": [
+    "doc"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:edoardo",
+   "name": "Edoardo",
+   "key": "edoardo",
+   "performers": [
+    "edoardo"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:etnica-dj-set",
+   "name": "Etnica dj set",
+   "key": "etnica-dj-set",
+   "performers": [
+    "etnica-dj-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:giuseppe",
+   "name": "Giuseppe",
+   "key": "giuseppe",
+   "performers": [
+    "giuseppe"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:gorgo",
+   "name": "Gorgo",
+   "key": "gorgo",
+   "performers": [
+    "gorgo"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:jirzij",
+   "name": "Jirzij",
+   "key": "jirzij",
+   "performers": [
+    "jirzij"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:kristian",
+   "name": "Kristian",
+   "key": "kristian",
+   "performers": [
+    "kristian"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:kraak",
+   "name": "Kraak",
+   "key": "kraak",
+   "performers": [
+    "kraak"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:laughing-buddha-dj-set",
+   "name": "Laughing Buddha dj set",
+   "key": "laughing-buddha-dj-set",
+   "performers": [
+    "laughing-buddha-dj-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:l-elf",
+   "name": "L’Elf",
+   "key": "l-elf",
+   "performers": [
+    "l-elf"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:lucas",
+   "name": "Lucas",
+   "key": "lucas",
+   "performers": [
+    "lucas"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:oleg",
+   "name": "Oleg",
+   "key": "oleg",
+   "performers": [
+    "oleg"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:peter-didjital",
+   "name": "Peter Didjital",
+   "key": "peter-didjital",
+   "performers": [
+    "peter-didjital"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:ragen",
+   "name": "Ragen",
+   "key": "ragen",
+   "performers": [
+    "ragen"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:sensifeel-dj-set",
+   "name": "Sensifeel dj set",
+   "key": "sensifeel-dj-set",
+   "performers": [
+    "sensifeel-dj-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:shane-gobi",
+   "name": "Shane Gobi",
+   "key": "shane-gobi",
+   "performers": [
+    "shane-gobi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:slater",
+   "name": "Slater",
+   "key": "slater",
+   "performers": [
+    "slater"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:swarup",
+   "name": "Swarup",
+   "key": "swarup",
+   "performers": [
+    "swarup"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:subconciousmind",
+   "name": "SubConciousmind",
+   "key": "subconciousmind",
+   "performers": [
+    "subconciousmind"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:tsubi",
+   "name": "Tsubi",
+   "key": "tsubi",
+   "performers": [
+    "tsubi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:aes-dana",
+   "name": "Aes Dana",
+   "key": "aes-dana",
+   "performers": [
+    "aes-dana"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:asura",
+   "name": "Asura",
+   "key": "asura",
+   "performers": [
+    "asura"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:cell",
+   "name": "Cell",
+   "key": "cell",
+   "performers": [
+    "cell"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:carbon-based-lifeforms",
+   "name": "Carbon Based Lifeforms",
+   "key": "carbon-based-lifeforms",
+   "performers": [
+    "carbon-based-lifeforms"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:circular",
+   "name": "Circular",
+   "key": "circular",
+   "performers": [
+    "circular"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:h-u-v-a-network",
+   "name": "H.U.V.A. Network",
+   "key": "h-u-v-a-network",
+   "performers": [
+    "h-u-v-a-network"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:chillinberlin",
+   "name": "ChillinBerlin",
+   "key": "chillinberlin",
+   "performers": [
+    "chillinberlin"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:soul-surfer",
+   "name": "Soul Surfer",
+   "key": "soul-surfer",
+   "performers": [
+    "soul-surfer"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:tripswitch",
+   "name": "Tripswitch",
+   "key": "tripswitch",
+   "performers": [
+    "tripswitch"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:ancient-core",
+   "name": "Ancient Core",
+   "key": "ancient-core",
+   "performers": [
+    "ancient-core"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:ott",
+   "name": "Ott",
+   "key": "ott",
+   "performers": [
+    "ott"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:nanda",
+   "name": "Nanda",
+   "key": "nanda",
+   "performers": [
+    "nanda"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:dave-arc-i",
+   "name": "Dave Arc-i",
+   "key": "dave-arc-i",
+   "performers": [
+    "dave-arc-i"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:iaindub",
+   "name": "Iaindub",
+   "key": "iaindub",
+   "performers": [
+    "iaindub"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2010:addsimeon",
+   "name": "AddSimeon",
+   "key": "addsimeon",
+   "performers": [
+    "addsimeon"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2010:chill-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "last.fm",
+   "url": "https://www.last.fm/festival/1299811+O.Z.O.R.A.+Festival+2010",
+   "title": "O.Z.O.R.A. Festival 2010 at Dádpuszta (Ozora) on 3 Aug 2010",
+   "publisher": "Last.fm",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "a4bc0fd1377bcc3cf314dd6a167a1418381d3e40ddb67635a19fbff6426b3d04",
+   "bytes": 3816
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.last.fm/festival/1299811+O.Z.O.R.A.+Festival+2010",
+    "fetchedAt": "2026-12-02",
+    "sha256": "a4bc0fd1377bcc3cf314dd6a167a1418381d3e40ddb67635a19fbff6426b3d04"
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ultra-south-africa-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "iol.co.za",
+    "url": "https://iol.co.za/entertainment/music/2015-11-24-ultra-south-africa-drops-final-lineup/",
+    "title": "ULTRA South Africa drops final lineup",
+    "publisher": "IOL",
+    "published": "2015-11-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "918e9a8c28c45abb4495d59a47f83b094d6296fd9da4715b0d35e8667c0a42eb",
+    "bytes": 5300
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-south-africa",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-02-26..2016-02-27",
+    "evidence": "https://yuledark.co.za/ultra-south-africa-wraps-up-with-a-successful-3rd-edition-ultrasa2016/",
+    "published": "2016-03-24"
+  },
+  "note": "The lineup announced on 24 November 2015 for both cities' two-day shows (its list is headed \"2015\" in error; the text dates the shows February 2016), without days and ending \"And many more\"; acts added later are not shown. The list's \"Goldfis\" is read as Goldfish, as the article spells it above.",
+  "verified": {
+    "billings": 32,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "RESISTANCE Stage"
+  ],
+  "dropped": []
+}

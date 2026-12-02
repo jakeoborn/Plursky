@@ -1,0 +1,42 @@
+{
+  "id": "ultra-south-africa-2020",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "thesouthafrican.com",
+    "url": "https://www.thesouthafrican.com/lifestyle/ultra-south-africa-2020/",
+    "title": "What you need to know about Ultra South Africa 2020",
+    "publisher": "The South African",
+    "published": "2020-02-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "bcfd9bbef3ab0b04fe17c567855d98bc2bc31957d2fa227128df0ca6de1fbfe4",
+    "bytes": 3058
+  },
+  "printed": {
+    "days": {
+      "1": "29 February"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-south-africa",
+    "year": 2020,
+    "lifecycle": "occurred",
+    "dates": "2020-02-29..2020-02-29",
+    "evidence": "https://www.news24.com/life/ultra-south-africa-2020-smashes-attendance-records-for-the-festival-20200303",
+    "published": "2020-03-03"
+  },
+  "note": "A preview of the Cape Town and Johannesburg shows published five days before; it names the headliners and some regional acts and ends its lists with \"and more\", so the lineup is partial. Stages are given only where the article names one for an act.",
+  "verified": {
+    "billings": 23,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "5FM stage"
+  ],
+  "dropped": []
+}

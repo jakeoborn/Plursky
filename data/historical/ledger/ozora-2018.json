@@ -1,0 +1,42 @@
+{
+  "id": "ozora-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "toupeiras.com",
+    "url": "https://toupeiras.com/festival-psytrance-o-z-o-r-a-2018-de-30-de-julho-a-5-de-agosto-na-hungria/",
+    "title": "Festival Psytrance O.Z.O.R.A. 2018 de 30 de julho a 5 de agosto na Hungria",
+    "publisher": "Toupeiras",
+    "published": "2018-06-12",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "bedde104c0ede8e4ba11b5e3b34cad5ffbf8fc2415417a408d6c18dba3b28c30",
+    "bytes": 4001
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-07-30..2018-08-05",
+    "evidence": "https://www.feol.hu/helyi-kek-hirek/2018/08/drogkereskedoket-fogtak-az-ozora-fesztivalon",
+    "published": "2018-08-07"
+  },
+  "note": "A Portuguese festival agenda's table of the lineup by stage, without days, taken from the search excerpt Exa returned; the Chambokhouse talks, the Mirador visual artists and the \"Sito Reno circle chant\" are left out, and Eat Static's Dome entry is listed without its \"Abduction 25th\" tag.",
+  "verified": {
+    "billings": 210,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage",
+    "The Dome",
+    "Dragonnest",
+    "Ambyss"
+  ],
+  "dropped": []
+}

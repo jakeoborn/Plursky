@@ -1,0 +1,37 @@
+{
+  "id": "dwp-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dancingastronaut.com",
+    "url": "https://dancingastronaut.com/2015/10/djakarta-warehouse-project-finalizes-2015-lineup/",
+    "title": "Djakarta Warehouse Project finalizes its 2015 lineup",
+    "publisher": "Dancing Astronaut",
+    "published": "2015-10-15",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "dbdba0749a10f06aff60d6d9ceef14cf6bc48986891f33a86b92c685de8cea4d",
+    "bytes": 1677
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-12-11..2015-12-12",
+    "evidence": "https://www.billboard.com/music/music-news/djakarta-warehouse-project-indonesia-dance-market-6806144/",
+    "published": "2015-12-14"
+  },
+  "note": "The final lineup as announced in October 2015, headliners and local undercard in alphabetical order with no days or stages; later changes are not shown.",
+  "verified": {
+    "billings": 46,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

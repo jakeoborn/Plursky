@@ -1,0 +1,36 @@
+{
+  "id": "boom-festival-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "festivalticker.de",
+    "url": "https://www.festivalticker.de/2010/festivals/boom_festival/programm/",
+    "title": "Das Programm von: Boom Festival 2010 - 18.08. - 26.08.2010",
+    "publisher": "Festivalticker",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d301dfc697ce10706248da91822aba9cf9dfc68b575c80eca5814ab5ca30087f",
+    "bytes": 2058
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "boom-festival",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-08-18..2010-08-26",
+    "evidence": "https://www.weser-kurier.de/kultur/musik/boom-festival-als-hippie-gipfel-am-ende-der-welt-doc7e4hj53yi495cwsd8u3",
+    "published": "2010-08-29"
+  },
+  "note": "A German festival directory's archived program list for the 18-26 August 2010 edition, without days or stages and with no publication date on the page, taken from the search excerpt Exa returned; it ends \"und weitere\" (and more), so it is not the whole lineup.",
+  "verified": {
+    "billings": 73,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

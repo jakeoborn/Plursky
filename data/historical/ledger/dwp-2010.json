@@ -1,0 +1,37 @@
+{
+  "id": "dwp-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "hai.grid.id",
+    "url": "https://hai.grid.id/read/07603884/sempat-ganti-nama-dan-vakum-inilah-sejarah-panjang-dwp-dari-tahun-ke-tahun-sampai-sepecah-sekarang?page=1",
+    "title": "Sempat Ganti Nama dan Vakum, Inilah Sejarah Panjang DWP dari Tahun ke Tahun Sampai Sepecah Sekarang",
+    "publisher": "Hai",
+    "published": "2017-12-14",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "9e3e7c3fb74fb5728239beedabb809e757645e7664f45356b84dd62ee5f0bb39",
+    "bytes": 977
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-04-24..2010-04-24",
+    "evidence": "https://hot.detik.com/music/d-4242025/djakarta-warehouse-project-dari-masa-ke-masa",
+    "published": "2018-10-04"
+  },
+  "note": "A 2017 retrospective of the festival's history that names five of the 2010 edition's international acts at Pantai Carnaval Ancol (\"dll\", and others); the text is the search excerpt Exa returned, and the rest of the lineup is not shown.",
+  "verified": {
+    "billings": 5,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

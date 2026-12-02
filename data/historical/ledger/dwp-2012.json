@@ -1,0 +1,39 @@
+{
+  "id": "dwp-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jakartakita.com",
+    "url": "https://jakartakita.com/2012/12/07/hari-ini-djakarta-warehouse-project-digelar/",
+    "title": "Hari ini Djakarta Warehouse Project Digelar",
+    "publisher": "Jakartakita.com",
+    "published": "2012-12-07",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "585ce72bb0cd37ca2f18f88c449f638bd92815b87f33d6201344fb805fc5e7e3",
+    "bytes": 2031
+  },
+  "printed": {
+    "days": {
+      "1": "7 Desember 2012"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-12-07..2012-12-07",
+    "evidence": "https://www.beritasatu.com/news/87016/djakarta-warehouse-project-2012-sukses-hibur-party-goers-jakarta",
+    "published": "2012-12-08"
+  },
+  "note": "The international and Indonesian DJs as listed on the day of the one-night edition, without stages; the Cyberjapan dancers, the three VJs and the MCs are left out.",
+  "verified": {
+    "billings": 26,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,385 @@
+{
+ "id": "ultra-south-africa-2019",
+ "festivalId": "ultra-south-africa",
+ "name": "Ultra South Africa 2019",
+ "year": 2019,
+ "timezone": "Africa/Johannesburg",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-03-02",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-south-africa-2019:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ultra-south-africa-2019:resistance",
+   "name": "Resistance"
+  },
+  {
+   "id": "ultra-south-africa-2019:samsung-galaxy",
+   "name": "Samsung Galaxy"
+  },
+  {
+   "id": "ultra-south-africa-2019:until-until",
+   "name": "Until Until"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-south-africa-2019:dean-fuel",
+   "name": "Dean FUEL",
+   "key": "dean-fuel",
+   "performers": [
+    "dean-fuel"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:fresh-and-euphonik",
+   "name": "Fresh and Euphonik",
+   "key": "fresh-and-euphonik",
+   "performers": [
+    "fresh-and-euphonik"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:max-hurrell",
+   "name": "Max Hurrell",
+   "key": "max-hurrell",
+   "performers": [
+    "max-hurrell"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:no-method",
+   "name": "No Method",
+   "key": "no-method",
+   "performers": [
+    "no-method"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:lemon-and-herb",
+   "name": "Lemon & Herb",
+   "key": "lemon-and-herb",
+   "performers": [
+    "lemon-and-herb"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:aero-manyelo-b2b-bruce-loko",
+   "name": "Aero Manyelo B2B Bruce Loko",
+   "key": "aero-manyelo-b2b-bruce-loko",
+   "performers": [
+    "aero-manyelo",
+    "bruce-loko"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:avi-subban",
+   "name": "Avi Subban",
+   "key": "avi-subban",
+   "performers": [
+    "avi-subban"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:roger-goode",
+   "name": "Roger Goode",
+   "key": "roger-goode",
+   "performers": [
+    "roger-goode"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:das-kapital",
+   "name": "Das Kapital",
+   "key": "das-kapital",
+   "performers": [
+    "das-kapital"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:kyle-cassim",
+   "name": "Kyle Cassim",
+   "key": "kyle-cassim",
+   "performers": [
+    "kyle-cassim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:kyle-watson",
+   "name": "Kyle Watson",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:apple-gule",
+   "name": "Apple Gule",
+   "key": "apple-gule",
+   "performers": [
+    "apple-gule"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:timo-odv",
+   "name": "Timo ODV",
+   "key": "timo-odv",
+   "performers": [
+    "timo-odv"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:samsung-galaxy"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:major-league",
+   "name": "Major League",
+   "key": "major-league",
+   "performers": [
+    "major-league"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:until-until"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:dj-spontaneous",
+   "name": "DJ Spontaneous",
+   "key": "dj-spontaneous",
+   "performers": [
+    "dj-spontaneous"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:until-until"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:banques",
+   "name": "Banques",
+   "key": "banques",
+   "performers": [
+    "banques"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:until-until"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:frank-casino",
+   "name": "Frank Casino",
+   "key": "frank-casino",
+   "performers": [
+    "frank-casino"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:until-until"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:menzi-xl",
+   "name": "Menzi XL",
+   "key": "menzi-xl",
+   "performers": [
+    "menzi-xl"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:until-until"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2019:lubonk",
+   "name": "Lubonk",
+   "key": "lubonk",
+   "performers": [
+    "lubonk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2019:until-until"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "bizcommunity.com",
+   "url": "https://www.bizcommunity.com/Article/196/480/187922.html",
+   "title": "Full line-up times announced for Ultra SA 2019",
+   "publisher": "Bizcommunity",
+   "published": "2019-02-28",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "67030247dc08ffb57bf80108e7847811e7ffd7e9fb2a562ee7fd096f435ad3b5",
+   "bytes": 2212
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.bizcommunity.com/Article/196/480/187922.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "67030247dc08ffb57bf80108e7847811e7ffd7e9fb2a562ee7fd096f435ad3b5"
+   }
+  ]
+ }
+}

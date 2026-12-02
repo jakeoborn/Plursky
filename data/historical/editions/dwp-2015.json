@@ -1,0 +1,465 @@
+{
+ "id": "dwp-2015",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2015",
+ "year": 2015,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-12-11",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2015-12-12",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2015:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:axwell-ingrosso",
+   "name": "Axwell^Ingrosso",
+   "key": "axwell-ingrosso",
+   "performers": [
+    "axwell-ingrosso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:cashmere-cat",
+   "name": "Cashmere Cat",
+   "key": "cashmere-cat",
+   "performers": [
+    "cashmere-cat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:claude-von-stroke",
+   "name": "Claude von Stroke",
+   "key": "claude-von-stroke",
+   "performers": [
+    "claude-von-stroke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:gabriel-and-dresden",
+   "name": "Gabriel & Dresden",
+   "key": "gabriel-and-dresden",
+   "performers": [
+    "gabriel-and-dresden"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:jack-u",
+   "name": "Jack Ü",
+   "key": "jack-u",
+   "performers": [
+    "jack-u"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:philip-george",
+   "name": "Philip George",
+   "key": "philip-george",
+   "performers": [
+    "philip-george"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:porter-robinson-live",
+   "name": "Porter Robinson (LIVE)",
+   "key": "porter-robinson-live",
+   "performers": [
+    "porter-robinson-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:sied-van-riel",
+   "name": "Sied van Riel",
+   "key": "sied-van-riel",
+   "performers": [
+    "sied-van-riel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
+   "performers": [
+    "what-so-not"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:aay",
+   "name": "Aay",
+   "key": "aay",
+   "performers": [
+    "aay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:apsara",
+   "name": "Apsara",
+   "key": "apsara",
+   "performers": [
+    "apsara"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:attila-syah",
+   "name": "Attila Syah",
+   "key": "attila-syah",
+   "performers": [
+    "attila-syah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:bottlesmoker",
+   "name": "Bottlesmoker",
+   "key": "bottlesmoker",
+   "performers": [
+    "bottlesmoker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:devarra",
+   "name": "Devarra",
+   "key": "devarra",
+   "performers": [
+    "devarra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:dipha-barus",
+   "name": "Dipha Barus",
+   "key": "dipha-barus",
+   "performers": [
+    "dipha-barus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:hizkia",
+   "name": "Hizkia",
+   "key": "hizkia",
+   "performers": [
+    "hizkia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:hudi",
+   "name": "Hudi",
+   "key": "hudi",
+   "performers": [
+    "hudi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:jevin-julian",
+   "name": "Jevin Julian",
+   "key": "jevin-julian",
+   "performers": [
+    "jevin-julian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:jidho",
+   "name": "Jidho",
+   "key": "jidho",
+   "performers": [
+    "jidho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:joyo",
+   "name": "Joyo",
+   "key": "joyo",
+   "performers": [
+    "joyo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:justeen",
+   "name": "Justeen",
+   "key": "justeen",
+   "performers": [
+    "justeen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:kronutz",
+   "name": "Kronutz",
+   "key": "kronutz",
+   "performers": [
+    "kronutz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:march-mayhem",
+   "name": "March Mayhem",
+   "key": "march-mayhem",
+   "performers": [
+    "march-mayhem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:mikey-moran",
+   "name": "Mikey Moran",
+   "key": "mikey-moran",
+   "performers": [
+    "mikey-moran"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:ninda-felina",
+   "name": "Ninda Felina",
+   "key": "ninda-felina",
+   "performers": [
+    "ninda-felina"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:osvaldo-nugroho",
+   "name": "Osvaldo Nugroho",
+   "key": "osvaldo-nugroho",
+   "performers": [
+    "osvaldo-nugroho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:patricia-schuldtz",
+   "name": "Patricia Schuldtz",
+   "key": "patricia-schuldtz",
+   "performers": [
+    "patricia-schuldtz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:sliqq",
+   "name": "Sliqq",
+   "key": "sliqq",
+   "performers": [
+    "sliqq"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:tiara-eve",
+   "name": "Tiara Eve",
+   "key": "tiara-eve",
+   "performers": [
+    "tiara-eve"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:trilions",
+   "name": "Trilions",
+   "key": "trilions",
+   "performers": [
+    "trilions"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2015:w-w",
+   "name": "w.W",
+   "key": "w-w",
+   "performers": [
+    "w-w"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dancingastronaut.com",
+   "url": "https://dancingastronaut.com/2015/10/djakarta-warehouse-project-finalizes-2015-lineup/",
+   "title": "Djakarta Warehouse Project finalizes its 2015 lineup",
+   "publisher": "Dancing Astronaut",
+   "published": "2015-10-15",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "dbdba0749a10f06aff60d6d9ceef14cf6bc48986891f33a86b92c685de8cea4d",
+   "bytes": 1677
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://dancingastronaut.com/2015/10/djakarta-warehouse-project-finalizes-2015-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "dbdba0749a10f06aff60d6d9ceef14cf6bc48986891f33a86b92c685de8cea4d"
+   }
+  ]
+ }
+}

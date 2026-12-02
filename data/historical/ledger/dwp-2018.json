@@ -1,0 +1,37 @@
+{
+  "id": "dwp-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "entertainment.kompas.com",
+    "url": "https://entertainment.kompas.com/read/2018/11/26/210439010/dwpx-2018-umumkan-daftar-penampil-untuk-fase-ketiga",
+    "title": "DWPX 2018 Umumkan Daftar Penampil untuk Fase Ketiga",
+    "publisher": "Kompas.com",
+    "published": "2018-11-26",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "cf4afe83e6c68712384d31c3e2f8ef78d8e4772d2260ce91050ffe1b50ede375",
+    "bytes": 2349
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-12-07..2018-12-09",
+    "evidence": "https://www.bandwagon.asia/articles/dwpx-a-3-night-edm-epic-festival-report",
+    "published": "2018-12-13"
+  },
+  "note": "A phase-three announcement (in Indonesian) for the tenth edition in Bali that names some headliners and some local acts, without days; most of the roughly 70 billed acts are not in it.",
+  "verified": {
+    "billings": 17,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,454 @@
+{
+ "id": "ozora-2023",
+ "festivalId": "ozora",
+ "name": "O.Z.O.R.A. Festival 2023",
+ "year": 2023,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-07-31",
+   "label": "Monday"
+  },
+  {
+   "day": 2,
+   "date": "2023-08-01",
+   "label": "Tuesday"
+  },
+  {
+   "day": 3,
+   "date": "2023-08-02",
+   "label": "Wednesday"
+  },
+  {
+   "day": 4,
+   "date": "2023-08-03",
+   "label": "Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2023-08-04",
+   "label": "Friday"
+  },
+  {
+   "day": 6,
+   "date": "2023-08-05",
+   "label": "Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2023-08-06",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "ozora-2023:total-eclipse",
+   "name": "Total Eclipse",
+   "key": "total-eclipse",
+   "performers": [
+    "total-eclipse"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:juno-reactor",
+   "name": "Juno Reactor",
+   "key": "juno-reactor",
+   "performers": [
+    "juno-reactor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:etnica",
+   "name": "Etnica",
+   "key": "etnica",
+   "performers": [
+    "etnica"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:eat-static",
+   "name": "Eat Static",
+   "key": "eat-static",
+   "performers": [
+    "eat-static"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:xenomorph",
+   "name": "Xenomorph",
+   "key": "xenomorph",
+   "performers": [
+    "xenomorph"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:space-cat",
+   "name": "Space Cat",
+   "key": "space-cat",
+   "performers": [
+    "space-cat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:oforia",
+   "name": "Oforia",
+   "key": "oforia",
+   "performers": [
+    "oforia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:vlastur-band",
+   "name": "Vlastur Band",
+   "key": "vlastur-band",
+   "performers": [
+    "vlastur-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:superluminal",
+   "name": "Superluminal",
+   "key": "superluminal",
+   "performers": [
+    "superluminal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:galactic-explorers",
+   "name": "Galactic Explorers",
+   "key": "galactic-explorers",
+   "performers": [
+    "galactic-explorers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:humanoids",
+   "name": "Humanoids",
+   "key": "humanoids",
+   "performers": [
+    "humanoids"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:florescence",
+   "name": "Florescence",
+   "key": "florescence",
+   "performers": [
+    "florescence"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:alienatic",
+   "name": "Alienatic",
+   "key": "alienatic",
+   "performers": [
+    "alienatic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:digital-hippie",
+   "name": "Digital Hippie",
+   "key": "digital-hippie",
+   "performers": [
+    "digital-hippie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:shenanigan",
+   "name": "Shenanigan",
+   "key": "shenanigan",
+   "performers": [
+    "shenanigan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:farebi-jalebi",
+   "name": "Farebi Jalebi",
+   "key": "farebi-jalebi",
+   "performers": [
+    "farebi-jalebi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:petran",
+   "name": "Petran",
+   "key": "petran",
+   "performers": [
+    "petran"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:gappeq",
+   "name": "Gappeq",
+   "key": "gappeq",
+   "performers": [
+    "gappeq"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:ik-n",
+   "name": "Ikøn",
+   "key": "ik-n",
+   "performers": [
+    "ik-n"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:eritas",
+   "name": "Eritas",
+   "key": "eritas",
+   "performers": [
+    "eritas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:e-clip",
+   "name": "E-Clip",
+   "key": "e-clip",
+   "performers": [
+    "e-clip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:dj-nuky",
+   "name": "Dj Nuky",
+   "key": "dj-nuky",
+   "performers": [
+    "dj-nuky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:alta",
+   "name": "Alta",
+   "key": "alta",
+   "performers": [
+    "alta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:dekel",
+   "name": "Dekel",
+   "key": "dekel",
+   "performers": [
+    "dekel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:uncharted-territory",
+   "name": "Uncharted Territory",
+   "key": "uncharted-territory",
+   "performers": [
+    "uncharted-territory"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:earthspace",
+   "name": "Earthspace",
+   "key": "earthspace",
+   "performers": [
+    "earthspace"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:yudhisthira",
+   "name": "Yudhisthira",
+   "key": "yudhisthira",
+   "performers": [
+    "yudhisthira"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:sensient",
+   "name": "Sensient",
+   "key": "sensient",
+   "performers": [
+    "sensient"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:hypogeo",
+   "name": "Hypogeo",
+   "key": "hypogeo",
+   "performers": [
+    "hypogeo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:evil-oil-man",
+   "name": "Evil Oil Man",
+   "key": "evil-oil-man",
+   "performers": [
+    "evil-oil-man"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:krumelur",
+   "name": "Krumelur",
+   "key": "krumelur",
+   "performers": [
+    "krumelur"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:airi",
+   "name": "Airi",
+   "key": "airi",
+   "performers": [
+    "airi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:shred-er",
+   "name": "Shred’Er",
+   "key": "shred-er",
+   "performers": [
+    "shred-er"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:purple-shapes",
+   "name": "Purple Shapes",
+   "key": "purple-shapes",
+   "performers": [
+    "purple-shapes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:oxyflux",
+   "name": "Oxyflux",
+   "key": "oxyflux",
+   "performers": [
+    "oxyflux"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:koxbox",
+   "name": "Koxbox",
+   "key": "koxbox",
+   "performers": [
+    "koxbox"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:undercover-babas",
+   "name": "Undercover Babas",
+   "key": "undercover-babas",
+   "performers": [
+    "undercover-babas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:dickster",
+   "name": "Dickster",
+   "key": "dickster",
+   "performers": [
+    "dickster"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:regan",
+   "name": "Regan",
+   "key": "regan",
+   "performers": [
+    "regan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:tristan",
+   "name": "Tristan",
+   "key": "tristan",
+   "performers": [
+    "tristan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2023:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "mixenet.bigxhost.hu",
+   "url": "https://mixenet.bigxhost.hu/egyeb/fesztivalok-2023-idopontok-fellepok-jegyek/",
+   "title": "Fesztiválok 2023: időpontok, fellépők, jegyek",
+   "publisher": "BigX Podcast & Music",
+   "published": "2023-07-25",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "9ceca3bc14eed562031629880a8217d0a02b63fb8393f3e53fdaa6e38afe82c8",
+   "bytes": 883
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://mixenet.bigxhost.hu/egyeb/fesztivalok-2023-idopontok-fellepok-jegyek/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "9ceca3bc14eed562031629880a8217d0a02b63fb8393f3e53fdaa6e38afe82c8"
+   }
+  ]
+ }
+}

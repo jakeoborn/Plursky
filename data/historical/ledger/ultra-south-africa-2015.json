@@ -1,0 +1,39 @@
+{
+  "id": "ultra-south-africa-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "billboard.com",
+    "url": "https://www.billboard.com/music/music-news/ultra-south-africa-2015-lineup-6436742/",
+    "title": "Ultra South Africa 2015 Lineup: Hardwell, Armin van Buuren, Axwell ^ Ingrosso & More",
+    "publisher": "Billboard",
+    "published": "2015-01-14",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "bbb36129979f7e47a0dd9369632399f4c0d8699fce0f7caa774d023ca0cf6b0e",
+    "bytes": 2151
+  },
+  "printed": {
+    "days": {
+      "1": "Feb. 14"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-south-africa",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-02-14..2015-02-14",
+    "evidence": "https://www.zkhiphani.co.za/spotted-ultra-festival-joburg/",
+    "published": "2015-02-19"
+  },
+  "note": "The final lineup as announced on 14 January 2015 for Cape Town and Johannesburg together, without stages; the article does not say which acts played only one city, and later changes are not shown. The list's \"DVVBS\" is read as DVBBS, as the article spells it above.",
+  "verified": {
+    "billings": 52,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

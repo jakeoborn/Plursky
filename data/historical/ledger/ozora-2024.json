@@ -1,0 +1,44 @@
+{
+  "id": "ozora-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "psychedelicmagazine.org",
+    "url": "https://psychedelicmagazine.org/ozora-festival-2024-line-up-is-out/",
+    "title": "Ozora Festival 2024 Line-Up is Out!",
+    "publisher": "Psychedelic Magazine",
+    "published": "2023-12-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "1b2b4d21d2f6be7ca49573943148e937c4e0647beb76f45972d7e67ac2454407",
+    "bytes": 3743
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-07-26..2024-08-06",
+    "evidence": "https://www.radiomof.mk/video-20-izdanie-na-muzichkiot-festival-ozora/",
+    "published": "2024-08-08"
+  },
+  "note": "The first lineup announcement by stage, without days, with more acts still to be announced; \"SUBSET SQUAZOID\" is printed as one entry and is listed as the two acts Subset and Squazoid.",
+  "verified": {
+    "billings": 190,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Ozora Stage",
+    "Dragon Nest",
+    "The Dome",
+    "Pumpui",
+    "Visium Garden",
+    "Cooking Groove"
+  ],
+  "dropped": []
+}

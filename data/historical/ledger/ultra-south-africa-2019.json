@@ -1,0 +1,44 @@
+{
+  "id": "ultra-south-africa-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "bizcommunity.com",
+    "url": "https://www.bizcommunity.com/Article/196/480/187922.html",
+    "title": "Full line-up times announced for Ultra SA 2019",
+    "publisher": "Bizcommunity",
+    "published": "2019-02-28",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "67030247dc08ffb57bf80108e7847811e7ffd7e9fb2a562ee7fd096f435ad3b5",
+    "bytes": 2212
+  },
+  "printed": {
+    "days": {
+      "1": "2 March"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-south-africa",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-03-02..2019-03-02",
+    "evidence": "https://capetownatnight.co.za/2019/03/ultra-south-africa-2019-smashes-attendance-records/",
+    "published": "2019-03-05"
+  },
+  "note": "Published two days before the Johannesburg show; it names acts per stage but ends each list with \"and many more\", so the lineup is partial. Cape Town-only acts are left out; later changes are not shown.",
+  "verified": {
+    "billings": 23,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Resistance",
+    "Samsung Galaxy",
+    "Until Until"
+  ],
+  "dropped": []
+}
