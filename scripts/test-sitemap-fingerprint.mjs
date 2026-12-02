@@ -100,6 +100,27 @@ function expectNone(label, mutant, mutDS) {
   else fail(`${label} → moved ${got.length} url(s) (${got.join(', ')}) but is not rendered`);
 }
 
+// ── 0. The parser is an input too ─────────────────────────────────────
+// The real failure, replayed: before the cross-month parser, VELD 2027's
+// "Jul 30 – Aug 1, 2027" read as nothing. Teaching the parser that string
+// added JSON-LD start/endDate, the Upcoming chip and the hotel checkin, with
+// the `dates` string untouched, and the page's lastmod stayed frozen. Undo
+// the parse for VELD alone: its fingerprint must move, and nothing else's.
+// (isPast is false both ways and VELD has no embeds window to move through,
+// so without `span` in the hash this check fails; mutating a festival with
+// embeds would pass through embedWindowStart instead, vacuously.)
+{
+  const id = 'veld-2027';
+  const e = REG.find(x => x.config.id === id);
+  if (!e || !eventDates(e.config)) fail(`${id} is missing or unparsed; the parser check has no fixture`);
+  else {
+    const d = { ...deps(), eventDates: (cfg) => cfg.id === id ? null : eventDates(cfg) };
+    const got = REG.filter(x => festivalFingerprint(x, d) !== base.get(x.config.id)).map(x => x.config.id);
+    if (got.length === 1 && got[0] === id) pass(`parsed span (same string, parser change) → moved ${id} only`);
+    else fail(`parsed span → expected only ${id}, moved ${got.length ? got.join(', ') : 'nothing'}`);
+  }
+}
+
 // ── 1. Render-driving field classes: each moves exactly its own festival ──
 console.log('▸ Render-driving fields move exactly one url');
 

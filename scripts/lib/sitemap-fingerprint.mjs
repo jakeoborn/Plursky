@@ -171,6 +171,11 @@ export function fingerprintInput(entry, { DS, scheduleActs, eventDates, TODAY, t
     // calendar alone. That IS a change a crawler sees, so it belongs in the
     // fingerprint — and it is precisely why the comparison is strict-only.
     isPast: d ? d.end < TODAY : false,
+    // The parsed run, not just the printed string: JSON-LD start/endDate, the
+    // status chip and the hotel checkin/checkout all render from it, so a
+    // parser change that newly reads a string (VELD 2027's cross-month range)
+    // moves the page with no edit to `dates`.
+    span: d ? [d.start, d.end] : null,
     artists: [...new Set((ds.artists || []).map(a => a.name).filter(Boolean))].sort((a, b) => a.localeCompare(b)),
     // PRESENCE of coordinates, not their values. The product note's map clause
     // renders only when EVERY stage can be placed, so gaining or losing a
