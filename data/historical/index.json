@@ -3540,6 +3540,211 @@
    }
   },
   {
+   "id": "electric-forest-2025",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2025",
+   "year": 2025,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mlive.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-19",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-20",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2025-06-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 16,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2024",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2024",
+   "year": 2024,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "upnorthlive.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-06-20",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2024-06-21",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2024-06-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2024-06-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 15,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2023",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2023",
+   "year": 2023,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "grooveist.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-22",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-23",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2023-06-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 28,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2022",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2022",
+   "year": 2022,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "exronmusic.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-23",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-24",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2022-06-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2022-06-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 118,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-forest-2019",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2019",
+   "year": 2019,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "liveforlivemusic.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-06-27",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2019-06-28",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2019-06-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2019-06-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 31,
+    "sets": 0
+   }
+  },
+  {
    "id": "electric-forest-2016",
    "festivalId": "electric-forest",
    "festivalName": "Electric Forest",
@@ -4483,6 +4688,205 @@
    }
   },
   {
+   "id": "lightning-in-a-bottle-2025",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2025",
+   "year": 2025,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "liveforlivemusic.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-05-21",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2025-05-22",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2025-05-23",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2025-05-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2025-05-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 69,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2024",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2024",
+   "year": 2024,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "variety.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-05-22",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2024-05-23",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2024-05-24",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2024-05-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2024-05-26",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2024-05-27",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 70,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2023",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2023",
+   "year": 2023,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "brooklynvegan.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-05-24",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2023-05-25",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2023-05-26",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2023-05-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2023-05-28",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2023-05-29",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 74,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2022",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2022",
+   "year": 2022,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "festivalsquad.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-05-25",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2022-05-26",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2022-05-27",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2022-05-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2022-05-29",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2022-05-30",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 70,
+    "sets": 0
+   }
+  },
+  {
    "id": "lightning-in-a-bottle-2019",
    "festivalId": "lightning-in-a-bottle",
    "festivalName": "Lightning in a Bottle",
@@ -4557,6 +4961,374 @@
     "stages": 10,
     "artists": 214,
     "sets": 224
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2017",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2017",
+   "year": 2017,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-05-24",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2017-05-25",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2017-05-26",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2017-05-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2017-05-28",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2017-05-29",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 104,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2016",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2016",
+   "year": 2016,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "laweekly.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-05-25",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2016-05-26",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2016-05-27",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2016-05-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2016-05-29",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2016-05-30",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 70,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2015",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2015",
+   "year": 2015,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "ocweekly.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-05-21",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2015-05-22",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2015-05-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2015-05-24",
+     "label": "Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2015-05-25",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 72,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2014",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2014",
+   "year": 2014,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "music.mxdwn.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-05-22",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2014-05-23",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2014-05-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2014-05-25",
+     "label": "Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2014-05-26",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 70,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2013",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2013",
+   "year": 2013,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "sfstation.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-07-11",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2013-07-12",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2013-07-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2013-07-14",
+     "label": "Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2013-07-15",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 64,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2012",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2012",
+   "year": 2012,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Music Festival Wizard",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-05-24",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2012-05-25",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2012-05-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2012-05-27",
+     "label": "Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2012-05-28",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 64,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2011",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2011",
+   "year": 2011,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Consequence",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-05-27",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2011-05-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2011-05-29",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2011-05-30",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 67,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2010",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2010",
+   "year": 2010,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "theuntz.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-05-28",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2010-05-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2010-05-30",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2010-05-31",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 78,
+    "sets": 0
    }
   },
   {
@@ -5331,6 +6103,150 @@
    "counts": {
     "stages": 0,
     "artists": 66,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2025",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2025",
+   "year": 2025,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-09-19",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-09-20",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-09-21",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 179,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2024",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2024",
+   "year": 2024,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-09-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-09-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-09-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 180,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2023",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2023",
+   "year": 2023,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-09-22",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-09-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-09-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 175,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2022",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2022",
+   "year": 2022,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-09-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-09-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-09-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 160,
     "sets": 0
    }
   },
@@ -6585,6 +7501,114 @@
    }
   },
   {
+   "id": "primavera-sound-2025",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2025",
+   "year": 2025,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-05",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-06",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-07",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 14,
+    "artists": 204,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2024",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2024",
+   "year": 2024,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-05-30",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2024-05-31",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2024-06-01",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 122,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2023",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2023",
+   "year": 2023,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-01",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-02",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-03",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 15,
+    "artists": 243,
+    "sets": 0
+   }
+  },
+  {
    "id": "primavera-sound-2019",
    "festivalId": "primavera-sound",
    "festivalName": "Primavera Sound",
@@ -6765,6 +7789,78 @@
    }
   },
   {
+   "id": "primavera-sound-2014",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2014",
+   "year": 2014,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "stereogum.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-05-29",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2014-05-30",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2014-05-31",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 144,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2013",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2013",
+   "year": 2013,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-05-23",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2013-05-24",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2013-05-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 127,
+    "sets": 0
+   }
+  },
+  {
    "id": "primavera-sound-2012",
    "festivalId": "primavera-sound",
    "festivalName": "Primavera Sound",
@@ -6793,6 +7889,78 @@
     "stages": 10,
     "artists": 179,
     "sets": 191
+   }
+  },
+  {
+   "id": "primavera-sound-2011",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2011",
+   "year": 2011,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "altafidelidad.org",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-05-26",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2011-05-27",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2011-05-28",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 153,
+    "sets": 0
+   }
+  },
+  {
+   "id": "primavera-sound-2010",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2010",
+   "year": 2010,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "altafidelidad.org",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-05-27",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2010-05-28",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2010-05-29",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 109,
+    "sets": 0
    }
   },
   {
@@ -7084,6 +8252,114 @@
    }
   },
   {
+   "id": "sonar-2025",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2025",
+   "year": 2025,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thepartae.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-12",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-13",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-14",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 117,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2024",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2024",
+   "year": 2024,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "elperiodico.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-06-13",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2024-06-14",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2024-06-15",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 112,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2023",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2023",
+   "year": 2023,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "highxtar.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-15",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-16",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-17",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 114,
+    "sets": 0
+   }
+  },
+  {
    "id": "sonar-2022",
    "festivalId": "sonar",
    "festivalName": "Sónar Barcelona",
@@ -7256,6 +8532,222 @@
     "stages": 9,
     "artists": 116,
     "sets": 118
+   }
+  },
+  {
+   "id": "sonar-2015",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2015",
+   "year": 2015,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "hennesy.cc",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-06-18",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2015-06-19",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2015-06-20",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 143,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2014",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2014",
+   "year": 2014,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "altafidelidad.org",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-06-12",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2014-06-13",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2014-06-14",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 141,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2013",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2013",
+   "year": 2013,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-06-13",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2013-06-14",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2013-06-15",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 123,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2012",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2012",
+   "year": 2012,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-06-14",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2012-06-15",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2012-06-16",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 116,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2011",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2011",
+   "year": 2011,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-06-16",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2011-06-17",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2011-06-18",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 101,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sonar-2010",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2010",
+   "year": 2010,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "altafidelidad.org",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-06-17",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2010-06-18",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2010-06-19",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 127,
+    "sets": 0
    }
   },
   {
@@ -7576,6 +9068,327 @@
    "counts": {
     "stages": 0,
     "artists": 187,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2017",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2017",
+   "year": 2017,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "eFestivals",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-08-09",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2017-08-10",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2017-08-11",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2017-08-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2017-08-13",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2017-08-14",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2017-08-15",
+     "label": "Tuesday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 142,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2016",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2016",
+   "year": 2016,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-08-10",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2016-08-11",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2016-08-12",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2016-08-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2016-08-14",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2016-08-15",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2016-08-16",
+     "label": "Tuesday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 192,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2015",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2015",
+   "year": 2015,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "eFestivals",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-08-10",
+     "label": "Monday"
+    },
+    {
+     "day": 2,
+     "date": "2015-08-11",
+     "label": "Tuesday"
+    },
+    {
+     "day": 3,
+     "date": "2015-08-12",
+     "label": "Wednesday"
+    },
+    {
+     "day": 4,
+     "date": "2015-08-13",
+     "label": "Thursday"
+    },
+    {
+     "day": 5,
+     "date": "2015-08-14",
+     "label": "Friday"
+    },
+    {
+     "day": 6,
+     "date": "2015-08-15",
+     "label": "Saturday"
+    },
+    {
+     "day": 7,
+     "date": "2015-08-16",
+     "label": "Sunday"
+    },
+    {
+     "day": 8,
+     "date": "2015-08-17",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 185,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2014",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2014",
+   "year": 2014,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-08-11",
+     "label": "Monday"
+    },
+    {
+     "day": 2,
+     "date": "2014-08-12",
+     "label": "Tuesday"
+    },
+    {
+     "day": 3,
+     "date": "2014-08-13",
+     "label": "Wednesday"
+    },
+    {
+     "day": 4,
+     "date": "2014-08-14",
+     "label": "Thursday"
+    },
+    {
+     "day": 5,
+     "date": "2014-08-15",
+     "label": "Friday"
+    },
+    {
+     "day": 6,
+     "date": "2014-08-16",
+     "label": "Saturday"
+    },
+    {
+     "day": 7,
+     "date": "2014-08-17",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 2,
+    "artists": 79,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2013",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2013",
+   "year": 2013,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "eFestivals",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-08-07",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2013-08-08",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2013-08-09",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2013-08-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2013-08-11",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 99,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2012",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2012",
+   "year": 2012,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jatekok.hu",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-08-08",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2012-08-09",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2012-08-10",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2012-08-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2012-08-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 160,
     "sets": 0
    }
   },
@@ -9494,6 +11307,387 @@
    "counts": {
     "stages": 3,
     "artists": 64,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2025",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2025",
+   "year": 2025,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "technoszene.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 49,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2024",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2024",
+   "year": 2024,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "swp.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-09-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-09-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-09-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 164,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2023",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2023",
+   "year": 2023,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "yagaloo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-11",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 236,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2022",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2022",
+   "year": 2022,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "swp.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-03",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-06-05",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 17,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2019",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2019",
+   "year": 2019,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "djmag.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-06-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-06-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-06-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 93,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2018",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2018",
+   "year": 2018,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-06-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-06-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-06-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 88,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2017",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2017",
+   "year": 2017,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-06-02",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-06-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-06-04",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2016",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2016",
+   "year": 2016,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-06-03",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-06-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2016-06-05",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 32,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2015",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2015",
+   "year": 2015,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-06-05",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-06-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-06-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 89,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2014",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2014",
+   "year": 2014,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "stadtleben.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-05-31",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-06-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 15,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2013",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2013",
+   "year": 2013,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-06-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 13,
     "sets": 0
    }
   }

@@ -1,0 +1,42 @@
+{
+  "id": "electric-forest-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "liveforlivemusic.com",
+    "url": "https://liveforlivemusic.com/news/electric-forest-2019-lineup/",
+    "title": "Electric Forest Announces 2019 Lineup Featuring The String Cheese Incident, STS9, Pigeons Playing Ping Pong, & More",
+    "publisher": "Live For Live Music",
+    "published": "2018-12-04",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "be1c7ec97ced012aeebff5153d57dfc3d5ecab279b15876f4facfcedec7bca6e",
+    "bytes": 1645
+  },
+  "printed": {
+    "days": {
+      "1": "on Thursday",
+      "2": "on Friday",
+      "3": "on Saturday",
+      "4": "on Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-forest",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-06-27..2019-06-30",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
+    "published": "2026-11-04T04:09:15Z rev 1383684089"
+  },
+  "note": "Live For Live Music's report of the lineup announced on 4 December 2018: it names the headliner of each day and about 30 other acts with no day; the rest of the lineup and later changes are not shown.",
+  "verified": {
+    "billings": 31,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

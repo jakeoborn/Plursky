@@ -1,0 +1,47 @@
+{
+  "id": "world-club-dome-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "technoszene.com",
+    "url": "https://www.technoszene.com/world-club-dome-2025-timetable/2025/06/02/",
+    "title": "World Club Dome 2025: Timetable",
+    "publisher": "technoszene.com",
+    "published": "2025-06-02",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "6a20126453568eaae29a67ffd1bb7f753af5556bbb2f3c0cb30016fefecba0f1",
+    "bytes": 4433
+  },
+  "printed": {
+    "days": {
+      "1": "Freitag",
+      "2": "Samstag",
+      "3": "Sonntag"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "world-club-dome",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-06-06..2025-06-08",
+    "evidence": "https://nordevents.net/live/festivals/world-club-dome-zieht-zehntausende-an/",
+    "published": "2025-06-10"
+  },
+  "note": "A German article on the official timetable, published four days before the Moon Edition; it names the main acts on five stages for each day, not the full lineup of about 250 artists. Where it prints a stage two ways (Pool Sessions Stage / Pool Sessions, Outdoor Mainstage / Outdoor Stage) the first name is used; set times are not taken.",
+  "verified": {
+    "billings": 49,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Forest Stage",
+    "Zombie Stage",
+    "Pool Sessions Stage",
+    "Outdoor Mainstage",
+    "Indoor Mainstage"
+  ],
+  "dropped": []
+}

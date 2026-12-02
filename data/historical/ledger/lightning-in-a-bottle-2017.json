@@ -1,0 +1,42 @@
+{
+  "id": "lightning-in-a-bottle-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2017/01/23/lightning-in-a-bottle-2017-lineup/",
+    "title": "Lightning in a Bottle 2017 || Lineup Announced!",
+    "publisher": "EDM Identity",
+    "published": "2017-01-23",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "264f98cb1a2c2ce660d94ee1f0fbbb808d4dae527a13bd34e9d490c051bc07ea",
+    "bytes": 3370
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-05-24..2017-05-29",
+    "evidence": "https://edmidentity.com/2017/06/06/lightning-in-a-bottle-2017-event-review/",
+    "published": "2017-06-06"
+  },
+  "note": "The lineup by stage as announced on 23 January 2017 for the four music stages, with no days; later changes are not shown. The Great American Talent Show, a contest rather than an act, is left out, and the last Grand Artique entry is kept as printed.",
+  "verified": {
+    "billings": 104,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Lightning",
+    "Thunder",
+    "Woogie",
+    "Grand Artique"
+  ],
+  "dropped": []
+}

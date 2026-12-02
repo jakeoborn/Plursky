@@ -1,0 +1,849 @@
+{
+ "id": "world-club-dome-2018",
+ "festivalId": "world-club-dome",
+ "name": "World Club Dome 2018",
+ "year": 2018,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-06-01",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-06-02",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2018-06-03",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "world-club-dome-2018:adriatique",
+   "name": "ADRIATIQUE",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:afrojack",
+   "name": "AFROJACK",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:aka-aka",
+   "name": "AKA AKA",
+   "key": "aka-aka",
+   "performers": [
+    "aka-aka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:alle-farben",
+   "name": "ALLE FARBEN",
+   "key": "alle-farben",
+   "performers": [
+    "alle-farben"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:angerfist",
+   "name": "ANGERFIST",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:anna",
+   "name": "ANNA",
+   "key": "anna",
+   "performers": [
+    "anna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:axwell-ingrosso",
+   "name": "AXWELL /\\ INGROSSO",
+   "key": "axwell-ingrosso",
+   "performers": [
+    "axwell-ingrosso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:bebo",
+   "name": "BEBO",
+   "key": "bebo",
+   "performers": [
+    "bebo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:ben-klock",
+   "name": "BEN KLOCK",
+   "key": "ben-klock",
+   "performers": [
+    "ben-klock"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:black-coffee",
+   "name": "BLACK COFFEE",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:boehm",
+   "name": "BOEHM",
+   "key": "boehm",
+   "performers": [
+    "boehm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:boris-brejcha",
+   "name": "BORIS BREJCHA",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:brennan-heart",
+   "name": "BRENNAN HEART",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:butch",
+   "name": "BUTCH",
+   "key": "butch",
+   "performers": [
+    "butch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:charlotte-de-witte",
+   "name": "CHARLOTTE DE WITTE",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:cheat-codes",
+   "name": "CHEAT CODES",
+   "key": "cheat-codes",
+   "performers": [
+    "cheat-codes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:coone",
+   "name": "COONE",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:curbi",
+   "name": "CURBI",
+   "key": "curbi",
+   "performers": [
+    "curbi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:da-tweekaz",
+   "name": "DA TWEEKAZ",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:dannic",
+   "name": "DANNIC",
+   "key": "dannic",
+   "performers": [
+    "dannic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:deadly-guns",
+   "name": "DEADLY GUNS",
+   "key": "deadly-guns",
+   "performers": [
+    "deadly-guns"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:dimitri-vegas-and-like-mike",
+   "name": "DIMITRI VEGAS & LIKE MIKE",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:deorro",
+   "name": "DEORRO",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:dj-hel",
+   "name": "DJ HEL",
+   "key": "dj-hel",
+   "performers": [
+    "dj-hel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:don-diablo",
+   "name": "DON DIABLO",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:drunken-masters-b2b-eskei83",
+   "name": "DRUNKEN MASTERS B2B ESKEI83",
+   "key": "drunken-masters-b2b-eskei83",
+   "performers": [
+    "drunken-masters",
+    "eskei83"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:e-force",
+   "name": "E-FORCE",
+   "key": "e-force",
+   "performers": [
+    "e-force"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:evilactivities",
+   "name": "EVILACTIVITIES",
+   "key": "evilactivities",
+   "performers": [
+    "evilactivities"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:einmusik",
+   "name": "EINMUSIK",
+   "key": "einmusik",
+   "performers": [
+    "einmusik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:eric-prydz",
+   "name": "ERIC PRYDZ",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:fabio-and-moon",
+   "name": "FABIO & MOON",
+   "key": "fabio-and-moon",
+   "performers": [
+    "fabio-and-moon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:frontliner",
+   "name": "FRONTLINER",
+   "key": "frontliner",
+   "performers": [
+    "frontliner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:garmiani",
+   "name": "GARMIANI",
+   "key": "garmiani",
+   "performers": [
+    "garmiani"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:gestort-aber-geil",
+   "name": "GESTÖRT ABER GEIL",
+   "key": "gestort-aber-geil",
+   "performers": [
+    "gestort-aber-geil"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:grandtheft",
+   "name": "GRANDTHEFT",
+   "key": "grandtheft",
+   "performers": [
+    "grandtheft"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:hosh",
+   "name": "HOSH",
+   "key": "hosh",
+   "performers": [
+    "hosh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:karol-tip",
+   "name": "KAROL TIP",
+   "key": "karol-tip",
+   "performers": [
+    "karol-tip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:kayzo",
+   "name": "KAYZO",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:king-arthur",
+   "name": "KING ARTHUR",
+   "key": "king-arthur",
+   "performers": [
+    "king-arthur"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:klangkarussell",
+   "name": "KLANGKARUSSELL",
+   "key": "klangkarussell",
+   "performers": [
+    "klangkarussell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:kolsch",
+   "name": "KÖLSCH",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:le-shuuk",
+   "name": "LE SHUUK",
+   "key": "le-shuuk",
+   "performers": [
+    "le-shuuk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:len-faki",
+   "name": "LEN FAKI",
+   "key": "len-faki",
+   "performers": [
+    "len-faki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:lost-frequencies",
+   "name": "LOST FREQUENCIES",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:lucas-and-steve",
+   "name": "LUCAS & STEVE",
+   "key": "lucas-and-steve",
+   "performers": [
+    "lucas-and-steve"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:luciano",
+   "name": "LUCIANO",
+   "key": "luciano",
+   "performers": [
+    "luciano"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:mandy",
+   "name": "MANDY",
+   "key": "mandy",
+   "performers": [
+    "mandy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:marnik",
+   "name": "MARNIK",
+   "key": "marnik",
+   "performers": [
+    "marnik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:martin-garrix",
+   "name": "MARTIN GARRIX",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:matroda",
+   "name": "MATRODA",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:maurice-west",
+   "name": "MAURICE WEST",
+   "key": "maurice-west",
+   "performers": [
+    "maurice-west"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:mike-williams",
+   "name": "MIKE WILLIAMS",
+   "key": "mike-williams",
+   "performers": [
+    "mike-williams"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:mc-dl",
+   "name": "MC DL",
+   "key": "mc-dl",
+   "performers": [
+    "mc-dl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:mc-tha-watcher",
+   "name": "MC THA WATCHER",
+   "key": "mc-tha-watcher",
+   "performers": [
+    "mc-tha-watcher"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:miss-k8",
+   "name": "MISS K8",
+   "key": "miss-k8",
+   "performers": [
+    "miss-k8"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:moksi",
+   "name": "MOKSI",
+   "key": "moksi",
+   "performers": [
+    "moksi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:monoloc",
+   "name": "MONOLOC",
+   "key": "monoloc",
+   "performers": [
+    "monoloc"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:neelix",
+   "name": "NEELIX",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:nervo",
+   "name": "NERVO",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:nicky-romero",
+   "name": "NICKY ROMERO",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:noise-cans",
+   "name": "NOISE CANS",
+   "key": "noise-cans",
+   "performers": [
+    "noise-cans"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:noisecontrollers",
+   "name": "NOISECONTROLLERS",
+   "key": "noisecontrollers",
+   "performers": [
+    "noisecontrollers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:oliver-schories",
+   "name": "OLIVER SCHORIES",
+   "key": "oliver-schories",
+   "performers": [
+    "oliver-schories"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:paul-kalkbrenner",
+   "name": "PAUL KALKBRENNER",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:pendulum-dj-set",
+   "name": "PENDULUM (DJ SET)",
+   "key": "pendulum-dj-set",
+   "performers": [
+    "pendulum-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:plastik-funk",
+   "name": "PLASTIK FUNK",
+   "key": "plastik-funk",
+   "performers": [
+    "plastik-funk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:popof",
+   "name": "POPOF",
+   "key": "popof",
+   "performers": [
+    "popof"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:recondite",
+   "name": "RECONDITE",
+   "key": "recondite",
+   "performers": [
+    "recondite"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:robin-schulz",
+   "name": "ROBIN SCHULZ",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:saico",
+   "name": "SAICO",
+   "key": "saico",
+   "performers": [
+    "saico"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:sam-feldt",
+   "name": "SAM FELDT",
+   "key": "sam-feldt",
+   "performers": [
+    "sam-feldt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:san-holo",
+   "name": "SAN HOLO",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:solomun",
+   "name": "SOLOMUN",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:steve-aoki",
+   "name": "STEVE AOKI",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:steve-norton",
+   "name": "STEVE NORTON",
+   "key": "steve-norton",
+   "performers": [
+    "steve-norton"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:sven-vath",
+   "name": "SVEN VÄTH",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:tha-playah",
+   "name": "THA PLAYAH",
+   "key": "tha-playah",
+   "performers": [
+    "tha-playah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:third-party",
+   "name": "THIRD PARTY",
+   "key": "third-party",
+   "performers": [
+    "third-party"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:throttle",
+   "name": "THROTTLE",
+   "key": "throttle",
+   "performers": [
+    "throttle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:tiesto",
+   "name": "TIËSTO",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:timmy-trumpet",
+   "name": "TIMMY TRUMPET",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:toby-green",
+   "name": "TOBY GREEN",
+   "key": "toby-green",
+   "performers": [
+    "toby-green"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:vini-vici",
+   "name": "VINI VICI",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:wasted-penguinz",
+   "name": "WASTED PENGUINZ",
+   "key": "wasted-penguinz",
+   "performers": [
+    "wasted-penguinz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:yellow-claw",
+   "name": "YELLOW CLAW",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2018:zonderling",
+   "name": "ZONDERLING",
+   "key": "zonderling",
+   "performers": [
+    "zonderling"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dance-charts.de",
+   "url": "https://www.dance-charts.de/201804289979/world-club-dome-2018-line-up-infos-gewinnspiel",
+   "title": "WORLD CLUB DOME 2018 » [Line-Up, Infos & Gewinnspiel]",
+   "publisher": "Dance-Charts",
+   "published": "2018-04-28",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b971caf5bbaea56de02bbb893a9253dd724e4177394eff121192f2643d15a75a",
+   "bytes": 4158
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.dance-charts.de/201804289979/world-club-dome-2018-line-up-infos-gewinnspiel",
+    "fetchedAt": "2026-11-27",
+    "sha256": "b971caf5bbaea56de02bbb893a9253dd724e4177394eff121192f2643d15a75a"
+   }
+  ]
+ }
+}

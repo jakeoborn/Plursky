@@ -1,0 +1,37 @@
+{
+  "id": "world-club-dome-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dance-charts.de",
+    "url": "https://www.dance-charts.de/201804289979/world-club-dome-2018-line-up-infos-gewinnspiel",
+    "title": "WORLD CLUB DOME 2018 » [Line-Up, Infos & Gewinnspiel]",
+    "publisher": "Dance-Charts",
+    "published": "2018-04-28",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "b971caf5bbaea56de02bbb893a9253dd724e4177394eff121192f2643d15a75a",
+    "bytes": 4158
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "world-club-dome",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-06-01..2018-06-03",
+    "evidence": "https://www.dance-charts.de/2018061810157/world-club-dome-2018-review",
+    "published": "2018-06-18"
+  },
+  "note": "The lineup of the Hollywood Edition as announced up to 28 April 2018 (\"bisher veröffentlicht\"), printed A to Z without days or stages; acts added later are not shown. E-FORCE and EVILACTIVITIES are printed without a dot between them and are listed as two acts.",
+  "verified": {
+    "billings": 88,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

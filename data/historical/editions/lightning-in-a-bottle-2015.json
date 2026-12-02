@@ -1,0 +1,714 @@
+{
+ "id": "lightning-in-a-bottle-2015",
+ "festivalId": "lightning-in-a-bottle",
+ "name": "Lightning in a Bottle 2015",
+ "year": 2015,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-05-21",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2015-05-22",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2015-05-23",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2015-05-24",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2015-05-25",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lightning-in-a-bottle-2015:flume",
+   "name": "Flume",
+   "key": "flume",
+   "performers": [
+    "flume"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:sbtrkt",
+   "name": "SBTRKT",
+   "key": "sbtrkt",
+   "performers": [
+    "sbtrkt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:odesza",
+   "name": "Odesza",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:tycho",
+   "name": "Tycho",
+   "key": "tycho",
+   "performers": [
+    "tycho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:griz",
+   "name": "GRiZ",
+   "key": "griz",
+   "performers": [
+    "griz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:panda-bear",
+   "name": "Panda Bear",
+   "key": "panda-bear",
+   "performers": [
+    "panda-bear"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:lucent-dossier-experience",
+   "name": "Lucent Dossier Experience",
+   "key": "lucent-dossier-experience",
+   "performers": [
+    "lucent-dossier-experience"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:alunageorge",
+   "name": "AlunaGeorge",
+   "key": "alunageorge",
+   "performers": [
+    "alunageorge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:the-opiuo-band",
+   "name": "The Opiuo Band",
+   "key": "the-opiuo-band",
+   "performers": [
+    "the-opiuo-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:polica",
+   "name": "Polica",
+   "key": "polica",
+   "performers": [
+    "polica"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:snakehips",
+   "name": "Snakehips",
+   "key": "snakehips",
+   "performers": [
+    "snakehips"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:bakermat",
+   "name": "Bakermat",
+   "key": "bakermat",
+   "performers": [
+    "bakermat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:sohn",
+   "name": "SOHN",
+   "key": "sohn",
+   "performers": [
+    "sohn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:william-close-and-the-earth-harp-collective",
+   "name": "William Close & the Earth Harp Collective",
+   "key": "william-close-and-the-earth-harp-collective",
+   "performers": [
+    "william-close-and-the-earth-harp-collective"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:mano-le-tough",
+   "name": "Mano Le Tough",
+   "key": "mano-le-tough",
+   "performers": [
+    "mano-le-tough"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:koan-sound",
+   "name": "KOAN Sound",
+   "key": "koan-sound",
+   "performers": [
+    "koan-sound"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:goldroom",
+   "name": "Goldroom",
+   "key": "goldroom",
+   "performers": [
+    "goldroom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:phutureprimitive",
+   "name": "Phutureprimitive",
+   "key": "phutureprimitive",
+   "performers": [
+    "phutureprimitive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:les-sins",
+   "name": "Les Sins",
+   "key": "les-sins",
+   "performers": [
+    "les-sins"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:rising-appalachia",
+   "name": "Rising Appalachia",
+   "key": "rising-appalachia",
+   "performers": [
+    "rising-appalachia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:ott",
+   "name": "Ott.",
+   "key": "ott",
+   "performers": [
+    "ott"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:jason-bentley",
+   "name": "Jason Bentley",
+   "key": "jason-bentley",
+   "performers": [
+    "jason-bentley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:ststwo",
+   "name": "STSTWO",
+   "key": "ststwo",
+   "performers": [
+    "ststwo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:snbrn",
+   "name": "SNBRN",
+   "key": "snbrn",
+   "performers": [
+    "snbrn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:random-rab",
+   "name": "Random Rab",
+   "key": "random-rab",
+   "performers": [
+    "random-rab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:wolf-lamb",
+   "name": "Wolf+Lamb",
+   "key": "wolf-lamb",
+   "performers": [
+    "wolf-lamb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:active-child",
+   "name": "Active Child",
+   "key": "active-child",
+   "performers": [
+    "active-child"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:danny-howells",
+   "name": "Danny Howells",
+   "key": "danny-howells",
+   "performers": [
+    "danny-howells"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:made-in-heights",
+   "name": "Made In Heights",
+   "key": "made-in-heights",
+   "performers": [
+    "made-in-heights"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:zion-i",
+   "name": "Zion I",
+   "key": "zion-i",
+   "performers": [
+    "zion-i"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:fur-coat",
+   "name": "Fur Coat",
+   "key": "fur-coat",
+   "performers": [
+    "fur-coat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:hermitude",
+   "name": "Hermitude",
+   "key": "hermitude",
+   "performers": [
+    "hermitude"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:pumpkin",
+   "name": "Pumpkin",
+   "key": "pumpkin",
+   "performers": [
+    "pumpkin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:tala",
+   "name": "TALA",
+   "key": "tala",
+   "performers": [
+    "tala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:lee-curtiss",
+   "name": "Lee Curtiss",
+   "key": "lee-curtiss",
+   "performers": [
+    "lee-curtiss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:little-people",
+   "name": "Little People",
+   "key": "little-people",
+   "performers": [
+    "little-people"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:shaun-reeves",
+   "name": "Shaun Reeves",
+   "key": "shaun-reeves",
+   "performers": [
+    "shaun-reeves"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:fkj",
+   "name": "FKJ",
+   "key": "fkj",
+   "performers": [
+    "fkj"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:pillowtalk",
+   "name": "Pillowtalk",
+   "key": "pillowtalk",
+   "performers": [
+    "pillowtalk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:govinda",
+   "name": "Govinda",
+   "key": "govinda",
+   "performers": [
+    "govinda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:slow-hands",
+   "name": "Slow Hands",
+   "key": "slow-hands",
+   "performers": [
+    "slow-hands"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:stylust-beats",
+   "name": "Stylust Beats",
+   "key": "stylust-beats",
+   "performers": [
+    "stylust-beats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:gladkill",
+   "name": "Gladkill",
+   "key": "gladkill",
+   "performers": [
+    "gladkill"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:ambassadeurs",
+   "name": "Ambassadeurs",
+   "key": "ambassadeurs",
+   "performers": [
+    "ambassadeurs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:the-human-experience",
+   "name": "The Human Experience",
+   "key": "the-human-experience",
+   "performers": [
+    "the-human-experience"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:d-v-s",
+   "name": "D.V.S*",
+   "key": "d-v-s",
+   "performers": [
+    "d-v-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:lindsay-lowend",
+   "name": "Lindsay Lowend",
+   "key": "lindsay-lowend",
+   "performers": [
+    "lindsay-lowend"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:jacklndn",
+   "name": "JackLNDN",
+   "key": "jacklndn",
+   "performers": [
+    "jacklndn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:atish",
+   "name": "Atish",
+   "key": "atish",
+   "performers": [
+    "atish"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:tastytreat",
+   "name": "Tastytreat",
+   "key": "tastytreat",
+   "performers": [
+    "tastytreat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:dance-spirit",
+   "name": "Dance Spirit",
+   "key": "dance-spirit",
+   "performers": [
+    "dance-spirit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:mortar-and-pestle",
+   "name": "Mortar and Pestle",
+   "key": "mortar-and-pestle",
+   "performers": [
+    "mortar-and-pestle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:kmln",
+   "name": "KMLN",
+   "key": "kmln",
+   "performers": [
+    "kmln"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:mikey-lion",
+   "name": "Mikey Lion",
+   "key": "mikey-lion",
+   "performers": [
+    "mikey-lion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:sammy-bliss",
+   "name": "Sammy Bliss",
+   "key": "sammy-bliss",
+   "performers": [
+    "sammy-bliss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:jesse-wright",
+   "name": "Jesse Wright",
+   "key": "jesse-wright",
+   "performers": [
+    "jesse-wright"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:lapa",
+   "name": "LAPA",
+   "key": "lapa",
+   "performers": [
+    "lapa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:morillo",
+   "name": "Morillo",
+   "key": "morillo",
+   "performers": [
+    "morillo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:yaarrohs",
+   "name": "Yaarrohs",
+   "key": "yaarrohs",
+   "performers": [
+    "yaarrohs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:ellie-herring",
+   "name": "Ellie Herring",
+   "key": "ellie-herring",
+   "performers": [
+    "ellie-herring"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:soulular",
+   "name": "Soulular",
+   "key": "soulular",
+   "performers": [
+    "soulular"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:isaiah-martin",
+   "name": "Isaiah Martin",
+   "key": "isaiah-martin",
+   "performers": [
+    "isaiah-martin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:hunterleggitt",
+   "name": "Hunterleggitt",
+   "key": "hunterleggitt",
+   "performers": [
+    "hunterleggitt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:wu-wei",
+   "name": "Wu Wei",
+   "key": "wu-wei",
+   "performers": [
+    "wu-wei"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:everyman",
+   "name": "Everyman",
+   "key": "everyman",
+   "performers": [
+    "everyman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2015:pyrotec",
+   "name": "Pyrotec",
+   "key": "pyrotec",
+   "performers": [
+    "pyrotec"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "ocweekly.com",
+   "url": "https://www.ocweekly.com/lightning-in-a-bottle-2015-lineup-announced-6592435/",
+   "title": "Lightning in a Bottle 2015 Lineup Announced",
+   "publisher": "OC Weekly",
+   "published": "2015-02-05",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "8017a04c8bbce8f53a655793dfdfe5b0e210cdd1492dc54edf52e003f9bfbfeb",
+   "bytes": 2103
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.ocweekly.com/lightning-in-a-bottle-2015-lineup-announced-6592435/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "8017a04c8bbce8f53a655793dfdfe5b0e210cdd1492dc54edf52e003f9bfbfeb"
+   }
+  ]
+ }
+}

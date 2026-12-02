@@ -1,0 +1,271 @@
+{
+ "id": "electric-forest-2025",
+ "festivalId": "electric-forest",
+ "name": "Electric Forest 2025",
+ "year": 2025,
+ "timezone": "America/Detroit",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-06-19",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2025-06-20",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2025-06-21",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2025-06-22",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "electric-forest-2025:justice",
+   "name": "Justice",
+   "key": "justice",
+   "performers": [
+    "justice"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:louis-the-child",
+   "name": "Louis the Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:cloonee",
+   "name": "Cloonee",
+   "key": "cloonee",
+   "performers": [
+    "cloonee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:worship-sub-focus-dimension-culture-shock-1991",
+   "name": "Worship (Sub Focus, Dimension, Culture Shock, 1991)",
+   "key": "worship-sub-focus-dimension-culture-shock-1991",
+   "performers": [
+    "worship-sub-focus-dimension-culture-shock-1991"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:disclosure-dj-set",
+   "name": "Disclosure (DJ set)",
+   "key": "disclosure-dj-set",
+   "performers": [
+    "disclosure-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:barry-can-t-swim",
+   "name": "Barry Can’t Swim",
+   "key": "barry-can-t-swim",
+   "performers": [
+    "barry-can-t-swim"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:the-string-cheese-incident",
+   "name": "The String Cheese Incident",
+   "key": "the-string-cheese-incident",
+   "performers": [
+    "the-string-cheese-incident"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:khruangbin",
+   "name": "Khruangbin",
+   "key": "khruangbin",
+   "performers": [
+    "khruangbin"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:of-the-trees",
+   "name": "Of the Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2025:mochakk",
+   "name": "Mochakk",
+   "key": "mochakk",
+   "performers": [
+    "mochakk"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "mlive.com",
+   "url": "https://www.mlive.com/news/2025/04/forest-for-all-michigans-largest-festival-will-offer-day-passes-in-2025.html",
+   "title": "Forest for all: Michigan’s largest festival will offer day passes in 2025",
+   "publisher": "MLive",
+   "published": "2025-04-14",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "405dc606e8eed83c2f6f9705124df72d711b2b59c98b26b07b0a097e7913c636",
+   "bytes": 3249
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.mlive.com/news/2025/04/forest-for-all-michigans-largest-festival-will-offer-day-passes-in-2025.html",
+    "fetchedAt": "2026-11-27",
+    "sha256": "405dc606e8eed83c2f6f9705124df72d711b2b59c98b26b07b0a097e7913c636"
+   }
+  ]
+ }
+}

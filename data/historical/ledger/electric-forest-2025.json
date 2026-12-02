@@ -1,0 +1,42 @@
+{
+  "id": "electric-forest-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mlive.com",
+    "url": "https://www.mlive.com/news/2025/04/forest-for-all-michigans-largest-festival-will-offer-day-passes-in-2025.html",
+    "title": "Forest for all: Michigan’s largest festival will offer day passes in 2025",
+    "publisher": "MLive",
+    "published": "2025-04-14",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "405dc606e8eed83c2f6f9705124df72d711b2b59c98b26b07b0a097e7913c636",
+    "bytes": 3249
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday headliners",
+      "2": "Friday headliners",
+      "3": "Saturday headliners",
+      "4": "Sunday headliners"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-forest",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-06-19..2025-06-22",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
+    "published": "2026-11-04T04:09:15Z rev 1383684089"
+  },
+  "note": "MLive's report of the day-pass launch, which prints only the headliners of each day as the festival announced them on 13 April 2025; the undercard of over 100 artists and later changes are not shown.",
+  "verified": {
+    "billings": 16,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

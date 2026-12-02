@@ -1,0 +1,56 @@
+{
+  "id": "primavera-sound-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Primavera_Sound_2025",
+    "title": "Primavera Sound 2025",
+    "publisher": "Wikipedia",
+    "published": "2026-11-04",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c972b7ab7c3ca53bc66c5b58bd6299d175e1f1848b3fb8681ea1e5e87262ba88",
+    "bytes": 5459
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday, 5 June 2025",
+      "2": "Friday, 6 June 2025",
+      "3": "Saturday, 7 June 2025"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "primavera-sound",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-06-05..2025-06-07",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound_2025&oldid=1383700487",
+    "published": "2026-11-04T06:43:23Z rev 1383700487"
+  },
+  "note": "The article's Line-up section, by stage and day, as revised on 4 November 2026 (it shows Wolf Alice replacing Clairo). Its tables print each stage's acts in one cell with no separators; the split between names follows the festival's published timetable as listed on loop.fm. The Sala Apollo and Paral·lel 62 city-venue shows and the Primavera a la Ciutat programme are left out.",
+  "verified": {
+    "billings": 204,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Estrella Damm",
+    "Revolut",
+    "Amazon Music",
+    "Cupra",
+    "Schwarzkopf",
+    "Trainline",
+    "The Levi's Warehouse",
+    "Plenitude by Nitsa",
+    "Cupra Pulse",
+    "Aperol Island of Joy",
+    "Barcelona Sona by Estrella Damm",
+    "Revolut Club",
+    "The 501 Club",
+    "The Levi's Plaza"
+  ],
+  "dropped": []
+}

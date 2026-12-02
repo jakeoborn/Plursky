@@ -1,0 +1,53 @@
+{
+  "id": "sziget-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "efestivals.co.uk",
+    "url": "https://www.efestivals.co.uk/festivals/sziget/2017/lineup.shtml",
+    "title": "Sziget Festival 2017 Line-up And Rumours",
+    "publisher": "eFestivals",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "2a4902265f315b7a17eb114a5e8153bbd082b230ed87adb22361a340b001e08e",
+    "bytes": 3636
+  },
+  "printed": {
+    "days": {
+      "1": "Wed 9th",
+      "2": "Thu 10th",
+      "3": "Fri 11th",
+      "4": "Sat 12th",
+      "5": "Sun 13th",
+      "6": "Mon 14th",
+      "7": "Tue 15th"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sziget",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-08-09..2017-08-16",
+    "evidence": "https://dailynewshungary.com/sziget-festival-beginning-new-25-years/",
+    "published": "2017-08-21"
+  },
+  "note": "eFestivals lineup page by day and stage, with no publication date; its two main-stage TBA slots are not carried, and a closing list the saved text shows with no stage or day heading is carried with no day.",
+  "emptyDays": [
+    "2017-08-16"
+  ],
+  "verified": {
+    "billings": 142,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Europe Stage",
+    "A38 tent",
+    "Arena",
+    "World Music Stage"
+  ],
+  "dropped": []
+}

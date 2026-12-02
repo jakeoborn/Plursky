@@ -1,0 +1,764 @@
+{
+ "id": "world-club-dome-2025",
+ "festivalId": "world-club-dome",
+ "name": "World Club Dome 2025",
+ "year": 2025,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-06-06",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2025-06-07",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2025-06-08",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "world-club-dome-2025:forest-stage",
+   "name": "Forest Stage"
+  },
+  {
+   "id": "world-club-dome-2025:zombie-stage",
+   "name": "Zombie Stage"
+  },
+  {
+   "id": "world-club-dome-2025:pool-sessions-stage",
+   "name": "Pool Sessions Stage"
+  },
+  {
+   "id": "world-club-dome-2025:outdoor-mainstage",
+   "name": "Outdoor Mainstage"
+  },
+  {
+   "id": "world-club-dome-2025:indoor-mainstage",
+   "name": "Indoor Mainstage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "world-club-dome-2025:schrotthagen",
+   "name": "Schrotthagen",
+   "key": "schrotthagen",
+   "performers": [
+    "schrotthagen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:anna-tur-b2b-tini-gessler",
+   "name": "Anna Tur b2b Tini Gessler",
+   "key": "anna-tur-b2b-tini-gessler",
+   "performers": [
+    "anna-tur",
+    "tini-gessler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:stella-bossi",
+   "name": "Stella Bossi",
+   "key": "stella-bossi",
+   "performers": [
+    "stella-bossi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:schl-mo-b2b-gravedgr",
+   "name": "Schlømo b2b Gravedgr",
+   "key": "schl-mo-b2b-gravedgr",
+   "performers": [
+    "schl-mo",
+    "gravedgr"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:d-block-and-s-te-fan",
+   "name": "D-Block & S-Te-Fan",
+   "key": "d-block-and-s-te-fan",
+   "performers": [
+    "d-block-and-s-te-fan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:rooler",
+   "name": "Rooler",
+   "key": "rooler",
+   "performers": [
+    "rooler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:pool-sessions-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:ben-bohmer-live",
+   "name": "Ben Böhmer (live)",
+   "key": "ben-bohmer-live",
+   "performers": [
+    "ben-bohmer-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:pool-sessions-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:camo-and-krooked",
+   "name": "Camo & Krooked",
+   "key": "camo-and-krooked",
+   "performers": [
+    "camo-and-krooked"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:outdoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:hedex",
+   "name": "Hedex",
+   "key": "hedex",
+   "performers": [
+    "hedex"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:outdoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:outdoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:le-shuuk",
+   "name": "Le Shuuk",
+   "key": "le-shuuk",
+   "performers": [
+    "le-shuuk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:steve-aoki-und-salvatore-ganacci",
+   "name": "Steve Aoki und Salvatore Ganacci",
+   "key": "steve-aoki-und-salvatore-ganacci",
+   "performers": [
+    "steve-aoki-und-salvatore-ganacci"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:gregor-tresher",
+   "name": "Gregor Tresher",
+   "key": "gregor-tresher",
+   "performers": [
+    "gregor-tresher"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:schiller",
+   "name": "Schiller",
+   "key": "schiller",
+   "performers": [
+    "schiller"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:talla-2xlc",
+   "name": "Talla 2XLC",
+   "key": "talla-2xlc",
+   "performers": [
+    "talla-2xlc"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:holy-priest",
+   "name": "Holy Priest",
+   "key": "holy-priest",
+   "performers": [
+    "holy-priest"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:angerfist",
+   "name": "Angerfist",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:simina-grigoriu-und-alan-fitzpatrick",
+   "name": "Simina Grigoriu und Alan Fitzpatrick",
+   "key": "simina-grigoriu-und-alan-fitzpatrick",
+   "performers": [
+    "simina-grigoriu-und-alan-fitzpatrick"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:pool-sessions-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:somewhen",
+   "name": "Somewhen",
+   "key": "somewhen",
+   "performers": [
+    "somewhen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:pool-sessions-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:marco-faraone",
+   "name": "Marco Faraone",
+   "key": "marco-faraone",
+   "performers": [
+    "marco-faraone"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:pool-sessions-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:fisher",
+   "name": "FISHER",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:outdoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:casso",
+   "name": "CASSÖ",
+   "key": "casso",
+   "performers": [
+    "casso"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:cyril",
+   "name": "Cyril",
+   "key": "cyril",
+   "performers": [
+    "cyril"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:nervo",
+   "name": "NERVO",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:rita-ora",
+   "name": "Rita Ora",
+   "key": "rita-ora",
+   "performers": [
+    "rita-ora"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:felix-da-housecat",
+   "name": "Felix Da Housecat",
+   "key": "felix-da-housecat",
+   "performers": [
+    "felix-da-housecat"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:todd-terry",
+   "name": "Todd Terry",
+   "key": "todd-terry",
+   "performers": [
+    "todd-terry"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:forest-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:paul-elstak",
+   "name": "Paul Elstak",
+   "key": "paul-elstak",
+   "performers": [
+    "paul-elstak"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:basswell",
+   "name": "Basswell",
+   "key": "basswell",
+   "performers": [
+    "basswell"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:miss-k8",
+   "name": "Miss K8",
+   "key": "miss-k8",
+   "performers": [
+    "miss-k8"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:lil-texas-und-dr-donk",
+   "name": "Lil Texas und Dr. Donk",
+   "key": "lil-texas-und-dr-donk",
+   "performers": [
+    "lil-texas-und-dr-donk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:zombie-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:sam-paganini",
+   "name": "Sam Paganini",
+   "key": "sam-paganini",
+   "performers": [
+    "sam-paganini"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:pool-sessions-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:moritz-hofbauer",
+   "name": "Moritz Hofbauer",
+   "key": "moritz-hofbauer",
+   "performers": [
+    "moritz-hofbauer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:pool-sessions-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:pool-sessions-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:veysel",
+   "name": "Veysel",
+   "key": "veysel",
+   "performers": [
+    "veysel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:outdoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:maxwell",
+   "name": "Maxwell",
+   "key": "maxwell",
+   "performers": [
+    "maxwell"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:outdoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:mero",
+   "name": "Mero",
+   "key": "mero",
+   "performers": [
+    "mero"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:outdoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:macklemore",
+   "name": "Macklemore",
+   "key": "macklemore",
+   "performers": [
+    "macklemore"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:outdoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:john-newman",
+   "name": "John Newman",
+   "key": "john-newman",
+   "performers": [
+    "john-newman"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2025:50-cent",
+   "name": "50 Cent",
+   "key": "50-cent",
+   "performers": [
+    "50-cent"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2025:indoor-mainstage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "technoszene.com",
+   "url": "https://www.technoszene.com/world-club-dome-2025-timetable/2025/06/02/",
+   "title": "World Club Dome 2025: Timetable",
+   "publisher": "technoszene.com",
+   "published": "2025-06-02",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "6a20126453568eaae29a67ffd1bb7f753af5556bbb2f3c0cb30016fefecba0f1",
+   "bytes": 4433
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.technoszene.com/world-club-dome-2025-timetable/2025/06/02/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "6a20126453568eaae29a67ffd1bb7f753af5556bbb2f3c0cb30016fefecba0f1"
+   }
+  ]
+ }
+}

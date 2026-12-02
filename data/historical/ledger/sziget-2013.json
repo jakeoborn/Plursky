@@ -1,0 +1,50 @@
+{
+  "id": "sziget-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "efestivals.co.uk",
+    "url": "https://www.efestivals.co.uk/festivals/sziget/2013/lineup.shtml",
+    "title": "Sziget Festival 2013 Line-up And Rumours",
+    "publisher": "eFestivals",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "16f3e7367b16981c60ad9f80a878c3214142eb4cf0d61a80920259dd45e26ce5",
+    "bytes": 2821
+  },
+  "printed": {
+    "days": {
+      "1": "Wed 7th",
+      "2": "Thu 8th",
+      "3": "Fri 9th",
+      "4": "Sat 10th",
+      "5": "Sun 11th"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sziget",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-08-07..2013-08-12",
+    "evidence": "https://www.nme.com/reviews/reviews-various-artists-14685-324146",
+    "published": "2013-08-15"
+  },
+  "note": "eFestivals lineup page by day and stage, with no publication date; a closing set of stage lists the saved text shows with no day heading is carried with no day.",
+  "emptyDays": [
+    "2013-08-12"
+  ],
+  "verified": {
+    "billings": 99,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Arena Tent",
+    "A38 stage",
+    "World Music Stage"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "primavera-sound-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "altafidelidad.org",
+    "url": "https://www.altafidelidad.org/primavera-sound-2010-cartel-por-dias/",
+    "title": "Primavera Sound 2010: cartel por días",
+    "publisher": "AltaFidelidad.org",
+    "published": "2010-05-03",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f587eb7719e96dcc991ba567e0e756fa81d7214b58462008a74a73dbb8714fa9",
+    "bytes": 3702
+  },
+  "printed": {
+    "days": {
+      "1": "JUEVES 27 DE MAYO (PARC DEL FòRUM)",
+      "2": "VIERNES 28 DE MAYO (PARC DEL FòRUM)",
+      "3": "SáBADO 29 DE MAYO (PARC DEL FòRUM)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "primavera-sound",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-05-27..2010-05-29",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound&oldid=1383682106",
+    "published": "2026-11-04T03:51:18Z rev 1383682106"
+  },
+  "note": "The Spanish music site's day-by-day lineup as published on 3 May 2010, three weeks before the festival; later changes (such as Seefeel's cancellation) are not shown. Only the Parc del Fòrum lists are used: the city shows (Parque Joan Miró, club showcases) and the ODDSAC film screening are left out.",
+  "verified": {
+    "billings": 109,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

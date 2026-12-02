@@ -1,0 +1,37 @@
+{
+  "id": "sonar-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "hennesy.cc",
+    "url": "https://hennesy.cc/sonar-2015-reveals-times-stages-last-minute-surprise-owen-pallett-arthur-baker-complete-the-line-up/",
+    "title": "SÓNAR 2015 REVEALS TIMES & STAGES + LAST MINUTE SURPRISE: OWEN PALLETT & ARTHUR BAKER COMPLETE THE LINE UP",
+    "publisher": "HENNESY.CC",
+    "published": "2015-05-07",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f2ef4ac4c057d42774e70287d92d3b88bdd6cdaae37895485aa54b5429221a87",
+    "bytes": 2682
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sonar",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-06-18..2015-06-20",
+    "evidence": "https://elpais.com/cultura/2015/06/21/actualidad/1434911673_993269.html",
+    "published": "2015-06-21"
+  },
+  "note": "The complete music programme as printed on 7 May 2015, in lower case and without days; later changes are not shown. Text saved as Exa's search result returned it (its title, date and the full programme list).",
+  "verified": {
+    "billings": 143,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
