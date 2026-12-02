@@ -338,6 +338,7 @@ for (const [what, n] of [['plate', plates], ['official-map link only', links], [
 // ── The mutations the spec names, and a control ──────────────────────
 const byId = (id) => REG.find(e => e.config.id === id);
 const pageOf = (id) => readFileSync(join(F_DIR, id, 'index.html'), 'utf8');
+const datesOnly = REG.find(e => /<li><a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?, lineup coming<\/li>/.test(pageOf(e.config.id)));
 
 // Committed collaboration fixture (lane III, #619). "A.M.C w/ Phantom": A.M.C
 // has no artist page, Phantom has one. The billed name stays text and only
@@ -385,8 +386,10 @@ const mutants = [
   // A lineup-only past edition relabelled with the zero its sets list happens to hold.
   ['a lineup-only past edition shown as "0 sets"', byId('nocturnal-wonderland-2026'), (h) => h.replace(', set times not verified</li>', ', 0 sets</li>'), false],
   // A dates-only year dropped from the list, and one given a count it has no source for.
+  // The fixture is the first page that still lists a dates-only year, so it
+  // follows the data as past lineups are added.
   ['a dates-only past year dropped', byId('ultra-miami-2026'), (h) => h.replace(/\s*<li><a href="\/\?tab=past&amp;edition=ultra-miami-2025">[\s\S]*?<\/li>/, ''), false],
-  ['a dates-only past year given a count', byId('ultra-miami-2026'), (h) => h.replace('Bayfront Park, lineup coming</li>', 'Bayfront Park, 120 acts, lineup coming</li>'), false],
+  ['a dates-only past year given a count', datesOnly, (h) => h.replace(/(<li><a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?), lineup coming<\/li>/, '$1, 120 acts, lineup coming</li>'), false],
   // Control: the same sentence on VERIFIED geometry is not what the rule forbids.
   ['a walk-time sentence on verified geometry', verified, (h) => h.replace('</main>', `${WALK}\n</main>`), true],
   // GSC Events fields. Fixtures are chosen by what the data holds, so they
