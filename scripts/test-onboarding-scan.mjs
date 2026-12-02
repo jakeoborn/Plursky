@@ -9,7 +9,7 @@
 // This drives the REAL app in headless Chrome. Only native plugins are
 // stubbed: PhotoScan lists a fake library and exports canvas JPEGs. ACL 2026
 // is the active festival; the library holds two on-site Lollapalooza 2025
-// photos, one 3 km away, and one Das Energi 2019 photo (a calendar-only year).
+// photos, one 3 km away, and one EDC Mexico 2019 photo (a calendar-only year).
 //   found    the first screen is the scan; "Scan" finds 2 festivals and 3
 //            shots; "Add them to Memories" lands in Memories and imports all
 //            3 on the past-scan card, asking iOS for access exactly once
@@ -128,7 +128,7 @@ async function scenario(browser, build, { name, native = true, access = "authori
         const cal = await _histFetch("scan-calendar.json");
         const targets = _histScanTargets(index, null, cal);
         const lol = targets.find(x => x.entry.id === "lollapalooza-2025").cfg;
-        const das = targets.find(x => x.entry.id === "das-energi-2019");
+        const calOnly = targets.find(x => x.entry.id === "edc-mexico-2019");
         const at = (h, m) => lol.dayDates[1].midnightUtc + (h * 60 + m) * 60000;
         const canvas = document.createElement("canvas"); canvas.width = canvas.height = 64;
         const c2 = canvas.getContext("2d");
@@ -139,7 +139,7 @@ async function scenario(browser, build, { name, native = true, access = "authori
           ["in-2", at(21, 30), lol.gps.lat + 0.001, lol.gps.lng],
           ["away", at(17, 22), lol.gps.lat + 0.027, lol.gps.lng],
         ];
-        if (das && !das.inLibrary) rows.push(["das", das.cfg.dayDates[1].midnightUtc + 22 * 3600000, das.cfg.gps.lat, das.cfg.gps.lng]);
+        if (calOnly && !calOnly.inLibrary) rows.push(["cal", calOnly.cfg.dayDates[1].midnightUtc + 22 * 3600000, calOnly.cfg.gps.lat, calOnly.cfg.gps.lng]);
         for (let i = 0; i < rows.length; i++) {
           const [id, createdMs, lat, lng] = rows[i];
           window.__blobs[id] = URL.createObjectURL(await jpeg(i));
@@ -147,7 +147,7 @@ async function scenario(browser, build, { name, native = true, access = "authori
         }
         return window.__lib.length;
       });
-      t(n === 4, `${name}: fixture library ${n} (want 4; Das Energi 2019 must be calendar-only)`);
+      t(n === 4, `${name}: fixture library ${n} (want 4; EDC Mexico 2019 must be calendar-only)`);
     }
 
     if (name === "skip") {
@@ -164,7 +164,7 @@ async function scenario(browser, build, { name, native = true, access = "authori
       await page.locator('[data-onb-scan="found"]').waitFor({ timeout: 120000 }).catch(() => {});
       const txt = await dlgText();
       const years = await page.$$eval("[data-onb-scan-year]", els => els.map(e => e.getAttribute("data-onb-scan-year")));
-      t(JSON.stringify(years) === JSON.stringify(["lollapalooza-2025", "das-energi-2019"]), `${name}: years listed ${JSON.stringify(years)} (want Lollapalooza 2025 then Das Energi 2019)`);
+      t(JSON.stringify(years) === JSON.stringify(["lollapalooza-2025", "edc-mexico-2019"]), `${name}: years listed ${JSON.stringify(years)} (want Lollapalooza 2025 then EDC Mexico 2019)`);
       t(/You were there 2 times\./.test(txt) && /Found 3 photos\./.test(txt), `${name}: found screen says "${txt.replace(/\s+/g, " ").slice(0, 160)}"`);
       const stored = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}")).length);
       t(stored === 0, `${name}: something was imported before "Add them to Memories" (${stored} nights)`);
@@ -180,7 +180,7 @@ async function scenario(browser, build, { name, native = true, access = "authori
       t(await page.evaluate(() => localStorage.getItem("onboarded")) === "v1", `${name}: first run not recorded as done`);
       const moments = await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}")).flat());
       const ids = moments.map(m => m.festivalId).sort().join(",");
-      t(ids === "das-energi-2019,lollapalooza-2025,lollapalooza-2025", `${name}: moments filed under ${ids}`);
+      t(ids === "edc-mexico-2019,lollapalooza-2025,lollapalooza-2025", `${name}: moments filed under ${ids}`);
       await shot(`${name}-imported`);
       // Pure: a video counts as a video.
       const line = await page.evaluate(() => {
