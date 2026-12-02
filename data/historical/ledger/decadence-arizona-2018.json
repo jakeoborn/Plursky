@@ -1,0 +1,36 @@
+{
+  "id": "decadence-arizona-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "musicfestivalwizard.com",
+    "url": "https://www.musicfestivalwizard.com/festivals/decadence-arizona-2018/",
+    "title": "Decadence Arizona 2018",
+    "publisher": "Music Festival Wizard",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c2f01b0dff54dd8698a6400fc7cdeb0df91b472ccb9f3c9c94288e651d09fed9",
+    "bytes": 542
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-arizona",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-12-30..2018-12-31",
+    "evidence": "https://www.electricfeels.com/2019/01/11/2019-1-11-decadence-az-2018-recap/",
+    "published": "2019-01-11"
+  },
+  "note": "Music Festival Wizard festival listing page (no publication date) with the 2018 artist lineup, not split by day.",
+  "verified": {
+    "billings": 28,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

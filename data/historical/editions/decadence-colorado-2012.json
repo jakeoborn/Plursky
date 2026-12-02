@@ -1,0 +1,250 @@
+{
+ "id": "decadence-colorado-2012",
+ "festivalId": "decadence-colorado",
+ "name": "Decadence Colorado 2012",
+ "year": 2012,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-12-31",
+   "label": "Monday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "decadence-colorado-2012:global-dance-arena",
+   "name": "GLOBAL DANCE ARENA"
+  },
+  {
+   "id": "decadence-colorado-2012:global-dub-arena",
+   "name": "GLOBAL DUB ARENA"
+  }
+ ],
+ "artists": [
+  {
+   "id": "decadence-colorado-2012:rudee",
+   "name": "Rudee",
+   "key": "rudee",
+   "performers": [
+    "rudee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dance-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dance-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dance-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:ecotek",
+   "name": "Ecotek",
+   "key": "ecotek",
+   "performers": [
+    "ecotek"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dance-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:wolfgang-gartner",
+   "name": "Wolfgang Gartner",
+   "key": "wolfgang-gartner",
+   "performers": [
+    "wolfgang-gartner"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dance-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:jontron",
+   "name": "Jontron",
+   "key": "jontron",
+   "performers": [
+    "jontron"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dance-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:joman",
+   "name": "Joman",
+   "key": "joman",
+   "performers": [
+    "joman"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dance-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dub-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:mim0sa",
+   "name": "MiM0SA",
+   "key": "mim0sa",
+   "performers": [
+    "mim0sa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dub-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dub-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:paul-basic",
+   "name": "Paul Basic",
+   "key": "paul-basic",
+   "performers": [
+    "paul-basic"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dub-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:fury-mc-dino",
+   "name": "Fury + MC Dino",
+   "key": "fury-mc-dino",
+   "performers": [
+    "fury-mc-dino"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dub-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:supreme",
+   "name": "Supreme",
+   "key": "supreme",
+   "performers": [
+    "supreme"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dub-arena"
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2012:dodger",
+   "name": "Dodger",
+   "key": "dodger",
+   "performers": [
+    "dodger"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "decadence-colorado-2012:global-dub-arena"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "electronicmidwest.com",
+   "url": "https://electronicmidwest.com/news/denvers-decadence-nye-releases-show-schedule/",
+   "title": "Denver’s Decadence NYE releases show schedule",
+   "publisher": "Electronic Midwest",
+   "published": "2012-12-27",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "5922b9b69d83b5808b542b8175407e63daca634c8bd36d039254d3da66c8c83f",
+   "bytes": 1195
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://electronicmidwest.com/news/denvers-decadence-nye-releases-show-schedule/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "5922b9b69d83b5808b542b8175407e63daca634c8bd36d039254d3da66c8c83f"
+   }
+  ]
+ }
+}

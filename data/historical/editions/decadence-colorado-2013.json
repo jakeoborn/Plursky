@@ -1,0 +1,284 @@
+{
+ "id": "decadence-colorado-2013",
+ "festivalId": "decadence-colorado",
+ "name": "Decadence Colorado 2013",
+ "year": 2013,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-12-30",
+   "label": "Monday"
+  },
+  {
+   "day": 2,
+   "date": "2013-12-31",
+   "label": "Tuesday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "decadence-colorado-2013:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:nervo",
+   "name": "NERVO",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:beats-antique",
+   "name": "Beats Antique",
+   "key": "beats-antique",
+   "performers": [
+    "beats-antique"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:break-science",
+   "name": "Break Science",
+   "key": "break-science",
+   "performers": [
+    "break-science"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:keys-n-krates",
+   "name": "Keys N Krates",
+   "key": "keys-n-krates",
+   "performers": [
+    "keys-n-krates"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:late-night-radio",
+   "name": "Late Night Radio",
+   "key": "late-night-radio",
+   "performers": [
+    "late-night-radio"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:triad-dragons",
+   "name": "Triad Dragons",
+   "key": "triad-dragons",
+   "performers": [
+    "triad-dragons"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:the-tsa",
+   "name": "The TSA",
+   "key": "the-tsa",
+   "performers": [
+    "the-tsa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:tjr",
+   "name": "TJR",
+   "key": "tjr",
+   "performers": [
+    "tjr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:bass-physics",
+   "name": "Bass Physics",
+   "key": "bass-physics",
+   "performers": [
+    "bass-physics"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:dragon-and-jontron",
+   "name": "Dragon & Jontron",
+   "key": "dragon-and-jontron",
+   "performers": [
+    "dragon-and-jontron"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:odesza",
+   "name": "Odesza",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:ecotek",
+   "name": "Ecotek",
+   "key": "ecotek",
+   "performers": [
+    "ecotek"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "electronicmidwest.com",
+   "url": "https://electronicmidwest.com/news/decadence-reveals-additional-artists-two-day-nye-event/",
+   "title": "Decadence reveals additional artists for two-day Denver NYE event",
+   "publisher": "Electronic Midwest",
+   "published": "2013-10-31",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "4ba55019e7420a90f6a14bfaf3818c693d7208feee2c8a5aaa7edfa59cd09fb1",
+   "bytes": 929
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://electronicmidwest.com/news/decadence-reveals-additional-artists-two-day-nye-event/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "4ba55019e7420a90f6a14bfaf3818c693d7208feee2c8a5aaa7edfa59cd09fb1"
+   }
+  ]
+ }
+}

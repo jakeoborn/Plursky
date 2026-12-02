@@ -1,0 +1,831 @@
+{
+ "id": "lights-all-night-2024",
+ "festivalId": "lights-all-night",
+ "name": "Lights All Night 2024",
+ "year": 2024,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-12-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2024-12-29",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lights-all-night-2024:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:azzecca",
+   "name": "Azzecca",
+   "key": "azzecca",
+   "performers": [
+    "azzecca"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:barclay-crenshaw",
+   "name": "Barclay Crenshaw",
+   "key": "barclay-crenshaw",
+   "performers": [
+    "barclay-crenshaw"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:cassian",
+   "name": "Cassian",
+   "key": "cassian",
+   "performers": [
+    "cassian"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:chyl",
+   "name": "CHYL",
+   "key": "chyl",
+   "performers": [
+    "chyl"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:marauda",
+   "name": "Marauda",
+   "key": "marauda",
+   "performers": [
+    "marauda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:morten",
+   "name": "Morten",
+   "key": "morten",
+   "performers": [
+    "morten"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:muzz",
+   "name": "Muzz",
+   "key": "muzz",
+   "performers": [
+    "muzz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:ray-volpe",
+   "name": "Ray Volpe",
+   "key": "ray-volpe",
+   "performers": [
+    "ray-volpe"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:san-pacho",
+   "name": "San Pacho",
+   "key": "san-pacho",
+   "performers": [
+    "san-pacho"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:sidequest",
+   "name": "Sidequest",
+   "key": "sidequest",
+   "performers": [
+    "sidequest"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:tita-lau",
+   "name": "Tita Lau",
+   "key": "tita-lau",
+   "performers": [
+    "tita-lau"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:tom-enzy",
+   "name": "Tom Enzy",
+   "key": "tom-enzy",
+   "performers": [
+    "tom-enzy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:truth-x-lies",
+   "name": "Truth x Lies",
+   "key": "truth-x-lies",
+   "performers": [
+    "truth-x-lies"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:william-black",
+   "name": "William Black",
+   "key": "william-black",
+   "performers": [
+    "william-black"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:3v3rgr33n",
+   "name": "3V3RGR33N",
+   "key": "3v3rgr33n",
+   "performers": [
+    "3v3rgr33n"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:ched",
+   "name": "Ched",
+   "key": "ched",
+   "performers": [
+    "ched"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:dem1god",
+   "name": "Dem1god",
+   "key": "dem1god",
+   "performers": [
+    "dem1god"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:dj-titan",
+   "name": "DJ Titan",
+   "key": "dj-titan",
+   "performers": [
+    "dj-titan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:giomadx",
+   "name": "Giomadx",
+   "key": "giomadx",
+   "performers": [
+    "giomadx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:laspooky",
+   "name": "LaSpooky",
+   "key": "laspooky",
+   "performers": [
+    "laspooky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:loso",
+   "name": "Loso",
+   "key": "loso",
+   "performers": [
+    "loso"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:neer-music",
+   "name": "Neer Music",
+   "key": "neer-music",
+   "performers": [
+    "neer-music"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:roy-montez",
+   "name": "Roy Montez",
+   "key": "roy-montez",
+   "performers": [
+    "roy-montez"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:sancheezee",
+   "name": "Sancheezee",
+   "key": "sancheezee",
+   "performers": [
+    "sancheezee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:sunshine",
+   "name": "Sunshine",
+   "key": "sunshine",
+   "performers": [
+    "sunshine"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:alleycvt",
+   "name": "Alleycvt",
+   "key": "alleycvt",
+   "performers": [
+    "alleycvt"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:delta-heavy",
+   "name": "Delta Heavy",
+   "key": "delta-heavy",
+   "performers": [
+    "delta-heavy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:eater",
+   "name": "Eater",
+   "key": "eater",
+   "performers": [
+    "eater"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:fatima-hajji",
+   "name": "Fatima Hajji",
+   "key": "fatima-hajji",
+   "performers": [
+    "fatima-hajji"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:fovos",
+   "name": "Fovos",
+   "key": "fovos",
+   "performers": [
+    "fovos"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:friction",
+   "name": "Friction",
+   "key": "friction",
+   "performers": [
+    "friction"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:isoxo",
+   "name": "ISOxo",
+   "key": "isoxo",
+   "performers": [
+    "isoxo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:layton-giordani",
+   "name": "Layton Giordani",
+   "key": "layton-giordani",
+   "performers": [
+    "layton-giordani"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:mary-droppinz",
+   "name": "Mary Droppinz",
+   "key": "mary-droppinz",
+   "performers": [
+    "mary-droppinz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:max-styler",
+   "name": "Max Styler",
+   "key": "max-styler",
+   "performers": [
+    "max-styler"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:moore-kismet",
+   "name": "Moore Kismet",
+   "key": "moore-kismet",
+   "performers": [
+    "moore-kismet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:reaper",
+   "name": "Reaper",
+   "key": "reaper",
+   "performers": [
+    "reaper"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:tape-b",
+   "name": "Tape B",
+   "key": "tape-b",
+   "performers": [
+    "tape-b"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:thought-process",
+   "name": "Thought Process",
+   "key": "thought-process",
+   "performers": [
+    "thought-process"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:uniiqu3",
+   "name": "Uniiqu3",
+   "key": "uniiqu3",
+   "performers": [
+    "uniiqu3"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:zorza",
+   "name": "Zorza",
+   "key": "zorza",
+   "performers": [
+    "zorza"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:citadel-x",
+   "name": "Citadel X",
+   "key": "citadel-x",
+   "performers": [
+    "citadel-x"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:destroyah",
+   "name": "Destroyah",
+   "key": "destroyah",
+   "performers": [
+    "destroyah"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:dznvtz",
+   "name": "DZNVTZ",
+   "key": "dznvtz",
+   "performers": [
+    "dznvtz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:johnny-funk",
+   "name": "Johnny Funk",
+   "key": "johnny-funk",
+   "performers": [
+    "johnny-funk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:kaito",
+   "name": "Kaito",
+   "key": "kaito",
+   "performers": [
+    "kaito"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:lace",
+   "name": "Lace",
+   "key": "lace",
+   "performers": [
+    "lace"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:lazy-k",
+   "name": "Lazy K",
+   "key": "lazy-k",
+   "performers": [
+    "lazy-k"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:mad-muffinz",
+   "name": "Mad Muffinz",
+   "key": "mad-muffinz",
+   "performers": [
+    "mad-muffinz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:phon",
+   "name": "Phon",
+   "key": "phon",
+   "performers": [
+    "phon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:roy-montez-b2b-chris-schambacher",
+   "name": "Roy Montez b2b Chris Schambacher",
+   "key": "roy-montez-b2b-chris-schambacher",
+   "performers": [
+    "roy-montez",
+    "chris-schambacher"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2024:spinchilla",
+   "name": "Spinchilla",
+   "key": "spinchilla",
+   "performers": [
+    "spinchilla"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "gratefulweb.com",
+   "url": "https://www.gratefulweb.com/articles/disco-presents-takes-over-dallas-for-new-years-week-december-27-31-countdown-to-2025-with-lights-all-night-festival-silo-dallas/",
+   "title": "Disco Presents Takes Over Dallas For New Year’s Week: December 27–31 Countdown To 2025 With Lights All Night Festival & SILO Dallas",
+   "publisher": "Gratefulweb",
+   "published": "2024-12-17",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6e522f15b380e418bb6aaddba2f815bdf66fe82e882e958feb40b6555e9132ee",
+   "bytes": 2036
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.gratefulweb.com/articles/disco-presents-takes-over-dallas-for-new-years-week-december-27-31-countdown-to-2025-with-lights-all-night-festival-silo-dallas/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "6e522f15b380e418bb6aaddba2f815bdf66fe82e882e958feb40b6555e9132ee"
+   }
+  ]
+ }
+}

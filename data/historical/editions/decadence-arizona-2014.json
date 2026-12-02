@@ -1,0 +1,96 @@
+{
+ "id": "decadence-arizona-2014",
+ "festivalId": "decadence-arizona",
+ "name": "Decadence Arizona 2014",
+ "year": 2014,
+ "timezone": "America/Phoenix",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-12-31",
+   "label": "Wednesday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "decadence-arizona-2014:fedde-le-grand",
+   "name": "Fedde Le Grand",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2014:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2014:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2014:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "setlist.fm",
+   "url": "https://www.setlist.fm/festival/2014/decadence-arizona-2014-33d43c59.html",
+   "title": "Decadence Arizona 2014 Setlists",
+   "publisher": "setlist.fm",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "70cd3a2b55925cf7f84adcbfd29282f76e7ea4efaaa1c184922b619b70a3ba30",
+   "bytes": 527
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.setlist.fm/festival/2014/decadence-arizona-2014-33d43c59.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "70cd3a2b55925cf7f84adcbfd29282f76e7ea4efaaa1c184922b619b70a3ba30"
+   }
+  ]
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "id": "decadence-colorado-2011",
+ "festivalId": "decadence-colorado",
+ "name": "Decadence Colorado 2011",
+ "year": 2011,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-12-31",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "decadence-colorado-2011:dj-ecotek",
+   "name": "DJ Ecotek",
+   "key": "dj-ecotek",
+   "performers": [
+    "dj-ecotek"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:funtcase",
+   "name": "Funtcase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:cookie-monsta",
+   "name": "Cookie Monsta",
+   "key": "cookie-monsta",
+   "performers": [
+    "cookie-monsta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
+   "performers": [
+    "dieselboy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:bad-boy-bill",
+   "name": "Bad Boy Bill",
+   "key": "bad-boy-bill",
+   "performers": [
+    "bad-boy-bill"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:feed-me",
+   "name": "Feed Me",
+   "key": "feed-me",
+   "performers": [
+    "feed-me"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:bt",
+   "name": "BT",
+   "key": "bt",
+   "performers": [
+    "bt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:ishe",
+   "name": "Ishe",
+   "key": "ishe",
+   "performers": [
+    "ishe"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:fury",
+   "name": "Fury",
+   "key": "fury",
+   "performers": [
+    "fury"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:jontron",
+   "name": "Jontron",
+   "key": "jontron",
+   "performers": [
+    "jontron"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:joman",
+   "name": "Joman",
+   "key": "joman",
+   "performers": [
+    "joman"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2011:dirt-monkey",
+   "name": "Dirt Monkey",
+   "key": "dirt-monkey",
+   "performers": [
+    "dirt-monkey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "303magazine.com",
+   "url": "https://303magazine.com/2011/12/style-porn-decadence-fuses-music-fashion/",
+   "title": "Style Porn: Decadence Fuses Music & Fashion",
+   "publisher": "303 Magazine",
+   "published": "2011-12-29",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "a5f4ce9673647a36ae856f272edbc4b4176d5621ac7fbbe1d7f0dc32e665f26e",
+   "bytes": 1593
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://303magazine.com/2011/12/style-porn-decadence-fuses-music-fashion/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "a5f4ce9673647a36ae856f272edbc4b4176d5621ac7fbbe1d7f0dc32e665f26e"
+   }
+  ]
+ }
+}

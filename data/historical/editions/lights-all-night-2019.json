@@ -1,0 +1,311 @@
+{
+ "id": "lights-all-night-2019",
+ "festivalId": "lights-all-night",
+ "name": "Lights All Night 2019",
+ "year": 2019,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-12-27",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-12-28",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lights-all-night-2019:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:virtual-self",
+   "name": "Virtual Self",
+   "key": "virtual-self",
+   "performers": [
+    "virtual-self"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:louis-the-child",
+   "name": "Louis the Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:3lau",
+   "name": "3LAU",
+   "key": "3lau",
+   "performers": [
+    "3lau"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:carlyle",
+   "name": "Carlyle",
+   "key": "carlyle",
+   "performers": [
+    "carlyle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:com3t",
+   "name": "Com3t",
+   "key": "com3t",
+   "performers": [
+    "com3t"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:elephante",
+   "name": "Elephante",
+   "key": "elephante",
+   "performers": [
+    "elephante"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:manila-killa",
+   "name": "Manila Killa",
+   "key": "manila-killa",
+   "performers": [
+    "manila-killa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:said-the-sky",
+   "name": "Said the Sky",
+   "key": "said-the-sky",
+   "performers": [
+    "said-the-sky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:slushii",
+   "name": "Slushii",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:softest-hard",
+   "name": "Softest Hard",
+   "key": "softest-hard",
+   "performers": [
+    "softest-hard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:y2k",
+   "name": "Y2K",
+   "key": "y2k",
+   "performers": [
+    "y2k"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:young-franco",
+   "name": "Young Franco",
+   "key": "young-franco",
+   "performers": [
+    "young-franco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:jack-beats-b2b-bijou",
+   "name": "Jack Beats b2b Bijou",
+   "key": "jack-beats-b2b-bijou",
+   "performers": [
+    "jack-beats",
+    "bijou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:flava-d-b2b-taiki-nulight",
+   "name": "Flava D b2b Taiki Nulight",
+   "key": "flava-d-b2b-taiki-nulight",
+   "performers": [
+    "flava-d",
+    "taiki-nulight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:golf-clap-b2b-codes",
+   "name": "Golf Clap b2b Codes",
+   "key": "golf-clap-b2b-codes",
+   "performers": [
+    "golf-clap",
+    "codes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:blossom-b2b-greed-b2b-isenberg",
+   "name": "Blossom b2b Greed b2b Isenberg",
+   "key": "blossom-b2b-greed-b2b-isenberg",
+   "performers": [
+    "blossom",
+    "greed",
+    "isenberg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:boogie-t-b2b-he-h",
+   "name": "Boogie T b2b He$h",
+   "key": "boogie-t-b2b-he-h",
+   "performers": [
+    "boogie-t",
+    "he-h"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:al-ross-b2b-bommer",
+   "name": "Al Ross b2b Bommer",
+   "key": "al-ross-b2b-bommer",
+   "performers": [
+    "al-ross",
+    "bommer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2019:zia-b2b-vampa",
+   "name": "Zia b2b Vampa",
+   "key": "zia-b2b-vampa",
+   "performers": [
+    "zia",
+    "vampa"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2019/08/21/lights-all-night-2019-lineup/",
+   "title": "Lights All Night Celebrates 10 Years With A Stacked Phase 1 Lineup",
+   "publisher": "EDM Identity",
+   "published": "2019-08-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "a169de338328999a9817f547ceaf8d0a9956eedfa3969bf79006368f76481970",
+   "bytes": 1359
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2019/08/21/lights-all-night-2019-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "a169de338328999a9817f547ceaf8d0a9956eedfa3969bf79006368f76481970"
+   }
+  ]
+ }
+}

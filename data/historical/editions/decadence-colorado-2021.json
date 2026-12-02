@@ -1,0 +1,1089 @@
+{
+ "id": "decadence-colorado-2021",
+ "festivalId": "decadence-colorado",
+ "name": "Decadence Colorado 2021",
+ "year": 2021,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-12-30",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2021-12-31",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "decadence-colorado-2021:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:bear-grillz",
+   "name": "Bear Grillz",
+   "key": "bear-grillz",
+   "performers": [
+    "bear-grillz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:herobust",
+   "name": "HeRobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:sodown",
+   "name": "SoDown",
+   "key": "sodown",
+   "performers": [
+    "sodown"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:walker-and-royce",
+   "name": "Walker & Royce",
+   "key": "walker-and-royce",
+   "performers": [
+    "walker-and-royce"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:william-black",
+   "name": "William Black",
+   "key": "william-black",
+   "performers": [
+    "william-black"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:ecotek",
+   "name": "Ecotek",
+   "key": "ecotek",
+   "performers": [
+    "ecotek"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:mport",
+   "name": "Mport",
+   "key": "mport",
+   "performers": [
+    "mport"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:gelus",
+   "name": "Gelus",
+   "key": "gelus",
+   "performers": [
+    "gelus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:mama-mack",
+   "name": "Mama Mack",
+   "key": "mama-mack",
+   "performers": [
+    "mama-mack"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:ston3",
+   "name": "Ston3",
+   "key": "ston3",
+   "performers": [
+    "ston3"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:beckley-and-krootz",
+   "name": "Beckley & Krootz",
+   "key": "beckley-and-krootz",
+   "performers": [
+    "beckley-and-krootz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:bassgalaxy",
+   "name": "Bassgalaxy",
+   "key": "bassgalaxy",
+   "performers": [
+    "bassgalaxy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:britton-lee",
+   "name": "Britton Lee",
+   "key": "britton-lee",
+   "performers": [
+    "britton-lee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:chocolate-drop",
+   "name": "Chocolate Drop",
+   "key": "chocolate-drop",
+   "performers": [
+    "chocolate-drop"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:concentrates",
+   "name": "Concentrates",
+   "key": "concentrates",
+   "performers": [
+    "concentrates"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:hafrican",
+   "name": "Hafrican",
+   "key": "hafrican",
+   "performers": [
+    "hafrican"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:hostage-situation",
+   "name": "Hostage Situation",
+   "key": "hostage-situation",
+   "performers": [
+    "hostage-situation"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:ilovemvteo",
+   "name": "Ilovemvteo",
+   "key": "ilovemvteo",
+   "performers": [
+    "ilovemvteo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:jordan-taylor",
+   "name": "Jordan Taylor",
+   "key": "jordan-taylor",
+   "performers": [
+    "jordan-taylor"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:lilith",
+   "name": "Lilith",
+   "key": "lilith",
+   "performers": [
+    "lilith"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:merci",
+   "name": "Merci",
+   "key": "merci",
+   "performers": [
+    "merci"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:mostro",
+   "name": "Mostro",
+   "key": "mostro",
+   "performers": [
+    "mostro"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:muv",
+   "name": "Muv",
+   "key": "muv",
+   "performers": [
+    "muv"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:nobexx",
+   "name": "Nobexx",
+   "key": "nobexx",
+   "performers": [
+    "nobexx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:on-11",
+   "name": "On-11",
+   "key": "on-11",
+   "performers": [
+    "on-11"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:pepperjack",
+   "name": "Pepperjack",
+   "key": "pepperjack",
+   "performers": [
+    "pepperjack"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:ryan-kowitz",
+   "name": "Ryan Kowitz",
+   "key": "ryan-kowitz",
+   "performers": [
+    "ryan-kowitz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:spexx",
+   "name": "Spexx",
+   "key": "spexx",
+   "performers": [
+    "spexx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:the-trap-shaman",
+   "name": "The Trap Shaman",
+   "key": "the-trap-shaman",
+   "performers": [
+    "the-trap-shaman"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:discognition",
+   "name": "Discognition",
+   "key": "discognition",
+   "performers": [
+    "discognition"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:kases",
+   "name": "Kases",
+   "key": "kases",
+   "performers": [
+    "kases"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:lucii",
+   "name": "Lucii",
+   "key": "lucii",
+   "performers": [
+    "lucii"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:brondo",
+   "name": "Brondo",
+   "key": "brondo",
+   "performers": [
+    "brondo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:decadon",
+   "name": "Decadon",
+   "key": "decadon",
+   "performers": [
+    "decadon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:eptic",
+   "name": "Eptic",
+   "key": "eptic",
+   "performers": [
+    "eptic"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:get-real",
+   "name": "Get Real",
+   "key": "get-real",
+   "performers": [
+    "get-real"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:marauda",
+   "name": "MARAUDA",
+   "key": "marauda",
+   "performers": [
+    "marauda"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:zhu",
+   "name": "Zhu",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:midnight-tyrannosaurus",
+   "name": "Midnight Tyrannosaurus",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:paws",
+   "name": "Paws",
+   "key": "paws",
+   "performers": [
+    "paws"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:cloudnone",
+   "name": "CloudNone",
+   "key": "cloudnone",
+   "performers": [
+    "cloudnone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:exxo",
+   "name": "EXXO",
+   "key": "exxo",
+   "performers": [
+    "exxo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:2slikk",
+   "name": "2Slikk",
+   "key": "2slikk",
+   "performers": [
+    "2slikk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:deedub",
+   "name": "Deedub",
+   "key": "deedub",
+   "performers": [
+    "deedub"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:formula-none",
+   "name": "Formula None",
+   "key": "formula-none",
+   "performers": [
+    "formula-none"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:killa-nilla",
+   "name": "Killa Nilla",
+   "key": "killa-nilla",
+   "performers": [
+    "killa-nilla"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:liquid-cloud",
+   "name": "Liquid Cloud",
+   "key": "liquid-cloud",
+   "performers": [
+    "liquid-cloud"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:oreoku",
+   "name": "Oreoku",
+   "key": "oreoku",
+   "performers": [
+    "oreoku"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:teknika",
+   "name": "Teknika",
+   "key": "teknika",
+   "performers": [
+    "teknika"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:shank-aaron",
+   "name": "Shank Aaron",
+   "key": "shank-aaron",
+   "performers": [
+    "shank-aaron"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:arise",
+   "name": "Arise",
+   "key": "arise",
+   "performers": [
+    "arise"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:dimma",
+   "name": "Dimma",
+   "key": "dimma",
+   "performers": [
+    "dimma"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:exzached",
+   "name": "Exzached",
+   "key": "exzached",
+   "performers": [
+    "exzached"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:globster",
+   "name": "Globster",
+   "key": "globster",
+   "performers": [
+    "globster"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:illien",
+   "name": "Illien",
+   "key": "illien",
+   "performers": [
+    "illien"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:lachance",
+   "name": "Lachance",
+   "key": "lachance",
+   "performers": [
+    "lachance"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:morf",
+   "name": "Morf",
+   "key": "morf",
+   "performers": [
+    "morf"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:njoy",
+   "name": "NJoy",
+   "key": "njoy",
+   "performers": [
+    "njoy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:osb",
+   "name": "Osb",
+   "key": "osb",
+   "performers": [
+    "osb"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:otsukare",
+   "name": "Otsukare",
+   "key": "otsukare",
+   "performers": [
+    "otsukare"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:vangar",
+   "name": "Vangar",
+   "key": "vangar",
+   "performers": [
+    "vangar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:will-power",
+   "name": "WIll Power",
+   "key": "will-power",
+   "performers": [
+    "will-power"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:xuinn",
+   "name": "Xuinn",
+   "key": "xuinn",
+   "performers": [
+    "xuinn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:zoa",
+   "name": "ZOA",
+   "key": "zoa",
+   "performers": [
+    "zoa"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2021:vesta",
+   "name": "Vesta",
+   "key": "vesta",
+   "performers": [
+    "vesta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/decadence-colorado-2021",
+   "title": "Decadence Colorado 2021 Lineup - Dec 30 - 31, 2021",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "b11173dbd4e084506a666aa2684df9e973a743d6cac5e5f69c2370adbccc2981",
+   "bytes": 1413
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/decadence-colorado-2021",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b11173dbd4e084506a666aa2684df9e973a743d6cac5e5f69c2370adbccc2981"
+   }
+  ]
+ }
+}

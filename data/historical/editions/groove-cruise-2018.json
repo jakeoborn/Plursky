@@ -1,0 +1,484 @@
+{
+ "id": "groove-cruise-2018",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2018",
+ "year": 2018,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-01-26",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-01-27",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2018-01-28",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2018-01-29",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2018:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:gryffin-dj-set",
+   "name": "Gryffin (DJ Set)",
+   "key": "gryffin-dj-set",
+   "performers": [
+    "gryffin-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:mark-knight",
+   "name": "Mark Knight",
+   "key": "mark-knight",
+   "performers": [
+    "mark-knight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:r3hab",
+   "name": "R3HAB",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:snbrn",
+   "name": "SNBRN",
+   "key": "snbrn",
+   "performers": [
+    "snbrn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:anthony-atalla",
+   "name": "Anthony Atalla",
+   "key": "anthony-atalla",
+   "performers": [
+    "anthony-atalla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:baggi",
+   "name": "Baggi",
+   "key": "baggi",
+   "performers": [
+    "baggi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:bonnie-x-clyde",
+   "name": "Bonnie X Clyde",
+   "key": "bonnie-x-clyde",
+   "performers": [
+    "bonnie-x-clyde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:camelphat",
+   "name": "Camelphat",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:cocodrills",
+   "name": "Cocodrills",
+   "key": "cocodrills",
+   "performers": [
+    "cocodrills"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:detlef",
+   "name": "Detlef",
+   "key": "detlef",
+   "performers": [
+    "detlef"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:emma-hewitt",
+   "name": "Emma Hewitt",
+   "key": "emma-hewitt",
+   "performers": [
+    "emma-hewitt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:frank-walker",
+   "name": "Frank Walker",
+   "key": "frank-walker",
+   "performers": [
+    "frank-walker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:jason-ross",
+   "name": "Jason Ross",
+   "key": "jason-ross",
+   "performers": [
+    "jason-ross"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:jesse-perez",
+   "name": "Jesse Perez",
+   "key": "jesse-perez",
+   "performers": [
+    "jesse-perez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:kill-frenzy",
+   "name": "Kill Frenzy",
+   "key": "kill-frenzy",
+   "performers": [
+    "kill-frenzy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:liquid-todd",
+   "name": "Liquid Todd",
+   "key": "liquid-todd",
+   "performers": [
+    "liquid-todd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:max-chapman",
+   "name": "Max Chapman",
+   "key": "max-chapman",
+   "performers": [
+    "max-chapman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:nifra",
+   "name": "Nifra",
+   "key": "nifra",
+   "performers": [
+    "nifra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:spencer-brown",
+   "name": "Spencer Brown",
+   "key": "spencer-brown",
+   "performers": [
+    "spencer-brown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:adam-scott",
+   "name": "Adam Scott",
+   "key": "adam-scott",
+   "performers": [
+    "adam-scott"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:adina-butar",
+   "name": "Adina Butar",
+   "key": "adina-butar",
+   "performers": [
+    "adina-butar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:alx",
+   "name": "ALX",
+   "key": "alx",
+   "performers": [
+    "alx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:bryan-lubliner",
+   "name": "Bryan Lubliner",
+   "key": "bryan-lubliner",
+   "performers": [
+    "bryan-lubliner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:carabetta-and-doons",
+   "name": "Carabetta & Doons",
+   "key": "carabetta-and-doons",
+   "performers": [
+    "carabetta-and-doons"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:dancetronauts",
+   "name": "Dancetronauts",
+   "key": "dancetronauts",
+   "performers": [
+    "dancetronauts"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:danyelino",
+   "name": "Danyelino",
+   "key": "danyelino",
+   "performers": [
+    "danyelino"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:dave-neven",
+   "name": "Dave Neven",
+   "key": "dave-neven",
+   "performers": [
+    "dave-neven"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:dean-mason",
+   "name": "Dean Mason",
+   "key": "dean-mason",
+   "performers": [
+    "dean-mason"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:doc-brown",
+   "name": "Doc Brown",
+   "key": "doc-brown",
+   "performers": [
+    "doc-brown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:dose",
+   "name": "Dose",
+   "key": "dose",
+   "performers": [
+    "dose"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:dsk-chk",
+   "name": "DSK CHK",
+   "key": "dsk-chk",
+   "performers": [
+    "dsk-chk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:fyr-crew",
+   "name": "FYR Crew",
+   "key": "fyr-crew",
+   "performers": [
+    "fyr-crew"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:grube-and-hovsepian",
+   "name": "Grube & Hovsepian",
+   "key": "grube-and-hovsepian",
+   "performers": [
+    "grube-and-hovsepian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:kristina-sky",
+   "name": "Kristina Sky",
+   "key": "kristina-sky",
+   "performers": [
+    "kristina-sky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:luccio",
+   "name": "Luccio",
+   "key": "luccio",
+   "performers": [
+    "luccio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:ohashi",
+   "name": "Ohashi",
+   "key": "ohashi",
+   "performers": [
+    "ohashi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:prizmatik",
+   "name": "Prizmatik",
+   "key": "prizmatik",
+   "performers": [
+    "prizmatik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:richy",
+   "name": "Richy",
+   "key": "richy",
+   "performers": [
+    "richy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:scooter-and-lavelle",
+   "name": "Scooter & Lavelle",
+   "key": "scooter-and-lavelle",
+   "performers": [
+    "scooter-and-lavelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:scotty-boy",
+   "name": "Scotty Boy",
+   "key": "scotty-boy",
+   "performers": [
+    "scotty-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2018:thunderpony",
+   "name": "Thunderpony",
+   "key": "thunderpony",
+   "performers": [
+    "thunderpony"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2017/08/30/groove-cruise-miami-2018-phase-1-lineup/",
+   "title": "Groove Cruise Miami 2018 | Phase 1 Lineup",
+   "publisher": "EDM Identity",
+   "published": "2017-08-30",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "d500a41da3d07152bda93fdeaa9f9d4915ebb240eedadbde8d6a422d4f784f97",
+   "bytes": 1863
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2017/08/30/groove-cruise-miami-2018-phase-1-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d500a41da3d07152bda93fdeaa9f9d4915ebb240eedadbde8d6a422d4f784f97"
+   }
+  ]
+ }
+}

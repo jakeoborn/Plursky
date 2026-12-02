@@ -1,0 +1,178 @@
+{
+ "id": "groove-cruise-2010",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2010",
+ "year": 2010,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-01-29",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2010-01-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2010-01-31",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2010-02-01",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2010:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:serge-devant",
+   "name": "Serge Devant",
+   "key": "serge-devant",
+   "performers": [
+    "serge-devant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:mind-control",
+   "name": "Mind Control",
+   "key": "mind-control",
+   "performers": [
+    "mind-control"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:steve-smooth",
+   "name": "Steve Smooth",
+   "key": "steve-smooth",
+   "performers": [
+    "steve-smooth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:manufactured-superstars",
+   "name": "Manufactured Superstars",
+   "key": "manufactured-superstars",
+   "performers": [
+    "manufactured-superstars"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:anthony-attala",
+   "name": "Anthony Attala",
+   "key": "anthony-attala",
+   "performers": [
+    "anthony-attala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:sydney-blu",
+   "name": "Sydney Blu",
+   "key": "sydney-blu",
+   "performers": [
+    "sydney-blu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:cato-k",
+   "name": "Cato K",
+   "key": "cato-k",
+   "performers": [
+    "cato-k"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:kalendr",
+   "name": "Kalendr",
+   "key": "kalendr",
+   "performers": [
+    "kalendr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:louis-dee",
+   "name": "Louis Dee",
+   "key": "louis-dee",
+   "performers": [
+    "louis-dee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:shannon-williams",
+   "name": "Shannon Williams",
+   "key": "shannon-williams",
+   "performers": [
+    "shannon-williams"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2010:greg-bauer",
+   "name": "Greg Bauer",
+   "key": "greg-bauer",
+   "performers": [
+    "greg-bauer"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "mvremix.com",
+   "url": "https://mvremix.com/urban_blogs/2009/10/19/grammy-award-winner-benny-benassi-confirmed-to-join-15-djs-for-january-2010-miami-groove-cruise-to-the-bahamas-on-norwegian-sky/",
+   "title": "GRAMMY AWARD WINNER, BENNY BENASSI, CONFIRMED TO JOIN 15 DJs FOR JANUARY 2010 MIAMI GROOVE CRUISE TO THE BAHAMAS ON NORWEGIAN SKY",
+   "publisher": "MVRemix",
+   "published": "2009-10-19",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "189e4b15c98c541e7de5e9dbe4ef2819be81ef5a64087a48d756e65c6d7c9b94",
+   "bytes": 1519
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://mvremix.com/urban_blogs/2009/10/19/grammy-award-winner-benny-benassi-confirmed-to-join-15-djs-for-january-2010-miami-groove-cruise-to-the-bahamas-on-norwegian-sky/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "189e4b15c98c541e7de5e9dbe4ef2819be81ef5a64087a48d756e65c6d7c9b94"
+   }
+  ]
+ }
+}

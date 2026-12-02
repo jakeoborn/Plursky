@@ -1,0 +1,37 @@
+{
+  "id": "decadence-arizona-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dancingastronaut.com",
+    "url": "https://dancingastronaut.com/2016/12/decadence-arizona-announces-final-lineup-2016-event-enter-win-vip-tickets/",
+    "title": "Decadence Arizona announces final lineup for 2016 event; Enter to win VIP tickets",
+    "publisher": "Dancing Astronaut",
+    "published": "2016-12-21",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "944dddcf094fb4bcf6246321fdb3328d3b86dfb0a5c24000a144f950585b0f1a",
+    "bytes": 1033
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-arizona",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-12-30..2016-12-31",
+    "evidence": "https://www.phoenixnewtimes.com/music/the-best-and-worst-things-from-decadence-8953913/",
+    "published": "2017-01-02"
+  },
+  "note": "The final lineup as announced on 21 December 2016, not split by day; later changes are not shown. Text saved from the search result's extract of the article.",
+  "verified": {
+    "billings": 29,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,195 @@
+{
+ "id": "decadence-colorado-2016",
+ "festivalId": "decadence-colorado",
+ "name": "Decadence Colorado 2016",
+ "year": 2016,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-12-30",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-12-31",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "decadence-colorado-2016:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:big-wild",
+   "name": "Big Wild",
+   "key": "big-wild",
+   "performers": [
+    "big-wild"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:chainsmokers",
+   "name": "Chainsmokers",
+   "key": "chainsmokers",
+   "performers": [
+    "chainsmokers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:disclosure",
+   "name": "Disclosure",
+   "key": "disclosure",
+   "performers": [
+    "disclosure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:flume",
+   "name": "Flume",
+   "key": "flume",
+   "performers": [
+    "flume"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:griz",
+   "name": "GRiZ",
+   "key": "griz",
+   "performers": [
+    "griz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:kasbo",
+   "name": "Kasbo",
+   "key": "kasbo",
+   "performers": [
+    "kasbo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:keys-n-krates",
+   "name": "Keys N Krates",
+   "key": "keys-n-krates",
+   "performers": [
+    "keys-n-krates"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:phantoms",
+   "name": "Phantoms",
+   "key": "phantoms",
+   "performers": [
+    "phantoms"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:rl-grime-vs-baauer",
+   "name": "RL Grime vs Baauer",
+   "key": "rl-grime-vs-baauer",
+   "performers": [
+    "rl-grime-vs-baauer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-colorado-2016:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "westword.com",
+   "url": "https://www.westword.com/music/decadence-nye-2016-announces-lineup-tiesto-griz-chainsmokers-bassnectar-8358921/",
+   "title": "Decadence NYE 2016 Announces Lineup: Tiesto, GRiZ, Chainsmokers, Bassnectar",
+   "publisher": "Denver Westword",
+   "published": "2016-09-29",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "4934273ca54af56f29e17c33a0079c853902ef41cddd8debd1696f2beafdb7c6",
+   "bytes": 1070
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.westword.com/music/decadence-nye-2016-announces-lineup-tiesto-griz-chainsmokers-bassnectar-8358921/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "4934273ca54af56f29e17c33a0079c853902ef41cddd8debd1696f2beafdb7c6"
+   }
+  ]
+ }
+}

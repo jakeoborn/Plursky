@@ -1,0 +1,40 @@
+{
+  "id": "decadence-arizona-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "melophilemedia.com",
+    "url": "https://www.melophilemedia.com/guides/decadenceaz-guide",
+    "title": "Decadence Arizona 2023: What You Need to Know",
+    "publisher": "Melophile Media",
+    "published": "2023-12-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "9e01de2e8d5976d899e3314d2d93f9079d64a14ded00f8d404ae9bc9ccb1dc14",
+    "bytes": 1687
+  },
+  "printed": {
+    "days": {
+      "1": "SATURDAY, DECEMBER 30",
+      "2": "SUNDAY, DECEMBER 31"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-arizona",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-12-30..2023-12-31",
+    "evidence": "https://www.azcentral.com/story/entertainment/music/2024/12/15/decadence-arizona-2024-decade-of-decadence/76831701007/",
+    "published": "2024-12-15"
+  },
+  "note": "The announced lineup by day (28 acts) in a festival guide published 24 December 2023; the local-support stages are not listed. Names as the guide prints them, including 'SaidThe Sky' and 'SUbtronics'.",
+  "verified": {
+    "billings": 28,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,479 @@
+{
+ "id": "lights-all-night-2013",
+ "festivalId": "lights-all-night",
+ "name": "Lights All Night 2013",
+ "year": 2013,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-12-27",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2013-12-28",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lights-all-night-2013:boombox",
+   "name": "Boombox"
+  },
+  {
+   "id": "lights-all-night-2013:the-mothership",
+   "name": "The Mothership"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lights-all-night-2013:green-lantern",
+   "name": "Green Lantern",
+   "key": "green-lantern",
+   "performers": [
+    "green-lantern"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:getter",
+   "name": "Getter",
+   "key": "getter",
+   "performers": [
+    "getter"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:grizmatik",
+   "name": "Grizmatik",
+   "key": "grizmatik",
+   "performers": [
+    "grizmatik"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:le-castle-vania",
+   "name": "Le Castle Vania",
+   "key": "le-castle-vania",
+   "performers": [
+    "le-castle-vania"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:david-starfire",
+   "name": "David Starfire",
+   "key": "david-starfire",
+   "performers": [
+    "david-starfire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:deadmau5-unhooked",
+   "name": "Deadmau5 (unhooked)",
+   "key": "deadmau5-unhooked",
+   "performers": [
+    "deadmau5-unhooked"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:fedde-le-grand",
+   "name": "Fedde le Grand",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:icona-pop",
+   "name": "Icona Pop",
+   "key": "icona-pop",
+   "performers": [
+    "icona-pop"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:the-knocks",
+   "name": "The Knocks",
+   "key": "the-knocks",
+   "performers": [
+    "the-knocks"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:fergie-dj",
+   "name": "Fergie DJ",
+   "key": "fergie-dj",
+   "performers": [
+    "fergie-dj"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:protohype",
+   "name": "Protohype",
+   "key": "protohype",
+   "performers": [
+    "protohype"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:solomon",
+   "name": "Solomon",
+   "key": "solomon",
+   "performers": [
+    "solomon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:paper-diamond",
+   "name": "Paper Diamond",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:dirtyphonics",
+   "name": "Dirtyphonics",
+   "key": "dirtyphonics",
+   "performers": [
+    "dirtyphonics"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:nom-de-strip",
+   "name": "Nom De Strip",
+   "key": "nom-de-strip",
+   "performers": [
+    "nom-de-strip"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:boombox"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:cash-cash",
+   "name": "Cash Cash",
+   "key": "cash-cash",
+   "performers": [
+    "cash-cash"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:dj-bl3nd",
+   "name": "DJ Bl3nd",
+   "key": "dj-bl3nd",
+   "performers": [
+    "dj-bl3nd"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:kill-paris",
+   "name": "Kill Paris",
+   "key": "kill-paris",
+   "performers": [
+    "kill-paris"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:matisse-and-sadko",
+   "name": "Matisse & Sadko",
+   "key": "matisse-and-sadko",
+   "performers": [
+    "matisse-and-sadko"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2013:wishfm",
+   "name": "WishFM",
+   "key": "wishfm",
+   "performers": [
+    "wishfm"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2013:the-mothership"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "electronicmidwest.com",
+   "url": "https://electronicmidwest.com/news/lights-all-night-lineup-additions-adds-stage/",
+   "title": "Lights All Night makes lineup additions, adds third stage",
+   "publisher": "Electronic Midwest",
+   "published": "2013-12-12",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "687a94ce8d6dda50065898f284a80e2dda7c3548134fc19fcb2018b466134809",
+   "bytes": 1408
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://electronicmidwest.com/news/lights-all-night-lineup-additions-adds-stage/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "687a94ce8d6dda50065898f284a80e2dda7c3548134fc19fcb2018b466134809"
+   }
+  ]
+ }
+}

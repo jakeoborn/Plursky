@@ -1,0 +1,439 @@
+{
+ "id": "lights-all-night-2016",
+ "festivalId": "lights-all-night",
+ "name": "Lights All Night 2016",
+ "year": 2016,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-12-30",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-12-31",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lights-all-night-2016:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:a-ap-ferg",
+   "name": "A$AP Ferg",
+   "key": "a-ap-ferg",
+   "performers": [
+    "a-ap-ferg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:atliens",
+   "name": "ATLIENS",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:atrak",
+   "name": "Atrak",
+   "key": "atrak",
+   "performers": [
+    "atrak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:bishu",
+   "name": "Bishu",
+   "key": "bishu",
+   "performers": [
+    "bishu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:cazzette",
+   "name": "Cazzette",
+   "key": "cazzette",
+   "performers": [
+    "cazzette"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:champagne-drip",
+   "name": "Champagne Drip",
+   "key": "champagne-drip",
+   "performers": [
+    "champagne-drip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:deadmau5",
+   "name": "deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:djds-dj-dodger-stadium",
+   "name": "DJDS (DJ Dodger Stadium)",
+   "key": "djds-dj-dodger-stadium",
+   "performers": [
+    "djds-dj-dodger-stadium"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:dreamchild",
+   "name": "(dreamchild)",
+   "key": "dreamchild",
+   "performers": [
+    "dreamchild"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:dropshop",
+   "name": "DROPSHOP",
+   "key": "dropshop",
+   "performers": [
+    "dropshop"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:fawks",
+   "name": "Fawks",
+   "key": "fawks",
+   "performers": [
+    "fawks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:feed-me-dj-set",
+   "name": "Feed Me (DJ Set)",
+   "key": "feed-me-dj-set",
+   "performers": [
+    "feed-me-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:felix-cartel",
+   "name": "Felix Cartel",
+   "key": "felix-cartel",
+   "performers": [
+    "felix-cartel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:gamma",
+   "name": "Gamma",
+   "key": "gamma",
+   "performers": [
+    "gamma"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:g-buck",
+   "name": "G-Buck",
+   "key": "g-buck",
+   "performers": [
+    "g-buck"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:jameston-thieves",
+   "name": "Jameston Thieves",
+   "key": "jameston-thieves",
+   "performers": [
+    "jameston-thieves"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:kill-the-noise",
+   "name": "Kill the Noise",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:kittens",
+   "name": "Kittens",
+   "key": "kittens",
+   "performers": [
+    "kittens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:kurk-kokane",
+   "name": "Kurk Kokane",
+   "key": "kurk-kokane",
+   "performers": [
+    "kurk-kokane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:loudpvck-b2b-gladiator",
+   "name": "LOUDPVCK b2b Gladiator",
+   "key": "loudpvck-b2b-gladiator",
+   "performers": [
+    "loudpvck",
+    "gladiator"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:luca-lush",
+   "name": "Luca Lush",
+   "key": "luca-lush",
+   "performers": [
+    "luca-lush"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:mad-hatter",
+   "name": "Mad hatter",
+   "key": "mad-hatter",
+   "performers": [
+    "mad-hatter"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:medasin",
+   "name": "Medasin",
+   "key": "medasin",
+   "performers": [
+    "medasin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:nero-dj-set",
+   "name": "NERO (DJ Set)",
+   "key": "nero-dj-set",
+   "performers": [
+    "nero-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:npnr-no-parents-no-rules",
+   "name": "NPNR (No Parents No Rules)",
+   "key": "npnr-no-parents-no-rules",
+   "performers": [
+    "npnr-no-parents-no-rules"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:pls-and-ty",
+   "name": "PLS & TY",
+   "key": "pls-and-ty",
+   "performers": [
+    "pls-and-ty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:pusher",
+   "name": "Pusher",
+   "key": "pusher",
+   "performers": [
+    "pusher"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:three",
+   "name": "Three",
+   "key": "three",
+   "performers": [
+    "three"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:totally-enormous-extinct-dinosaurs-dj-set",
+   "name": "Totally Enormous Extinct Dinosaurs (DJ Set)",
+   "key": "totally-enormous-extinct-dinosaurs-dj-set",
+   "performers": [
+    "totally-enormous-extinct-dinosaurs-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:vaccid",
+   "name": "Vaccid",
+   "key": "vaccid",
+   "performers": [
+    "vaccid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:whethan",
+   "name": "Whethan",
+   "key": "whethan",
+   "performers": [
+    "whethan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:wolfgang-gartner",
+   "name": "Wolfgang Gartner",
+   "key": "wolfgang-gartner",
+   "performers": [
+    "wolfgang-gartner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:x-and-g",
+   "name": "X&G",
+   "key": "x-and-g",
+   "performers": [
+    "x-and-g"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lights-all-night-2016:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "broadwayworld.com",
+   "url": "https://www.broadwayworld.com/bwwmusic/article/LIGHTS-ALL-NIGHT-Releases-Full-Lineups-for-Dallas-and-El-Paso-NYE-Festivals-20161101",
+   "title": "LIGHTS ALL NIGHT Releases Full Lineups for Dallas and El Paso NYE Festivals",
+   "publisher": "BroadwayWorld",
+   "published": "2016-11-01",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "c6e05c7b5a09e609aeaf70ca1a395727bff784e96cdf11b4ca8b6a4a8a4c1f2c",
+   "bytes": 1799
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.broadwayworld.com/bwwmusic/article/LIGHTS-ALL-NIGHT-Releases-Full-Lineups-for-Dallas-and-El-Paso-NYE-Festivals-20161101",
+    "fetchedAt": "2026-12-02",
+    "sha256": "c6e05c7b5a09e609aeaf70ca1a395727bff784e96cdf11b4ca8b6a4a8a4c1f2c"
+   }
+  ]
+ }
+}

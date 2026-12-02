@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/you-dont-have-to-choose-between-wmc-and-ultra-do-the-groove-cruise-instead-6454149/",
+    "title": "You Don't Have to Choose Between WMC and Ultra, Do the Groove Cruise Instead",
+    "publisher": "Miami New Times",
+    "published": "2010-11-18",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "27f20331f9dec0a09130592efb2bac36bcc5328d602dfdcb00ae6c18df9fb0e6",
+    "bytes": 1575
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-01-21..2011-01-24",
+    "evidence": "https://www.nbcmiami.com/local/a-weekend-on-the-groove-cruise/1881128/",
+    "published": "2011-01-25"
+  },
+  "note": "Preview naming eight of the 46 DJs then booked, with no days; a partial list. Saved text trimmed of the site banner, a video line and the ticket and full-lineup links.",
+  "verified": {
+    "billings": 8,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

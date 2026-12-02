@@ -1,0 +1,46 @@
+{
+  "id": "decadence-arizona-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "phoenixnewtimes.com",
+    "url": "https://www.phoenixnewtimes.com/music/your-decadence-arizona-2025-guide-tickets-set-times-and-survival-tips-40632874/",
+    "title": "Your Decadence Arizona 2025 guide: Tickets, set times and survival tips",
+    "publisher": "Phoenix New Times",
+    "published": "2025-12-30",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "bbcd309f65ac19d2d605b178581100a315cc6e79573faac58f028e20899178d1",
+    "bytes": 3572
+  },
+  "printed": {
+    "days": {
+      "1": "Tuesday, Dec. 30",
+      "2": "Wednesday, Dec. 31"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-arizona",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-12-30..2025-12-31",
+    "evidence": "https://edmmaniac.com/festival-report-card-decadence-arizona-2025/",
+    "published": "2026-01-07"
+  },
+  "note": "The full schedule by day and stage as published on 30 December 2025 (set times not used); the 'Aftershock Takeover' slot is a crew takeover, not a named act, and is left out. Text saved from the article's intro and schedule (ticket and venue-rules sections trimmed).",
+  "verified": {
+    "billings": 68,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Grand Palace",
+    "Royal Ballroom",
+    "The Conservatory",
+    "Playhouse",
+    "The Bazaar"
+  ],
+  "dropped": []
+}
