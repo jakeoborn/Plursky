@@ -1,0 +1,41 @@
+{
+  "id": "dwp-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "amp.kompas.com",
+    "url": "https://amp.kompas.com/hype/read/2019/11/22/162049266/index.html",
+    "title": "Yuk, Cek Daftar Lengkap Artis Pengisi DWP",
+    "publisher": "Kompas.com",
+    "published": "2019-11-22",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d7366f84d7ecc8f3323be19f46ab0156e5eb98fc5fd928a86de1dd0b0da1fec2",
+    "bytes": 4382
+  },
+  "printed": {
+    "days": {
+      "1": "Jumat, 13 Desember 2019",
+      "2": "Sabtu, 14 Desember 2019",
+      "3": "Minggu, 15 Desember 2019"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-12-13..2019-12-15",
+    "evidence": "https://www.bandwagon.asia/articles/dwp-closes-out-the-decade-as-the-biggest-dance-music-festival-in-asia-festival-report",
+    "published": "2019-12-18"
+  },
+  "note": "The final daily lineup (in Indonesian) as announced three weeks before; two pairs of names run together in the list are read apart (Mario Biani / Meduza, Riva Starr / Softest Hard), the Barong Family and elrow special stages are not split out by act, and later changes are not shown.",
+  "verified": {
+    "billings": 69,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

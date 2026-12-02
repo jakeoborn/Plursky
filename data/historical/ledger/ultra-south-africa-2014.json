@@ -1,0 +1,43 @@
+{
+  "id": "ultra-south-africa-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmtunes.com",
+    "url": "https://www.edmtunes.com/2014/01/16/ultra-south-africa-reveals-final-lineup-and-floor-plans-afrojack-nicky-romero-and-tiesto-to-headline/",
+    "title": "Ultra South Africa Reveals Final Lineup and Floor Plans; Afrojack, Nicky Romero and Tiesto to Headline",
+    "publisher": "EDMTunes",
+    "published": "2014-01-16",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "b2889ac86baac4b925094575fe32eb134d70dc9f9aae2f9f8a1d77f0d3d34ac3",
+    "bytes": 4041
+  },
+  "printed": {
+    "days": {
+      "1": "February 15th"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-south-africa",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-02-15..2014-02-15",
+    "evidence": "https://thebanginbeats.com/2014/02/21/ultra-south-africa-becomes-the-biggest-electronic-music-festival-in-africas-history/",
+    "published": "2014-02-21"
+  },
+  "note": "The final Johannesburg lineup by stage as announced on 16 January 2014 (the Cape Town stages are left out); later changes are not shown.",
+  "verified": {
+    "billings": 39,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Soul Candi Stage",
+    "Nicci Beach Stage"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "lightning-in-a-bottle-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "festivalsquad.com",
+    "url": "https://festivalsquad.com/2021/11/lib-announces-2022-lineup-for-memorial-day-weekend-in-buena-vista-california/",
+    "title": "LIB Announces 2022 Lineup for Memorial Day Weekend in Buena Vista, California",
+    "publisher": "Festival Squad",
+    "published": "2021-11-19",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "b281ff764ff20891e510298bc93de3a04ae4c630b874e383fe6fd25a0ef1c6ab",
+    "bytes": 4141
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-05-25..2022-05-30",
+    "evidence": "https://festivalsquad.com/2022/06/you-me-and-lib-the-2022-recap/",
+    "published": "2022-06-04"
+  },
+  "note": "The lineup for the three main stages (Lightning, Thunder, Woogie) as announced in November 2021, with no days; the community stages announced later and any later changes are not shown.",
+  "verified": {
+    "billings": 70,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Lightning",
+    "Thunder",
+    "Woogie"
+  ],
+  "dropped": []
+}

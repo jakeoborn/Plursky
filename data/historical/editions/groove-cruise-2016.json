@@ -1,0 +1,579 @@
+{
+ "id": "groove-cruise-2016",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2016",
+ "year": 2016,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-01-22",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-01-23",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2016-01-24",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2016-01-25",
+   "label": "Monday"
+  },
+  {
+   "day": 5,
+   "date": "2016-01-26",
+   "label": "Tuesday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2016:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:antonio-giacca",
+   "name": "Antonio Giacca",
+   "key": "antonio-giacca",
+   "performers": [
+    "antonio-giacca"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:autograf",
+   "name": "Autograf",
+   "key": "autograf",
+   "performers": [
+    "autograf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:bam-bam-buddha",
+   "name": "Bam Bam Buddha",
+   "key": "bam-bam-buddha",
+   "performers": [
+    "bam-bam-buddha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:bee-s-knees",
+   "name": "Bee’s Knees",
+   "key": "bee-s-knees",
+   "performers": [
+    "bee-s-knees"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
+   "performers": [
+    "bingo-players"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:bit-funk",
+   "name": "Bit Funk",
+   "key": "bit-funk",
+   "performers": [
+    "bit-funk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:chocolate-puma",
+   "name": "Chocolate Puma",
+   "key": "chocolate-puma",
+   "performers": [
+    "chocolate-puma"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:chus-and-ceballos",
+   "name": "Chus & Ceballos",
+   "key": "chus-and-ceballos",
+   "performers": [
+    "chus-and-ceballos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:cocodrills",
+   "name": "Cocodrills",
+   "key": "cocodrills",
+   "performers": [
+    "cocodrills"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:corporate-slackrs",
+   "name": "Corporate Slackrs",
+   "key": "corporate-slackrs",
+   "performers": [
+    "corporate-slackrs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:croatia-squad",
+   "name": "Croatia Squad",
+   "key": "croatia-squad",
+   "performers": [
+    "croatia-squad"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:damiano",
+   "name": "Damiano",
+   "key": "damiano",
+   "performers": [
+    "damiano"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:dancetronauts",
+   "name": "Dancetronauts",
+   "key": "dancetronauts",
+   "performers": [
+    "dancetronauts"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:darude",
+   "name": "Darude",
+   "key": "darude",
+   "performers": [
+    "darude"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:dean-mason",
+   "name": "Dean Mason",
+   "key": "dean-mason",
+   "performers": [
+    "dean-mason"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:denny-tsettos",
+   "name": "Denny Tsettos",
+   "key": "denny-tsettos",
+   "performers": [
+    "denny-tsettos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:doc-brown",
+   "name": "Doc Brown",
+   "key": "doc-brown",
+   "performers": [
+    "doc-brown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:drums-of-the-sun",
+   "name": "Drums of the Sun",
+   "key": "drums-of-the-sun",
+   "performers": [
+    "drums-of-the-sun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:dsk-chk",
+   "name": "DSK CHK",
+   "key": "dsk-chk",
+   "performers": [
+    "dsk-chk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:dudenguy",
+   "name": "Dudenguy",
+   "key": "dudenguy",
+   "performers": [
+    "dudenguy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:dzeko-and-torres",
+   "name": "Dzeko & Torres",
+   "key": "dzeko-and-torres",
+   "performers": [
+    "dzeko-and-torres"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:edx",
+   "name": "EDX",
+   "key": "edx",
+   "performers": [
+    "edx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:goldroom",
+   "name": "Goldroom",
+   "key": "goldroom",
+   "performers": [
+    "goldroom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:keith-christopher",
+   "name": "Keith Christopher",
+   "key": "keith-christopher",
+   "performers": [
+    "keith-christopher"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:kristina-sky",
+   "name": "Kristina Sky",
+   "key": "kristina-sky",
+   "performers": [
+    "kristina-sky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:ksf",
+   "name": "KSF",
+   "key": "ksf",
+   "performers": [
+    "ksf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:le-youth",
+   "name": "Le Youth",
+   "key": "le-youth",
+   "performers": [
+    "le-youth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:lost-kings",
+   "name": "Lost Kings",
+   "key": "lost-kings",
+   "performers": [
+    "lost-kings"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:louis-dee",
+   "name": "Louis Dee",
+   "key": "louis-dee",
+   "performers": [
+    "louis-dee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:michael-woods",
+   "name": "Michael Woods",
+   "key": "michael-woods",
+   "performers": [
+    "michael-woods"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:mynga",
+   "name": "Mynga",
+   "key": "mynga",
+   "performers": [
+    "mynga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:new-world-sound",
+   "name": "New World Sound",
+   "key": "new-world-sound",
+   "performers": [
+    "new-world-sound"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:nora-en-pure",
+   "name": "Nora En Pure",
+   "key": "nora-en-pure",
+   "performers": [
+    "nora-en-pure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:nova",
+   "name": "Nova",
+   "key": "nova",
+   "performers": [
+    "nova"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:pierce-fulton",
+   "name": "Pierce Fulton",
+   "key": "pierce-fulton",
+   "performers": [
+    "pierce-fulton"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:prince-fox",
+   "name": "Prince Fox",
+   "key": "prince-fox",
+   "performers": [
+    "prince-fox"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:project-46",
+   "name": "Project 46",
+   "key": "project-46",
+   "performers": [
+    "project-46"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:qua-leh",
+   "name": "Qua’leh",
+   "key": "qua-leh",
+   "performers": [
+    "qua-leh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:s-man",
+   "name": "S-Man",
+   "key": "s-man",
+   "performers": [
+    "s-man"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:sander-van-doorn",
+   "name": "Sander van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:scooter-and-lavelle",
+   "name": "Scooter & Lavelle",
+   "key": "scooter-and-lavelle",
+   "performers": [
+    "scooter-and-lavelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:scotty-boy",
+   "name": "Scotty Boy",
+   "key": "scotty-boy",
+   "performers": [
+    "scotty-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:sebjak",
+   "name": "Sebjak",
+   "key": "sebjak",
+   "performers": [
+    "sebjak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:solidisco",
+   "name": "Solidisco",
+   "key": "solidisco",
+   "performers": [
+    "solidisco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:speaker-of-the-house",
+   "name": "Speaker of the House",
+   "key": "speaker-of-the-house",
+   "performers": [
+    "speaker-of-the-house"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:stefano-noferini",
+   "name": "Stefano Noferini",
+   "key": "stefano-noferini",
+   "performers": [
+    "stefano-noferini"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:supernova",
+   "name": "Supernova",
+   "key": "supernova",
+   "performers": [
+    "supernova"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:sydney-blu",
+   "name": "Sydney Blu",
+   "key": "sydney-blu",
+   "performers": [
+    "sydney-blu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:tatiana",
+   "name": "Tatiana",
+   "key": "tatiana",
+   "performers": [
+    "tatiana"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:uner",
+   "name": "Uner",
+   "key": "uner",
+   "performers": [
+    "uner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2016:vanjee",
+   "name": "Vanjee",
+   "key": "vanjee",
+   "performers": [
+    "vanjee"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "groovecruisechris.com",
+   "url": "https://www.groovecruisechris.com/official-lineup-for-groove-cruise-miami-2016-announced/",
+   "title": "Official Lineup for Groove Cruise Miami 2016 Announced",
+   "publisher": "Groove Cruise Chris",
+   "published": "2015-12-08",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "a28fc3a3d7e9e4b7c85e7487fd412c6167d2ecd5f0fd3f3228ca8af7aa93bff9",
+   "bytes": 1350
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.groovecruisechris.com/official-lineup-for-groove-cruise-miami-2016-announced/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "a28fc3a3d7e9e4b7c85e7487fd412c6167d2ecd5f0fd3f3228ca8af7aa93bff9"
+   }
+  ]
+ }
+}

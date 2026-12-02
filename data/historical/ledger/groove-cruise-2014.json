@@ -1,0 +1,45 @@
+{
+  "id": "groove-cruise-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dancingastronaut.com",
+    "url": "https://dancingastronaut.com/2014/02/groove-cruise-x-four-days-on-a-floating-festival/",
+    "title": "Groove Cruise X: Four Days on a Floating Festival",
+    "publisher": "Dancing Astronaut",
+    "published": "2014-02-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "cd8b6be4151cb0741181454de6eb145cf0000a8bdeb15b040b2fb507309dd900",
+    "bytes": 7575
+  },
+  "printed": {
+    "days": {
+      "1": "Day One",
+      "2": "Day Two",
+      "3": "Day Three",
+      "4": "Day Four"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-01-30..2014-02-03",
+    "evidence": "https://www.edmtunes.com/2014/02/27/the-groove-cruise-x-miami-a-decade-of-next-level-experiences-official-after-movie/",
+    "published": "2014-02-27"
+  },
+  "note": "Day-by-day review of the four music days (30 January to 2 February; nothing is reported for the disembarkation morning of 3 February), naming the acts the writer saw; the sailing had about 70 acts, so this is a partial list. Each act is placed on the day section that names it; after-hours sets running past dawn stay with the festival day they began. 'Anthony Attala' and 'Anthony Attalla' are printed both ways and kept as Anthony Attalla. Garuda's label showcase and the Day Four aside about 'Sultan, Ned, and Koyu' are not counted. Saved text trimmed of image placeholders and the closing paragraph.",
+  "emptyDays": [
+    "2014-02-03"
+  ],
+  "verified": {
+    "billings": 29,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

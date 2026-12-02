@@ -1,0 +1,701 @@
+{
+ "id": "governors-ball-2016",
+ "festivalId": "governors-ball",
+ "name": "Governors Ball 2016",
+ "year": 2016,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-06-03",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-06-04",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "governors-ball-2016:govballnyc-stage",
+   "name": "GovballNYC Stage"
+  },
+  {
+   "id": "governors-ball-2016:big-apple-stage",
+   "name": "Big Apple Stage"
+  },
+  {
+   "id": "governors-ball-2016:honda-stage",
+   "name": "Honda Stage"
+  },
+  {
+   "id": "governors-ball-2016:bacardi-house-stage",
+   "name": "Bacardi House Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "governors-ball-2016:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
+   "performers": [
+    "the-strokes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:beck",
+   "name": "Beck",
+   "key": "beck",
+   "performers": [
+    "beck"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:of-monsters-and-men",
+   "name": "Of Monsters and Men",
+   "key": "of-monsters-and-men",
+   "performers": [
+    "of-monsters-and-men"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:christine-and-the-queens",
+   "name": "Christine and the Queens",
+   "key": "christine-and-the-queens",
+   "performers": [
+    "christine-and-the-queens"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:elle-king",
+   "name": "Elle King",
+   "key": "elle-king",
+   "performers": [
+    "elle-king"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:the-london-souls",
+   "name": "The London Souls",
+   "key": "the-london-souls",
+   "performers": [
+    "the-london-souls"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:bloc-party",
+   "name": "Bloc Party",
+   "key": "bloc-party",
+   "performers": [
+    "bloc-party"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:father-john-misty",
+   "name": "Father John Misty",
+   "key": "father-john-misty",
+   "performers": [
+    "father-john-misty"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:action-bronson",
+   "name": "Action Bronson",
+   "key": "action-bronson",
+   "performers": [
+    "action-bronson"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:bully",
+   "name": "Bully",
+   "key": "bully",
+   "performers": [
+    "bully"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:public-access-t-v",
+   "name": "Public Access T.V.",
+   "key": "public-access-t-v",
+   "performers": [
+    "public-access-t-v"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:robyn",
+   "name": "Robyn",
+   "key": "robyn",
+   "performers": [
+    "robyn"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:matt-and-kim",
+   "name": "Matt and Kim",
+   "key": "matt-and-kim",
+   "performers": [
+    "matt-and-kim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:big-grams-big-boi-phantogram",
+   "name": "Big Grams (Big Boi + Phantogram)",
+   "key": "big-grams-big-boi-phantogram",
+   "performers": [
+    "big-grams-big-boi-phantogram"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:years-and-years",
+   "name": "Years & Years",
+   "key": "years-and-years",
+   "performers": [
+    "years-and-years"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:meg-mac",
+   "name": "Meg Mac",
+   "key": "meg-mac",
+   "performers": [
+    "meg-mac"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:transviolet",
+   "name": "Transviolet",
+   "key": "transviolet",
+   "performers": [
+    "transviolet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:jamie-xx",
+   "name": "Jamie xx",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:boogie",
+   "name": "Boogie",
+   "key": "boogie",
+   "performers": [
+    "boogie"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:black-pistol-fire",
+   "name": "Black Pistol Fire",
+   "key": "black-pistol-fire",
+   "performers": [
+    "black-pistol-fire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:the-killers",
+   "name": "The Killers",
+   "key": "the-killers",
+   "performers": [
+    "the-killers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:haim",
+   "name": "Haim",
+   "key": "haim",
+   "performers": [
+    "haim"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:lord-huron",
+   "name": "Lord Huron",
+   "key": "lord-huron",
+   "performers": [
+    "lord-huron"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:catfish-and-the-bottlemen",
+   "name": "Catfish and the Bottlemen",
+   "key": "catfish-and-the-bottlemen",
+   "performers": [
+    "catfish-and-the-bottlemen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:marian-hill",
+   "name": "Marian Hill",
+   "key": "marian-hill",
+   "performers": [
+    "marian-hill"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:eliot-sumner",
+   "name": "Eliot Sumner",
+   "key": "eliot-sumner",
+   "performers": [
+    "eliot-sumner"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:govballnyc-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:miike-snow",
+   "name": "Miike Snow",
+   "key": "miike-snow",
+   "performers": [
+    "miike-snow"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:de-la-soul",
+   "name": "De La Soul",
+   "key": "de-la-soul",
+   "performers": [
+    "de-la-soul"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:misterwives",
+   "name": "MisterWives",
+   "key": "misterwives",
+   "performers": [
+    "misterwives"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:jon-bellion",
+   "name": "Jon Bellion",
+   "key": "jon-bellion",
+   "performers": [
+    "jon-bellion"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:nothing",
+   "name": "Nothing",
+   "key": "nothing",
+   "performers": [
+    "nothing"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:big-apple-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:m83",
+   "name": "M83",
+   "key": "m83",
+   "performers": [
+    "m83"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:miguel",
+   "name": "Miguel",
+   "key": "miguel",
+   "performers": [
+    "miguel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:mac-miller",
+   "name": "Mac Miller",
+   "key": "mac-miller",
+   "performers": [
+    "mac-miller"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:albert-hammond-jr",
+   "name": "Albert Hammond Jr.",
+   "key": "albert-hammond-jr",
+   "performers": [
+    "albert-hammond-jr"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:torres",
+   "name": "Torres",
+   "key": "torres",
+   "performers": [
+    "torres"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:holly-miranda",
+   "name": "Holly Miranda",
+   "key": "holly-miranda",
+   "performers": [
+    "holly-miranda"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:honda-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:purity-ring",
+   "name": "Purity Ring",
+   "key": "purity-ring",
+   "performers": [
+    "purity-ring"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:against-me",
+   "name": "Against Me!",
+   "key": "against-me",
+   "performers": [
+    "against-me"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:thundercat",
+   "name": "Thundercat",
+   "key": "thundercat",
+   "performers": [
+    "thundercat"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:the-knocks",
+   "name": "The Knocks",
+   "key": "the-knocks",
+   "performers": [
+    "the-knocks"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "governors-ball-2016:louis-the-child",
+   "name": "Louis the Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "governors-ball-2016:bacardi-house-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Governors_Ball_Music_Festival_line-ups",
+   "title": "Governors Ball Music Festival line-ups",
+   "publisher": "Wikipedia",
+   "published": "2026-06-18",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "5467f6821497e5f847200a0786ca700f4785addb02314ab6a76d5f555accca49",
+   "bytes": 2075
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://en.wikipedia.org/wiki/Governors_Ball_Music_Festival_line-ups",
+    "fetchedAt": "2026-12-02",
+    "sha256": "5467f6821497e5f847200a0786ca700f4785addb02314ab6a76d5f555accca49"
+   }
+  ],
+  "cancelledDays": [
+   {
+    "date": "2016-06-05",
+    "weekday": "Sunday",
+    "reason": "severe weather",
+    "quote": "Sunday, June 5th of Gov Ball 2016 has officially been cancelled, due to severe weather and a high likelihood of lightning in the area.",
+    "source": {
+     "url": "https://www.billboard.com/music/music-news/governors-ball-gov-ball-2016-organizers-cancel-day-3-over-severe-weather-concerns-randalls-island-7393595/",
+     "site": "billboard.com",
+     "title": "Governors Ball Organizers Cancel Day 3 Over Severe Weather Concerns",
+     "publisher": "Billboard",
+     "published": "2016-06-05",
+     "fetchedAt": "2026-12-02",
+     "sha256": "015bb9166fbef84b3734d49326366b79bfb97fcb5f943b712f0bbabadc8859ec"
+    },
+    "dropped": 23
+   }
+  ]
+ }
+}

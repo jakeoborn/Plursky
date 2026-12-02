@@ -1,0 +1,45 @@
+{
+  "id": "arc-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "urbanmatter.com",
+    "url": "https://urbanmatter.com/chicago/heres-the-full-arcfest-schedule/",
+    "title": "Here’s the Full ARC Music Festival Schedule",
+    "publisher": "UrbanMatter",
+    "published": "2021-09-02",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f68ba1f046a4fdbcd4b48cccea52e24267b69d89904178d4bd4be900f368ff75",
+    "bytes": 1988
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, Sep. 4",
+      "2": "Sunday, Sep. 5th"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "arc",
+    "year": 2021,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2021-09-04..2021-09-05",
+    "evidence": "https://arcmusicfestival.com/wp-content/uploads/2024/11/ARC2021_FINAL_11x17.jpg",
+    "published": ""
+  },
+  "note": "The full schedule by day and stage as published two days before the first ARC; set times are not used, and acts are billed as printed (pairs joined with + or B2B are one billing).",
+  "verified": {
+    "billings": 48,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "The Grid",
+    "Elrow",
+    "Expansions",
+    "Arc Car"
+  ],
+  "dropped": []
+}

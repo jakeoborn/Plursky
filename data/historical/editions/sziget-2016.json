@@ -1,0 +1,2571 @@
+{
+ "id": "sziget-2016",
+ "festivalId": "sziget",
+ "name": "Sziget 2016",
+ "year": 2016,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-08-10",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2016-08-11",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2016-08-12",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2016-08-13",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2016-08-14",
+   "label": "Sunday"
+  },
+  {
+   "day": 6,
+   "date": "2016-08-15",
+   "label": "Monday"
+  },
+  {
+   "day": 7,
+   "date": "2016-08-16",
+   "label": "Tuesday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "sziget-2016:pulsinger-and-irl",
+   "name": "Pulsinger & Irl",
+   "key": "pulsinger-and-irl",
+   "performers": [
+    "pulsinger-and-irl"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:die-antwoord",
+   "name": "Die Antwoord",
+   "key": "die-antwoord",
+   "performers": [
+    "die-antwoord"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:skunk-anansie",
+   "name": "Skunk Anansie",
+   "key": "skunk-anansie",
+   "performers": [
+    "skunk-anansie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:bin-jip",
+   "name": "Bin-Jip",
+   "key": "bin-jip",
+   "performers": [
+    "bin-jip"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:budapest-bar",
+   "name": "Budapest Bár",
+   "key": "budapest-bar",
+   "performers": [
+    "budapest-bar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:magashegyi-underground",
+   "name": "Magashegyi Underground",
+   "key": "magashegyi-underground",
+   "performers": [
+    "magashegyi-underground"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:spanish-wax",
+   "name": "Spanish Wax",
+   "key": "spanish-wax",
+   "performers": [
+    "spanish-wax"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:szabo-balazs-bandaja",
+   "name": "Szabó Balázs Bandája",
+   "key": "szabo-balazs-bandaja",
+   "performers": [
+    "szabo-balazs-bandaja"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:tale-of-us",
+   "name": "Tale Of Us",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:woo-york",
+   "name": "Woo York",
+   "key": "woo-york",
+   "performers": [
+    "woo-york"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:marky-ramone-s-blitzkrieg",
+   "name": "Marky Ramone's Blitzkrieg",
+   "key": "marky-ramone-s-blitzkrieg",
+   "performers": [
+    "marky-ramone-s-blitzkrieg"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:parov-stelar",
+   "name": "Parov Stelar",
+   "key": "parov-stelar",
+   "performers": [
+    "parov-stelar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:kevin-luke",
+   "name": "Kevin Luke",
+   "key": "kevin-luke",
+   "performers": [
+    "kevin-luke"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:m",
+   "name": "MØ",
+   "key": "m",
+   "performers": [
+    "m"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:jake-bugg",
+   "name": "Jake Bugg",
+   "key": "jake-bugg",
+   "performers": [
+    "jake-bugg"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:naughty-boy",
+   "name": "Naughty Boy",
+   "key": "naughty-boy",
+   "performers": [
+    "naughty-boy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:rico-and-sticks",
+   "name": "Rico & Sticks",
+   "key": "rico-and-sticks",
+   "performers": [
+    "rico-and-sticks"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dj-radnai",
+   "name": "DJ Radnai",
+   "key": "dj-radnai",
+   "performers": [
+    "dj-radnai"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:intim-torna-illegal",
+   "name": "Intim Torna Illegál",
+   "key": "intim-torna-illegal",
+   "performers": [
+    "intim-torna-illegal"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:ivan-and-the-parazol",
+   "name": "Ivan & The Parazol",
+   "key": "ivan-and-the-parazol",
+   "performers": [
+    "ivan-and-the-parazol"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:middlemist-red",
+   "name": "Middlemist Red",
+   "key": "middlemist-red",
+   "performers": [
+    "middlemist-red"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:punnany-massif",
+   "name": "Punnany Massif",
+   "key": "punnany-massif",
+   "performers": [
+    "punnany-massif"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:swamp",
+   "name": "Swamp",
+   "key": "swamp",
+   "performers": [
+    "swamp"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:mind-against",
+   "name": "Mind Against",
+   "key": "mind-against",
+   "performers": [
+    "mind-against"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:barbados",
+   "name": "Barbados",
+   "key": "barbados",
+   "performers": [
+    "barbados"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:ilaria-graziano-francesco-forni",
+   "name": "Ilaria Graziano, Francesco Forni",
+   "key": "ilaria-graziano-francesco-forni",
+   "performers": [
+    "ilaria-graziano-francesco-forni"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:teapot-industries",
+   "name": "Teapot Industries",
+   "key": "teapot-industries",
+   "performers": [
+    "teapot-industries"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:buika",
+   "name": "Buika",
+   "key": "buika",
+   "performers": [
+    "buika"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:movits",
+   "name": "Movits!",
+   "key": "movits",
+   "performers": [
+    "movits"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dj-sliink",
+   "name": "DJ Sliink",
+   "key": "dj-sliink",
+   "performers": [
+    "dj-sliink"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:rihanna",
+   "name": "Rihanna",
+   "key": "rihanna",
+   "performers": [
+    "rihanna"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:rupa-and-the-april-fishes",
+   "name": "Rupa & The April Fishes",
+   "key": "rupa-and-the-april-fishes",
+   "performers": [
+    "rupa-and-the-april-fishes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:travis-scott",
+   "name": "Travis Scott",
+   "key": "travis-scott",
+   "performers": [
+    "travis-scott"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:avec",
+   "name": "AVEC",
+   "key": "avec",
+   "performers": [
+    "avec"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:bastille",
+   "name": "Bastille",
+   "key": "bastille",
+   "performers": [
+    "bastille"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:boddika",
+   "name": "Boddika",
+   "key": "boddika",
+   "performers": [
+    "boddika"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:john-newman",
+   "name": "John Newman",
+   "key": "john-newman",
+   "performers": [
+    "john-newman"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:sasha",
+   "name": "Sasha",
+   "key": "sasha",
+   "performers": [
+    "sasha"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:unkle",
+   "name": "UNKLE",
+   "key": "unkle",
+   "performers": [
+    "unkle"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:yiddish-twist-orchestra",
+   "name": "Yiddish Twist Orchestra",
+   "key": "yiddish-twist-orchestra",
+   "performers": [
+    "yiddish-twist-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:jain",
+   "name": "Jain",
+   "key": "jain",
+   "performers": [
+    "jain"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:bombay",
+   "name": "Bombay",
+   "key": "bombay",
+   "performers": [
+    "bombay"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:kovacs",
+   "name": "Kovacs",
+   "key": "kovacs",
+   "performers": [
+    "kovacs"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:rilan-and-the-bombardiers",
+   "name": "Rilan & The Bombardiers",
+   "key": "rilan-and-the-bombardiers",
+   "performers": [
+    "rilan-and-the-bombardiers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:anna-and-the-barbies",
+   "name": "Anna and the Barbies",
+   "key": "anna-and-the-barbies",
+   "performers": [
+    "anna-and-the-barbies"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:baron-mantis",
+   "name": "Baron Mantis",
+   "key": "baron-mantis",
+   "performers": [
+    "baron-mantis"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:hiperkarma",
+   "name": "Hiperkarma",
+   "key": "hiperkarma",
+   "performers": [
+    "hiperkarma"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:margaret-island",
+   "name": "Margaret Island",
+   "key": "margaret-island",
+   "performers": [
+    "margaret-island"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:psycho-mutants",
+   "name": "Psycho Mutants",
+   "key": "psycho-mutants",
+   "performers": [
+    "psycho-mutants"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:quimby",
+   "name": "Quimby",
+   "key": "quimby",
+   "performers": [
+    "quimby"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:the-picard",
+   "name": "The Picard",
+   "key": "the-picard",
+   "performers": [
+    "the-picard"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dj-gypsy-box",
+   "name": "DJ Gypsy Box",
+   "key": "dj-gypsy-box",
+   "performers": [
+    "dj-gypsy-box"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:and-me",
+   "name": "&ME",
+   "key": "and-me",
+   "performers": [
+    "and-me"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:ayku",
+   "name": "AYKU",
+   "key": "ayku",
+   "performers": [
+    "ayku"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:django-lassi",
+   "name": "Django Lassi",
+   "key": "django-lassi",
+   "performers": [
+    "django-lassi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:isolation-berlin",
+   "name": "Isolation Berlin",
+   "key": "isolation-berlin",
+   "performers": [
+    "isolation-berlin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:k-i-z",
+   "name": "K.I.Z.",
+   "key": "k-i-z",
+   "performers": [
+    "k-i-z"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:bugo",
+   "name": "Bugo",
+   "key": "bugo",
+   "performers": [
+    "bugo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:enzo-avitabile-and-bottari-scorribanda",
+   "name": "Enzo Avitabile & Bottari + Scorribanda",
+   "key": "enzo-avitabile-and-bottari-scorribanda",
+   "performers": [
+    "enzo-avitabile-and-bottari-scorribanda"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:i-ministri",
+   "name": "I Ministri",
+   "key": "i-ministri",
+   "performers": [
+    "i-ministri"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:vinai",
+   "name": "Vinai",
+   "key": "vinai",
+   "performers": [
+    "vinai"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:manu-chao-la-ventura",
+   "name": "Manu Chao La Ventura",
+   "key": "manu-chao-la-ventura",
+   "performers": [
+    "manu-chao-la-ventura"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:goran-bregovic-wedding-and-funeral-band",
+   "name": "Goran Bregović Wedding and Funeral Band",
+   "key": "goran-bregovic-wedding-and-funeral-band",
+   "performers": [
+    "goran-bregovic-wedding-and-funeral-band"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:brunettes-shoot-blondes",
+   "name": "Brunettes Shoot Blondes",
+   "key": "brunettes-shoot-blondes",
+   "performers": [
+    "brunettes-shoot-blondes"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:bring-me-the-horizon",
+   "name": "Bring Me the Horizon",
+   "key": "bring-me-the-horizon",
+   "performers": [
+    "bring-me-the-horizon"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:muse",
+   "name": "Muse",
+   "key": "muse",
+   "performers": [
+    "muse"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:varttina",
+   "name": "Värttinä",
+   "key": "varttina",
+   "performers": [
+    "varttina"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dj-tagada",
+   "name": "DJ Tagada",
+   "key": "dj-tagada",
+   "performers": [
+    "dj-tagada"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:perturbator",
+   "name": "Perturbator",
+   "key": "perturbator",
+   "performers": [
+    "perturbator"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:soviet-suprem",
+   "name": "Soviet Suprem",
+   "key": "soviet-suprem",
+   "performers": [
+    "soviet-suprem"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:we-are-match",
+   "name": "We Are Match",
+   "key": "we-are-match",
+   "performers": [
+    "we-are-match"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dyro",
+   "name": "Dyro",
+   "key": "dyro",
+   "performers": [
+    "dyro"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:sharam",
+   "name": "Sharam",
+   "key": "sharam",
+   "performers": [
+    "sharam"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:kodaline",
+   "name": "Kodaline",
+   "key": "kodaline",
+   "performers": [
+    "kodaline"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:roisin-murphy",
+   "name": "Róisín Murphy",
+   "key": "roisin-murphy",
+   "performers": [
+    "roisin-murphy"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:sigur-ros",
+   "name": "Sigur Rós",
+   "key": "sigur-ros",
+   "performers": [
+    "sigur-ros"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dj-fulop-lobenwein-and-murak",
+   "name": "DJ Fülöp, Lobenwein & Murak",
+   "key": "dj-fulop-lobenwein-and-murak",
+   "performers": [
+    "dj-fulop-lobenwein-and-murak"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dope-calypso",
+   "name": "Dope Calypso",
+   "key": "dope-calypso",
+   "performers": [
+    "dope-calypso"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:irie-maffia",
+   "name": "Irie Maffia",
+   "key": "irie-maffia",
+   "performers": [
+    "irie-maffia"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:mary-popkids",
+   "name": "Mary Popkids",
+   "key": "mary-popkids",
+   "performers": [
+    "mary-popkids"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:the-biebers",
+   "name": "The Biebers",
+   "key": "the-biebers",
+   "performers": [
+    "the-biebers"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:vad-fruttik",
+   "name": "Vad Fruttik",
+   "key": "vad-fruttik",
+   "performers": [
+    "vad-fruttik"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:molotov",
+   "name": "Molotov",
+   "key": "molotov",
+   "performers": [
+    "molotov"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:baro-drom-orkestar",
+   "name": "Baro Drom Orkestar",
+   "key": "baro-drom-orkestar",
+   "performers": [
+    "baro-drom-orkestar"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:selton",
+   "name": "Selton",
+   "key": "selton",
+   "performers": [
+    "selton"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:leningrad",
+   "name": "Leningrad",
+   "key": "leningrad",
+   "performers": [
+    "leningrad"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:therr-maitz",
+   "name": "Therr Maitz",
+   "key": "therr-maitz",
+   "performers": [
+    "therr-maitz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:groove-salvation",
+   "name": "Groove Salvation",
+   "key": "groove-salvation",
+   "performers": [
+    "groove-salvation"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:mendo",
+   "name": "Mendo",
+   "key": "mendo",
+   "performers": [
+    "mendo"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:abu",
+   "name": "Abu",
+   "key": "abu",
+   "performers": [
+    "abu"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:ceza",
+   "name": "Ceza",
+   "key": "ceza",
+   "performers": [
+    "ceza"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:behrouz",
+   "name": "Behrouz",
+   "key": "behrouz",
+   "performers": [
+    "behrouz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:kultur-shock",
+   "name": "Kultur Shock",
+   "key": "kultur-shock",
+   "performers": [
+    "kultur-shock"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:rachid-taha",
+   "name": "Rachid Taha",
+   "key": "rachid-taha",
+   "performers": [
+    "rachid-taha"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:oscar-and-the-wolf",
+   "name": "Oscar and the Wolf",
+   "key": "oscar-and-the-wolf",
+   "performers": [
+    "oscar-and-the-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:en-dru",
+   "name": "EN.DRU",
+   "key": "en-dru",
+   "performers": [
+    "en-dru"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:bloc-party",
+   "name": "Bloc Party",
+   "key": "bloc-party",
+   "performers": [
+    "bloc-party"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:wilkinson",
+   "name": "Wilkinson",
+   "key": "wilkinson",
+   "performers": [
+    "wilkinson"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dj-mps-pilot",
+   "name": "DJ MPS Pilot",
+   "key": "dj-mps-pilot",
+   "performers": [
+    "dj-mps-pilot"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:john-coffey",
+   "name": "John Coffey",
+   "key": "john-coffey",
+   "performers": [
+    "john-coffey"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dud-tassa-and-the-kuwaitis",
+   "name": "Dud Tassa & The Kuwaitis",
+   "key": "dud-tassa-and-the-kuwaitis",
+   "performers": [
+    "dud-tassa-and-the-kuwaitis"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:sum-41",
+   "name": "Sum 41",
+   "key": "sum-41",
+   "performers": [
+    "sum-41"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dzambo-agusevi-orchestra",
+   "name": "Dzambo Agusevi Orchestra",
+   "key": "dzambo-agusevi-orchestra",
+   "performers": [
+    "dzambo-agusevi-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:babel",
+   "name": "Babel",
+   "key": "babel",
+   "performers": [
+    "babel"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:brains",
+   "name": "Brains",
+   "key": "brains",
+   "performers": [
+    "brains"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:kiscsillag",
+   "name": "Kiscsillag",
+   "key": "kiscsillag",
+   "performers": [
+    "kiscsillag"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:peterfy-bori-and-love-band",
+   "name": "Péterfy Bori & Love Band",
+   "key": "peterfy-bori-and-love-band",
+   "performers": [
+    "peterfy-bori-and-love-band"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:future-and-kemon",
+   "name": "Future & Kemon",
+   "key": "future-and-kemon",
+   "performers": [
+    "future-and-kemon"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:wellhello",
+   "name": "Wellhello",
+   "key": "wellhello",
+   "performers": [
+    "wellhello"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:aziza-brahim",
+   "name": "Aziza Brahim",
+   "key": "aziza-brahim",
+   "performers": [
+    "aziza-brahim"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:johannes-heil",
+   "name": "Johannes Heil",
+   "key": "johannes-heil",
+   "performers": [
+    "johannes-heil"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dirty-harry-s-dynamite",
+   "name": "Dirty Harry's Dynamite",
+   "key": "dirty-harry-s-dynamite",
+   "performers": [
+    "dirty-harry-s-dynamite"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:landlord",
+   "name": "Landlord",
+   "key": "landlord",
+   "performers": [
+    "landlord"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:osc2x",
+   "name": "OSC2X",
+   "key": "osc2x",
+   "performers": [
+    "osc2x"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:sam-paganini",
+   "name": "Sam Paganini",
+   "key": "sam-paganini",
+   "performers": [
+    "sam-paganini"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:thunder-and-co",
+   "name": "Thunder & Co.",
+   "key": "thunder-and-co",
+   "performers": [
+    "thunder-and-co"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:fuckaine",
+   "name": "Fuckaine",
+   "key": "fuckaine",
+   "performers": [
+    "fuckaine"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:malasaners",
+   "name": "Malasañers",
+   "key": "malasaners",
+   "performers": [
+    "malasaners"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:serafyn",
+   "name": "Serafyn",
+   "key": "serafyn",
+   "performers": [
+    "serafyn"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:queer-jane",
+   "name": "Queer Jane",
+   "key": "queer-jane",
+   "performers": [
+    "queer-jane"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:sia",
+   "name": "Sia",
+   "key": "sia",
+   "performers": [
+    "sia"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:la-smala",
+   "name": "La Smala",
+   "key": "la-smala",
+   "performers": [
+    "la-smala"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:palace-winter",
+   "name": "Palace Winter",
+   "key": "palace-winter",
+   "performers": [
+    "palace-winter"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:chvrches",
+   "name": "CHVRCHES",
+   "key": "chvrches",
+   "performers": [
+    "chvrches"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dj-scratchy",
+   "name": "DJ Scratchy",
+   "key": "dj-scratchy",
+   "performers": [
+    "dj-scratchy"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:kaiser-chiefs",
+   "name": "Kaiser Chiefs",
+   "key": "kaiser-chiefs",
+   "performers": [
+    "kaiser-chiefs"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:noel-gallagher-s-high-flying-birds",
+   "name": "Noel Gallagher's High Flying Birds",
+   "key": "noel-gallagher-s-high-flying-birds",
+   "performers": [
+    "noel-gallagher-s-high-flying-birds"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:tourist",
+   "name": "Tourist",
+   "key": "tourist",
+   "performers": [
+    "tourist"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:troyboi",
+   "name": "Troyboi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:years-and-years",
+   "name": "Years & Years",
+   "key": "years-and-years",
+   "performers": [
+    "years-and-years"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:las-aves",
+   "name": "Las Aves",
+   "key": "las-aves",
+   "performers": [
+    "las-aves"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:m83",
+   "name": "M83",
+   "key": "m83",
+   "performers": [
+    "m83"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:lola",
+   "name": "Lola",
+   "key": "lola",
+   "performers": [
+    "lola"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:la-33",
+   "name": "La-33",
+   "key": "la-33",
+   "performers": [
+    "la-33"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:systema-solar",
+   "name": "Systema Solar",
+   "key": "systema-solar",
+   "performers": [
+    "systema-solar"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:say-yes-dog",
+   "name": "Say Yes Dog",
+   "key": "say-yes-dog",
+   "performers": [
+    "say-yes-dog"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:30y",
+   "name": "30Y",
+   "key": "30y",
+   "performers": [
+    "30y"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:anima-sound-system",
+   "name": "Anima Sound System",
+   "key": "anima-sound-system",
+   "performers": [
+    "anima-sound-system"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:cimbaliband",
+   "name": "Cimbaliband",
+   "key": "cimbaliband",
+   "performers": [
+    "cimbaliband"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:lajko-felix-feat-operentzia",
+   "name": "Lajkó Félix feat. Óperentzia",
+   "key": "lajko-felix-feat-operentzia",
+   "performers": [
+    "lajko-felix-feat-operentzia"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:maxisun",
+   "name": "Maxisun",
+   "key": "maxisun",
+   "performers": [
+    "maxisun"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:odett",
+   "name": "Odett",
+   "key": "odett",
+   "performers": [
+    "odett"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:tesco-disco",
+   "name": "Tesco Disco",
+   "key": "tesco-disco",
+   "performers": [
+    "tesco-disco"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:butch",
+   "name": "Butch",
+   "key": "butch",
+   "performers": [
+    "butch"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:l-orso",
+   "name": "L'Orso",
+   "key": "l-orso",
+   "performers": [
+    "l-orso"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:mau-mau",
+   "name": "Mau Mau",
+   "key": "mau-mau",
+   "performers": [
+    "mau-mau"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:the-zen-circus",
+   "name": "The Zen Circus",
+   "key": "the-zen-circus",
+   "performers": [
+    "the-zen-circus"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dorisburg",
+   "name": "Dorisburg",
+   "key": "dorisburg",
+   "performers": [
+    "dorisburg"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:nastia",
+   "name": "Nastia",
+   "key": "nastia",
+   "performers": [
+    "nastia"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:the-neighbourhood",
+   "name": "The Neighbourhood",
+   "key": "the-neighbourhood",
+   "performers": [
+    "the-neighbourhood"
+   ],
+   "appearances": [
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:parkway-drive",
+   "name": "Parkway Drive",
+   "key": "parkway-drive",
+   "performers": [
+    "parkway-drive"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:la-cafeteria-roja",
+   "name": "La Cafeteria Roja",
+   "key": "la-cafeteria-roja",
+   "performers": [
+    "la-cafeteria-roja"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:bullet-for-my-valentine",
+   "name": "Bullet For My Valentine",
+   "key": "bullet-for-my-valentine",
+   "performers": [
+    "bullet-for-my-valentine"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:crystal-castles",
+   "name": "Crystal Castles",
+   "key": "crystal-castles",
+   "performers": [
+    "crystal-castles"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:demi",
+   "name": "Demi",
+   "key": "demi",
+   "performers": [
+    "demi"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:hackney-colliery-band",
+   "name": "Hackney Colliery Band",
+   "key": "hackney-colliery-band",
+   "performers": [
+    "hackney-colliery-band"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:jess-glynne",
+   "name": "Jess Glynne",
+   "key": "jess-glynne",
+   "performers": [
+    "jess-glynne"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:max-cooper",
+   "name": "Max Cooper",
+   "key": "max-cooper",
+   "performers": [
+    "max-cooper"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:the-last-shadow-puppets",
+   "name": "The Last Shadow Puppets",
+   "key": "the-last-shadow-puppets",
+   "performers": [
+    "the-last-shadow-puppets"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:deluxe",
+   "name": "Deluxe",
+   "key": "deluxe",
+   "performers": [
+    "deluxe"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:les-hurlements-d-leo",
+   "name": "Les Hurlements d'Léo",
+   "key": "les-hurlements-d-leo",
+   "performers": [
+    "les-hurlements-d-leo"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:phot-graph",
+   "name": "PhotØgraph",
+   "key": "phot-graph",
+   "performers": [
+    "phot-graph"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:woodbell",
+   "name": "Woodbell",
+   "key": "woodbell",
+   "performers": [
+    "woodbell"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:la-dame-blanche",
+   "name": "La Dame Blanche",
+   "key": "la-dame-blanche",
+   "performers": [
+    "la-dame-blanche"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:belga",
+   "name": "Bëlga",
+   "key": "belga",
+   "performers": [
+    "belga"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:muller-peter-sziami-and-friends",
+   "name": "Müller Péter Sziámi and Friends",
+   "key": "muller-peter-sziami-and-friends",
+   "performers": [
+    "muller-peter-sziami-and-friends"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:palotai",
+   "name": "Palotai",
+   "key": "palotai",
+   "performers": [
+    "palotai"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:pannonia-allstars-ska-orchestra",
+   "name": "Pannonia Allstars Ska Orchestra",
+   "key": "pannonia-allstars-ska-orchestra",
+   "performers": [
+    "pannonia-allstars-ska-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:tudosok",
+   "name": "Tudósok",
+   "key": "tudosok",
+   "performers": [
+    "tudosok"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:die-nerven",
+   "name": "Die Nerven",
+   "key": "die-nerven",
+   "performers": [
+    "die-nerven"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:dj-robert-soko",
+   "name": "DJ Robert Soko",
+   "key": "dj-robert-soko",
+   "performers": [
+    "dj-robert-soko"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:aurora",
+   "name": "Aurora",
+   "key": "aurora",
+   "performers": [
+    "aurora"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:salmo",
+   "name": "Salmo",
+   "key": "salmo",
+   "performers": [
+    "salmo"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:sofia-brunetta",
+   "name": "Sofia Brunetta",
+   "key": "sofia-brunetta",
+   "performers": [
+    "sofia-brunetta"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:fanfare-ciocarlia",
+   "name": "Fanfare Ciocarlia",
+   "key": "fanfare-ciocarlia",
+   "performers": [
+    "fanfare-ciocarlia"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:golan",
+   "name": "Golan",
+   "key": "golan",
+   "performers": [
+    "golan"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:satellites",
+   "name": "Satellites",
+   "key": "satellites",
+   "performers": [
+    "satellites"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:fidlar",
+   "name": "Fidlar",
+   "key": "fidlar",
+   "performers": [
+    "fidlar"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  },
+  {
+   "id": "sziget-2016:the-lumineers",
+   "name": "The Lumineers",
+   "key": "the-lumineers",
+   "performers": [
+    "the-lumineers"
+   ],
+   "appearances": [
+    {
+     "day": 7
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "hu.wikipedia.org",
+   "url": "https://hu.wikipedia.org/wiki/Sziget_Fesztiv%C3%A1l_2016",
+   "title": "Sziget Fesztivál 2016",
+   "publisher": "Wikipedia (Hungarian)",
+   "published": "2026-08-14",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "823e234960ab666e567f9518d05e8852ac641001ba93f07a8ecb625e4eb46963",
+   "bytes": 3325
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://hu.wikipedia.org/wiki/Sziget_Fesztiv%C3%A1l_2016",
+    "fetchedAt": "2026-11-27",
+    "sha256": "823e234960ab666e567f9518d05e8852ac641001ba93f07a8ecb625e4eb46963"
+   }
+  ]
+ }
+}

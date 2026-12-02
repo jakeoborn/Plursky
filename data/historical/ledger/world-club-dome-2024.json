@@ -1,0 +1,41 @@
+{
+  "id": "world-club-dome-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "swp.de",
+    "url": "https://www.swp.de/panorama/big-city-beats-world-club-dome-2024-frankfurt-tickets-datum-line-up-headliner-wann-wo-70722865.html",
+    "title": "WCD 2024 in Frankfurt: Timetable, Tickets, Lineup – Alles zum BigCityBeats World Club Dome 2024",
+    "publisher": "Südwest Presse (swp.de)",
+    "published": "2024-08-27",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "f246216ccd29e63e1b05939cfcb9f479950c3452c66bcad620146f2a1f0661f0",
+    "bytes": 7450
+  },
+  "printed": {
+    "days": {
+      "1": "Freitag, 6. September",
+      "2": "Samstag, 7. September",
+      "3": "Sonntag, 8. September"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "world-club-dome",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-09-06..2024-09-08",
+    "evidence": "https://der-frankfurter.de/2024/09/12/eintracht-wohnzimmer-wird-zum-groessten-club-der-welt-ueber-150-000-menschen-feierten-in-frankfurt/",
+    "published": "2024-09-12"
+  },
+  "note": "The day-by-day timetable as the paper printed it on 27 August 2024; it says the complete timetable is in the festival app, the saved text names only some of the stages, so no stages are given, and later changes are not shown (Felix Jaehn, listed on Friday, cancelled before the festival).",
+  "verified": {
+    "billings": 164,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

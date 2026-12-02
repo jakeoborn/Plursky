@@ -1,0 +1,450 @@
+{
+ "id": "dwp-2013",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2013",
+ "year": 2013,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-12-13",
+   "label": "Friday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "dwp-2013:neon-jungle",
+   "name": "Neon Jungle"
+  },
+  {
+   "id": "dwp-2013:cosmic-station",
+   "name": "Cosmic Station"
+  },
+  {
+   "id": "dwp-2013:garudha-ice-land",
+   "name": "Garudha Ice Land"
+  }
+ ],
+ "artists": [
+  {
+   "id": "dwp-2013:adith-rummy",
+   "name": "Adith – Rummy",
+   "key": "adith-rummy",
+   "performers": [
+    "adith-rummy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:smile-commanders",
+   "name": "Smile Commanders",
+   "key": "smile-commanders",
+   "performers": [
+    "smile-commanders"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:dhunno",
+   "name": "Dhunno",
+   "key": "dhunno",
+   "performers": [
+    "dhunno"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:schuldtz-and-eve",
+   "name": "Schuldtz & Eve",
+   "key": "schuldtz-and-eve",
+   "performers": [
+    "schuldtz-and-eve"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:anton-and-hogi-wirjono",
+   "name": "Anton & Hogi Wirjono",
+   "key": "anton-and-hogi-wirjono",
+   "performers": [
+    "anton-and-hogi-wirjono"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:leamitre",
+   "name": "Leamitre",
+   "key": "leamitre",
+   "performers": [
+    "leamitre"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:flight-facilities",
+   "name": "Flight Facilities",
+   "key": "flight-facilities",
+   "performers": [
+    "flight-facilities"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:breakboat",
+   "name": "Breakboat",
+   "key": "breakboat",
+   "performers": [
+    "breakboat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:solomun",
+   "name": "Solomun",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:mjolnir",
+   "name": "Mjolnir",
+   "key": "mjolnir",
+   "performers": [
+    "mjolnir"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:d-u-a",
+   "name": "D.U.A",
+   "key": "d-u-a",
+   "performers": [
+    "d-u-a"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:justeen-and-sliqq",
+   "name": "Justeen & Sliqq",
+   "key": "justeen-and-sliqq",
+   "performers": [
+    "justeen-and-sliqq"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:riri-mestica",
+   "name": "Riri Mestica",
+   "key": "riri-mestica",
+   "performers": [
+    "riri-mestica"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:dipha-barus",
+   "name": "Dipha Barus",
+   "key": "dipha-barus",
+   "performers": [
+    "dipha-barus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:aay-and-joyo",
+   "name": "Aay & Joyo",
+   "key": "aay-and-joyo",
+   "performers": [
+    "aay-and-joyo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:bone",
+   "name": "Bone",
+   "key": "bone",
+   "performers": [
+    "bone"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:yasmin",
+   "name": "Yasmin",
+   "key": "yasmin",
+   "performers": [
+    "yasmin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:creme-de-la-creme",
+   "name": "Creme De La Creme",
+   "key": "creme-de-la-creme",
+   "performers": [
+    "creme-de-la-creme"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:angger-dimas",
+   "name": "Angger Dimas",
+   "key": "angger-dimas",
+   "performers": [
+    "angger-dimas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:martin-solveig",
+   "name": "Martin Solveig",
+   "key": "martin-solveig",
+   "performers": [
+    "martin-solveig"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2013:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2013:garudha-ice-land"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "go-stage.com",
+   "url": "https://go-stage.com/2013/12/17/djakarta-warehouse-project-dwp-2013/",
+   "title": "Djakarta Warehouse Project (DWP) 2013",
+   "publisher": "GO-STAGE.com",
+   "published": "2013-12-16",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "1cb08b7f95d479ad103716e4b74b56d0b3000b97e0364e4fca986ae50336f7f7",
+   "bytes": 1776
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://go-stage.com/2013/12/17/djakarta-warehouse-project-dwp-2013/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "1cb08b7f95d479ad103716e4b74b56d0b3000b97e0364e4fca986ae50336f7f7"
+   }
+  ]
+ }
+}

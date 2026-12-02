@@ -1,0 +1,1286 @@
+{
+ "id": "kappa-futurfestival-2023",
+ "festivalId": "kappa-futurfestival",
+ "name": "Kappa FuturFestival 2023",
+ "year": 2023,
+ "timezone": "Europe/Rome",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-06-30",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2023-07-01",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2023-07-02",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "kappa-futurfestival-2023:afterlife-presented-by-tale-of-us",
+   "name": "AFTERLIFE PRESENTED BY TALE OF US",
+   "key": "afterlife-presented-by-tale-of-us",
+   "performers": [
+    "afterlife-presented-by-tale-of-us"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:anna",
+   "name": "ANNA",
+   "key": "anna",
+   "performers": [
+    "anna"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:another-taste-live",
+   "name": "ANOTHER TASTE LIVE",
+   "key": "another-taste-live",
+   "performers": [
+    "another-taste-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:astra-club-dj-tennis-carlita",
+   "name": "ASTRA CLUB (DJ TENNIS - CARLITA)",
+   "key": "astra-club-dj-tennis-carlita",
+   "performers": [
+    "astra-club-dj-tennis-carlita"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:ays-dj-set",
+   "name": "AYS DJ SET",
+   "key": "ays-dj-set",
+   "performers": [
+    "ays-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:black-coffee",
+   "name": "BLACK COFFEE",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:carista",
+   "name": "CARISTA",
+   "key": "carista",
+   "performers": [
+    "carista"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:chloe-caillet",
+   "name": "CHLOÉ CAILLET",
+   "key": "chloe-caillet",
+   "performers": [
+    "chloe-caillet"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:danilo-plessow",
+   "name": "DANILO PLESSOW",
+   "key": "danilo-plessow",
+   "performers": [
+    "danilo-plessow"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:derrick-carter",
+   "name": "DERRICK CARTER",
+   "key": "derrick-carter",
+   "performers": [
+    "derrick-carter"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:detroit-in-effect",
+   "name": "DETROIT IN EFFECT",
+   "key": "detroit-in-effect",
+   "performers": [
+    "detroit-in-effect"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:floorplan",
+   "name": "FLOORPLAN",
+   "key": "floorplan",
+   "performers": [
+    "floorplan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:he-she-they",
+   "name": "HE.SHE.THEY.",
+   "key": "he-she-they",
+   "performers": [
+    "he-she-they"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:job-jobse",
+   "name": "JOB JOBSE",
+   "key": "job-jobse",
+   "performers": [
+    "job-jobse"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:joe-claussell-b2b-dj-deep",
+   "name": "JOE CLAUSSELL B2B DJ DEEP",
+   "key": "joe-claussell-b2b-dj-deep",
+   "performers": [
+    "joe-claussell",
+    "dj-deep"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:kevin-de-vries",
+   "name": "KEVIN DE VRIES",
+   "key": "kevin-de-vries",
+   "performers": [
+    "kevin-de-vries"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:kilimaniaro",
+   "name": "KILIMANIARO",
+   "key": "kilimaniaro",
+   "performers": [
+    "kilimaniaro"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:krystal-klear-b2b-matisa",
+   "name": "KRYSTAL KLEAR B2B MATISA",
+   "key": "krystal-klear-b2b-matisa",
+   "performers": [
+    "krystal-klear",
+    "matisa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:lvpica",
+   "name": "LVPICA",
+   "key": "lvpica",
+   "performers": [
+    "lvpica"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:major-lazer-b2b-major-league-djz",
+   "name": "MAJOR LAZER B2B MAJOR LEAGUE DJZ",
+   "key": "major-lazer-b2b-major-league-djz",
+   "performers": [
+    "major-lazer",
+    "major-league-djz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:massano",
+   "name": "MASSANO",
+   "key": "massano",
+   "performers": [
+    "massano"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:mathii",
+   "name": "MATHII",
+   "key": "mathii",
+   "performers": [
+    "mathii"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:michael-bibi",
+   "name": "MICHAEL BIBI",
+   "key": "michael-bibi",
+   "performers": [
+    "michael-bibi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:mind-against",
+   "name": "MIND AGAINST",
+   "key": "mind-against",
+   "performers": [
+    "mind-against"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:mochakk",
+   "name": "MOCHAKK",
+   "key": "mochakk",
+   "performers": [
+    "mochakk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:sasha-carassi",
+   "name": "SASHA CARASSI",
+   "key": "sasha-carassi",
+   "performers": [
+    "sasha-carassi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:shermanology",
+   "name": "SHERMANOLOGY",
+   "key": "shermanology",
+   "performers": [
+    "shermanology"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:shubostar",
+   "name": "SHUBOSTAR",
+   "key": "shubostar",
+   "performers": [
+    "shubostar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:stephan-bodzin-live",
+   "name": "STEPHAN BODZIN Live",
+   "key": "stephan-bodzin-live",
+   "performers": [
+    "stephan-bodzin-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:swedish-house-mafia-kff-exclusive-set",
+   "name": "SWEDISH HOUSE MAFIA (KFF EXCLUSIVE SET)",
+   "key": "swedish-house-mafia-kff-exclusive-set",
+   "performers": [
+    "swedish-house-mafia-kff-exclusive-set"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:the-martinez-brothers",
+   "name": "THE MARTINEZ BROTHERS",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:alex-dima",
+   "name": "ALEX DIMA",
+   "key": "alex-dima",
+   "performers": [
+    "alex-dima"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:carl-craig-feat-jon-dixon-ive",
+   "name": "CARL CRAIG FEAT JON DIXON IVE",
+   "key": "carl-craig-feat-jon-dixon-ive",
+   "performers": [
+    "carl-craig-feat-jon-dixon-ive"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:charlie-sparks",
+   "name": "CHARLIE SPARKS",
+   "key": "charlie-sparks",
+   "performers": [
+    "charlie-sparks"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:cloonee",
+   "name": "CLOONEE",
+   "key": "cloonee",
+   "performers": [
+    "cloonee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:cuartero",
+   "name": "CUARTERO",
+   "key": "cuartero",
+   "performers": [
+    "cuartero"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:diplo-b2b-maceo-plex",
+   "name": "DIPLO B2B MACEO PLEX",
+   "key": "diplo-b2b-maceo-plex",
+   "performers": [
+    "diplo",
+    "maceo-plex"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:dj-bone-as-doc-ciroc",
+   "name": "DJ BONE as DOC CIROC",
+   "key": "dj-bone-as-doc-ciroc",
+   "performers": [
+    "dj-bone-as-doc-ciroc"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:drums-and-chants",
+   "name": "DRUMS AND CHANTS",
+   "key": "drums-and-chants",
+   "performers": [
+    "drums-and-chants"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:dukwa-live",
+   "name": "DUKWA live",
+   "key": "dukwa-live",
+   "performers": [
+    "dukwa-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:enrico-sangiuliano",
+   "name": "ENRICO SANGIULIANO",
+   "key": "enrico-sangiuliano",
+   "performers": [
+    "enrico-sangiuliano"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:enzo-siragusa",
+   "name": "ENZO SIRAGUSA",
+   "key": "enzo-siragusa",
+   "performers": [
+    "enzo-siragusa"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:fantastic-twins-live",
+   "name": "FANTASTIC TWINS Live",
+   "key": "fantastic-twins-live",
+   "performers": [
+    "fantastic-twins-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:fatboy-slim",
+   "name": "FATBOY SLIM",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:gandalf",
+   "name": "GANDALF",
+   "key": "gandalf",
+   "performers": [
+    "gandalf"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:holy-tongue-live",
+   "name": "HOLY TONGUE Live",
+   "key": "holy-tongue-live",
+   "performers": [
+    "holy-tongue-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:indira-paganotto",
+   "name": "INDIRA PAGANOTTO",
+   "key": "indira-paganotto",
+   "performers": [
+    "indira-paganotto"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:marb-x",
+   "name": "MARBØX",
+   "key": "marb-x",
+   "performers": [
+    "marb-x"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:nico-moreno",
+   "name": "NICO MORENO",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:o-bee-b2b-tomas-station",
+   "name": "O.BEE B2B TOMAS STATION",
+   "key": "o-bee-b2b-tomas-station",
+   "performers": [
+    "o-bee",
+    "tomas-station"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:paul-acquaviva",
+   "name": "PAUL ACQUAVIVA",
+   "key": "paul-acquaviva",
+   "performers": [
+    "paul-acquaviva"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:peggy-gou",
+   "name": "PEGGY GOU",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:nicola-gavino",
+   "name": "NICOLA GAVINO",
+   "key": "nicola-gavino",
+   "performers": [
+    "nicola-gavino"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:reinier-zonneveld-live",
+   "name": "REINIER ZONNEVELD LIVE",
+   "key": "reinier-zonneveld-live",
+   "performers": [
+    "reinier-zonneveld-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:ricardo-villalobos",
+   "name": "RICARDO VILLALOBOS",
+   "key": "ricardo-villalobos",
+   "performers": [
+    "ricardo-villalobos"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:sansibar",
+   "name": "SANSIBAR",
+   "key": "sansibar",
+   "performers": [
+    "sansibar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:sasha-and-john-digweed",
+   "name": "SASHA and JOHN DIGWEED",
+   "key": "sasha-and-john-digweed",
+   "performers": [
+    "sasha-and-john-digweed"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:seth-troxler",
+   "name": "SETH TROXLER",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:the-hacker-and-alessandro-adriani-live",
+   "name": "THE HACKER and ALESSANDRO ADRIANI Live",
+   "key": "the-hacker-and-alessandro-adriani-live",
+   "performers": [
+    "the-hacker-and-alessandro-adriani-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:tolouse-low-trax",
+   "name": "TOLOUSE LOW TRAX",
+   "key": "tolouse-low-trax",
+   "performers": [
+    "tolouse-low-trax"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:traxx",
+   "name": "TRAXX",
+   "key": "traxx",
+   "performers": [
+    "traxx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:trym",
+   "name": "TRYM",
+   "key": "trym",
+   "performers": [
+    "trym"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:tushen-rai-b2b-cornelius-doctor",
+   "name": "TUSHEN RAï B2B CORNELIUS DOCTOR",
+   "key": "tushen-rai-b2b-cornelius-doctor",
+   "performers": [
+    "tushen-rai",
+    "cornelius-doctor"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:willikens-and-ivkovic",
+   "name": "WILLIKENS and IVKOVIC",
+   "key": "willikens-and-ivkovic",
+   "performers": [
+    "willikens-and-ivkovic"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:999999999",
+   "name": "999999999",
+   "key": "999999999",
+   "performers": [
+    "999999999"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:archie-hamilton-b2b-richy-ahmed",
+   "name": "ARCHIE HAMILTON B2B RICHY AHMED",
+   "key": "archie-hamilton-b2b-richy-ahmed",
+   "performers": [
+    "archie-hamilton",
+    "richy-ahmed"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:carl-cox-b2b-nicole-moudaber",
+   "name": "CARL COX B2B NICOLE MOUDABER",
+   "key": "carl-cox-b2b-nicole-moudaber",
+   "performers": [
+    "carl-cox",
+    "nicole-moudaber"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:carl-cox-hybrid-live",
+   "name": "CARL COX HYBRID LIVE",
+   "key": "carl-cox-hybrid-live",
+   "performers": [
+    "carl-cox-hybrid-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:carlita",
+   "name": "CARLITA",
+   "key": "carlita",
+   "performers": [
+    "carlita"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:chris-liebing-tr303-live",
+   "name": "CHRIS LIEBING (TR303 LIVE)",
+   "key": "chris-liebing-tr303-live",
+   "performers": [
+    "chris-liebing-tr303-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:chris-stussy",
+   "name": "CHRIS STUSSY",
+   "key": "chris-stussy",
+   "performers": [
+    "chris-stussy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:christopher-coe-live",
+   "name": "CHRISTOPHER COE Live",
+   "key": "christopher-coe-live",
+   "performers": [
+    "christopher-coe-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:danny-tenaglia",
+   "name": "DANNY TENAGLIA",
+   "key": "danny-tenaglia",
+   "performers": [
+    "danny-tenaglia"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:dennis-cruz-b2b-pawsa",
+   "name": "DENNIS CRUZ B2B PAWSA",
+   "key": "dennis-cruz-b2b-pawsa",
+   "performers": [
+    "dennis-cruz",
+    "pawsa"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:egyptian-lover",
+   "name": "EGYPTIAN LOVER",
+   "key": "egyptian-lover",
+   "performers": [
+    "egyptian-lover"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:folamour-a-v",
+   "name": "FOLAMOUR (A/V)",
+   "key": "folamour-a-v",
+   "performers": [
+    "folamour-a-v"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:frank-wiedemann-x-mathew-jonson-live",
+   "name": "FRANK WIEDEMANN x MATHEW JONSON Live",
+   "key": "frank-wiedemann-x-mathew-jonson-live",
+   "performers": [
+    "frank-wiedemann-x-mathew-jonson-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:hot-since-82",
+   "name": "HOT SINCE 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:i-hate-models",
+   "name": "I HATE MODELS",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:ivan-smagghe",
+   "name": "IVAN SMAGGHE",
+   "key": "ivan-smagghe",
+   "performers": [
+    "ivan-smagghe"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:jamie-jones",
+   "name": "JAMIE JONES",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:lost-souls-of-saturn-live",
+   "name": "LOST SOULS OF SATURN Live",
+   "key": "lost-souls-of-saturn-live",
+   "performers": [
+    "lost-souls-of-saturn-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:lp-giobbi",
+   "name": "LP GIOBBI",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:paranoid-london-live",
+   "name": "PARANOID LONDON Live",
+   "key": "paranoid-london-live",
+   "performers": [
+    "paranoid-london-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:riverside",
+   "name": "RIVERSIDE",
+   "key": "riverside",
+   "performers": [
+    "riverside"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:san-proper",
+   "name": "SAN PROPER",
+   "key": "san-proper",
+   "performers": [
+    "san-proper"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:silvie-loto",
+   "name": "SILVIE LOTO",
+   "key": "silvie-loto",
+   "performers": [
+    "silvie-loto"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:simone-de-kunovich",
+   "name": "SIMONE DE KUNOVICH",
+   "key": "simone-de-kunovich",
+   "performers": [
+    "simone-de-kunovich"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:sizing",
+   "name": "SIZING",
+   "key": "sizing",
+   "performers": [
+    "sizing"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:tale-of-us",
+   "name": "TALE OF US",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:the-taste",
+   "name": "THE TASTE",
+   "key": "the-taste",
+   "performers": [
+    "the-taste"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:ultimo-tango",
+   "name": "ULTIMO TANGO",
+   "key": "ultimo-tango",
+   "performers": [
+    "ultimo-tango"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:vintage-culture",
+   "name": "VINTAGE CULTURE",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2023:youniverse",
+   "name": "YOUNIVERSE",
+   "key": "youniverse",
+   "performers": [
+    "youniverse"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "tgcom24.mediaset.it",
+   "url": "https://www.tgcom24.mediaset.it/spettacolo/festival-estivi/2023/kappa-futurfestival-decima-edizione-major-lazer-fatboy-slim_65252600-202302k.shtml",
+   "title": "Kappa FuturFestival, line up stellare per la decima edizione: da Major Lazer a Fatboy Slim",
+   "publisher": "TGCOM24 (Mediaset)",
+   "published": "2023-05-25",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "39d30a59bfbbad64796427abee3a47014f76f8a411e5c7f28a35ad6bad37d111",
+   "bytes": 4944
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.tgcom24.mediaset.it/spettacolo/festival-estivi/2023/kappa-futurfestival-decima-edizione-major-lazer-fatboy-slim_65252600-202302k.shtml",
+    "fetchedAt": "2026-12-02",
+    "sha256": "39d30a59bfbbad64796427abee3a47014f76f8a411e5c7f28a35ad6bad37d111"
+   }
+  ]
+ }
+}

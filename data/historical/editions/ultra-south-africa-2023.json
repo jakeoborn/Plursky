@@ -1,0 +1,627 @@
+{
+ "id": "ultra-south-africa-2023",
+ "festivalId": "ultra-south-africa",
+ "name": "Ultra South Africa 2023",
+ "year": 2023,
+ "timezone": "Africa/Johannesburg",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-03-11",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-south-africa-2023:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ultra-south-africa-2023:resistance",
+   "name": "Resistance"
+  },
+  {
+   "id": "ultra-south-africa-2023:smirnoff-storm-room",
+   "name": "Smirnoff Storm Room"
+  },
+  {
+   "id": "ultra-south-africa-2023:clubhouse-stage",
+   "name": "Clubhouse Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-south-africa-2023:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:goldfish",
+   "name": "Goldfish",
+   "key": "goldfish",
+   "performers": [
+    "goldfish"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:karyendasoul",
+   "name": "Karyendasoul",
+   "key": "karyendasoul",
+   "performers": [
+    "karyendasoul"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    },
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:kyle-cassim",
+   "name": "Kyle Cassim",
+   "key": "kyle-cassim",
+   "performers": [
+    "kyle-cassim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:sun-el-musician",
+   "name": "Sun-El Musician",
+   "key": "sun-el-musician",
+   "performers": [
+    "sun-el-musician"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:timo-odv",
+   "name": "Timo ODV",
+   "key": "timo-odv",
+   "performers": [
+    "timo-odv"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:zakes-bantwini",
+   "name": "Zakes Bantwini",
+   "key": "zakes-bantwini",
+   "performers": [
+    "zakes-bantwini"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:abby-nurock",
+   "name": "Abby Nurock",
+   "key": "abby-nurock",
+   "performers": [
+    "abby-nurock"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:djeff",
+   "name": "Djeff",
+   "key": "djeff",
+   "performers": [
+    "djeff"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:floyd-lavine",
+   "name": "Floyd Lavine",
+   "key": "floyd-lavine",
+   "performers": [
+    "floyd-lavine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:hyenah",
+   "name": "Hyenah",
+   "key": "hyenah",
+   "performers": [
+    "hyenah"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:jamiie",
+   "name": "Jamiie",
+   "key": "jamiie",
+   "performers": [
+    "jamiie"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:joris-voorn",
+   "name": "Joris Voorn",
+   "key": "joris-voorn",
+   "performers": [
+    "joris-voorn"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:kolsch",
+   "name": "Kolsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:costa-titch",
+   "name": "Costa Titch",
+   "key": "costa-titch",
+   "performers": [
+    "costa-titch"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:dbn-gogo",
+   "name": "DBN GOGO",
+   "key": "dbn-gogo",
+   "performers": [
+    "dbn-gogo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:dj-buhle",
+   "name": "DJ Buhle",
+   "key": "dj-buhle",
+   "performers": [
+    "dj-buhle"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:dj-lag",
+   "name": "DJ Lag",
+   "key": "dj-lag",
+   "performers": [
+    "dj-lag"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:focalistic",
+   "name": "Focalistic",
+   "key": "focalistic",
+   "performers": [
+    "focalistic"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:kooldrink",
+   "name": "Kooldrink",
+   "key": "kooldrink",
+   "performers": [
+    "kooldrink"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:lisa-stofella",
+   "name": "Lisa Stofella",
+   "key": "lisa-stofella",
+   "performers": [
+    "lisa-stofella"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:lelowhatsgood",
+   "name": "Lelowhatsgood",
+   "key": "lelowhatsgood",
+   "performers": [
+    "lelowhatsgood"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:mat-elle",
+   "name": "Mat Elle",
+   "key": "mat-elle",
+   "performers": [
+    "mat-elle"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:musa-keys",
+   "name": "Musa Keys",
+   "key": "musa-keys",
+   "performers": [
+    "musa-keys"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:twobunnies",
+   "name": "TwoBunnies",
+   "key": "twobunnies",
+   "performers": [
+    "twobunnies"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:uncle-waffles",
+   "name": "Uncle Waffles",
+   "key": "uncle-waffles",
+   "performers": [
+    "uncle-waffles"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:aidin-caye",
+   "name": "Aidin Caye",
+   "key": "aidin-caye",
+   "performers": [
+    "aidin-caye"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:blanka-mazimela",
+   "name": "Blanka Mazimela",
+   "key": "blanka-mazimela",
+   "performers": [
+    "blanka-mazimela"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:cinimin",
+   "name": "Cinimin",
+   "key": "cinimin",
+   "performers": [
+    "cinimin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:jevan-binder",
+   "name": "Jevan Binder",
+   "key": "jevan-binder",
+   "performers": [
+    "jevan-binder"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:jordan-arts",
+   "name": "Jordan Arts",
+   "key": "jordan-arts",
+   "performers": [
+    "jordan-arts"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:fka-mash",
+   "name": "Fka Mash",
+   "key": "fka-mash",
+   "performers": [
+    "fka-mash"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:lemon-and-herb",
+   "name": "Lemon & Herb",
+   "key": "lemon-and-herb",
+   "performers": [
+    "lemon-and-herb"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:roz",
+   "name": "Roz",
+   "key": "roz",
+   "performers": [
+    "roz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:son-of-denis-b2b-tristian",
+   "name": "Son of Denis b2b Tristian",
+   "key": "son-of-denis-b2b-tristian",
+   "performers": [
+    "son-of-denis",
+    "tristian"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:vimo",
+   "name": "Vimo",
+   "key": "vimo",
+   "performers": [
+    "vimo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2023:clubhouse-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "news24.com",
+   "url": "https://www.news24.com/life/arts-and-entertainment/music/grammy-winner-zakes-bantwini-joins-ultra-sa-line-up-20230216-2",
+   "title": "Grammy-winner Zakes Bantwini joins Ultra SA line-up",
+   "publisher": "News24",
+   "published": "2023-02-16",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "86fdaf0f2bea34161eb3b32a7ae63b34d64009e017ca3c7297d7d7dcddfff699",
+   "bytes": 3571
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.news24.com/life/arts-and-entertainment/music/grammy-winner-zakes-bantwini-joins-ultra-sa-line-up-20230216-2",
+    "fetchedAt": "2026-12-02",
+    "sha256": "86fdaf0f2bea34161eb3b32a7ae63b34d64009e017ca3c7297d7d7dcddfff699"
+   }
+  ]
+ }
+}

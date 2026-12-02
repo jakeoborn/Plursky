@@ -1,0 +1,39 @@
+{
+  "id": "das-energi-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/das-energi-2024",
+    "title": "Das Energi 2024 Lineup - Aug 9 - 10, 2024",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "455ba529a276a175b48c7cc89b1bc590b62abab9de7bccf2f97181f68b7883ea",
+    "bytes": 1202
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 9, 2024",
+      "2": "Aug 10, 2024"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "das-energi",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-08-09..2024-08-10",
+    "evidence": "https://www.iheartraves.com/blogs/post/das-energi-levels-up-for-2024-festival",
+    "published": "2024-08-16"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "verified": {
+    "billings": 52,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

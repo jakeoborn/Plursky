@@ -1,0 +1,43 @@
+{
+  "id": "bass-coast-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bass-coast-2024",
+    "title": "Bass Coast 2024 Lineup - Jul 11 - 15, 2024",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7ce4f71fea4f95072d754819aea656e15646f102c37013726d022cf9c49dcfff",
+    "bytes": 2198
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 12, 2024",
+      "2": "Jul 13, 2024",
+      "3": "Jul 14, 2024"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-07-12..2024-07-15",
+    "evidence": "https://edm.com/events/bass-coast-2024-recap/",
+    "published": "2024-07-26"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date (none under the closing Monday) and names some back-to-back sets as their separate artists; the page carries no publication date. Its Thursday, Jul 11 (an early-arrival night) falls before the run the census gives (July 12 to 15), so the five acts listed under it are left out.",
+  "emptyDays": [
+    "2024-07-15"
+  ],
+  "verified": {
+    "billings": 124,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

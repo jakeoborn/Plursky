@@ -1,0 +1,196 @@
+{
+ "id": "shambhala-2017",
+ "festivalId": "shambhala",
+ "name": "Shambhala 2017",
+ "year": 2017,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 10,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-08-11",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2017-08-12",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2017-08-13",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2017-08-14",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "shambhala-2017:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:araabmuzik",
+   "name": "Araabmuzik",
+   "key": "araabmuzik",
+   "performers": [
+    "araabmuzik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:chali2na-and-the-funk-hunters",
+   "name": "Chali2Na & The Funk Hunters",
+   "key": "chali2na-and-the-funk-hunters",
+   "performers": [
+    "chali2na-and-the-funk-hunters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:dj-jazzy-jeff",
+   "name": "DJ Jazzy Jeff",
+   "key": "dj-jazzy-jeff",
+   "performers": [
+    "dj-jazzy-jeff"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:jimmy-edgar",
+   "name": "Jimmy Edgar",
+   "key": "jimmy-edgar",
+   "performers": [
+    "jimmy-edgar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:j-phlip",
+   "name": "J. Phlip",
+   "key": "j-phlip",
+   "performers": [
+    "j-phlip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:slushii",
+   "name": "Slushii",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:stanton-warriors",
+   "name": "Stanton Warriors",
+   "key": "stanton-warriors",
+   "performers": [
+    "stanton-warriors"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:skratch-bastid",
+   "name": "Skratch Bastid",
+   "key": "skratch-bastid",
+   "performers": [
+    "skratch-bastid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:smalltown-djs",
+   "name": "Smalltown DJs",
+   "key": "smalltown-djs",
+   "performers": [
+    "smalltown-djs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:pomo",
+   "name": "Pomo",
+   "key": "pomo",
+   "performers": [
+    "pomo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:ekali",
+   "name": "Ekali",
+   "key": "ekali",
+   "performers": [
+    "ekali"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2017:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "vice.com",
+   "url": "https://www.vice.com/en/article/shambhala-festival-2017-lineup/",
+   "title": "Celebrate Shambhala’s 20th Anniversary with A-Trak, Datsik, Slushii, and More",
+   "publisher": "VICE",
+   "published": "2017-04-06",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "052f6f498bbe5ae71cc92f486ac2ea8fab03ac63d1e4d4b44c9756dea0496446",
+   "bytes": 618
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.vice.com/en/article/shambhala-festival-2017-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "052f6f498bbe5ae71cc92f486ac2ea8fab03ac63d1e4d4b44c9756dea0496446"
+   }
+  ]
+ }
+}

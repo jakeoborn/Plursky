@@ -1,0 +1,219 @@
+{
+ "id": "groove-cruise-2020",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2020",
+ "year": 2020,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2020-01-09",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2020-01-10",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2020-01-11",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2020-01-12",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2020-01-13",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2020:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:nora-en-pure",
+   "name": "Nora En Pure",
+   "key": "nora-en-pure",
+   "performers": [
+    "nora-en-pure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:caleb-calloway",
+   "name": "Caleb Calloway",
+   "key": "caleb-calloway",
+   "performers": [
+    "caleb-calloway"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:danny-howard",
+   "name": "Danny Howard",
+   "key": "danny-howard",
+   "performers": [
+    "danny-howard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:emma-hewitt",
+   "name": "Emma Hewitt",
+   "key": "emma-hewitt",
+   "performers": [
+    "emma-hewitt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:fatum",
+   "name": "Fatum",
+   "key": "fatum",
+   "performers": [
+    "fatum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:gene-farris",
+   "name": "Gene Farris",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:jvna",
+   "name": "Jvna",
+   "key": "jvna",
+   "performers": [
+    "jvna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:mariana-bo",
+   "name": "Mariana Bo",
+   "key": "mariana-bo",
+   "performers": [
+    "mariana-bo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:offaiah",
+   "name": "Offaiah",
+   "key": "offaiah",
+   "performers": [
+    "offaiah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:qrion",
+   "name": "Qrion",
+   "key": "qrion",
+   "performers": [
+    "qrion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2020:yaya",
+   "name": "Yaya",
+   "key": "yaya",
+   "performers": [
+    "yaya"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "travelpulse.com",
+   "url": "https://www.travelpulse.com/news/cruise/groove-cruise-miami-2020-announces-musical-lineup",
+   "title": "Groove Cruise Miami 2020 Announces Musical Lineup",
+   "publisher": "TravelPulse",
+   "published": "2019-08-24",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b651f03fd6f671f854084cb7cb06d2579a199ccc1d7bd9eddc7b17f5a4fa4072",
+   "bytes": 1573
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.travelpulse.com/news/cruise/groove-cruise-miami-2020-announces-musical-lineup",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b651f03fd6f671f854084cb7cb06d2579a199ccc1d7bd9eddc7b17f5a4fa4072"
+   }
+  ]
+ }
+}

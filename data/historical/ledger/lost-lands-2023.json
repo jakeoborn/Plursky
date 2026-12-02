@@ -1,0 +1,40 @@
+{
+  "id": "lost-lands-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/lost-lands-2023",
+    "title": "Lost Lands 2023 Lineup - Sep 20 - 24, 2023",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "a69d701445c80608f030859d933e67e0c092f813059c7c7eaf10e5e9c0403615",
+    "bytes": 3708
+  },
+  "printed": {
+    "days": {
+      "1": "Sep 22, 2023",
+      "2": "Sep 23, 2023",
+      "3": "Sep 24, 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lost-lands",
+    "year": 2023,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2023-09-22..2023-09-24",
+    "evidence": "https://www.lostlandsfestival.com/wp-content/uploads/2023/05/Lost_Lands_Lineup_2023_Poster4x5.jpg",
+    "published": ""
+  },
+  "note": "JamBase festival listing of the Lost Lands 2023 lineup, grouped by date; the page carries no publication date, some joint sets are listed under each member name, and late changes may not be shown. The listing also has Wednesday and Thursday early-arrival acts and a Dates Pending group, outside the census Friday to Sunday run, which are not listed here.",
+  "verified": {
+    "billings": 175,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "decadence-arizona-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "phoenixnewtimes.com",
+    "url": "https://www.phoenixnewtimes.com/music/decadence-nye-2015-a-field-guide-to-the-edm-festival-in-chandler-7912164/",
+    "title": "A Guide to Decadence NYE 2015 at Rawhide",
+    "publisher": "Phoenix New Times",
+    "published": "2015-12-28",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6c0a0c4947012858fc7e4327ca5e479b478c88afbea4792768664fafd28b7734",
+    "bytes": 1574
+  },
+  "printed": {
+    "days": {
+      "1": "December 30 will feature",
+      "2": "December 31 will include"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-arizona",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-12-30..2015-12-31",
+    "evidence": "https://festivalsquad.com/2016/02/decadence-arizona-nye-review/",
+    "published": "2016-02-03"
+  },
+  "note": "The headline lineup by day in a festival guide published 28 December 2015; the article says more than 30 acts were booked, so some openers are not named. Text saved from the search result's extract of the article.",
+  "verified": {
+    "billings": 23,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

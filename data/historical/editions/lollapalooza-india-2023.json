@@ -1,0 +1,472 @@
+{
+ "id": "lollapalooza-india-2023",
+ "festivalId": "lollapalooza-india",
+ "name": "Lollapalooza India 2023",
+ "year": 2023,
+ "timezone": "Asia/Kolkata",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-01-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2023-01-29",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-india-2023:nexa-stage",
+   "name": "NEXA Stage"
+  },
+  {
+   "id": "lollapalooza-india-2023:budx-stage",
+   "name": "BUDX Stage"
+  },
+  {
+   "id": "lollapalooza-india-2023:perry-s-x-budweiser-beats-stage",
+   "name": "Perry’s X Budweiser Beats Stage"
+  },
+  {
+   "id": "lollapalooza-india-2023:walkers-and-co-stage",
+   "name": "Walkers & Co Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-india-2023:easy-wanderlings",
+   "name": "Easy Wanderlings",
+   "key": "easy-wanderlings",
+   "performers": [
+    "easy-wanderlings"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:aswekeepsearching",
+   "name": "Aswekeepsearching",
+   "key": "aswekeepsearching",
+   "performers": [
+    "aswekeepsearching"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:mali",
+   "name": "Mali",
+   "key": "mali",
+   "performers": [
+    "mali"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:the-yellow-diary",
+   "name": "The Yellow Diary",
+   "key": "the-yellow-diary",
+   "performers": [
+    "the-yellow-diary"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:madboy-mink",
+   "name": "Madboy/Mink",
+   "key": "madboy-mink",
+   "performers": [
+    "madboy-mink"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:perry-s-x-budweiser-beats-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:bloodywood",
+   "name": "Bloodywood",
+   "key": "bloodywood",
+   "performers": [
+    "bloodywood"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:walkers-and-co-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:japanese-breakfast",
+   "name": "Japanese Breakfast",
+   "key": "japanese-breakfast",
+   "performers": [
+    "japanese-breakfast"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:cheslea-cutler",
+   "name": "Cheslea Cutler",
+   "key": "cheslea-cutler",
+   "performers": [
+    "cheslea-cutler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:walkers-and-co-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:sandunes",
+   "name": "Sandunes",
+   "key": "sandunes",
+   "performers": [
+    "sandunes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:ap-dhillon",
+   "name": "AP Dhillon",
+   "key": "ap-dhillon",
+   "performers": [
+    "ap-dhillon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:greta-van-fleet",
+   "name": "Greta Van Fleet",
+   "key": "greta-van-fleet",
+   "performers": [
+    "greta-van-fleet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:walkers-and-co-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:zhu",
+   "name": "Zhu",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:perry-s-x-budweiser-beats-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:imagine-dragons",
+   "name": "Imagine Dragons",
+   "key": "imagine-dragons",
+   "performers": [
+    "imagine-dragons"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:aadya",
+   "name": "Aadya",
+   "key": "aadya",
+   "performers": [
+    "aadya"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:bombay-brass",
+   "name": "Bombay Brass",
+   "key": "bombay-brass",
+   "performers": [
+    "bombay-brass"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:simetri",
+   "name": "Simetri",
+   "key": "simetri",
+   "performers": [
+    "simetri"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:tanmaya-bhatnagar",
+   "name": "Tanmaya Bhatnagar",
+   "key": "tanmaya-bhatnagar",
+   "performers": [
+    "tanmaya-bhatnagar"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:the-f16s",
+   "name": "The F16s",
+   "key": "the-f16s",
+   "performers": [
+    "the-f16s"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:raveena",
+   "name": "Raveena",
+   "key": "raveena",
+   "performers": [
+    "raveena"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:tejas",
+   "name": "Tejas",
+   "key": "tejas",
+   "performers": [
+    "tejas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:the-wombats",
+   "name": "The Wombats",
+   "key": "the-wombats",
+   "performers": [
+    "the-wombats"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:kayan",
+   "name": "Kayan",
+   "key": "kayan",
+   "performers": [
+    "kayan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:walkers-and-co-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:cigarettes-after-sex",
+   "name": "Cigarettes After Sex",
+   "key": "cigarettes-after-sex",
+   "performers": [
+    "cigarettes-after-sex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:prateek-kuhad",
+   "name": "Prateek Kuhad",
+   "key": "prateek-kuhad",
+   "performers": [
+    "prateek-kuhad"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:divine",
+   "name": "DIVINE",
+   "key": "divine",
+   "performers": [
+    "divine"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:perry-s-x-budweiser-beats-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:jackson-wang",
+   "name": "Jackson Wang",
+   "key": "jackson-wang",
+   "performers": [
+    "jackson-wang"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:walkers-and-co-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:house-of-hashbass",
+   "name": "House of Hashbass",
+   "key": "house-of-hashbass",
+   "performers": [
+    "house-of-hashbass"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:nexa-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:perry-s-x-budweiser-beats-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2023:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
+   "performers": [
+    "the-strokes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-india-2023:budx-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "rollingstoneindia.com",
+   "url": "https://rollingstoneindia.com/festival-report-lollapalooza-india-2023/",
+   "title": "Festival Report: Lollapalooza India Shone a Light on Indian Indie and Showcased Top-Notch International Acts",
+   "publisher": "Rolling Stone India",
+   "published": "2023-01-30",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "edd4be6f7589a156c1b5b4ba6b2c1bb508eb5e812482a0a8a27f7dd144651eab",
+   "bytes": 13932
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://rollingstoneindia.com/festival-report-lollapalooza-india-2023/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "edd4be6f7589a156c1b5b4ba6b2c1bb508eb5e812482a0a8a27f7dd144651eab"
+   }
+  ]
+ }
+}

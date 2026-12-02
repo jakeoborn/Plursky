@@ -1,0 +1,209 @@
+{
+ "id": "dwp-2018",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2018",
+ "year": 2018,
+ "timezone": "Asia/Makassar",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-12-07",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-12-08",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2018-12-09",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2018:the-weeknd",
+   "name": "The Weeknd",
+   "key": "the-weeknd",
+   "performers": [
+    "the-weeknd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:major-lazer-soundsystem",
+   "name": "Major Lazer Soundsystem",
+   "key": "major-lazer-soundsystem",
+   "performers": [
+    "major-lazer-soundsystem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:dipha-barus",
+   "name": "Dipha Barus",
+   "key": "dipha-barus",
+   "performers": [
+    "dipha-barus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:kimokal",
+   "name": "KimoKal",
+   "key": "kimokal",
+   "performers": [
+    "kimokal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:andre-dunant",
+   "name": "Andre Dunant",
+   "key": "andre-dunant",
+   "performers": [
+    "andre-dunant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:busta-row",
+   "name": "Busta Row",
+   "key": "busta-row",
+   "performers": [
+    "busta-row"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:crisis-era",
+   "name": "Crisis Era",
+   "key": "crisis-era",
+   "performers": [
+    "crisis-era"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:chace",
+   "name": "Chace",
+   "key": "chace",
+   "performers": [
+    "chace"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:w-w",
+   "name": "w.W",
+   "key": "w-w",
+   "performers": [
+    "w-w"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:aydra",
+   "name": "Aydra",
+   "key": "aydra",
+   "performers": [
+    "aydra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:stan",
+   "name": "Stan",
+   "key": "stan",
+   "performers": [
+    "stan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2018:maliki",
+   "name": "Maliki",
+   "key": "maliki",
+   "performers": [
+    "maliki"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "entertainment.kompas.com",
+   "url": "https://entertainment.kompas.com/read/2018/11/26/210439010/dwpx-2018-umumkan-daftar-penampil-untuk-fase-ketiga",
+   "title": "DWPX 2018 Umumkan Daftar Penampil untuk Fase Ketiga",
+   "publisher": "Kompas.com",
+   "published": "2018-11-26",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "cf4afe83e6c68712384d31c3e2f8ef78d8e4772d2260ce91050ffe1b50ede375",
+   "bytes": 2349
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://entertainment.kompas.com/read/2018/11/26/210439010/dwpx-2018-umumkan-daftar-penampil-untuk-fase-ketiga",
+    "fetchedAt": "2026-12-02",
+    "sha256": "cf4afe83e6c68712384d31c3e2f8ef78d8e4772d2260ce91050ffe1b50ede375"
+   }
+  ]
+ }
+}

@@ -102,7 +102,7 @@ the session.
    foreign-festival strings (the v227 ACL lesson).
 5. Festival Year: archive an old festival snapshot + switch → aggregate
    resolves the new lineup's names via `_artistsForFestival`.
-6. Cache-bust lockstep bump (read live vNNN first) + push to main;
+6. Push to main (the deploy stamps the cache-bust version, RELEASE.md §2);
    `cap sync ios` rides the next archive.
 
 ## 3. NOT IN SCOPE

@@ -1,0 +1,50 @@
+{
+  "id": "lollapalooza-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/List_of_Lollapalooza_lineups_by_year",
+    "title": "List of Lollapalooza lineups by year",
+    "publisher": "Wikipedia",
+    "published": "2026-10-23",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9db78d6f681e54052f94fa1948804cc4a2c0b5949e95ddc28c8c93f710447923",
+    "bytes": 3294
+  },
+  "printed": {
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza",
+    "year": 2010,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2010-08-06..2010-08-08",
+    "evidence": "https://web.archive.org/web/20100426233957/http://www.lollapalooza.com/",
+    "published": "2010-04-26"
+  },
+  "note": "Wikipedia's 2010 lineup by stage and day (revision of 23 October 2026), including the Kidzapalooza family stage; the last Perry's Stage entry, printed without a comma, is split into Digitalism (DJ Set) and The Unknown Facez.",
+  "verified": {
+    "billings": 145,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Parkways Foundation",
+    "Budweiser Stage",
+    "PlayStation Stage",
+    "adidas Stage",
+    "Sony bloggie",
+    "Perry's Stage",
+    "BMI Stage",
+    "Kidzapalooza Stage"
+  ],
+  "dropped": []
+}

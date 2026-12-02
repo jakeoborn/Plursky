@@ -1,0 +1,1332 @@
+{
+ "id": "lollapalooza-argentina-2024",
+ "festivalId": "lollapalooza-argentina",
+ "name": "Lollapalooza Argentina 2024",
+ "year": 2024,
+ "timezone": "America/Argentina/Buenos_Aires",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-03-15",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2024-03-16",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2024-03-17",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-argentina-2024:escenario-flow",
+   "name": "Escenario Flow"
+  },
+  {
+   "id": "lollapalooza-argentina-2024:escenario-samsung",
+   "name": "Escenario Samsung"
+  },
+  {
+   "id": "lollapalooza-argentina-2024:escenario-alternative",
+   "name": "Escenario Alternative"
+  },
+  {
+   "id": "lollapalooza-argentina-2024:escenario-perry-s",
+   "name": "Escenario Perry’s"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-argentina-2024:paula-prieto",
+   "name": "Paula Prieto",
+   "key": "paula-prieto",
+   "performers": [
+    "paula-prieto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:daniela-milagros",
+   "name": "Daniela Milagros",
+   "key": "daniela-milagros",
+   "performers": [
+    "daniela-milagros"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:winona-riders",
+   "name": "Winona Riders",
+   "key": "winona-riders",
+   "performers": [
+    "winona-riders"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:jere-klein",
+   "name": "Jere Klein",
+   "key": "jere-klein",
+   "performers": [
+    "jere-klein"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:grupo-frontera",
+   "name": "Grupo Frontera",
+   "key": "grupo-frontera",
+   "performers": [
+    "grupo-frontera"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:the-offspring",
+   "name": "The Offspring",
+   "key": "the-offspring",
+   "performers": [
+    "the-offspring"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:blink-182",
+   "name": "Blink-182",
+   "key": "blink-182",
+   "performers": [
+    "blink-182"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:mujer-cebra",
+   "name": "Mujer Cebra",
+   "key": "mujer-cebra",
+   "performers": [
+    "mujer-cebra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:pacifica",
+   "name": "Pacifica",
+   "key": "pacifica",
+   "performers": [
+    "pacifica"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:juliana-gattas",
+   "name": "Juliana Gattas",
+   "key": "juliana-gattas",
+   "performers": [
+    "juliana-gattas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:fletcher",
+   "name": "Fletcher",
+   "key": "fletcher",
+   "performers": [
+    "fletcher"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:ysy-a",
+   "name": "Ysy A",
+   "key": "ysy-a",
+   "performers": [
+    "ysy-a"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:arcade-fire",
+   "name": "Arcade Fire",
+   "key": "arcade-fire",
+   "performers": [
+    "arcade-fire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:el-culto-casero",
+   "name": "El Culto Casero",
+   "key": "el-culto-casero",
+   "performers": [
+    "el-culto-casero"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:jaze",
+   "name": "Jaze",
+   "key": "jaze",
+   "performers": [
+    "jaze"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:nsqk",
+   "name": "NSQK",
+   "key": "nsqk",
+   "performers": [
+    "nsqk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:peces-raros",
+   "name": "Peces Raros",
+   "key": "peces-raros",
+   "performers": [
+    "peces-raros"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:ca7riel-and-paco-amoroso",
+   "name": "Ca7riel & Paco Amoroso",
+   "key": "ca7riel-and-paco-amoroso",
+   "performers": [
+    "ca7riel-and-paco-amoroso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:the-blaze",
+   "name": "The Blaze",
+   "key": "the-blaze",
+   "performers": [
+    "the-blaze"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:juana-rozas",
+   "name": "Juana Rozas",
+   "key": "juana-rozas",
+   "performers": [
+    "juana-rozas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:fiah-miau",
+   "name": "Fiah Miau",
+   "key": "fiah-miau",
+   "performers": [
+    "fiah-miau"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:oney1",
+   "name": "Oney1",
+   "key": "oney1",
+   "performers": [
+    "oney1"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:evlay",
+   "name": "Evlay",
+   "key": "evlay",
+   "performers": [
+    "evlay"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:bb-trickz",
+   "name": "Bb Trickz",
+   "key": "bb-trickz",
+   "performers": [
+    "bb-trickz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:saiko",
+   "name": "Saiko",
+   "key": "saiko",
+   "performers": [
+    "saiko"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:mariano-mellino",
+   "name": "Mariano Mellino",
+   "key": "mariano-mellino",
+   "performers": [
+    "mariano-mellino"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:joelle",
+   "name": "Joelle",
+   "key": "joelle",
+   "performers": [
+    "joelle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:un-verano",
+   "name": "Un Verano",
+   "key": "un-verano",
+   "performers": [
+    "un-verano"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:luca-bocci",
+   "name": "Luca Bocci",
+   "key": "luca-bocci",
+   "performers": [
+    "luca-bocci"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:latin-mafia",
+   "name": "Latin Mafia",
+   "key": "latin-mafia",
+   "performers": [
+    "latin-mafia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:jungle",
+   "name": "Jungle",
+   "key": "jungle",
+   "performers": [
+    "jungle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:phoenix",
+   "name": "Phoenix",
+   "key": "phoenix",
+   "performers": [
+    "phoenix"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:sza",
+   "name": "SZA",
+   "key": "sza",
+   "performers": [
+    "sza"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:mar-marzo",
+   "name": "Mar Marzo",
+   "key": "mar-marzo",
+   "performers": [
+    "mar-marzo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:santi-muk",
+   "name": "Santi Muk",
+   "key": "santi-muk",
+   "performers": [
+    "santi-muk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:blair",
+   "name": "Blair",
+   "key": "blair",
+   "performers": [
+    "blair"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:kenia-os",
+   "name": "Kenia Os",
+   "key": "kenia-os",
+   "performers": [
+    "kenia-os"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:miranda",
+   "name": "Miranda!",
+   "key": "miranda",
+   "performers": [
+    "miranda"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:sam-smith",
+   "name": "Sam Smith",
+   "key": "sam-smith",
+   "performers": [
+    "sam-smith"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:babeblade",
+   "name": "Babeblade",
+   "key": "babeblade",
+   "performers": [
+    "babeblade"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:santi-celli",
+   "name": "Santi Celli",
+   "key": "santi-celli",
+   "performers": [
+    "santi-celli"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:lia-kali",
+   "name": "Lia Kali",
+   "key": "lia-kali",
+   "performers": [
+    "lia-kali"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:koino-yokan",
+   "name": "Koino Yokan",
+   "key": "koino-yokan",
+   "performers": [
+    "koino-yokan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:nothing-but-thieves",
+   "name": "Nothing But Thieves",
+   "key": "nothing-but-thieves",
+   "performers": [
+    "nothing-but-thieves"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:omar-apollo",
+   "name": "Omar Apollo",
+   "key": "omar-apollo",
+   "performers": [
+    "omar-apollo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:the-driver-era",
+   "name": "The Driver Era",
+   "key": "the-driver-era",
+   "performers": [
+    "the-driver-era"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:garoto-3000",
+   "name": "Garoto 3000",
+   "key": "garoto-3000",
+   "performers": [
+    "garoto-3000"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:ill-quentin",
+   "name": "Ill Quentin",
+   "key": "ill-quentin",
+   "performers": [
+    "ill-quentin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:mechayrxmeo",
+   "name": "Mechayrxmeo",
+   "key": "mechayrxmeo",
+   "performers": [
+    "mechayrxmeo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:chico-blanco-live",
+   "name": "Chico Blanco (Live)",
+   "key": "chico-blanco-live",
+   "performers": [
+    "chico-blanco-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:franzizca",
+   "name": "Franzizca",
+   "key": "franzizca",
+   "performers": [
+    "franzizca"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:bm",
+   "name": "BM",
+   "key": "bm",
+   "performers": [
+    "bm"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:robleis",
+   "name": "Robleis",
+   "key": "robleis",
+   "performers": [
+    "robleis"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:fin-del-mundo",
+   "name": "Fin Del Mundo",
+   "key": "fin-del-mundo",
+   "performers": [
+    "fin-del-mundo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:abril-olivera",
+   "name": "Abril Olivera",
+   "key": "abril-olivera",
+   "performers": [
+    "abril-olivera"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:gale",
+   "name": "Gale",
+   "key": "gale",
+   "performers": [
+    "gale"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:dayglow",
+   "name": "Dayglow",
+   "key": "dayglow",
+   "performers": [
+    "dayglow"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:bandalos-chinos",
+   "name": "Bandalos Chinos",
+   "key": "bandalos-chinos",
+   "performers": [
+    "bandalos-chinos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:thirty-seconds-to-mars",
+   "name": "Thirty Seconds To Mars",
+   "key": "thirty-seconds-to-mars",
+   "performers": [
+    "thirty-seconds-to-mars"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:feid",
+   "name": "Feid",
+   "key": "feid",
+   "performers": [
+    "feid"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-flow"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:joven-breakfast",
+   "name": "Joven Breakfast",
+   "key": "joven-breakfast",
+   "performers": [
+    "joven-breakfast"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:fermin",
+   "name": "Fermín",
+   "key": "fermin",
+   "performers": [
+    "fermin"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:el-zar",
+   "name": "El Zar",
+   "key": "el-zar",
+   "performers": [
+    "el-zar"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:jessie-reyez",
+   "name": "Jessie Reyez",
+   "key": "jessie-reyez",
+   "performers": [
+    "jessie-reyez"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:hozier",
+   "name": "Hozier",
+   "key": "hozier",
+   "performers": [
+    "hozier"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:limp-bizkit",
+   "name": "Limp Bizkit",
+   "key": "limp-bizkit",
+   "performers": [
+    "limp-bizkit"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:meduza",
+   "name": "Meduza",
+   "key": "meduza",
+   "performers": [
+    "meduza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-samsung"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:mat-alba",
+   "name": "Mat Alba",
+   "key": "mat-alba",
+   "performers": [
+    "mat-alba"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:nenagenix",
+   "name": "Nenagenix",
+   "key": "nenagenix",
+   "performers": [
+    "nenagenix"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:ximena-sarinana",
+   "name": "Ximena Sariñana",
+   "key": "ximena-sarinana",
+   "performers": [
+    "ximena-sarinana"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:leon-larregui",
+   "name": "León Larregui",
+   "key": "leon-larregui",
+   "performers": [
+    "leon-larregui"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:pierce-the-veil",
+   "name": "Pierce The Veil",
+   "key": "pierce-the-veil",
+   "performers": [
+    "pierce-the-veil"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:bhavi",
+   "name": "Bhavi",
+   "key": "bhavi",
+   "performers": [
+    "bhavi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:king-gizzard-and-the-lizard-wizard",
+   "name": "King Gizzard & The Lizard Wizard",
+   "key": "king-gizzard-and-the-lizard-wizard",
+   "performers": [
+    "king-gizzard-and-the-lizard-wizard"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-alternative"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:canals",
+   "name": "Canals",
+   "key": "canals",
+   "performers": [
+    "canals"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:trucha",
+   "name": "Trucha",
+   "key": "trucha",
+   "performers": [
+    "trucha"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:akrilla",
+   "name": "Akrilla",
+   "key": "akrilla",
+   "performers": [
+    "akrilla"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:anita-b-queen",
+   "name": "Anita B Queen",
+   "key": "anita-b-queen",
+   "performers": [
+    "anita-b-queen"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:alejo-isakk",
+   "name": "Alejo Isakk",
+   "key": "alejo-isakk",
+   "performers": [
+    "alejo-isakk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:fmk",
+   "name": "FMK",
+   "key": "fmk",
+   "performers": [
+    "fmk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:mesita",
+   "name": "Mesita",
+   "key": "mesita",
+   "performers": [
+    "mesita"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:overmono",
+   "name": "Overmono",
+   "key": "overmono",
+   "performers": [
+    "overmono"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2024:zhu",
+   "name": "Zhu",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2024:escenario-perry-s"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "infobae.com",
+   "url": "https://www.infobae.com/teleshow/2024/03/05/horarios-escenarios-y-todo-lo-que-hay-que-saber-antes-de-disfrutar-lollapalooza-argentina-2024/",
+   "title": "Horarios, escenarios y todo lo que hay que saber antes de disfrutar Lollapalooza Argentina 2024",
+   "publisher": "Infobae",
+   "published": "2024-03-05",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "4206d7c4266fc877c82aa6d72ad1a31e67b42f8809b9e210cb755884052f2049",
+   "bytes": 5157
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.infobae.com/teleshow/2024/03/05/horarios-escenarios-y-todo-lo-que-hay-que-saber-antes-de-disfrutar-lollapalooza-argentina-2024/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "4206d7c4266fc877c82aa6d72ad1a31e67b42f8809b9e210cb755884052f2049"
+   }
+  ]
+ }
+}

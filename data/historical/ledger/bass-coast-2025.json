@@ -1,0 +1,43 @@
+{
+  "id": "bass-coast-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bass-coast-2025",
+    "title": "Bass Coast 2025 Lineup - Jul 11 - 13, 2025",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f038c448c075010d6d94a02cb32852d1d51cb93836fabca47784452ee1009287",
+    "bytes": 2111
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 11, 2025",
+      "2": "Jul 12, 2025",
+      "3": "Jul 13, 2025"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-07-11..2025-07-14",
+    "evidence": "https://www.dancemusicnw.com/bass-coast-2025-dmnw-review/",
+    "published": "2025-09-09"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date (none under the closing Monday) and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "emptyDays": [
+    "2025-07-14"
+  ],
+  "verified": {
+    "billings": 123,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

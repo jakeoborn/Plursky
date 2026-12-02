@@ -1,0 +1,265 @@
+{
+ "id": "world-club-dome-2014",
+ "festivalId": "world-club-dome",
+ "name": "World Club Dome 2014",
+ "year": 2014,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-05-31",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2014-06-01",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "world-club-dome-2014:mainstage",
+   "name": "Mainstage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "world-club-dome-2014:twoloud",
+   "name": "Twoloud",
+   "key": "twoloud",
+   "performers": [
+    "twoloud"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:danny-avila",
+   "name": "Danny Avila",
+   "key": "danny-avila",
+   "performers": [
+    "danny-avila"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:pet-shop-boys",
+   "name": "Pet Shop Boys",
+   "key": "pet-shop-boys",
+   "performers": [
+    "pet-shop-boys"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2014:mainstage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "stadtleben.de",
+   "url": "https://stadtleben.de/deutschland/news/2014/05/30/bigcitybeats-world-club-dome-timetable/",
+   "title": "BigCityBeats World Club Dome: Timetable",
+   "publisher": "Stadtleben",
+   "published": "2014-05-30",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b52c9353640dd6d5d5b480810c26708f6294c8ea4758c34d9dd3922bfac12371",
+   "bytes": 1436
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://stadtleben.de/deutschland/news/2014/05/30/bigcitybeats-world-club-dome-timetable/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "b52c9353640dd6d5d5b480810c26708f6294c8ea4758c34d9dd3922bfac12371"
+   }
+  ]
+ }
+}

@@ -1,0 +1,446 @@
+{
+ "id": "crssd-fall-2021",
+ "festivalId": "crssd-fall",
+ "name": "CRSSD Fest Fall 2021",
+ "year": 2021,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-09-25",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2021-09-26",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "crssd-fall-2021:alex-wax",
+   "name": "Alex Wax",
+   "key": "alex-wax",
+   "performers": [
+    "alex-wax"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:anna",
+   "name": "ANNA",
+   "key": "anna",
+   "performers": [
+    "anna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:boys-don-t-disco",
+   "name": "Boys Don't Disco",
+   "key": "boys-don-t-disco",
+   "performers": [
+    "boys-don-t-disco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:camelphat",
+   "name": "CamelPhat",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:carl-craig",
+   "name": "Carl Craig",
+   "key": "carl-craig",
+   "performers": [
+    "carl-craig"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:chris-lorenzo",
+   "name": "Chris Lorenzo",
+   "key": "chris-lorenzo",
+   "performers": [
+    "chris-lorenzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:dennis-ferrer",
+   "name": "Dennis Ferrer",
+   "key": "dennis-ferrer",
+   "performers": [
+    "dennis-ferrer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:dj-sneak",
+   "name": "DJ Sneak",
+   "key": "dj-sneak",
+   "performers": [
+    "dj-sneak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:flying-lotus",
+   "name": "Flying Lotus",
+   "key": "flying-lotus",
+   "performers": [
+    "flying-lotus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:heminguey",
+   "name": "Heminguey",
+   "key": "heminguey",
+   "performers": [
+    "heminguey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:jia",
+   "name": "Jia",
+   "key": "jia",
+   "performers": [
+    "jia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:joel-corry",
+   "name": "Joel Corry",
+   "key": "joel-corry",
+   "performers": [
+    "joel-corry"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:jon-hopkins",
+   "name": "Jon Hopkins",
+   "key": "jon-hopkins",
+   "performers": [
+    "jon-hopkins"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:kareem-ali",
+   "name": "Kareem Ali",
+   "key": "kareem-ali",
+   "performers": [
+    "kareem-ali"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:kelly-lee-owens",
+   "name": "Kelly Lee Owens",
+   "key": "kelly-lee-owens",
+   "performers": [
+    "kelly-lee-owens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:kenny-glasgow",
+   "name": "Kenny Glasgow",
+   "key": "kenny-glasgow",
+   "performers": [
+    "kenny-glasgow"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:kerri-chandler",
+   "name": "Kerri Chandler",
+   "key": "kerri-chandler",
+   "performers": [
+    "kerri-chandler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:kobosil",
+   "name": "Kobosil",
+   "key": "kobosil",
+   "performers": [
+    "kobosil"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:manics",
+   "name": "Manics",
+   "key": "manics",
+   "performers": [
+    "manics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:mason-collective",
+   "name": "Mason Collective",
+   "key": "mason-collective",
+   "performers": [
+    "mason-collective"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:mood-ii-swing",
+   "name": "Mood II Swing",
+   "key": "mood-ii-swing",
+   "performers": [
+    "mood-ii-swing"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:moodymann",
+   "name": "Moodymann",
+   "key": "moodymann",
+   "performers": [
+    "moodymann"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:nasser-baker",
+   "name": "Nasser Baker",
+   "key": "nasser-baker",
+   "performers": [
+    "nasser-baker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:oona-dahl",
+   "name": "Öona Dahl",
+   "key": "oona-dahl",
+   "performers": [
+    "oona-dahl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:park-hye-jin",
+   "name": "Park Hye Jin",
+   "key": "park-hye-jin",
+   "performers": [
+    "park-hye-jin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:paula-temple",
+   "name": "Paula Temple",
+   "key": "paula-temple",
+   "performers": [
+    "paula-temple"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:robert-hood",
+   "name": "Robert Hood",
+   "key": "robert-hood",
+   "performers": [
+    "robert-hood"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:sango",
+   "name": "Sango",
+   "key": "sango",
+   "performers": [
+    "sango"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:shallou",
+   "name": "Shallou",
+   "key": "shallou",
+   "performers": [
+    "shallou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:surf-mesa",
+   "name": "Surf Mesa",
+   "key": "surf-mesa",
+   "performers": [
+    "surf-mesa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:the-midnight",
+   "name": "The Midnight",
+   "key": "the-midnight",
+   "performers": [
+    "the-midnight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:tiga",
+   "name": "Tiga",
+   "key": "tiga",
+   "performers": [
+    "tiga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:todd-terry",
+   "name": "Todd Terry",
+   "key": "todd-terry",
+   "performers": [
+    "todd-terry"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:township-rebellion",
+   "name": "Township Rebellion",
+   "key": "township-rebellion",
+   "performers": [
+    "township-rebellion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2021:zhu",
+   "name": "ZHU",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+   "title": "CRSSD Festival",
+   "publisher": "Wikipedia (en)",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
+   "bytes": 9519
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c"
+   }
+  ]
+ }
+}

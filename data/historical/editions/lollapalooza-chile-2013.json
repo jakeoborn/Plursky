@@ -1,0 +1,841 @@
+{
+ "id": "lollapalooza-chile-2013",
+ "festivalId": "lollapalooza-chile",
+ "name": "Lollapalooza Chile 2013",
+ "year": 2013,
+ "timezone": "America/Santiago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-04-06",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2013-04-07",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-chile-2013:claro-stage",
+   "name": "Claro Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2013:coca-cola-stage",
+   "name": "Coca-Cola Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2013:playstation-stage",
+   "name": "PlayStation Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2013:lg-optimus-stage",
+   "name": "LG Optimus Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2013:lotus-stage",
+   "name": "Lotus Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-chile-2013:pearl-jam",
+   "name": "Pearl Jam",
+   "key": "pearl-jam",
+   "performers": [
+    "pearl-jam"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:the-hives",
+   "name": "The Hives",
+   "key": "the-hives",
+   "performers": [
+    "the-hives"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:two-door-cinema-club",
+   "name": "Two Door Cinema Club",
+   "key": "two-door-cinema-club",
+   "performers": [
+    "two-door-cinema-club"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:foster-the-people",
+   "name": "Foster the People",
+   "key": "foster-the-people",
+   "performers": [
+    "foster-the-people"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:hot-chip",
+   "name": "Hot Chip",
+   "key": "hot-chip",
+   "performers": [
+    "hot-chip"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:gepe",
+   "name": "Gepe",
+   "key": "gepe",
+   "performers": [
+    "gepe"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:queens-of-the-stone-age",
+   "name": "Queens Of The Stone Age",
+   "key": "queens-of-the-stone-age",
+   "performers": [
+    "queens-of-the-stone-age"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:kaiser-chiefs",
+   "name": "Kaiser Chiefs",
+   "key": "kaiser-chiefs",
+   "performers": [
+    "kaiser-chiefs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:of-monsters-and-men",
+   "name": "Of Monsters and Men",
+   "key": "of-monsters-and-men",
+   "performers": [
+    "of-monsters-and-men"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:chancho-en-piedra",
+   "name": "Chancho En Piedra",
+   "key": "chancho-en-piedra",
+   "performers": [
+    "chancho-en-piedra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:banda-conmocion",
+   "name": "Banda Conmoción",
+   "key": "banda-conmocion",
+   "performers": [
+    "banda-conmocion"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:puscifer",
+   "name": "Puscifer",
+   "key": "puscifer",
+   "performers": [
+    "puscifer"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:passion-pit",
+   "name": "Passion Pit",
+   "key": "passion-pit",
+   "performers": [
+    "passion-pit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:the-temper-trap",
+   "name": "The Temper Trap",
+   "key": "the-temper-trap",
+   "performers": [
+    "the-temper-trap"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:alabama-shakes",
+   "name": "Alabama Shakes",
+   "key": "alabama-shakes",
+   "performers": [
+    "alabama-shakes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:dread-mar-i",
+   "name": "Dread Mar-I",
+   "key": "dread-mar-i",
+   "performers": [
+    "dread-mar-i"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:carla-morrison",
+   "name": "Carla Morrison",
+   "key": "carla-morrison",
+   "performers": [
+    "carla-morrison"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:crystal-castles",
+   "name": "Crystal Castles",
+   "key": "crystal-castles",
+   "performers": [
+    "crystal-castles"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:dj-marky",
+   "name": "Dj Marky",
+   "key": "dj-marky",
+   "performers": [
+    "dj-marky"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:mecanico",
+   "name": "Mecánico",
+   "key": "mecanico",
+   "performers": [
+    "mecanico"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:zonora-point",
+   "name": "Zonora Point",
+   "key": "zonora-point",
+   "performers": [
+    "zonora-point"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:intimate-stranger",
+   "name": "Intimate Stranger",
+   "key": "intimate-stranger",
+   "performers": [
+    "intimate-stranger"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:keko-yoma",
+   "name": "Keko Yoma",
+   "key": "keko-yoma",
+   "performers": [
+    "keko-yoma"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:pascuala-y-fauna",
+   "name": "Pascuala Y Fauna",
+   "key": "pascuala-y-fauna",
+   "performers": [
+    "pascuala-y-fauna"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:treboles",
+   "name": "Tréboles",
+   "key": "treboles",
+   "performers": [
+    "treboles"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:the-black-keys",
+   "name": "The Black Keys",
+   "key": "the-black-keys",
+   "performers": [
+    "the-black-keys"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:a-perfect-circle",
+   "name": "A Perfect Circle",
+   "key": "a-perfect-circle",
+   "performers": [
+    "a-perfect-circle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:tomahawk",
+   "name": "Tomahawk",
+   "key": "tomahawk",
+   "performers": [
+    "tomahawk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:gary-clark-jr",
+   "name": "Gary Clark, Jr.",
+   "key": "gary-clark-jr",
+   "performers": [
+    "gary-clark-jr"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:perrosky",
+   "name": "Perrosky",
+   "key": "perrosky",
+   "performers": [
+    "perrosky"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:claro-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:deadmau5",
+   "name": "deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:franz-ferdinand",
+   "name": "Franz Ferdinand",
+   "key": "franz-ferdinand",
+   "performers": [
+    "franz-ferdinand"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:keane",
+   "name": "Keane",
+   "key": "keane",
+   "performers": [
+    "keane"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:manuel-garcia",
+   "name": "Manuel García",
+   "key": "manuel-garcia",
+   "performers": [
+    "manuel-garcia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:de-saloon",
+   "name": "De Saloon",
+   "key": "de-saloon",
+   "performers": [
+    "de-saloon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:coca-cola-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:los-tres",
+   "name": "Los Tres",
+   "key": "los-tres",
+   "performers": [
+    "los-tres"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:bad-brains",
+   "name": "Bad Brains",
+   "key": "bad-brains",
+   "performers": [
+    "bad-brains"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:foals",
+   "name": "Foals",
+   "key": "foals",
+   "performers": [
+    "foals"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:marcelo-d2",
+   "name": "Marcelo D2",
+   "key": "marcelo-d2",
+   "performers": [
+    "marcelo-d2"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:toro-y-moi",
+   "name": "Toro y Moi",
+   "key": "toro-y-moi",
+   "performers": [
+    "toro-y-moi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:russian-red",
+   "name": "Russian Red",
+   "key": "russian-red",
+   "performers": [
+    "russian-red"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:playstation-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:nas",
+   "name": "Nas",
+   "key": "nas",
+   "performers": [
+    "nas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:rvsb",
+   "name": "RVSB",
+   "key": "rvsb",
+   "performers": [
+    "rvsb"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:poncho",
+   "name": "Poncho",
+   "key": "poncho",
+   "performers": [
+    "poncho"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:daniel-klauser",
+   "name": "Daniel Klauser",
+   "key": "daniel-klauser",
+   "performers": [
+    "daniel-klauser"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lg-optimus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:kali-mutsa",
+   "name": "Kali Mutsa",
+   "key": "kali-mutsa",
+   "performers": [
+    "kali-mutsa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:protistas",
+   "name": "Protistas",
+   "key": "protistas",
+   "performers": [
+    "protistas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:resina-lala",
+   "name": "Resina Lala",
+   "key": "resina-lala",
+   "performers": [
+    "resina-lala"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:red-oblivion",
+   "name": "Red Oblivion",
+   "key": "red-oblivion",
+   "performers": [
+    "red-oblivion"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2013:agents",
+   "name": "Agents",
+   "key": "agents",
+   "performers": [
+    "agents"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-chile-2013:lotus-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "es.wikipedia.org",
+   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2013",
+   "title": "Lollapalooza Chile 2013",
+   "publisher": "Wikipedia (Spanish)",
+   "published": "2025-05-08",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "34660ce02c64fadede9b773a84518eab4b0dfede3f621e56499a0c2f85ea822e",
+   "bytes": 3756
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2013",
+    "fetchedAt": "2026-12-02",
+    "sha256": "34660ce02c64fadede9b773a84518eab4b0dfede3f621e56499a0c2f85ea822e"
+   }
+  ]
+ }
+}

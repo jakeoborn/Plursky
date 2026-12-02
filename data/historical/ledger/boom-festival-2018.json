@@ -1,0 +1,40 @@
+{
+  "id": "boom-festival-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "efestivals.co.uk",
+    "url": "https://www.efestivals.co.uk/festivals/boom/2018/lineup.shtml",
+    "title": "Boom Festival 2018 Line-up And Rumours",
+    "publisher": "eFestivals",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d847a008736dfa02ab1acace43c19213ef477c8ce0fedc83f674c107c69b45fe",
+    "bytes": 2934
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "boom-festival",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-07-22..2018-07-29",
+    "evidence": "https://comunidadeculturaearte.com/12-a-edicao-do-boom-festival-teve-392-horas-de-musica-e-900-artistas-de-varios-paises/",
+    "published": "2018-08-03"
+  },
+  "note": "eFestivals' lineup page for the 2018 edition by stage (Dance Temple, Sacred Fire, Alchemy Circle), without days and with no publication date on the page; the other areas are not shown.",
+  "verified": {
+    "billings": 139,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Dance Temple",
+    "Sacred Fire",
+    "Alchemy Circle"
+  ],
+  "dropped": []
+}

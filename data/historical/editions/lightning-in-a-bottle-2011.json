@@ -1,0 +1,664 @@
+{
+ "id": "lightning-in-a-bottle-2011",
+ "festivalId": "lightning-in-a-bottle",
+ "name": "Lightning in a Bottle 2011",
+ "year": 2011,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-05-27",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2011-05-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2011-05-29",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2011-05-30",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lightning-in-a-bottle-2011:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:thievery-corporation",
+   "name": "Thievery Corporation",
+   "key": "thievery-corporation",
+   "performers": [
+    "thievery-corporation"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:lucent-dossier-experience",
+   "name": "Lucent Dossier Experience",
+   "key": "lucent-dossier-experience",
+   "performers": [
+    "lucent-dossier-experience"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:beats-antique",
+   "name": "Beats Antique",
+   "key": "beats-antique",
+   "performers": [
+    "beats-antique"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:mim0sa",
+   "name": "MiM0SA",
+   "key": "mim0sa",
+   "performers": [
+    "mim0sa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:nick-warren",
+   "name": "Nick Warren",
+   "key": "nick-warren",
+   "performers": [
+    "nick-warren"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:random-rab-and-the-infinidroid",
+   "name": "Random Rab and the Infinidroid",
+   "key": "random-rab-and-the-infinidroid",
+   "performers": [
+    "random-rab-and-the-infinidroid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:bonobo-dj-set",
+   "name": "Bonobo (DJ Set)",
+   "key": "bonobo-dj-set",
+   "performers": [
+    "bonobo-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:pantyraid",
+   "name": "Pantyraid",
+   "key": "pantyraid",
+   "performers": [
+    "pantyraid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:baths",
+   "name": "Baths",
+   "key": "baths",
+   "performers": [
+    "baths"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:eskmo",
+   "name": "Eskmo",
+   "key": "eskmo",
+   "performers": [
+    "eskmo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:kraddy",
+   "name": "Kraddy",
+   "key": "kraddy",
+   "performers": [
+    "kraddy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:lee-burridge",
+   "name": "Lee Burridge",
+   "key": "lee-burridge",
+   "performers": [
+    "lee-burridge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:dub-kirtan-allstars-ft-freq-nasty-and-david-starfire",
+   "name": "Dub Kirtan Allstars (ft. FreQ Nasty & David Starfire)",
+   "key": "dub-kirtan-allstars-ft-freq-nasty-and-david-starfire",
+   "performers": [
+    "dub-kirtan-allstars-ft-freq-nasty-and-david-starfire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:emancipator",
+   "name": "Emancipator",
+   "key": "emancipator",
+   "performers": [
+    "emancipator"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:paper-diamond",
+   "name": "Paper Diamond",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:fools-gold",
+   "name": "Fools Gold",
+   "key": "fools-gold",
+   "performers": [
+    "fools-gold"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:y-la-bamba",
+   "name": "Y La Bamba",
+   "key": "y-la-bamba",
+   "performers": [
+    "y-la-bamba"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:lynx",
+   "name": "LYNX",
+   "key": "lynx",
+   "performers": [
+    "lynx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:jay-tripwire",
+   "name": "Jay Tripwire",
+   "key": "jay-tripwire",
+   "performers": [
+    "jay-tripwire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:virtual-boy",
+   "name": "Virtual Boy",
+   "key": "virtual-boy",
+   "performers": [
+    "virtual-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:android-cartel",
+   "name": "Android Cartel",
+   "key": "android-cartel",
+   "performers": [
+    "android-cartel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:heyoka",
+   "name": "Heyoka",
+   "key": "heyoka",
+   "performers": [
+    "heyoka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:invisible-allies-bluetech-and-killowatts",
+   "name": "Invisible Allies (Bluetech & Killowatts)",
+   "key": "invisible-allies-bluetech-and-killowatts",
+   "performers": [
+    "invisible-allies-bluetech-and-killowatts"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:low-riderz",
+   "name": "Low Riderz",
+   "key": "low-riderz",
+   "performers": [
+    "low-riderz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:inspired-flight",
+   "name": "Inspired Flight",
+   "key": "inspired-flight",
+   "performers": [
+    "inspired-flight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:nastynasty",
+   "name": "NastyNasty",
+   "key": "nastynasty",
+   "performers": [
+    "nastynasty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:syd-gris",
+   "name": "Syd Gris",
+   "key": "syd-gris",
+   "performers": [
+    "syd-gris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:pumpkin",
+   "name": "Pumpkin",
+   "key": "pumpkin",
+   "performers": [
+    "pumpkin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:shawna",
+   "name": "Shawna",
+   "key": "shawna",
+   "performers": [
+    "shawna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:jupit3r",
+   "name": "Jupit3r",
+   "key": "jupit3r",
+   "performers": [
+    "jupit3r"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:el-papachango",
+   "name": "El Papachango",
+   "key": "el-papachango",
+   "performers": [
+    "el-papachango"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:stephan-jacobs",
+   "name": "Stephan Jacobs",
+   "key": "stephan-jacobs",
+   "performers": [
+    "stephan-jacobs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:sammy-bliss",
+   "name": "Sammy Bliss",
+   "key": "sammy-bliss",
+   "performers": [
+    "sammy-bliss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:love-and-light",
+   "name": "Love & Light",
+   "key": "love-and-light",
+   "performers": [
+    "love-and-light"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:jesse-wright",
+   "name": "Jesse Wright",
+   "key": "jesse-wright",
+   "performers": [
+    "jesse-wright"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:desert-dwellers",
+   "name": "Desert Dwellers",
+   "key": "desert-dwellers",
+   "performers": [
+    "desert-dwellers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:idiot-savant",
+   "name": "Idiot Savant",
+   "key": "idiot-savant",
+   "performers": [
+    "idiot-savant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:lulacruza",
+   "name": "Lulacruza",
+   "key": "lulacruza",
+   "performers": [
+    "lulacruza"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:brad-moontribe",
+   "name": "Brad Moontribe",
+   "key": "brad-moontribe",
+   "performers": [
+    "brad-moontribe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:cohen",
+   "name": "Cohen",
+   "key": "cohen",
+   "performers": [
+    "cohen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:dela-moontribe",
+   "name": "dela Moontribe",
+   "key": "dela-moontribe",
+   "performers": [
+    "dela-moontribe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:phutureprimitive",
+   "name": "Phutureprimitive",
+   "key": "phutureprimitive",
+   "performers": [
+    "phutureprimitive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:melanie-moore",
+   "name": "Melanie Moore",
+   "key": "melanie-moore",
+   "performers": [
+    "melanie-moore"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:ill-esha",
+   "name": "ill-esha",
+   "key": "ill-esha",
+   "performers": [
+    "ill-esha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:joplin",
+   "name": "Joplin",
+   "key": "joplin",
+   "performers": [
+    "joplin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:russ-liquid",
+   "name": "Russ Liquid",
+   "key": "russ-liquid",
+   "performers": [
+    "russ-liquid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:the-great-mundane",
+   "name": "The Great Mundane",
+   "key": "the-great-mundane",
+   "performers": [
+    "the-great-mundane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:metal-mother",
+   "name": "Metal Mother",
+   "key": "metal-mother",
+   "performers": [
+    "metal-mother"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:kaminanda",
+   "name": "Kaminanda",
+   "key": "kaminanda",
+   "performers": [
+    "kaminanda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:love-in-the-circus",
+   "name": "Love in the Circus",
+   "key": "love-in-the-circus",
+   "performers": [
+    "love-in-the-circus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:dj-maggie",
+   "name": "Dj Maggie",
+   "key": "dj-maggie",
+   "performers": [
+    "dj-maggie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:the-malah",
+   "name": "The Malah",
+   "key": "the-malah",
+   "performers": [
+    "the-malah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:mark-zabala",
+   "name": "Mark Zabala",
+   "key": "mark-zabala",
+   "performers": [
+    "mark-zabala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:octopus-nebula",
+   "name": "Octopus Nebula",
+   "key": "octopus-nebula",
+   "performers": [
+    "octopus-nebula"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:wobs",
+   "name": "Wobs",
+   "key": "wobs",
+   "performers": [
+    "wobs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:sonic-repulic",
+   "name": "Sonic Repulic",
+   "key": "sonic-repulic",
+   "performers": [
+    "sonic-repulic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:the-mowgli-s",
+   "name": "The Mowgli’s",
+   "key": "the-mowgli-s",
+   "performers": [
+    "the-mowgli-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:joe-rodriguez",
+   "name": "Joe Rodriguez",
+   "key": "joe-rodriguez",
+   "performers": [
+    "joe-rodriguez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:brutus",
+   "name": "Brutus",
+   "key": "brutus",
+   "performers": [
+    "brutus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:j-cush",
+   "name": "J Cush",
+   "key": "j-cush",
+   "performers": [
+    "j-cush"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:grant-kaye",
+   "name": "Grant Kaye",
+   "key": "grant-kaye",
+   "performers": [
+    "grant-kaye"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:pussy-monster",
+   "name": "Pussy Monster",
+   "key": "pussy-monster",
+   "performers": [
+    "pussy-monster"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:justin-winter",
+   "name": "Justin Winter",
+   "key": "justin-winter",
+   "performers": [
+    "justin-winter"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:flook",
+   "name": "Flook",
+   "key": "flook",
+   "performers": [
+    "flook"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2011:matt-xavier",
+   "name": "Matt Xavier",
+   "key": "matt-xavier",
+   "performers": [
+    "matt-xavier"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "consequence.net",
+   "url": "https://consequence.net/2011/03/pretty-lights-thievery-corporation-head-lightning-in-a-bottle-2011/",
+   "title": "Pretty Lights, Thievery Corporation head Lightning in a Bottle 2011",
+   "publisher": "Consequence",
+   "published": "2011-03-04",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "e8c7bcece5d506129ccdfd48a79afdc6881b58b9076489873569b1744778261e",
+   "bytes": 1896
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://consequence.net/2011/03/pretty-lights-thievery-corporation-head-lightning-in-a-bottle-2011/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "e8c7bcece5d506129ccdfd48a79afdc6881b58b9076489873569b1744778261e"
+   }
+  ]
+ }
+}

@@ -276,7 +276,7 @@ try {
   for (const fid of [FID, "edc-lv-2026"]) await page.evaluate(f => downloadFestivalPack(f), fid);
   const s2 = await snap();
   const names = Object.keys(s1);
-  check(names.some(n => /^plursky-v\d+$/.test(n)), `app cache present (${names.join(", ")})`);
+  check(names.some(n => /^plursky-v[0-9a-f]+$/.test(n)), `app cache present (${names.join(", ")})`);
   check(JSON.stringify(s1) === JSON.stringify(s2), `every cache byte-identical after saving two festivals (${names.map(n => `${n}: ${s1[n].length}`).join(", ")})`);
   check(Object.keys(await page.evaluate(() => _packMirror())).length === 2, "both packs saved");
   await sw.close();

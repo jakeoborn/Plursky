@@ -1,0 +1,43 @@
+{
+  "id": "medusa-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Medusa_Sunbeach_Festival",
+    "title": "Medusa Sunbeach Festival",
+    "publisher": "Wikipedia (es)",
+    "published": "2026-11-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "671d810886460a12f0d35c83ba455f76b6bd4d5368e6266d1a4f4e9f9a337c31",
+    "bytes": 64185
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "medusa",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-08-10..2017-08-12",
+    "evidence": "https://www.eldiario.es/comunitat-valenciana/festivalscv/medusa-cierra-edicion-record-asistentes_132_3237147.html",
+    "published": "2017-08-14"
+  },
+  "note": "Spanish Wikipedia article on the festival, whose table for 2017 lists the acts by stage without days; the Barong Family stage named in its editions table has no acts listed, so the lineup is partial.",
+  "verified": {
+    "billings": 73,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Gorillaz Kingdom Stage",
+    "Techno Stage",
+    "D Fense Made Of Hardstyle",
+    "Trance Generation",
+    "Radical Stage"
+  ],
+  "dropped": []
+}

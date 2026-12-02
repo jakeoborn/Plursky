@@ -1,0 +1,37 @@
+{
+  "id": "lightning-in-a-bottle-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "ocweekly.com",
+    "url": "https://www.ocweekly.com/lightning-in-a-bottle-2015-lineup-announced-6592435/",
+    "title": "Lightning in a Bottle 2015 Lineup Announced",
+    "publisher": "OC Weekly",
+    "published": "2015-02-05",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "8017a04c8bbce8f53a655793dfdfe5b0e210cdd1492dc54edf52e003f9bfbfeb",
+    "bytes": 2103
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-05-21..2015-05-25",
+    "evidence": "https://buzzbands.la/2015/06/01/lightning-in-a-bottle-2015/",
+    "published": "2015-06-01"
+  },
+  "note": "The full artist list as announced on 5 February 2015, with no days or stages; later changes are not shown. The list's entry for Âme lost its first letter in the saved text (\"me\") and is left out rather than billed under a broken name; other names are kept as printed.",
+  "verified": {
+    "billings": 72,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

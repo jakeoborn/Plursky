@@ -1,0 +1,37 @@
+{
+  "id": "decadence-colorado-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "westword.com",
+    "url": "https://www.westword.com/music/decadence-nye-2016-announces-lineup-tiesto-griz-chainsmokers-bassnectar-8358921/",
+    "title": "Decadence NYE 2016 Announces Lineup: Tiesto, GRiZ, Chainsmokers, Bassnectar",
+    "publisher": "Denver Westword",
+    "published": "2016-09-29",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "4934273ca54af56f29e17c33a0079c853902ef41cddd8debd1696f2beafdb7c6",
+    "bytes": 1070
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-colorado",
+    "year": 2016,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2016-12-30..2016-12-31",
+    "evidence": "https://i.redd.it/sln9rjpfhf6y.jpg",
+    "published": ""
+  },
+  "note": "The first-round lineup as announced on 29 September 2016, not split by day; later additions (a post-event review also names Adventure Club, Showtek, Borgeous and Sunsquabi) are not shown. Text saved from the search result's extract of the article.",
+  "verified": {
+    "billings": 16,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "bass-canyon-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bass-canyon-2022",
+    "title": "Bass Canyon 2022 Lineup - Aug 17 - 21, 2022",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "939d24505358362f884cc4f1aed7b84b84b3aea14a1e48b14b90d378a4d54afe",
+    "bytes": 3167
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 19, 2022",
+      "2": "Aug 20, 2022",
+      "3": "Aug 21, 2022"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-canyon",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-08-19..2022-08-21",
+    "evidence": "https://www.thenewstribune.com/news/state/washington/article264765804.html",
+    "published": "2022-08-22"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date. It also lists Aug 17 and 18 (campground pre-party nights before the Friday-to-Sunday festival); those acts are left out.",
+  "verified": {
+    "billings": 133,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "day-zero-tulum-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mixmag.net",
+    "url": "https://mixmag.net/read/damian-lazarus-day-zero-announces-lineup-for-2017-news",
+    "title": "Damian Lazarus' Day Zero announces line-up for 2017",
+    "publisher": "Mixmag",
+    "published": "2016-11-07",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "f9c37dc997bb39ffc81c560f6b8986830af0826d064be3ae8344bee7b779cb78",
+    "bytes": 1122
+  },
+  "printed": {
+    "days": {
+      "1": "January 13"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "day-zero-tulum",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-01-13..2017-01-14",
+    "evidence": "https://edm.com/events/day-zero-tulum-review/",
+    "published": "2017-01-24"
+  },
+  "note": "The initial lineup, written as prose, for the one-night party on January 13 (the census's second day is left out as empty). Mixmag prints 'Mathew Johnson' for Mathew Jonson; kept as printed.",
+  "emptyDays": [
+    "2017-01-14"
+  ],
+  "verified": {
+    "billings": 10,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kappa-futurfestival-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "soundsblog.it",
+    "url": "https://www.soundsblog.it/post/festival-estivi-in-italia-i-nuovi-nomi-del-traffic-festival-e-del-futurfestival-a-torino-e-il-cast-della-milano-arena-music-arts",
+    "title": "Festival estivi in Italia: i nuovi nomi del “Traffic Festival” e del “FuturFestival” a Torino e il cast della Milano Arena Music & Arts",
+    "publisher": "Soundsblog",
+    "published": "2012-04-25",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "344af2b8e79d52f3c739a6bb72469ab50c42f5851366d799a87d1112f3acaa7d",
+    "bytes": 2833
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-06-30..2012-07-01",
+    "evidence": "https://clever-entertainment.com/kappa-futurfestival-2012-relazione-consuntiva/",
+    "published": "2012-07-20"
+  },
+  "note": "Soundsblog news item from April 2012 listing the first FuturFestival bill without days or stages; later additions are not shown. The list as returned ends on a cut-off word (\"STEP\"), which is left out.",
+  "verified": {
+    "billings": 16,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

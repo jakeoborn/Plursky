@@ -1,0 +1,37 @@
+{
+  "id": "lightning-in-a-bottle-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "consequence.net",
+    "url": "https://consequence.net/2011/03/pretty-lights-thievery-corporation-head-lightning-in-a-bottle-2011/",
+    "title": "Pretty Lights, Thievery Corporation head Lightning in a Bottle 2011",
+    "publisher": "Consequence",
+    "published": "2011-03-04",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e8c7bcece5d506129ccdfd48a79afdc6881b58b9076489873569b1744778261e",
+    "bytes": 1896
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-05-27..2011-05-30",
+    "evidence": "https://uofsdmedia.com/festival-lightning-in-a-bottle/",
+    "published": "2011-06-05"
+  },
+  "note": "The lineup as announced on 4 March 2011, named in the article's running text with no days or stages; the \"Thievery Corporation DJ set\" is billed as Thievery Corporation, and later changes are not shown.",
+  "verified": {
+    "billings": 67,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

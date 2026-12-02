@@ -1,0 +1,41 @@
+{
+  "id": "bumbershoot-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "seattlemet.com",
+    "url": "https://www.seattlemet.com/arts-and-culture/2012/05/tony-bennett-and-skrillex-headline-bumbershoot-may-2012",
+    "title": "Tony Bennett and Skrillex Headline Bumbershoot",
+    "publisher": "Seattle Met",
+    "published": "2012-05-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "a23bb36f91a69ac3b564cb8d2e5824f59a9b80634ba38669fac8faa042a9b26f",
+    "bytes": 2823
+  },
+  "printed": {
+    "days": {
+      "1": "Sept 1 (Sat)",
+      "2": "Sept 2 (Sun)",
+      "3": "Sept 3 (Mon)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-09-01..2012-09-03",
+    "evidence": "https://www.seattletimes.com/entertainment/bumbershoot-day-3-big-crowds-great-weather-gotye-skrillex/",
+    "published": "2012-09-04"
+  },
+  "note": "The music lineup by day as announced on 8 May 2012 ('as of today'); acts added later, Gotye among them, are not shown. The article runs Lights and Rebirth Brass Band together without a slash; they are listed as two acts.",
+  "verified": {
+    "billings": 88,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,133 @@
+{
+ "id": "groove-cruise-2011",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2011",
+ "year": 2011,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-01-21",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2011-01-22",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2011-01-23",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2011-01-24",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2011:oscar-g",
+   "name": "Oscar G",
+   "key": "oscar-g",
+   "performers": [
+    "oscar-g"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2011:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2011:darude",
+   "name": "Darude",
+   "key": "darude",
+   "performers": [
+    "darude"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2011:mindcontrol",
+   "name": "MindControl",
+   "key": "mindcontrol",
+   "performers": [
+    "mindcontrol"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2011:george-acosta",
+   "name": "George Acosta",
+   "key": "george-acosta",
+   "performers": [
+    "george-acosta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2011:christian-falero",
+   "name": "Christian Falero",
+   "key": "christian-falero",
+   "performers": [
+    "christian-falero"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2011:george-morel",
+   "name": "George Morel",
+   "key": "george-morel",
+   "performers": [
+    "george-morel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2011:miami-house-project",
+   "name": "Miami House Project",
+   "key": "miami-house-project",
+   "performers": [
+    "miami-house-project"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "miaminewtimes.com",
+   "url": "https://www.miaminewtimes.com/music/you-dont-have-to-choose-between-wmc-and-ultra-do-the-groove-cruise-instead-6454149/",
+   "title": "You Don't Have to Choose Between WMC and Ultra, Do the Groove Cruise Instead",
+   "publisher": "Miami New Times",
+   "published": "2010-11-18",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "27f20331f9dec0a09130592efb2bac36bcc5328d602dfdcb00ae6c18df9fb0e6",
+   "bytes": 1575
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.miaminewtimes.com/music/you-dont-have-to-choose-between-wmc-and-ultra-do-the-groove-cruise-instead-6454149/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "27f20331f9dec0a09130592efb2bac36bcc5328d602dfdcb00ae6c18df9fb0e6"
+   }
+  ]
+ }
+}

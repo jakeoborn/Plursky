@@ -1,0 +1,637 @@
+{
+ "id": "medusa-2022",
+ "festivalId": "medusa",
+ "name": "Medusa Festival 2022",
+ "year": 2022,
+ "timezone": "Europe/Madrid",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-08-12",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "medusa-2022:dj-nano",
+   "name": "DJ Nano",
+   "key": "dj-nano",
+   "performers": [
+    "dj-nano"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:gordo",
+   "name": "Gordo",
+   "key": "gordo",
+   "performers": [
+    "gordo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:oscar-mulero",
+   "name": "Oscar Mulero",
+   "key": "oscar-mulero",
+   "performers": [
+    "oscar-mulero"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:quintino",
+   "name": "Quintino",
+   "key": "quintino",
+   "performers": [
+    "quintino"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:d-block-and-s-te-fan",
+   "name": "D-Block & S-te-Fan",
+   "key": "d-block-and-s-te-fan",
+   "performers": [
+    "d-block-and-s-te-fan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:ben-sims",
+   "name": "Ben Sims",
+   "key": "ben-sims",
+   "performers": [
+    "ben-sims"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:eric-vesper",
+   "name": "Eric Vesper",
+   "key": "eric-vesper",
+   "performers": [
+    "eric-vesper"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:funzo-and-baby-loud",
+   "name": "Funzo & Baby Loud",
+   "key": "funzo-and-baby-loud",
+   "performers": [
+    "funzo-and-baby-loud"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:giuseppe-ottaviani",
+   "name": "Giuseppe Ottaviani",
+   "key": "giuseppe-ottaviani",
+   "performers": [
+    "giuseppe-ottaviani"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:juan-magan",
+   "name": "Juan Magán",
+   "key": "juan-magan",
+   "performers": [
+    "juan-magan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:lady-dammage",
+   "name": "Lady Dammage",
+   "key": "lady-dammage",
+   "performers": [
+    "lady-dammage"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:miss-k8",
+   "name": "Miss K8",
+   "key": "miss-k8",
+   "performers": [
+    "miss-k8"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:nuke",
+   "name": "Nuke",
+   "key": "nuke",
+   "performers": [
+    "nuke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:ptazeta",
+   "name": "Ptazeta",
+   "key": "ptazeta",
+   "performers": [
+    "ptazeta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:regal",
+   "name": "Regal",
+   "key": "regal",
+   "performers": [
+    "regal"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:the-viper",
+   "name": "The Viper",
+   "key": "the-viper",
+   "performers": [
+    "the-viper"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:zadig",
+   "name": "Zadig",
+   "key": "zadig",
+   "performers": [
+    "zadig"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:2-gen",
+   "name": "2 Gen",
+   "key": "2-gen",
+   "performers": [
+    "2-gen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:alex-martini",
+   "name": "Alex Martini",
+   "key": "alex-martini",
+   "performers": [
+    "alex-martini"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:ballesteros",
+   "name": "Ballesteros",
+   "key": "ballesteros",
+   "performers": [
+    "ballesteros"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:batiste",
+   "name": "Batiste",
+   "key": "batiste",
+   "performers": [
+    "batiste"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:brenda-serna",
+   "name": "Brenda Serna",
+   "key": "brenda-serna",
+   "performers": [
+    "brenda-serna"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:carlittos",
+   "name": "Carlittos",
+   "key": "carlittos",
+   "performers": [
+    "carlittos"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:christian-millan",
+   "name": "Christian Millan",
+   "key": "christian-millan",
+   "performers": [
+    "christian-millan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:da-terror",
+   "name": "Da Terror",
+   "key": "da-terror",
+   "performers": [
+    "da-terror"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:dan-valero",
+   "name": "Dan Valero",
+   "key": "dan-valero",
+   "performers": [
+    "dan-valero"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:dj-marta",
+   "name": "DJ Marta",
+   "key": "dj-marta",
+   "performers": [
+    "dj-marta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:dj-palas",
+   "name": "DJ Palas",
+   "key": "dj-palas",
+   "performers": [
+    "dj-palas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:ismael-lora",
+   "name": "Ismael Lora",
+   "key": "ismael-lora",
+   "performers": [
+    "ismael-lora"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:jose-coll",
+   "name": "Jose Coll",
+   "key": "jose-coll",
+   "performers": [
+    "jose-coll"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:jose-de-rico",
+   "name": "José de Rico",
+   "key": "jose-de-rico",
+   "performers": [
+    "jose-de-rico"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:jose-conca",
+   "name": "Jose Conca",
+   "key": "jose-conca",
+   "performers": [
+    "jose-conca"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:juanma",
+   "name": "Juanma",
+   "key": "juanma",
+   "performers": [
+    "juanma"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:miguel-serna",
+   "name": "Miguel Serna",
+   "key": "miguel-serna",
+   "performers": [
+    "miguel-serna"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:pastis-and-buenri",
+   "name": "Pastis & Buenri",
+   "key": "pastis-and-buenri",
+   "performers": [
+    "pastis-and-buenri"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:plastik-funk",
+   "name": "Plastik Funk",
+   "key": "plastik-funk",
+   "performers": [
+    "plastik-funk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:santi-bertomeu",
+   "name": "Santi Bertomeu",
+   "key": "santi-bertomeu",
+   "performers": [
+    "santi-bertomeu"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:vicente-buitron",
+   "name": "Vicente Buitron",
+   "key": "vicente-buitron",
+   "performers": [
+    "vicente-buitron"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2022:yeyo",
+   "name": "Yeyo",
+   "key": "yeyo",
+   "performers": [
+    "yeyo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/medusa-festival-2022",
+   "title": "Medusa Festival 2022 Lineup - Aug 10 - 15, 2022",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "e7b5b84e5de9f79b30171bfe87816fbec45dcca134c701be769bf144baa3a2c4",
+   "bytes": 2518
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/medusa-festival-2022",
+    "fetchedAt": "2026-12-02",
+    "sha256": "e7b5b84e5de9f79b30171bfe87816fbec45dcca134c701be769bf144baa3a2c4"
+   }
+  ],
+  "cancelledDays": [
+   {
+    "date": "2022-08-13",
+    "weekday": "Saturday",
+    "reason": "storm damage and a fatal accident",
+    "quote": "debía haberse celebrado del 12 al 14 de agosto pero se suspendió tras la tragedia ocurrida la primera madrugada de conciertos",
+    "source": {
+     "url": "https://efe.com/cultura/2022-09-15/el-medusa-festival-abre-este-viernes-el-plazo-de-devolucion-de-entradas-y-abonos/",
+     "site": "efe.com",
+     "title": "El Medusa Festival abre este viernes el plazo de devolución de entradas y abonos",
+     "publisher": "EFE",
+     "published": "2022-09-15",
+     "fetchedAt": "2026-12-02",
+     "sha256": "4631d08c0b264f8556c1050fe2454f849ddb386bd83fcd01f1b1563f7e4e2cc5"
+    },
+    "dropped": 48
+   },
+   {
+    "date": "2022-08-14",
+    "weekday": "Sunday",
+    "reason": "storm damage and a fatal accident",
+    "quote": "debía haberse celebrado del 12 al 14 de agosto pero se suspendió tras la tragedia ocurrida la primera madrugada de conciertos",
+    "source": {
+     "url": "https://efe.com/cultura/2022-09-15/el-medusa-festival-abre-este-viernes-el-plazo-de-devolucion-de-entradas-y-abonos/",
+     "site": "efe.com",
+     "title": "El Medusa Festival abre este viernes el plazo de devolución de entradas y abonos",
+     "publisher": "EFE",
+     "published": "2022-09-15",
+     "fetchedAt": "2026-12-02",
+     "sha256": "4631d08c0b264f8556c1050fe2454f849ddb386bd83fcd01f1b1563f7e4e2cc5"
+    },
+    "dropped": 46
+   }
+  ]
+ }
+}

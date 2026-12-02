@@ -1,0 +1,3145 @@
+{
+ "id": "shambhala-2023",
+ "festivalId": "shambhala",
+ "name": "Shambhala 2023",
+ "year": 2023,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 10,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-07-20",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2023-07-21",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2023-07-22",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2023-07-23",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "shambhala-2023:ahee",
+   "name": "AHEE",
+   "key": "ahee",
+   "performers": [
+    "ahee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:aspen-king",
+   "name": "Aspen King",
+   "key": "aspen-king",
+   "performers": [
+    "aspen-king"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:canabliss",
+   "name": "Canabliss",
+   "key": "canabliss",
+   "performers": [
+    "canabliss"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:dj-kj",
+   "name": "DJ KJ",
+   "key": "dj-kj",
+   "performers": [
+    "dj-kj"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:esette",
+   "name": "Esette",
+   "key": "esette",
+   "performers": [
+    "esette"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:fleetmac-wood",
+   "name": "Fleetmac Wood",
+   "key": "fleetmac-wood",
+   "performers": [
+    "fleetmac-wood"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:hoola",
+   "name": "Hoola",
+   "key": "hoola",
+   "performers": [
+    "hoola"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:jon-casey",
+   "name": "Jon Casey",
+   "key": "jon-casey",
+   "performers": [
+    "jon-casey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:kilamanzego",
+   "name": "Kilamanzego",
+   "key": "kilamanzego",
+   "performers": [
+    "kilamanzego"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:lady-v",
+   "name": "Lady V",
+   "key": "lady-v",
+   "performers": [
+    "lady-v"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:longwalkshortdock",
+   "name": "Longwalkshortdock",
+   "key": "longwalkshortdock",
+   "performers": [
+    "longwalkshortdock"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:lorne-b",
+   "name": "Lorne B",
+   "key": "lorne-b",
+   "performers": [
+    "lorne-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mat-the-alien",
+   "name": "Mat The Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:meow-mix",
+   "name": "Meow Mix",
+   "key": "meow-mix",
+   "performers": [
+    "meow-mix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:nick-bike",
+   "name": "Nick Bike",
+   "key": "nick-bike",
+   "performers": [
+    "nick-bike"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:robert-e-livingood",
+   "name": "Robert E. Livingood",
+   "key": "robert-e-livingood",
+   "performers": [
+    "robert-e-livingood"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:s2",
+   "name": "S2",
+   "key": "s2",
+   "performers": [
+    "s2"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:skiitour",
+   "name": "SkiiTour",
+   "key": "skiitour",
+   "performers": [
+    "skiitour"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:smith",
+   "name": "smith.",
+   "key": "smith",
+   "performers": [
+    "smith"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:val-kilmer-and-the-new-coke",
+   "name": "Val Kilmer & The New Coke",
+   "key": "val-kilmer-and-the-new-coke",
+   "performers": [
+    "val-kilmer-and-the-new-coke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:gigantic-nghtmre",
+   "name": "GIGANTIC NGHTMRE",
+   "key": "gigantic-nghtmre",
+   "performers": [
+    "gigantic-nghtmre"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:goldie",
+   "name": "Goldie",
+   "key": "goldie",
+   "performers": [
+    "goldie"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:s-ck-ck",
+   "name": "S!CK!CK",
+   "key": "s-ck-ck",
+   "performers": [
+    "s-ck-ck"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:wilkinson",
+   "name": "Wilkinson",
+   "key": "wilkinson",
+   "performers": [
+    "wilkinson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:abstrakt-sonance",
+   "name": "Abstrakt Sonance",
+   "key": "abstrakt-sonance",
+   "performers": [
+    "abstrakt-sonance"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:armanni-reign",
+   "name": "Armanni Reign",
+   "key": "armanni-reign",
+   "performers": [
+    "armanni-reign"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:benfox",
+   "name": "BenFox",
+   "key": "benfox",
+   "performers": [
+    "benfox"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:buddy-and-the-buffalo",
+   "name": "Buddy & The Buffalo",
+   "key": "buddy-and-the-buffalo",
+   "performers": [
+    "buddy-and-the-buffalo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:burchill",
+   "name": "Burchill",
+   "key": "burchill",
+   "performers": [
+    "burchill"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:a-case-of-the-mondays",
+   "name": "A Case of the Mondays",
+   "key": "a-case-of-the-mondays",
+   "performers": [
+    "a-case-of-the-mondays"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:chase-manhattan",
+   "name": "Chase Manhattan",
+   "key": "chase-manhattan",
+   "performers": [
+    "chase-manhattan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:ill-gates",
+   "name": "ill.Gates",
+   "key": "ill-gates",
+   "performers": [
+    "ill-gates"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:chimp-it",
+   "name": "CHIMP IT",
+   "key": "chimp-it",
+   "performers": [
+    "chimp-it"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:ciscles",
+   "name": "Ciscles",
+   "key": "ciscles",
+   "performers": [
+    "ciscles"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:dj-soup",
+   "name": "DJ Soup",
+   "key": "dj-soup",
+   "performers": [
+    "dj-soup"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:dlb",
+   "name": "DLB",
+   "key": "dlb",
+   "performers": [
+    "dlb"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:danny-corn",
+   "name": "Danny Corn",
+   "key": "danny-corn",
+   "performers": [
+    "danny-corn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:deblock",
+   "name": "Deblock",
+   "key": "deblock",
+   "performers": [
+    "deblock"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:def3",
+   "name": "Def3",
+   "key": "def3",
+   "performers": [
+    "def3"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:donna-dada",
+   "name": "Donna Dada",
+   "key": "donna-dada",
+   "performers": [
+    "donna-dada"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:doprah-spinfree",
+   "name": "Doprah Spinfree",
+   "key": "doprah-spinfree",
+   "performers": [
+    "doprah-spinfree"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:el-papachango",
+   "name": "El Papachango",
+   "key": "el-papachango",
+   "performers": [
+    "el-papachango"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:frase",
+   "name": "Frase",
+   "key": "frase",
+   "performers": [
+    "frase"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:freddy-j",
+   "name": "Freddy J",
+   "key": "freddy-j",
+   "performers": [
+    "freddy-j"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:freq-nasty",
+   "name": "FreQ Nasty",
+   "key": "freq-nasty",
+   "performers": [
+    "freq-nasty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:goddard",
+   "name": "Goddard",
+   "key": "goddard",
+   "performers": [
+    "goddard"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:greazu",
+   "name": "Greazu$",
+   "key": "greazu",
+   "performers": [
+    "greazu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:handsome-tiger",
+   "name": "Handsome Tiger",
+   "key": "handsome-tiger",
+   "performers": [
+    "handsome-tiger"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:hannah-wants",
+   "name": "Hannah Wants",
+   "key": "hannah-wants",
+   "performers": [
+    "hannah-wants"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:j-worra",
+   "name": "J. Worra",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:jessu-and-pyka",
+   "name": "Jessu & Pyka",
+   "key": "jessu-and-pyka",
+   "performers": [
+    "jessu-and-pyka"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:joanna-magik",
+   "name": "Joanna Magik",
+   "key": "joanna-magik",
+   "performers": [
+    "joanna-magik"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:jon1st",
+   "name": "Jon1st",
+   "key": "jon1st",
+   "performers": [
+    "jon1st"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:joseph-martin",
+   "name": "Joseph Martin",
+   "key": "joseph-martin",
+   "performers": [
+    "joseph-martin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:just-b",
+   "name": "JUST B",
+   "key": "just-b",
+   "performers": [
+    "just-b"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:k-lab",
+   "name": "K+Lab",
+   "key": "k-lab",
+   "performers": [
+    "k-lab"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:kowta",
+   "name": "Kowta",
+   "key": "kowta",
+   "performers": [
+    "kowta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:kumarion",
+   "name": "Kumarion",
+   "key": "kumarion",
+   "performers": [
+    "kumarion"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:kursk",
+   "name": "Kursk",
+   "key": "kursk",
+   "performers": [
+    "kursk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:westerley",
+   "name": "Westerley",
+   "key": "westerley",
+   "performers": [
+    "westerley"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:leland-river",
+   "name": "Leland River",
+   "key": "leland-river",
+   "performers": [
+    "leland-river"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:logan-hart",
+   "name": "Logan Hart",
+   "key": "logan-hart",
+   "performers": [
+    "logan-hart"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mae-b",
+   "name": "Mae B",
+   "key": "mae-b",
+   "performers": [
+    "mae-b"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mala",
+   "name": "Mala",
+   "key": "mala",
+   "performers": [
+    "mala"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:memba",
+   "name": "MEMBA",
+   "key": "memba",
+   "performers": [
+    "memba"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:molly-fi",
+   "name": "Molly Fi",
+   "key": "molly-fi",
+   "performers": [
+    "molly-fi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mraki",
+   "name": "Mraki",
+   "key": "mraki",
+   "performers": [
+    "mraki"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:naturalist",
+   "name": "Naturalist",
+   "key": "naturalist",
+   "performers": [
+    "naturalist"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:onhell",
+   "name": "ONHELL",
+   "key": "onhell",
+   "performers": [
+    "onhell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:okiro",
+   "name": "Okiro",
+   "key": "okiro",
+   "performers": [
+    "okiro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:paint-department",
+   "name": "Paint Department",
+   "key": "paint-department",
+   "performers": [
+    "paint-department"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:rumpus",
+   "name": "RUMPUS",
+   "key": "rumpus",
+   "performers": [
+    "rumpus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:runekey",
+   "name": "Runekey",
+   "key": "runekey",
+   "performers": [
+    "runekey"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:sam-klassik",
+   "name": "Sam Klassik",
+   "key": "sam-klassik",
+   "performers": [
+    "sam-klassik"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:saygrace",
+   "name": "SAYGRACE",
+   "key": "saygrace",
+   "performers": [
+    "saygrace"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:sijay-james",
+   "name": "Sijay James",
+   "key": "sijay-james",
+   "performers": [
+    "sijay-james"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:sir-spyro",
+   "name": "Sir Spyro",
+   "key": "sir-spyro",
+   "performers": [
+    "sir-spyro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:smalltown-djs",
+   "name": "Smalltown DJs",
+   "key": "smalltown-djs",
+   "performers": [
+    "smalltown-djs"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:so-tuff-so-cute",
+   "name": "So Tuff So Cute",
+   "key": "so-tuff-so-cute",
+   "performers": [
+    "so-tuff-so-cute"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:steve-hush",
+   "name": "Steve Hush",
+   "key": "steve-hush",
+   "performers": [
+    "steve-hush"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:stickybuds",
+   "name": "Stickybuds",
+   "key": "stickybuds",
+   "performers": [
+    "stickybuds"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:stylust",
+   "name": "Stylust",
+   "key": "stylust",
+   "performers": [
+    "stylust"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:subscura",
+   "name": "Subscura",
+   "key": "subscura",
+   "performers": [
+    "subscura"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:subvert",
+   "name": "Subvert",
+   "key": "subvert",
+   "performers": [
+    "subvert"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:tf-marz",
+   "name": "TF Marz",
+   "key": "tf-marz",
+   "performers": [
+    "tf-marz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:tvboo",
+   "name": "TVBOO",
+   "key": "tvboo",
+   "performers": [
+    "tvboo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:the-funk-hunters",
+   "name": "The Funk Hunters",
+   "key": "the-funk-hunters",
+   "performers": [
+    "the-funk-hunters"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:tiny-dancer",
+   "name": "Tiny Dancer",
+   "key": "tiny-dancer",
+   "performers": [
+    "tiny-dancer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:vibe-chemistry",
+   "name": "Vibe Chemistry",
+   "key": "vibe-chemistry",
+   "performers": [
+    "vibe-chemistry"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:wuki",
+   "name": "Wuki",
+   "key": "wuki",
+   "performers": [
+    "wuki"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:griz",
+   "name": "GRiZ",
+   "key": "griz",
+   "performers": [
+    "griz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mr-carmack",
+   "name": "Mr. Carmack",
+   "key": "mr-carmack",
+   "performers": [
+    "mr-carmack"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mura-masa",
+   "name": "Mura Masa",
+   "key": "mura-masa",
+   "performers": [
+    "mura-masa"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:nicole-moudaber",
+   "name": "Nicole Moudaber",
+   "key": "nicole-moudaber",
+   "performers": [
+    "nicole-moudaber"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:testpilot",
+   "name": "Testpilot",
+   "key": "testpilot",
+   "performers": [
+    "testpilot"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:a-skillz",
+   "name": "A Skillz",
+   "key": "a-skillz",
+   "performers": [
+    "a-skillz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:acromada",
+   "name": "Acromada",
+   "key": "acromada",
+   "performers": [
+    "acromada"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:alex-moon",
+   "name": "Alex Moon",
+   "key": "alex-moon",
+   "performers": [
+    "alex-moon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:alix-perez",
+   "name": "Alix Perez",
+   "key": "alix-perez",
+   "performers": [
+    "alix-perez"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:ash-halo",
+   "name": "Ash Halo",
+   "key": "ash-halo",
+   "performers": [
+    "ash-halo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:astrocolor",
+   "name": "Astrocolor",
+   "key": "astrocolor",
+   "performers": [
+    "astrocolor"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:atyya",
+   "name": "ATYYA",
+   "key": "atyya",
+   "performers": [
+    "atyya"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:be-hazzy",
+   "name": "Be Hazzy",
+   "key": "be-hazzy",
+   "performers": [
+    "be-hazzy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:bodanist",
+   "name": "Bodanist",
+   "key": "bodanist",
+   "performers": [
+    "bodanist"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:breaka",
+   "name": "Breaka",
+   "key": "breaka",
+   "performers": [
+    "breaka"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:bushman",
+   "name": "Bushman",
+   "key": "bushman",
+   "performers": [
+    "bushman"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:cain",
+   "name": "CAIN",
+   "key": "cain",
+   "performers": [
+    "cain"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:carissa-gem",
+   "name": "Carissa Gem",
+   "key": "carissa-gem",
+   "performers": [
+    "carissa-gem"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:cartridge",
+   "name": "Cartridge",
+   "key": "cartridge",
+   "performers": [
+    "cartridge"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:curra",
+   "name": "Curra",
+   "key": "curra",
+   "performers": [
+    "curra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:lefy",
+   "name": "Lefy",
+   "key": "lefy",
+   "performers": [
+    "lefy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:dj-olive",
+   "name": "DJ Olive",
+   "key": "dj-olive",
+   "performers": [
+    "dj-olive"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:dirtwire",
+   "name": "Dirtwire",
+   "key": "dirtwire",
+   "performers": [
+    "dirtwire"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:drone",
+   "name": "Drone",
+   "key": "drone",
+   "performers": [
+    "drone"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:father-funk",
+   "name": "Father Funk",
+   "key": "father-funk",
+   "performers": [
+    "father-funk"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:fattycakes",
+   "name": "Fattycakes",
+   "key": "fattycakes",
+   "performers": [
+    "fattycakes"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:flowin-owen",
+   "name": "Flowin Owen",
+   "key": "flowin-owen",
+   "performers": [
+    "flowin-owen"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:footprints",
+   "name": "Footprints",
+   "key": "footprints",
+   "performers": [
+    "footprints"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:fort-knox-five",
+   "name": "Fort Knox Five",
+   "key": "fort-knox-five",
+   "performers": [
+    "fort-knox-five"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:qdup",
+   "name": "Qdup",
+   "key": "qdup",
+   "performers": [
+    "qdup"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:grey-moon",
+   "name": "Grey Moon",
+   "key": "grey-moon",
+   "performers": [
+    "grey-moon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:hermitude",
+   "name": "Hermitude",
+   "key": "hermitude",
+   "performers": [
+    "hermitude"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:illustrator",
+   "name": "Illustrator",
+   "key": "illustrator",
+   "performers": [
+    "illustrator"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:imanu",
+   "name": "Imanu",
+   "key": "imanu",
+   "performers": [
+    "imanu"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:jfb",
+   "name": "JFB",
+   "key": "jfb",
+   "performers": [
+    "jfb"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:juju",
+   "name": "Juju",
+   "key": "juju",
+   "performers": [
+    "juju"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:kol",
+   "name": "Kol",
+   "key": "kol",
+   "performers": [
+    "kol"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:lazy-syrup-orchestra",
+   "name": "Lazy Syrup Orchestra",
+   "key": "lazy-syrup-orchestra",
+   "performers": [
+    "lazy-syrup-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:marin-patenaude",
+   "name": "Marin Patenaude",
+   "key": "marin-patenaude",
+   "performers": [
+    "marin-patenaude"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mark-woodyard",
+   "name": "Mark Woodyard",
+   "key": "mark-woodyard",
+   "performers": [
+    "mark-woodyard"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:marty-carter",
+   "name": "Marty Carter",
+   "key": "marty-carter",
+   "performers": [
+    "marty-carter"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mews",
+   "name": "Mews",
+   "key": "mews",
+   "performers": [
+    "mews"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:monkeydragon",
+   "name": "MonkeyDragon",
+   "key": "monkeydragon",
+   "performers": [
+    "monkeydragon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:adham-shaikh",
+   "name": "Adham Shaikh",
+   "key": "adham-shaikh",
+   "performers": [
+    "adham-shaikh"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:monty",
+   "name": "Monty",
+   "key": "monty",
+   "performers": [
+    "monty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mood-swing-and-chevy-bass",
+   "name": "Mood Swing & Chevy Bass",
+   "key": "mood-swing-and-chevy-bass",
+   "performers": [
+    "mood-swing-and-chevy-bass"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:moontricks",
+   "name": "Moontricks",
+   "key": "moontricks",
+   "performers": [
+    "moontricks"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:more-like-space",
+   "name": "More Like Space",
+   "key": "more-like-space",
+   "performers": [
+    "more-like-space"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mythm",
+   "name": "MYTHM",
+   "key": "mythm",
+   "performers": [
+    "mythm"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:neighbour",
+   "name": "Neighbour",
+   "key": "neighbour",
+   "performers": [
+    "neighbour"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:pop-tha-trunk",
+   "name": "Pop Tha Trunk",
+   "key": "pop-tha-trunk",
+   "performers": [
+    "pop-tha-trunk"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:phibes",
+   "name": "Phibes",
+   "key": "phibes",
+   "performers": [
+    "phibes"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:quix",
+   "name": "Quix",
+   "key": "quix",
+   "performers": [
+    "quix"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:shiny-things",
+   "name": "Shiny Things",
+   "key": "shiny-things",
+   "performers": [
+    "shiny-things"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:sivz",
+   "name": "Sivz",
+   "key": "sivz",
+   "performers": [
+    "sivz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:skratch-bastid",
+   "name": "Skratch Bastid",
+   "key": "skratch-bastid",
+   "performers": [
+    "skratch-bastid"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:slynk",
+   "name": "Slynk",
+   "key": "slynk",
+   "performers": [
+    "slynk"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:sohmi",
+   "name": "SOHMI",
+   "key": "sohmi",
+   "performers": [
+    "sohmi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:the-gaff",
+   "name": "The Gaff",
+   "key": "the-gaff",
+   "performers": [
+    "the-gaff"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:triplexl",
+   "name": "TripleXL",
+   "key": "triplexl",
+   "performers": [
+    "triplexl"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:visages",
+   "name": "Visages",
+   "key": "visages",
+   "performers": [
+    "visages"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:crystal-fresh",
+   "name": "Crystal Fresh",
+   "key": "crystal-fresh",
+   "performers": [
+    "crystal-fresh"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:jgirl",
+   "name": "JGirl",
+   "key": "jgirl",
+   "performers": [
+    "jgirl"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:manousos",
+   "name": "Manousos",
+   "key": "manousos",
+   "performers": [
+    "manousos"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:hieroglyphics",
+   "name": "Hieroglyphics",
+   "key": "hieroglyphics",
+   "performers": [
+    "hieroglyphics"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:souls-of-mischief",
+   "name": "Souls of Mischief",
+   "key": "souls-of-mischief",
+   "performers": [
+    "souls-of-mischief"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:rusko",
+   "name": "Rusko",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:skream",
+   "name": "Skream",
+   "key": "skream",
+   "performers": [
+    "skream"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:abstract-rude",
+   "name": "Abstract Rude",
+   "key": "abstract-rude",
+   "performers": [
+    "abstract-rude"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:bass-fixation",
+   "name": "Bass Fixation",
+   "key": "bass-fixation",
+   "performers": [
+    "bass-fixation"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:caro",
+   "name": "Caro",
+   "key": "caro",
+   "performers": [
+    "caro"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:coka-cobra",
+   "name": "Coka Cobra",
+   "key": "coka-cobra",
+   "performers": [
+    "coka-cobra"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:cut-la-what",
+   "name": "Cut la What",
+   "key": "cut-la-what",
+   "performers": [
+    "cut-la-what"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:dj-praiz",
+   "name": "DJ Praiz",
+   "key": "dj-praiz",
+   "performers": [
+    "dj-praiz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:defunk",
+   "name": "Defunk",
+   "key": "defunk",
+   "performers": [
+    "defunk"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:dr-fresch",
+   "name": "Dr. Fresch",
+   "key": "dr-fresch",
+   "performers": [
+    "dr-fresch"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:eli-escobar",
+   "name": "Eli Escobar",
+   "key": "eli-escobar",
+   "performers": [
+    "eli-escobar"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:emotionz",
+   "name": "Emotionz",
+   "key": "emotionz",
+   "performers": [
+    "emotionz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:emrrld",
+   "name": "EMRRLD",
+   "key": "emrrld",
+   "performers": [
+    "emrrld"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:foxy-moron",
+   "name": "Foxy Moron",
+   "key": "foxy-moron",
+   "performers": [
+    "foxy-moron"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:frameworks",
+   "name": "Frameworks",
+   "key": "frameworks",
+   "performers": [
+    "frameworks"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:goldcap",
+   "name": "Goldcap",
+   "key": "goldcap",
+   "performers": [
+    "goldcap"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:grabbitz",
+   "name": "Grabbitz",
+   "key": "grabbitz",
+   "performers": [
+    "grabbitz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:ibeyi",
+   "name": "Ibeyi",
+   "key": "ibeyi",
+   "performers": [
+    "ibeyi"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:jpod",
+   "name": "JPOD",
+   "key": "jpod",
+   "performers": [
+    "jpod"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:justin-hale",
+   "name": "Justin Hale",
+   "key": "justin-hale",
+   "performers": [
+    "justin-hale"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:the-genesa-project-and-kali-yuga",
+   "name": "The Genesa Project & Kali Yuga",
+   "key": "the-genesa-project-and-kali-yuga",
+   "performers": [
+    "the-genesa-project-and-kali-yuga"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:kermode",
+   "name": "Kermode",
+   "key": "kermode",
+   "performers": [
+    "kermode"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:lion-s",
+   "name": "Lion-S",
+   "key": "lion-s",
+   "performers": [
+    "lion-s"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:manteasah",
+   "name": "Manteasah",
+   "key": "manteasah",
+   "performers": [
+    "manteasah"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:melonade",
+   "name": "Melonade",
+   "key": "melonade",
+   "performers": [
+    "melonade"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:migz",
+   "name": "Migz",
+   "key": "migz",
+   "performers": [
+    "migz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:mittz",
+   "name": "Mittz",
+   "key": "mittz",
+   "performers": [
+    "mittz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:montell2099",
+   "name": "Montell2099",
+   "key": "montell2099",
+   "performers": [
+    "montell2099"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:nella-banner",
+   "name": "Nella Banner",
+   "key": "nella-banner",
+   "performers": [
+    "nella-banner"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:neon-steve",
+   "name": "Neon Steve",
+   "key": "neon-steve",
+   "performers": [
+    "neon-steve"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:nick-degree",
+   "name": "Nick Degree",
+   "key": "nick-degree",
+   "performers": [
+    "nick-degree"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:odd-mob",
+   "name": "Odd Mob",
+   "key": "odd-mob",
+   "performers": [
+    "odd-mob"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:pineo-and-loeb",
+   "name": "Pineo & Loeb",
+   "key": "pineo-and-loeb",
+   "performers": [
+    "pineo-and-loeb"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:puppy-cat",
+   "name": "Puppy Cat",
+   "key": "puppy-cat",
+   "performers": [
+    "puppy-cat"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:rachel-geek",
+   "name": "Rachel Geek",
+   "key": "rachel-geek",
+   "performers": [
+    "rachel-geek"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:rich-e-rich",
+   "name": "Rich-E-Rich",
+   "key": "rich-e-rich",
+   "performers": [
+    "rich-e-rich"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:rohne",
+   "name": "Rohne",
+   "key": "rohne",
+   "performers": [
+    "rohne"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:romare",
+   "name": "Romare",
+   "key": "romare",
+   "performers": [
+    "romare"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:ross-from-friends",
+   "name": "Ross From Friends",
+   "key": "ross-from-friends",
+   "performers": [
+    "ross-from-friends"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:rosso",
+   "name": "Rosso",
+   "key": "rosso",
+   "performers": [
+    "rosso"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:saturna",
+   "name": "Saturna",
+   "key": "saturna",
+   "performers": [
+    "saturna"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:shuka",
+   "name": "Shuka",
+   "key": "shuka",
+   "performers": [
+    "shuka"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:shylow",
+   "name": "Shylow",
+   "key": "shylow",
+   "performers": [
+    "shylow"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:sodown",
+   "name": "SoDown",
+   "key": "sodown",
+   "performers": [
+    "sodown"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:sorsari",
+   "name": "Sorsari",
+   "key": "sorsari",
+   "performers": [
+    "sorsari"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:stund",
+   "name": "Stund",
+   "key": "stund",
+   "performers": [
+    "stund"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:subdocta",
+   "name": "SubDocta",
+   "key": "subdocta",
+   "performers": [
+    "subdocta"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:tha-funk-junkie",
+   "name": "Tha Funk Junkie",
+   "key": "tha-funk-junkie",
+   "performers": [
+    "tha-funk-junkie"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:the-pride",
+   "name": "The Pride",
+   "key": "the-pride",
+   "performers": [
+    "the-pride"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:the-sponges",
+   "name": "The Sponges",
+   "key": "the-sponges",
+   "performers": [
+    "the-sponges"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:tomahawk-bang",
+   "name": "Tomahawk Bang",
+   "key": "tomahawk-bang",
+   "performers": [
+    "tomahawk-bang"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:notorious-cree",
+   "name": "Notorious Cree",
+   "key": "notorious-cree",
+   "performers": [
+    "notorious-cree"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:tor",
+   "name": "Tor",
+   "key": "tor",
+   "performers": [
+    "tor"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:trip-a",
+   "name": "Trip A",
+   "key": "trip-a",
+   "performers": [
+    "trip-a"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:vinyl-richie",
+   "name": "Vinyl Richie",
+   "key": "vinyl-richie",
+   "performers": [
+    "vinyl-richie"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:wes-please",
+   "name": "Wes Please",
+   "key": "wes-please",
+   "performers": [
+    "wes-please"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:whipped-cream",
+   "name": "Whipped Cream",
+   "key": "whipped-cream",
+   "performers": [
+    "whipped-cream"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:will-clarke",
+   "name": "Will Clarke",
+   "key": "will-clarke",
+   "performers": [
+    "will-clarke"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:wreckno",
+   "name": "Wreckno",
+   "key": "wreckno",
+   "performers": [
+    "wreckno"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:zajko",
+   "name": "Zajko",
+   "key": "zajko",
+   "performers": [
+    "zajko"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "shambhala-2023:del-the-funky-homosapien",
+   "name": "Del the Funky Homosapien",
+   "key": "del-the-funky-homosapien",
+   "performers": [
+    "del-the-funky-homosapien"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/shambhala-music-festival-2023",
+   "title": "Shambhala Music Festival 2023 Lineup - Jul 20 - 24, 2023",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "b90cf68c1de3759edaf0b7f8e0d5c10c7328e9e38f2fbe4184f49cd32e9bdae4",
+   "bytes": 3803
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/shambhala-music-festival-2023",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b90cf68c1de3759edaf0b7f8e0d5c10c7328e9e38f2fbe4184f49cd32e9bdae4"
+   }
+  ]
+ }
+}

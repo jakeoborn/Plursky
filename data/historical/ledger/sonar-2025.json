@@ -1,0 +1,41 @@
+{
+  "id": "sonar-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "thepartae.com",
+    "url": "https://thepartae.com/sonar-festival-adds-51-artists/",
+    "title": "Sónar Festival adds 51 artists!",
+    "publisher": "The Partae",
+    "published": "2025-02-07",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "64bb138bf9b3895a0126c432890ade288db805fb6b72dc33592d690feb8f69bf",
+    "bytes": 6625
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday 12th June",
+      "2": "Friday 13th June",
+      "3": "Saturday 14th June"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sonar",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-06-12..2025-06-14",
+    "evidence": "https://festivalea.es/sonar-cierra-su-edicion-mas-compleja-con-exito-y-anuncia-un-nuevo-formato-para-2026/",
+    "published": "2025-06-15"
+  },
+  "note": "The complete music lineup by day and night as announced on 6 February 2025, reprinting the festival's announcement; later changes are not shown, and Sónar+D talks are not part of it. Text saved from the article's lineup section (unrelated paragraphs trimmed).",
+  "verified": {
+    "billings": 117,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

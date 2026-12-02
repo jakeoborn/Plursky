@@ -1,0 +1,48 @@
+{
+  "id": "lollapalooza-chile-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2022",
+    "title": "Lollapalooza Chile 2022",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2026-09-02",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "47d01cd33a5de463b84f62a76d39afd51c6acc44686b640586f672fbea8c482a",
+    "bytes": 4449
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes 18 de marzo",
+      "2": "Sábado 19 de marzo",
+      "3": "Domingo 20 de marzo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-03-18..2022-03-20",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:18:06Z rev 1386491244"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 2 September 2026); the Kidzapalooza children's stage and the radio-sponsored MIX Stage (DJ mixers and label showcases) are left out.",
+  "verified": {
+    "billings": 97,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "VTR Stage",
+    "Banco de Chile Stage",
+    "Axe Stage",
+    "Perry's Stage by VTR",
+    "Lotus Stage",
+    "Aldea Verde Stage by Engie"
+  ],
+  "dropped": []
+}

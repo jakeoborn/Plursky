@@ -1,0 +1,42 @@
+{
+  "id": "boom-festival-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "toupeiras.com",
+    "url": "https://toupeiras.com/boom-festival-2023-ja-anunciou-os-nomes-para-os-palcos-dance-temple-e-alchemy-circle/",
+    "title": "Boom Festival 2023 já anunciou os nomes para os palcos Dance Temple e Alchemy Circle",
+    "publisher": "Toupeiras",
+    "published": "2023-03-31",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6796de4c65851fbd0a5e45dc2ecdb75116e9adaa9569ef56a37d06f85cbb915e",
+    "bytes": 3076
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "boom-festival",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-07-22..2022-07-29",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Boom_Festival&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-13T16:25:50Z rev 1385502237"
+  },
+  "note": "A Portuguese festival agenda's table headed \"Lineup do Boom Festival 2022\", printed in its March 2023 article as the previous edition's lineup by stage without days and without separators between names, taken from the search excerpt Exa returned; names were split by hand and pairings such as \"Dala and Regan\" are kept as one act as printed.",
+  "verified": {
+    "billings": 195,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Dance Temple",
+    "The Sacred Fire",
+    "Alchemy Circle",
+    "The Gardens"
+  ],
+  "dropped": []
+}

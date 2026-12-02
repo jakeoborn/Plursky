@@ -1,0 +1,344 @@
+{
+ "id": "world-club-dome-2016",
+ "festivalId": "world-club-dome",
+ "name": "World Club Dome 2016",
+ "year": 2016,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-06-03",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-06-04",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2016-06-05",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "world-club-dome-2016:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:solomun",
+   "name": "Solomun",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:alle-farben",
+   "name": "Alle Farben",
+   "key": "alle-farben",
+   "performers": [
+    "alle-farben"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:felix-jaehn",
+   "name": "Felix Jaehn",
+   "key": "felix-jaehn",
+   "performers": [
+    "felix-jaehn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:wacka-flock-flame",
+   "name": "Wacka Flock Flame",
+   "key": "wacka-flock-flame",
+   "performers": [
+    "wacka-flock-flame"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:guy-gerber",
+   "name": "Guy Gerber",
+   "key": "guy-gerber",
+   "performers": [
+    "guy-gerber"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:kollektiv-turmstrasse",
+   "name": "Kollektiv Turmstrasse",
+   "key": "kollektiv-turmstrasse",
+   "performers": [
+    "kollektiv-turmstrasse"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:h-o-s-h",
+   "name": "H.O.S.H.",
+   "key": "h-o-s-h",
+   "performers": [
+    "h-o-s-h"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:talla-2xlc",
+   "name": "Talla 2XLC",
+   "key": "talla-2xlc",
+   "performers": [
+    "talla-2xlc"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:taucher",
+   "name": "Taucher",
+   "key": "taucher",
+   "performers": [
+    "taucher"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:magdalena",
+   "name": "Magdalena",
+   "key": "magdalena",
+   "performers": [
+    "magdalena"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:christian-burkhardt",
+   "name": "Christian Burkhardt",
+   "key": "christian-burkhardt",
+   "performers": [
+    "christian-burkhardt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:ilario-alicante",
+   "name": "Ilario Alicante",
+   "key": "ilario-alicante",
+   "performers": [
+    "ilario-alicante"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:sidney-spath",
+   "name": "Sidney Späth",
+   "key": "sidney-spath",
+   "performers": [
+    "sidney-spath"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:psyko-punkz",
+   "name": "Psyko Punkz",
+   "key": "psyko-punkz",
+   "performers": [
+    "psyko-punkz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:gestort-aber-geil",
+   "name": "Gestört aber Geil",
+   "key": "gestort-aber-geil",
+   "performers": [
+    "gestort-aber-geil"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:tiefschwarz",
+   "name": "Tiefschwarz",
+   "key": "tiefschwarz",
+   "performers": [
+    "tiefschwarz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2016:toni-rios",
+   "name": "Toni Rios",
+   "key": "toni-rios",
+   "performers": [
+    "toni-rios"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "fazemag.de",
+   "url": "https://www.fazemag.de/world-club-dome-2016-fuer-jeden-was-dabei/",
+   "title": "World Club Dome 2016 – für jeden was dabei",
+   "publisher": "FAZEmag",
+   "published": "2016-06-03",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "6379e494441ed3ff8fd4197b2167e4898bd1a1c13e4bd77422df89bbc950b461",
+   "bytes": 1067
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.fazemag.de/world-club-dome-2016-fuer-jeden-was-dabei/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "6379e494441ed3ff8fd4197b2167e4898bd1a1c13e4bd77422df89bbc950b461"
+   }
+  ]
+ }
+}

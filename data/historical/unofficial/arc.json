@@ -1,0 +1,109 @@
+{
+  "arc-2025": {
+    "festivalId": "arc",
+    "name": "ARC Music Festival 2025",
+    "year": 2025,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2025-08-29",
+        "Friday"
+      ],
+      [
+        "2025-08-30",
+        "Saturday"
+      ],
+      [
+        "2025-08-31",
+        "Sunday"
+      ]
+    ]
+  },
+  "arc-2024": {
+    "festivalId": "arc",
+    "name": "ARC Music Festival 2024",
+    "year": 2024,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-08-30",
+        "Friday"
+      ],
+      [
+        "2024-08-31",
+        "Saturday"
+      ],
+      [
+        "2024-09-01",
+        "Sunday"
+      ]
+    ]
+  },
+  "arc-2023": {
+    "festivalId": "arc",
+    "name": "ARC Music Festival 2023",
+    "year": 2023,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-09-01",
+        "Friday"
+      ],
+      [
+        "2023-09-02",
+        "Saturday"
+      ],
+      [
+        "2023-09-03",
+        "Sunday"
+      ]
+    ]
+  },
+  "arc-2022": {
+    "festivalId": "arc",
+    "name": "ARC Music Festival 2022",
+    "year": 2022,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-09-02",
+        "Friday"
+      ],
+      [
+        "2022-09-03",
+        "Saturday"
+      ],
+      [
+        "2022-09-04",
+        "Sunday"
+      ]
+    ]
+  },
+  "arc-2021": {
+    "festivalId": "arc",
+    "name": "ARC Music Festival 2021",
+    "year": 2021,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2021-09-04",
+        "Saturday"
+      ],
+      [
+        "2021-09-05",
+        "Sunday"
+      ]
+    ]
+  }
+}

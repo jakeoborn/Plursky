@@ -1,0 +1,37 @@
+{
+  "id": "bumbershoot-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "sunbreakmagazine.com",
+    "url": "https://sunbreakmagazine.com/2010/06/01/bumbershoot-2010-lineup-announced",
+    "title": "Bumbershoot 2010 Lineup Announced",
+    "publisher": "The SunBreak",
+    "published": "2010-06-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6940481a8cbf14eff1f2d917c9a1878d9ae947d5c13e576206752d9d7c142d88",
+    "bytes": 3743
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-09-04..2010-09-06",
+    "evidence": "https://consequence.net/2010/09/seattle-im-listening-cos-at-bumbershoot-10/",
+    "published": "2010-09-09"
+  },
+  "note": "A Seattle arts magazine's list of the music lineup as announced on 1 June 2010, without days (the day-by-day chart was an image); acts added later (Drake among them) are not shown. Jenny and Johnny is listed without the article's unfinished '(featuring Jenny Lewis and Jonathan Rice' note.",
+  "verified": {
+    "billings": 109,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

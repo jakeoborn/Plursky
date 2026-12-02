@@ -1,0 +1,1740 @@
+{
+ "id": "acl-2010",
+ "festivalId": "acl",
+ "name": "Austin City Limits 2010",
+ "year": 2010,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-10-08",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2010-10-09",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2010-10-10",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "acl-2010:phish",
+   "name": "Phish",
+   "key": "phish",
+   "performers": [
+    "phish"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
+   "performers": [
+    "the-strokes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:spoon",
+   "name": "Spoon",
+   "key": "spoon",
+   "performers": [
+    "spoon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:vampire-weekend",
+   "name": "Vampire Weekend",
+   "key": "vampire-weekend",
+   "performers": [
+    "vampire-weekend"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:sonic-youth",
+   "name": "Sonic Youth",
+   "key": "sonic-youth",
+   "performers": [
+    "sonic-youth"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-black-keys",
+   "name": "The Black Keys",
+   "key": "the-black-keys",
+   "performers": [
+    "the-black-keys"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:slightly-stoopid",
+   "name": "Slightly Stoopid",
+   "key": "slightly-stoopid",
+   "performers": [
+    "slightly-stoopid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:beach-house",
+   "name": "Beach House",
+   "key": "beach-house",
+   "performers": [
+    "beach-house"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-sword",
+   "name": "The Sword",
+   "key": "the-sword",
+   "performers": [
+    "the-sword"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:girls",
+   "name": "Girls",
+   "key": "girls",
+   "performers": [
+    "girls"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:miike-snow",
+   "name": "Miike Snow",
+   "key": "miike-snow",
+   "performers": [
+    "miike-snow"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:ryan-bingham-and-the-dead-horses",
+   "name": "Ryan Bingham & the Dead Horses",
+   "key": "ryan-bingham-and-the-dead-horses",
+   "performers": [
+    "ryan-bingham-and-the-dead-horses"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:blues-traveler",
+   "name": "Blues Traveler",
+   "key": "blues-traveler",
+   "performers": [
+    "blues-traveler"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-soft-pack",
+   "name": "The Soft Pack",
+   "key": "the-soft-pack",
+   "performers": [
+    "the-soft-pack"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:amos-lee",
+   "name": "Amos Lee",
+   "key": "amos-lee",
+   "performers": [
+    "amos-lee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:robert-randolph-and-the-family-band",
+   "name": "Robert Randolph and the Family Band",
+   "key": "robert-randolph-and-the-family-band",
+   "performers": [
+    "robert-randolph-and-the-family-band"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:jj-grey-and-mofro",
+   "name": "JJ Grey & Mofro",
+   "key": "jj-grey-and-mofro",
+   "performers": [
+    "jj-grey-and-mofro"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-mountain-goats",
+   "name": "The Mountain Goats",
+   "key": "the-mountain-goats",
+   "performers": [
+    "the-mountain-goats"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:donavon-frankenreiter",
+   "name": "Donavon Frankenreiter",
+   "key": "donavon-frankenreiter",
+   "performers": [
+    "donavon-frankenreiter"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:asleep-at-the-wheel",
+   "name": "Asleep at the Wheel",
+   "key": "asleep-at-the-wheel",
+   "performers": [
+    "asleep-at-the-wheel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:nortec-collective-presents-bostich-fussible",
+   "name": "Nortec Collective Presents: Bostich + Fussible",
+   "key": "nortec-collective-presents-bostich-fussible",
+   "performers": [
+    "nortec-collective-presents-bostich-fussible"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:angus-and-julia-stone",
+   "name": "Angus & Julia Stone",
+   "key": "angus-and-julia-stone",
+   "performers": [
+    "angus-and-julia-stone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-band-of-heathens",
+   "name": "The Band of Heathens",
+   "key": "the-band-of-heathens",
+   "performers": [
+    "the-band-of-heathens"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:givers",
+   "name": "Givers",
+   "key": "givers",
+   "performers": [
+    "givers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:charlie-mars",
+   "name": "Charlie Mars",
+   "key": "charlie-mars",
+   "performers": [
+    "charlie-mars"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:sarah-harmer",
+   "name": "Sarah Harmer",
+   "key": "sarah-harmer",
+   "performers": [
+    "sarah-harmer"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:chief",
+   "name": "Chief",
+   "key": "chief",
+   "performers": [
+    "chief"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:those-darlins",
+   "name": "Those Darlins",
+   "key": "those-darlins",
+   "performers": [
+    "those-darlins"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:carolyn-wonderland",
+   "name": "Carolyn Wonderland",
+   "key": "carolyn-wonderland",
+   "performers": [
+    "carolyn-wonderland"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:kings-go-forth",
+   "name": "Kings Go Forth",
+   "key": "kings-go-forth",
+   "performers": [
+    "kings-go-forth"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-ettes",
+   "name": "The Ettes",
+   "key": "the-ettes",
+   "performers": [
+    "the-ettes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:vonnegutt",
+   "name": "Vonnegutt",
+   "key": "vonnegutt",
+   "performers": [
+    "vonnegutt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:qbeta",
+   "name": "Qbeta",
+   "key": "qbeta",
+   "performers": [
+    "qbeta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:sahara-smith",
+   "name": "Sahara Smith",
+   "key": "sahara-smith",
+   "performers": [
+    "sahara-smith"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:ponderosa",
+   "name": "Ponderosa",
+   "key": "ponderosa",
+   "performers": [
+    "ponderosa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-kicks",
+   "name": "The Kicks",
+   "key": "the-kicks",
+   "performers": [
+    "the-kicks"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:two-tons-of-steel",
+   "name": "Two Tons of Steel",
+   "key": "two-tons-of-steel",
+   "performers": [
+    "two-tons-of-steel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:gospel-stars",
+   "name": "Gospel Stars",
+   "key": "gospel-stars",
+   "performers": [
+    "gospel-stars"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:hockey",
+   "name": "Hockey",
+   "key": "hockey",
+   "performers": [
+    "hockey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-school-of-rock-all-stars",
+   "name": "The School of Rock All Stars",
+   "key": "the-school-of-rock-all-stars",
+   "performers": [
+    "the-school-of-rock-all-stars"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-jellydots",
+   "name": "The Jellydots",
+   "key": "the-jellydots",
+   "performers": [
+    "the-jellydots"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-verve-pipe",
+   "name": "The Verve Pipe",
+   "key": "the-verve-pipe",
+   "performers": [
+    "the-verve-pipe"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:okee-dokee-brothers",
+   "name": "Okee Dokee Brothers",
+   "key": "okee-dokee-brothers",
+   "performers": [
+    "okee-dokee-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:tom-freund",
+   "name": "Tom Freund",
+   "key": "tom-freund",
+   "performers": [
+    "tom-freund"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:wesley-bray-and-the-disciples-of-joy",
+   "name": "Wesley Bray & the Disciples of Joy",
+   "key": "wesley-bray-and-the-disciples-of-joy",
+   "performers": [
+    "wesley-bray-and-the-disciples-of-joy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:muse",
+   "name": "Muse",
+   "key": "muse",
+   "performers": [
+    "muse"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:m-i-a",
+   "name": "M.I.A.",
+   "key": "m-i-a",
+   "performers": [
+    "m-i-a"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:monsters-of-folk",
+   "name": "Monsters of Folk",
+   "key": "monsters-of-folk",
+   "performers": [
+    "monsters-of-folk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:lcd-soundsystem",
+   "name": "LCD Soundsystem",
+   "key": "lcd-soundsystem",
+   "performers": [
+    "lcd-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:deadmau5",
+   "name": "Deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:gogol-bordello",
+   "name": "Gogol Bordello",
+   "key": "gogol-bordello",
+   "performers": [
+    "gogol-bordello"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:broken-bells",
+   "name": "Broken Bells",
+   "key": "broken-bells",
+   "performers": [
+    "broken-bells"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:pat-green",
+   "name": "Pat Green",
+   "key": "pat-green",
+   "performers": [
+    "pat-green"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-xx",
+   "name": "The xx",
+   "key": "the-xx",
+   "performers": [
+    "the-xx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:silversun-pickups",
+   "name": "Silversun Pickups",
+   "key": "silversun-pickups",
+   "performers": [
+    "silversun-pickups"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:matt-and-kim",
+   "name": "Matt and Kim",
+   "key": "matt-and-kim",
+   "performers": [
+    "matt-and-kim"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-temper-trap",
+   "name": "The Temper Trap",
+   "key": "the-temper-trap",
+   "performers": [
+    "the-temper-trap"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:local-natives",
+   "name": "Local Natives",
+   "key": "local-natives",
+   "performers": [
+    "local-natives"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-gaslight-anthem",
+   "name": "The Gaslight Anthem",
+   "key": "the-gaslight-anthem",
+   "performers": [
+    "the-gaslight-anthem"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:lucero",
+   "name": "Lucero",
+   "key": "lucero",
+   "performers": [
+    "lucero"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:pete-yorn",
+   "name": "Pete Yorn",
+   "key": "pete-yorn",
+   "performers": [
+    "pete-yorn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:ozomatli",
+   "name": "Ozomatli",
+   "key": "ozomatli",
+   "performers": [
+    "ozomatli"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:manchester-orchestra",
+   "name": "Manchester Orchestra",
+   "key": "manchester-orchestra",
+   "performers": [
+    "manchester-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:black-lips",
+   "name": "Black Lips",
+   "key": "black-lips",
+   "performers": [
+    "black-lips"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:bear-in-heaven",
+   "name": "Bear in Heaven",
+   "key": "bear-in-heaven",
+   "performers": [
+    "bear-in-heaven"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:kinky",
+   "name": "Kinky",
+   "key": "kinky",
+   "performers": [
+    "kinky"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:mayer-hawthorne-and-the-county",
+   "name": "Mayer Hawthorne & the County",
+   "key": "mayer-hawthorne-and-the-county",
+   "performers": [
+    "mayer-hawthorne-and-the-county"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:david-bazan",
+   "name": "David Bazan",
+   "key": "david-bazan",
+   "performers": [
+    "david-bazan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-very-best",
+   "name": "The Very Best",
+   "key": "the-very-best",
+   "performers": [
+    "the-very-best"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:beats-antique",
+   "name": "Beats Antique",
+   "key": "beats-antique",
+   "performers": [
+    "beats-antique"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:grace-potter-and-the-nocturnals",
+   "name": "Grace Potter and the Nocturnals",
+   "key": "grace-potter-and-the-nocturnals",
+   "performers": [
+    "grace-potter-and-the-nocturnals"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:two-door-cinema-club",
+   "name": "Two Door Cinema Club",
+   "key": "two-door-cinema-club",
+   "performers": [
+    "two-door-cinema-club"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:lissie",
+   "name": "Lissie",
+   "key": "lissie",
+   "performers": [
+    "lissie"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:first-aid-kit",
+   "name": "First Aid Kit",
+   "key": "first-aid-kit",
+   "performers": [
+    "first-aid-kit"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:ninjasonik",
+   "name": "Ninjasonik",
+   "key": "ninjasonik",
+   "performers": [
+    "ninjasonik"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:dan-black",
+   "name": "Dan Black",
+   "key": "dan-black",
+   "performers": [
+    "dan-black"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:balmorhea",
+   "name": "Balmorhea",
+   "key": "balmorhea",
+   "performers": [
+    "balmorhea"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-dough-rollers",
+   "name": "The Dough Rollers",
+   "key": "the-dough-rollers",
+   "performers": [
+    "the-dough-rollers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:caitlin-rose",
+   "name": "Caitlin Rose",
+   "key": "caitlin-rose",
+   "performers": [
+    "caitlin-rose"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-jane-shermans",
+   "name": "The Jane Shermans",
+   "key": "the-jane-shermans",
+   "performers": [
+    "the-jane-shermans"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:run-with-bulls",
+   "name": "Run With Bulls",
+   "key": "run-with-bulls",
+   "performers": [
+    "run-with-bulls"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:heavenly-voices",
+   "name": "Heavenly Voices",
+   "key": "heavenly-voices",
+   "performers": [
+    "heavenly-voices"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:jones-family-singers",
+   "name": "Jones Family Singers",
+   "key": "jones-family-singers",
+   "performers": [
+    "jones-family-singers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:elizabeth-mitchell",
+   "name": "Elizabeth Mitchell",
+   "key": "elizabeth-mitchell",
+   "performers": [
+    "elizabeth-mitchell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:frances-england",
+   "name": "Frances England",
+   "key": "frances-england",
+   "performers": [
+    "frances-england"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:sugar-free-all-stars",
+   "name": "Sugar Free All-Stars",
+   "key": "sugar-free-all-stars",
+   "performers": [
+    "sugar-free-all-stars"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:basia-bulat",
+   "name": "Basia Bulat",
+   "key": "basia-bulat",
+   "performers": [
+    "basia-bulat"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:peter-distefano-and-tor",
+   "name": "Peter DiStefano and Tor",
+   "key": "peter-distefano-and-tor",
+   "performers": [
+    "peter-distefano-and-tor"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-eagles",
+   "name": "The Eagles",
+   "key": "the-eagles",
+   "performers": [
+    "the-eagles"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:band-of-horses",
+   "name": "Band of Horses",
+   "key": "band-of-horses",
+   "performers": [
+    "band-of-horses"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:norah-jones",
+   "name": "Norah Jones",
+   "key": "norah-jones",
+   "performers": [
+    "norah-jones"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:robert-earl-keen",
+   "name": "Robert Earl Keen",
+   "key": "robert-earl-keen",
+   "performers": [
+    "robert-earl-keen"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-national",
+   "name": "The National",
+   "key": "the-national",
+   "performers": [
+    "the-national"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:yeasayer",
+   "name": "Yeasayer",
+   "key": "yeasayer",
+   "performers": [
+    "yeasayer"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:portugal-the-man",
+   "name": "Portugal. The Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:rebelution",
+   "name": "Rebelution",
+   "key": "rebelution",
+   "performers": [
+    "rebelution"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:edward-sharpe-and-the-magnetic-zeros",
+   "name": "Edward Sharpe and the Magnetic Zeros",
+   "key": "edward-sharpe-and-the-magnetic-zeros",
+   "performers": [
+    "edward-sharpe-and-the-magnetic-zeros"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:devendra-banhart-and-the-grogs",
+   "name": "Devendra Banhart and the Grogs",
+   "key": "devendra-banhart-and-the-grogs",
+   "performers": [
+    "devendra-banhart-and-the-grogs"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:shearwater",
+   "name": "Shearwater",
+   "key": "shearwater",
+   "performers": [
+    "shearwater"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:maxim-ludwig-and-the-santa-fe-seven",
+   "name": "Maxim Ludwig & the Santa Fe Seven",
+   "key": "maxim-ludwig-and-the-santa-fe-seven",
+   "performers": [
+    "maxim-ludwig-and-the-santa-fe-seven"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:foals",
+   "name": "Foals",
+   "key": "foals",
+   "performers": [
+    "foals"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-morning-benders",
+   "name": "The Morning Benders",
+   "key": "the-morning-benders",
+   "performers": [
+    "the-morning-benders"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:white-rabbits",
+   "name": "White Rabbits",
+   "key": "white-rabbits",
+   "performers": [
+    "white-rabbits"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:q-brothers-jaq-and-gq",
+   "name": "Q Brothers (JAQ and GQ)",
+   "key": "q-brothers-jaq-and-gq",
+   "performers": [
+    "q-brothers-jaq-and-gq"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:tv-torso",
+   "name": "TV Torso",
+   "key": "tv-torso",
+   "performers": [
+    "tv-torso"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:frank-turner",
+   "name": "Frank Turner",
+   "key": "frank-turner",
+   "performers": [
+    "frank-turner"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:dawes",
+   "name": "Dawes",
+   "key": "dawes",
+   "performers": [
+    "dawes"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-constellations",
+   "name": "The Constellations",
+   "key": "the-constellations",
+   "performers": [
+    "the-constellations"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:midlake",
+   "name": "Midlake",
+   "key": "midlake",
+   "performers": [
+    "midlake"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:switchfoot",
+   "name": "Switchfoot",
+   "key": "switchfoot",
+   "performers": [
+    "switchfoot"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:cage-the-elephant",
+   "name": "Cage the Elephant",
+   "key": "cage-the-elephant",
+   "performers": [
+    "cage-the-elephant"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:ruby-jane",
+   "name": "Ruby Jane",
+   "key": "ruby-jane",
+   "performers": [
+    "ruby-jane"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:speak",
+   "name": "Speak",
+   "key": "speak",
+   "performers": [
+    "speak"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:jd-and-the-straight-shot",
+   "name": "JD & the Straight Shot",
+   "key": "jd-and-the-straight-shot",
+   "performers": [
+    "jd-and-the-straight-shot"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:mynameisjohnmichael",
+   "name": "MyNameIsJohnMichael",
+   "key": "mynameisjohnmichael",
+   "performers": [
+    "mynameisjohnmichael"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-henry-clay-people",
+   "name": "The Henry Clay People",
+   "key": "the-henry-clay-people",
+   "performers": [
+    "the-henry-clay-people"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:t-bird-and-the-breaks",
+   "name": "T Bird and the Breaks",
+   "key": "t-bird-and-the-breaks",
+   "performers": [
+    "t-bird-and-the-breaks"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:buddy-and-the-straight-way-travelers",
+   "name": "Buddy & the Straight Way Travelers",
+   "key": "buddy-and-the-straight-way-travelers",
+   "performers": [
+    "buddy-and-the-straight-way-travelers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:ashley-cleveland-and-kenny-greenberg",
+   "name": "Ashley Cleveland & Kenny Greenberg",
+   "key": "ashley-cleveland-and-kenny-greenberg",
+   "performers": [
+    "ashley-cleveland-and-kenny-greenberg"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:the-relatives",
+   "name": "The Relatives",
+   "key": "the-relatives",
+   "performers": [
+    "the-relatives"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:trombone-shorty-and-orleans-avenue",
+   "name": "Trombone Shorty & Orleans Avenue",
+   "key": "trombone-shorty-and-orleans-avenue",
+   "performers": [
+    "trombone-shorty-and-orleans-avenue"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:martin-sexton",
+   "name": "Martin Sexton",
+   "key": "martin-sexton",
+   "performers": [
+    "martin-sexton"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:richard-thompson",
+   "name": "Richard Thompson",
+   "key": "richard-thompson",
+   "performers": [
+    "richard-thompson"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:warpaint",
+   "name": "Warpaint",
+   "key": "warpaint",
+   "performers": [
+    "warpaint"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:blind-pilot",
+   "name": "Blind Pilot",
+   "key": "blind-pilot",
+   "performers": [
+    "blind-pilot"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:lance-herbstrong",
+   "name": "Lance Herbstrong",
+   "key": "lance-herbstrong",
+   "performers": [
+    "lance-herbstrong"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "acl-2010:ted-leo-and-the-pharmacists",
+   "name": "Ted Leo and the Pharmacists",
+   "key": "ted-leo-and-the-pharmacists",
+   "performers": [
+    "ted-leo-and-the-pharmacists"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/List_of_Austin_City_Limits_lineups_by_year",
+   "title": "List of Austin City Limits lineups by year",
+   "publisher": "Wikipedia",
+   "published": "2026-10-17",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "71f23aa99e7e995487544fa92808de5823281e10c8b7a941575919b5bcdcc587",
+   "bytes": 2872
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://en.wikipedia.org/wiki/List_of_Austin_City_Limits_lineups_by_year",
+    "fetchedAt": "2026-12-02",
+    "sha256": "71f23aa99e7e995487544fa92808de5823281e10c8b7a941575919b5bcdcc587"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lights-all-night-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/lights-all-night-2025",
+    "title": "Lights All Night 2025 Lineup - Dec 30 - 31, 2025",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f809b04edb15ae79cd8ef60d11d40e8fc8f7ec00c099c374f4f3fc1e3c10985d",
+    "bytes": 1329
+  },
+  "printed": {
+    "days": {
+      "1": "Dec 30, 2025",
+      "2": "Dec 31, 2025"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lights-all-night",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-12-30..2025-12-31",
+    "evidence": "https://www.edmtx.org/post/lights-all-night-2025-music-art-new-years-magic",
+    "published": "2026-01-15"
+  },
+  "note": "JamBase festival listing page (no publication date) with the lineup by day, headliners and local support; it lists the paired sets (Chris Lorenzo b2b Matroda, Chef Boyarbeatz b2b Criso, Dennett b2b OkayJake) as separate names.",
+  "verified": {
+    "billings": 70,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

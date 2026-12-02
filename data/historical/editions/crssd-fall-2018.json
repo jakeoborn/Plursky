@@ -1,0 +1,449 @@
+{
+ "id": "crssd-fall-2018",
+ "festivalId": "crssd-fall",
+ "name": "CRSSD Fest Fall 2018",
+ "year": 2018,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-09-29",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2018-09-30",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "crssd-fall-2018:george-fitzgerald",
+   "name": "George Fitzgerald",
+   "key": "george-fitzgerald",
+   "performers": [
+    "george-fitzgerald"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:dusky",
+   "name": "Dusky",
+   "key": "dusky",
+   "performers": [
+    "dusky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:will-clarke",
+   "name": "Will Clarke",
+   "key": "will-clarke",
+   "performers": [
+    "will-clarke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:darius",
+   "name": "Darius",
+   "key": "darius",
+   "performers": [
+    "darius"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:detlef",
+   "name": "Detlef",
+   "key": "detlef",
+   "performers": [
+    "detlef"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:leftwing-kody",
+   "name": "Leftwing : Kody",
+   "key": "leftwing-kody",
+   "performers": [
+    "leftwing-kody"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:dateless",
+   "name": "Dateless",
+   "key": "dateless",
+   "performers": [
+    "dateless"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:dillon-nathaniel",
+   "name": "Dillon Nathaniel",
+   "key": "dillon-nathaniel",
+   "performers": [
+    "dillon-nathaniel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:euf-eni",
+   "name": "Euføeni",
+   "key": "euf-eni",
+   "performers": [
+    "euf-eni"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:marian-hill",
+   "name": "Marian Hill",
+   "key": "marian-hill",
+   "performers": [
+    "marian-hill"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:sofi-tukker",
+   "name": "Sofi Tukker",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:hayden-james",
+   "name": "Hayden James",
+   "key": "hayden-james",
+   "performers": [
+    "hayden-james"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:pnau",
+   "name": "Pnau",
+   "key": "pnau",
+   "performers": [
+    "pnau"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:autograf",
+   "name": "Autograf",
+   "key": "autograf",
+   "performers": [
+    "autograf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:naations",
+   "name": "Naations",
+   "key": "naations",
+   "performers": [
+    "naations"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:enzo-siragusa",
+   "name": "Enzo Siragusa",
+   "key": "enzo-siragusa",
+   "performers": [
+    "enzo-siragusa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:anti-up",
+   "name": "Anti Up",
+   "key": "anti-up",
+   "performers": [
+    "anti-up"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:ac-slater-b2b-jack-beats",
+   "name": "AC Slater b2b Jack Beats",
+   "key": "ac-slater-b2b-jack-beats",
+   "performers": [
+    "ac-slater",
+    "jack-beats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:mija",
+   "name": "Mija",
+   "key": "mija",
+   "performers": [
+    "mija"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:oliver",
+   "name": "Oliver",
+   "key": "oliver",
+   "performers": [
+    "oliver"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:cut-snake-b2b-ardalan",
+   "name": "Cut Snake b2b Ardalan",
+   "key": "cut-snake-b2b-ardalan",
+   "performers": [
+    "cut-snake",
+    "ardalan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:mele",
+   "name": "Melé",
+   "key": "mele",
+   "performers": [
+    "mele"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:flamingosis",
+   "name": "Flamingosis",
+   "key": "flamingosis",
+   "performers": [
+    "flamingosis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:erick-diaz",
+   "name": "Erick Diaz",
+   "key": "erick-diaz",
+   "performers": [
+    "erick-diaz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:mind-against",
+   "name": "Mind Against",
+   "key": "mind-against",
+   "performers": [
+    "mind-against"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:matador",
+   "name": "Matador",
+   "key": "matador",
+   "performers": [
+    "matador"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:yotto",
+   "name": "Yotto",
+   "key": "yotto",
+   "performers": [
+    "yotto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:guy-j-b2b-jeremy-olander",
+   "name": "Guy J b2b Jeremy Olander",
+   "key": "guy-j-b2b-jeremy-olander",
+   "performers": [
+    "guy-j",
+    "jeremy-olander"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:pig-and-dan",
+   "name": "Pig&Dan",
+   "key": "pig-and-dan",
+   "performers": [
+    "pig-and-dan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:shelley-johansson",
+   "name": "Shelley Johansson",
+   "key": "shelley-johansson",
+   "performers": [
+    "shelley-johansson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:rivka-m",
+   "name": "Rivka M",
+   "key": "rivka-m",
+   "performers": [
+    "rivka-m"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:big-wild",
+   "name": "Big Wild",
+   "key": "big-wild",
+   "performers": [
+    "big-wild"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:flight-facilities",
+   "name": "Flight Facilities",
+   "key": "flight-facilities",
+   "performers": [
+    "flight-facilities"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:kiiara",
+   "name": "Kiiara",
+   "key": "kiiara",
+   "performers": [
+    "kiiara"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:mount-kimbie",
+   "name": "Mount Kimbie",
+   "key": "mount-kimbie",
+   "performers": [
+    "mount-kimbie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:elderbrook",
+   "name": "Elderbrook",
+   "key": "elderbrook",
+   "performers": [
+    "elderbrook"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:shallou",
+   "name": "Shallou",
+   "key": "shallou",
+   "performers": [
+    "shallou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2018:white-cliffs",
+   "name": "White Cliffs",
+   "key": "white-cliffs",
+   "performers": [
+    "white-cliffs"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+   "title": "CRSSD Festival",
+   "publisher": "Wikipedia (en)",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
+   "bytes": 9519
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c"
+   }
+  ]
+ }
+}

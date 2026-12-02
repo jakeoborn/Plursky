@@ -238,6 +238,13 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   } else if (meta.canceled) p.push(`${e.id}: carries cancellation evidence but is not canceled`);
   for (const c of meta.cancelledDays || []) {
     if (meta.dates.some(([x]) => x === c.date)) p.push(`${e.id}: cancelled day ${c.date} is still an edition day`);
+    if (meta.method === UNOFFICIAL_METHOD) {
+      // An unofficial edition proves the day with a saved article quoting it.
+      const x = (e.provenance?.cancelledDays || []).find(x => x.date === c.date);
+      if (!x || x.reason !== c.reason || x.quote !== c.quote || !/^[0-9a-f]{64}$/.test(x.source?.sha256 || "") || !(x.dropped >= 0) || x.source?.url !== c.source?.url)
+        p.push(`${e.id}: cancelled day ${c.date} has no ledger proof from its saved article`);
+      continue;
+    }
     if (!(e.notes || []).some(n => !n.days && n.text.includes(c.banner))) p.push(`${e.id}: cancelled day ${c.date} has no edition note quoting its banner`);
     if (!(e.provenance?.cancelledDays || []).some(x => x.date === c.date && x.banner === c.banner && x.blocks > 0)) p.push(`${e.id}: cancelled day ${c.date} has no ledger proof of its banner`);
   }
@@ -448,7 +455,8 @@ function validateLineup(e, { expected, dropped }, stageIds) {
   // edition must say so in a note. Any other lineup edition dates every day.
   if (e.undated) {
     if (e.artists.some(a => (a.appearances || []).some(x => "day" in x))) p.push(`${e.id}: undated lineup, but an artist carries a day`);
-    if (!(e.notes || []).some(n => /printed no days/.test(n.text))) p.push(`${e.id}: undated lineup without a note saying the page printed no days`);
+    // An unofficial source says so in its own "About this lineup" sheet.
+    if (e.provenance?.extractionMethod !== UNOFFICIAL_METHOD && !(e.notes || []).some(n => /printed no days/.test(n.text))) p.push(`${e.id}: undated lineup without a note saying the page printed no days`);
   } else for (const d of e.days) if (!e.artists.some(a => (a.appearances || []).some(x => x.day === d.day))) p.push(`${e.id}: day ${d.day} has no billed artist`);
   if (!expected) return p.concat(`${e.id}: no locked expected counts`);
   if (expected.artists !== e.artists.length) p.push(`${e.id}: ${e.artists.length} artists, locked ${expected.artists}`);

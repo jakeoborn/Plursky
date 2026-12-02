@@ -1,0 +1,54 @@
+{
+  "id": "parookaville-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "festivalviewer.com",
+    "url": "https://festivalviewer.com/parookaville/lineup/2025",
+    "title": "Line-Up 2025 — Parookaville · festivalviewer.com",
+    "publisher": "Festival Viewer (festivalviewer.com)",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7576f2d036d82e0da8df10c427e74c7fc9a64e7edaee2d7051b8e20b327d74bb",
+    "bytes": 56813
+  },
+  "printed": {
+    "days": {
+      "1": "18 July | Friday",
+      "2": "19 July | Saturday",
+      "3": "20 July | Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "parookaville",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-07-18..2025-07-20",
+    "evidence": "https://www.rtl.de/rtl-west/party-auf-parookaville-so-war-das-jubilaeums-festival-in-weeze-id6507795.html",
+    "published": "2025-07-21"
+  },
+  "note": "Community-sourced festival database table of every set (stage, date, time); the site says its data may not be fully accurate. Times are not used. Sets after midnight are dated with the festival night they belong to. Pre-party and arrival-day sets outside the festival days, and non-music items (ceremonies, comedy, games, contests, fitness shows, surprise slots) are left out.",
+  "verified": {
+    "billings": 242,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Bill's Factory",
+    "Brainwash",
+    "Cloud Factory",
+    "CUPRA Wacky Shack",
+    "Desert Valley Stage",
+    "Jukebus",
+    "Jungle of Memories",
+    "Mainstage",
+    "PENNY DJ Tower",
+    "Ploom Heat Club",
+    "Power Plant",
+    "Theatre",
+    "Time Lab"
+  ],
+  "dropped": []
+}

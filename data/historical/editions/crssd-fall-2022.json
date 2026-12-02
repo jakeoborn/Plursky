@@ -1,0 +1,500 @@
+{
+ "id": "crssd-fall-2022",
+ "festivalId": "crssd-fall",
+ "name": "CRSSD Fest Fall 2022",
+ "year": 2022,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-09-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2022-09-25",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "crssd-fall-2022:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:sonny-fodera",
+   "name": "Sonny Fodera",
+   "key": "sonny-fodera",
+   "performers": [
+    "sonny-fodera"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:wax-motif",
+   "name": "Wax Motif",
+   "key": "wax-motif",
+   "performers": [
+    "wax-motif"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:westend",
+   "name": "Westend",
+   "key": "westend",
+   "performers": [
+    "westend"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:biscits",
+   "name": "Biscits",
+   "key": "biscits",
+   "performers": [
+    "biscits"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:deeper-purpose",
+   "name": "Deeper Purpose",
+   "key": "deeper-purpose",
+   "performers": [
+    "deeper-purpose"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:vtss",
+   "name": "VTSS",
+   "key": "vtss",
+   "performers": [
+    "vtss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:marcel-dettmann",
+   "name": "Marcel Dettmann",
+   "key": "marcel-dettmann",
+   "performers": [
+    "marcel-dettmann"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:stephan-bodzin",
+   "name": "Stephan Bodzin",
+   "key": "stephan-bodzin",
+   "performers": [
+    "stephan-bodzin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:testpilot",
+   "name": "Testpilot",
+   "key": "testpilot",
+   "performers": [
+    "testpilot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:scuba",
+   "name": "Scuba",
+   "key": "scuba",
+   "performers": [
+    "scuba"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:chloe-robinson",
+   "name": "Chloé Robinson",
+   "key": "chloe-robinson",
+   "performers": [
+    "chloe-robinson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:mesme",
+   "name": "Mesmé",
+   "key": "mesme",
+   "performers": [
+    "mesme"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:marie-nyx",
+   "name": "Marie Nyx",
+   "key": "marie-nyx",
+   "performers": [
+    "marie-nyx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:moderat",
+   "name": "Moderat",
+   "key": "moderat",
+   "performers": [
+    "moderat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:duck-sauce",
+   "name": "Duck Sauce",
+   "key": "duck-sauce",
+   "performers": [
+    "duck-sauce"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:hayden-james",
+   "name": "Hayden James",
+   "key": "hayden-james",
+   "performers": [
+    "hayden-james"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:drama",
+   "name": "Drama",
+   "key": "drama",
+   "performers": [
+    "drama"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:cannons",
+   "name": "Cannons",
+   "key": "cannons",
+   "performers": [
+    "cannons"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:l-imperatrice",
+   "name": "L'Imperatrice",
+   "key": "l-imperatrice",
+   "performers": [
+    "l-imperatrice"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:kuu",
+   "name": "Kuu",
+   "key": "kuu",
+   "performers": [
+    "kuu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:lewis-ofman",
+   "name": "Lewis Ofman",
+   "key": "lewis-ofman",
+   "performers": [
+    "lewis-ofman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:adam-salter",
+   "name": "Adam Salter",
+   "key": "adam-salter",
+   "performers": [
+    "adam-salter"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:artbat",
+   "name": "Artbat",
+   "key": "artbat",
+   "performers": [
+    "artbat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:mochakk",
+   "name": "Mochakk",
+   "key": "mochakk",
+   "performers": [
+    "mochakk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:the-avalanches",
+   "name": "The Avalanches",
+   "key": "the-avalanches",
+   "performers": [
+    "the-avalanches"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:romy",
+   "name": "Romy",
+   "key": "romy",
+   "performers": [
+    "romy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:i-jordan",
+   "name": "I. Jordan",
+   "key": "i-jordan",
+   "performers": [
+    "i-jordan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:jaguar",
+   "name": "Jaguar",
+   "key": "jaguar",
+   "performers": [
+    "jaguar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:sarah-story",
+   "name": "Sarah Story",
+   "key": "sarah-story",
+   "performers": [
+    "sarah-story"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:tibasko",
+   "name": "Tibasko",
+   "key": "tibasko",
+   "performers": [
+    "tibasko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:reinier-zonneveld",
+   "name": "Reinier Zonneveld",
+   "key": "reinier-zonneveld",
+   "performers": [
+    "reinier-zonneveld"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:franky-wah",
+   "name": "Franky Wah",
+   "key": "franky-wah",
+   "performers": [
+    "franky-wah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:stephan-jolk",
+   "name": "Stephan Jolk",
+   "key": "stephan-jolk",
+   "performers": [
+    "stephan-jolk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:zombies-in-miami",
+   "name": "Zombies in Miami",
+   "key": "zombies-in-miami",
+   "performers": [
+    "zombies-in-miami"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:ms-mada",
+   "name": "Ms. Mada",
+   "key": "ms-mada",
+   "performers": [
+    "ms-mada"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:ta",
+   "name": "Ta.",
+   "key": "ta",
+   "performers": [
+    "ta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:jamie-xx",
+   "name": "Jamie XX",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:fred-again",
+   "name": "Fred Again..",
+   "key": "fred-again",
+   "performers": [
+    "fred-again"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:caribou",
+   "name": "Caribou",
+   "key": "caribou",
+   "performers": [
+    "caribou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:orbital",
+   "name": "Orbital",
+   "key": "orbital",
+   "performers": [
+    "orbital"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:elder-island",
+   "name": "Elder Island",
+   "key": "elder-island",
+   "performers": [
+    "elder-island"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:godford",
+   "name": "Godford",
+   "key": "godford",
+   "performers": [
+    "godford"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "crssd-fall-2022:gabe-vega",
+   "name": "Gabe Vega",
+   "key": "gabe-vega",
+   "performers": [
+    "gabe-vega"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+   "title": "CRSSD Festival",
+   "publisher": "Wikipedia (en)",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
+   "bytes": 9519
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c"
+   }
+  ]
+ }
+}

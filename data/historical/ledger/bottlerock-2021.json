@@ -1,0 +1,41 @@
+{
+  "id": "bottlerock-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "napavalleyregister.com",
+    "url": "https://napavalleyregister.com/arts-and-entertainment/bottlerock-napa-valley-announces-daily-lineup-single-day-tickets/article_029dfba0-e287-536e-9e5f-3cf833bfb98a.html",
+    "title": "BottleRock Napa Valley announces daily lineup, single day tickets",
+    "publisher": "Napa Valley Register",
+    "published": "2021-05-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d6909fcfb3d8b0f9282b4d4a8f78184ce5511c07dad2f3ebefc5c8f4a1a72b81",
+    "bytes": 1879
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, Sept. 3",
+      "2": "Saturday, Sept. 4",
+      "3": "Sunday, Sept. 5"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bottlerock",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-09-03..2021-09-05",
+    "evidence": "https://napavalleyregister.com/arts-and-entertainment/bottlerock-napa-valley-returns----and-the-long-wait-was-worth-it/article_37115914-e876-5536-b600-c870d07fd907.html",
+    "published": "2021-09-08"
+  },
+  "note": "The Napa Valley Register's copy of the daily lineup announced on 24 May 2021; later changes are not shown (a later update of the same release puts Chris Stapleton in Stevie Nicks's place on Friday). Text saved from Exa's search extract of the article. Acts billed \"(Silent Disco)\" are left out under the Silent Disco ruling (not part of the historical lineup in any form).",
+  "verified": {
+    "billings": 81,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

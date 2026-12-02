@@ -1,0 +1,365 @@
+{
+ "id": "suenos-2023",
+ "festivalId": "suenos",
+ "name": "Sueños Music Festival 2023",
+ "year": 2023,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-05-27",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2023-05-28",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "suenos-2023:wisin-y-yandel",
+   "name": "Wisin Y Yandel",
+   "key": "wisin-y-yandel",
+   "performers": [
+    "wisin-y-yandel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:feid",
+   "name": "Feid",
+   "key": "feid",
+   "performers": [
+    "feid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:arcangel",
+   "name": "Arcangel",
+   "key": "arcangel",
+   "performers": [
+    "arcangel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:chencho-corleone",
+   "name": "Chencho Corleone",
+   "key": "chencho-corleone",
+   "performers": [
+    "chencho-corleone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:el-alfa",
+   "name": "El Alfa",
+   "key": "el-alfa",
+   "performers": [
+    "el-alfa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:gera-mx",
+   "name": "Gera MX",
+   "key": "gera-mx",
+   "performers": [
+    "gera-mx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:ivy-queen",
+   "name": "Ivy Queen",
+   "key": "ivy-queen",
+   "performers": [
+    "ivy-queen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:paopao",
+   "name": "Paopao",
+   "key": "paopao",
+   "performers": [
+    "paopao"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:yovngchimi",
+   "name": "YOVNGCHIMI",
+   "key": "yovngchimi",
+   "performers": [
+    "yovngchimi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:dj-gordo",
+   "name": "DJ Gordo",
+   "key": "dj-gordo",
+   "performers": [
+    "dj-gordo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:dj-miriam",
+   "name": "DJ Miriam",
+   "key": "dj-miriam",
+   "performers": [
+    "dj-miriam"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:sorry-papi",
+   "name": "Sorry Papi",
+   "key": "sorry-papi",
+   "performers": [
+    "sorry-papi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:grupo-firme",
+   "name": "Grupo Firme",
+   "key": "grupo-firme",
+   "performers": [
+    "grupo-firme"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:nicky-jam",
+   "name": "Nicky Jam",
+   "key": "nicky-jam",
+   "performers": [
+    "nicky-jam"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:becky-g",
+   "name": "Becky G",
+   "key": "becky-g",
+   "performers": [
+    "becky-g"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:eladio-carrion",
+   "name": "Eladio Carrion",
+   "key": "eladio-carrion",
+   "performers": [
+    "eladio-carrion"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:myke-towers",
+   "name": "Myke Towers",
+   "key": "myke-towers",
+   "performers": [
+    "myke-towers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:junior-h",
+   "name": "Junior H",
+   "key": "junior-h",
+   "performers": [
+    "junior-h"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:ryan-castro",
+   "name": "Ryan Castro",
+   "key": "ryan-castro",
+   "performers": [
+    "ryan-castro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:chanell",
+   "name": "Chanell",
+   "key": "chanell",
+   "performers": [
+    "chanell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:young-miko",
+   "name": "Young Miko",
+   "key": "young-miko",
+   "performers": [
+    "young-miko"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:dj-chava",
+   "name": "DJ Chava",
+   "key": "dj-chava",
+   "performers": [
+    "dj-chava"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:dj-dynamiq",
+   "name": "DJ Dynamiq",
+   "key": "dj-dynamiq",
+   "performers": [
+    "dj-dynamiq"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2023:dj-fredy-fresco",
+   "name": "DJ Fredy Fresco",
+   "key": "dj-fredy-fresco",
+   "performers": [
+    "dj-fredy-fresco"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "radiomilwaukee.org",
+   "url": "https://radiomilwaukee.org/discover-music/music-news/2023-02-03/suenos-festival-chicago-2023-lineup",
+   "title": "Sueños Festival is back for year two in Chicago",
+   "publisher": "Radio Milwaukee",
+   "published": "2023-02-03",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "bec3ce5a35df6b0bf47c5a8ce9fce4230ea30ff86a45d4a6a7274e800f90bc4f",
+   "bytes": 1457
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://radiomilwaukee.org/discover-music/music-news/2023-02-03/suenos-festival-chicago-2023-lineup",
+    "fetchedAt": "2026-12-02",
+    "sha256": "bec3ce5a35df6b0bf47c5a8ce9fce4230ea30ff86a45d4a6a7274e800f90bc4f"
+   }
+  ]
+ }
+}

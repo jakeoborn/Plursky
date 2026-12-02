@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-brasil-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "g1.globo.com",
+    "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2023/noticia/2023/03/08/lollapalooza-brasil-2023-divulga-horarios-das-atracoes.ghtml",
+    "title": "Lollapalooza Brasil 2023 divulga horários dos shows; veja programação completa",
+    "publisher": "g1",
+    "published": "2023-03-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "3355a630c1cc03a6940b417b7497d9fe11d20c9bddd170e604da89509f2f4f86",
+    "bytes": 4787
+  },
+  "printed": {
+    "days": {
+      "1": "Sexta-feira (24)",
+      "2": "Sábado (25)",
+      "3": "Domingo (26)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-03-24..2023-03-26",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Brazil&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-06T07:15:59Z rev 1384038202"
+  },
+  "note": "g1's day-by-day schedule by stage as published on 8 March 2023, after Blink-182's cancellation (set times not kept). Drake, printed as the Sunday Budweiser headliner, is left out: he cancelled on the day and was replaced by Skrillex, who is not in this article. The stage printed as both Palco Adidas and Palco adidas is listed once as Palco Adidas. The shared Perry's slot Dubdogz x KVSH is split into two acts.",
+  "verified": {
+    "billings": 79,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Palco Budweiser",
+    "Palco Chevrolet",
+    "Palco Adidas",
+    "Palco Perry’s by Johnnie Walker Blonde"
+  ],
+  "dropped": []
+}

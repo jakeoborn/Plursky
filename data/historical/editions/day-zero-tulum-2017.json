@@ -1,0 +1,175 @@
+{
+ "id": "day-zero-tulum-2017",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2017",
+ "year": 2017,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-01-13",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2017:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:dinky",
+   "name": "Dinky",
+   "key": "dinky",
+   "performers": [
+    "dinky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:dj-three",
+   "name": "DJ Three",
+   "key": "dj-three",
+   "performers": [
+    "dj-three"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:serge-devant",
+   "name": "Serge Devant",
+   "key": "serge-devant",
+   "performers": [
+    "serge-devant"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:mathew-johnson",
+   "name": "Mathew Johnson",
+   "key": "mathew-johnson",
+   "performers": [
+    "mathew-johnson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:metrika",
+   "name": "Metrika",
+   "key": "metrika",
+   "performers": [
+    "metrika"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:lum",
+   "name": "Lum",
+   "key": "lum",
+   "performers": [
+    "lum"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:satori",
+   "name": "Satori",
+   "key": "satori",
+   "performers": [
+    "satori"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:ame",
+   "name": "Âme",
+   "key": "ame",
+   "performers": [
+    "ame"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2017:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "mixmag.net",
+   "url": "https://mixmag.net/read/damian-lazarus-day-zero-announces-lineup-for-2017-news",
+   "title": "Damian Lazarus' Day Zero announces line-up for 2017",
+   "publisher": "Mixmag",
+   "published": "2016-11-07",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "f9c37dc997bb39ffc81c560f6b8986830af0826d064be3ae8344bee7b779cb78",
+   "bytes": 1122
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://mixmag.net/read/damian-lazarus-day-zero-announces-lineup-for-2017-news",
+    "fetchedAt": "2026-12-02",
+    "sha256": "f9c37dc997bb39ffc81c560f6b8986830af0826d064be3ae8344bee7b779cb78"
+   }
+  ]
+ }
+}

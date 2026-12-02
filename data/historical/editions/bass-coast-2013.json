@@ -1,0 +1,376 @@
+{
+ "id": "bass-coast-2013",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2013",
+ "year": 2013,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-08-02",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2013-08-03",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2013-08-04",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2013-08-05",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2013:goth-trad",
+   "name": "Goth-Trad",
+   "key": "goth-trad",
+   "performers": [
+    "goth-trad"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:om-unit",
+   "name": "Om Unit",
+   "key": "om-unit",
+   "performers": [
+    "om-unit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:jimmy-edgar",
+   "name": "Jimmy Edgar",
+   "key": "jimmy-edgar",
+   "performers": [
+    "jimmy-edgar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:machinedrum",
+   "name": "Machinedrum",
+   "key": "machinedrum",
+   "performers": [
+    "machinedrum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:jets",
+   "name": "JETS",
+   "key": "jets",
+   "performers": [
+    "jets"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:dark-sky",
+   "name": "Dark Sky",
+   "key": "dark-sky",
+   "performers": [
+    "dark-sky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:natasha-kmeto",
+   "name": "Natasha Kmeto",
+   "key": "natasha-kmeto",
+   "performers": [
+    "natasha-kmeto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:nautiluss",
+   "name": "Nautiluss",
+   "key": "nautiluss",
+   "performers": [
+    "nautiluss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:grenier",
+   "name": "Grenier",
+   "key": "grenier",
+   "performers": [
+    "grenier"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:mat-the-alien",
+   "name": "Mat the Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:smalltown-djs",
+   "name": "Smalltown DJs",
+   "key": "smalltown-djs",
+   "performers": [
+    "smalltown-djs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:humans",
+   "name": "Humans",
+   "key": "humans",
+   "performers": [
+    "humans"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:ali-b",
+   "name": "Ali B",
+   "key": "ali-b",
+   "performers": [
+    "ali-b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:andy-clockwork",
+   "name": "Andy Clockwork",
+   "key": "andy-clockwork",
+   "performers": [
+    "andy-clockwork"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:blondtron",
+   "name": "Blondtron",
+   "key": "blondtron",
+   "performers": [
+    "blondtron"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:calamalka",
+   "name": "Calamalka",
+   "key": "calamalka",
+   "performers": [
+    "calamalka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:chambers",
+   "name": "Chambers",
+   "key": "chambers",
+   "performers": [
+    "chambers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:dan-solo",
+   "name": "Dan Solo",
+   "key": "dan-solo",
+   "performers": [
+    "dan-solo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:surgeon",
+   "name": "Surgeon",
+   "key": "surgeon",
+   "performers": [
+    "surgeon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:evy-jane",
+   "name": "Evy Jane",
+   "key": "evy-jane",
+   "performers": [
+    "evy-jane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:hxdb",
+   "name": "HxdB",
+   "key": "hxdb",
+   "performers": [
+    "hxdb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:isis-graham",
+   "name": "Isis Graham",
+   "key": "isis-graham",
+   "performers": [
+    "isis-graham"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:kir-mokum",
+   "name": "Kir Mokum",
+   "key": "kir-mokum",
+   "performers": [
+    "kir-mokum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:little-dinosaur",
+   "name": "Little Dinosaur",
+   "key": "little-dinosaur",
+   "performers": [
+    "little-dinosaur"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:max-ulis",
+   "name": "Max Ulis",
+   "key": "max-ulis",
+   "performers": [
+    "max-ulis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:michael-red",
+   "name": "Michael Red",
+   "key": "michael-red",
+   "performers": [
+    "michael-red"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:ryan-wells",
+   "name": "Ryan Wells",
+   "key": "ryan-wells",
+   "performers": [
+    "ryan-wells"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:rhythmicon",
+   "name": "Rhythmicon",
+   "key": "rhythmicon",
+   "performers": [
+    "rhythmicon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:sanctums",
+   "name": "Sanctums",
+   "key": "sanctums",
+   "performers": [
+    "sanctums"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:self-evident",
+   "name": "Self Evident",
+   "key": "self-evident",
+   "performers": [
+    "self-evident"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:sergio-levels",
+   "name": "Sergio Levels",
+   "key": "sergio-levels",
+   "performers": [
+    "sergio-levels"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:taal-mala",
+   "name": "Taal Mala",
+   "key": "taal-mala",
+   "performers": [
+    "taal-mala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:willisist",
+   "name": "Willisist",
+   "key": "willisist",
+   "performers": [
+    "willisist"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2013:woodhead",
+   "name": "Woodhead",
+   "key": "woodhead",
+   "performers": [
+    "woodhead"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "ra.co",
+   "url": "https://ra.co/news/19755",
+   "title": "Goth-Trad headlines Bass Coast 2013",
+   "publisher": "Resident Advisor",
+   "published": "2013-05-09",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "e71d2e785379e86d48450aedbe78a718bb1547ed7471cc55e721dcac311c4f2c",
+   "bytes": 512
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://ra.co/news/19755",
+    "fetchedAt": "2026-12-02",
+    "sha256": "e71d2e785379e86d48450aedbe78a718bb1547ed7471cc55e721dcac311c4f2c"
+   }
+  ]
+ }
+}

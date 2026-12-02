@@ -1,0 +1,37 @@
+{
+  "id": "sunset-on-the-river-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mor-tv.com",
+    "url": "https://www.mor-tv.com/article/price-increase-alert/8360027",
+    "title": "PRICE INCREASE ALERT",
+    "publisher": "WMOR",
+    "published": "2015-04-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7d32d4ebd5f41c0635aae089831823982f5f3cadebadd09a5661451176f58061",
+    "bytes": 1684
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sunset-on-the-river",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-05-23..2015-05-24",
+    "evidence": "https://raverschoice.com/sunset-music-festival-2015-tampa-florida/",
+    "published": "2015-05-31"
+  },
+  "note": "A TV station's page reprinting the festival's full-lineup press release of 31 March 2015; only the three headliners are given days, so the lineup is kept without days. Names are in capitals as printed. Later changes are not shown.",
+  "verified": {
+    "billings": 49,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "electric-forest-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mlive.com",
+    "url": "https://www.mlive.com/news/erry-2018/05/f64b007cd82601/electric_forest_2018_announces.html",
+    "title": "Electric Forest 2018 announces day-by-day artist lineup",
+    "publisher": "MLive",
+    "published": "2018-05-22",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f3171941bed2ed7cc5d15e3c8dc3e3e1e3bd86e194a1266b675a7a9bcc12b229",
+    "bytes": 9696
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday, June 21",
+      "2": "Friday, June 22",
+      "3": "Saturday, June 23",
+      "4": "Sunday, June 24",
+      "5": "Thursday, June 28",
+      "6": "Friday, June 29",
+      "7": "Saturday, June 30",
+      "8": "Sunday, July 1"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-forest",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "W1 2018-06-21..2018-06-24; W2 2018-06-28..2018-07-01",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
+    "published": "2026-11-04T04:09:15Z rev 1383684089"
+  },
+  "note": "MLive's alphabetical day-by-day lineup for both weekends as the festival released it on 22 May 2018; Silent Disco, Hangar stage and Grand Artique acts were still to be announced and later changes are not shown. Yoga, fitness, cabaret and variety listings (Hannah Muse, Booty Luv Fitness, Rogue! Neo-Vintage Cabaret, The Glitter Sparkle Unicorn Spectacular, Vourteque) are left out, and so is !!! (billed on 21 and 29 June), a name made only of punctuation that the source check cannot match.",
+  "spellings": {
+    "Bonobo (live)": "Bonobo (Live)",
+    "BuKu": "Buku"
+  },
+  "verified": {
+    "billings": 211,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

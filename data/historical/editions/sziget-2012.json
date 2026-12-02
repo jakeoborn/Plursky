@@ -1,0 +1,2327 @@
+{
+ "id": "sziget-2012",
+ "festivalId": "sziget",
+ "name": "Sziget 2012",
+ "year": 2012,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-08-08",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2012-08-09",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2012-08-10",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2012-08-11",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2012-08-12",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "sziget-2012:nagyszinpad",
+   "name": "Nagyszínpad"
+  },
+  {
+   "id": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad",
+   "name": "OTP Bank Világzenei Party Nagyszínpad"
+  },
+  {
+   "id": "sziget-2012:a38-szinpad",
+   "name": "A38 Színpad"
+  },
+  {
+   "id": "sziget-2012:party-arena",
+   "name": "Party Aréna"
+  },
+  {
+   "id": "sziget-2012:magyar-nagyszinpad",
+   "name": "Magyar Nagyszínpad"
+  }
+ ],
+ "artists": [
+  {
+   "id": "sziget-2012:gocoo",
+   "name": "Gocoo",
+   "key": "gocoo",
+   "performers": [
+    "gocoo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-roots",
+   "name": "The Roots",
+   "key": "the-roots",
+   "performers": [
+    "the-roots"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:viza",
+   "name": "Viza",
+   "key": "viza",
+   "performers": [
+    "viza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:noah-and-the-whale",
+   "name": "Noah and the Whale",
+   "key": "noah-and-the-whale",
+   "performers": [
+    "noah-and-the-whale"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-subways",
+   "name": "The Subways",
+   "key": "the-subways",
+   "performers": [
+    "the-subways"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:glasvegas",
+   "name": "Glasvegas",
+   "key": "glasvegas",
+   "performers": [
+    "glasvegas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:caro-emerald",
+   "name": "Caro Emerald",
+   "key": "caro-emerald",
+   "performers": [
+    "caro-emerald"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-vaccines",
+   "name": "The Vaccines",
+   "key": "the-vaccines",
+   "performers": [
+    "the-vaccines"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-horrors",
+   "name": "The Horrors",
+   "key": "the-horrors",
+   "performers": [
+    "the-horrors"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:paolo-nutini",
+   "name": "Paolo Nutini",
+   "key": "paolo-nutini",
+   "performers": [
+    "paolo-nutini"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:beatsteaks",
+   "name": "Beatsteaks",
+   "key": "beatsteaks",
+   "performers": [
+    "beatsteaks"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:maximo-park",
+   "name": "Maximo Park",
+   "key": "maximo-park",
+   "performers": [
+    "maximo-park"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:sportfreunde-stiller",
+   "name": "Sportfreunde Stiller",
+   "key": "sportfreunde-stiller",
+   "performers": [
+    "sportfreunde-stiller"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:two-door-cinema-club",
+   "name": "Two Door Cinema Club",
+   "key": "two-door-cinema-club",
+   "performers": [
+    "two-door-cinema-club"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:mando-diao",
+   "name": "Mando Diao",
+   "key": "mando-diao",
+   "performers": [
+    "mando-diao"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:hurts",
+   "name": "Hurts",
+   "key": "hurts",
+   "performers": [
+    "hurts"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:tankcsapda",
+   "name": "Tankcsapda",
+   "key": "tankcsapda",
+   "performers": [
+    "tankcsapda"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-xx",
+   "name": "The xx",
+   "key": "the-xx",
+   "performers": [
+    "the-xx"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:sum-41",
+   "name": "SUM 41",
+   "key": "sum-41",
+   "performers": [
+    "sum-41"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:lmfao",
+   "name": "LMFAO",
+   "key": "lmfao",
+   "performers": [
+    "lmfao"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:placebo",
+   "name": "Placebo",
+   "key": "placebo",
+   "performers": [
+    "placebo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:korn",
+   "name": "Korn",
+   "key": "korn",
+   "performers": [
+    "korn"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-stone-roses",
+   "name": "The Stone Roses",
+   "key": "the-stone-roses",
+   "performers": [
+    "the-stone-roses"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:snoop-dogg",
+   "name": "Snoop Dogg",
+   "key": "snoop-dogg",
+   "performers": [
+    "snoop-dogg"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-killers",
+   "name": "The Killers",
+   "key": "the-killers",
+   "performers": [
+    "the-killers"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:dubioza-kolektiv",
+   "name": "Dubioza Kolektiv",
+   "key": "dubioza-kolektiv",
+   "performers": [
+    "dubioza-kolektiv"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:narasirato",
+   "name": "Narasirato",
+   "key": "narasirato",
+   "performers": [
+    "narasirato"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:la-selva-sur",
+   "name": "La Selva Sur",
+   "key": "la-selva-sur",
+   "performers": [
+    "la-selva-sur"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:imam-baildi",
+   "name": "Imam Baildi",
+   "key": "imam-baildi",
+   "performers": [
+    "imam-baildi"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:figli-di-madre-ignota",
+   "name": "Figli Di Madre Ignota",
+   "key": "figli-di-madre-ignota",
+   "performers": [
+    "figli-di-madre-ignota"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:amsterdam-klezmer-band",
+   "name": "Amsterdam Klezmer Band",
+   "key": "amsterdam-klezmer-band",
+   "performers": [
+    "amsterdam-klezmer-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:hk-and-les-saltimbanks",
+   "name": "HK & Les Saltimbanks",
+   "key": "hk-and-les-saltimbanks",
+   "performers": [
+    "hk-and-les-saltimbanks"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:pannonia-allstars-ska-orchestra",
+   "name": "Pannonia Allstars Ska Orchestra",
+   "key": "pannonia-allstars-ska-orchestra",
+   "performers": [
+    "pannonia-allstars-ska-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:sergent-garcia",
+   "name": "Sergent Garcia",
+   "key": "sergent-garcia",
+   "performers": [
+    "sergent-garcia"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:fanfare-ciocarlia",
+   "name": "Fanfare Ciocarlia",
+   "key": "fanfare-ciocarlia",
+   "performers": [
+    "fanfare-ciocarlia"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:che-sudaka",
+   "name": "Che Sudaka",
+   "key": "che-sudaka",
+   "performers": [
+    "che-sudaka"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:muchachito-bombo-infierno",
+   "name": "Muchachito Bombo Infierno",
+   "key": "muchachito-bombo-infierno",
+   "performers": [
+    "muchachito-bombo-infierno"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:roy-paci-and-aretuska",
+   "name": "Roy Paci & Aretuska",
+   "key": "roy-paci-and-aretuska",
+   "performers": [
+    "roy-paci-and-aretuska"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:best-of-besh-o-drom-feat-szaloki-agi-juhasz-miczura-monika",
+   "name": "Best of Besh o droM feat. Szalóki Ági, Juhász Miczura Mónika",
+   "key": "best-of-besh-o-drom-feat-szaloki-agi-juhasz-miczura-monika",
+   "performers": [
+    "best-of-besh-o-drom-feat-szaloki-agi-juhasz-miczura-monika"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:rotfront",
+   "name": "Rotfront",
+   "key": "rotfront",
+   "performers": [
+    "rotfront"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:los-de-abajo",
+   "name": "Los De Abajo",
+   "key": "los-de-abajo",
+   "performers": [
+    "los-de-abajo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:orchestre-national-de-barbes",
+   "name": "Orchestre National de Barbés",
+   "key": "orchestre-national-de-barbes",
+   "performers": [
+    "orchestre-national-de-barbes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:labrassbanda",
+   "name": "LaBrassBanda",
+   "key": "labrassbanda",
+   "performers": [
+    "labrassbanda"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:molotov",
+   "name": "Molotov",
+   "key": "molotov",
+   "performers": [
+    "molotov"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:leningrad",
+   "name": "Leningrad",
+   "key": "leningrad",
+   "performers": [
+    "leningrad"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:quimby",
+   "name": "Quimby",
+   "key": "quimby",
+   "performers": [
+    "quimby"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:emir-kusturica-and-the-no-smoking-orchestra",
+   "name": "Emir Kusturica & The No Smoking Orchestra",
+   "key": "emir-kusturica-and-the-no-smoking-orchestra",
+   "performers": [
+    "emir-kusturica-and-the-no-smoking-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:shantel-and-the-bucovina-club-orkestar",
+   "name": "Shantel & The Bucovina Club Orkestar",
+   "key": "shantel-and-the-bucovina-club-orkestar",
+   "performers": [
+    "shantel-and-the-bucovina-club-orkestar"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-pogues",
+   "name": "The Pogues",
+   "key": "the-pogues",
+   "performers": [
+    "the-pogues"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:goran-bregovic-and-the-wedding-and-funeral-band",
+   "name": "Goran Bregovic and the Wedding and Funeral Band",
+   "key": "goran-bregovic-and-the-wedding-and-funeral-band",
+   "performers": [
+    "goran-bregovic-and-the-wedding-and-funeral-band"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:otp-bank-vilagzenei-party-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:bonaparte",
+   "name": "Bonaparte",
+   "key": "bonaparte",
+   "performers": [
+    "bonaparte"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:citizens",
+   "name": "Citizens!",
+   "key": "citizens",
+   "performers": [
+    "citizens"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-black-seeds",
+   "name": "The Black Seeds",
+   "key": "the-black-seeds",
+   "performers": [
+    "the-black-seeds"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:jungle-by-night",
+   "name": "Jungle by Night",
+   "key": "jungle-by-night",
+   "performers": [
+    "jungle-by-night"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:freshfabrik",
+   "name": "Freshfabrik",
+   "key": "freshfabrik",
+   "performers": [
+    "freshfabrik"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:kerekes-band",
+   "name": "Kerekes Band",
+   "key": "kerekes-band",
+   "performers": [
+    "kerekes-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:anti-flag",
+   "name": "Anti-Flag",
+   "key": "anti-flag",
+   "performers": [
+    "anti-flag"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:wild-beasts",
+   "name": "Wild Beasts",
+   "key": "wild-beasts",
+   "performers": [
+    "wild-beasts"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:kakkmaddafakka",
+   "name": "Kakkmaddafakka",
+   "key": "kakkmaddafakka",
+   "performers": [
+    "kakkmaddafakka"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:heideroosjes",
+   "name": "Heideroosjes",
+   "key": "heideroosjes",
+   "performers": [
+    "heideroosjes"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:anna-calvi",
+   "name": "Anna Calvi",
+   "key": "anna-calvi",
+   "performers": [
+    "anna-calvi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:electric-wire-hustle",
+   "name": "Electric Wire Hustle",
+   "key": "electric-wire-hustle",
+   "performers": [
+    "electric-wire-hustle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:compact-disco",
+   "name": "Compact Disco",
+   "key": "compact-disco",
+   "performers": [
+    "compact-disco"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:carbonfools",
+   "name": "Carbonfools",
+   "key": "carbonfools",
+   "performers": [
+    "carbonfools"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:beardyman",
+   "name": "Beardyman",
+   "key": "beardyman",
+   "performers": [
+    "beardyman"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:deus",
+   "name": "dEUS",
+   "key": "deus",
+   "performers": [
+    "deus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:friendly-fires",
+   "name": "Friendly Fires",
+   "key": "friendly-fires",
+   "performers": [
+    "friendly-fires"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:agnes-obel",
+   "name": "Agnes Obel",
+   "key": "agnes-obel",
+   "performers": [
+    "agnes-obel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:fink",
+   "name": "Fink",
+   "key": "fink",
+   "performers": [
+    "fink"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:lamb",
+   "name": "Lamb",
+   "key": "lamb",
+   "performers": [
+    "lamb"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:ministry",
+   "name": "Ministry",
+   "key": "ministry",
+   "performers": [
+    "ministry"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:shaka-ponk",
+   "name": "Shaka Ponk",
+   "key": "shaka-ponk",
+   "performers": [
+    "shaka-ponk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:bebel-gilberto",
+   "name": "Bebel Gilberto",
+   "key": "bebel-gilberto",
+   "performers": [
+    "bebel-gilberto"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:katzenjammer",
+   "name": "Katzenjammer",
+   "key": "katzenjammer",
+   "performers": [
+    "katzenjammer"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-ting-tings",
+   "name": "The Ting Tings",
+   "key": "the-ting-tings",
+   "performers": [
+    "the-ting-tings"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:dope-d-o-d",
+   "name": "Dope D.O.D.",
+   "key": "dope-d-o-d",
+   "performers": [
+    "dope-d-o-d"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:crookers",
+   "name": "Crookers",
+   "key": "crookers",
+   "performers": [
+    "crookers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:rizzle-kicks",
+   "name": "Rizzle Kicks",
+   "key": "rizzle-kicks",
+   "performers": [
+    "rizzle-kicks"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:azari-and-iii",
+   "name": "Azari & III",
+   "key": "azari-and-iii",
+   "performers": [
+    "azari-and-iii"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:yonderboi",
+   "name": "Yonderboi",
+   "key": "yonderboi",
+   "performers": [
+    "yonderboi"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:dirtyphonics-live",
+   "name": "Dirtyphonics live",
+   "key": "dirtyphonics-live",
+   "performers": [
+    "dirtyphonics-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:high-contrast-presents-the-agony-and-the-ecstasy-featuring-jessy-allen-and-dynamite-mc",
+   "name": "High Contrast Presents \"The Agony & the Ecstasy featuring Jessy Allen & Dynamite MC\"",
+   "key": "high-contrast-presents-the-agony-and-the-ecstasy-featuring-jessy-allen-and-dynamite-mc",
+   "performers": [
+    "high-contrast-presents-the-agony-and-the-ecstasy-featuring-jessy-allen-and-dynamite-mc"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:secret-factory",
+   "name": "Secret Factory",
+   "key": "secret-factory",
+   "performers": [
+    "secret-factory"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:sebastian",
+   "name": "Sebastian",
+   "key": "sebastian",
+   "performers": [
+    "sebastian"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:dj-fresh",
+   "name": "DJ Fresh",
+   "key": "dj-fresh",
+   "performers": [
+    "dj-fresh"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:tiga",
+   "name": "Tiga",
+   "key": "tiga",
+   "performers": [
+    "tiga"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:john-b",
+   "name": "John B",
+   "key": "john-b",
+   "performers": [
+    "john-b"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:netsky-b-and-mc-darrison",
+   "name": "Netsky (B) & MC Darrison",
+   "key": "netsky-b-and-mc-darrison",
+   "performers": [
+    "netsky-b-and-mc-darrison"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:chris-su",
+   "name": "Chris.SU",
+   "key": "chris-su",
+   "performers": [
+    "chris-su"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:monkey-6",
+   "name": "Monkey 6",
+   "key": "monkey-6",
+   "performers": [
+    "monkey-6"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:ian-autorun-b2b-markov",
+   "name": "Ian Autorun b2b Markov",
+   "key": "ian-autorun-b2b-markov",
+   "performers": [
+    "ian-autorun",
+    "markov"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:coyote",
+   "name": "Coyote",
+   "key": "coyote",
+   "performers": [
+    "coyote"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:jade",
+   "name": "Jade",
+   "key": "jade",
+   "performers": [
+    "jade"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:a38-szinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:i-cani",
+   "name": "I Cani",
+   "key": "i-cani",
+   "performers": [
+    "i-cani"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:frittenbude",
+   "name": "Frittenbude",
+   "key": "frittenbude",
+   "performers": [
+    "frittenbude"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:1995",
+   "name": "1995",
+   "key": "1995",
+   "performers": [
+    "1995"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:in-golden-tears",
+   "name": "In Golden Tears",
+   "key": "in-golden-tears",
+   "performers": [
+    "in-golden-tears"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:grimus",
+   "name": "Grimus",
+   "key": "grimus",
+   "performers": [
+    "grimus"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:elektro-guzzi",
+   "name": "Elektro Guzzi",
+   "key": "elektro-guzzi",
+   "performers": [
+    "elektro-guzzi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:chef-special",
+   "name": "Chef'Special",
+   "key": "chef-special",
+   "performers": [
+    "chef-special"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:il-teatro-degli-orrori",
+   "name": "Il Teatro Degli Orrori",
+   "key": "il-teatro-degli-orrori",
+   "performers": [
+    "il-teatro-degli-orrori"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:danakil",
+   "name": "Danakil",
+   "key": "danakil",
+   "performers": [
+    "danakil"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:amon-amarth",
+   "name": "Amon Amarth",
+   "key": "amon-amarth",
+   "performers": [
+    "amon-amarth"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:saint-etienne",
+   "name": "Saint Etienne",
+   "key": "saint-etienne",
+   "performers": [
+    "saint-etienne"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:crystal-fighters",
+   "name": "Crystal Fighters",
+   "key": "crystal-fighters",
+   "performers": [
+    "crystal-fighters"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:kraak-and-smaak-live",
+   "name": "Kraak & Smaak live",
+   "key": "kraak-and-smaak-live",
+   "performers": [
+    "kraak-and-smaak-live"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:leftfield",
+   "name": "Leftfield",
+   "key": "leftfield",
+   "performers": [
+    "leftfield"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:magnetic-man",
+   "name": "Magnetic Man",
+   "key": "magnetic-man",
+   "performers": [
+    "magnetic-man"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:b-andre",
+   "name": "B'Andre",
+   "key": "b-andre",
+   "performers": [
+    "b-andre"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:jay-lumen",
+   "name": "Jay Lumen",
+   "key": "jay-lumen",
+   "performers": [
+    "jay-lumen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:igor-do-urden",
+   "name": "Igor Do'Urden",
+   "key": "igor-do-urden",
+   "performers": [
+    "igor-do-urden"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:wondawulf",
+   "name": "Wondawulf",
+   "key": "wondawulf",
+   "performers": [
+    "wondawulf"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:inpieces",
+   "name": "Inpieces",
+   "key": "inpieces",
+   "performers": [
+    "inpieces"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:sikztah",
+   "name": "Sikztah",
+   "key": "sikztah",
+   "performers": [
+    "sikztah"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:muzzaik",
+   "name": "Muzzaik",
+   "key": "muzzaik",
+   "performers": [
+    "muzzaik"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:budai",
+   "name": "Budai",
+   "key": "budai",
+   "performers": [
+    "budai"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:palotai",
+   "name": "Palotai",
+   "key": "palotai",
+   "performers": [
+    "palotai"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:poleposition",
+   "name": "Poleposition",
+   "key": "poleposition",
+   "performers": [
+    "poleposition"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:congorock",
+   "name": "Congorock",
+   "key": "congorock",
+   "performers": [
+    "congorock"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:lange-uk-ft-betsie-larkin",
+   "name": "Lange (UK) ft. Betsie Larkin",
+   "key": "lange-uk-ft-betsie-larkin",
+   "performers": [
+    "lange-uk-ft-betsie-larkin"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:axwell",
+   "name": "Axwell",
+   "key": "axwell",
+   "performers": [
+    "axwell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:stereo-palma",
+   "name": "Stereo Palma",
+   "key": "stereo-palma",
+   "performers": [
+    "stereo-palma"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:the-advent-vs-industrialyzer-live",
+   "name": "The Advent vs. Industrialyzer live",
+   "key": "the-advent-vs-industrialyzer-live",
+   "performers": [
+    "the-advent-vs-industrialyzer-live"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:andro",
+   "name": "Andro",
+   "key": "andro",
+   "performers": [
+    "andro"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:dublic",
+   "name": "Dublic",
+   "key": "dublic",
+   "performers": [
+    "dublic"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:hot-x",
+   "name": "Hot X",
+   "key": "hot-x",
+   "performers": [
+    "hot-x"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:chriss-ronson",
+   "name": "Chriss Ronson",
+   "key": "chriss-ronson",
+   "performers": [
+    "chriss-ronson"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:sterbinszky",
+   "name": "Sterbinszky",
+   "key": "sterbinszky",
+   "performers": [
+    "sterbinszky"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:dj-tearz",
+   "name": "DJ Tearz",
+   "key": "dj-tearz",
+   "performers": [
+    "dj-tearz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:stereo-killaz",
+   "name": "Stereo Killaz",
+   "key": "stereo-killaz",
+   "performers": [
+    "stereo-killaz"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:party-arena"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:ganxsta-zolee-es-a-kartel",
+   "name": "Ganxsta Zolee és a Kartel",
+   "key": "ganxsta-zolee-es-a-kartel",
+   "performers": [
+    "ganxsta-zolee-es-a-kartel"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:alvin-es-a-mokusok",
+   "name": "Alvin és a Mókusok",
+   "key": "alvin-es-a-mokusok",
+   "performers": [
+    "alvin-es-a-mokusok"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:akkezdet-phiai",
+   "name": "Akkezdet Phiai",
+   "key": "akkezdet-phiai",
+   "performers": [
+    "akkezdet-phiai"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:maszkura-es-a-tucsokraj",
+   "name": "Maszkura és a Tücsökraj",
+   "key": "maszkura-es-a-tucsokraj",
+   "performers": [
+    "maszkura-es-a-tucsokraj"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:orias",
+   "name": "Óriás",
+   "key": "orias",
+   "performers": [
+    "orias"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:anima-sound-system",
+   "name": "Anima Sound System",
+   "key": "anima-sound-system",
+   "performers": [
+    "anima-sound-system"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:beatrice",
+   "name": "Beatrice",
+   "key": "beatrice",
+   "performers": [
+    "beatrice"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:kowalsky-meg-a-vega",
+   "name": "Kowalsky meg a Vega",
+   "key": "kowalsky-meg-a-vega",
+   "performers": [
+    "kowalsky-meg-a-vega"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:ladanybene-27",
+   "name": "Ladánybene 27",
+   "key": "ladanybene-27",
+   "performers": [
+    "ladanybene-27"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:supernem",
+   "name": "Supernem",
+   "key": "supernem",
+   "performers": [
+    "supernem"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:pal-utcai-fiuk",
+   "name": "Pál Utcai Fiúk",
+   "key": "pal-utcai-fiuk",
+   "performers": [
+    "pal-utcai-fiuk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:subscribe",
+   "name": "Subscribe",
+   "key": "subscribe",
+   "performers": [
+    "subscribe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:heaven-street-seven",
+   "name": "Heaven Street Seven",
+   "key": "heaven-street-seven",
+   "performers": [
+    "heaven-street-seven"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:magashegyi-underground",
+   "name": "Magashegyi Underground",
+   "key": "magashegyi-underground",
+   "performers": [
+    "magashegyi-underground"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:zagar",
+   "name": "Zagar",
+   "key": "zagar",
+   "performers": [
+    "zagar"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:budapest-bar",
+   "name": "Budapest Bár",
+   "key": "budapest-bar",
+   "performers": [
+    "budapest-bar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:brains",
+   "name": "Brains",
+   "key": "brains",
+   "performers": [
+    "brains"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:punnany-massif",
+   "name": "Punnany Massif",
+   "key": "punnany-massif",
+   "performers": [
+    "punnany-massif"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:intim-torna-illegal",
+   "name": "Intim Torna Illegál",
+   "key": "intim-torna-illegal",
+   "performers": [
+    "intim-torna-illegal"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:30y",
+   "name": "30Y",
+   "key": "30y",
+   "performers": [
+    "30y"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:magna-cum-laude",
+   "name": "Magna Cum Laude",
+   "key": "magna-cum-laude",
+   "performers": [
+    "magna-cum-laude"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:kiscsillag",
+   "name": "Kiscsillag",
+   "key": "kiscsillag",
+   "performers": [
+    "kiscsillag"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:vad-fruttik",
+   "name": "Vad Fruttik",
+   "key": "vad-fruttik",
+   "performers": [
+    "vad-fruttik"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:peterfy-bori-and-love-band",
+   "name": "Péterfy Bori & Love Band",
+   "key": "peterfy-bori-and-love-band",
+   "performers": [
+    "peterfy-bori-and-love-band"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2012:irie-maffia",
+   "name": "Irie Maffia",
+   "key": "irie-maffia",
+   "performers": [
+    "irie-maffia"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2012:magyar-nagyszinpad"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jatekok.hu",
+   "url": "https://www.jatekok.hu/jatek-hirek-201207-177-sziget-2012-napi-bontas-szinpadok-szerint-html/",
+   "title": "Sziget 2012 – napi bontás színpadok szerint",
+   "publisher": "JÁTÉKOK magazin",
+   "published": "2012-07-16",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "c702d5b5756ea6eb89bdda0b2e39dabc079e34adcc2e192b3d4b0ec0a4353810",
+   "bytes": 5783
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jatekok.hu/jatek-hirek-201207-177-sziget-2012-napi-bontas-szinpadok-szerint-html/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "c702d5b5756ea6eb89bdda0b2e39dabc079e34adcc2e192b3d4b0ec0a4353810"
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+  "tomorrowland-brasil-2015": {
+    "festivalId": "tomorrowland-brasil",
+    "name": "Tomorrowland Brasil 2015",
+    "year": 2015,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2015-05-01",
+        "Friday"
+      ],
+      [
+        "2015-05-02",
+        "Saturday"
+      ],
+      [
+        "2015-05-03",
+        "Sunday"
+      ]
+    ]
+  },
+  "tomorrowland-brasil-2016": {
+    "festivalId": "tomorrowland-brasil",
+    "name": "Tomorrowland Brasil 2016",
+    "year": 2016,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2016-04-21",
+        "Thursday"
+      ],
+      [
+        "2016-04-22",
+        "Friday"
+      ],
+      [
+        "2016-04-23",
+        "Saturday"
+      ]
+    ]
+  },
+  "tomorrowland-brasil-2023": {
+    "festivalId": "tomorrowland-brasil",
+    "name": "Tomorrowland Brasil 2023",
+    "year": 2023,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-10-12",
+        "Thursday"
+      ],
+      [
+        "2023-10-14",
+        "Saturday"
+      ]
+    ],
+    "cancelledDays": [
+      {
+        "date": "2023-10-13",
+        "weekday": "Friday",
+        "reason": "site flooded after heavy rain",
+        "quote": "a organização do festival anunciou a suspensão da programação de sexta-feira (13) devido aos temporais e alagamentos no Parque Maeda",
+        "source": {
+          "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/10/16/3a-edicao-do-tomorrowland-no-brasil-reune-milhares-de-pessoas-veja-os-principais-momentos.ghtml",
+          "title": "3ª edição do Tomorrowland no Brasil reúne mais de 120 mil pessoas; veja os principais momentos",
+          "publisher": "G1",
+          "published": "2023-10-16",
+          "fetchedAt": "2026-12-02"
+        }
+      }
+    ]
+  },
+  "tomorrowland-brasil-2024": {
+    "festivalId": "tomorrowland-brasil",
+    "name": "Tomorrowland Brasil 2024",
+    "year": 2024,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-10-11",
+        "Friday"
+      ],
+      [
+        "2024-10-12",
+        "Saturday"
+      ],
+      [
+        "2024-10-13",
+        "Sunday"
+      ]
+    ]
+  },
+  "tomorrowland-brasil-2025": {
+    "festivalId": "tomorrowland-brasil",
+    "name": "Tomorrowland Brasil 2025",
+    "year": 2025,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-10-10",
+        "Friday"
+      ],
+      [
+        "2025-10-11",
+        "Saturday"
+      ],
+      [
+        "2025-10-12",
+        "Sunday"
+      ]
+    ]
+  }
+}

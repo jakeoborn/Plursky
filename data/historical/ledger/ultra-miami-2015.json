@@ -1,0 +1,53 @@
+{
+  "id": "ultra-miami-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/ultra-2015-announces-set-times-7548187/",
+    "title": "Ultra 2015 Announces Set Times",
+    "publisher": "Miami New Times",
+    "published": "2015-03-19",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "61c4b7bfb19aff1fb25cd2950b5468d3b671db160d4dc59ee56b202649ca5e5b",
+    "bytes": 6276
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 27",
+      "2": "Saturday, March 28",
+      "3": "Sunday, March 29"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-miami",
+    "year": 2015,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2015-03-27..2015-03-29",
+    "evidence": "https://web.archive.org/web/20150813015938/http://media.ultramusicfestival.com/2015/03/2015_MIA_PH3_01-2.jpg",
+    "published": "2015-08-13"
+  },
+  "note": "The full schedule by day and stage as published on 19 March 2015 (times not kept); later changes are not shown. Two unnamed \"Special Guest\" slots are left out, and the three Resistance Stage sponsors are kept as one Resistance Stage.",
+  "verified": {
+    "billings": 191,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Live Stage",
+    "Carl Cox & Friends Arena",
+    "Resistance Stage",
+    "Ultra Korea Stage",
+    "UMF Radio Stage",
+    "Stage 7",
+    "Ultra Japan Stage",
+    "A State of Trance Arena",
+    "Ultra Worldwide",
+    "OWSLA Stage"
+  ],
+  "dropped": []
+}

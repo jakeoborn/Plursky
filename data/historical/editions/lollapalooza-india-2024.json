@@ -1,0 +1,543 @@
+{
+ "id": "lollapalooza-india-2024",
+ "festivalId": "lollapalooza-india",
+ "name": "Lollapalooza India 2024",
+ "year": 2024,
+ "timezone": "Asia/Kolkata",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-01-27",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2024-01-28",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lollapalooza-india-2024:jonas-brothers",
+   "name": "Jonas Brothers",
+   "key": "jonas-brothers",
+   "performers": [
+    "jonas-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:halsey",
+   "name": "Halsey",
+   "key": "halsey",
+   "performers": [
+    "halsey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:lauv",
+   "name": "Lauv",
+   "key": "lauv",
+   "performers": [
+    "lauv"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:royal-blood",
+   "name": "Royal Blood",
+   "key": "royal-blood",
+   "performers": [
+    "royal-blood"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:caribou",
+   "name": "Caribou",
+   "key": "caribou",
+   "performers": [
+    "caribou"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:fatoumata-diawara",
+   "name": "Fatoumata Diawara",
+   "key": "fatoumata-diawara",
+   "performers": [
+    "fatoumata-diawara"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:kenny-beats",
+   "name": "Kenny Beats",
+   "key": "kenny-beats",
+   "performers": [
+    "kenny-beats"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:raghu-dixit-project",
+   "name": "Raghu Dixit Project",
+   "key": "raghu-dixit-project",
+   "performers": [
+    "raghu-dixit-project"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:when-chai-met-toast",
+   "name": "When Chai Met Toast",
+   "key": "when-chai-met-toast",
+   "performers": [
+    "when-chai-met-toast"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:the-karan-kachan-experience",
+   "name": "The Karan Kachan Experience",
+   "key": "the-karan-kachan-experience",
+   "performers": [
+    "the-karan-kachan-experience"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:dualist-inquiry",
+   "name": "Dualist Inquiry",
+   "key": "dualist-inquiry",
+   "performers": [
+    "dualist-inquiry"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:garden-city-movement",
+   "name": "Garden City Movement",
+   "key": "garden-city-movement",
+   "performers": [
+    "garden-city-movement"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:skrat",
+   "name": "Skrat",
+   "key": "skrat",
+   "performers": [
+    "skrat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:kamakshi-khanna",
+   "name": "Kamakshi Khanna",
+   "key": "kamakshi-khanna",
+   "performers": [
+    "kamakshi-khanna"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:chrms",
+   "name": "chrms",
+   "key": "chrms",
+   "performers": [
+    "chrms"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:dewdrops",
+   "name": "Dewdrops",
+   "key": "dewdrops",
+   "performers": [
+    "dewdrops"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:jatayu",
+   "name": "Jatayu",
+   "key": "jatayu",
+   "performers": [
+    "jatayu"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:sublime-sound",
+   "name": "Sublime Sound",
+   "key": "sublime-sound",
+   "performers": [
+    "sublime-sound"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:long-distances",
+   "name": "Long Distances",
+   "key": "long-distances",
+   "performers": [
+    "long-distances"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:sting",
+   "name": "Sting",
+   "key": "sting",
+   "performers": [
+    "sting"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:onerepublic",
+   "name": "OneRepublic",
+   "key": "onerepublic",
+   "performers": [
+    "onerepublic"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:keane",
+   "name": "Keane",
+   "key": "keane",
+   "performers": [
+    "keane"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:jungle",
+   "name": "Jungle",
+   "key": "jungle",
+   "performers": [
+    "jungle"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:jpegmafia",
+   "name": "JPEGMAFIA",
+   "key": "jpegmafia",
+   "performers": [
+    "jpegmafia"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:meduza",
+   "name": "Meduza",
+   "key": "meduza",
+   "performers": [
+    "meduza"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:malaa",
+   "name": "Malaa",
+   "key": "malaa",
+   "performers": [
+    "malaa"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:the-rose",
+   "name": "The Rose",
+   "key": "the-rose",
+   "performers": [
+    "the-rose"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:eric-nam",
+   "name": "Eric Nam",
+   "key": "eric-nam",
+   "performers": [
+    "eric-nam"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:anoushka-shankar",
+   "name": "Anoushka Shankar",
+   "key": "anoushka-shankar",
+   "performers": [
+    "anoushka-shankar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:parvaaz",
+   "name": "Parvaaz",
+   "key": "parvaaz",
+   "performers": [
+    "parvaaz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:prabh-deep",
+   "name": "Prabh Deep",
+   "key": "prabh-deep",
+   "performers": [
+    "prabh-deep"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:komorebi",
+   "name": "Komorebi",
+   "key": "komorebi",
+   "performers": [
+    "komorebi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:parekh-and-singh",
+   "name": "Parekh & Singh",
+   "key": "parekh-and-singh",
+   "performers": [
+    "parekh-and-singh"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:jbabe",
+   "name": "Jbabe",
+   "key": "jbabe",
+   "performers": [
+    "jbabe"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:shashwat-bulusu",
+   "name": "Shashwat Bulusu",
+   "key": "shashwat-bulusu",
+   "performers": [
+    "shashwat-bulusu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:monophonik",
+   "name": "Monophonik",
+   "key": "monophonik",
+   "performers": [
+    "monophonik"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:stalvart-john",
+   "name": "Stalvart John",
+   "key": "stalvart-john",
+   "performers": [
+    "stalvart-john"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2024:megan-murray",
+   "name": "Megan Murray",
+   "key": "megan-murray",
+   "performers": [
+    "megan-murray"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/lollapalooza-india-2024",
+   "title": "Lollapalooza India 2024",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "5ae1817cf715c5bdc7231e6ebce494f27dc35a6cedfded390ab09c950b454d67",
+   "bytes": 1168
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/lollapalooza-india-2024",
+    "fetchedAt": "2026-12-02",
+    "sha256": "5ae1817cf715c5bdc7231e6ebce494f27dc35a6cedfded390ab09c950b454d67"
+   }
+  ]
+ }
+}

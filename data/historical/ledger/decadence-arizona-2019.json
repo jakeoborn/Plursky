@@ -1,0 +1,40 @@
+{
+  "id": "decadence-arizona-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dancebreak.net",
+    "url": "https://dancebreak.net/2019/countdown-to-decadence-az-2019/",
+    "title": "Countdown to Decadence AZ 2019",
+    "publisher": "Dancebreak",
+    "published": "2019-11-19",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9bb82d6baff91fc85d98bc346f46ff7c48d58c88d052f1e2ebc25ac854bd591c",
+    "bytes": 1235
+  },
+  "printed": {
+    "days": {
+      "1": "MONDAY, DECEMBER 30",
+      "2": "TUESDAY, DECEMBER 31"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-arizona",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-12-30..2019-12-31",
+    "evidence": "https://shralpin.com/ringing-in-new-years-with-decadance-2019/",
+    "published": "2020-01-05"
+  },
+  "note": "The completed daily lineup as announced on 19 November 2019; later additions (local openers) are not shown. JOYRYDE is printed 'Joyride' on the day list. Text saved from the search result's extract of the article.",
+  "verified": {
+    "billings": 22,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

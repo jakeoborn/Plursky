@@ -1,0 +1,7074 @@
+{
+ "id": "summerfest-2011",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2011",
+ "year": 2011,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-06-29",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2011-06-30",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2011-07-01",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2011-07-02",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2011-07-03",
+   "label": "Sunday"
+  },
+  {
+   "day": 6,
+   "date": "2011-07-04",
+   "label": "Monday"
+  },
+  {
+   "day": 7,
+   "date": "2011-07-05",
+   "label": "Tuesday"
+  },
+  {
+   "day": 8,
+   "date": "2011-07-06",
+   "label": "Wednesday"
+  },
+  {
+   "day": 9,
+   "date": "2011-07-07",
+   "label": "Thursday"
+  },
+  {
+   "day": 10,
+   "date": "2011-07-08",
+   "label": "Friday"
+  },
+  {
+   "day": 11,
+   "date": "2011-07-09",
+   "label": "Saturday"
+  },
+  {
+   "day": 12,
+   "date": "2011-07-10",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "summerfest-2011:marcus-amphitheater",
+   "name": "Marcus Amphitheater"
+  },
+  {
+   "id": "summerfest-2011:briggs-and-stratton-big-backyard",
+   "name": "Briggs & Stratton Big Backyard"
+  },
+  {
+   "id": "summerfest-2011:cascio-interstate-music-groove-stage",
+   "name": "Cascio Interstate Music Groove Stage"
+  },
+  {
+   "id": "summerfest-2011:harley-davidson-roadhouse",
+   "name": "Harley-Davidson Roadhouse"
+  },
+  {
+   "id": "summerfest-2011:jo-jo-s-martini-lounge",
+   "name": "Jo Jo's Martini Lounge"
+  },
+  {
+   "id": "summerfest-2011:m-and-i-classic-rock-stage",
+   "name": "M&I Classic Rock Stage"
+  },
+  {
+   "id": "summerfest-2011:miller-lite-oasis",
+   "name": "Miller Lite Oasis"
+  },
+  {
+   "id": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion",
+   "name": "Potawatomi Bingo Casino Stage & Pavilion"
+  },
+  {
+   "id": "summerfest-2011:summerfest-rock-stage",
+   "name": "Summerfest Rock Stage"
+  },
+  {
+   "id": "summerfest-2011:u-s-cellular-connection-stage",
+   "name": "U.S. Cellular Connection Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "summerfest-2011:peter-gabriel",
+   "name": "Peter Gabriel",
+   "key": "peter-gabriel",
+   "performers": [
+    "peter-gabriel"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:new-blood-orchestra",
+   "name": "New Blood Orchestra",
+   "key": "new-blood-orchestra",
+   "performers": [
+    "new-blood-orchestra"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:world-minus-one",
+   "name": "World Minus One",
+   "key": "world-minus-one",
+   "performers": [
+    "world-minus-one"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dianna-jones",
+   "name": "Dianna Jones",
+   "key": "dianna-jones",
+   "performers": [
+    "dianna-jones"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:briggs-bluesbusters",
+   "name": "Briggs Bluesbusters",
+   "key": "briggs-bluesbusters",
+   "performers": [
+    "briggs-bluesbusters"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:meat-loaf",
+   "name": "Meat Loaf",
+   "key": "meat-loaf",
+   "performers": [
+    "meat-loaf"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:big-strong-men",
+   "name": "Big Strong Men",
+   "key": "big-strong-men",
+   "performers": [
+    "big-strong-men"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-nod",
+   "name": "The Nod",
+   "key": "the-nod",
+   "performers": [
+    "the-nod"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-sensationalists",
+   "name": "The Sensationalists",
+   "key": "the-sensationalists",
+   "performers": [
+    "the-sensationalists"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:pictures-of-then",
+   "name": "Pictures of Then",
+   "key": "pictures-of-then",
+   "performers": [
+    "pictures-of-then"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:worrier",
+   "name": "Worrier",
+   "key": "worrier",
+   "performers": [
+    "worrier"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-right-now",
+   "name": "The Right Now",
+   "key": "the-right-now",
+   "performers": [
+    "the-right-now"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:charles-walker-blues-band",
+   "name": "Charles Walker Blues Band",
+   "key": "charles-walker-blues-band",
+   "performers": [
+    "charles-walker-blues-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bel-airs",
+   "name": "Bel-Airs",
+   "key": "bel-airs",
+   "performers": [
+    "bel-airs"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:leroy-airmaster-with-greg-koch",
+   "name": "Leroy Airmaster with Greg Koch",
+   "key": "leroy-airmaster-with-greg-koch",
+   "performers": [
+    "leroy-airmaster-with-greg-koch"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jon-paris",
+   "name": "Jon Paris",
+   "key": "jon-paris",
+   "performers": [
+    "jon-paris"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:quinn-sullivan",
+   "name": "Quinn Sullivan",
+   "key": "quinn-sullivan",
+   "performers": [
+    "quinn-sullivan"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:buddy-guy",
+   "name": "Buddy Guy",
+   "key": "buddy-guy",
+   "performers": [
+    "buddy-guy"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dj-brian-redd",
+   "name": "DJ Brian Redd",
+   "key": "dj-brian-redd",
+   "performers": [
+    "dj-brian-redd"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dirty-boogie",
+   "name": "Dirty Boogie",
+   "key": "dirty-boogie",
+   "performers": [
+    "dirty-boogie"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hot-sauce",
+   "name": "Hot Sauce",
+   "key": "hot-sauce",
+   "performers": [
+    "hot-sauce"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-volunteers",
+   "name": "The Volunteers",
+   "key": "the-volunteers",
+   "performers": [
+    "the-volunteers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:animation",
+   "name": "Animation",
+   "key": "animation",
+   "performers": [
+    "animation"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:streetlife",
+   "name": "Streetlife",
+   "key": "streetlife",
+   "performers": [
+    "streetlife"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hall-and-oates",
+   "name": "Hall & Oates",
+   "key": "hall-and-oates",
+   "performers": [
+    "hall-and-oates"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:random-maxx",
+   "name": "Random Maxx",
+   "key": "random-maxx",
+   "performers": [
+    "random-maxx"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:rabid-aardvarks",
+   "name": "Rabid Aardvarks",
+   "key": "rabid-aardvarks",
+   "performers": [
+    "rabid-aardvarks"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-now",
+   "name": "The Now",
+   "key": "the-now",
+   "performers": [
+    "the-now"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-movement",
+   "name": "The Movement",
+   "key": "the-movement",
+   "performers": [
+    "the-movement"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:matisyahu",
+   "name": "Matisyahu",
+   "key": "matisyahu",
+   "performers": [
+    "matisyahu"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:elements-with-ellen-winter",
+   "name": "Elements with Ellen Winter",
+   "key": "elements-with-ellen-winter",
+   "performers": [
+    "elements-with-ellen-winter"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bob-kames-foundation",
+   "name": "Bob Kames Foundation",
+   "key": "bob-kames-foundation",
+   "performers": [
+    "bob-kames-foundation"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:michael-drake-and-the-no-tan-lines-band",
+   "name": "Michael Drake & the No Tan Lines Band",
+   "key": "michael-drake-and-the-no-tan-lines-band",
+   "performers": [
+    "michael-drake-and-the-no-tan-lines-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:all-star-superband",
+   "name": "All-Star Superband",
+   "key": "all-star-superband",
+   "performers": [
+    "all-star-superband"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:max-weinberg-experience",
+   "name": "Max Weinberg Experience",
+   "key": "max-weinberg-experience",
+   "performers": [
+    "max-weinberg-experience"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cold-spring-drive",
+   "name": "Cold Spring Drive",
+   "key": "cold-spring-drive",
+   "performers": [
+    "cold-spring-drive"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-van-gobots",
+   "name": "The van Gobots",
+   "key": "the-van-gobots",
+   "performers": [
+    "the-van-gobots"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-friendly-lens",
+   "name": "The Friendly Lens",
+   "key": "the-friendly-lens",
+   "performers": [
+    "the-friendly-lens"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ocean-grove",
+   "name": "Ocean Grove",
+   "key": "ocean-grove",
+   "performers": [
+    "ocean-grove"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:of-verona",
+   "name": "Of Verona",
+   "key": "of-verona",
+   "performers": [
+    "of-verona"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:saving-abel",
+   "name": "Saving Abel",
+   "key": "saving-abel",
+   "performers": [
+    "saving-abel"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:will-phalen-and-the-stereo-addicts",
+   "name": "Will Phalen & the Stereo Addicts",
+   "key": "will-phalen-and-the-stereo-addicts",
+   "performers": [
+    "will-phalen-and-the-stereo-addicts"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jerome-holloway",
+   "name": "Jerome Holloway",
+   "key": "jerome-holloway",
+   "performers": [
+    "jerome-holloway"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:lady-danville",
+   "name": "Lady Danville",
+   "key": "lady-danville",
+   "performers": [
+    "lady-danville"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:chamberlin",
+   "name": "Chamberlin",
+   "key": "chamberlin",
+   "performers": [
+    "chamberlin"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:matthew-mayfield",
+   "name": "Matthew Mayfield",
+   "key": "matthew-mayfield",
+   "performers": [
+    "matthew-mayfield"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:he-is-we",
+   "name": "He Is We",
+   "key": "he-is-we",
+   "performers": [
+    "he-is-we"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jack-s-mannequin",
+   "name": "Jack's Mannequin",
+   "key": "jack-s-mannequin",
+   "performers": [
+    "jack-s-mannequin"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kanye-west",
+   "name": "Kanye West",
+   "key": "kanye-west",
+   "performers": [
+    "kanye-west"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kid-cudi",
+   "name": "Kid Cudi",
+   "key": "kid-cudi",
+   "performers": [
+    "kid-cudi"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-jimmys",
+   "name": "The Jimmys",
+   "key": "the-jimmys",
+   "performers": [
+    "the-jimmys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:freddie-lee-band",
+   "name": "Freddie Lee Band",
+   "key": "freddie-lee-band",
+   "performers": [
+    "freddie-lee-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:soulfood",
+   "name": "Soulfood",
+   "key": "soulfood",
+   "performers": [
+    "soulfood"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:george-clinton",
+   "name": "George Clinton",
+   "key": "george-clinton",
+   "performers": [
+    "george-clinton"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:andrew-hawthorne-band",
+   "name": "Andrew Hawthorne Band",
+   "key": "andrew-hawthorne-band",
+   "performers": [
+    "andrew-hawthorne-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tony-memmel-and-his-band",
+   "name": "Tony Memmel & His Band",
+   "key": "tony-memmel-and-his-band",
+   "performers": [
+    "tony-memmel-and-his-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:wamsley",
+   "name": "Wamsley",
+   "key": "wamsley",
+   "performers": [
+    "wamsley"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:death-ships",
+   "name": "Death Ships",
+   "key": "death-ships",
+   "performers": [
+    "death-ships"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:vic-and-gab",
+   "name": "Vic and Gab",
+   "key": "vic-and-gab",
+   "performers": [
+    "vic-and-gab"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-jeanna-salzar-band",
+   "name": "The Jeanna Salzar Band",
+   "key": "the-jeanna-salzar-band",
+   "performers": [
+    "the-jeanna-salzar-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-band-chelli",
+   "name": "The Band Chelli",
+   "key": "the-band-chelli",
+   "performers": [
+    "the-band-chelli"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hounds-tooth",
+   "name": "Hounds Tooth",
+   "key": "hounds-tooth",
+   "performers": [
+    "hounds-tooth"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:pipe-circus",
+   "name": "Pipe Circus",
+   "key": "pipe-circus",
+   "performers": [
+    "pipe-circus"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:unwed-sailor",
+   "name": "Unwed Sailor",
+   "key": "unwed-sailor",
+   "performers": [
+    "unwed-sailor"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cory-chisel-and-the-wandering-sons",
+   "name": "Cory Chisel & the Wandering Sons",
+   "key": "cory-chisel-and-the-wandering-sons",
+   "performers": [
+    "cory-chisel-and-the-wandering-sons"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:owl-city",
+   "name": "Owl City",
+   "key": "owl-city",
+   "performers": [
+    "owl-city"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:pinstripe",
+   "name": "Pinstripe",
+   "key": "pinstripe",
+   "performers": [
+    "pinstripe"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sweet-tarts",
+   "name": "Sweet Tarts",
+   "key": "sweet-tarts",
+   "performers": [
+    "sweet-tarts"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:shattered",
+   "name": "Shattered",
+   "key": "shattered",
+   "performers": [
+    "shattered"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-unxpected",
+   "name": "The UnXpected",
+   "key": "the-unxpected",
+   "performers": [
+    "the-unxpected"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bad-boy",
+   "name": "Bad Boy",
+   "key": "bad-boy",
+   "performers": [
+    "bad-boy"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:r-e-o-speedwagon",
+   "name": "R.E.O. Speedwagon",
+   "key": "r-e-o-speedwagon",
+   "performers": [
+    "r-e-o-speedwagon"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:third-gear",
+   "name": "Third Gear",
+   "key": "third-gear",
+   "performers": [
+    "third-gear"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-heroes",
+   "name": "The Heroes",
+   "key": "the-heroes",
+   "performers": [
+    "the-heroes"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bascom-hill",
+   "name": "Bascom Hill",
+   "key": "bascom-hill",
+   "performers": [
+    "bascom-hill"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:company-of-thieves",
+   "name": "Company of Thieves",
+   "key": "company-of-thieves",
+   "performers": [
+    "company-of-thieves"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:better-than-ezra",
+   "name": "Better Than Ezra",
+   "key": "better-than-ezra",
+   "performers": [
+    "better-than-ezra"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:rachael-mae-featuring-the-southern-impact-band",
+   "name": "Rachael Mae featuring the Southern Impact Band",
+   "key": "rachael-mae-featuring-the-southern-impact-band",
+   "performers": [
+    "rachael-mae-featuring-the-southern-impact-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-blood-stones",
+   "name": "The Blood Stones",
+   "key": "the-blood-stones",
+   "performers": [
+    "the-blood-stones"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cathouse-drifters",
+   "name": "Cathouse Drifters",
+   "key": "cathouse-drifters",
+   "performers": [
+    "cathouse-drifters"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:liam-ford-band",
+   "name": "Liam Ford Band",
+   "key": "liam-ford-band",
+   "performers": [
+    "liam-ford-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:wanda-jackson",
+   "name": "Wanda Jackson",
+   "key": "wanda-jackson",
+   "performers": [
+    "wanda-jackson"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tim-stop",
+   "name": "Tim Stop",
+   "key": "tim-stop",
+   "performers": [
+    "tim-stop"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-rockford-mules",
+   "name": "The Rockford Mules",
+   "key": "the-rockford-mules",
+   "performers": [
+    "the-rockford-mules"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-london-souls",
+   "name": "The London Souls",
+   "key": "the-london-souls",
+   "performers": [
+    "the-london-souls"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-delta-routine",
+   "name": "The Delta Routine",
+   "key": "the-delta-routine",
+   "performers": [
+    "the-delta-routine"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:blackberry-smoke",
+   "name": "Blackberry Smoke",
+   "key": "blackberry-smoke",
+   "performers": [
+    "blackberry-smoke"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jackyl",
+   "name": "Jackyl",
+   "key": "jackyl",
+   "performers": [
+    "jackyl"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:pezzettino",
+   "name": "Pezzettino",
+   "key": "pezzettino",
+   "performers": [
+    "pezzettino"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:funeral-party",
+   "name": "Funeral Party",
+   "key": "funeral-party",
+   "performers": [
+    "funeral-party"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:toy",
+   "name": "Toy",
+   "key": "toy",
+   "performers": [
+    "toy"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:walk-the-moon",
+   "name": "Walk the Moon",
+   "key": "walk-the-moon",
+   "performers": [
+    "walk-the-moon"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:neon-trees",
+   "name": "Neon Trees",
+   "key": "neon-trees",
+   "performers": [
+    "neon-trees"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:panic-at-the-disco",
+   "name": "Panic! at the Disco",
+   "key": "panic-at-the-disco",
+   "performers": [
+    "panic-at-the-disco"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:toby-keith",
+   "name": "Toby Keith",
+   "key": "toby-keith",
+   "performers": [
+    "toby-keith"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:eric-church",
+   "name": "Eric Church",
+   "key": "eric-church",
+   "performers": [
+    "eric-church"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hell-on-heels",
+   "name": "Hell on Heels",
+   "key": "hell-on-heels",
+   "performers": [
+    "hell-on-heels"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:junk-male",
+   "name": "Junk Male",
+   "key": "junk-male",
+   "performers": [
+    "junk-male"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ken-saydak",
+   "name": "Ken Saydak",
+   "key": "ken-saydak",
+   "performers": [
+    "ken-saydak"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kids-these-days",
+   "name": "Kids These Days",
+   "key": "kids-these-days",
+   "performers": [
+    "kids-these-days"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:third-eye-blind",
+   "name": "Third Eye Blind",
+   "key": "third-eye-blind",
+   "performers": [
+    "third-eye-blind"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-berettas",
+   "name": "The Berettas",
+   "key": "the-berettas",
+   "performers": [
+    "the-berettas"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:trapper-schoepp-and-the-shades",
+   "name": "Trapper Schoepp & the Shades",
+   "key": "trapper-schoepp-and-the-shades",
+   "performers": [
+    "trapper-schoepp-and-the-shades"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:midnight-reruns",
+   "name": "Midnight Reruns",
+   "key": "midnight-reruns",
+   "performers": [
+    "midnight-reruns"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ikarus-down",
+   "name": "Ikarus Down",
+   "key": "ikarus-down",
+   "performers": [
+    "ikarus-down"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:nick-miller-and-the-neighbors",
+   "name": "Nick Miller and the Neighbors",
+   "key": "nick-miller-and-the-neighbors",
+   "performers": [
+    "nick-miller-and-the-neighbors"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:i-m-not-a-pilot",
+   "name": "I'm Not a Pilot",
+   "key": "i-m-not-a-pilot",
+   "performers": [
+    "i-m-not-a-pilot"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mojo-perry-band",
+   "name": "Mojo Perry Band",
+   "key": "mojo-perry-band",
+   "performers": [
+    "mojo-perry-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:perry-weber-and-the-devilles",
+   "name": "Perry Weber & the Devilles",
+   "key": "perry-weber-and-the-devilles",
+   "performers": [
+    "perry-weber-and-the-devilles"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:big-bob-and-the-ballroom-blitz-with-greg-koch",
+   "name": "Big Bob & the Ballroom Blitz with Greg Koch",
+   "key": "big-bob-and-the-ballroom-blitz-with-greg-koch",
+   "performers": [
+    "big-bob-and-the-ballroom-blitz-with-greg-koch"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:semi-twang",
+   "name": "Semi-Twang",
+   "key": "semi-twang",
+   "performers": [
+    "semi-twang"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:los-lonely-boys",
+   "name": "Los Lonely Boys",
+   "key": "los-lonely-boys",
+   "performers": [
+    "los-lonely-boys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:los-lobos",
+   "name": "Los Lobos",
+   "key": "los-lobos",
+   "performers": [
+    "los-lobos"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cross-county-junction",
+   "name": "Cross County Junction",
+   "key": "cross-county-junction",
+   "performers": [
+    "cross-county-junction"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:eddie-butts",
+   "name": "Eddie Butts",
+   "key": "eddie-butts",
+   "performers": [
+    "eddie-butts"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:doctor-woo",
+   "name": "Doctor Woo",
+   "key": "doctor-woo",
+   "performers": [
+    "doctor-woo"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:half-empty",
+   "name": "Half Empty",
+   "key": "half-empty",
+   "performers": [
+    "half-empty"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:stray-voltage",
+   "name": "Stray Voltage",
+   "key": "stray-voltage",
+   "performers": [
+    "stray-voltage"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bluehand",
+   "name": "Bluehand",
+   "key": "bluehand",
+   "performers": [
+    "bluehand"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:styx",
+   "name": "Styx",
+   "key": "styx",
+   "performers": [
+    "styx"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:joe-d-urso-and-stone-caravan",
+   "name": "Joe D'Urso & Stone Caravan",
+   "key": "joe-d-urso-and-stone-caravan",
+   "performers": [
+    "joe-d-urso-and-stone-caravan"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:your-villain-and-my-hero",
+   "name": "Your Villain & My Hero",
+   "key": "your-villain-and-my-hero",
+   "performers": [
+    "your-villain-and-my-hero"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dynasty-electric",
+   "name": "Dynasty Electric",
+   "key": "dynasty-electric",
+   "performers": [
+    "dynasty-electric"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:girl-talk",
+   "name": "Girl Talk",
+   "key": "girl-talk",
+   "performers": [
+    "girl-talk"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:aaron-williams-and-hoodoo",
+   "name": "Aaron Williams and Hoodoo",
+   "key": "aaron-williams-and-hoodoo",
+   "performers": [
+    "aaron-williams-and-hoodoo"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bobby-messano",
+   "name": "Bobby Messano",
+   "key": "bobby-messano",
+   "performers": [
+    "bobby-messano"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-original-hound-dog-band-reunion",
+   "name": "The Original Hound Dog Band Reunion",
+   "key": "the-original-hound-dog-band-reunion",
+   "performers": [
+    "the-original-hound-dog-band-reunion"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-original-ox-reunion",
+   "name": "The Original OX Reunion",
+   "key": "the-original-ox-reunion",
+   "performers": [
+    "the-original-ox-reunion"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:taj-mahal",
+   "name": "Taj Mahal",
+   "key": "taj-mahal",
+   "performers": [
+    "taj-mahal"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:billy-shakes",
+   "name": "Billy Shakes",
+   "key": "billy-shakes",
+   "performers": [
+    "billy-shakes"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:downstait",
+   "name": "Downstait",
+   "key": "downstait",
+   "performers": [
+    "downstait"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:an-early-ending",
+   "name": "An Early Ending",
+   "key": "an-early-ending",
+   "performers": [
+    "an-early-ending"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:picture-me-broken",
+   "name": "Picture Me Broken",
+   "key": "picture-me-broken",
+   "performers": [
+    "picture-me-broken"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:civil-twilight",
+   "name": "Civil Twilight",
+   "key": "civil-twilight",
+   "performers": [
+    "civil-twilight"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-red-jumpsuit-apparatus",
+   "name": "The Red Jumpsuit Apparatus",
+   "key": "the-red-jumpsuit-apparatus",
+   "performers": [
+    "the-red-jumpsuit-apparatus"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:old-junk",
+   "name": "Old Junk",
+   "key": "old-junk",
+   "performers": [
+    "old-junk"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:south-shores",
+   "name": "South Shores",
+   "key": "south-shores",
+   "performers": [
+    "south-shores"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:chasing-taylor",
+   "name": "Chasing Taylor",
+   "key": "chasing-taylor",
+   "performers": [
+    "chasing-taylor"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:knockout-kid",
+   "name": "Knockout Kid",
+   "key": "knockout-kid",
+   "performers": [
+    "knockout-kid"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:junior-doctor",
+   "name": "Junior Doctor",
+   "key": "junior-doctor",
+   "performers": [
+    "junior-doctor"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:after-midnight-project",
+   "name": "After Midnight Project",
+   "key": "after-midnight-project",
+   "performers": [
+    "after-midnight-project"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:anberlin",
+   "name": "Anberlin",
+   "key": "anberlin",
+   "performers": [
+    "anberlin"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jason-mraz",
+   "name": "Jason Mraz",
+   "key": "jason-mraz",
+   "performers": [
+    "jason-mraz"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:guster",
+   "name": "Guster",
+   "key": "guster",
+   "performers": [
+    "guster"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:this-is-energy",
+   "name": "This Is Energy",
+   "key": "this-is-energy",
+   "performers": [
+    "this-is-energy"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:slamabama",
+   "name": "Slamabama",
+   "key": "slamabama",
+   "performers": [
+    "slamabama"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kip-moore",
+   "name": "Kip Moore",
+   "key": "kip-moore",
+   "performers": [
+    "kip-moore"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tonight-the-city-skyline",
+   "name": "Tonight, the City Skyline",
+   "key": "tonight-the-city-skyline",
+   "performers": [
+    "tonight-the-city-skyline"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:disaster-march",
+   "name": "Disaster March",
+   "key": "disaster-march",
+   "performers": [
+    "disaster-march"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:trent-fox-and-the-tenants",
+   "name": "Trent Fox & the Tenants",
+   "key": "trent-fox-and-the-tenants",
+   "performers": [
+    "trent-fox-and-the-tenants"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:testa-rosa",
+   "name": "Testa Rosa",
+   "key": "testa-rosa",
+   "performers": [
+    "testa-rosa"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-danglers",
+   "name": "The Danglers",
+   "key": "the-danglers",
+   "performers": [
+    "the-danglers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-invaders",
+   "name": "The Invaders",
+   "key": "the-invaders",
+   "performers": [
+    "the-invaders"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:unity",
+   "name": "Unity",
+   "key": "unity",
+   "performers": [
+    "unity"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:in-black-and-white",
+   "name": "In Black & White",
+   "key": "in-black-and-white",
+   "performers": [
+    "in-black-and-white"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:roster-mccabe",
+   "name": "Roster McCabe",
+   "key": "roster-mccabe",
+   "performers": [
+    "roster-mccabe"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:stephen-marley",
+   "name": "Stephen Marley",
+   "key": "stephen-marley",
+   "performers": [
+    "stephen-marley"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:downtown-harrison",
+   "name": "Downtown Harrison",
+   "key": "downtown-harrison",
+   "performers": [
+    "downtown-harrison"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:marcel",
+   "name": "Marcel",
+   "key": "marcel",
+   "performers": [
+    "marcel"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:rhythm-kings",
+   "name": "Rhythm Kings",
+   "key": "rhythm-kings",
+   "performers": [
+    "rhythm-kings"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:separate-ways",
+   "name": "Separate Ways",
+   "key": "separate-ways",
+   "performers": [
+    "separate-ways"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:usaf-mid-america-starlifter",
+   "name": "USAF Mid-America Starlifter",
+   "key": "usaf-mid-america-starlifter",
+   "performers": [
+    "usaf-mid-america-starlifter"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:crossfire",
+   "name": "Crossfire",
+   "key": "crossfire",
+   "performers": [
+    "crossfire"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:glen-templeton",
+   "name": "Glen Templeton",
+   "key": "glen-templeton",
+   "performers": [
+    "glen-templeton"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:loretta-lynn",
+   "name": "Loretta Lynn",
+   "key": "loretta-lynn",
+   "performers": [
+    "loretta-lynn"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-personnel",
+   "name": "The Personnel",
+   "key": "the-personnel",
+   "performers": [
+    "the-personnel"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:grace-weber",
+   "name": "Grace Weber",
+   "key": "grace-weber",
+   "performers": [
+    "grace-weber"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:left-on-sunset",
+   "name": "Left on Sunset",
+   "key": "left-on-sunset",
+   "performers": [
+    "left-on-sunset"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jc-brooks-and-the-uptown-sound",
+   "name": "JC Brooks & the Uptown Sound",
+   "key": "jc-brooks-and-the-uptown-sound",
+   "performers": [
+    "jc-brooks-and-the-uptown-sound"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:fitz-and-the-tantrums",
+   "name": "Fitz & the Tantrums",
+   "key": "fitz-and-the-tantrums",
+   "performers": [
+    "fitz-and-the-tantrums"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:maroon-5",
+   "name": "Maroon 5",
+   "key": "maroon-5",
+   "performers": [
+    "maroon-5"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cadillac-pete-and-the-heat",
+   "name": "Cadillac Pete and the Heat",
+   "key": "cadillac-pete-and-the-heat",
+   "performers": [
+    "cadillac-pete-and-the-heat"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:andrew-gelles",
+   "name": "Andrew Gelles",
+   "key": "andrew-gelles",
+   "performers": [
+    "andrew-gelles"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:paul-cebar-and-the-milwaukee-sound",
+   "name": "Paul Cebar & the Milwaukee Sound",
+   "key": "paul-cebar-and-the-milwaukee-sound",
+   "performers": [
+    "paul-cebar-and-the-milwaukee-sound"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cowboy-mouth",
+   "name": "Cowboy Mouth",
+   "key": "cowboy-mouth",
+   "performers": [
+    "cowboy-mouth"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jayme-dawicki",
+   "name": "Jayme Dawicki",
+   "key": "jayme-dawicki",
+   "performers": [
+    "jayme-dawicki"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:pan-am",
+   "name": "Pan Am",
+   "key": "pan-am",
+   "performers": [
+    "pan-am"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dory-drive",
+   "name": "Dory Drive",
+   "key": "dory-drive",
+   "performers": [
+    "dory-drive"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:wheeliebar",
+   "name": "Wheeliebar",
+   "key": "wheeliebar",
+   "performers": [
+    "wheeliebar"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:greek-fire",
+   "name": "Greek Fire",
+   "key": "greek-fire",
+   "performers": [
+    "greek-fire"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hinder",
+   "name": "Hinder",
+   "key": "hinder",
+   "performers": [
+    "hinder"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:nate-moralez",
+   "name": "Nate Moralez",
+   "key": "nate-moralez",
+   "performers": [
+    "nate-moralez"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:infanttree",
+   "name": "Infanttree",
+   "key": "infanttree",
+   "performers": [
+    "infanttree"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:nicole-atkins",
+   "name": "Nicole Atkins",
+   "key": "nicole-atkins",
+   "performers": [
+    "nicole-atkins"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:triggers",
+   "name": "Triggers",
+   "key": "triggers",
+   "performers": [
+    "triggers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sleeper-agent",
+   "name": "Sleeper Agent",
+   "key": "sleeper-agent",
+   "performers": [
+    "sleeper-agent"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:100-monkeys",
+   "name": "100 Monkeys",
+   "key": "100-monkeys",
+   "performers": [
+    "100-monkeys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-airborne-toxic-event",
+   "name": "The Airborne Toxic Event",
+   "key": "the-airborne-toxic-event",
+   "performers": [
+    "the-airborne-toxic-event"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kid-rock",
+   "name": "Kid Rock",
+   "key": "kid-rock",
+   "performers": [
+    "kid-rock"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sheryl-crow",
+   "name": "Sheryl Crow",
+   "key": "sheryl-crow",
+   "performers": [
+    "sheryl-crow"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:leroy-powell-and-the-messengers",
+   "name": "LeRoy Powell & the Messengers",
+   "key": "leroy-powell-and-the-messengers",
+   "performers": [
+    "leroy-powell-and-the-messengers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-imperial",
+   "name": "The Imperial",
+   "key": "the-imperial",
+   "performers": [
+    "the-imperial"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bronze-radio-return",
+   "name": "Bronze Radio Return",
+   "key": "bronze-radio-return",
+   "performers": [
+    "bronze-radio-return"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:everest",
+   "name": "Everest",
+   "key": "everest",
+   "performers": [
+    "everest"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-ike-reilly-assassination",
+   "name": "The Ike Reilly Assassination",
+   "key": "the-ike-reilly-assassination",
+   "performers": [
+    "the-ike-reilly-assassination"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:alejandro-escovedo",
+   "name": "Alejandro Escovedo",
+   "key": "alejandro-escovedo",
+   "performers": [
+    "alejandro-escovedo"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-jayhawks",
+   "name": "The Jayhawks",
+   "key": "the-jayhawks",
+   "performers": [
+    "the-jayhawks"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-vitrolum-republic",
+   "name": "The Vitrolum Republic",
+   "key": "the-vitrolum-republic",
+   "performers": [
+    "the-vitrolum-republic"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:paper-thick-walls",
+   "name": "Paper Thick Walls",
+   "key": "paper-thick-walls",
+   "performers": [
+    "paper-thick-walls"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:me-and-my-arrow",
+   "name": "Me and My Arrow",
+   "key": "me-and-my-arrow",
+   "performers": [
+    "me-and-my-arrow"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:crooked-keys",
+   "name": "Crooked Keys",
+   "key": "crooked-keys",
+   "performers": [
+    "crooked-keys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:union-pulse",
+   "name": "Union Pulse",
+   "key": "union-pulse",
+   "performers": [
+    "union-pulse"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-uptown-savages",
+   "name": "The Uptown Savages",
+   "key": "the-uptown-savages",
+   "performers": [
+    "the-uptown-savages"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:people-of-the-glass-house",
+   "name": "People of the Glass House",
+   "key": "people-of-the-glass-house",
+   "performers": [
+    "people-of-the-glass-house"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:rosewood-and-steel",
+   "name": "Rosewood and Steel",
+   "key": "rosewood-and-steel",
+   "performers": [
+    "rosewood-and-steel"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:steez",
+   "name": "Steez",
+   "key": "steez",
+   "performers": [
+    "steez"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:de-la-buena",
+   "name": "De La Buena",
+   "key": "de-la-buena",
+   "performers": [
+    "de-la-buena"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:nikhil-korula-band",
+   "name": "Nikhil Korula Band",
+   "key": "nikhil-korula-band",
+   "performers": [
+    "nikhil-korula-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ben-harper",
+   "name": "Ben Harper",
+   "key": "ben-harper",
+   "performers": [
+    "ben-harper"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:spoiled-rotten",
+   "name": "Spoiled Rotten",
+   "key": "spoiled-rotten",
+   "performers": [
+    "spoiled-rotten"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:5-card-studs",
+   "name": "5 Card Studs",
+   "key": "5-card-studs",
+   "performers": [
+    "5-card-studs"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:halfway-jane",
+   "name": "Halfway Jane",
+   "key": "halfway-jane",
+   "performers": [
+    "halfway-jane"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sigmund-snopek",
+   "name": "Sigmund Snopek",
+   "key": "sigmund-snopek",
+   "performers": [
+    "sigmund-snopek"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:peter-mac-band",
+   "name": "Peter Mac Band",
+   "key": "peter-mac-band",
+   "performers": [
+    "peter-mac-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:u2-zoo",
+   "name": "U2 Zoo",
+   "key": "u2-zoo",
+   "performers": [
+    "u2-zoo"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:blue-oyster-cult",
+   "name": "Blue Oyster Cult",
+   "key": "blue-oyster-cult",
+   "performers": [
+    "blue-oyster-cult"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:caught-looking",
+   "name": "Caught Looking",
+   "key": "caught-looking",
+   "performers": [
+    "caught-looking"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:a-thousand-july-s-pretty-pretty",
+   "name": "A Thousand July's / Pretty Pretty",
+   "key": "a-thousand-july-s-pretty-pretty",
+   "performers": [
+    "a-thousand-july-s-pretty-pretty"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:shinobi-ninja",
+   "name": "Shinobi Ninja",
+   "key": "shinobi-ninja",
+   "performers": [
+    "shinobi-ninja"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:flatfood-56",
+   "name": "Flatfood 56",
+   "key": "flatfood-56",
+   "performers": [
+    "flatfood-56"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:rise-against",
+   "name": "Rise Against",
+   "key": "rise-against",
+   "performers": [
+    "rise-against"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:berlin",
+   "name": "Berlin",
+   "key": "berlin",
+   "performers": [
+    "berlin"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:h2-oh",
+   "name": "h2-OH",
+   "key": "h2-oh",
+   "performers": [
+    "h2-oh"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:willy-porter",
+   "name": "Willy Porter",
+   "key": "willy-porter",
+   "performers": [
+    "willy-porter"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:don-felder",
+   "name": "Don Felder",
+   "key": "don-felder",
+   "performers": [
+    "don-felder"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:john-kocher",
+   "name": "John Kocher",
+   "key": "john-kocher",
+   "performers": [
+    "john-kocher"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:slo-fi",
+   "name": "Slo-Fi",
+   "key": "slo-fi",
+   "performers": [
+    "slo-fi"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:egypt-central",
+   "name": "Egypt Central",
+   "key": "egypt-central",
+   "performers": [
+    "egypt-central"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tfmw",
+   "name": "TFMW",
+   "key": "tfmw",
+   "performers": [
+    "tfmw"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:urge-overkill",
+   "name": "Urge Overkill",
+   "key": "urge-overkill",
+   "performers": [
+    "urge-overkill"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:fuel",
+   "name": "Fuel",
+   "key": "fuel",
+   "performers": [
+    "fuel"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mary-karlzen",
+   "name": "Mary Karlzen",
+   "key": "mary-karlzen",
+   "performers": [
+    "mary-karlzen"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tyler-shea",
+   "name": "Tyler Shea",
+   "key": "tyler-shea",
+   "performers": [
+    "tyler-shea"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:juniper-tar",
+   "name": "Juniper Tar",
+   "key": "juniper-tar",
+   "performers": [
+    "juniper-tar"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:vanity-theft",
+   "name": "Vanity Theft",
+   "key": "vanity-theft",
+   "performers": [
+    "vanity-theft"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ume",
+   "name": "Ume",
+   "key": "ume",
+   "performers": [
+    "ume"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:smoking-popes",
+   "name": "Smoking Popes",
+   "key": "smoking-popes",
+   "performers": [
+    "smoking-popes"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:taking-back-sunday",
+   "name": "Taking Back Sunday",
+   "key": "taking-back-sunday",
+   "performers": [
+    "taking-back-sunday"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:def-leppard",
+   "name": "Def Leppard",
+   "key": "def-leppard",
+   "performers": [
+    "def-leppard"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:heart",
+   "name": "Heart",
+   "key": "heart",
+   "performers": [
+    "heart"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:radio-disney-road-crew",
+   "name": "Radio Disney Road Crew",
+   "key": "radio-disney-road-crew",
+   "performers": [
+    "radio-disney-road-crew"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:meantooth-grin",
+   "name": "Meantooth Grin",
+   "key": "meantooth-grin",
+   "performers": [
+    "meantooth-grin"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ras-movement",
+   "name": "RAS Movement",
+   "key": "ras-movement",
+   "performers": [
+    "ras-movement"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kojo",
+   "name": "Kojo",
+   "key": "kojo",
+   "performers": [
+    "kojo"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-wailers",
+   "name": "The Wailers",
+   "key": "the-wailers",
+   "performers": [
+    "the-wailers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:10-paces-fire",
+   "name": "10 Paces, Fire",
+   "key": "10-paces-fire",
+   "performers": [
+    "10-paces-fire"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:greatest-lakes",
+   "name": "Greatest Lakes",
+   "key": "greatest-lakes",
+   "performers": [
+    "greatest-lakes"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sleepcomesdown",
+   "name": "sleepcomesdown",
+   "key": "sleepcomesdown",
+   "performers": [
+    "sleepcomesdown"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:elusive-parellelograms",
+   "name": "elusive Parellelograms",
+   "key": "elusive-parellelograms",
+   "performers": [
+    "elusive-parellelograms"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:faux-fir",
+   "name": "Faux Fir",
+   "key": "faux-fir",
+   "performers": [
+    "faux-fir"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-fatty-acids",
+   "name": "The Fatty Acids",
+   "key": "the-fatty-acids",
+   "performers": [
+    "the-fatty-acids"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:alania-taylor",
+   "name": "Alania Taylor",
+   "key": "alania-taylor",
+   "performers": [
+    "alania-taylor"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:reverend-raven-and-the-chain-smokin-altar-boys",
+   "name": "Reverend Raven & the Chain Smokin' Altar Boys",
+   "key": "reverend-raven-and-the-chain-smokin-altar-boys",
+   "performers": [
+    "reverend-raven-and-the-chain-smokin-altar-boys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:growing-nation",
+   "name": "Growing Nation",
+   "key": "growing-nation",
+   "performers": [
+    "growing-nation"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:que-b-i-l-l-a-h",
+   "name": "Que B.I.L.L.A.H.",
+   "key": "que-b-i-l-l-a-h",
+   "performers": [
+    "que-b-i-l-l-a-h"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kid-cut-up-and-dj-madhatter",
+   "name": "Kid Cut Up & DJ Madhatter",
+   "key": "kid-cut-up-and-dj-madhatter",
+   "performers": [
+    "kid-cut-up-and-dj-madhatter"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:prophetic",
+   "name": "Prophetic",
+   "key": "prophetic",
+   "performers": [
+    "prophetic"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:wiz-khalifa",
+   "name": "Wiz Khalifa",
+   "key": "wiz-khalifa",
+   "performers": [
+    "wiz-khalifa"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:joe-hite",
+   "name": "Joe Hite",
+   "key": "joe-hite",
+   "performers": [
+    "joe-hite"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-crisis",
+   "name": "The Crisis",
+   "key": "the-crisis",
+   "performers": [
+    "the-crisis"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-joe-schueller-band",
+   "name": "The Joe Schueller Band",
+   "key": "the-joe-schueller-band",
+   "performers": [
+    "the-joe-schueller-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:king-of-clubs",
+   "name": "King of Clubs",
+   "key": "king-of-clubs",
+   "performers": [
+    "king-of-clubs"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:volume-4",
+   "name": "Volume 4",
+   "key": "volume-4",
+   "performers": [
+    "volume-4"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cherry-pie",
+   "name": "Cherry Pie",
+   "key": "cherry-pie",
+   "performers": [
+    "cherry-pie"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cinderella",
+   "name": "Cinderella",
+   "key": "cinderella",
+   "performers": [
+    "cinderella"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-presidents",
+   "name": "The Presidents",
+   "key": "the-presidents",
+   "performers": [
+    "the-presidents"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:daisy-chain",
+   "name": "Daisy Chain",
+   "key": "daisy-chain",
+   "performers": [
+    "daisy-chain"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:led-zeppelin-2",
+   "name": "Led Zeppelin 2",
+   "key": "led-zeppelin-2",
+   "performers": [
+    "led-zeppelin-2"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:greg-koch",
+   "name": "Greg Koch",
+   "key": "greg-koch",
+   "performers": [
+    "greg-koch"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:paul-rodgers",
+   "name": "Paul Rodgers",
+   "key": "paul-rodgers",
+   "performers": [
+    "paul-rodgers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:joe-2-0",
+   "name": "Joe 2.0",
+   "key": "joe-2-0",
+   "performers": [
+    "joe-2-0"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:wade-fernandez",
+   "name": "Wade Fernandez",
+   "key": "wade-fernandez",
+   "performers": [
+    "wade-fernandez"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:october-soul",
+   "name": "October Soul",
+   "key": "october-soul",
+   "performers": [
+    "october-soul"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:indigenous",
+   "name": "Indigenous",
+   "key": "indigenous",
+   "performers": [
+    "indigenous"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:screamin-cucumbers",
+   "name": "Screamin' Cucumbers",
+   "key": "screamin-cucumbers",
+   "performers": [
+    "screamin-cucumbers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-action-blast",
+   "name": "The Action Blast",
+   "key": "the-action-blast",
+   "performers": [
+    "the-action-blast"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:future-leaders-of-the-world",
+   "name": "Future Leaders of the World",
+   "key": "future-leaders-of-the-world",
+   "performers": [
+    "future-leaders-of-the-world"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:emphatic",
+   "name": "Emphatic",
+   "key": "emphatic",
+   "performers": [
+    "emphatic"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:my-darkest-days",
+   "name": "My Darkest Days",
+   "key": "my-darkest-days",
+   "performers": [
+    "my-darkest-days"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:doug-kroening-and-the-railers",
+   "name": "Doug Kroening and the Railers",
+   "key": "doug-kroening-and-the-railers",
+   "performers": [
+    "doug-kroening-and-the-railers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:machine-22",
+   "name": "Machine 22",
+   "key": "machine-22",
+   "performers": [
+    "machine-22"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:finish-ticket",
+   "name": "Finish Ticket",
+   "key": "finish-ticket",
+   "performers": [
+    "finish-ticket"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bird-by-bird",
+   "name": "Bird By Bird",
+   "key": "bird-by-bird",
+   "performers": [
+    "bird-by-bird"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:makeshift-prodigy",
+   "name": "Makeshift Prodigy",
+   "key": "makeshift-prodigy",
+   "performers": [
+    "makeshift-prodigy"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:young-the-giant",
+   "name": "Young the Giant",
+   "key": "young-the-giant",
+   "performers": [
+    "young-the-giant"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:switchfoot",
+   "name": "Switchfoot",
+   "key": "switchfoot",
+   "performers": [
+    "switchfoot"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-black-keys",
+   "name": "The Black Keys",
+   "key": "the-black-keys",
+   "performers": [
+    "the-black-keys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cage-the-elephant",
+   "name": "Cage the Elephant",
+   "key": "cage-the-elephant",
+   "performers": [
+    "cage-the-elephant"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:florence-the-machine",
+   "name": "Florence + the Machine",
+   "key": "florence-the-machine",
+   "performers": [
+    "florence-the-machine"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:crash",
+   "name": "Crash",
+   "key": "crash",
+   "performers": [
+    "crash"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sonic-circus",
+   "name": "Sonic Circus",
+   "key": "sonic-circus",
+   "performers": [
+    "sonic-circus"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:alter-ego",
+   "name": "Alter-Ego",
+   "key": "alter-ego",
+   "performers": [
+    "alter-ego"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:slumpbuster-featuring-kb",
+   "name": "Slumpbuster Featuring KB",
+   "key": "slumpbuster-featuring-kb",
+   "performers": [
+    "slumpbuster-featuring-kb"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:brett-eldredge",
+   "name": "Brett Eldredge",
+   "key": "brett-eldredge",
+   "performers": [
+    "brett-eldredge"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sophie-s-choir",
+   "name": "Sophie's Choir",
+   "key": "sophie-s-choir",
+   "performers": [
+    "sophie-s-choir"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:danny-gokey",
+   "name": "Danny Gokey",
+   "key": "danny-gokey",
+   "performers": [
+    "danny-gokey"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-form",
+   "name": "The Form",
+   "key": "the-form",
+   "performers": [
+    "the-form"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kinetic",
+   "name": "Kinetic",
+   "key": "kinetic",
+   "performers": [
+    "kinetic"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:burgundy-tires",
+   "name": "Burgundy Tires",
+   "key": "burgundy-tires",
+   "performers": [
+    "burgundy-tires"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mike-droho-and-the-compass-rose",
+   "name": "Mike Droho & the Compass Rose",
+   "key": "mike-droho-and-the-compass-rose",
+   "performers": [
+    "mike-droho-and-the-compass-rose"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:blake-thomas-and-josh-harty",
+   "name": "Blake Thomas & Josh Harty",
+   "key": "blake-thomas-and-josh-harty",
+   "performers": [
+    "blake-thomas-and-josh-harty"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:brighton-ma",
+   "name": "Brighton, MA",
+   "key": "brighton-ma",
+   "performers": [
+    "brighton-ma"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:maple-road-blues-band",
+   "name": "Maple Road Blues Band",
+   "key": "maple-road-blues-band",
+   "performers": [
+    "maple-road-blues-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tweed-funk",
+   "name": "Tweed Funk",
+   "key": "tweed-funk",
+   "performers": [
+    "tweed-funk"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:davis-family",
+   "name": "Davis Family",
+   "key": "davis-family",
+   "performers": [
+    "davis-family"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:terry-sims",
+   "name": "Terry Sims",
+   "key": "terry-sims",
+   "performers": [
+    "terry-sims"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:morris-day-and-the-time",
+   "name": "Morris Day & the Time",
+   "key": "morris-day-and-the-time",
+   "performers": [
+    "morris-day-and-the-time"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:modern-giants",
+   "name": "Modern Giants",
+   "key": "modern-giants",
+   "performers": [
+    "modern-giants"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:old-mil",
+   "name": "Old Mil",
+   "key": "old-mil",
+   "performers": [
+    "old-mil"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:superfly",
+   "name": "SuperFly",
+   "key": "superfly",
+   "performers": [
+    "superfly"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:category-x",
+   "name": "Category X",
+   "key": "category-x",
+   "performers": [
+    "category-x"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:billy-bon-scott",
+   "name": "Billy Bon Scott",
+   "key": "billy-bon-scott",
+   "performers": [
+    "billy-bon-scott"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:no-quarter",
+   "name": "No Quarter",
+   "key": "no-quarter",
+   "performers": [
+    "no-quarter"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:peter-frampton",
+   "name": "Peter Frampton",
+   "key": "peter-frampton",
+   "performers": [
+    "peter-frampton"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:stoneship-eden",
+   "name": "Stoneship Eden",
+   "key": "stoneship-eden",
+   "performers": [
+    "stoneship-eden"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:76-juliet",
+   "name": "76 Juliet",
+   "key": "76-juliet",
+   "performers": [
+    "76-juliet"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:scott-e-berendt-and-the-us-project",
+   "name": "Scott E. Berendt & the US Project",
+   "key": "scott-e-berendt-and-the-us-project",
+   "performers": [
+    "scott-e-berendt-and-the-us-project"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:michael-mcdermott",
+   "name": "Michael McDermott",
+   "key": "michael-mcdermott",
+   "performers": [
+    "michael-mcdermott"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jonathan-tyler-and-the-northern-lights",
+   "name": "Jonathan Tyler & the Northern Lights",
+   "key": "jonathan-tyler-and-the-northern-lights",
+   "performers": [
+    "jonathan-tyler-and-the-northern-lights"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:o-a-r",
+   "name": "O.A.R.",
+   "key": "o-a-r",
+   "performers": [
+    "o-a-r"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sling-blade",
+   "name": "Sling Blade",
+   "key": "sling-blade",
+   "performers": [
+    "sling-blade"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:miss-shanna-jackson-project",
+   "name": "Miss Shanna Jackson Project",
+   "key": "miss-shanna-jackson-project",
+   "performers": [
+    "miss-shanna-jackson-project"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:christopher-s-project",
+   "name": "Christopher's Project",
+   "key": "christopher-s-project",
+   "performers": [
+    "christopher-s-project"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-tempters",
+   "name": "The Tempters",
+   "key": "the-tempters",
+   "performers": [
+    "the-tempters"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-spinners",
+   "name": "The Spinners",
+   "key": "the-spinners",
+   "performers": [
+    "the-spinners"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:red-light-saints",
+   "name": "Red Light Saints",
+   "key": "red-light-saints",
+   "performers": [
+    "red-light-saints"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:20-reasons-taken",
+   "name": "20 Reasons Taken",
+   "key": "20-reasons-taken",
+   "performers": [
+    "20-reasons-taken"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:litmus-vinyl",
+   "name": "Litmus Vinyl",
+   "key": "litmus-vinyl",
+   "performers": [
+    "litmus-vinyl"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:soil",
+   "name": "Soil",
+   "key": "soil",
+   "performers": [
+    "soil"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:me-talk-pretty",
+   "name": "Me Talk Pretty",
+   "key": "me-talk-pretty",
+   "performers": [
+    "me-talk-pretty"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sick-puppies",
+   "name": "Sick Puppies",
+   "key": "sick-puppies",
+   "performers": [
+    "sick-puppies"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ryan-mcintyre",
+   "name": "Ryan McIntyre",
+   "key": "ryan-mcintyre",
+   "performers": [
+    "ryan-mcintyre"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:honor-by-august",
+   "name": "Honor By August",
+   "key": "honor-by-august",
+   "performers": [
+    "honor-by-august"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:shirock",
+   "name": "Shirock",
+   "key": "shirock",
+   "performers": [
+    "shirock"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:republic-of-letters",
+   "name": "Republic of Letters",
+   "key": "republic-of-letters",
+   "performers": [
+    "republic-of-letters"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:fools-for-rowan",
+   "name": "Fools for Rowan",
+   "key": "fools-for-rowan",
+   "performers": [
+    "fools-for-rowan"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tonic",
+   "name": "Tonic",
+   "key": "tonic",
+   "performers": [
+    "tonic"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:katy-perry",
+   "name": "Katy Perry",
+   "key": "katy-perry",
+   "performers": [
+    "katy-perry"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:marina-and-the-diamonds",
+   "name": "Marina & the Diamonds",
+   "key": "marina-and-the-diamonds",
+   "performers": [
+    "marina-and-the-diamonds"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:musical-infinity",
+   "name": "Musical Infinity",
+   "key": "musical-infinity",
+   "performers": [
+    "musical-infinity"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:midnight-groove",
+   "name": "Midnight Groove",
+   "key": "midnight-groove",
+   "performers": [
+    "midnight-groove"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cincere",
+   "name": "Cincere",
+   "key": "cincere",
+   "performers": [
+    "cincere"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kings-go-forth",
+   "name": "Kings Go Forth",
+   "key": "kings-go-forth",
+   "performers": [
+    "kings-go-forth"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:musiq-soulchild",
+   "name": "Musiq Soulchild",
+   "key": "musiq-soulchild",
+   "performers": [
+    "musiq-soulchild"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:el-valiente",
+   "name": "El Valiente",
+   "key": "el-valiente",
+   "performers": [
+    "el-valiente"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:scarlet-escape",
+   "name": "Scarlet Escape",
+   "key": "scarlet-escape",
+   "performers": [
+    "scarlet-escape"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sunday-flood",
+   "name": "Sunday Flood",
+   "key": "sunday-flood",
+   "performers": [
+    "sunday-flood"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:revision-text",
+   "name": "Revision Text",
+   "key": "revision-text",
+   "performers": [
+    "revision-text"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-melismatics",
+   "name": "The Melismatics",
+   "key": "the-melismatics",
+   "performers": [
+    "the-melismatics"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mark-mallman",
+   "name": "Mark Mallman",
+   "key": "mark-mallman",
+   "performers": [
+    "mark-mallman"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cooperbox",
+   "name": "Cooperbox",
+   "key": "cooperbox",
+   "performers": [
+    "cooperbox"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:new-dog-trick",
+   "name": "New Dog Trick",
+   "key": "new-dog-trick",
+   "performers": [
+    "new-dog-trick"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:something-to-do",
+   "name": "Something to Do",
+   "key": "something-to-do",
+   "performers": [
+    "something-to-do"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sam-roberts-band",
+   "name": "Sam Roberts Band",
+   "key": "sam-roberts-band",
+   "performers": [
+    "sam-roberts-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:old-97-s",
+   "name": "Old 97's",
+   "key": "old-97-s",
+   "performers": [
+    "old-97-s"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:g-love-and-special-sauce",
+   "name": "G. Love & Special Sauce",
+   "key": "g-love-and-special-sauce",
+   "performers": [
+    "g-love-and-special-sauce"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mirage",
+   "name": "Mirage",
+   "key": "mirage",
+   "performers": [
+    "mirage"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cold-sweat-and-the-brew-city-horns",
+   "name": "Cold Sweat & the Brew City Horns",
+   "key": "cold-sweat-and-the-brew-city-horns",
+   "performers": [
+    "cold-sweat-and-the-brew-city-horns"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:joe-lucchesi",
+   "name": "Joe Lucchesi",
+   "key": "joe-lucchesi",
+   "performers": [
+    "joe-lucchesi"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:brother-louie",
+   "name": "Brother Louie",
+   "key": "brother-louie",
+   "performers": [
+    "brother-louie"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:johnny-wad",
+   "name": "Johnny Wad",
+   "key": "johnny-wad",
+   "performers": [
+    "johnny-wad"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:db-bryant",
+   "name": "DB Bryant",
+   "key": "db-bryant",
+   "performers": [
+    "db-bryant"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kansas",
+   "name": "Kansas",
+   "key": "kansas",
+   "performers": [
+    "kansas"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hoi-polloi",
+   "name": "Hoi Polloi",
+   "key": "hoi-polloi",
+   "performers": [
+    "hoi-polloi"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:speakeasy",
+   "name": "Speakeasy",
+   "key": "speakeasy",
+   "performers": [
+    "speakeasy"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mighty-blue-kings",
+   "name": "Mighty Blue Kings",
+   "key": "mighty-blue-kings",
+   "performers": [
+    "mighty-blue-kings"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:here-come-the-mummies",
+   "name": "Here Come the Mummies",
+   "key": "here-come-the-mummies",
+   "performers": [
+    "here-come-the-mummies"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:michael-franti",
+   "name": "Michael Franti",
+   "key": "michael-franti",
+   "performers": [
+    "michael-franti"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:acoustix",
+   "name": "Acoustix",
+   "key": "acoustix",
+   "performers": [
+    "acoustix"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:boney-fingers",
+   "name": "Boney Fingers",
+   "key": "boney-fingers",
+   "performers": [
+    "boney-fingers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mike-mangione-and-the-union",
+   "name": "Mike Mangione & the Union",
+   "key": "mike-mangione-and-the-union",
+   "performers": [
+    "mike-mangione-and-the-union"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:moreland-and-arbuckle",
+   "name": "Moreland & Arbuckle",
+   "key": "moreland-and-arbuckle",
+   "performers": [
+    "moreland-and-arbuckle"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:yonder-mountain-string-band",
+   "name": "Yonder Mountain String Band",
+   "key": "yonder-mountain-string-band",
+   "performers": [
+    "yonder-mountain-string-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-air-on-everest",
+   "name": "The Air on Everest",
+   "key": "the-air-on-everest",
+   "performers": [
+    "the-air-on-everest"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:locksley",
+   "name": "Locksley",
+   "key": "locksley",
+   "performers": [
+    "locksley"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:holding-mercury",
+   "name": "Holding Mercury",
+   "key": "holding-mercury",
+   "performers": [
+    "holding-mercury"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bellevue-suite",
+   "name": "Bellevue Suite",
+   "key": "bellevue-suite",
+   "performers": [
+    "bellevue-suite"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:pop-evil",
+   "name": "Pop Evil",
+   "key": "pop-evil",
+   "performers": [
+    "pop-evil"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:finger-eleven",
+   "name": "Finger Eleven",
+   "key": "finger-eleven",
+   "performers": [
+    "finger-eleven"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:alison-scott",
+   "name": "Alison Scott",
+   "key": "alison-scott",
+   "performers": [
+    "alison-scott"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:selena-garcia",
+   "name": "Selena Garcia",
+   "key": "selena-garcia",
+   "performers": [
+    "selena-garcia"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:kingsfoil",
+   "name": "Kingsfoil",
+   "key": "kingsfoil",
+   "performers": [
+    "kingsfoil"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-green-children",
+   "name": "The Green Children",
+   "key": "the-green-children",
+   "performers": [
+    "the-green-children"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-wildbirds",
+   "name": "The Wildbirds",
+   "key": "the-wildbirds",
+   "performers": [
+    "the-wildbirds"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:edward-sharpe-and-the-magnetic-zeroes",
+   "name": "Edward Sharpe & the Magnetic Zeroes",
+   "key": "edward-sharpe-and-the-magnetic-zeroes",
+   "performers": [
+    "edward-sharpe-and-the-magnetic-zeroes"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jason-aldean",
+   "name": "Jason Aldean",
+   "key": "jason-aldean",
+   "performers": [
+    "jason-aldean"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:chris-young",
+   "name": "Chris Young",
+   "key": "chris-young",
+   "performers": [
+    "chris-young"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:thompson-station",
+   "name": "Thompson Station",
+   "key": "thompson-station",
+   "performers": [
+    "thompson-station"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:52nd-st",
+   "name": "52nd St.",
+   "key": "52nd-st",
+   "performers": [
+    "52nd-st"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ryan-sallis",
+   "name": "Ryan Sallis",
+   "key": "ryan-sallis",
+   "performers": [
+    "ryan-sallis"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:malea-mcguinness",
+   "name": "Malea McGuinness",
+   "key": "malea-mcguinness",
+   "performers": [
+    "malea-mcguinness"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:parachute",
+   "name": "Parachute",
+   "key": "parachute",
+   "performers": [
+    "parachute"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:michelle-branch",
+   "name": "Michelle Branch",
+   "key": "michelle-branch",
+   "performers": [
+    "michelle-branch"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-gufs",
+   "name": "The Gufs",
+   "key": "the-gufs",
+   "performers": [
+    "the-gufs"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:land-of-vandal",
+   "name": "Land of Vandal",
+   "key": "land-of-vandal",
+   "performers": [
+    "land-of-vandal"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:maudlin",
+   "name": "Maudlin",
+   "key": "maudlin",
+   "performers": [
+    "maudlin"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-andes",
+   "name": "The Andes",
+   "key": "the-andes",
+   "performers": [
+    "the-andes"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:spiral-trance",
+   "name": "Spiral Trance",
+   "key": "spiral-trance",
+   "performers": [
+    "spiral-trance"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:group-of-the-altos",
+   "name": "Group of the Altos",
+   "key": "group-of-the-altos",
+   "performers": [
+    "group-of-the-altos"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:john-the-savage",
+   "name": "John the Savage",
+   "key": "john-the-savage",
+   "performers": [
+    "john-the-savage"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:siren",
+   "name": "Siren",
+   "key": "siren",
+   "performers": [
+    "siren"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sandcarvers",
+   "name": "Sandcarvers",
+   "key": "sandcarvers",
+   "performers": [
+    "sandcarvers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:gaelic-storm",
+   "name": "Gaelic Storm",
+   "key": "gaelic-storm",
+   "performers": [
+    "gaelic-storm"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:whiskey-of-the-damned",
+   "name": "Whiskey of the Damned",
+   "key": "whiskey-of-the-damned",
+   "performers": [
+    "whiskey-of-the-damned"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dropkick-murphys",
+   "name": "Dropkick Murphys",
+   "key": "dropkick-murphys",
+   "performers": [
+    "dropkick-murphys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:shameless",
+   "name": "Shameless",
+   "key": "shameless",
+   "performers": [
+    "shameless"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-toys",
+   "name": "The Toys",
+   "key": "the-toys",
+   "performers": [
+    "the-toys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:whiskey-belles",
+   "name": "Whiskey Belles",
+   "key": "whiskey-belles",
+   "performers": [
+    "whiskey-belles"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mark-shurilla-and-the-greatest-hits",
+   "name": "Mark Shurilla and the Greatest Hits",
+   "key": "mark-shurilla-and-the-greatest-hits",
+   "performers": [
+    "mark-shurilla-and-the-greatest-hits"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tim-castle-and-young-southern",
+   "name": "Tim Castle & Young Southern",
+   "key": "tim-castle-and-young-southern",
+   "performers": [
+    "tim-castle-and-young-southern"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:southbound",
+   "name": "Southbound",
+   "key": "southbound",
+   "performers": [
+    "southbound"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:leon-russell",
+   "name": "Leon Russell",
+   "key": "leon-russell",
+   "performers": [
+    "leon-russell"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cheap-rick",
+   "name": "Cheap Rick",
+   "key": "cheap-rick",
+   "performers": [
+    "cheap-rick"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:star-69",
+   "name": "Star 69",
+   "key": "star-69",
+   "performers": [
+    "star-69"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bobby-friss",
+   "name": "Bobby Friss",
+   "key": "bobby-friss",
+   "performers": [
+    "bobby-friss"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:material-re-issue",
+   "name": "Material Re-Issue",
+   "key": "material-re-issue",
+   "performers": [
+    "material-re-issue"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:goo-goo-dolls",
+   "name": "Goo Goo Dolls",
+   "key": "goo-goo-dolls",
+   "performers": [
+    "goo-goo-dolls"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:george-stancell-and-the-wonderful-ones",
+   "name": "George Stancell & the Wonderful Ones",
+   "key": "george-stancell-and-the-wonderful-ones",
+   "performers": [
+    "george-stancell-and-the-wonderful-ones"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sue-dabaco-and-double-down",
+   "name": "Sue DaBaco and Double Down",
+   "key": "sue-dabaco-and-double-down",
+   "performers": [
+    "sue-dabaco-and-double-down"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:gabriel-sanchez-presents-the-prince-experience",
+   "name": "Gabriel Sanchez Presents: the Prince Experience",
+   "key": "gabriel-sanchez-presents-the-prince-experience",
+   "performers": [
+    "gabriel-sanchez-presents-the-prince-experience"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sharon-jones-and-the-dap-kings",
+   "name": "Sharon Jones & the Dap-Kings",
+   "key": "sharon-jones-and-the-dap-kings",
+   "performers": [
+    "sharon-jones-and-the-dap-kings"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:next-weeks-news",
+   "name": "Next Weeks News",
+   "key": "next-weeks-news",
+   "performers": [
+    "next-weeks-news"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:villain-vs-villain",
+   "name": "Villain vs. Villain",
+   "key": "villain-vs-villain",
+   "performers": [
+    "villain-vs-villain"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-black-saints",
+   "name": "The Black Saints",
+   "key": "the-black-saints",
+   "performers": [
+    "the-black-saints"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-heroes-lie",
+   "name": "The Heroes Lie",
+   "key": "the-heroes-lie",
+   "performers": [
+    "the-heroes-lie"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:niki-barr",
+   "name": "Niki Barr",
+   "key": "niki-barr",
+   "performers": [
+    "niki-barr"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sevendust",
+   "name": "Sevendust",
+   "key": "sevendust",
+   "performers": [
+    "sevendust"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-rotation",
+   "name": "The Rotation",
+   "key": "the-rotation",
+   "performers": [
+    "the-rotation"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dana-alexandra",
+   "name": "Dana Alexandra",
+   "key": "dana-alexandra",
+   "performers": [
+    "dana-alexandra"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-material",
+   "name": "The Material",
+   "key": "the-material",
+   "performers": [
+    "the-material"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tailor-made-fable",
+   "name": "Tailor Made Fable",
+   "key": "tailor-made-fable",
+   "performers": [
+    "tailor-made-fable"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-ragadors",
+   "name": "The Ragadors",
+   "key": "the-ragadors",
+   "performers": [
+    "the-ragadors"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:middleclass-rut",
+   "name": "MiddleClass Rut",
+   "key": "middleclass-rut",
+   "performers": [
+    "middleclass-rut"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:crash-kings",
+   "name": "Crash Kings",
+   "key": "crash-kings",
+   "performers": [
+    "crash-kings"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:britney-spears",
+   "name": "Britney Spears",
+   "key": "britney-spears",
+   "performers": [
+    "britney-spears"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:nicki-minaj",
+   "name": "Nicki Minaj",
+   "key": "nicki-minaj",
+   "performers": [
+    "nicki-minaj"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jessie-and-the-toy-boys",
+   "name": "Jessie & the Toy Boys",
+   "key": "jessie-and-the-toy-boys",
+   "performers": [
+    "jessie-and-the-toy-boys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:89-mojo",
+   "name": "89 MOJO",
+   "key": "89-mojo",
+   "performers": [
+    "89-mojo"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:boys-and-toys",
+   "name": "Boys and Toys",
+   "key": "boys-and-toys",
+   "performers": [
+    "boys-and-toys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:pat-mccurdy",
+   "name": "Pat McCurdy",
+   "key": "pat-mccurdy",
+   "performers": [
+    "pat-mccurdy"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cerfus-project",
+   "name": "Cerfus Project",
+   "key": "cerfus-project",
+   "performers": [
+    "cerfus-project"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bodeans",
+   "name": "BoDeans",
+   "key": "bodeans",
+   "performers": [
+    "bodeans"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-up-and-atoms",
+   "name": "The Up & Atoms",
+   "key": "the-up-and-atoms",
+   "performers": [
+    "the-up-and-atoms"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:stock-options",
+   "name": "Stock Options",
+   "key": "stock-options",
+   "performers": [
+    "stock-options"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jackraasch",
+   "name": "Jackraasch",
+   "key": "jackraasch",
+   "performers": [
+    "jackraasch"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:first-known-ruler",
+   "name": "First Known Ruler",
+   "key": "first-known-ruler",
+   "performers": [
+    "first-known-ruler"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:canyons-of-static",
+   "name": "Canyons of Static",
+   "key": "canyons-of-static",
+   "performers": [
+    "canyons-of-static"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:into-arcadia",
+   "name": "Into Arcadia",
+   "key": "into-arcadia",
+   "performers": [
+    "into-arcadia"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:fresh-cut-collective",
+   "name": "Fresh Cut Collective",
+   "key": "fresh-cut-collective",
+   "performers": [
+    "fresh-cut-collective"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    },
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:jake-paul-band",
+   "name": "Jake Paul Band",
+   "key": "jake-paul-band",
+   "performers": [
+    "jake-paul-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:back-alley-band",
+   "name": "Back Alley Band",
+   "key": "back-alley-band",
+   "performers": [
+    "back-alley-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:purgatory-hill",
+   "name": "Purgatory Hill",
+   "key": "purgatory-hill",
+   "performers": [
+    "purgatory-hill"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:prussia",
+   "name": "Prussia",
+   "key": "prussia",
+   "performers": [
+    "prussia"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:fever-marlene",
+   "name": "Fever Marlene",
+   "key": "fever-marlene",
+   "performers": [
+    "fever-marlene"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:michael-and-the-bystanders",
+   "name": "Michael and the Bystanders",
+   "key": "michael-and-the-bystanders",
+   "performers": [
+    "michael-and-the-bystanders"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-love-monkeys",
+   "name": "the Love Monkeys",
+   "key": "the-love-monkeys",
+   "performers": [
+    "the-love-monkeys"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:throwing-stones",
+   "name": "Throwing Stones",
+   "key": "throwing-stones",
+   "performers": [
+    "throwing-stones"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-sociables",
+   "name": "The Sociables",
+   "key": "the-sociables",
+   "performers": [
+    "the-sociables"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-piles-of-rhythm",
+   "name": "The Piles of Rhythm",
+   "key": "the-piles-of-rhythm",
+   "performers": [
+    "the-piles-of-rhythm"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:bad-medicine",
+   "name": "Bad Medicine",
+   "key": "bad-medicine",
+   "performers": [
+    "bad-medicine"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:america",
+   "name": "America",
+   "key": "america",
+   "performers": [
+    "america"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:miller-rhythm-and-brews-band",
+   "name": "Miller Rhythm & Brews Band",
+   "key": "miller-rhythm-and-brews-band",
+   "performers": [
+    "miller-rhythm-and-brews-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:permanent-crush",
+   "name": "Permanent Crush",
+   "key": "permanent-crush",
+   "performers": [
+    "permanent-crush"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-get-up-kids",
+   "name": "The Get Up Kids",
+   "key": "the-get-up-kids",
+   "performers": [
+    "the-get-up-kids"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dashboard-confessional",
+   "name": "Dashboard Confessional",
+   "key": "dashboard-confessional",
+   "performers": [
+    "dashboard-confessional"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:automatic",
+   "name": "AUTOMatic",
+   "key": "automatic",
+   "performers": [
+    "automatic"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:erin-martin",
+   "name": "Erin Martin",
+   "key": "erin-martin",
+   "performers": [
+    "erin-martin"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:de-la-soul",
+   "name": "De La Soul",
+   "key": "de-la-soul",
+   "performers": [
+    "de-la-soul"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-cheap-shots",
+   "name": "The Cheap Shots",
+   "key": "the-cheap-shots",
+   "performers": [
+    "the-cheap-shots"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:big-dumb-dick",
+   "name": "Big Dumb Dick",
+   "key": "big-dumb-dick",
+   "performers": [
+    "big-dumb-dick"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-pushers",
+   "name": "The Pushers",
+   "key": "the-pushers",
+   "performers": [
+    "the-pushers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:blackbox",
+   "name": "Blackbox",
+   "key": "blackbox",
+   "performers": [
+    "blackbox"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-last-vegas",
+   "name": "The Last Vegas",
+   "key": "the-last-vegas",
+   "performers": [
+    "the-last-vegas"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:buckcherry",
+   "name": "Buckcherry",
+   "key": "buckcherry",
+   "performers": [
+    "buckcherry"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:erica-hoyt",
+   "name": "Erica Hoyt",
+   "key": "erica-hoyt",
+   "performers": [
+    "erica-hoyt"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tommy-and-the-high-pilots",
+   "name": "Tommy & the High Pilots",
+   "key": "tommy-and-the-high-pilots",
+   "performers": [
+    "tommy-and-the-high-pilots"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hunter-valentine",
+   "name": "Hunter Valentine",
+   "key": "hunter-valentine",
+   "performers": [
+    "hunter-valentine"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:herman-astro",
+   "name": "Herman Astro",
+   "key": "herman-astro",
+   "performers": [
+    "herman-astro"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:ezra-furman-and-the-harpoons",
+   "name": "Ezra Furman & the Harpoons",
+   "key": "ezra-furman-and-the-harpoons",
+   "performers": [
+    "ezra-furman-and-the-harpoons"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:meat-puppets",
+   "name": "Meat Puppets",
+   "key": "meat-puppets",
+   "performers": [
+    "meat-puppets"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:alkaline-trio",
+   "name": "Alkaline Trio",
+   "key": "alkaline-trio",
+   "performers": [
+    "alkaline-trio"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sugarland",
+   "name": "Sugarland",
+   "key": "sugarland",
+   "performers": [
+    "sugarland"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:sara-bareilles",
+   "name": "Sara Bareilles",
+   "key": "sara-bareilles",
+   "performers": [
+    "sara-bareilles"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:marcus-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:chubz",
+   "name": "Chubz",
+   "key": "chubz",
+   "performers": [
+    "chubz"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:annie-b-and-the-vagabond-company",
+   "name": "Annie B & the Vagabond Company",
+   "key": "annie-b-and-the-vagabond-company",
+   "performers": [
+    "annie-b-and-the-vagabond-company"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:rooftop-jumpers",
+   "name": "Rooftop Jumpers",
+   "key": "rooftop-jumpers",
+   "performers": [
+    "rooftop-jumpers"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:lynhurst",
+   "name": "Lynhurst",
+   "key": "lynhurst",
+   "performers": [
+    "lynhurst"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:evan-christian",
+   "name": "Evan Christian",
+   "key": "evan-christian",
+   "performers": [
+    "evan-christian"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:amos-lee",
+   "name": "Amos Lee",
+   "key": "amos-lee",
+   "performers": [
+    "amos-lee"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:musikanto",
+   "name": "Musikanto",
+   "key": "musikanto",
+   "performers": [
+    "musikanto"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:keith-pulvermacher-and-the-rustangs",
+   "name": "Keith Pulvermacher & the Rustangs",
+   "key": "keith-pulvermacher-and-the-rustangs",
+   "performers": [
+    "keith-pulvermacher-and-the-rustangs"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:daniel-and-the-lion",
+   "name": "Daniel and the Lion",
+   "key": "daniel-and-the-lion",
+   "performers": [
+    "daniel-and-the-lion"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:castle-thunder",
+   "name": "Castle Thunder",
+   "key": "castle-thunder",
+   "performers": [
+    "castle-thunder"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:super-custom-deluxe",
+   "name": "Super Custom Deluxe",
+   "key": "super-custom-deluxe",
+   "performers": [
+    "super-custom-deluxe"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:surgeons-in-heat",
+   "name": "Surgeons in Heat",
+   "key": "surgeons-in-heat",
+   "performers": [
+    "surgeons-in-heat"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:cascio-interstate-music-groove-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:rectifier",
+   "name": "Rectifier",
+   "key": "rectifier",
+   "performers": [
+    "rectifier"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:la-clave",
+   "name": "La Clave",
+   "key": "la-clave",
+   "performers": [
+    "la-clave"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cache-and-the-pueblo-latino-orchestra",
+   "name": "Cache and the Pueblo Latino Orchestra",
+   "key": "cache-and-the-pueblo-latino-orchestra",
+   "performers": [
+    "cache-and-the-pueblo-latino-orchestra"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:4k-torce",
+   "name": "4K - Torce",
+   "key": "4k-torce",
+   "performers": [
+    "4k-torce"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:grupo-niche",
+   "name": "Grupo Niche",
+   "key": "grupo-niche",
+   "performers": [
+    "grupo-niche"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:harley-davidson-roadhouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:cowboy-troy",
+   "name": "Cowboy Troy",
+   "key": "cowboy-troy",
+   "performers": [
+    "cowboy-troy"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:barbeez",
+   "name": "Barbeez",
+   "key": "barbeez",
+   "performers": [
+    "barbeez"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:jo-jo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:chase-promenade",
+   "name": "Chase Promenade",
+   "key": "chase-promenade",
+   "performers": [
+    "chase-promenade"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:chasin-mason",
+   "name": "Chasin' Mason",
+   "key": "chasin-mason",
+   "performers": [
+    "chasin-mason"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:king-solomon",
+   "name": "King Solomon",
+   "key": "king-solomon",
+   "performers": [
+    "king-solomon"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dubtonic-kru",
+   "name": "Dubtonic Kru",
+   "key": "dubtonic-kru",
+   "performers": [
+    "dubtonic-kru"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:toots-and-the-maytals",
+   "name": "Toots & the Maytals",
+   "key": "toots-and-the-maytals",
+   "performers": [
+    "toots-and-the-maytals"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:m-and-i-classic-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:blue-moon-swamp",
+   "name": "Blue Moon Swamp",
+   "key": "blue-moon-swamp",
+   "performers": [
+    "blue-moon-swamp"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:mt-olive",
+   "name": "Mt. Olive",
+   "key": "mt-olive",
+   "performers": [
+    "mt-olive"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:brantley-gilbert",
+   "name": "Brantley Gilbert",
+   "key": "brantley-gilbert",
+   "performers": [
+    "brantley-gilbert"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dot-dot-dot",
+   "name": "Dot Dot Dot",
+   "key": "dot-dot-dot",
+   "performers": [
+    "dot-dot-dot"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:311",
+   "name": "311",
+   "key": "311",
+   "performers": [
+    "311"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:undercover-organism",
+   "name": "Undercover Organism",
+   "key": "undercover-organism",
+   "performers": [
+    "undercover-organism"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tony-menzer-blues-all-stars",
+   "name": "Tony Menzer Blues All-Stars",
+   "key": "tony-menzer-blues-all-stars",
+   "performers": [
+    "tony-menzer-blues-all-stars"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:reeling-in-the-years",
+   "name": "Reeling in the Years",
+   "key": "reeling-in-the-years",
+   "performers": [
+    "reeling-in-the-years"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:tyler-traband",
+   "name": "Tyler Traband",
+   "key": "tyler-traband",
+   "performers": [
+    "tyler-traband"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:todd-rundgren",
+   "name": "Todd Rundgren",
+   "key": "todd-rundgren",
+   "performers": [
+    "todd-rundgren"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:potawatomi-bingo-casino-stage-and-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:lizard-kings",
+   "name": "Lizard Kings",
+   "key": "lizard-kings",
+   "performers": [
+    "lizard-kings"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:i-am-history",
+   "name": "I Am History",
+   "key": "i-am-history",
+   "performers": [
+    "i-am-history"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:where-the-ocean-meets-the-sky",
+   "name": "Where the Ocean Meets the Sky",
+   "key": "where-the-ocean-meets-the-sky",
+   "performers": [
+    "where-the-ocean-meets-the-sky"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:dirge-within",
+   "name": "Dirge Within",
+   "key": "dirge-within",
+   "performers": [
+    "dirge-within"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:10-years",
+   "name": "10 Years",
+   "key": "10-years",
+   "performers": [
+    "10-years"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hollywood-undead",
+   "name": "Hollywood Undead",
+   "key": "hollywood-undead",
+   "performers": [
+    "hollywood-undead"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:summerfest-rock-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:katie-todd",
+   "name": "Katie Todd",
+   "key": "katie-todd",
+   "performers": [
+    "katie-todd"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:miggs",
+   "name": "Miggs",
+   "key": "miggs",
+   "performers": [
+    "miggs"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:hyena",
+   "name": "Hyena",
+   "key": "hyena",
+   "performers": [
+    "hyena"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:colorsound",
+   "name": "Colorsound",
+   "key": "colorsound",
+   "performers": [
+    "colorsound"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:atomic-tom",
+   "name": "Atomic Tom",
+   "key": "atomic-tom",
+   "performers": [
+    "atomic-tom"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:awolnation",
+   "name": "awolnation",
+   "key": "awolnation",
+   "performers": [
+    "awolnation"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2011:the-bravery",
+   "name": "The Bravery",
+   "key": "the-bravery",
+   "performers": [
+    "the-bravery"
+   ],
+   "appearances": [
+    {
+     "stageId": "summerfest-2011:u-s-cellular-connection-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "archive.jsonline.com",
+   "url": "https://archive.jsonline.com/entertainment/festivals/124496524.html/",
+   "title": "2011 Summerfest schedule",
+   "publisher": "Milwaukee Journal Sentinel",
+   "published": "2011-06-24",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "863d97a39a73d836f7351de116ef64c93d8af9d72d3a184a412f3da9c86fe0c5",
+   "bytes": 24891
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://archive.jsonline.com/entertainment/festivals/124496524.html/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "863d97a39a73d836f7351de116ef64c93d8af9d72d3a184a412f3da9c86fe0c5"
+   }
+  ]
+ }
+}

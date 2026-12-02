@@ -1,0 +1,47 @@
+{
+  "id": "dwp-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "tirto.id",
+    "url": "https://tirto.id/rundown-dwp-2023-dan-info-jam-open-gate-gS7K",
+    "title": "Rundown DWP 2023 dan Info Jam Open Gate",
+    "publisher": "Tirto.id",
+    "published": "2023-12-07",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "2338a35288d2ee4811e7667642fedde2acb06b0fc9820de67f97c78b6bf98338",
+    "bytes": 3893
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1 (Jumat, 8 Desember 2023)",
+      "2": "Day 2 (Sabtu, 9 Desember 2023)",
+      "3": "Day 3 (Minggu, 10 Desember 2023)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-12-08..2023-12-10",
+    "evidence": "https://indonesiaexpat.id/lifestyle/arts-entertainment/djakarta-warehouse-project-xv-soars-to-new-heights-with-a-triumphant-extravaganza-in-the-island-of-the-gods/",
+    "published": "2024-01-17"
+  },
+  "note": "The final running order by day and stage (in Indonesian) published the day before the festival; only days and stages are used, not its times. Names are as printed (\"Gallants\" for Galantis); the running order's \"Barley Alive\" is read as Barely Alive, as the same article's lineup list spells it. Later changes are not shown.",
+  "verified": {
+    "billings": 54,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Garuda Land",
+    "Neon Jungle",
+    "Cosmic Station",
+    "The Darker Side",
+    "Monstercat"
+  ],
+  "dropped": []
+}

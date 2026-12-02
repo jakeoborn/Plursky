@@ -1,0 +1,37 @@
+{
+  "id": "ubbi-dubbi-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmunplugged.com",
+    "url": "https://edmunplugged.com/2021/04/14/ubbi-dubbi-festival-2021-reveals-its-daily-artist-lineup/",
+    "title": "Ubbi Dubbi Festival 2021 reveals its daily artist lineup",
+    "publisher": "EDMunplugged",
+    "published": "2021-04-14",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "5989d69731e05a107c91673eaefd137e83ee3b01685180834250b82713a99b22",
+    "bytes": 1697
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ubbi-dubbi",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-04-24..2021-04-25",
+    "evidence": "https://news.pollstar.com/2021/04/30/festival-411-ubbi-dubbi-saves-the-rave-in-texas/",
+    "published": "2021-04-30"
+  },
+  "note": "Press article with the lineup as one list, without days (the daily split was only in an image). The list item \"13\" is left out because it is digits only and could not be checked as an act name. Several acts were replaced before the festival; later changes are not shown.",
+  "verified": {
+    "billings": 43,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "bumbershoot-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/article/bumbershoot-2013-heart-death-cab-for-cutie-bassnectar",
+    "title": "Bumbershoot 2013: Heart, Death Cab For Cutie, Bassnectar",
+    "publisher": "JamBase",
+    "published": "2013-05-03",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "732bbf6858f32a843cfcd6ec809606a5a60dac8e26cd2796d67b1171870d550e",
+    "bytes": 3130
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, August 31",
+      "2": "Sunday, September 1",
+      "3": "Monday, September 2"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-08-31..2013-09-02",
+    "evidence": "https://www.gratefulweb.com/articles/bumbershoot-2013-review-and-photos/",
+    "published": "2013-09-07"
+  },
+  "note": "The music lineup by day as announced on 3 May 2013; later changes are not shown. The Saturday act billed as !!! is left out because a punctuation-only name cannot be checked against the text.",
+  "verified": {
+    "billings": 99,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "electric-love-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "de.wikipedia.org",
+    "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+    "title": "Electric Love",
+    "publisher": "Wikipedia (de)",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a",
+    "bytes": 11288
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-07-06..2017-07-08",
+    "evidence": "https://www.vol.at/das-war-das-electric-love-festival-2017/5365855",
+    "published": "2017-07-10"
+  },
+  "note": "German Wikipedia's editions table, a selection of the lineup by stage (Line-Up (Auswahl)); no revision date read. The table prints 'Tchami Timmy Trumpet' without a comma; listed as two acts.",
+  "verified": {
+    "billings": 31,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage",
+    "Club Circus"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,1211 @@
+{
+ "id": "bumbershoot-2017",
+ "festivalId": "bumbershoot",
+ "name": "Bumbershoot 2017",
+ "year": 2017,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-09-01",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2017-09-02",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2017-09-03",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bumbershoot-2017:flume",
+   "name": "Flume",
+   "key": "flume",
+   "performers": [
+    "flume"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:big-sean",
+   "name": "Big Sean",
+   "key": "big-sean",
+   "performers": [
+    "big-sean"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:die-antwoord",
+   "name": "Die Antwoord",
+   "key": "die-antwoord",
+   "performers": [
+    "die-antwoord"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:flo-rida",
+   "name": "Flo Rida",
+   "key": "flo-rida",
+   "performers": [
+    "flo-rida"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:jauz",
+   "name": "Jauz",
+   "key": "jauz",
+   "performers": [
+    "jauz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:broods",
+   "name": "Broods",
+   "key": "broods",
+   "performers": [
+    "broods"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:lany",
+   "name": "LANY",
+   "key": "lany",
+   "performers": [
+    "lany"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:slushii",
+   "name": "Slushii",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:zz-ward",
+   "name": "ZZ Ward",
+   "key": "zz-ward",
+   "performers": [
+    "zz-ward"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:watsky",
+   "name": "Watsky",
+   "key": "watsky",
+   "performers": [
+    "watsky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:pvris",
+   "name": "PVRIS",
+   "key": "pvris",
+   "performers": [
+    "pvris"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:jorja-smith",
+   "name": "Jorja Smith",
+   "key": "jorja-smith",
+   "performers": [
+    "jorja-smith"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:filthy-friends",
+   "name": "Filthy Friends",
+   "key": "filthy-friends",
+   "performers": [
+    "filthy-friends"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:chicano-batman",
+   "name": "Chicano Batman",
+   "key": "chicano-batman",
+   "performers": [
+    "chicano-batman"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:johnnyswim",
+   "name": "Johnnyswim",
+   "key": "johnnyswim",
+   "performers": [
+    "johnnyswim"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:whethan",
+   "name": "Whethan",
+   "key": "whethan",
+   "performers": [
+    "whethan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:dude-york",
+   "name": "Dude York",
+   "key": "dude-york",
+   "performers": [
+    "dude-york"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:deap-vally",
+   "name": "Deap Vally",
+   "key": "deap-vally",
+   "performers": [
+    "deap-vally"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:moon-duo",
+   "name": "Moon Duo",
+   "key": "moon-duo",
+   "performers": [
+    "moon-duo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:kore-ionz",
+   "name": "Kore Ionz",
+   "key": "kore-ionz",
+   "performers": [
+    "kore-ionz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:ravyn-lenae",
+   "name": "Ravyn Lenae",
+   "key": "ravyn-lenae",
+   "performers": [
+    "ravyn-lenae"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:acapulco-lips",
+   "name": "Acapulco Lips",
+   "key": "acapulco-lips",
+   "performers": [
+    "acapulco-lips"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:j-grgry",
+   "name": "J Grgry",
+   "key": "j-grgry",
+   "performers": [
+    "j-grgry"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:chris-mcclenney",
+   "name": "Chris McClenney",
+   "key": "chris-mcclenney",
+   "performers": [
+    "chris-mcclenney"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:the-spider-ferns",
+   "name": "The Spider Ferns",
+   "key": "the-spider-ferns",
+   "performers": [
+    "the-spider-ferns"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:prsn",
+   "name": "PRSN",
+   "key": "prsn",
+   "performers": [
+    "prsn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:jason-mccue",
+   "name": "Jason McCue",
+   "key": "jason-mccue",
+   "performers": [
+    "jason-mccue"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:lorde",
+   "name": "Lorde",
+   "key": "lorde",
+   "performers": [
+    "lorde"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:weezer",
+   "name": "Weezer",
+   "key": "weezer",
+   "performers": [
+    "weezer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:the-roots",
+   "name": "The Roots",
+   "key": "the-roots",
+   "performers": [
+    "the-roots"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:kaleo",
+   "name": "KALEO",
+   "key": "kaleo",
+   "performers": [
+    "kaleo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:conor-oberst",
+   "name": "Conor Oberst",
+   "key": "conor-oberst",
+   "performers": [
+    "conor-oberst"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:big-wild",
+   "name": "Big Wild",
+   "key": "big-wild",
+   "performers": [
+    "big-wild"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:e-40",
+   "name": "E-40",
+   "key": "e-40",
+   "performers": [
+    "e-40"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:highly-suspect",
+   "name": "Highly Suspect",
+   "key": "highly-suspect",
+   "performers": [
+    "highly-suspect"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:amine",
+   "name": "Aminé",
+   "key": "amine",
+   "performers": [
+    "amine"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:zara-larsson",
+   "name": "Zara Larsson",
+   "key": "zara-larsson",
+   "performers": [
+    "zara-larsson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:tacocat",
+   "name": "Tacocat",
+   "key": "tacocat",
+   "performers": [
+    "tacocat"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:joseph",
+   "name": "Joseph",
+   "key": "joseph",
+   "performers": [
+    "joseph"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:middle-kids",
+   "name": "Middle Kids",
+   "key": "middle-kids",
+   "performers": [
+    "middle-kids"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:sofi-tukker",
+   "name": "SOFI TUKKER",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:cataldo",
+   "name": "Cataldo",
+   "key": "cataldo",
+   "performers": [
+    "cataldo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:taylor-bennett",
+   "name": "Taylor Bennett",
+   "key": "taylor-bennett",
+   "performers": [
+    "taylor-bennett"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:kevin-abstract",
+   "name": "Kevin Abstract",
+   "key": "kevin-abstract",
+   "performers": [
+    "kevin-abstract"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:daniel-caesar",
+   "name": "Daniel Caesar",
+   "key": "daniel-caesar",
+   "performers": [
+    "daniel-caesar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:shook-twins",
+   "name": "Shook Twins",
+   "key": "shook-twins",
+   "performers": [
+    "shook-twins"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:the-maldives",
+   "name": "The Maldives",
+   "key": "the-maldives",
+   "performers": [
+    "the-maldives"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:dreamers",
+   "name": "DREAMERS",
+   "key": "dreamers",
+   "performers": [
+    "dreamers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:junius-meyvant",
+   "name": "Júníus Meyvant",
+   "key": "junius-meyvant",
+   "performers": [
+    "junius-meyvant"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:lophiile",
+   "name": "lophiile",
+   "key": "lophiile",
+   "performers": [
+    "lophiile"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:con-brio",
+   "name": "Con Brio",
+   "key": "con-brio",
+   "performers": [
+    "con-brio"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:the-skins",
+   "name": "The Skins",
+   "key": "the-skins",
+   "performers": [
+    "the-skins"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:saint-claire",
+   "name": "Saint Claire",
+   "key": "saint-claire",
+   "performers": [
+    "saint-claire"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:ruler",
+   "name": "Ruler",
+   "key": "ruler",
+   "performers": [
+    "ruler"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:coco-hames",
+   "name": "Coco Hames",
+   "key": "coco-hames",
+   "performers": [
+    "coco-hames"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:reo-cragun",
+   "name": "Reo Cragun",
+   "key": "reo-cragun",
+   "performers": [
+    "reo-cragun"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:odesza",
+   "name": "ODESZA",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:haim",
+   "name": "HAIM",
+   "key": "haim",
+   "performers": [
+    "haim"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:solange",
+   "name": "Solange",
+   "key": "solange",
+   "performers": [
+    "solange"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:spoon",
+   "name": "Spoon",
+   "key": "spoon",
+   "performers": [
+    "spoon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:gucci-mane",
+   "name": "Gucci Mane",
+   "key": "gucci-mane",
+   "performers": [
+    "gucci-mane"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:x-ambassadors",
+   "name": "X Ambassadors",
+   "key": "x-ambassadors",
+   "performers": [
+    "x-ambassadors"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:vince-staples",
+   "name": "Vince Staples",
+   "key": "vince-staples",
+   "performers": [
+    "vince-staples"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:lil-yachty",
+   "name": "Lil Yachty",
+   "key": "lil-yachty",
+   "performers": [
+    "lil-yachty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:cash-cash",
+   "name": "Cash Cash",
+   "key": "cash-cash",
+   "performers": [
+    "cash-cash"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:cody-jinks",
+   "name": "Cody Jinks",
+   "key": "cody-jinks",
+   "performers": [
+    "cody-jinks"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:red-fang",
+   "name": "Red Fang",
+   "key": "red-fang",
+   "performers": [
+    "red-fang"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:honne",
+   "name": "HONNE",
+   "key": "honne",
+   "performers": [
+    "honne"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:lucie-silvas",
+   "name": "Lucie Silvas",
+   "key": "lucie-silvas",
+   "performers": [
+    "lucie-silvas"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:leon",
+   "name": "Léon",
+   "key": "leon",
+   "performers": [
+    "leon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:ekali",
+   "name": "Ekali",
+   "key": "ekali",
+   "performers": [
+    "ekali"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:lillie-mae",
+   "name": "Lillie Mae",
+   "key": "lillie-mae",
+   "performers": [
+    "lillie-mae"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:smokey-brights",
+   "name": "Smokey Brights",
+   "key": "smokey-brights",
+   "performers": [
+    "smokey-brights"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:honors",
+   "name": "Honors",
+   "key": "honors",
+   "performers": [
+    "honors"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:the-new-respects",
+   "name": "The New Respects",
+   "key": "the-new-respects",
+   "performers": [
+    "the-new-respects"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:bibi-bourelly",
+   "name": "Bibi Bourelly",
+   "key": "bibi-bourelly",
+   "performers": [
+    "bibi-bourelly"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:white-reaper",
+   "name": "White Reaper",
+   "key": "white-reaper",
+   "performers": [
+    "white-reaper"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:dave-depper",
+   "name": "Dave Depper",
+   "key": "dave-depper",
+   "performers": [
+    "dave-depper"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:the-dip",
+   "name": "The Dip",
+   "key": "the-dip",
+   "performers": [
+    "the-dip"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:pluto",
+   "name": "Pluto",
+   "key": "pluto",
+   "performers": [
+    "pluto"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:harrison-brome",
+   "name": "Harrison Brome",
+   "key": "harrison-brome",
+   "performers": [
+    "harrison-brome"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:froth",
+   "name": "Froth",
+   "key": "froth",
+   "performers": [
+    "froth"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:leikeli47",
+   "name": "Leikeli47",
+   "key": "leikeli47",
+   "performers": [
+    "leikeli47"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:crater",
+   "name": "CRATER",
+   "key": "crater",
+   "performers": [
+    "crater"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:stas-thee-boss",
+   "name": "Stas THEE Boss",
+   "key": "stas-thee-boss",
+   "performers": [
+    "stas-thee-boss"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2017:kid-hops",
+   "name": "Kid Hops",
+   "key": "kid-hops",
+   "performers": [
+    "kid-hops"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/bumbershoot-2017",
+   "title": "Bumbershoot 2017 Lineup - Sep 1 - 3, 2017",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6324d5ea8e3446d61f49a53f1c0d52777dbe55b3db4d858f0e842d54f08ca71a",
+   "bytes": 1747
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/bumbershoot-2017",
+    "fetchedAt": "2026-12-02",
+    "sha256": "6324d5ea8e3446d61f49a53f1c0d52777dbe55b3db4d858f0e842d54f08ca71a"
+   }
+  ]
+ }
+}

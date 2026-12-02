@@ -1,0 +1,40 @@
+{
+  "id": "parookaville-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/parookaville-2024",
+    "title": "Parookaville 2024 Lineup - Jul 17 - 21, 2024",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e13bcdfcd9173a79fcfd832c7fd020b8ad39d2def8538115151d91e1b403c8a3",
+    "bytes": 4391
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 19, 2024",
+      "2": "Jul 20, 2024",
+      "3": "Jul 21, 2024"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "parookaville",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-07-19..2024-07-21",
+    "evidence": "https://de.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Parookaville&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-09T22:31:31Z rev 272028857"
+  },
+  "note": "JamBase festival listing of the lineup by date, with no stages; back-to-back pairings are listed as single acts. The page carries no publish date. Acts listed for Jul 17 and 18 (warm-up days before the festival) are left out.",
+  "verified": {
+    "billings": 227,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

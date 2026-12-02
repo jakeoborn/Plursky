@@ -1,0 +1,969 @@
+{
+ "id": "bass-coast-2019",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2019",
+ "year": 2019,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-07-12",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-07-13",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2019-07-14",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2019-07-15",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2019:syd-woz",
+   "name": "Syd Woz",
+   "key": "syd-woz",
+   "performers": [
+    "syd-woz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:young-dene",
+   "name": "Young Dene",
+   "key": "young-dene",
+   "performers": [
+    "young-dene"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:xtine",
+   "name": "Xtine",
+   "key": "xtine",
+   "performers": [
+    "xtine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:woodhead",
+   "name": "Woodhead",
+   "key": "woodhead",
+   "performers": [
+    "woodhead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:which-nancy",
+   "name": "Which Nancy",
+   "key": "which-nancy",
+   "performers": [
+    "which-nancy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:overland",
+   "name": "Overland",
+   "key": "overland",
+   "performers": [
+    "overland"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:westerley",
+   "name": "Westerley",
+   "key": "westerley",
+   "performers": [
+    "westerley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:tusk",
+   "name": "Tusk",
+   "key": "tusk",
+   "performers": [
+    "tusk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:tor",
+   "name": "Tor",
+   "key": "tor",
+   "performers": [
+    "tor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:oceantied",
+   "name": "Oceantied",
+   "key": "oceantied",
+   "performers": [
+    "oceantied"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:the-tailor",
+   "name": "The Tailor",
+   "key": "the-tailor",
+   "performers": [
+    "the-tailor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:the-funk-hunters",
+   "name": "The Funk Hunters",
+   "key": "the-funk-hunters",
+   "performers": [
+    "the-funk-hunters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:that-african",
+   "name": "That African",
+   "key": "that-african",
+   "performers": [
+    "that-african"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:tank-gyal",
+   "name": "Tank Gyal",
+   "key": "tank-gyal",
+   "performers": [
+    "tank-gyal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:taf",
+   "name": "Taf",
+   "key": "taf",
+   "performers": [
+    "taf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:syntax",
+   "name": "Syntax",
+   "key": "syntax",
+   "performers": [
+    "syntax"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:sweet-anomaly",
+   "name": "Sweet Anomaly",
+   "key": "sweet-anomaly",
+   "performers": [
+    "sweet-anomaly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:stickybuds",
+   "name": "Stickybuds",
+   "key": "stickybuds",
+   "performers": [
+    "stickybuds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:skiitour",
+   "name": "SkiiTour",
+   "key": "skiitour",
+   "performers": [
+    "skiitour"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:shiny-things",
+   "name": "Shiny Things",
+   "key": "shiny-things",
+   "performers": [
+    "shiny-things"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:mc-dizzy-d",
+   "name": "MC Dizzy D",
+   "key": "mc-dizzy-d",
+   "performers": [
+    "mc-dizzy-d"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:shahdjs-showdown",
+   "name": "Shahdjs Showdown",
+   "key": "shahdjs-showdown",
+   "performers": [
+    "shahdjs-showdown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:self-evident",
+   "name": "Self Evident",
+   "key": "self-evident",
+   "performers": [
+    "self-evident"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:sabota",
+   "name": "Sabota",
+   "key": "sabota",
+   "performers": [
+    "sabota"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:sabo",
+   "name": "Sabo",
+   "key": "sabo",
+   "performers": [
+    "sabo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:ryan-wells",
+   "name": "Ryan Wells",
+   "key": "ryan-wells",
+   "performers": [
+    "ryan-wells"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:ryan-elliott",
+   "name": "Ryan Elliott",
+   "key": "ryan-elliott",
+   "performers": [
+    "ryan-elliott"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:ruairi-lazers",
+   "name": "Ruairi Lazers",
+   "key": "ruairi-lazers",
+   "performers": [
+    "ruairi-lazers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:roxy-motorola",
+   "name": "Roxy Motorola",
+   "key": "roxy-motorola",
+   "performers": [
+    "roxy-motorola"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:righteous-rainbows-of-togetherness",
+   "name": "Righteous Rainbows of Togetherness",
+   "key": "righteous-rainbows-of-togetherness",
+   "performers": [
+    "righteous-rainbows-of-togetherness"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:lone",
+   "name": "Lone",
+   "key": "lone",
+   "performers": [
+    "lone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:ray-black",
+   "name": "Ray Black",
+   "key": "ray-black",
+   "performers": [
+    "ray-black"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:quiet-city-djs",
+   "name": "Quiet City Djs",
+   "key": "quiet-city-djs",
+   "performers": [
+    "quiet-city-djs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:prsn",
+   "name": "PRSN",
+   "key": "prsn",
+   "performers": [
+    "prsn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:orson",
+   "name": "Orson",
+   "key": "orson",
+   "performers": [
+    "orson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:om-unit",
+   "name": "Om Unit",
+   "key": "om-unit",
+   "performers": [
+    "om-unit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:oakk",
+   "name": "OAKK",
+   "key": "oakk",
+   "performers": [
+    "oakk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:just-sheila",
+   "name": "Just Sheila",
+   "key": "just-sheila",
+   "performers": [
+    "just-sheila"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:nightmares-on-wax",
+   "name": "Nightmares on Wax",
+   "key": "nightmares-on-wax",
+   "performers": [
+    "nightmares-on-wax"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:jubilee",
+   "name": "Jubilee",
+   "key": "jubilee",
+   "performers": [
+    "jubilee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:nick-wisdom",
+   "name": "Nick Wisdom",
+   "key": "nick-wisdom",
+   "performers": [
+    "nick-wisdom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:neighbour",
+   "name": "Neighbour",
+   "key": "neighbour",
+   "performers": [
+    "neighbour"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:nathan-jonson",
+   "name": "Nathan Jonson",
+   "key": "nathan-jonson",
+   "performers": [
+    "nathan-jonson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:mood-change",
+   "name": "Mood Change",
+   "key": "mood-change",
+   "performers": [
+    "mood-change"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:minor-science",
+   "name": "Minor Science",
+   "key": "minor-science",
+   "performers": [
+    "minor-science"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:mike-slott",
+   "name": "Mike Slott",
+   "key": "mike-slott",
+   "performers": [
+    "mike-slott"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:michael-red",
+   "name": "Michael Red",
+   "key": "michael-red",
+   "performers": [
+    "michael-red"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:metafloor",
+   "name": "Metafloor",
+   "key": "metafloor",
+   "performers": [
+    "metafloor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:mc-crystal-precious",
+   "name": "MC Crystal Precious",
+   "key": "mc-crystal-precious",
+   "performers": [
+    "mc-crystal-precious"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:max-ulis",
+   "name": "Max Ulis",
+   "key": "max-ulis",
+   "performers": [
+    "max-ulis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:mat-the-alien",
+   "name": "Mat The Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:marc-rebillet",
+   "name": "Marc Rebillet",
+   "key": "marc-rebillet",
+   "performers": [
+    "marc-rebillet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:mandai",
+   "name": "Mandai",
+   "key": "mandai",
+   "performers": [
+    "mandai"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:madam-x",
+   "name": "Madam X",
+   "key": "madam-x",
+   "performers": [
+    "madam-x"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:longwalkshortdock",
+   "name": "Longwalkshortdock",
+   "key": "longwalkshortdock",
+   "performers": [
+    "longwalkshortdock"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:lion-s",
+   "name": "Lion-S",
+   "key": "lion-s",
+   "performers": [
+    "lion-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:lazy-syrup-orchestra",
+   "name": "Lazy Syrup Orchestra",
+   "key": "lazy-syrup-orchestra",
+   "performers": [
+    "lazy-syrup-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:kursk",
+   "name": "Kursk",
+   "key": "kursk",
+   "performers": [
+    "kursk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:kasey-riot",
+   "name": "Kasey Riot",
+   "key": "kasey-riot",
+   "performers": [
+    "kasey-riot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:kahn",
+   "name": "Kahn",
+   "key": "kahn",
+   "performers": [
+    "kahn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:jpod",
+   "name": "JPOD",
+   "key": "jpod",
+   "performers": [
+    "jpod"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:joel-armstrong",
+   "name": "Joel Armstrong",
+   "key": "joel-armstrong",
+   "performers": [
+    "joel-armstrong"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:jared-love",
+   "name": "Jared Love",
+   "key": "jared-love",
+   "performers": [
+    "jared-love"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:jake-robertz",
+   "name": "Jake Robertz",
+   "key": "jake-robertz",
+   "performers": [
+    "jake-robertz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:jack-ryan",
+   "name": "Jack Ryan",
+   "key": "jack-ryan",
+   "performers": [
+    "jack-ryan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:innezz",
+   "name": "Innezz",
+   "key": "innezz",
+   "performers": [
+    "innezz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:i-m-u-r",
+   "name": "I M U R",
+   "key": "i-m-u-r",
+   "performers": [
+    "i-m-u-r"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:huxley-anne",
+   "name": "Huxley Anne",
+   "key": "huxley-anne",
+   "performers": [
+    "huxley-anne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:el-papachango",
+   "name": "El Papachango",
+   "key": "el-papachango",
+   "performers": [
+    "el-papachango"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:drifting-dubs",
+   "name": "Drifting.Dubs",
+   "key": "drifting-dubs",
+   "performers": [
+    "drifting-dubs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:dj-heather",
+   "name": "DJ Heather",
+   "key": "dj-heather",
+   "performers": [
+    "dj-heather"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:donna-crooner",
+   "name": "Donna Crooner",
+   "key": "donna-crooner",
+   "performers": [
+    "donna-crooner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:dj-dine-and-dash",
+   "name": "Dj Dine & Dash",
+   "key": "dj-dine-and-dash",
+   "performers": [
+    "dj-dine-and-dash"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:dj-d-dee",
+   "name": "DJ D.Dee",
+   "key": "dj-d-dee",
+   "performers": [
+    "dj-d-dee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:derrick-vnuk",
+   "name": "Derrick Vnuk",
+   "key": "derrick-vnuk",
+   "performers": [
+    "derrick-vnuk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:denis-sulta",
+   "name": "Denis Sulta",
+   "key": "denis-sulta",
+   "performers": [
+    "denis-sulta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:deft",
+   "name": "Deft",
+   "key": "deft",
+   "performers": [
+    "deft"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:danny-corn",
+   "name": "Danny Corn",
+   "key": "danny-corn",
+   "performers": [
+    "danny-corn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:dane",
+   "name": "Däne",
+   "key": "dane",
+   "performers": [
+    "dane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:dalilah",
+   "name": "Dalilah",
+   "key": "dalilah",
+   "performers": [
+    "dalilah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:courtesy",
+   "name": "Courtesy",
+   "key": "courtesy",
+   "performers": [
+    "courtesy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:carissa-gem",
+   "name": "Carissa Gem",
+   "key": "carissa-gem",
+   "performers": [
+    "carissa-gem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:blenda-cherry-ontop",
+   "name": "Blenda + Cherry Ontop",
+   "key": "blenda-cherry-ontop",
+   "performers": [
+    "blenda-cherry-ontop"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:black-loops",
+   "name": "Black Loops",
+   "key": "black-loops",
+   "performers": [
+    "black-loops"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:binhex",
+   "name": "Binhex",
+   "key": "binhex",
+   "performers": [
+    "binhex"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:ben-tactic",
+   "name": "Ben Tactic",
+   "key": "ben-tactic",
+   "performers": [
+    "ben-tactic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:the-bell-curve",
+   "name": "The Bell Curve",
+   "key": "the-bell-curve",
+   "performers": [
+    "the-bell-curve"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:bassos-rancheros",
+   "name": "Bassos Rancheros",
+   "key": "bassos-rancheros",
+   "performers": [
+    "bassos-rancheros"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:barisone",
+   "name": "Barisone",
+   "key": "barisone",
+   "performers": [
+    "barisone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:barclay-crenshaw",
+   "name": "Barclay Crenshaw",
+   "key": "barclay-crenshaw",
+   "performers": [
+    "barclay-crenshaw"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:astronautica",
+   "name": "Astronautica",
+   "key": "astronautica",
+   "performers": [
+    "astronautica"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:andy-warren",
+   "name": "Andy Warren",
+   "key": "andy-warren",
+   "performers": [
+    "andy-warren"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:andy-solomon",
+   "name": "Andy Solomon",
+   "key": "andy-solomon",
+   "performers": [
+    "andy-solomon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:andor",
+   "name": "Andor",
+   "key": "andor",
+   "performers": [
+    "andor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:alter-echo-and-e3",
+   "name": "Alter Echo & E3",
+   "key": "alter-echo-and-e3",
+   "performers": [
+    "alter-echo-and-e3"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:alix-perez",
+   "name": "Alix Perez",
+   "key": "alix-perez",
+   "performers": [
+    "alix-perez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:aida",
+   "name": "Aida",
+   "key": "aida",
+   "performers": [
+    "aida"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:agrippa",
+   "name": "Agrippa",
+   "key": "agrippa",
+   "performers": [
+    "agrippa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2019:abstrakt-sonance",
+   "name": "Abstrakt Sonance",
+   "key": "abstrakt-sonance",
+   "performers": [
+    "abstrakt-sonance"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/bass-coast-2019",
+   "title": "Bass Coast 2019 Lineup - Jul 12 - 15, 2019",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "65ac530b91fb903af15f31db59ec62b41bf7bb499caaeb1896dbd3b344333563",
+   "bytes": 1861
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/bass-coast-2019",
+    "fetchedAt": "2026-12-02",
+    "sha256": "65ac530b91fb903af15f31db59ec62b41bf7bb499caaeb1896dbd3b344333563"
+   }
+  ]
+ }
+}

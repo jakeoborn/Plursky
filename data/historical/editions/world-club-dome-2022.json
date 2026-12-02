@@ -1,0 +1,298 @@
+{
+ "id": "world-club-dome-2022",
+ "festivalId": "world-club-dome",
+ "name": "World Club Dome 2022",
+ "year": 2022,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-06-03",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2022-06-04",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2022-06-05",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "world-club-dome-2022:mainstage",
+   "name": "Mainstage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "world-club-dome-2022:medun",
+   "name": "Medun",
+   "key": "medun",
+   "performers": [
+    "medun"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dannic",
+   "name": "Dannic",
+   "key": "dannic",
+   "performers": [
+    "dannic"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:mattn",
+   "name": "Mattn",
+   "key": "mattn",
+   "performers": [
+    "mattn"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:quintino",
+   "name": "Quintino",
+   "key": "quintino",
+   "performers": [
+    "quintino"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:le-shuuk",
+   "name": "Le Shuuk",
+   "key": "le-shuuk",
+   "performers": [
+    "le-shuuk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:molow",
+   "name": "Molow",
+   "key": "molow",
+   "performers": [
+    "molow"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:deadmau5",
+   "name": "Deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "world-club-dome-2022:mainstage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "swp.de",
+   "url": "https://www.swp.de/panorama/big-city-beats-world-club-dome-wcd-2022-frankfurt-line-up-tickets-preise-64491923.html",
+   "title": "World Club Dome 2022 Frankfurt: Aftermovie, Timtable, Programm, Lineup, Tickets",
+   "publisher": "Südwest Presse (swp.de)",
+   "published": "2022-06-07",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "cbcf82edefd8f29ad15e545c5676b4ad4a6d91d03ade747215c0490cfc786f8e",
+   "bytes": 2497
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.swp.de/panorama/big-city-beats-world-club-dome-wcd-2022-frankfurt-line-up-tickets-preise-64491923.html",
+    "fetchedAt": "2026-11-27",
+    "sha256": "cbcf82edefd8f29ad15e545c5676b4ad4a6d91d03ade747215c0490cfc786f8e"
+   }
+  ]
+ }
+}

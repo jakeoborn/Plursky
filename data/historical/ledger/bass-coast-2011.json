@@ -1,0 +1,37 @@
+{
+  "id": "bass-coast-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "squamishchief.com",
+    "url": "https://www.squamishchief.com/local-arts/global-sounds-at-third-annual-bass-coast-3336411",
+    "title": "Global sounds at third annual Bass Coast",
+    "publisher": "Squamish Chief",
+    "published": "2011-07-22",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "ee231662f25223a6747f6e28e17645bd9c4185fec2feab7bea9df43b3009342d",
+    "bytes": 645
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-07-29..2011-08-01",
+    "evidence": "https://www.thesnipenews.com/2011/08/bass-coast-festival/",
+    "published": "2011-08-04"
+  },
+  "note": "Local paper's festival preview, which names 12 of the more than 50 musicians in running prose with no days or stages, so the edition is undated and partial. A workshop presenter the article also names is not a music act and is left out.",
+  "verified": {
+    "billings": 12,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

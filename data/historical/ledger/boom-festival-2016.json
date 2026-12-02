@@ -1,0 +1,36 @@
+{
+  "id": "boom-festival-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "efestivals.co.uk",
+    "url": "https://www.efestivals.co.uk/festivals/boom/2016",
+    "title": "Boom Festival 2016",
+    "publisher": "eFestivals",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "f1a2d4a125927ef0602452c4d3cf7192704aca9988e34181b8bab9a88ea7a138",
+    "bytes": 1723
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "boom-festival",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-08-11..2016-08-18",
+    "evidence": "https://www.insa.min-saude.pt/instituto-ricardo-jorge-colabora-na-vigilancia-epidemiologica-do-boom-festival-2016/",
+    "published": "2016-08-19"
+  },
+  "note": "eFestivals' guide listing the first acts confirmed for the 11-18 August 2016 edition, without days or stages and with no publication date on the page, taken from the search excerpt Exa returned; the \"Iboga 20th Anniversary\" label showcase is left out because it names no act, and later additions are not shown.",
+  "verified": {
+    "billings": 41,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

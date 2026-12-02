@@ -1,0 +1,41 @@
+{
+  "id": "kappa-futurfestival-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "tgcom24.mediaset.it",
+    "url": "https://www.tgcom24.mediaset.it/spettacolo/festival-estivi/2023/kappa-futurfestival-decima-edizione-major-lazer-fatboy-slim_65252600-202302k.shtml",
+    "title": "Kappa FuturFestival, line up stellare per la decima edizione: da Major Lazer a Fatboy Slim",
+    "publisher": "TGCOM24 (Mediaset)",
+    "published": "2023-05-25",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "39d30a59bfbbad64796427abee3a47014f76f8a411e5c7f28a35ad6bad37d111",
+    "bytes": 4944
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1 - Venerdì 30 giugno",
+      "2": "Day 2 - Sabato 1 luglio",
+      "3": "Day 3 - Domenica 2 luglio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-06-30..2023-07-02",
+    "evidence": "https://www.quotidianopiemontese.it/2023/07/03/oltre-90-mila-persone-pe-ril-decennale-del-kappa-futurfestival-di-torino/",
+    "published": "2023-07-03"
+  },
+  "note": "TGCOM24 article printing the full programme split by day, as announced on 25 May 2023; later changes are not shown. No stages printed; names are kept as printed, including the article's capitals and typos.",
+  "verified": {
+    "billings": 94,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

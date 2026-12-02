@@ -1,0 +1,44 @@
+{
+  "id": "day-zero-tulum-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "realmusicandmoney.com",
+    "url": "https://www.realmusicandmoney.com/news/damian-lazarus-announces-day-zero-tulum-2025",
+    "title": "Damian Lazarus Announces Day Zero Tulum 2025",
+    "publisher": "Music & Money",
+    "published": "2024-08-19",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "27eeb032f54511dda999abffb84e0b538202077340a6a94602d48eb98c560768",
+    "bytes": 3961
+  },
+  "printed": {
+    "days": {
+      "1": "January 11 2025"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "day-zero-tulum",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-01-11..2025-01-12",
+    "evidence": "https://edm.com/events/day-zero-2025-recap/",
+    "published": "2025-01-27"
+  },
+  "note": "Lineup announcement for the one-night party on January 11 (it runs past sunrise into the census's second day, which is left out as empty). The special guest named later is not in this article. El Teatro is the stage the article names for the Mexican acts. The list prints no comma between Secret Echoes (live) and Sidartha Siliceo (live); listed as two acts.",
+  "emptyDays": [
+    "2025-01-12"
+  ],
+  "verified": {
+    "billings": 31,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "El Teatro"
+  ],
+  "dropped": []
+}

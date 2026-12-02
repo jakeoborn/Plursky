@@ -1,0 +1,37 @@
+{
+  "id": "lights-all-night-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "broadwayworld.com",
+    "url": "https://www.broadwayworld.com/bwwmusic/article/LIGHTS-ALL-NIGHT-Releases-Full-Lineups-for-Dallas-and-El-Paso-NYE-Festivals-20161101",
+    "title": "LIGHTS ALL NIGHT Releases Full Lineups for Dallas and El Paso NYE Festivals",
+    "publisher": "BroadwayWorld",
+    "published": "2016-11-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c6e05c7b5a09e609aeaf70ca1a395727bff784e96cdf11b4ca8b6a4a8a4c1f2c",
+    "bytes": 1799
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lights-all-night",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-12-30..2016-12-31",
+    "evidence": "https://www.b-sides.tv/recap-lights-all-night-2016/",
+    "published": "2017-01-03"
+  },
+  "note": "Final-phase Dallas lineup announced 1 November 2016, printed as one run-on list with no days; names kept as printed (e.g. 'Felix Cartel', 'Kill the Noise'). The separate El Paso one-night lineup in the same article is not part of the Dallas edition and is left out. Saved text trimmed of site navigation and boilerplate.",
+  "verified": {
+    "billings": 43,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

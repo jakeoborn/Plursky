@@ -1,0 +1,696 @@
+{
+ "id": "lightning-in-a-bottle-2014",
+ "festivalId": "lightning-in-a-bottle",
+ "name": "Lightning in a Bottle 2014",
+ "year": 2014,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-05-22",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2014-05-23",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2014-05-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2014-05-25",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2014-05-26",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lightning-in-a-bottle-2014:moby",
+   "name": "Moby",
+   "key": "moby",
+   "performers": [
+    "moby"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:little-dragon",
+   "name": "Little Dragon",
+   "key": "little-dragon",
+   "performers": [
+    "little-dragon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:phantogram",
+   "name": "Phantogram",
+   "key": "phantogram",
+   "performers": [
+    "phantogram"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:beats-antique",
+   "name": "Beats Antique",
+   "key": "beats-antique",
+   "performers": [
+    "beats-antique"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:gramatik",
+   "name": "Gramatik",
+   "key": "gramatik",
+   "performers": [
+    "gramatik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:amon-tobin",
+   "name": "Amon Tobin",
+   "key": "amon-tobin",
+   "performers": [
+    "amon-tobin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:baauer",
+   "name": "Baauer",
+   "key": "baauer",
+   "performers": [
+    "baauer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:gold-panda",
+   "name": "Gold Panda",
+   "key": "gold-panda",
+   "performers": [
+    "gold-panda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:simian-mobile-disco",
+   "name": "Simian Mobile Disco",
+   "key": "simian-mobile-disco",
+   "performers": [
+    "simian-mobile-disco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:lucent-dossier-experience",
+   "name": "Lucent Dossier Experience",
+   "key": "lucent-dossier-experience",
+   "performers": [
+    "lucent-dossier-experience"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:the-polish-ambassador",
+   "name": "The Polish Ambassador",
+   "key": "the-polish-ambassador",
+   "performers": [
+    "the-polish-ambassador"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:cashmere-cat",
+   "name": "Cashmere Cat",
+   "key": "cashmere-cat",
+   "performers": [
+    "cashmere-cat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:chet-faker",
+   "name": "Chet Faker",
+   "key": "chet-faker",
+   "performers": [
+    "chet-faker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
+   "performers": [
+    "what-so-not"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:tokimonsta",
+   "name": "Tokimonsta",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:the-gaslamp-killer",
+   "name": "The Gaslamp Killer",
+   "key": "the-gaslamp-killer",
+   "performers": [
+    "the-gaslamp-killer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:lee-burridge",
+   "name": "Lee Burridge",
+   "key": "lee-burridge",
+   "performers": [
+    "lee-burridge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:max-cooper",
+   "name": "Max Cooper",
+   "key": "max-cooper",
+   "performers": [
+    "max-cooper"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:break-science",
+   "name": "Break Science",
+   "key": "break-science",
+   "performers": [
+    "break-science"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:henry-saiz",
+   "name": "Henry Saiz",
+   "key": "henry-saiz",
+   "performers": [
+    "henry-saiz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:ryan-hemsworth",
+   "name": "Ryan Hemsworth",
+   "key": "ryan-hemsworth",
+   "performers": [
+    "ryan-hemsworth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:slow-magic",
+   "name": "Slow Magic",
+   "key": "slow-magic",
+   "performers": [
+    "slow-magic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:kraddy",
+   "name": "Kraddy",
+   "key": "kraddy",
+   "performers": [
+    "kraddy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:tourist",
+   "name": "Tourist",
+   "key": "tourist",
+   "performers": [
+    "tourist"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:blond-ish",
+   "name": "Blond:ish",
+   "key": "blond-ish",
+   "performers": [
+    "blond-ish"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:random-rab",
+   "name": "Random Rab",
+   "key": "random-rab",
+   "performers": [
+    "random-rab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:maxxi-soundsystem",
+   "name": "Maxxi Soundsystem",
+   "key": "maxxi-soundsystem",
+   "performers": [
+    "maxxi-soundsystem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:kraak-and-smaak",
+   "name": "Kraak & Smaak",
+   "key": "kraak-and-smaak",
+   "performers": [
+    "kraak-and-smaak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:klartraum",
+   "name": "Klartraum",
+   "key": "klartraum",
+   "performers": [
+    "klartraum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:kalya-scintilla",
+   "name": "Kalya Scintilla",
+   "key": "kalya-scintilla",
+   "performers": [
+    "kalya-scintilla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:sweater-beats",
+   "name": "Sweater Beats",
+   "key": "sweater-beats",
+   "performers": [
+    "sweater-beats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:ana-sia",
+   "name": "Ana Sia",
+   "key": "ana-sia",
+   "performers": [
+    "ana-sia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:desert-dwellers",
+   "name": "Desert Dwellers",
+   "key": "desert-dwellers",
+   "performers": [
+    "desert-dwellers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:j-phlip",
+   "name": "J.Phlip",
+   "key": "j-phlip",
+   "performers": [
+    "j-phlip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:russ-liquid",
+   "name": "Russ Liquid",
+   "key": "russ-liquid",
+   "performers": [
+    "russ-liquid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:thriftworks",
+   "name": "Thriftworks",
+   "key": "thriftworks",
+   "performers": [
+    "thriftworks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:fabio-gianelli",
+   "name": "Fabio Gianelli",
+   "key": "fabio-gianelli",
+   "performers": [
+    "fabio-gianelli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:fort-knox-five",
+   "name": "Fort Knox Five",
+   "key": "fort-knox-five",
+   "performers": [
+    "fort-knox-five"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:sugarpill",
+   "name": "Sugarpill",
+   "key": "sugarpill",
+   "performers": [
+    "sugarpill"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:dirtwire",
+   "name": "Dirtwire",
+   "key": "dirtwire",
+   "performers": [
+    "dirtwire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:pumpkin",
+   "name": "Pumpkin",
+   "key": "pumpkin",
+   "performers": [
+    "pumpkin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:dimond-saints",
+   "name": "Dimond Saints",
+   "key": "dimond-saints",
+   "performers": [
+    "dimond-saints"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:the-human-experience",
+   "name": "The Human Experience",
+   "key": "the-human-experience",
+   "performers": [
+    "the-human-experience"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:tara-brooks",
+   "name": "Tara Brooks",
+   "key": "tara-brooks",
+   "performers": [
+    "tara-brooks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:jon-dadon",
+   "name": "Jon Dadon",
+   "key": "jon-dadon",
+   "performers": [
+    "jon-dadon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:natasha-kmeto",
+   "name": "Natasha Kmeto",
+   "key": "natasha-kmeto",
+   "performers": [
+    "natasha-kmeto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:stellamara",
+   "name": "Stellamara",
+   "key": "stellamara",
+   "performers": [
+    "stellamara"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:ben-seagren",
+   "name": "Ben Seagren",
+   "key": "ben-seagren",
+   "performers": [
+    "ben-seagren"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:janover-and-resunator",
+   "name": "Janover & Resunator",
+   "key": "janover-and-resunator",
+   "performers": [
+    "janover-and-resunator"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:saqi",
+   "name": "saQi",
+   "key": "saqi",
+   "performers": [
+    "saqi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:hoj",
+   "name": "Hoj",
+   "key": "hoj",
+   "performers": [
+    "hoj"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:sabo",
+   "name": "Sabo",
+   "key": "sabo",
+   "performers": [
+    "sabo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:idiot-savant",
+   "name": "Idiot Savant",
+   "key": "idiot-savant",
+   "performers": [
+    "idiot-savant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:goldrush",
+   "name": "Goldrush",
+   "key": "goldrush",
+   "performers": [
+    "goldrush"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:liberation-movement",
+   "name": "Liberation Movement",
+   "key": "liberation-movement",
+   "performers": [
+    "liberation-movement"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:sammy-bliss",
+   "name": "Sammy Bliss",
+   "key": "sammy-bliss",
+   "performers": [
+    "sammy-bliss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:wildlight",
+   "name": "Wildlight",
+   "key": "wildlight",
+   "performers": [
+    "wildlight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:marley-carroll",
+   "name": "Marley Carroll",
+   "key": "marley-carroll",
+   "performers": [
+    "marley-carroll"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:plantrae",
+   "name": "Plantrae",
+   "key": "plantrae",
+   "performers": [
+    "plantrae"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:tropo",
+   "name": "Tropo",
+   "key": "tropo",
+   "performers": [
+    "tropo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:luminaries",
+   "name": "Luminaries",
+   "key": "luminaries",
+   "performers": [
+    "luminaries"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:late-night-radio",
+   "name": "Late Night Radio",
+   "key": "late-night-radio",
+   "performers": [
+    "late-night-radio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:trevor-wyse",
+   "name": "Trevor Wyse",
+   "key": "trevor-wyse",
+   "performers": [
+    "trevor-wyse"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2014:sol-rising",
+   "name": "Sol Rising",
+   "key": "sol-rising",
+   "performers": [
+    "sol-rising"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "music.mxdwn.com",
+   "url": "https://music.mxdwn.com/2014/03/04/news/lightning-in-a-bottle-announces-2014-lineup-featuring-moby-little-dragon-phantogram-and-more/",
+   "title": "Lightning in a Bottle Announces 2014 Lineup Featuring Moby, Little Dragon, Phantogram and More",
+   "publisher": "mxdwn Music",
+   "published": "2014-03-04",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "2ac8c1d554e6250a468c024482ed154e1e2844af877fe48478a1b88106ff5702",
+   "bytes": 1853
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://music.mxdwn.com/2014/03/04/news/lightning-in-a-bottle-announces-2014-lineup-featuring-moby-little-dragon-phantogram-and-more/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "2ac8c1d554e6250a468c024482ed154e1e2844af877fe48478a1b88106ff5702"
+   }
+  ]
+ }
+}

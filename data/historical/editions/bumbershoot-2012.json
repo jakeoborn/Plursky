@@ -1,0 +1,1199 @@
+{
+ "id": "bumbershoot-2012",
+ "festivalId": "bumbershoot",
+ "name": "Bumbershoot 2012",
+ "year": 2012,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-09-01",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2012-09-02",
+   "label": "Sunday"
+  },
+  {
+   "day": 3,
+   "date": "2012-09-03",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bumbershoot-2012:jane-s-addiction",
+   "name": "Jane’s Addiction",
+   "key": "jane-s-addiction",
+   "performers": [
+    "jane-s-addiction"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:awolnation",
+   "name": "AWOLNATION",
+   "key": "awolnation",
+   "performers": [
+    "awolnation"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:m-ward",
+   "name": "M. Ward",
+   "key": "m-ward",
+   "performers": [
+    "m-ward"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-jayhawks",
+   "name": "The Jayhawks",
+   "key": "the-jayhawks",
+   "performers": [
+    "the-jayhawks"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-helio-sequence",
+   "name": "The Helio Sequence",
+   "key": "the-helio-sequence",
+   "performers": [
+    "the-helio-sequence"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:city-and-colour",
+   "name": "City and Colour",
+   "key": "city-and-colour",
+   "performers": [
+    "city-and-colour"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-heavy",
+   "name": "The Heavy",
+   "key": "the-heavy",
+   "performers": [
+    "the-heavy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:jason-isbell-and-the-400-unit",
+   "name": "Jason Isbell and the 400 Unit",
+   "key": "jason-isbell-and-the-400-unit",
+   "performers": [
+    "jason-isbell-and-the-400-unit"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:king-khan-and-the-shrines",
+   "name": "King Khan & The Shrines",
+   "key": "king-khan-and-the-shrines",
+   "performers": [
+    "king-khan-and-the-shrines"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:heartless-bastards",
+   "name": "Heartless Bastards",
+   "key": "heartless-bastards",
+   "performers": [
+    "heartless-bastards"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:oberhofer",
+   "name": "Oberhofer",
+   "key": "oberhofer",
+   "performers": [
+    "oberhofer"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:theesatisfaction",
+   "name": "THEESatisfaction",
+   "key": "theesatisfaction",
+   "performers": [
+    "theesatisfaction"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:damien-jurado",
+   "name": "Damien Jurado",
+   "key": "damien-jurado",
+   "performers": [
+    "damien-jurado"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:jc-brooks-and-the-uptown-sound",
+   "name": "JC Brooks and the Uptown Sound",
+   "key": "jc-brooks-and-the-uptown-sound",
+   "performers": [
+    "jc-brooks-and-the-uptown-sound"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:sera-cahoone",
+   "name": "Sera Cahoone",
+   "key": "sera-cahoone",
+   "performers": [
+    "sera-cahoone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-soul-rebels",
+   "name": "The Soul Rebels",
+   "key": "the-soul-rebels",
+   "performers": [
+    "the-soul-rebels"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:don-t-talk-to-the-cops",
+   "name": "Don’t Talk to the Cops!",
+   "key": "don-t-talk-to-the-cops",
+   "performers": [
+    "don-t-talk-to-the-cops"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:skerik-s-bandalabra",
+   "name": "Skerik’s Bandalabra",
+   "key": "skerik-s-bandalabra",
+   "performers": [
+    "skerik-s-bandalabra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:alela-diane",
+   "name": "Alela Diane",
+   "key": "alela-diane",
+   "performers": [
+    "alela-diane"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-barr-brothers",
+   "name": "The Barr Brothers",
+   "key": "the-barr-brothers",
+   "performers": [
+    "the-barr-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:tacocat",
+   "name": "Tacocat",
+   "key": "tacocat",
+   "performers": [
+    "tacocat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:unnatural-helpers",
+   "name": "Unnatural Helpers",
+   "key": "unnatural-helpers",
+   "performers": [
+    "unnatural-helpers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:seattle-repertory-jazz-orchestra",
+   "name": "Seattle Repertory Jazz Orchestra",
+   "key": "seattle-repertory-jazz-orchestra",
+   "performers": [
+    "seattle-repertory-jazz-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:polecat",
+   "name": "Polecat",
+   "key": "polecat",
+   "performers": [
+    "polecat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:nude",
+   "name": "Nude",
+   "key": "nude",
+   "performers": [
+    "nude"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:tony-bennett",
+   "name": "Tony Bennett",
+   "key": "tony-bennett",
+   "performers": [
+    "tony-bennett"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:mac-miller",
+   "name": "Mac Miller",
+   "key": "mac-miller",
+   "performers": [
+    "mac-miller"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:big-sean",
+   "name": "Big Sean",
+   "key": "big-sean",
+   "performers": [
+    "big-sean"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:keane",
+   "name": "Keane",
+   "key": "keane",
+   "performers": [
+    "keane"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:blitzen-trapper",
+   "name": "Blitzen Trapper",
+   "key": "blitzen-trapper",
+   "performers": [
+    "blitzen-trapper"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-promise-ring",
+   "name": "The Promise Ring",
+   "key": "the-promise-ring",
+   "performers": [
+    "the-promise-ring"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:yelawolf",
+   "name": "Yelawolf",
+   "key": "yelawolf",
+   "performers": [
+    "yelawolf"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:mudhoney",
+   "name": "Mudhoney",
+   "key": "mudhoney",
+   "performers": [
+    "mudhoney"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:wanda-jackson-and-the-dusty-45-s",
+   "name": "Wanda Jackson & The Dusty 45’s",
+   "key": "wanda-jackson-and-the-dusty-45-s",
+   "performers": [
+    "wanda-jackson-and-the-dusty-45-s"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-greenhornes-with-very-special-guest-eric-burdon",
+   "name": "The Greenhornes with very special guest Eric Burdon",
+   "key": "the-greenhornes-with-very-special-guest-eric-burdon",
+   "performers": [
+    "the-greenhornes-with-very-special-guest-eric-burdon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:ian-hunter-and-the-rant-band",
+   "name": "Ian Hunter and the Rant Band",
+   "key": "ian-hunter-and-the-rant-band",
+   "performers": [
+    "ian-hunter-and-the-rant-band"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:civil-twilight",
+   "name": "Civil Twilight",
+   "key": "civil-twilight",
+   "performers": [
+    "civil-twilight"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:fruit-bats",
+   "name": "Fruit Bats",
+   "key": "fruit-bats",
+   "performers": [
+    "fruit-bats"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-jezabels",
+   "name": "The Jezabels",
+   "key": "the-jezabels",
+   "performers": [
+    "the-jezabels"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:why",
+   "name": "Why?",
+   "key": "why",
+   "performers": [
+    "why"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:barcelona",
+   "name": "Barcelona",
+   "key": "barcelona",
+   "performers": [
+    "barcelona"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:lee-fields-and-the-expressions",
+   "name": "Lee Fields & The Expressions",
+   "key": "lee-fields-and-the-expressions",
+   "performers": [
+    "lee-fields-and-the-expressions"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:harmonica-house-party-with-lee-oskar-and-magic-dick",
+   "name": "Harmonica House Party with Lee Oskar and Magic Dick",
+   "key": "harmonica-house-party-with-lee-oskar-and-magic-dick",
+   "performers": [
+    "harmonica-house-party-with-lee-oskar-and-magic-dick"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:katie-herzig",
+   "name": "Katie Herzig",
+   "key": "katie-herzig",
+   "performers": [
+    "katie-herzig"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:niki-and-the-dove",
+   "name": "Niki and the Dove",
+   "key": "niki-and-the-dove",
+   "performers": [
+    "niki-and-the-dove"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:am-and-shawn-lee",
+   "name": "AM & Shawn Lee",
+   "key": "am-and-shawn-lee",
+   "performers": [
+    "am-and-shawn-lee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:thenewno2",
+   "name": "thenewno2",
+   "key": "thenewno2",
+   "performers": [
+    "thenewno2"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:gold-leaves",
+   "name": "Gold Leaves",
+   "key": "gold-leaves",
+   "performers": [
+    "gold-leaves"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:karen-lovely",
+   "name": "Karen Lovely",
+   "key": "karen-lovely",
+   "performers": [
+    "karen-lovely"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:deep-sea-diver",
+   "name": "Deep Sea Diver",
+   "key": "deep-sea-diver",
+   "performers": [
+    "deep-sea-diver"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:theoretics",
+   "name": "Theoretics",
+   "key": "theoretics",
+   "performers": [
+    "theoretics"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:eldridge-gravy-and-the-court-supreme",
+   "name": "Eldridge Gravy & The Court Supreme",
+   "key": "eldridge-gravy-and-the-court-supreme",
+   "performers": [
+    "eldridge-gravy-and-the-court-supreme"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:ty-curtis-band",
+   "name": "Ty Curtis Band",
+   "key": "ty-curtis-band",
+   "performers": [
+    "ty-curtis-band"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-young-evils",
+   "name": "The Young Evils",
+   "key": "the-young-evils",
+   "performers": [
+    "the-young-evils"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:knowmads",
+   "name": "Knowmads",
+   "key": "knowmads",
+   "performers": [
+    "knowmads"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:katie-kate",
+   "name": "Katie Kate",
+   "key": "katie-kate",
+   "performers": [
+    "katie-kate"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:eighteen-individual-eyes",
+   "name": "Eighteen Individual Eyes",
+   "key": "eighteen-individual-eyes",
+   "performers": [
+    "eighteen-individual-eyes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:m83",
+   "name": "M83",
+   "key": "m83",
+   "performers": [
+    "m83"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:passion-pit",
+   "name": "Passion Pit",
+   "key": "passion-pit",
+   "performers": [
+    "passion-pit"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:low",
+   "name": "Low",
+   "key": "low",
+   "performers": [
+    "low"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-pains-of-being-pure-at-heart",
+   "name": "The Pains of Being Pure at Heart",
+   "key": "the-pains-of-being-pure-at-heart",
+   "performers": [
+    "the-pains-of-being-pure-at-heart"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-vaselines",
+   "name": "The Vaselines",
+   "key": "the-vaselines",
+   "performers": [
+    "the-vaselines"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:fujiya-and-miyagi",
+   "name": "Fujiya and Miyagi",
+   "key": "fujiya-and-miyagi",
+   "performers": [
+    "fujiya-and-miyagi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:fishbone",
+   "name": "Fishbone",
+   "key": "fishbone",
+   "performers": [
+    "fishbone"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:lights",
+   "name": "Lights",
+   "key": "lights",
+   "performers": [
+    "lights"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:rebirth-brass-band",
+   "name": "Rebirth Brass Band",
+   "key": "rebirth-brass-band",
+   "performers": [
+    "rebirth-brass-band"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:lp",
+   "name": "LP",
+   "key": "lp",
+   "performers": [
+    "lp"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:ty-segall",
+   "name": "Ty Segall",
+   "key": "ty-segall",
+   "performers": [
+    "ty-segall"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:hey-marseilles",
+   "name": "Hey Marseilles",
+   "key": "hey-marseilles",
+   "performers": [
+    "hey-marseilles"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-wombats",
+   "name": "The Wombats",
+   "key": "the-wombats",
+   "performers": [
+    "the-wombats"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:ana-tijoux",
+   "name": "Ana Tijoux",
+   "key": "ana-tijoux",
+   "performers": [
+    "ana-tijoux"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:foxy-shazam",
+   "name": "Foxy Shazam",
+   "key": "foxy-shazam",
+   "performers": [
+    "foxy-shazam"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:bombino",
+   "name": "Bombino",
+   "key": "bombino",
+   "performers": [
+    "bombino"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:omar-souleyman",
+   "name": "Omar Souleyman",
+   "key": "omar-souleyman",
+   "performers": [
+    "omar-souleyman"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:tyrone-wells",
+   "name": "Tyrone Wells",
+   "key": "tyrone-wells",
+   "performers": [
+    "tyrone-wells"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:el-vez",
+   "name": "El Vez",
+   "key": "el-vez",
+   "performers": [
+    "el-vez"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:debo-band",
+   "name": "Debo Band",
+   "key": "debo-band",
+   "performers": [
+    "debo-band"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:star-anna",
+   "name": "Star Anna",
+   "key": "star-anna",
+   "performers": [
+    "star-anna"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:seapony",
+   "name": "Seapony",
+   "key": "seapony",
+   "performers": [
+    "seapony"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:bryan-john-appleby",
+   "name": "Bryan John Appleby",
+   "key": "bryan-john-appleby",
+   "performers": [
+    "bryan-john-appleby"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:reignwolf",
+   "name": "Reignwolf",
+   "key": "reignwolf",
+   "performers": [
+    "reignwolf"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:noah-gundersen",
+   "name": "Noah Gundersen",
+   "key": "noah-gundersen",
+   "performers": [
+    "noah-gundersen"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:super-geek-league",
+   "name": "Super Geek League",
+   "key": "super-geek-league",
+   "performers": [
+    "super-geek-league"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:the-pharmacy",
+   "name": "The Pharmacy",
+   "key": "the-pharmacy",
+   "performers": [
+    "the-pharmacy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:ghosts-i-ve-met",
+   "name": "Ghosts I’ve Met",
+   "key": "ghosts-i-ve-met",
+   "performers": [
+    "ghosts-i-ve-met"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:posse",
+   "name": "Posse",
+   "key": "posse",
+   "performers": [
+    "posse"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2012:cascadia-10",
+   "name": "Cascadia ’10",
+   "key": "cascadia-10",
+   "performers": [
+    "cascadia-10"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "seattlemet.com",
+   "url": "https://www.seattlemet.com/arts-and-culture/2012/05/tony-bennett-and-skrillex-headline-bumbershoot-may-2012",
+   "title": "Tony Bennett and Skrillex Headline Bumbershoot",
+   "publisher": "Seattle Met",
+   "published": "2012-05-08",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "a23bb36f91a69ac3b564cb8d2e5824f59a9b80634ba38669fac8faa042a9b26f",
+   "bytes": 2823
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.seattlemet.com/arts-and-culture/2012/05/tony-bennett-and-skrillex-headline-bumbershoot-may-2012",
+    "fetchedAt": "2026-12-02",
+    "sha256": "a23bb36f91a69ac3b564cb8d2e5824f59a9b80634ba38669fac8faa042a9b26f"
+   }
+  ]
+ }
+}

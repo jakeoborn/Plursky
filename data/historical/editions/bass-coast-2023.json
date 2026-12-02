@@ -1,0 +1,1724 @@
+{
+ "id": "bass-coast-2023",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2023",
+ "year": 2023,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-07-07",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2023-07-08",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2023-07-09",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2023:clozee",
+   "name": "CloZee",
+   "key": "clozee",
+   "performers": [
+    "clozee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:the-funk-hunters",
+   "name": "The Funk Hunters",
+   "key": "the-funk-hunters",
+   "performers": [
+    "the-funk-hunters"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:oakk",
+   "name": "OAKK",
+   "key": "oakk",
+   "performers": [
+    "oakk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:sabota",
+   "name": "Sabota",
+   "key": "sabota",
+   "performers": [
+    "sabota"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:mc-dizzy-d",
+   "name": "MC Dizzy D",
+   "key": "mc-dizzy-d",
+   "performers": [
+    "mc-dizzy-d"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dj-hannah",
+   "name": "DJ Hannah",
+   "key": "dj-hannah",
+   "performers": [
+    "dj-hannah"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:shael",
+   "name": "Shael",
+   "key": "shael",
+   "performers": [
+    "shael"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:the-groove-society",
+   "name": "The Groove Society",
+   "key": "the-groove-society",
+   "performers": [
+    "the-groove-society"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:mood-change",
+   "name": "Mood Change",
+   "key": "mood-change",
+   "performers": [
+    "mood-change"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:mirage-inc",
+   "name": "Mirage Inc",
+   "key": "mirage-inc",
+   "performers": [
+    "mirage-inc"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:lorne-b",
+   "name": "Lorne B",
+   "key": "lorne-b",
+   "performers": [
+    "lorne-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:zdbt",
+   "name": "ZDBT",
+   "key": "zdbt",
+   "performers": [
+    "zdbt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:sergio-sp",
+   "name": "Sergio SP",
+   "key": "sergio-sp",
+   "performers": [
+    "sergio-sp"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:galcher-lustwerk",
+   "name": "Galcher Lustwerk",
+   "key": "galcher-lustwerk",
+   "performers": [
+    "galcher-lustwerk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:marcellus-pittman",
+   "name": "Marcellus Pittman",
+   "key": "marcellus-pittman",
+   "performers": [
+    "marcellus-pittman"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:scott-w",
+   "name": "Scott W",
+   "key": "scott-w",
+   "performers": [
+    "scott-w"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:donna-crooner",
+   "name": "Donna Crooner",
+   "key": "donna-crooner",
+   "performers": [
+    "donna-crooner"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:sound-sensoria",
+   "name": "Sound Sensoria",
+   "key": "sound-sensoria",
+   "performers": [
+    "sound-sensoria"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:caro",
+   "name": "Caro",
+   "key": "caro",
+   "performers": [
+    "caro"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:silent-season",
+   "name": "Silent Season",
+   "key": "silent-season",
+   "performers": [
+    "silent-season"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:taal-mala",
+   "name": "Taal Mala",
+   "key": "taal-mala",
+   "performers": [
+    "taal-mala"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:saygrace",
+   "name": "SAYGRACE",
+   "key": "saygrace",
+   "performers": [
+    "saygrace"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:nahlith",
+   "name": "Nahlith",
+   "key": "nahlith",
+   "performers": [
+    "nahlith"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:looting",
+   "name": "Looting",
+   "key": "looting",
+   "performers": [
+    "looting"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:openend",
+   "name": "Openend",
+   "key": "openend",
+   "performers": [
+    "openend"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:the-author",
+   "name": "The Author",
+   "key": "the-author",
+   "performers": [
+    "the-author"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:young-dene",
+   "name": "Young Dene",
+   "key": "young-dene",
+   "performers": [
+    "young-dene"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:self-evident",
+   "name": "Self Evident",
+   "key": "self-evident",
+   "performers": [
+    "self-evident"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:little-snake",
+   "name": "Little Snake",
+   "key": "little-snake",
+   "performers": [
+    "little-snake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:prsn",
+   "name": "PRSN",
+   "key": "prsn",
+   "performers": [
+    "prsn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:energy-boyz",
+   "name": "Energy Boyz",
+   "key": "energy-boyz",
+   "performers": [
+    "energy-boyz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dj-lag",
+   "name": "DJ Lag",
+   "key": "dj-lag",
+   "performers": [
+    "dj-lag"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:client-03",
+   "name": "Client_03",
+   "key": "client-03",
+   "performers": [
+    "client-03"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:lou-nour",
+   "name": "Lou Nour",
+   "key": "lou-nour",
+   "performers": [
+    "lou-nour"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:michael-red",
+   "name": "Michael Red",
+   "key": "michael-red",
+   "performers": [
+    "michael-red"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:j-f-killah",
+   "name": "J.F.Killah",
+   "key": "j-f-killah",
+   "performers": [
+    "j-f-killah"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:j-to-the-u",
+   "name": "J To The U",
+   "key": "j-to-the-u",
+   "performers": [
+    "j-to-the-u"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:bassos-rancheros",
+   "name": "Bassos Rancheros",
+   "key": "bassos-rancheros",
+   "performers": [
+    "bassos-rancheros"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:njoki-njoki",
+   "name": "Njoki Njoki",
+   "key": "njoki-njoki",
+   "performers": [
+    "njoki-njoki"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:korra-the-kid",
+   "name": "Korra The Kid",
+   "key": "korra-the-kid",
+   "performers": [
+    "korra-the-kid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:ayy-den",
+   "name": "Ayy Den",
+   "key": "ayy-den",
+   "performers": [
+    "ayy-den"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:mark-woodyard",
+   "name": "Mark Woodyard",
+   "key": "mark-woodyard",
+   "performers": [
+    "mark-woodyard"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:esette",
+   "name": "Esette",
+   "key": "esette",
+   "performers": [
+    "esette"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:miss-hazard",
+   "name": "Miss Hazard",
+   "key": "miss-hazard",
+   "performers": [
+    "miss-hazard"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:ardalan",
+   "name": "Ardalan",
+   "key": "ardalan",
+   "performers": [
+    "ardalan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:matsya",
+   "name": "Matsya",
+   "key": "matsya",
+   "performers": [
+    "matsya"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:eprom",
+   "name": "Eprom",
+   "key": "eprom",
+   "performers": [
+    "eprom"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:mat-the-alien",
+   "name": "Mat The Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:jael",
+   "name": "JAEL",
+   "key": "jael",
+   "performers": [
+    "jael"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:handsome-tiger",
+   "name": "Handsome Tiger",
+   "key": "handsome-tiger",
+   "performers": [
+    "handsome-tiger"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:crystal-precious",
+   "name": "Crystal Precious",
+   "key": "crystal-precious",
+   "performers": [
+    "crystal-precious"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:lazy-syrup-orchestra",
+   "name": "Lazy Syrup Orchestra",
+   "key": "lazy-syrup-orchestra",
+   "performers": [
+    "lazy-syrup-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:smalltown-djs",
+   "name": "Smalltown DJs",
+   "key": "smalltown-djs",
+   "performers": [
+    "smalltown-djs"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dane",
+   "name": "Däne",
+   "key": "dane",
+   "performers": [
+    "dane"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:the-gaff",
+   "name": "The Gaff",
+   "key": "the-gaff",
+   "performers": [
+    "the-gaff"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:henry-c",
+   "name": "Henry C",
+   "key": "henry-c",
+   "performers": [
+    "henry-c"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:jay-di",
+   "name": "Jay Di",
+   "key": "jay-di",
+   "performers": [
+    "jay-di"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:sam-steele",
+   "name": "Sam Steele",
+   "key": "sam-steele",
+   "performers": [
+    "sam-steele"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:sivz",
+   "name": "Sivz",
+   "key": "sivz",
+   "performers": [
+    "sivz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:fort-knox-five",
+   "name": "Fort Knox Five",
+   "key": "fort-knox-five",
+   "performers": [
+    "fort-knox-five"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:interplanetary-criminal",
+   "name": "Interplanetary Criminal",
+   "key": "interplanetary-criminal",
+   "performers": [
+    "interplanetary-criminal"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:special-request",
+   "name": "Special Request",
+   "key": "special-request",
+   "performers": [
+    "special-request"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:metafloor",
+   "name": "Metafloor",
+   "key": "metafloor",
+   "performers": [
+    "metafloor"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:substance",
+   "name": "Substance",
+   "key": "substance",
+   "performers": [
+    "substance"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dj-2button",
+   "name": "DJ_2Button",
+   "key": "dj-2button",
+   "performers": [
+    "dj-2button"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:adam-2",
+   "name": "Adam 2",
+   "key": "adam-2",
+   "performers": [
+    "adam-2"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:batu",
+   "name": "Batu",
+   "key": "batu",
+   "performers": [
+    "batu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:barisone",
+   "name": "Barisone",
+   "key": "barisone",
+   "performers": [
+    "barisone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dark-arps",
+   "name": "Dark Arps",
+   "key": "dark-arps",
+   "performers": [
+    "dark-arps"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:night-jogger",
+   "name": "Night Jogger",
+   "key": "night-jogger",
+   "performers": [
+    "night-jogger"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:rousz",
+   "name": "Rousz",
+   "key": "rousz",
+   "performers": [
+    "rousz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:righteous-rainbows-of-togetherness",
+   "name": "Righteous Rainbows of Togetherness",
+   "key": "righteous-rainbows-of-togetherness",
+   "performers": [
+    "righteous-rainbows-of-togetherness"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:mother-mary",
+   "name": "Mother Mary",
+   "key": "mother-mary",
+   "performers": [
+    "mother-mary"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:big-zen",
+   "name": "Big Zen",
+   "key": "big-zen",
+   "performers": [
+    "big-zen"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:frankie-teardrop",
+   "name": "Frankie Teardrop",
+   "key": "frankie-teardrop",
+   "performers": [
+    "frankie-teardrop"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:max-ulis",
+   "name": "Max Ulis",
+   "key": "max-ulis",
+   "performers": [
+    "max-ulis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:elkka",
+   "name": "Elkka",
+   "key": "elkka",
+   "performers": [
+    "elkka"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:yu-su",
+   "name": "Yu Su",
+   "key": "yu-su",
+   "performers": [
+    "yu-su"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:nicola-cruz",
+   "name": "Nicola Cruz",
+   "key": "nicola-cruz",
+   "performers": [
+    "nicola-cruz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:daniel-bell",
+   "name": "Daniel Bell",
+   "key": "daniel-bell",
+   "performers": [
+    "daniel-bell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:wabi-time",
+   "name": "Wabi Time",
+   "key": "wabi-time",
+   "performers": [
+    "wabi-time"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:willisist",
+   "name": "Willisist",
+   "key": "willisist",
+   "performers": [
+    "willisist"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:greazu",
+   "name": "Greazu$",
+   "key": "greazu",
+   "performers": [
+    "greazu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:jay-carder",
+   "name": "Jay Carder",
+   "key": "jay-carder",
+   "performers": [
+    "jay-carder"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:ayesha",
+   "name": "Ayesha",
+   "key": "ayesha",
+   "performers": [
+    "ayesha"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:john-rolodex",
+   "name": "John Rolodex",
+   "key": "john-rolodex",
+   "performers": [
+    "john-rolodex"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dj-d-dee",
+   "name": "DJ D.Dee",
+   "key": "dj-d-dee",
+   "performers": [
+    "dj-d-dee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:rumpus",
+   "name": "RUMPUS",
+   "key": "rumpus",
+   "performers": [
+    "rumpus"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:paul-woolford",
+   "name": "Paul Woolford",
+   "key": "paul-woolford",
+   "performers": [
+    "paul-woolford"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:skiitour",
+   "name": "SkiiTour",
+   "key": "skiitour",
+   "performers": [
+    "skiitour"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:tim-parker",
+   "name": "Tim Parker",
+   "key": "tim-parker",
+   "performers": [
+    "tim-parker"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:digital",
+   "name": "Digital",
+   "key": "digital",
+   "performers": [
+    "digital"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:danny-corn",
+   "name": "Danny Corn",
+   "key": "danny-corn",
+   "performers": [
+    "danny-corn"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:hood-joplin",
+   "name": "Hood Joplin",
+   "key": "hood-joplin",
+   "performers": [
+    "hood-joplin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:captivate",
+   "name": "Captivate",
+   "key": "captivate",
+   "performers": [
+    "captivate"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:bianca-oblivion",
+   "name": "Bianca Oblivion",
+   "key": "bianca-oblivion",
+   "performers": [
+    "bianca-oblivion"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:skeptical",
+   "name": "Skeptical",
+   "key": "skeptical",
+   "performers": [
+    "skeptical"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:leland-river",
+   "name": "Leland River",
+   "key": "leland-river",
+   "performers": [
+    "leland-river"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:shiny-things",
+   "name": "Shiny Things",
+   "key": "shiny-things",
+   "performers": [
+    "shiny-things"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:andy-solomon",
+   "name": "Andy Solomon",
+   "key": "andy-solomon",
+   "performers": [
+    "andy-solomon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:ez-naive",
+   "name": "EZ.Naive",
+   "key": "ez-naive",
+   "performers": [
+    "ez-naive"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:siadic",
+   "name": "Siadic",
+   "key": "siadic",
+   "performers": [
+    "siadic"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:sweet-anomaly",
+   "name": "Sweet Anomaly",
+   "key": "sweet-anomaly",
+   "performers": [
+    "sweet-anomaly"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:ceeevs",
+   "name": "Ceeevs",
+   "key": "ceeevs",
+   "performers": [
+    "ceeevs"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dailey",
+   "name": "Dailey",
+   "key": "dailey",
+   "performers": [
+    "dailey"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dunmore-park",
+   "name": "Dunmore Park",
+   "key": "dunmore-park",
+   "performers": [
+    "dunmore-park"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:joluca",
+   "name": "Joluca",
+   "key": "joluca",
+   "performers": [
+    "joluca"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:sahib",
+   "name": "Sahib",
+   "key": "sahib",
+   "performers": [
+    "sahib"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:abasi-and-glyn",
+   "name": "Abasi & Glyn",
+   "key": "abasi-and-glyn",
+   "performers": [
+    "abasi-and-glyn"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:buer",
+   "name": "Buer",
+   "key": "buer",
+   "performers": [
+    "buer"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:dred",
+   "name": "DRED",
+   "key": "dred",
+   "performers": [
+    "dred"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:kryo",
+   "name": "Kryo",
+   "key": "kryo",
+   "performers": [
+    "kryo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:gene-tellem",
+   "name": "Gene Tellem",
+   "key": "gene-tellem",
+   "performers": [
+    "gene-tellem"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:priori",
+   "name": "Priori",
+   "key": "priori",
+   "performers": [
+    "priori"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:hubbz",
+   "name": "Hubbz",
+   "key": "hubbz",
+   "performers": [
+    "hubbz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:jpod",
+   "name": "JPOD",
+   "key": "jpod",
+   "performers": [
+    "jpod"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:black-loops",
+   "name": "Black Loops",
+   "key": "black-loops",
+   "performers": [
+    "black-loops"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:ghostwhip",
+   "name": "Ghostwhip",
+   "key": "ghostwhip",
+   "performers": [
+    "ghostwhip"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:nala",
+   "name": "Nala",
+   "key": "nala",
+   "performers": [
+    "nala"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:pender-street-steppers",
+   "name": "Pender Street Steppers",
+   "key": "pender-street-steppers",
+   "performers": [
+    "pender-street-steppers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:sparkle-plenty",
+   "name": "Sparkle Plenty",
+   "key": "sparkle-plenty",
+   "performers": [
+    "sparkle-plenty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:jasper-tygner",
+   "name": "Jasper Tygner",
+   "key": "jasper-tygner",
+   "performers": [
+    "jasper-tygner"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:andy-soloman",
+   "name": "Andy Soloman",
+   "key": "andy-soloman",
+   "performers": [
+    "andy-soloman"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:move-d",
+   "name": "Move D",
+   "key": "move-d",
+   "performers": [
+    "move-d"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-coast-2023:christian-loffler",
+   "name": "Christian Löffler",
+   "key": "christian-loffler",
+   "performers": [
+    "christian-loffler"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/bass-coast-2023",
+   "title": "Bass Coast 2023 Lineup - Jul 6 - 10, 2023",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "4bd123eb135ee026feea850ce7c34edea67c1d9b275540b9a5d7f2d968eec617",
+   "bytes": 2420
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/bass-coast-2023",
+    "fetchedAt": "2026-12-02",
+    "sha256": "4bd123eb135ee026feea850ce7c34edea67c1d9b275540b9a5d7f2d968eec617"
+   }
+  ]
+ }
+}

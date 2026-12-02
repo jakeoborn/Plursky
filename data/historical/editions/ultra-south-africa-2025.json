@@ -1,0 +1,532 @@
+{
+ "id": "ultra-south-africa-2025",
+ "festivalId": "ultra-south-africa",
+ "name": "Ultra South Africa 2025",
+ "year": 2025,
+ "timezone": "Africa/Johannesburg",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-05-10",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-south-africa-2025:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ultra-south-africa-2025:resistance-stage",
+   "name": "RESISTANCE Stage"
+  },
+  {
+   "id": "ultra-south-africa-2025:the-clubhouse",
+   "name": "The Clubhouse"
+  },
+  {
+   "id": "ultra-south-africa-2025:the-groove-room",
+   "name": "The Groove Room"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-south-africa-2025:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:isoxo",
+   "name": "ISOxo",
+   "key": "isoxo",
+   "performers": [
+    "isoxo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:massano",
+   "name": "Massano",
+   "key": "massano",
+   "performers": [
+    "massano"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:resistance-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:mind-against",
+   "name": "Mind Against",
+   "key": "mind-against",
+   "performers": [
+    "mind-against"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:resistance-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:shimza",
+   "name": "Shimza",
+   "key": "shimza",
+   "performers": [
+    "shimza"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:resistance-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:gil-glaze",
+   "name": "Gil Glaze",
+   "key": "gil-glaze",
+   "performers": [
+    "gil-glaze"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:culoe-de-song",
+   "name": "Culoe de Song",
+   "key": "culoe-de-song",
+   "performers": [
+    "culoe-de-song"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:da-capo",
+   "name": "Da Capo",
+   "key": "da-capo",
+   "performers": [
+    "da-capo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:dbn-gogo",
+   "name": "DBN GOGO",
+   "key": "dbn-gogo",
+   "performers": [
+    "dbn-gogo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:dj-lag",
+   "name": "DJ Lag",
+   "key": "dj-lag",
+   "performers": [
+    "dj-lag"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:dlala-thukzin",
+   "name": "Dlala Thukzin",
+   "key": "dlala-thukzin",
+   "performers": [
+    "dlala-thukzin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:fiona-kraft",
+   "name": "Fiona Kraft",
+   "key": "fiona-kraft",
+   "performers": [
+    "fiona-kraft"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:herdroom",
+   "name": "Herdroom",
+   "key": "herdroom",
+   "performers": [
+    "herdroom"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:kabza-de-small",
+   "name": "Kabza de Small",
+   "key": "kabza-de-small",
+   "performers": [
+    "kabza-de-small"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:maphorisa",
+   "name": "Maphorisa",
+   "key": "maphorisa",
+   "performers": [
+    "maphorisa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:morda",
+   "name": "Mörda",
+   "key": "morda",
+   "performers": [
+    "morda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:oscar-mbo",
+   "name": "Oscar Mbo",
+   "key": "oscar-mbo",
+   "performers": [
+    "oscar-mbo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:sona",
+   "name": "Sona",
+   "key": "sona",
+   "performers": [
+    "sona"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:vigro-deep",
+   "name": "Vigro Deep",
+   "key": "vigro-deep",
+   "performers": [
+    "vigro-deep"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:2wo-bunnies",
+   "name": "2wo Bunnies",
+   "key": "2wo-bunnies",
+   "performers": [
+    "2wo-bunnies"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:thakzin",
+   "name": "Thakzin",
+   "key": "thakzin",
+   "performers": [
+    "thakzin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:omagoqa",
+   "name": "Omagoqa",
+   "key": "omagoqa",
+   "performers": [
+    "omagoqa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:lelowhatsgood",
+   "name": "Lelowhatsgood",
+   "key": "lelowhatsgood",
+   "performers": [
+    "lelowhatsgood"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-groove-room"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:jevan-binder",
+   "name": "Jevan Binder",
+   "key": "jevan-binder",
+   "performers": [
+    "jevan-binder"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:shamiso",
+   "name": "Shamiso",
+   "key": "shamiso",
+   "performers": [
+    "shamiso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:kasango",
+   "name": "Kasango",
+   "key": "kasango",
+   "performers": [
+    "kasango"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:mpho-wav",
+   "name": "Mpho.Wav",
+   "key": "mpho-wav",
+   "performers": [
+    "mpho-wav"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:darque",
+   "name": "Darque",
+   "key": "darque",
+   "performers": [
+    "darque"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:tristan-urwin",
+   "name": "Tristan Urwin",
+   "key": "tristan-urwin",
+   "performers": [
+    "tristan-urwin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:a-nd",
+   "name": "A. ND",
+   "key": "a-nd",
+   "performers": [
+    "a-nd"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:son-of-dennis",
+   "name": "Son of Dennis",
+   "key": "son-of-dennis",
+   "performers": [
+    "son-of-dennis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2025:buhle",
+   "name": "Buhle",
+   "key": "buhle",
+   "performers": [
+    "buhle"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2025:the-clubhouse"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "samusicnews.co.za",
+   "url": "https://www.samusicnews.co.za/entertainment/full-lineup-for-10th-anniversary-edition-of-ultra-2025/",
+   "title": "Full lineup for 10th anniversary edition of ULTRA 2025",
+   "publisher": "SA Music News Magazine",
+   "published": "2025-02-12",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "75fdf5f4b6e8197bf85ebd27d51c06270b7dfcc8ec52687954cb15ee937bd92e",
+   "bytes": 2383
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.samusicnews.co.za/entertainment/full-lineup-for-10th-anniversary-edition-of-ultra-2025/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "75fdf5f4b6e8197bf85ebd27d51c06270b7dfcc8ec52687954cb15ee937bd92e"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1059 @@
+{
+ "id": "arc-2024",
+ "festivalId": "arc",
+ "name": "ARC Music Festival 2024",
+ "year": 2024,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-08-30",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2024-08-31",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2024-09-01",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "arc-2024:the-grid",
+   "name": "The Grid"
+  },
+  {
+   "id": "arc-2024:elrow",
+   "name": "Elrow"
+  },
+  {
+   "id": "arc-2024:expansions",
+   "name": "Expansions"
+  },
+  {
+   "id": "arc-2024:area-909",
+   "name": "Area 909"
+  }
+ ],
+ "artists": [
+  {
+   "id": "arc-2024:dj-psycho-bitch",
+   "name": "DJ PSYCHO-BITCH",
+   "key": "dj-psycho-bitch",
+   "performers": [
+    "dj-psycho-bitch"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:dj-heather",
+   "name": "DJ HEATHER",
+   "key": "dj-heather",
+   "performers": [
+    "dj-heather"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:cassian",
+   "name": "CASSIAN",
+   "key": "cassian",
+   "performers": [
+    "cassian"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:sven-vath",
+   "name": "SVEN VÄTH",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:meduza",
+   "name": "MEDUZA",
+   "key": "meduza",
+   "performers": [
+    "meduza"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:charlotte-de-witte",
+   "name": "CHARLOTTE DE WITTE",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:luna-mar",
+   "name": "LUNA MAR",
+   "key": "luna-mar",
+   "performers": [
+    "luna-mar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:jenn-getz-and-alfie",
+   "name": "JENN GETZ & ALFIE",
+   "key": "jenn-getz-and-alfie",
+   "performers": [
+    "jenn-getz-and-alfie"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:j-worra",
+   "name": "J. WORRA",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:tini-gessler",
+   "name": "TINI GESSLER",
+   "key": "tini-gessler",
+   "performers": [
+    "tini-gessler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:elrow"
+    },
+    {
+     "day": 2,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:sonny-fodera-b2b-eats-everything",
+   "name": "SONNY FODERA B2B EATS EVERYTHING",
+   "key": "sonny-fodera-b2b-eats-everything",
+   "performers": [
+    "sonny-fodera",
+    "eats-everything"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:kaskade-redux",
+   "name": "KASKADE REDUX",
+   "key": "kaskade-redux",
+   "performers": [
+    "kaskade-redux"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:dunes-of-dawn",
+   "name": "DUNES OF DAWN",
+   "key": "dunes-of-dawn",
+   "performers": [
+    "dunes-of-dawn"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:daria-kolosova",
+   "name": "DARIA KOLOSOVA",
+   "key": "daria-kolosova",
+   "performers": [
+    "daria-kolosova"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:hiroko-yamamura-b2b-dj-hyperactive",
+   "name": "HIROKO YAMAMURA B2B DJ HYPERACTIVE",
+   "key": "hiroko-yamamura-b2b-dj-hyperactive",
+   "performers": [
+    "hiroko-yamamura",
+    "dj-hyperactive"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:reinier-zonneveld-live",
+   "name": "REINIER ZONNEVELD LIVE",
+   "key": "reinier-zonneveld-live",
+   "performers": [
+    "reinier-zonneveld-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:fjakk",
+   "name": "FJAKK",
+   "key": "fjakk",
+   "performers": [
+    "fjakk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:sara-landry",
+   "name": "SARA LANDRY",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:hotpretty",
+   "name": "HOTPRETTY",
+   "key": "hotpretty",
+   "performers": [
+    "hotpretty"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:x-club",
+   "name": "X CLUB.",
+   "key": "x-club",
+   "performers": [
+    "x-club"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:logic1000",
+   "name": "LOGIC1000",
+   "key": "logic1000",
+   "performers": [
+    "logic1000"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:avalon-emerson",
+   "name": "AVALON EMERSON",
+   "key": "avalon-emerson",
+   "performers": [
+    "avalon-emerson"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:dj-heartstring-b2b-partiboi69",
+   "name": "DJ HEARTSTRING B2B PARTIBOI69",
+   "key": "dj-heartstring-b2b-partiboi69",
+   "performers": [
+    "dj-heartstring",
+    "partiboi69"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:salute",
+   "name": "SALUTE",
+   "key": "salute",
+   "performers": [
+    "salute"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:tres-mortimer",
+   "name": "TRÈS MORTIMER",
+   "key": "tres-mortimer",
+   "performers": [
+    "tres-mortimer"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:oppidan",
+   "name": "OPPIDAN",
+   "key": "oppidan",
+   "performers": [
+    "oppidan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:sammy-virji",
+   "name": "SAMMY VIRJI",
+   "key": "sammy-virji",
+   "performers": [
+    "sammy-virji"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:mau-p",
+   "name": "MAU P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:gorgon-city",
+   "name": "GORGON CITY",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:dom-dolla",
+   "name": "DOM DOLLA",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:jeilah",
+   "name": "JEILAH",
+   "key": "jeilah",
+   "performers": [
+    "jeilah"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:riordan",
+   "name": "RIORDAN",
+   "key": "riordan",
+   "performers": [
+    "riordan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:beltran-b2b-chasewest",
+   "name": "BELTRAN B2B CHASEWEST",
+   "key": "beltran-b2b-chasewest",
+   "performers": [
+    "beltran",
+    "chasewest"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:dennis-ferrer-b2b-honeyluv",
+   "name": "DENNIS FERRER B2B HONEYLUV",
+   "key": "dennis-ferrer-b2b-honeyluv",
+   "performers": [
+    "dennis-ferrer",
+    "honeyluv"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:leja-hazer-b2b-tommaso",
+   "name": "LEJA HAZER B2B TOMMASO",
+   "key": "leja-hazer-b2b-tommaso",
+   "performers": [
+    "leja-hazer",
+    "tommaso"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:jayda-g",
+   "name": "JAYDA G",
+   "key": "jayda-g",
+   "performers": [
+    "jayda-g"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:azzecca",
+   "name": "AZZECCA",
+   "key": "azzecca",
+   "performers": [
+    "azzecca"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:skepta",
+   "name": "SKEPTA",
+   "key": "skepta",
+   "performers": [
+    "skepta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:golfos",
+   "name": "GOLFOS",
+   "key": "golfos",
+   "performers": [
+    "golfos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:the-martinez-brothers",
+   "name": "THE MARTINEZ BROTHERS",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:k-alexi-b2b-joe-smooth",
+   "name": "K’ALEXI B2B JOE SMOOTH",
+   "key": "k-alexi-b2b-joe-smooth",
+   "performers": [
+    "k-alexi",
+    "joe-smooth"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:dj-holographic-b2b-shaun-j-wright",
+   "name": "DJ HOLOGRAPHIC B2B SHAUN J. WRIGHT",
+   "key": "dj-holographic-b2b-shaun-j-wright",
+   "performers": [
+    "dj-holographic",
+    "shaun-j-wright"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:terry-hunter-b2b-mike-dunn",
+   "name": "TERRY HUNTER B2B MIKE DUNN",
+   "key": "terry-hunter-b2b-mike-dunn",
+   "performers": [
+    "terry-hunter",
+    "mike-dunn"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:dj-seinfeld",
+   "name": "DJ SEINFELD",
+   "key": "dj-seinfeld",
+   "performers": [
+    "dj-seinfeld"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:carl-craig-b2b-moodymann",
+   "name": "CARL CRAIG B2B MOODYMANN",
+   "key": "carl-craig-b2b-moodymann",
+   "performers": [
+    "carl-craig",
+    "moodymann"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:monty-kiddo",
+   "name": "MONTY KIDDO",
+   "key": "monty-kiddo",
+   "performers": [
+    "monty-kiddo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:barry-can-t-swim",
+   "name": "BARRY CAN’T SWIM",
+   "key": "barry-can-t-swim",
+   "performers": [
+    "barry-can-t-swim"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:lp-giobbi",
+   "name": "LP GIOBBI",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:anotr",
+   "name": "ANOTR",
+   "key": "anotr",
+   "performers": [
+    "anotr"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:honey-dijon",
+   "name": "HONEY DIJON",
+   "key": "honey-dijon",
+   "performers": [
+    "honey-dijon"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:disclosure",
+   "name": "DISCLOSURE",
+   "key": "disclosure",
+   "performers": [
+    "disclosure"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:the-grid"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:rika-b",
+   "name": "RIKA B",
+   "key": "rika-b",
+   "performers": [
+    "rika-b"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:syreeta",
+   "name": "SYREETA",
+   "key": "syreeta",
+   "performers": [
+    "syreeta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:marshall-jefferson-b2b-gene-farris",
+   "name": "MARSHALL JEFFERSON B2B GENE FARRIS",
+   "key": "marshall-jefferson-b2b-gene-farris",
+   "performers": [
+    "marshall-jefferson",
+    "gene-farris"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:bastian-bux",
+   "name": "BASTIAN BUX",
+   "key": "bastian-bux",
+   "performers": [
+    "bastian-bux"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:armand-van-helden",
+   "name": "ARMAND VAN HELDEN",
+   "key": "armand-van-helden",
+   "performers": [
+    "armand-van-helden"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:purple-disco-machine",
+   "name": "PURPLE DISCO MACHINE",
+   "key": "purple-disco-machine",
+   "performers": [
+    "purple-disco-machine"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:elrow"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:good-girls-dj-lady-d-lori-branch-vitigrrl",
+   "name": "GOOD GIRLS (DJ LADY D, LORI BRANCH, VITIGRRL)",
+   "key": "good-girls-dj-lady-d-lori-branch-vitigrrl",
+   "performers": [
+    "good-girls-dj-lady-d-lori-branch-vitigrrl"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:ben-sterling-b2b-rossi",
+   "name": "BEN STERLING B2B ROSSI.",
+   "key": "ben-sterling-b2b-rossi",
+   "performers": [
+    "ben-sterling",
+    "rossi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:derrick-carter-b2b-mark-farina",
+   "name": "DERRICK CARTER B2B MARK FARINA",
+   "key": "derrick-carter-b2b-mark-farina",
+   "performers": [
+    "derrick-carter",
+    "mark-farina"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:hot-since-82-b2b-chris-stussy",
+   "name": "HOT SINCE 82 B2B CHRIS STUSSY",
+   "key": "hot-since-82-b2b-chris-stussy",
+   "performers": [
+    "hot-since-82",
+    "chris-stussy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:carl-cox-b2b-green-velvet",
+   "name": "CARL COX B2B GREEN VELVET",
+   "key": "carl-cox-b2b-green-velvet",
+   "performers": [
+    "carl-cox",
+    "green-velvet"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:expansions"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:inphinty-b2b-frechette",
+   "name": "INPHINTY B2B FRECHETTE",
+   "key": "inphinty-b2b-frechette",
+   "performers": [
+    "inphinty",
+    "frechette"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:ariel-zetina",
+   "name": "ARIEL ZETINA",
+   "key": "ariel-zetina",
+   "performers": [
+    "ariel-zetina"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:dj-boring-b2b-young-marco",
+   "name": "DJ BORING B2B YOUNG MARCO",
+   "key": "dj-boring-b2b-young-marco",
+   "performers": [
+    "dj-boring",
+    "young-marco"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:kettama",
+   "name": "KETTAMA",
+   "key": "kettama",
+   "performers": [
+    "kettama"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:klangkuenstler",
+   "name": "KLANGKUENSTLER",
+   "key": "klangkuenstler",
+   "performers": [
+    "klangkuenstler"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  },
+  {
+   "id": "arc-2024:nico-moreno",
+   "name": "NICO MORENO",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "arc-2024:area-909"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "5mag.net",
+   "url": "https://5mag.net/calendar/festivals/arc-music-festival-2024-daily-lineups-set-times/",
+   "title": "Daily Lineups & Set Times for ARC Music Festival 2024",
+   "publisher": "5 Magazine",
+   "published": "2024-08-26",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "b6689e9e5f1199dc52162aa1abb6b63300f2b62d92ecbd2ac84a03e80b978898",
+   "bytes": 2708
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://5mag.net/calendar/festivals/arc-music-festival-2024-daily-lineups-set-times/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b6689e9e5f1199dc52162aa1abb6b63300f2b62d92ecbd2ac84a03e80b978898"
+   }
+  ]
+ }
+}

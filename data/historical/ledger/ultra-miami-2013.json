@@ -1,0 +1,54 @@
+{
+  "id": "ultra-miami-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/ultra-music-festival-2013s-lineup-and-set-times-6455022/",
+    "title": "Ultra Music Festival 2013’s Lineup and Set Times",
+    "publisher": "Miami New Times",
+    "published": "2013-03-15",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "5ac54a9d67dec0e2f051911fc66a8f1ae5d1505807388c17d3ea9380af5badc2",
+    "bytes": 15333
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 15",
+      "2": "Saturday, March 16",
+      "3": "Sunday, March 17",
+      "4": "Friday, March 22",
+      "5": "Saturday, March 23",
+      "6": "Sunday, March 24"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-miami",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "W1 2013-03-15..2013-03-17; W2 2013-03-22..2013-03-24",
+    "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
+    "published": "2026-11-04T03:10:48Z rev 1383677840"
+  },
+  "note": "The full schedule for both weekends by day and stage as published on 15 March 2013 (times not kept); later changes are not shown. Stage sub-brands (presenters, hosted rooms) are not kept as stage names.",
+  "verified": {
+    "billings": 300,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Carl Cox and Friends Arena",
+    "Live Stage",
+    "Ultra Worldwide",
+    "Bayfront Stage",
+    "UMF Radio",
+    "Eco Village",
+    "Ultra Ibiza/Space Ibiza",
+    "A State of Trance"
+  ],
+  "dropped": []
+}

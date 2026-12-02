@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2017/08/30/groove-cruise-miami-2018-phase-1-lineup/",
+    "title": "Groove Cruise Miami 2018 | Phase 1 Lineup",
+    "publisher": "EDM Identity",
+    "published": "2017-08-30",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d500a41da3d07152bda93fdeaa9f9d4915ebb240eedadbde8d6a422d4f784f97",
+    "bytes": 1863
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-01-26..2018-01-29",
+    "evidence": "https://www.billboard.com/music/music-news/groove-cruise-miami-2018-recap-8098362/",
+    "published": "2018-02-05"
+  },
+  "note": "Phase-one lineup (headliners, special guests, support), with no days; phase-two additions such as Cosmic Gate and Felix Cartal are not in it. 'Anthony Atalla' kept as printed. Branded label stages are not counted as acts. Saved text trimmed of a link to an earlier review.",
+  "verified": {
+    "billings": 47,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

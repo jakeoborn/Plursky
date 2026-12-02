@@ -1,0 +1,49 @@
+{
+  "id": "time-warp-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "technoszene.com",
+    "url": "https://www.technoszene.com/timewarp/2010/03/26/",
+    "title": "Time Warp 2010: Time Table",
+    "publisher": "technoszene.com",
+    "published": "2010-03-26",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7a68b37a8e546d5b7a7c38f1c05919ccb486caa5ab19d7e760129e41bbb05a1f",
+    "bytes": 2216
+  },
+  "printed": {
+    "days": {
+      "1": "27.03.2010"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "time-warp",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-03-27..2010-03-28",
+    "evidence": "https://www.mrn-news.de/2010/03/29/mannheim-kontrollmassnahmen-time-warp-22393-22393/",
+    "published": "2010-03-29"
+  },
+  "note": "The techno blog's timetable, posted the day before, floor by floor for the Saturday night of 27 March 2010, which ran on into Sunday morning; only the acts are kept, without their times, all under the Saturday. Two Floor 1 slots are not acts and are left out: \"Collabs\" and the Plastikman live video relay; Plastikman's own Floor 2 set is kept under the printed spelling Plasikman. The post's other spellings (Richardo Villalobos, Frederico Molinari) are kept as printed, the closing three-way Floor 2 set is one billing, and live notes are dropped. Sunday 28 March has no separate lineup and is left out of the dates.",
+  "emptyDays": [
+    "2010-03-28"
+  ],
+  "verified": {
+    "billings": 38,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4",
+    "Floor 5",
+    "Chill-Out"
+  ],
+  "dropped": []
+}

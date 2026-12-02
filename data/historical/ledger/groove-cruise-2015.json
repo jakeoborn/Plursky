@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "groovecruisechris.com",
+    "url": "https://www.groovecruisechris.com/groove-cruise-miami-2015-lineup-40-artists-announced/",
+    "title": "Groove Cruise Miami 2015 Lineup - 40+ Artists Announced!",
+    "publisher": "Groove Cruise Chris",
+    "published": "2014-11-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "7c28430a058de0da0d09c68a5fed47505558995f54c22c73bd6ef6162fb524be",
+    "bytes": 1304
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-01-28..2015-02-01",
+    "evidence": "https://archive.rabbitsblack.com/a-review-and-recap-of-groove-cruise-miami-xi-thanks-for-the-memories/",
+    "published": "2015-02-06"
+  },
+  "note": "Fan blog post (not run by the organizers) printing the alphabetical lineup announced in November 2014 as one run-on list, with no days; press at the time said more artists were still to be announced, so this is a partial list. Saved text trimmed of discount-code and later-sailing paragraphs.",
+  "verified": {
+    "billings": 38,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

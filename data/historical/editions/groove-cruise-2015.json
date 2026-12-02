@@ -1,0 +1,408 @@
+{
+ "id": "groove-cruise-2015",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2015",
+ "year": 2015,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-01-28",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2015-01-29",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2015-01-30",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2015-01-31",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2015-02-01",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2015:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:benjamin-boom",
+   "name": "Benjamin Boom",
+   "key": "benjamin-boom",
+   "performers": [
+    "benjamin-boom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:bynon",
+   "name": "Bynon",
+   "key": "bynon",
+   "performers": [
+    "bynon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:cato-k",
+   "name": "Cato K",
+   "key": "cato-k",
+   "performers": [
+    "cato-k"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:chus-and-ceballos",
+   "name": "Chus & Ceballos",
+   "key": "chus-and-ceballos",
+   "performers": [
+    "chus-and-ceballos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:cocodrills",
+   "name": "Cocodrills",
+   "key": "cocodrills",
+   "performers": [
+    "cocodrills"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:darude",
+   "name": "Darude",
+   "key": "darude",
+   "performers": [
+    "darude"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:dean-mason",
+   "name": "Dean Mason",
+   "key": "dean-mason",
+   "performers": [
+    "dean-mason"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:doc-brown",
+   "name": "Doc Brown",
+   "key": "doc-brown",
+   "performers": [
+    "doc-brown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:dsk-chk",
+   "name": "DSK CHK",
+   "key": "dsk-chk",
+   "performers": [
+    "dsk-chk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:erick-morillo",
+   "name": "Erick Morillo",
+   "key": "erick-morillo",
+   "performers": [
+    "erick-morillo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:feenixpawl",
+   "name": "Feenixpawl",
+   "key": "feenixpawl",
+   "performers": [
+    "feenixpawl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:funkagenda",
+   "name": "Funkagenda",
+   "key": "funkagenda",
+   "performers": [
+    "funkagenda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:george-acosta",
+   "name": "George Acosta",
+   "key": "george-acosta",
+   "performers": [
+    "george-acosta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:ivano-bellini",
+   "name": "Ivano Bellini",
+   "key": "ivano-bellini",
+   "performers": [
+    "ivano-bellini"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:kalendr",
+   "name": "Kalendr",
+   "key": "kalendr",
+   "performers": [
+    "kalendr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:louie-corrales",
+   "name": "Louie Corrales",
+   "key": "louie-corrales",
+   "performers": [
+    "louie-corrales"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:louis-dee-and-bam-bam-buddha",
+   "name": "Louis Dee & Bam Bam Buddha",
+   "key": "louis-dee-and-bam-bam-buddha",
+   "performers": [
+    "louis-dee-and-bam-bam-buddha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:lujan",
+   "name": "Lujan",
+   "key": "lujan",
+   "performers": [
+    "lujan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:michael-woods",
+   "name": "Michael Woods",
+   "key": "michael-woods",
+   "performers": [
+    "michael-woods"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:new-world-punx",
+   "name": "New World Punx",
+   "key": "new-world-punx",
+   "performers": [
+    "new-world-punx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:patrick-m",
+   "name": "Patrick M",
+   "key": "patrick-m",
+   "performers": [
+    "patrick-m"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:prok-and-fitch",
+   "name": "Prok & Fitch",
+   "key": "prok-and-fitch",
+   "performers": [
+    "prok-and-fitch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:saeed-younan",
+   "name": "Saeed Younan",
+   "key": "saeed-younan",
+   "performers": [
+    "saeed-younan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:scooter-and-lavelle",
+   "name": "Scooter & Lavelle",
+   "key": "scooter-and-lavelle",
+   "performers": [
+    "scooter-and-lavelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:scotty-boy",
+   "name": "Scotty Boy",
+   "key": "scotty-boy",
+   "performers": [
+    "scotty-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:sharam",
+   "name": "Sharam",
+   "key": "sharam",
+   "performers": [
+    "sharam"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:sidney-samson",
+   "name": "Sidney Samson",
+   "key": "sidney-samson",
+   "performers": [
+    "sidney-samson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:sydney-blu",
+   "name": "Sydney Blu",
+   "key": "sydney-blu",
+   "performers": [
+    "sydney-blu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:teenage-mutants",
+   "name": "Teenage Mutants",
+   "key": "teenage-mutants",
+   "performers": [
+    "teenage-mutants"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2015:will-sparks",
+   "name": "Will Sparks",
+   "key": "will-sparks",
+   "performers": [
+    "will-sparks"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "groovecruisechris.com",
+   "url": "https://www.groovecruisechris.com/groove-cruise-miami-2015-lineup-40-artists-announced/",
+   "title": "Groove Cruise Miami 2015 Lineup - 40+ Artists Announced!",
+   "publisher": "Groove Cruise Chris",
+   "published": "2014-11-11",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "7c28430a058de0da0d09c68a5fed47505558995f54c22c73bd6ef6162fb524be",
+   "bytes": 1304
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.groovecruisechris.com/groove-cruise-miami-2015-lineup-40-artists-announced/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "7c28430a058de0da0d09c68a5fed47505558995f54c22c73bd6ef6162fb524be"
+   }
+  ]
+ }
+}

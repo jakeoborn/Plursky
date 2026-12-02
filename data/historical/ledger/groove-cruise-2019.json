@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2018/08/08/groove-cruise-miami-2019-lineup-1/",
+    "title": "Groove Cruise Miami 2019 Phase One Lineup Announced!",
+    "publisher": "EDM Identity",
+    "published": "2018-08-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "eae008228430056f923b60bd2851caa9fcf582a4cd09e70f71299dac4c0a8841",
+    "bytes": 2219
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-01-10..2019-01-14",
+    "evidence": "https://mixmag.net/feature/groove-cruise-miami-review",
+    "published": "2019-04-11"
+  },
+  "note": "Phase-one lineup (headliner Kaskade named in the text, the rest in the by-artist list), with no days; later additions such as Lost Frequencies and EDX are not in it. 'Prok & Fitchh' kept as printed. The sailing left from Port Everglades (Fort Lauderdale) that year. Curated label stages are not counted as acts. Saved text trimmed of the discount-code paragraph.",
+  "verified": {
+    "billings": 40,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

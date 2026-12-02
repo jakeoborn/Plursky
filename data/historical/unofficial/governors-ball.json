@@ -1,0 +1,101 @@
+{
+  "governors-ball-2023": {
+    "festivalId": "governors-ball",
+    "name": "Governors Ball 2023",
+    "year": 2023,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-06-09",
+        "Friday"
+      ],
+      [
+        "2023-06-10",
+        "Saturday"
+      ],
+      [
+        "2023-06-11",
+        "Sunday"
+      ]
+    ]
+  },
+  "governors-ball-2022": {
+    "festivalId": "governors-ball",
+    "name": "Governors Ball 2022",
+    "year": 2022,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-06-10",
+        "Friday"
+      ],
+      [
+        "2022-06-11",
+        "Saturday"
+      ],
+      [
+        "2022-06-12",
+        "Sunday"
+      ]
+    ]
+  },
+  "governors-ball-2021": {
+    "festivalId": "governors-ball",
+    "name": "Governors Ball 2021",
+    "year": 2021,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2021-09-24",
+        "Friday"
+      ],
+      [
+        "2021-09-25",
+        "Saturday"
+      ],
+      [
+        "2021-09-26",
+        "Sunday"
+      ]
+    ]
+  },
+  "governors-ball-2016": {
+    "festivalId": "governors-ball",
+    "name": "Governors Ball 2016",
+    "year": 2016,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2016-06-03",
+        "Friday"
+      ],
+      [
+        "2016-06-04",
+        "Saturday"
+      ]
+    ],
+    "cancelledDays": [
+      {
+        "date": "2016-06-05",
+        "weekday": "Sunday",
+        "reason": "severe weather",
+        "quote": "Sunday, June 5th of Gov Ball 2016 has officially been cancelled, due to severe weather and a high likelihood of lightning in the area.",
+        "source": {
+          "url": "https://www.billboard.com/music/music-news/governors-ball-gov-ball-2016-organizers-cancel-day-3-over-severe-weather-concerns-randalls-island-7393595/",
+          "title": "Governors Ball Organizers Cancel Day 3 Over Severe Weather Concerns",
+          "publisher": "Billboard",
+          "published": "2016-06-05",
+          "fetchedAt": "2026-12-02"
+        }
+      }
+    ]
+  }
+}

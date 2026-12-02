@@ -1,0 +1,60 @@
+{
+  "id": "summerfest-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "archive.jsonline.com",
+    "url": "https://archive.jsonline.com/entertainment/musicandnightlife/95423524.html",
+    "title": "Summerfest schedule 2010",
+    "publisher": "Milwaukee Journal Sentinel",
+    "published": "2010-06-02",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "60a200a67cf6dc7f6a0d295ae9b24438d48c54710378fc1b653479d4bb3eecf8",
+    "bytes": 26443
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday, June 24",
+      "2": "Friday, June 25",
+      "3": "Saturday, June 26",
+      "4": "Sunday, June 27",
+      "5": "Monday, June 28",
+      "6": "Tuesday, June 29",
+      "7": "Wednesday, June 30",
+      "8": "Thursday, July 1",
+      "9": "Friday, July 2",
+      "10": "Saturday, July 3",
+      "11": "Sunday, July 4"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2010,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2010-06-24..2010-07-04",
+    "evidence": "https://web.archive.org/web/20100618/http://www.summerfest.com/alt/lineupdate.cfm?Date=2010-06-24",
+    "published": "2010-06-18"
+  },
+  "note": "Full stage-by-stage schedule printed 2 June 2010 (subject to change); set times not kept. Left out: the Children's Theater & PlayZone and SportsZone stages; unnamed contest and showcase slots (battle-of-the-bands winner and Launchpad slots, Battle of the Jammers), opening ceremonies and reception, pre-recorded music, TBA slots, Radio Disney, Chick Singer Night, Tribute to Lil Mel, the American Indian Center Dance Troupe, the garbled entry 'Malea McGuinn S-Tilo Bachata ess', and the American Idol LIVE! tour on 2 July. Tribute descriptions trimmed to the band name (Cheap Rick, Abraxas, Light-Up, Shattered, Reelin' in the Years, Think Floyd USA); 'Purgatory Hill (Pat MacDonald)' and 'STS9 (Sound Tribe Sector 9)' shortened; slot labels before Young DeuceZ and VA Jam Band dropped; named battle-of-the-bands winners kept by name. Amphitheater bills split into their acts. Stage names given without sponsor and radio partners.",
+  "verified": {
+    "billings": 506,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "MARCUS AMPHITHEATER",
+    "MILLER LITE OASIS",
+    "HARLEY-DAVIDSON ROADHOUSE",
+    "BRIGGS & STRATTON BIG BACKYARD",
+    "THE COOLTV ROCK STAGE",
+    "POTAWATOMI BINGO CASINO STAGE & PAVILION",
+    "M&I BANK CLASSIC ROCK STAGE",
+    "U.S. CELLULAR CONNECTION STAGE",
+    "JO JO’S MARTINI LOUNGE",
+    "CASCIO INTERSTATE MUSIC GROOVE GARAGE"
+  ],
+  "dropped": []
+}

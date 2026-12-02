@@ -1,0 +1,40 @@
+{
+  "id": "suenos-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "radiomilwaukee.org",
+    "url": "https://radiomilwaukee.org/discover-music/music-news/2023-02-03/suenos-festival-chicago-2023-lineup",
+    "title": "Sueños Festival is back for year two in Chicago",
+    "publisher": "Radio Milwaukee",
+    "published": "2023-02-03",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "bec3ce5a35df6b0bf47c5a8ce9fce4230ea30ff86a45d4a6a7274e800f90bc4f",
+    "bytes": 1457
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday",
+      "2": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "suenos",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-05-27..2023-05-28",
+    "evidence": "https://blockclubchicago.org/2023/05/29/suenos-music-festival-kicks-off-second-year-of-celebrating-reggaeton-at-grant-park/",
+    "published": "2023-05-29"
+  },
+  "note": "Radio Milwaukee's copy of the full lineup announced in early February 2023, split by Saturday and Sunday. The headline lines 'Wisin Y Yandel and Feid' and 'Grupo Firme and Nicky Jam' are split into separate acts; Sorry Papi is billed on both days. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 24,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

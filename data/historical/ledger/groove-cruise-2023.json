@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2022/09/15/groove-cruise-miami-2023-lineup/",
+    "title": "Groove Cruise Miami Reveals Lineup For 2023 Sailing",
+    "publisher": "EDM Identity",
+    "published": "2022-09-15",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "a0b54b505ff2963b6044013b0cce8bd83645d7b5a8ae58f4ea0d15260afdc92e",
+    "bytes": 2043
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-01-19..2023-01-23",
+    "evidence": "https://exronmusic.com/2023/01/27/groove-cruise-premiere-rave-charter-20th-anniversary/",
+    "published": "2023-01-27"
+  },
+  "note": "Lineup announcement naming the headliners and part of the undercard in running text, with no days; the full lineup was published only as a poster image, so this is a partial list. Saved text trimmed of the activities and discount-code paragraphs.",
+  "verified": {
+    "billings": 23,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

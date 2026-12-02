@@ -1,0 +1,45 @@
+{
+  "id": "ozora-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "psybient.org",
+    "url": "https://www.psybient.org/love/festival-ozora-line-up-2016/",
+    "title": "[festival] Ozora 2016 – Line Up (Hungary)",
+    "publisher": "psybient.org",
+    "published": "2016-02-22",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "1e8df070df3e0b06e5bb97a9e9b5d9166de691f8a471e4f91b70f123bdd1c6b1",
+    "bytes": 3375
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-08-01..2016-08-07",
+    "evidence": "https://www.artist-ritual.com/ozora-festival",
+    "published": "2016-10-05"
+  },
+  "note": "An early-2016 preview of the lineup by stage, printed without separators between names and without days; Shpongle's entry is listed without its \"6th Album Exclusive Preview\" description, the Mirador, talk and workshop listings are left out, and later additions are not shown.",
+  "spellings": {
+    "Gorgo": "Görgő"
+  },
+  "verified": {
+    "billings": 180,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Chill Out Stage",
+    "Main Stage",
+    "Dragon Nest",
+    "Pumpui"
+  ],
+  "dropped": []
+}

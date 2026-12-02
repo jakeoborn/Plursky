@@ -1,0 +1,3491 @@
+{
+ "id": "coachella-2018",
+ "festivalId": "coachella",
+ "name": "Coachella 2018",
+ "year": 2018,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-04-13",
+   "label": "Weekend 1 · Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-04-14",
+   "label": "Weekend 1 · Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2018-04-15",
+   "label": "Weekend 1 · Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2018-04-20",
+   "label": "Weekend 2 · Friday"
+  },
+  {
+   "day": 5,
+   "date": "2018-04-21",
+   "label": "Weekend 2 · Saturday"
+  },
+  {
+   "day": 6,
+   "date": "2018-04-22",
+   "label": "Weekend 2 · Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "coachella-2018:coachella-stage",
+   "name": "Coachella Stage"
+  },
+  {
+   "id": "coachella-2018:outdoor-theatre",
+   "name": "Outdoor Theatre"
+  },
+  {
+   "id": "coachella-2018:sahara",
+   "name": "Sahara"
+  },
+  {
+   "id": "coachella-2018:mojave",
+   "name": "Mojave"
+  },
+  {
+   "id": "coachella-2018:gobi",
+   "name": "Gobi"
+  },
+  {
+   "id": "coachella-2018:yuma",
+   "name": "Yuma"
+  },
+  {
+   "id": "coachella-2018:sonora",
+   "name": "Sonora"
+  }
+ ],
+ "artists": [
+  {
+   "id": "coachella-2018:the-weeknd",
+   "name": "The Weeknd",
+   "key": "the-weeknd",
+   "performers": [
+    "the-weeknd"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:carpenter-brut",
+   "name": "Carpenter Brut",
+   "key": "carpenter-brut",
+   "performers": [
+    "carpenter-brut"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jamiroquai",
+   "name": "Jamiroquai",
+   "key": "jamiroquai",
+   "performers": [
+    "jamiroquai"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jean-michel-jarre",
+   "name": "Jean-Michel Jarre",
+   "key": "jean-michel-jarre",
+   "performers": [
+    "jean-michel-jarre"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:soulwax",
+   "name": "Soulwax",
+   "key": "soulwax",
+   "performers": [
+    "soulwax"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:sza",
+   "name": "SZA",
+   "key": "sza",
+   "performers": [
+    "sza"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:perfume-genius",
+   "name": "Perfume Genius",
+   "key": "perfume-genius",
+   "performers": [
+    "perfume-genius"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:carl-craig-kyle-hall-and-moodymann",
+   "name": "Carl Craig, Kyle Hall & Moodymann",
+   "key": "carl-craig-kyle-hall-and-moodymann",
+   "performers": [
+    "carl-craig-kyle-hall-and-moodymann"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:st-vincent",
+   "name": "St. Vincent",
+   "key": "st-vincent",
+   "performers": [
+    "st-vincent"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:dreams",
+   "name": "Dreams",
+   "key": "dreams",
+   "performers": [
+    "dreams"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:belly",
+   "name": "Belly",
+   "key": "belly",
+   "performers": [
+    "belly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:kygo",
+   "name": "Kygo",
+   "key": "kygo",
+   "performers": [
+    "kygo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:moon-boots",
+   "name": "Moon Boots",
+   "key": "moon-boots",
+   "performers": [
+    "moon-boots"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-war-on-drugs",
+   "name": "The War On Drugs",
+   "key": "the-war-on-drugs",
+   "performers": [
+    "the-war-on-drugs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-buttertones",
+   "name": "The Buttertones",
+   "key": "the-buttertones",
+   "performers": [
+    "the-buttertones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:blaze",
+   "name": "Blaze",
+   "key": "blaze",
+   "performers": [
+    "blaze"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:vince-staples",
+   "name": "Vince Staples",
+   "key": "vince-staples",
+   "performers": [
+    "vince-staples"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:avalon-emerson",
+   "name": "Avalon Emerson",
+   "key": "avalon-emerson",
+   "performers": [
+    "avalon-emerson"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:alam-walker",
+   "name": "Alam Walker",
+   "key": "alam-walker",
+   "performers": [
+    "alam-walker"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:daniel-caesar",
+   "name": "Daniel Caesar",
+   "key": "daniel-caesar",
+   "performers": [
+    "daniel-caesar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-regrettes",
+   "name": "The Regrettes",
+   "key": "the-regrettes",
+   "performers": [
+    "the-regrettes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:bleachers",
+   "name": "Bleachers",
+   "key": "bleachers",
+   "performers": [
+    "bleachers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:leon",
+   "name": "LÉON",
+   "key": "leon",
+   "performers": [
+    "leon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-neighbourhood",
+   "name": "The Neighbourhood",
+   "key": "the-neighbourhood",
+   "performers": [
+    "the-neighbourhood"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:kali-uchis",
+   "name": "Kali Uchis",
+   "key": "kali-uchis",
+   "performers": [
+    "kali-uchis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:helado-negro",
+   "name": "Helado Negro",
+   "key": "helado-negro",
+   "performers": [
+    "helado-negro"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:tank-and-the-bangas",
+   "name": "Tank and the Bangas",
+   "key": "tank-and-the-bangas",
+   "performers": [
+    "tank-and-the-bangas"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:greta-van-fleet",
+   "name": "Greta Van Fleet",
+   "key": "greta-van-fleet",
+   "performers": [
+    "greta-van-fleet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:hito",
+   "name": "HITO",
+   "key": "hito",
+   "performers": [
+    "hito"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:superduperkyle",
+   "name": "SuperDuperKyle",
+   "key": "superduperkyle",
+   "performers": [
+    "superduperkyle"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-marias",
+   "name": "The Marias",
+   "key": "the-marias",
+   "performers": [
+    "the-marias"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:skip-marley",
+   "name": "Skip Marley",
+   "key": "skip-marley",
+   "performers": [
+    "skip-marley"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:kelela",
+   "name": "Kelela",
+   "key": "kelela",
+   "performers": [
+    "kelela"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:cash-cash",
+   "name": "Cash Cash",
+   "key": "cash-cash",
+   "performers": [
+    "cash-cash"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:pvris",
+   "name": "PVRIS",
+   "key": "pvris",
+   "performers": [
+    "pvris"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:los-angeles-azules",
+   "name": "Los Ángeles Azules",
+   "key": "los-angeles-azules",
+   "performers": [
+    "los-angeles-azules"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:b-traits",
+   "name": "B.Traits",
+   "key": "b-traits",
+   "performers": [
+    "b-traits"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:faderdaze",
+   "name": "Faderdaze",
+   "key": "faderdaze",
+   "performers": [
+    "faderdaze"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:whethan",
+   "name": "Whethan",
+   "key": "whethan",
+   "performers": [
+    "whethan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:knox-fortune",
+   "name": "Knox Fortune",
+   "key": "knox-fortune",
+   "performers": [
+    "knox-fortune"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:moses-sumney",
+   "name": "Moses Sumney",
+   "key": "moses-sumney",
+   "performers": [
+    "moses-sumney"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:slow-magic",
+   "name": "Slow Magic",
+   "key": "slow-magic",
+   "performers": [
+    "slow-magic"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:boogarins",
+   "name": "Boogarins",
+   "key": "boogarins",
+   "performers": [
+    "boogarins"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:elohim",
+   "name": "Elohim",
+   "key": "elohim",
+   "performers": [
+    "elohim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jesse-calosso",
+   "name": "Jesse Calosso",
+   "key": "jesse-calosso",
+   "performers": [
+    "jesse-calosso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:justpudge",
+   "name": "JustPudge",
+   "key": "justpudge",
+   "performers": [
+    "justpudge"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:benjamin-clementine",
+   "name": "Benjamin Clementine",
+   "key": "benjamin-clementine",
+   "performers": [
+    "benjamin-clementine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:mhd",
+   "name": "MHD",
+   "key": "mhd",
+   "performers": [
+    "mhd"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:senor-kino",
+   "name": "Señor Kino",
+   "key": "senor-kino",
+   "performers": [
+    "senor-kino"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:dmm",
+   "name": "DMM",
+   "key": "dmm",
+   "performers": [
+    "dmm"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:smiles-davis",
+   "name": "Smiles Davis",
+   "key": "smiles-davis",
+   "performers": [
+    "smiles-davis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:gingee",
+   "name": "Gingee",
+   "key": "gingee",
+   "performers": [
+    "gingee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:anakim",
+   "name": "Anakim",
+   "key": "anakim",
+   "performers": [
+    "anakim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jim-smith",
+   "name": "Jim Smith",
+   "key": "jim-smith",
+   "performers": [
+    "jim-smith"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:francesca-harding",
+   "name": "Francesca Harding",
+   "key": "francesca-harding",
+   "performers": [
+    "francesca-harding"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:late-night-laggers",
+   "name": "Late Night Laggers",
+   "key": "late-night-laggers",
+   "performers": [
+    "late-night-laggers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 4,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:beyonce",
+   "name": "Beyoncé",
+   "key": "beyonce",
+   "performers": [
+    "beyonce"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:highly-suspect",
+   "name": "Highly Suspect",
+   "key": "highly-suspect",
+   "performers": [
+    "highly-suspect"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:x-japan",
+   "name": "X Japan",
+   "key": "x-japan",
+   "performers": [
+    "x-japan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:alt-j",
+   "name": "alt-J",
+   "key": "alt-j",
+   "performers": [
+    "alt-j"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:tom-misch",
+   "name": "Tom Misch",
+   "key": "tom-misch",
+   "performers": [
+    "tom-misch"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:post-malone",
+   "name": "Post Malone",
+   "key": "post-malone",
+   "performers": [
+    "post-malone"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:hundred-waters",
+   "name": "Hundred Waters",
+   "key": "hundred-waters",
+   "performers": [
+    "hundred-waters"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jungle",
+   "name": "Jungle",
+   "key": "jungle",
+   "performers": [
+    "jungle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-black-madonna",
+   "name": "The Black Madonna",
+   "key": "the-black-madonna",
+   "performers": [
+    "the-black-madonna"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:haim",
+   "name": "Haim",
+   "key": "haim",
+   "performers": [
+    "haim"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jorja-smith",
+   "name": "Jorja Smith",
+   "key": "jorja-smith",
+   "performers": [
+    "jorja-smith"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:oh-sees",
+   "name": "Oh Sees",
+   "key": "oh-sees",
+   "performers": [
+    "oh-sees"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:blackberry",
+   "name": "blackberry",
+   "key": "blackberry",
+   "performers": [
+    "blackberry"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:fleet-foxes",
+   "name": "Fleet Foxes",
+   "key": "fleet-foxes",
+   "performers": [
+    "fleet-foxes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:alvvays",
+   "name": "Alvvays",
+   "key": "alvvays",
+   "performers": [
+    "alvvays"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:pachanga-boys",
+   "name": "Pachanga Boys",
+   "key": "pachanga-boys",
+   "performers": [
+    "pachanga-boys"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:tyler-the-creator",
+   "name": "Tyler, the Creator",
+   "key": "tyler-the-creator",
+   "performers": [
+    "tyler-the-creator"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:benjamin-booker",
+   "name": "Benjamin Booker",
+   "key": "benjamin-booker",
+   "performers": [
+    "benjamin-booker"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-bronx",
+   "name": "The Bronx",
+   "key": "the-bronx",
+   "performers": [
+    "the-bronx"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:louis-the-child",
+   "name": "Louis the Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:tash-sultana",
+   "name": "Tash Sultana",
+   "key": "tash-sultana",
+   "performers": [
+    "tash-sultana"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:bedouin",
+   "name": "Bedouin",
+   "key": "bedouin",
+   "performers": [
+    "bedouin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:david-byrne",
+   "name": "David Byrne",
+   "key": "david-byrne",
+   "performers": [
+    "david-byrne"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:alina-baraz",
+   "name": "Alina Baraz",
+   "key": "alina-baraz",
+   "performers": [
+    "alina-baraz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:m",
+   "name": "MØ",
+   "key": "m",
+   "performers": [
+    "m"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:cherry-glazerr",
+   "name": "Cherry Glazerr",
+   "key": "cherry-glazerr",
+   "performers": [
+    "cherry-glazerr"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:brockhampton",
+   "name": "BROCKHAMPTON",
+   "key": "brockhampton",
+   "performers": [
+    "brockhampton"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:snakehips",
+   "name": "Snakehips",
+   "key": "snakehips",
+   "performers": [
+    "snakehips"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jackmaster",
+   "name": "Jackmaster",
+   "key": "jackmaster",
+   "performers": [
+    "jackmaster"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:b-rns",
+   "name": "BØRNS",
+   "key": "b-rns",
+   "performers": [
+    "b-rns"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:angel-olsen",
+   "name": "Angel Olsen",
+   "key": "angel-olsen",
+   "performers": [
+    "angel-olsen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:priests",
+   "name": "Priests",
+   "key": "priests",
+   "performers": [
+    "priests"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:chromeo",
+   "name": "Chromeo",
+   "key": "chromeo",
+   "performers": [
+    "chromeo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:yaeji",
+   "name": "Yaeji",
+   "key": "yaeji",
+   "performers": [
+    "yaeji"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:flatbush-zombies",
+   "name": "Flatbush Zombies",
+   "key": "flatbush-zombies",
+   "performers": [
+    "flatbush-zombies"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:party-favor",
+   "name": "Party Favor",
+   "key": "party-favor",
+   "performers": [
+    "party-favor"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:first-aid-kit",
+   "name": "First Aid Kit",
+   "key": "first-aid-kit",
+   "performers": [
+    "first-aid-kit"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:sigrid",
+   "name": "Sigrid",
+   "key": "sigrid",
+   "performers": [
+    "sigrid"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:r-o-c",
+   "name": "R.O.C.",
+   "key": "r-o-c",
+   "performers": [
+    "r-o-c"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:busy-p",
+   "name": "Busy P",
+   "key": "busy-p",
+   "performers": [
+    "busy-p"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:nile-rodgers-and-chic",
+   "name": "Nile Rodgers & Chic",
+   "key": "nile-rodgers-and-chic",
+   "performers": [
+    "nile-rodgers-and-chic"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:django-django",
+   "name": "Django Django",
+   "key": "django-django",
+   "performers": [
+    "django-django"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:ekali",
+   "name": "Ekali",
+   "key": "ekali",
+   "performers": [
+    "ekali"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:marian-hill",
+   "name": "Marian Hill",
+   "key": "marian-hill",
+   "performers": [
+    "marian-hill"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:mild-high-club",
+   "name": "Mild High Club",
+   "key": "mild-high-club",
+   "performers": [
+    "mild-high-club"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:big-thief",
+   "name": "Big Thief",
+   "key": "big-thief",
+   "performers": [
+    "big-thief"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jason-bentley",
+   "name": "Jason Bentley",
+   "key": "jason-bentley",
+   "performers": [
+    "jason-bentley"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:wizkid",
+   "name": "Wizkid",
+   "key": "wizkid",
+   "performers": [
+    "wizkid"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:declan-mckenna",
+   "name": "Declan McKenna",
+   "key": "declan-mckenna",
+   "performers": [
+    "declan-mckenna"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:sir-sly",
+   "name": "Sir Sly",
+   "key": "sir-sly",
+   "performers": [
+    "sir-sly"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:otoboke-beaver",
+   "name": "Otoboke Beaver",
+   "key": "otoboke-beaver",
+   "performers": [
+    "otoboke-beaver"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:sudan-archives",
+   "name": "Sudan Archives",
+   "key": "sudan-archives",
+   "performers": [
+    "sudan-archives"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:chloe-x-halle",
+   "name": "Chloe x Halle",
+   "key": "chloe-x-halle",
+   "performers": [
+    "chloe-x-halle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:kittens",
+   "name": "KITTENS",
+   "key": "kittens",
+   "performers": [
+    "kittens"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:bane-s-world",
+   "name": "Bane’s World",
+   "key": "bane-s-world",
+   "performers": [
+    "bane-s-world"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:ron-gallo",
+   "name": "Ron Gallo",
+   "key": "ron-gallo",
+   "performers": [
+    "ron-gallo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:alf-alpha",
+   "name": "Alf Alpha",
+   "key": "alf-alpha",
+   "performers": [
+    "alf-alpha"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:sahar-z",
+   "name": "Sahar Z",
+   "key": "sahar-z",
+   "performers": [
+    "sahar-z"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:salami-rose-joe-lewis",
+   "name": "Salami Rose Joe Lewis",
+   "key": "salami-rose-joe-lewis",
+   "performers": [
+    "salami-rose-joe-lewis"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jimbo-jenkins",
+   "name": "Jimbo Jenkins",
+   "key": "jimbo-jenkins",
+   "performers": [
+    "jimbo-jenkins"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:birdtastique",
+   "name": "Birdtastique",
+   "key": "birdtastique",
+   "performers": [
+    "birdtastique"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 5,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:eminem",
+   "name": "Eminem",
+   "key": "eminem",
+   "performers": [
+    "eminem"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:michael-mayer",
+   "name": "Michael Mayer",
+   "key": "michael-mayer",
+   "performers": [
+    "michael-mayer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:barclay-crenshaw",
+   "name": "Barclay Crenshaw",
+   "key": "barclay-crenshaw",
+   "performers": [
+    "barclay-crenshaw"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:a-perfect-circle",
+   "name": "A Perfect Circle",
+   "key": "a-perfect-circle",
+   "performers": [
+    "a-perfect-circle"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-drums",
+   "name": "The Drums",
+   "key": "the-drums",
+   "performers": [
+    "the-drums"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:migos",
+   "name": "Migos",
+   "key": "migos",
+   "performers": [
+    "migos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:kamaiyah",
+   "name": "Kamaiyah",
+   "key": "kamaiyah",
+   "performers": [
+    "kamaiyah"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:odesza",
+   "name": "ODESZA",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:king-krule",
+   "name": "King Krule",
+   "key": "king-krule",
+   "performers": [
+    "king-krule"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:miguel",
+   "name": "Miguel",
+   "key": "miguel",
+   "performers": [
+    "miguel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:ibeyi",
+   "name": "Ibeyi",
+   "key": "ibeyi",
+   "performers": [
+    "ibeyi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:princess-nokia",
+   "name": "Princess Nokia",
+   "key": "princess-nokia",
+   "performers": [
+    "princess-nokia"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:portugal-the-man",
+   "name": "Portugal. The Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:6lack",
+   "name": "6LACK",
+   "key": "6lack",
+   "performers": [
+    "6lack"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:kamasi-washington",
+   "name": "Kamasi Washington",
+   "key": "kamasi-washington",
+   "performers": [
+    "kamasi-washington"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jidenna",
+   "name": "Jidenna",
+   "key": "jidenna",
+   "performers": [
+    "jidenna"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:french-montana",
+   "name": "French Montana",
+   "key": "french-montana",
+   "performers": [
+    "french-montana"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:john-maus",
+   "name": "John Maus",
+   "key": "john-maus",
+   "performers": [
+    "john-maus"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jacob-banks",
+   "name": "Jacob Banks",
+   "key": "jacob-banks",
+   "performers": [
+    "jacob-banks"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:cardi-b",
+   "name": "Cardi B",
+   "key": "cardi-b",
+   "performers": [
+    "cardi-b"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:aurora",
+   "name": "Aurora",
+   "key": "aurora",
+   "performers": [
+    "aurora"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:jessie-ware",
+   "name": "Jessie Ware",
+   "key": "jessie-ware",
+   "performers": [
+    "jessie-ware"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:motor-city-drum-ensemble",
+   "name": "Motor City Drum Ensemble",
+   "key": "motor-city-drum-ensemble",
+   "performers": [
+    "motor-city-drum-ensemble"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:cuco",
+   "name": "Cuco",
+   "key": "cuco",
+   "performers": [
+    "cuco"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:petit-biscuit",
+   "name": "Petit Biscuit",
+   "key": "petit-biscuit",
+   "performers": [
+    "petit-biscuit"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:fidlar",
+   "name": "FIDLAR",
+   "key": "fidlar",
+   "performers": [
+    "fidlar"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:vance-joy",
+   "name": "Vance Joy",
+   "key": "vance-joy",
+   "performers": [
+    "vance-joy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:hayley-kiyoko",
+   "name": "Hayley Kiyoko",
+   "key": "hayley-kiyoko",
+   "performers": [
+    "hayley-kiyoko"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:dej-loaf",
+   "name": "Dej Loaf",
+   "key": "dej-loaf",
+   "performers": [
+    "dej-loaf"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:talaboman",
+   "name": "Talaboman",
+   "key": "talaboman",
+   "performers": [
+    "talaboman"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:buscabulla",
+   "name": "Buscabulla",
+   "key": "buscabulla",
+   "performers": [
+    "buscabulla"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:russ",
+   "name": "Russ",
+   "key": "russ",
+   "performers": [
+    "russ"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:amine",
+   "name": "Aminé",
+   "key": "amine",
+   "performers": [
+    "amine"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:lany",
+   "name": "LANY",
+   "key": "lany",
+   "performers": [
+    "lany"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:japanese-breakfast",
+   "name": "Japanese Breakfast",
+   "key": "japanese-breakfast",
+   "performers": [
+    "japanese-breakfast"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:nothing-but-thieves",
+   "name": "Nothing But Thieves",
+   "key": "nothing-but-thieves",
+   "performers": [
+    "nothing-but-thieves"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:snail-mail",
+   "name": "Snail Mail",
+   "key": "snail-mail",
+   "performers": [
+    "snail-mail"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:they",
+   "name": "THEY.",
+   "key": "they",
+   "performers": [
+    "they"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:lion-babe",
+   "name": "Lion Babe",
+   "key": "lion-babe",
+   "performers": [
+    "lion-babe"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:noname",
+   "name": "Noname",
+   "key": "noname",
+   "performers": [
+    "noname"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:magic-giant",
+   "name": "Magic Giant",
+   "key": "magic-giant",
+   "performers": [
+    "magic-giant"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:b-boys",
+   "name": "B Boys",
+   "key": "b-boys",
+   "performers": [
+    "b-boys"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:giraffage",
+   "name": "Giraffage",
+   "key": "giraffage",
+   "performers": [
+    "giraffage"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:lp",
+   "name": "LP",
+   "key": "lp",
+   "performers": [
+    "lp"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:gabe-real",
+   "name": "Gabe Real",
+   "key": "gabe-real",
+   "performers": [
+    "gabe-real"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:coachella-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:coachella-stage"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:westside-gunn-conway",
+   "name": "Westside Gunn + Conway",
+   "key": "westside-gunn-conway",
+   "performers": [
+    "westside-gunn-conway"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:juice-won",
+   "name": "Juice won",
+   "key": "juice-won",
+   "performers": [
+    "juice-won"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:outdoor-theatre"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:outdoor-theatre"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:the-delirians",
+   "name": "The Delirians",
+   "key": "the-delirians",
+   "performers": [
+    "the-delirians"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:omar-s",
+   "name": "Omar-S",
+   "key": "omar-s",
+   "performers": [
+    "omar-s"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:hannah-wants",
+   "name": "Hannah Wants",
+   "key": "hannah-wants",
+   "performers": [
+    "hannah-wants"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:rolling-blackouts-coastal-fever",
+   "name": "Rolling Blackouts Coastal Fever",
+   "key": "rolling-blackouts-coastal-fever",
+   "performers": [
+    "rolling-blackouts-coastal-fever"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:phantom-thrett",
+   "name": "Phantom Thrett",
+   "key": "phantom-thrett",
+   "performers": [
+    "phantom-thrett"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:gobi"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:gobi"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:mu-ty-boyz",
+   "name": "Mu$ty Boyz",
+   "key": "mu-ty-boyz",
+   "performers": [
+    "mu-ty-boyz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sonora"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sonora"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:lee-wells",
+   "name": "Lee Wells",
+   "key": "lee-wells",
+   "performers": [
+    "lee-wells"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:yuma"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:yuma"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:cvss",
+   "name": "CVSS",
+   "key": "cvss",
+   "performers": [
+    "cvss"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:sahara"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:sahara"
+    }
+   ]
+  },
+  {
+   "id": "coachella-2018:pax",
+   "name": "Pax",
+   "key": "pax",
+   "performers": [
+    "pax"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "coachella-2018:mojave"
+    },
+    {
+     "day": 6,
+     "stageId": "coachella-2018:mojave"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "pitchfork.com",
+   "url": "https://pitchfork.com/news/coachella-2018-lineup-and-schedule-all-the-set-times-you-need-to-know/",
+   "title": "Coachella 2018 Lineup and Schedule: All the Set Times You Need to Know",
+   "publisher": "Pitchfork",
+   "published": "2018-04-11",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "cdd792863f42e403009f040b15f0e51a9f7a72e89732d9493a287db8cd4f45eb",
+   "bytes": 10361
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://pitchfork.com/news/coachella-2018-lineup-and-schedule-all-the-set-times-you-need-to-know/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "cdd792863f42e403009f040b15f0e51a9f7a72e89732d9493a287db8cd4f45eb"
+   }
+  ]
+ }
+}

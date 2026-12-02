@@ -1,0 +1,45 @@
+{
+  "id": "lollapalooza-chile-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2011",
+    "title": "Lollapalooza Chile 2011",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2025-06-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "63189f5f496c76275e59f4c2c1b1f3d7619dc44dac56fdf98b013f7c9148f32b",
+    "bytes": 3953
+  },
+  "printed": {
+    "days": {
+      "1": "Sábado 2 de abril",
+      "2": "Domingo 3 de abril"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-04-02..2011-04-03",
+    "evidence": "https://rollingstone.com.br/noticia/lollapalooza-chile/",
+    "published": "2011-04-04"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 24 June 2025), which omits the cancelled Yeah Yeah Yeahs; the article's disambiguation tag (banda) is dropped from James and Empire of the Sun, and the Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 51,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Coca Cola Zero Stage",
+    "Claro Stage",
+    "LG Stage",
+    "Tech Stage"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,799 @@
+{
+ "id": "dwp-2016",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2016",
+ "year": 2016,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-12-09",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-12-10",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "dwp-2016:garudha-land",
+   "name": "Garudha Land"
+  },
+  {
+   "id": "dwp-2016:neon-jungle",
+   "name": "Neon Jungle"
+  },
+  {
+   "id": "dwp-2016:cosmic-station",
+   "name": "Cosmic Station"
+  },
+  {
+   "id": "dwp-2016:life-in-colour-kingdom",
+   "name": "Life In Colour Kingdom"
+  },
+  {
+   "id": "dwp-2016:the-darker-side",
+   "name": "The Darker Side"
+  }
+ ],
+ "artists": [
+  {
+   "id": "dwp-2016:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:yves-v",
+   "name": "Yves V",
+   "key": "yves-v",
+   "performers": [
+    "yves-v"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:devarra",
+   "name": "Devarra",
+   "key": "devarra",
+   "performers": [
+    "devarra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:goldfish-and-blink",
+   "name": "Goldfish & Blink",
+   "key": "goldfish-and-blink",
+   "performers": [
+    "goldfish-and-blink"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:w-w",
+   "name": "w.W",
+   "key": "w-w",
+   "performers": [
+    "w-w"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:evan-virgan",
+   "name": "Evan Virgan",
+   "key": "evan-virgan",
+   "performers": [
+    "evan-virgan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:rudimental",
+   "name": "Rudimental",
+   "key": "rudimental",
+   "performers": [
+    "rudimental"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:snakehips",
+   "name": "Snakehips",
+   "key": "snakehips",
+   "performers": [
+    "snakehips"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:tokimonsta",
+   "name": "Tokimonsta",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:bionixxx",
+   "name": "Bionixxx",
+   "key": "bionixxx",
+   "performers": [
+    "bionixxx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:stan",
+   "name": "Stan",
+   "key": "stan",
+   "performers": [
+    "stan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:bldr",
+   "name": "BLDR",
+   "key": "bldr",
+   "performers": [
+    "bldr"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:neon-jungle"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:marlo",
+   "name": "Marlo",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:christina-novelli",
+   "name": "Christina Novelli",
+   "key": "christina-novelli",
+   "performers": [
+    "christina-novelli"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:marc-benjamin",
+   "name": "Marc Benjamin",
+   "key": "marc-benjamin",
+   "performers": [
+    "marc-benjamin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:ltn",
+   "name": "LTN",
+   "key": "ltn",
+   "performers": [
+    "ltn"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:trillions",
+   "name": "Trillions",
+   "key": "trillions",
+   "performers": [
+    "trillions"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:aiu-kandi",
+   "name": "Aiu Kandi",
+   "key": "aiu-kandi",
+   "performers": [
+    "aiu-kandi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:joyo",
+   "name": "Joyo",
+   "key": "joyo",
+   "performers": [
+    "joyo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:d-a-t-a",
+   "name": "D.A.T.A",
+   "key": "d-a-t-a",
+   "performers": [
+    "d-a-t-a"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "dwp-2016:cosmic-station"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:dipha-barus",
+   "name": "Dipha Barus",
+   "key": "dipha-barus",
+   "performers": [
+    "dipha-barus"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:ksuke",
+   "name": "Ksuke",
+   "key": "ksuke",
+   "performers": [
+    "ksuke"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:hizkia",
+   "name": "Hizkia",
+   "key": "hizkia",
+   "performers": [
+    "hizkia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:garudha-land"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:ummet-ozcan",
+   "name": "Ummet Ozcan",
+   "key": "ummet-ozcan",
+   "performers": [
+    "ummet-ozcan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:g-t-a",
+   "name": "G.T.A",
+   "key": "g-t-a",
+   "performers": [
+    "g-t-a"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:carta",
+   "name": "Carta",
+   "key": "carta",
+   "performers": [
+    "carta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:gianni-marino",
+   "name": "Gianni Marino",
+   "key": "gianni-marino",
+   "performers": [
+    "gianni-marino"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:mmxj",
+   "name": "MMXJ",
+   "key": "mmxj",
+   "performers": [
+    "mmxj"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:aydra",
+   "name": "Aydra",
+   "key": "aydra",
+   "performers": [
+    "aydra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:justeen",
+   "name": "Justeen",
+   "key": "justeen",
+   "performers": [
+    "justeen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:life-in-colour-kingdom"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:hot-since-82",
+   "name": "Hot since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:tiga",
+   "name": "Tiga",
+   "key": "tiga",
+   "performers": [
+    "tiga"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:yesterday-afternoon-boys",
+   "name": "Yesterday Afternoon Boys",
+   "key": "yesterday-afternoon-boys",
+   "performers": [
+    "yesterday-afternoon-boys"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:dj-l",
+   "name": "DJ L",
+   "key": "dj-l",
+   "performers": [
+    "dj-l"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:arrio",
+   "name": "Arrio",
+   "key": "arrio",
+   "performers": [
+    "arrio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:hudi",
+   "name": "Hudi",
+   "key": "hudi",
+   "performers": [
+    "hudi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:mix",
+   "name": "Mix",
+   "key": "mix",
+   "performers": [
+    "mix"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  },
+  {
+   "id": "dwp-2016:rba",
+   "name": "RBA",
+   "key": "rba",
+   "performers": [
+    "rba"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "dwp-2016:the-darker-side"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "concertkaki.com",
+   "url": "https://concertkaki.com/djakarta-warehouse-project-2016-review/",
+   "title": "Djakarta Warehouse Project 2016 [REVIEW]",
+   "publisher": "concertkaki.com",
+   "published": "2016-12-24",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "f825e7ee2ba2caca918d395155cf46af3dcd5842e55dfe02d861d01fd05806ba",
+   "bytes": 2426
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://concertkaki.com/djakarta-warehouse-project-2016-review/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "f825e7ee2ba2caca918d395155cf46af3dcd5842e55dfe02d861d01fd05806ba"
+   }
+  ]
+ }
+}
