@@ -532,4 +532,25 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     license: "CC BY 4.0 as uploaded. The Commons author (Lucas Gavi) and the EXIF author (Rafael Deprost) disagree, so both are credited. Jake approved reusing it 2026-12-01 (Plur thread, 1:42 pm CT). Restored from #468.",
     author: "Lucas Gavi / Rafael Deprost (EXIF)", licenseId: "CC-BY-4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", changes: "Cropped",
   },
+  "veld-2027": {
+    tile: "festival-art/tiles/veld-2027.webp", card: "festival-art/veld-2027.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://veldmusicfestival.com/",
+    assetUrl: "https://veldmusicfestival.com/wp-content/uploads/2026/07/totems-feature-image-scaled.jpg",
+    credit: "VELD site: fans with a totem sign in front of the main stage (right panel of the site's totems feature image)", retrieved: "2026-12-01",
+    license: "Official festival site; reuse terms not granted by the organiser. Jake approved reusing it as interim card art 2026-12-01.",
+  },
+  "ilesoniq-2027": {
+    tile: "festival-art/tiles/ilesoniq-2027.webp", card: "festival-art/ilesoniq-2027.webp", width: 168, height: 168,
+    kind: "key-art", sourcePage: "https://ilesoniq.com/en",
+    assetUrl: "https://images.ctfassets.net/dv1qnlptav0x/2ZNpp5is3j7oEH6Ll5lDUL/1d6be2c7abb31ac5b271e2a5d6845b24/Accueil-Hero-background-desktop-2000x1200_2.jpg",
+    credit: "iLESONIQ home-page hero background: glowing mushroom key art (no text)", retrieved: "2026-12-01",
+    license: "Official festival site; reuse terms not granted by the organiser. Jake approved reusing it as interim card art 2026-12-01. Neither the site nor the festival's recent Instagram posts serve a usable festival photo.",
+  },
+  "wobbleland-2027": {
+    tile: "festival-art/tiles/wobbleland-2027.webp", card: "festival-art/wobbleland-2027.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://www.instagram.com/p/DdFK1XNyZOc/",
+    assetUrl: "https://www.instagram.com/p/DdFK1XNyZOc/",
+    credit: "Wobbleland's own Instagram post (2026-09-09): stage, lasers and crowd; the post credits @Ojas.devanathan, @theafterhoursdigital and @changchangchaaaang", retrieved: "2026-12-01",
+    license: "Official festival Instagram post (cover frame); reuse terms not granted by the organiser. Jake approved reusing it as interim card art 2026-12-01. The site serves only key art and a dated share card.",
+  },
 });

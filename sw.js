@@ -1,9 +1,9 @@
-﻿const CACHE      = 'plursky-v697';
+﻿const CACHE      = 'plursky-v698';
 // Tile cache is intentionally separate from the app cache so map tiles
 // survive APP_VER bumps. Tiles for a given (z, x, y) are immutable, so
 // cache-first forever is correct.
 const TILE_CACHE = 'plursky-tiles-v1';
-const APP_VER    = 'v697';
+const APP_VER    = 'v698';
 
 // Own-origin app files â€” versioned to match what index.html requests.
 // addAll is atomic so a missed own-origin file fails the install fast.
@@ -249,6 +249,9 @@ const LOCAL = [
   './festival-art/beyond-wonderland-midwest-2027.webp',
   './festival-art/lost-in-dreams-2027.webp',
   './festival-art/wasteland-2027.webp',
+  './festival-art/veld-2027.webp',
+  './festival-art/ilesoniq-2027.webp',
+  './festival-art/wobbleland-2027.webp',
   './festival-art/tomorrowland-winter-2027.webp',
   './festival-art/tiles/acl-2026.webp',
   './festival-art/tiles/arc-2026.webp',
@@ -321,6 +324,9 @@ const LOCAL = [
   './festival-art/tiles/beyond-wonderland-midwest-2027.webp',
   './festival-art/tiles/lost-in-dreams-2027.webp',
   './festival-art/tiles/wasteland-2027.webp',
+  './festival-art/tiles/veld-2027.webp',
+  './festival-art/tiles/ilesoniq-2027.webp',
+  './festival-art/tiles/wobbleland-2027.webp',
   './festival-art/tiles/tomorrowland-winter-2027.webp',
   `./build/ios-frame.js?v=${APP_VER}`,
   `./build/data.js?v=${APP_VER}`,
