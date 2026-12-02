@@ -1345,6 +1345,84 @@ const FESTIVALS_REGISTRY = [
     region:    "North America",
   },
   {
+    // ── FVDED in the Park 2027 — Holland Park, Surrey BC ──
+    // Added 2026-12-02 as a gated preview. Dates and venue from the festival's
+    // official ticket page on Frontgate (read 2026-12-02): "FVDED In The Park
+    // is back, July 9-11, 2027 at Holland Park". No 2027 lineup yet.
+    config: {
+      id:        "fvded-2027",
+      officialEvent: { website: "https://www.frontgatetickets.com/events/fvded-in-the-park", observedAt: "2026-12-02" },
+      name:      "FVDED in the Park 2027",
+      shortName: "FVDED",
+      brand:     "FVDED in the Park",
+      tagline:   "Three days of electronic and hip-hop in Surrey's Holland Park",
+      location:  "Holland Park · Surrey, BC",
+      locationShort: "Holland Park",
+      dates:     "Jul 9–11, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://www.frontgatetickets.com/events/fvded-in-the-park", observedAt: "2026-12-02" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#f472b6",
+    emoji:     "🌲",
+    region:    "North America",
+  },
+  {
+    // ── Festival d'été de Québec 2027 — Plains of Abraham, Quebec City ──
+    // Added 2026-12-02 as a gated preview. Dates from feq.ca/en (read
+    // 2026-12-02): "See you from July 8 to 18, 2027", "11 days of music in the
+    // heart of Quebec City"; its FAQ also lists July 6 to 16, 2028. Venue from
+    // feq.ca/en/handy-tips/getting-to-the-festival: the Plains of Abraham hold
+    // the Bell Stage, FEQ's biggest, with more stages downtown. Multi-genre; no
+    // 2027 lineup yet.
+    config: {
+      id:        "feq-2027",
+      officialEvent: { website: "https://www.feq.ca/en", observedAt: "2026-12-02" },
+      name:      "Festival d'été de Québec 2027",
+      shortName: "FEQ",
+      brand:     "Festival d'été de Québec",
+      tagline:   "Eleven days of music in the heart of Quebec City",
+      location:  "Plains of Abraham · Quebec City, QC",
+      locationShort: "Plains of Abraham",
+      dates:     "Jul 8–18, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://www.feq.ca/en", observedAt: "2026-12-02" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#60a5fa",
+    emoji:     "⚜️",
+    region:    "North America",
+  },
+  {
+    // ── Mysteryland 2027 — Haarlemmermeer, near Amsterdam ──
+    // Added 2026-12-02 as a gated preview. Mysteryland took 2026 off after its
+    // 2025 edition and returns with a new concept. Dates from mysteryland.nl/info
+    // (read 2026-12-02): "27-28-29 August 2027", 18+, in Haarlemmermeer near
+    // Amsterdam; the weekend ticket covers Sat 28 and Sun 29, Friday 27 is sold
+    // separately. A city listing shows Aug 20-22; the festival's own page wins.
+    // No 2027 lineup yet.
+    config: {
+      id:        "mysteryland-2027",
+      officialEvent: { website: "https://www.mysteryland.nl/info", observedAt: "2026-12-02" },
+      name:      "Mysteryland 2027",
+      shortName: "Mysteryland",
+      brand:     "Mysteryland",
+      tagline:   "The long-running Dutch dance festival returns with a new concept",
+      location:  "Haarlemmermeer · near Amsterdam, Netherlands",
+      locationShort: "Haarlemmermeer",
+      dates:     "Aug 27–29, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://www.mysteryland.nl/info", observedAt: "2026-12-02" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#c084fc",
+    emoji:     "🌀",
+    region:    "Europe",
+  },
+  {
     // ── Lost Lands 2026 — Legend Valley, Thornville OH ──
     // Flip 2026-09-11: stage + set time per act come from the Lost Lands app
     // schedule (app v10.0.0, as captured 2026-09-10); the SCHEDULE block
