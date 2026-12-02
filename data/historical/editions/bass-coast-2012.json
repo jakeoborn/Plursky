@@ -1,0 +1,340 @@
+{
+ "id": "bass-coast-2012",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2012",
+ "year": 2012,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-08-03",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2012-08-04",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2012-08-05",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2012-08-06",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2012:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:christian-martin",
+   "name": "Christian Martin",
+   "key": "christian-martin",
+   "performers": [
+    "christian-martin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:dbridge",
+   "name": "dBridge",
+   "key": "dbridge",
+   "performers": [
+    "dbridge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:sepalcure",
+   "name": "Sepalcure",
+   "key": "sepalcure",
+   "performers": [
+    "sepalcure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:machinedrum",
+   "name": "Machinedrum",
+   "key": "machinedrum",
+   "performers": [
+    "machinedrum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:jack-sparrow",
+   "name": "Jack Sparrow",
+   "key": "jack-sparrow",
+   "performers": [
+    "jack-sparrow"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:mat-the-alien",
+   "name": "Mat the Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:smalltown-djs",
+   "name": "Smalltown DJs",
+   "key": "smalltown-djs",
+   "performers": [
+    "smalltown-djs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:evy-jane",
+   "name": "Evy Jane",
+   "key": "evy-jane",
+   "performers": [
+    "evy-jane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:graintable",
+   "name": "Graintable",
+   "key": "graintable",
+   "performers": [
+    "graintable"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:humans",
+   "name": "Humans",
+   "key": "humans",
+   "performers": [
+    "humans"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:torro-torro",
+   "name": "Torro Torro",
+   "key": "torro-torro",
+   "performers": [
+    "torro-torro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:blondtron",
+   "name": "Blondtron",
+   "key": "blondtron",
+   "performers": [
+    "blondtron"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:calamalka",
+   "name": "Calamalka",
+   "key": "calamalka",
+   "performers": [
+    "calamalka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:daega-sound",
+   "name": "Daega Sound",
+   "key": "daega-sound",
+   "performers": [
+    "daega-sound"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:hubbz",
+   "name": "Hubbz",
+   "key": "hubbz",
+   "performers": [
+    "hubbz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:hxdb",
+   "name": "HxdB",
+   "key": "hxdb",
+   "performers": [
+    "hxdb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:joseph-martin",
+   "name": "Joseph Martin",
+   "key": "joseph-martin",
+   "performers": [
+    "joseph-martin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:eames",
+   "name": "Eames",
+   "key": "eames",
+   "performers": [
+    "eames"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:kir-mokum",
+   "name": "Kir Mokum",
+   "key": "kir-mokum",
+   "performers": [
+    "kir-mokum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:max-ulis",
+   "name": "Max Ulis",
+   "key": "max-ulis",
+   "performers": [
+    "max-ulis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:michael-red",
+   "name": "Michael Red",
+   "key": "michael-red",
+   "performers": [
+    "michael-red"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:monolithium",
+   "name": "Monolithium",
+   "key": "monolithium",
+   "performers": [
+    "monolithium"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:prison-garde",
+   "name": "Prison Garde",
+   "key": "prison-garde",
+   "performers": [
+    "prison-garde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:sanctums",
+   "name": "Sanctums",
+   "key": "sanctums",
+   "performers": [
+    "sanctums"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:self-evident",
+   "name": "Self Evident",
+   "key": "self-evident",
+   "performers": [
+    "self-evident"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:stefan-z",
+   "name": "Stefan Z",
+   "key": "stefan-z",
+   "performers": [
+    "stefan-z"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:oliver-nickels",
+   "name": "Oliver Nickels",
+   "key": "oliver-nickels",
+   "performers": [
+    "oliver-nickels"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:taal-mala",
+   "name": "Taal Mala",
+   "key": "taal-mala",
+   "performers": [
+    "taal-mala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:woodhead",
+   "name": "Woodhead",
+   "key": "woodhead",
+   "performers": [
+    "woodhead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2012:mousai",
+   "name": "Mousai",
+   "key": "mousai",
+   "performers": [
+    "mousai"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "ra.co",
+   "url": "https://ra.co/news/16489",
+   "title": "Justin & Christian Martin headline Bass Coast",
+   "publisher": "Resident Advisor",
+   "published": "2012-05-01",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "3db48bcddde677e6c88fee972b32d952a0563bad7b057b840ef128010b48eb0b",
+   "bytes": 478
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://ra.co/news/16489",
+    "fetchedAt": "2026-12-02",
+    "sha256": "3db48bcddde677e6c88fee972b32d952a0563bad7b057b840ef128010b48eb0b"
+   }
+  ]
+ }
+}

@@ -1060,6 +1060,766 @@
    }
   },
   {
+   "id": "bass-canyon-2025",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2025",
+   "year": 2025,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-08-15",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-08-16",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-08-17",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 97,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2024",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2024",
+   "year": 2024,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-08-16",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-08-18",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 62,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2023",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2023",
+   "year": 2023,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-08-18",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-08-19",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-08-20",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 92,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2022",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2022",
+   "year": 2022,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-08-19",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-08-20",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-08-21",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 133,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2021",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2021",
+   "year": 2021,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-08-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-08-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2021-08-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 65,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2019",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2019",
+   "year": 2019,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "emeraldcityedm.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-08-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 40,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-canyon-2018",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-08-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-08-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 36,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2025",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2025",
+   "year": 2025,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-07-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-07-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-07-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 123,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2024",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2024",
+   "year": 2024,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-07-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-07-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-07-14",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 124,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2023",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2023",
+   "year": 2023,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-07-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-07-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-07-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 128,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2022",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2022",
+   "year": 2022,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-07-08",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-07-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-07-10",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 115,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2019",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2019",
+   "year": 2019,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-07-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-07-13",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-07-14",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2019-07-15",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 101,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2018",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2018",
+   "year": 2018,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-07-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-07-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-07-08",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2018-07-09",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 129,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2017",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2017",
+   "year": 2017,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "merrittherald.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-07-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-07-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-07-09",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2017-07-10",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 27,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2016",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2016",
+   "year": 2016,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "earmilk.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-07-08",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-07-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2016-07-10",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2016-07-11",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 103,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2015",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2015",
+   "year": 2015,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "vice.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-07-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-07-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-07-12",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2015-07-13",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2014",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2014",
+   "year": 2014,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "vice.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-08-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2014-08-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2014-08-03",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2014-08-04",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 15,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2013",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2013",
+   "year": 2013,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Resident Advisor",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-08-02",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2013-08-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2013-08-04",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2013-08-05",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 35,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2012",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2012",
+   "year": 2012,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Resident Advisor",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-08-03",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2012-08-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2012-08-05",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2012-08-06",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 31,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bass-coast-2011",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2011",
+   "year": 2011,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "squamishchief.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-07-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2011-07-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2011-07-31",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2011-08-01",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 12,
+    "sets": 0
+   }
+  },
+  {
    "id": "beyond-wonderland-gorge-2026",
    "festivalId": "beyond-wonderland-gorge",
    "festivalName": "Beyond Wonderland at The Gorge",
@@ -3548,6 +4308,358 @@
    "counts": {
     "stages": 0,
     "artists": 81,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2025",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2025",
+   "year": 2025,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-08-08",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-08-09",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 56,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2024",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2024",
+   "year": 2024,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-08-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-08-10",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 52,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2023",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2023",
+   "year": 2023,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-08-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-08-12",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 51,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2022",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2022",
+   "year": 2022,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-08-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-08-13",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 56,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2021",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2021",
+   "year": 2021,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-08-13",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-08-14",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 51,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2018",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2018",
+   "year": 2018,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-17",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-08-18",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 49,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2017",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2017",
+   "year": 2017,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-08-18",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-08-19",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 42,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2016",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2016",
+   "year": 2016,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "bythewavs.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-08-12",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-08-13",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 51,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2015",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2015",
+   "year": 2015,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Your EDM",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-08-15",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 10,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2014",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2014",
+   "year": 2014,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "slugmag.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-08-16",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 2,
+    "artists": 9,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2013",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2013",
+   "year": 2013,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "theuntz.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-08-17",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 5,
+    "sets": 0
+   }
+  },
+  {
+   "id": "das-energi-2012",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2012",
+   "year": 2012,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-05-26",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 3,
     "sets": 0
    }
   },
@@ -13194,6 +14306,211 @@
    }
   },
   {
+   "id": "shambhala-2023",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2023",
+   "year": 2023,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-07-20",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-07-21",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-07-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2023-07-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 236,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2022",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2022",
+   "year": 2022,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-07-22",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-07-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-07-24",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2022-07-25",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 213,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2019",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2019",
+   "year": 2019,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-08-11",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2019-08-12",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 88,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2018",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2018",
+   "year": 2018,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-08-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-08-12",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2018-08-13",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 141,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2017",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2017",
+   "year": 2017,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "vice.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-08-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-08-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-08-13",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2017-08-14",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 15,
+    "sets": 0
+   }
+  },
+  {
    "id": "shambhala-2016",
    "festivalId": "shambhala",
    "festivalName": "Shambhala",
@@ -13407,6 +14724,47 @@
     "stages": 6,
     "artists": 214,
     "sets": 230
+   }
+  },
+  {
+   "id": "shambhala-2010",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2010",
+   "year": 2010,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "sarahberms.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-08-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2010-08-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2010-08-08",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2010-08-09",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 15,
+    "sets": 0
    }
   },
   {

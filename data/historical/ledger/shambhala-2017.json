@@ -1,0 +1,37 @@
+{
+  "id": "shambhala-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "vice.com",
+    "url": "https://www.vice.com/en/article/shambhala-festival-2017-lineup/",
+    "title": "Celebrate Shambhala’s 20th Anniversary with A-Trak, Datsik, Slushii, and More",
+    "publisher": "VICE",
+    "published": "2017-04-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "052f6f498bbe5ae71cc92f486ac2ea8fab03ac63d1e4d4b44c9756dea0496446",
+    "bytes": 618
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "shambhala",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-08-11..2017-08-14",
+    "evidence": "https://www.concertaddicts.com/reviews/shambhala-music-festival-salmo-river-ranch-august-11th-14th-2017",
+    "published": "2017-08-30"
+  },
+  "note": "VICE's report of the first batch of artists announced on 6 April 2017 for the 20th edition, which names fifteen acts with no days; later announcements are not shown. Text saved from Exa's search extract of the page.",
+  "verified": {
+    "billings": 15,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

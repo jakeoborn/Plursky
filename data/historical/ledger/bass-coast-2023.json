@@ -1,0 +1,43 @@
+{
+  "id": "bass-coast-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bass-coast-2023",
+    "title": "Bass Coast 2023 Lineup - Jul 6 - 10, 2023",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "4bd123eb135ee026feea850ce7c34edea67c1d9b275540b9a5d7f2d968eec617",
+    "bytes": 2420
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 7, 2023",
+      "2": "Jul 8, 2023",
+      "3": "Jul 9, 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-07-07..2023-07-10",
+    "evidence": "https://www.concertaddicts.com/reviews/live-review-bass-coast-electronic-music-and-art-festival-2023-merritt-bc-july-7th-10th-2023",
+    "published": "2023-07-14"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date (none under the closing Monday) and names some back-to-back sets as their separate artists; the page carries no publication date. Its Thursday, Jul 6 (an early-arrival night) falls before the run the census gives (July 7 to 10), so the five acts listed under it are left out. The page prints both \"Andy Solomon\" and \"Andy Soloman\" on Jul 9; both are kept as printed. Underscores escaped by the extract (Client\\_03) are listed plainly.",
+  "emptyDays": [
+    "2023-07-10"
+  ],
+  "verified": {
+    "billings": 128,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

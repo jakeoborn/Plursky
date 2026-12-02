@@ -1,0 +1,39 @@
+{
+  "id": "das-energi-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/das-energi-2021",
+    "title": "Das Energi 2021 Lineup - Aug 13 - 14, 2021",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "62f9296a554823a2b53b9e42055a81316b57320f6b077c58171219e81b4241a3",
+    "bytes": 1115
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 13, 2021",
+      "2": "Aug 14, 2021"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "das-energi",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-08-13..2021-08-14",
+    "evidence": "https://thefestivalvoice.com/das-energi-sandy-beach-vibes-at-the-great-saltair/",
+    "published": "2021-08-22"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "verified": {
+    "billings": 51,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

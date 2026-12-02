@@ -1,0 +1,169 @@
+{
+ "id": "bass-coast-2011",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2011",
+ "year": 2011,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-07-29",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2011-07-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2011-07-31",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2011-08-01",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2011:ali-b",
+   "name": "Ali B",
+   "key": "ali-b",
+   "performers": [
+    "ali-b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:psychemagik",
+   "name": "Psychemagik",
+   "key": "psychemagik",
+   "performers": [
+    "psychemagik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:robot-koch",
+   "name": "Robot Koch",
+   "key": "robot-koch",
+   "performers": [
+    "robot-koch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:eprom",
+   "name": "EPROM",
+   "key": "eprom",
+   "performers": [
+    "eprom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:djg",
+   "name": "DJG",
+   "key": "djg",
+   "performers": [
+    "djg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:riddim-fernandez",
+   "name": "Riddim Fernandez",
+   "key": "riddim-fernandez",
+   "performers": [
+    "riddim-fernandez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:vinyl-ritchie",
+   "name": "Vinyl Ritchie",
+   "key": "vinyl-ritchie",
+   "performers": [
+    "vinyl-ritchie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:foxy-moron",
+   "name": "Foxy Moron",
+   "key": "foxy-moron",
+   "performers": [
+    "foxy-moron"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:dagan-beach",
+   "name": "Dagan Beach",
+   "key": "dagan-beach",
+   "performers": [
+    "dagan-beach"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:jana-lahti",
+   "name": "Jana Lahti",
+   "key": "jana-lahti",
+   "performers": [
+    "jana-lahti"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2011:mat-the-alien",
+   "name": "Mat the Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "squamishchief.com",
+   "url": "https://www.squamishchief.com/local-arts/global-sounds-at-third-annual-bass-coast-3336411",
+   "title": "Global sounds at third annual Bass Coast",
+   "publisher": "Squamish Chief",
+   "published": "2011-07-22",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "ee231662f25223a6747f6e28e17645bd9c4185fec2feab7bea9df43b3009342d",
+   "bytes": 645
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.squamishchief.com/local-arts/global-sounds-at-third-annual-bass-coast-3336411",
+    "fetchedAt": "2026-12-02",
+    "sha256": "ee231662f25223a6747f6e28e17645bd9c4185fec2feab7bea9df43b3009342d"
+   }
+  ]
+ }
+}

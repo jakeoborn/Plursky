@@ -1,0 +1,73 @@
+{
+ "id": "das-energi-2012",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2012",
+ "year": 2012,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-05-26",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "das-energi-2012:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2012:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "das-energi-2012:fedde-le-grand",
+   "name": "Fedde Le Grand",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2023/08/21/the-evolution-of-das-energi-festival-reflections-after-the-2023-event/",
+   "title": "The Evolution of Das Energi Festival: Reflections After the 2023 Event",
+   "publisher": "EDM Identity",
+   "published": "2023-08-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "d46b277e37ea91d62896bc4f7ae72038b52476644bbda94771d7e354cb706549",
+   "bytes": 2035
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2023/08/21/the-evolution-of-das-energi-festival-reflections-after-the-2023-event/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d46b277e37ea91d62896bc4f7ae72038b52476644bbda94771d7e354cb706549"
+   }
+  ]
+ }
+}

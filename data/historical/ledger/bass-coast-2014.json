@@ -1,0 +1,37 @@
+{
+  "id": "bass-coast-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "vice.com",
+    "url": "https://www.vice.com/en/article/bass-coast-announces-lineup-for-their-6th-annual-festival/",
+    "title": "Canadian Festival Bass Coast Announces its 2014 Lineup",
+    "publisher": "VICE (THUMP)",
+    "published": "2014-04-29",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "2dc489e9f9cb3db2755cbe1c503e7d1ec446f89a9885cfcfb2a806b85fd1ece7",
+    "bytes": 446
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-08-01..2014-08-04",
+    "evidence": "https://www.merrittherald.com/free-spirits-reign-at-bass-coast-festival/",
+    "published": "2014-08-07"
+  },
+  "note": "THUMP's post on the lineup announcement, which names only the 15-act headlining group with no days or stages, so the edition is undated and partial. Country tags after each name are left off.",
+  "verified": {
+    "billings": 15,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

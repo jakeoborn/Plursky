@@ -1,0 +1,304 @@
+{
+ "id": "bass-coast-2017",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2017",
+ "year": 2017,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-07-07",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2017-07-08",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2017-07-09",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2017-07-10",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2017:b-bravo",
+   "name": "B. Bravo",
+   "key": "b-bravo",
+   "performers": [
+    "b-bravo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:b-traits",
+   "name": "B.Traits",
+   "key": "b-traits",
+   "performers": [
+    "b-traits"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:branko",
+   "name": "Branko",
+   "key": "branko",
+   "performers": [
+    "branko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:breach",
+   "name": "Breach",
+   "key": "breach",
+   "performers": [
+    "breach"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:call-super",
+   "name": "Call Super",
+   "key": "call-super",
+   "performers": [
+    "call-super"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:enei",
+   "name": "Enei",
+   "key": "enei",
+   "performers": [
+    "enei"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:kasra",
+   "name": "Kasra",
+   "key": "kasra",
+   "performers": [
+    "kasra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:sam-binga",
+   "name": "Sam Binga",
+   "key": "sam-binga",
+   "performers": [
+    "sam-binga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:doctor-jeep",
+   "name": "Doctor Jeep",
+   "key": "doctor-jeep",
+   "performers": [
+    "doctor-jeep"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:egoless",
+   "name": "Egoless",
+   "key": "egoless",
+   "performers": [
+    "egoless"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:eli-escobar",
+   "name": "Eli Escobar",
+   "key": "eli-escobar",
+   "performers": [
+    "eli-escobar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:j-phlip",
+   "name": "J.Phlip",
+   "key": "j-phlip",
+   "performers": [
+    "j-phlip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:joe-nice",
+   "name": "Joe Nice",
+   "key": "joe-nice",
+   "performers": [
+    "joe-nice"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:loefah",
+   "name": "Loefah",
+   "key": "loefah",
+   "performers": [
+    "loefah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:moresounds",
+   "name": "Moresounds",
+   "key": "moresounds",
+   "performers": [
+    "moresounds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:paul-woolford",
+   "name": "Paul Woolford",
+   "key": "paul-woolford",
+   "performers": [
+    "paul-woolford"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:project-pablo",
+   "name": "Project Pablo",
+   "key": "project-pablo",
+   "performers": [
+    "project-pablo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:quantic",
+   "name": "Quantic",
+   "key": "quantic",
+   "performers": [
+    "quantic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:roman-flugel",
+   "name": "Roman Flugel",
+   "key": "roman-flugel",
+   "performers": [
+    "roman-flugel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:sango",
+   "name": "Sango",
+   "key": "sango",
+   "performers": [
+    "sango"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:smalltown-djs",
+   "name": "Smalltown DJs",
+   "key": "smalltown-djs",
+   "performers": [
+    "smalltown-djs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:special-request",
+   "name": "Special Request",
+   "key": "special-request",
+   "performers": [
+    "special-request"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:stagga",
+   "name": "Stagga",
+   "key": "stagga",
+   "performers": [
+    "stagga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:the-funk-hunters",
+   "name": "The Funk Hunters",
+   "key": "the-funk-hunters",
+   "performers": [
+    "the-funk-hunters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2017:thelem",
+   "name": "Thelem",
+   "key": "thelem",
+   "performers": [
+    "thelem"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "merrittherald.com",
+   "url": "https://www.merrittherald.com/theme-first-wave-of-performers-unveiled-for-sold-out-bass-coast-festival/",
+   "title": "Theme, first wave of performers unveiled for sold out Bass Coast festival",
+   "publisher": "Merritt Herald",
+   "published": "2017-03-15",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "2852a91b69564c46077df52d8f2fb99ee144234efa862a502b453372515931ee",
+   "bytes": 407
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.merrittherald.com/theme-first-wave-of-performers-unveiled-for-sold-out-bass-coast-festival/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "2852a91b69564c46077df52d8f2fb99ee144234efa862a502b453372515931ee"
+   }
+  ]
+ }
+}

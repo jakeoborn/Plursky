@@ -1,0 +1,381 @@
+{
+ "id": "bass-canyon-2018",
+ "festivalId": "bass-canyon",
+ "name": "Bass Canyon 2018",
+ "year": 2018,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-08-24",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-08-25",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2018-08-26",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-canyon-2018:excision-b2b-nghtmre",
+   "name": "Excision b2b NGHTMRE",
+   "key": "excision-b2b-nghtmre",
+   "performers": [
+    "excision",
+    "nghtmre"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:barely-alive",
+   "name": "Barely Alive",
+   "key": "barely-alive",
+   "performers": [
+    "barely-alive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:bear-grillz",
+   "name": "Bear Grillz",
+   "key": "bear-grillz",
+   "performers": [
+    "bear-grillz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:bro-safari",
+   "name": "Bro Safari",
+   "key": "bro-safari",
+   "performers": [
+    "bro-safari"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:cookie-monsta",
+   "name": "Cookie Monsta",
+   "key": "cookie-monsta",
+   "performers": [
+    "cookie-monsta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:dion-timmer",
+   "name": "Dion Timmer",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:doctor-p",
+   "name": "Doctor P",
+   "key": "doctor-p",
+   "performers": [
+    "doctor-p"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:downlink",
+   "name": "Downlink",
+   "key": "downlink",
+   "performers": [
+    "downlink"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:figure",
+   "name": "FIGURE",
+   "key": "figure",
+   "performers": [
+    "figure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:funtcase",
+   "name": "FuntCase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:phaseone",
+   "name": "PhaseOne",
+   "key": "phaseone",
+   "performers": [
+    "phaseone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:protohype",
+   "name": "Protohype",
+   "key": "protohype",
+   "performers": [
+    "protohype"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:rusko",
+   "name": "Rusko",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:slander",
+   "name": "Slander",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:space-laces",
+   "name": "Space Laces",
+   "key": "space-laces",
+   "performers": [
+    "space-laces"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:spag-heddy",
+   "name": "Spag Heddy",
+   "key": "spag-heddy",
+   "performers": [
+    "spag-heddy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:squnto",
+   "name": "Squnto",
+   "key": "squnto",
+   "performers": [
+    "squnto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:virtual-riot",
+   "name": "Virtual Riot",
+   "key": "virtual-riot",
+   "performers": [
+    "virtual-riot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:afk",
+   "name": "AFK",
+   "key": "afk",
+   "performers": [
+    "afk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:al-ross",
+   "name": "Al Ross",
+   "key": "al-ross",
+   "performers": [
+    "al-ross"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:arius",
+   "name": "Arius",
+   "key": "arius",
+   "performers": [
+    "arius"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:blunts-and-blondes",
+   "name": "Blunts & Blondes",
+   "key": "blunts-and-blondes",
+   "performers": [
+    "blunts-and-blondes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:dirt-monkey",
+   "name": "Dirt Monkey",
+   "key": "dirt-monkey",
+   "performers": [
+    "dirt-monkey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:he-h",
+   "name": "HE$H",
+   "key": "he-h",
+   "performers": [
+    "he-h"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:ubur",
+   "name": "UBUR",
+   "key": "ubur",
+   "performers": [
+    "ubur"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:xaebor",
+   "name": "XAEBOR",
+   "key": "xaebor",
+   "performers": [
+    "xaebor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2018:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2018/03/15/bass-canyon-2018-lineup/",
+   "title": "Excision Announces Lineup For Inaugural Bass Canyon Festival [Additional Artists Announced]",
+   "publisher": "EDM Identity",
+   "published": "2018-03-15",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "36cc19331ccf4183b6e73530154fda78ef9d1f0289934400447bac2657c05204",
+   "bytes": 2431
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2018/03/15/bass-canyon-2018-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "36cc19331ccf4183b6e73530154fda78ef9d1f0289934400447bac2657c05204"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "das-energi-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "theuntz.com",
+    "url": "https://www.theuntz.com/news/the-untz-teams-up-with-das-energi-for-digital-prefestival-on-mixify-today/",
+    "title": "The Untz teams up with Das Energi for Digital Pre-festival on Mixify TODAY",
+    "publisher": "The Untz",
+    "published": "2013-08-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "fae9b6289ac4aa1f3c07702fd9ba75998c82787c01b153055a7c56dfa5d62545",
+    "bytes": 978
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, August 17th"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "das-energi",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-08-17..2013-08-17",
+    "evidence": "https://www.slugmag.com/music/interviews/music-interviews/energizing-salt-lakes-electronic-scene-an-interview-with-v2-productions/",
+    "published": "2014-07-18"
+  },
+  "note": "The Untz's news item of 1 August 2013 names five headliners of the one-day 2013 edition; the online pre-festival stream it announces is a separate event and its lineup is not used, and the rest of the festival's lineup is not shown.",
+  "verified": {
+    "billings": 5,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

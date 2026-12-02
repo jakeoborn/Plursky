@@ -1,0 +1,58 @@
+{
+  "id": "bass-canyon-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bass-canyon-2024",
+    "title": "Bass Canyon 2024 Lineup - Aug 16 - 18, 2024",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "db1c086b84a3f15aaeafc7c24ba82a503dfcef604754da07d43f580b00ad30e1",
+    "bytes": 1623
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 16, 2024",
+      "2": "Aug 17, 2024",
+      "3": "Aug 18, 2024"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-canyon",
+    "year": 2024,
+    "lifecycle": "partly_canceled",
+    "dates": "2024-08-16..2024-08-18",
+    "evidence": "https://www.fox13seattle.com/news/thunderstorm-bass-canyon-day-two-canceled",
+    "published": "2024-08-19"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date. The Saturday (Aug 17) was called off for a thunderstorm, so its acts are left out.",
+  "cancelledDays": [
+    {
+      "date": "2024-08-17",
+      "weekday": "Saturday",
+      "reason": "thunderstorm and high winds",
+      "quote": "Day two of the Bass Canyon EDM festival was canceled Saturday night after extreme weather made its way to the Gorge Amphitheatre.",
+      "source": {
+        "url": "https://www.fox13seattle.com/news/thunderstorm-bass-canyon-day-two-canceled",
+        "site": "fox13seattle.com",
+        "title": "Gorge Amphitheatre hit by thunderstorm, Bass Canyon day two canceled",
+        "publisher": "FOX 13 Seattle",
+        "published": "2024-08-19",
+        "fetchedAt": "2026-12-02",
+        "sha256": "83990fb27ef408891f189df4e7add66e71eb89c8692e4141f817ce2b5c36de58"
+      },
+      "dropped": 35
+    }
+  ],
+  "verified": {
+    "billings": 62,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

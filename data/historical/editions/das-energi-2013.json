@@ -1,0 +1,110 @@
+{
+ "id": "das-energi-2013",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2013",
+ "year": 2013,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-08-17",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "das-energi-2013:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2013:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2013:savoy",
+   "name": "Savoy",
+   "key": "savoy",
+   "performers": [
+    "savoy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2013:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2013:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "theuntz.com",
+   "url": "https://www.theuntz.com/news/the-untz-teams-up-with-das-energi-for-digital-prefestival-on-mixify-today/",
+   "title": "The Untz teams up with Das Energi for Digital Pre-festival on Mixify TODAY",
+   "publisher": "The Untz",
+   "published": "2013-08-01",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "fae9b6289ac4aa1f3c07702fd9ba75998c82787c01b153055a7c56dfa5d62545",
+   "bytes": 978
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.theuntz.com/news/the-untz-teams-up-with-das-energi-for-digital-prefestival-on-mixify-today/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "fae9b6289ac4aa1f3c07702fd9ba75998c82787c01b153055a7c56dfa5d62545"
+   }
+  ]
+ }
+}

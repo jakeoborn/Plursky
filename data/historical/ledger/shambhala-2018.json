@@ -1,0 +1,36 @@
+{
+  "id": "shambhala-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/shambhala-music-festival-2018",
+    "title": "Shambhala Music Festival 2018 Lineup - Aug 10 - 13, 2018",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "a76016527e5d0058a1d47224704b34bdea02c19f3386986431fac22597f1f254",
+    "bytes": 2396
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "shambhala",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-08-10..2018-08-13",
+    "evidence": "https://www.concertaddicts.com/reviews/shambhala-music-festival-2018-salmo-river-ranch-august-10th-13th-2018",
+    "published": "2018-08-29"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup A to Z with no days and names some back-to-back sets as their separate artists; the page carries no publication date. The act billed as \"2¢\" is left out because its name is a single digit and a sign the source-text check cannot match.",
+  "verified": {
+    "billings": 141,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

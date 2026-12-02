@@ -1,0 +1,42 @@
+{
+  "id": "das-energi-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "slugmag.com",
+    "url": "https://www.slugmag.com/music/concert/show-reviews/das-energi-festival-the-great-saltair-0816/",
+    "title": "Das Energi Festival @ The Great Saltair 08.16",
+    "publisher": "SLUG Magazine",
+    "published": "2014-08-19",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "580d7bd3e8bb1be090d5b7d913044c7c4ac36692a9c674a97678410b6b95277e",
+    "bytes": 3436
+  },
+  "printed": {
+    "days": {
+      "1": "08.16"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "das-energi",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-08-16..2014-08-16",
+    "evidence": "https://www.slugmag.com/music/concert/show-reviews/das-energi-festival-the-great-saltair-0816/",
+    "published": "2014-08-19"
+  },
+  "note": "SLUG Magazine's review of the one-day 2014 edition, which names only the nine acts the writer saw; stages follow the review (the Energi Field main stage outside, and The Bass Chamber inside the building), and the rest of the lineup is not shown.",
+  "verified": {
+    "billings": 9,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Energi Field",
+    "The Bass Chamber"
+  ],
+  "dropped": []
+}
