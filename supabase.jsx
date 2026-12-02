@@ -667,7 +667,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1",
     "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1",
     "plursky_set_intervals_v1", "plursky_set_manual_v1", "plursky_set_taps_v1", "plursky_stage_calib_v1",
-    "plursky_survey_v1", "wellness", "status_me", "plursky_outbox_v1",
+    "plursky_survey_v1", "wellness", "status_me",
     "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1",
     "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1",
     "plursky_share_count", "plursky_recap_visits_v1",
@@ -695,7 +695,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1",
     "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1",
     "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1",
-    "am_native_connected_v1", "plursky_rescue_v1",
+    "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1",
   ],
 };
 const _EXPORTED_CLASSES = ["mine", "setting"];
@@ -714,10 +714,14 @@ function _storageKeyClass(k) {
 }
 // A data: or blob: URL is a picture's bytes or a pointer to them on this
 // device; neither belongs in the file (photos stay local), so it is replaced.
+// A field named like a credential (a crew join code, a token) is dropped
+// wherever it sits, so a value the key's class lets through still cannot
+// carry one.
+const _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|(^|_)code$/i;
 function _exportScrub(v) {
   if (typeof v === "string") return /^(data|blob):/i.test(v) ? "[stays on this device]" : v;
   if (Array.isArray(v)) return v.map(_exportScrub);
-  if (v && typeof v === "object") { const o = {}; for (const [k, x] of Object.entries(v)) o[k] = _exportScrub(x); return o; }
+  if (v && typeof v === "object") { const o = {}; for (const [k, x] of Object.entries(v)) if (!_EXPORT_DROP_FIELD.test(k)) o[k] = _exportScrub(x); return o; }
   return v;
 }
 // The file's contents, from what is stored right now. `cloudUser` is the

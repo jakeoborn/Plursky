@@ -9,7 +9,8 @@
 //      message/status keys, exports exactly the mine + setting keys. A unique
 //      marker planted in every other key's value appears nowhere in the file.
 //      Any key named like a token, verifier, salt or code, or holding other
-//      people's data, is never exported. data:/blob: URLs are replaced.
+//      people's data, is never exported. data:/blob: URLs are replaced, and a
+//      credential-named field nested in an exported value is dropped.
 //   3. Mutations on the policy slice must each fail a check.
 //   4. App (headless Chrome, Supabase blocked, signed out): the Cloud account
 //      card shows EXPORT MY DATA, and tapping it saves a JSON file holding the
@@ -86,6 +87,8 @@ function run(src, log) {
   for (const [k, v] of [...planted, ...Object.entries(extra)]) store.set(k, v);
   store.set("plursky_moments_v1", JSON.stringify({ m1: { photoId: "p1", thumb: "data:image/jpeg;base64,AAAA", nested: [{ u: "blob:x" }] } }));
   store.set("battery_saver_mode", "on");
+  // A value the class lets through can still nest a credential field.
+  store.set("plursky_meetups_v1", JSON.stringify([{ id: "mt1", stage: "kinetic", crew_code: "MARK-nested-code", code: "MARK-nested-code2", auth: { refresh_token: "MARK-nested-token" } }]));
   const pay = ctx.__pay({ id: "u-1", email: "a@b.c", app_metadata: { provider: "apple" } });
   const json = JSON.stringify(pay);
   const inFile = new Set([...Object.keys(pay.data || {}), ...Object.keys(pay.settings || {})]);
@@ -101,6 +104,7 @@ function run(src, log) {
   for (const k of Object.keys(extra)) c(!inFile.has(k) && !json.includes(String(extra[k]).match(/MARK-[\w-]+/)[0]), `${k} never reaches the file`);
   c(pay.data?.plursky_moments_v1?.m1?.photoId === "p1", "moments keep their photo ids");
   c(!/data:image|blob:/.test(json), "data: and blob: URLs are replaced");
+  c(!/MARK-nested/.test(json) && pay.data?.plursky_meetups_v1?.[0]?.stage === "kinetic", "a credential field nested in an exported value is dropped, the rest stays");
   c(pay.settings?.battery_saver_mode === "on" && pay.data?.status_me && !pay.settings?.status_me, "settings and data land in their own sections");
   c(pay.format === "plursky-export" && pay.formatVersion === 2 && pay.appVersion === "v0123456789", "the file names its format and app version");
   c(JSON.stringify(pay.account) === JSON.stringify({ id: "u-1", email: "a@b.c" }), "only the account's id and email go in");
@@ -116,6 +120,7 @@ const MUT = [
   ["a key no rule knows is exported", `?.cls || null;`, `?.cls || "mine";`],
   ["a pattern overlap goes to the exported class", `(hits.find(r => !_EXPORTED_CLASSES.includes(r.cls)) || hits[0])`, `hits[0]`],
   ["data: URLs are kept", `/^(data|blob):/i.test(v)`, `false`],
+  ["nested credential fields are kept", `if (!_EXPORT_DROP_FIELD.test(k)) o[k]`, `o[k]`],
   ["a key loses its rule", `"wellness", `, ``],
   ["settings export without their section", `(cls === "setting" ? settings : data)[k]`, `data[k]`],
   ["the account carries its whole user record", `{ id: cloudUser.id || null, email: cloudUser.email || null }`, `cloudUser`],
