@@ -1,0 +1,40 @@
+{
+  "id": "decadence-arizona-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2021/11/19/decadence-arizona-2021-daily-lineups/",
+    "title": "Decadence Arizona Drops Daily Lineups For 2021 Edition",
+    "publisher": "EDM Identity",
+    "published": "2021-11-19",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "3ff1af3b97457f2066e84da7b171d00d849414fcd434f0177f217cf2129dfb70",
+    "bytes": 1019
+  },
+  "printed": {
+    "days": {
+      "1": "THURSDAY, DECEMBER 30",
+      "2": "FRIDAY, DECEMBER 31"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-arizona",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-12-30..2021-12-31",
+    "evidence": "https://www.electricfeels.com/2022/01/20/2022-1-14-arizonas-best-new-years-event-decadence-az-review/",
+    "published": "2022-01-20"
+  },
+  "note": "The daily lineups as announced on 19 November 2021; later changes are not shown. Text saved from the search result's extract of the article.",
+  "verified": {
+    "billings": 28,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "bumbershoot-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "joyofviolentmovement.com",
+    "url": "https://joyofviolentmovement.com/news-announcements-bumbershoot-arts-music-festival-announces-2024-daily-lineup/",
+    "title": "Bumbershoot Arts & Music Festival announces 2024 daily lineup.",
+    "publisher": "The Joy of Violent Movement",
+    "published": "2024-07-08",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d8cddf6d030cd17d3f25661c3b89ee2f16a3c3903c80d83b78fb59734ab931b4",
+    "bytes": 2572
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, August 31st",
+      "2": "Sunday, September 1st"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-08-31..2024-09-01",
+    "evidence": "https://www.seattletimes.com/entertainment/music/review-bumbershoot-2024-goes-out-with-a-lovefest-bang/",
+    "published": "2024-09-02"
+  },
+  "note": "A music blog's post of the festival's daily lineup as announced in late June 2024; later changes are not shown. Text saved from the lineup section (the long intro on partners and the arts program is trimmed).",
+  "verified": {
+    "billings": 65,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

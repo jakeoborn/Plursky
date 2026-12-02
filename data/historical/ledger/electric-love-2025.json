@@ -1,0 +1,40 @@
+{
+  "id": "electric-love-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/electric-love-festival-2025",
+    "title": "Electric Love 2025 Lineup - Jul 3 - 5, 2025",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e1319e5d6bcc8b5e774054d586c42fad914e4e1fa8ff832fe1b2c5a8fa3f1ac9",
+    "bytes": 3049
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 3, 2025",
+      "2": "Jul 4, 2025",
+      "3": "Jul 5, 2025"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-07-03..2025-07-05",
+    "evidence": "https://www.weekend.at/bundesland/salzburg/electric-love-2025-presale",
+    "published": "2025-07-10"
+  },
+  "note": "JamBase festival listing page with the lineup by day; no publication date. b2b and vs. pairings are printed as separate names.",
+  "verified": {
+    "billings": 180,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,196 @@
+{
+ "id": "bass-coast-2014",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2014",
+ "year": 2014,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-08-01",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2014-08-02",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2014-08-03",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2014-08-04",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2014:a-tribe-called-red",
+   "name": "A Tribe Called Red",
+   "key": "a-tribe-called-red",
+   "performers": [
+    "a-tribe-called-red"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:addison-groove",
+   "name": "Addison Groove",
+   "key": "addison-groove",
+   "performers": [
+    "addison-groove"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:thugfucker",
+   "name": "Thugfucker",
+   "key": "thugfucker",
+   "performers": [
+    "thugfucker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:dbridge",
+   "name": "dBridge",
+   "key": "dbridge",
+   "performers": [
+    "dbridge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:graze",
+   "name": "Graze",
+   "key": "graze",
+   "performers": [
+    "graze"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:commodo",
+   "name": "Commodo",
+   "key": "commodo",
+   "performers": [
+    "commodo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:hrdvsion",
+   "name": "Hrdvsion",
+   "key": "hrdvsion",
+   "performers": [
+    "hrdvsion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:paleman",
+   "name": "Paleman",
+   "key": "paleman",
+   "performers": [
+    "paleman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:sweater-beats",
+   "name": "Sweater Beats",
+   "key": "sweater-beats",
+   "performers": [
+    "sweater-beats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:natasha-kmeto",
+   "name": "Natasha Kmeto",
+   "key": "natasha-kmeto",
+   "performers": [
+    "natasha-kmeto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:jubilee",
+   "name": "Jubilee",
+   "key": "jubilee",
+   "performers": [
+    "jubilee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:mat-the-alien",
+   "name": "Mat The Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:bordello",
+   "name": "Bordello",
+   "key": "bordello",
+   "performers": [
+    "bordello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2014:janover-and-resunator",
+   "name": "Janover & reSunator",
+   "key": "janover-and-resunator",
+   "performers": [
+    "janover-and-resunator"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "vice.com",
+   "url": "https://www.vice.com/en/article/bass-coast-announces-lineup-for-their-6th-annual-festival/",
+   "title": "Canadian Festival Bass Coast Announces its 2014 Lineup",
+   "publisher": "VICE (THUMP)",
+   "published": "2014-04-29",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "2dc489e9f9cb3db2755cbe1c503e7d1ec446f89a9885cfcfb2a806b85fd1ece7",
+   "bytes": 446
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.vice.com/en/article/bass-coast-announces-lineup-for-their-6th-annual-festival/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "2dc489e9f9cb3db2755cbe1c503e7d1ec446f89a9885cfcfb2a806b85fd1ece7"
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "day-zero-tulum-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "ra.co",
+    "url": "https://ra.co/news/47588",
+    "title": "Mexico's Day Zero festival adds Four Tet, DJ Three to 2019 edition",
+    "publisher": "Resident Advisor",
+    "published": "2018-11-14",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c5d39fec8811250dd4e8ac4237b8f55e39fe693a3fdfb0409251ee5a4689da21",
+    "bytes": 810
+  },
+  "printed": {
+    "days": {
+      "1": "Fri, Jan 11, 2019"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "day-zero-tulum",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-01-11..2019-01-12",
+    "evidence": "https://mixmag.net/feature/day-zero-tulum-damian-lazarus-2019",
+    "published": "2019-01-15"
+  },
+  "note": "News item with RA's event listing for Day Zero Festival 2019 on Fri, Jan 11 (the census's second day is left out as empty). The Mayan Warrior Soundsystem named in the standfirst is a sound system, not a billed act, so it is left out.",
+  "emptyDays": [
+    "2019-01-12"
+  ],
+  "verified": {
+    "billings": 15,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

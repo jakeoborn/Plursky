@@ -1,0 +1,438 @@
+{
+ "id": "ubbi-dubbi-2021",
+ "festivalId": "ubbi-dubbi",
+ "name": "Ubbi Dubbi 2021",
+ "year": 2021,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-04-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2021-04-25",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "ubbi-dubbi-2021:adventure-club",
+   "name": "ADVENTURE CLUB",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:atliens",
+   "name": "ATLIENS",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:brondo",
+   "name": "BRONDO",
+   "key": "brondo",
+   "performers": [
+    "brondo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:bruno-furlan",
+   "name": "BRUNO FURLAN",
+   "key": "bruno-furlan",
+   "performers": [
+    "bruno-furlan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:camelphat",
+   "name": "CAMELPHAT",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:destructo",
+   "name": "DESTRUCTO",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:dirt-monkey",
+   "name": "DIRT MONKEY",
+   "key": "dirt-monkey",
+   "performers": [
+    "dirt-monkey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:dom-dolla",
+   "name": "DOM DOLLA",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:eskuche",
+   "name": "ESKUCHE",
+   "key": "eskuche",
+   "performers": [
+    "eskuche"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:franky-wah",
+   "name": "FRANKY WAH",
+   "key": "franky-wah",
+   "performers": [
+    "franky-wah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:gammer",
+   "name": "GAMMER",
+   "key": "gammer",
+   "performers": [
+    "gammer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:ghastly",
+   "name": "GHASTLY",
+   "key": "ghastly",
+   "performers": [
+    "ghastly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:green-velvet",
+   "name": "GREEN VELVET",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:gryffin-dj-set",
+   "name": "GRYFFIN (DJ SET)",
+   "key": "gryffin-dj-set",
+   "performers": [
+    "gryffin-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:illenium",
+   "name": "ILLENIUM",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:inzo",
+   "name": "INZO",
+   "key": "inzo",
+   "performers": [
+    "inzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:joyryde",
+   "name": "JOYRYDE",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:justin-jay",
+   "name": "JUSTIN JAY",
+   "key": "justin-jay",
+   "performers": [
+    "justin-jay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:kaivon",
+   "name": "KAIVON",
+   "key": "kaivon",
+   "performers": [
+    "kaivon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:kaskade",
+   "name": "KASKADE",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:kompany",
+   "name": "KOMPANY",
+   "key": "kompany",
+   "performers": [
+    "kompany"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:kyle-watson",
+   "name": "KYLE WATSON",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:liquid-stranger",
+   "name": "LIQUID STRANGER",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:lsdream",
+   "name": "LSDREAM",
+   "key": "lsdream",
+   "performers": [
+    "lsdream"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:lucii",
+   "name": "LUCII",
+   "key": "lucii",
+   "performers": [
+    "lucii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:luzcid",
+   "name": "LUZCID",
+   "key": "luzcid",
+   "performers": [
+    "luzcid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:marauda",
+   "name": "MARAUDA",
+   "key": "marauda",
+   "performers": [
+    "marauda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:mersiv",
+   "name": "MERSIV",
+   "key": "mersiv",
+   "performers": [
+    "mersiv"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:mitis",
+   "name": "MiTiS",
+   "key": "mitis",
+   "performers": [
+    "mitis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:noizu",
+   "name": "NOIZU",
+   "key": "noizu",
+   "performers": [
+    "noizu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:riot-ten",
+   "name": "RIOT TEN",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:rusko",
+   "name": "RUSKO",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:seven-lions",
+   "name": "SEVEN LIONS",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:shanghai-doom",
+   "name": "SHANGHAI DOOM",
+   "key": "shanghai-doom",
+   "performers": [
+    "shanghai-doom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:shiba-san",
+   "name": "SHIBA SAN",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:sosa",
+   "name": "SOSA",
+   "key": "sosa",
+   "performers": [
+    "sosa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:swarm",
+   "name": "SWARM",
+   "key": "swarm",
+   "performers": [
+    "swarm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:tiga",
+   "name": "TIGA",
+   "key": "tiga",
+   "performers": [
+    "tiga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:tvboo",
+   "name": "TVBOO",
+   "key": "tvboo",
+   "performers": [
+    "tvboo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:valentino-khan",
+   "name": "VALENTINO KHAN",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:vnssa",
+   "name": "VNSSA",
+   "key": "vnssa",
+   "performers": [
+    "vnssa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:whipped-cream",
+   "name": "WHIPPED CREAM",
+   "key": "whipped-cream",
+   "performers": [
+    "whipped-cream"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ubbi-dubbi-2021:zomboy",
+   "name": "ZOMBOY",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmunplugged.com",
+   "url": "https://edmunplugged.com/2021/04/14/ubbi-dubbi-festival-2021-reveals-its-daily-artist-lineup/",
+   "title": "Ubbi Dubbi Festival 2021 reveals its daily artist lineup",
+   "publisher": "EDMunplugged",
+   "published": "2021-04-14",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "5989d69731e05a107c91673eaefd137e83ee3b01685180834250b82713a99b22",
+   "bytes": 1697
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmunplugged.com/2021/04/14/ubbi-dubbi-festival-2021-reveals-its-daily-artist-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "5989d69731e05a107c91673eaefd137e83ee3b01685180834250b82713a99b22"
+   }
+  ]
+ }
+}

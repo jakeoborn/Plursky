@@ -1,0 +1,37 @@
+{
+  "id": "bass-coast-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "vice.com",
+    "url": "https://www.vice.com/en/article/bass-coasts-final-2015-lineup-pushes-bass-to-the-brink/",
+    "title": "Bass Coast’s 2015 Lineup Pushes Bass to the Brink",
+    "publisher": "VICE (THUMP Canada)",
+    "published": "2015-04-10",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f1f302483e5341feaad47d7cb17e2c09332012fc9919c2d623b61574fd75ce73",
+    "bytes": 1524
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-07-10..2015-07-13",
+    "evidence": "https://www.vice.com/en/article/bass-coast-2015-was-a-barefaced-bass-and-beat-music-haven/",
+    "published": "2015-07-15"
+  },
+  "note": "THUMP Canada's post of the final lineup, printed as one list separated by slashes with no days or stages, so the edition is undated. Two billings name a set rather than an act: \"DJ K-tel Sunday Soul Sessions\" is listed as DJ K-tel and \"Lighta! Reggae and Dub Jam\" as Lighta!. The separate \"Performance art by\" list is left out. Spellings are kept as printed (Kousk, JPOD the beat chef).",
+  "verified": {
+    "billings": 95,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,123 @@
+{
+  "ubbi-dubbi-2025": {
+    "festivalId": "ubbi-dubbi",
+    "name": "Ubbi Dubbi 2025",
+    "year": 2025,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-04-26",
+        "Saturday"
+      ],
+      [
+        "2025-04-27",
+        "Sunday"
+      ]
+    ]
+  },
+  "ubbi-dubbi-2023": {
+    "festivalId": "ubbi-dubbi",
+    "name": "Ubbi Dubbi 2023",
+    "year": 2023,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-04-22",
+        "Saturday"
+      ],
+      [
+        "2023-04-23",
+        "Sunday"
+      ]
+    ]
+  },
+  "ubbi-dubbi-2022": {
+    "festivalId": "ubbi-dubbi",
+    "name": "Ubbi Dubbi 2022",
+    "year": 2022,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-04-23",
+        "Saturday"
+      ]
+    ],
+    "cancelledDays": [
+      {
+        "date": "2022-04-24",
+        "weekday": "Sunday",
+        "reason": "forecast hail, high winds and lightning",
+        "quote": "Ubbi Dubbi is devastated to announce that the second day of Ubbi Dubbi 2022 (Sunday, April 24, 2022) is canceled",
+        "source": {
+          "url": "https://www.edmtunes.com/2022/04/24/ubbi-dubbi-cancels-day-2-weather/",
+          "title": "Ubbi Dubbi Cancels Day 2 Due to Severe Weather Threat",
+          "publisher": "EDMTunes",
+          "published": "2022-04-24",
+          "fetchedAt": "2026-12-02"
+        }
+      }
+    ]
+  },
+  "ubbi-dubbi-2024": {
+    "festivalId": "ubbi-dubbi",
+    "name": "Ubbi Dubbi 2024",
+    "year": 2024,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2024-05-25",
+        "Saturday"
+      ],
+      [
+        "2024-05-26",
+        "Sunday"
+      ]
+    ]
+  },
+  "ubbi-dubbi-2021": {
+    "festivalId": "ubbi-dubbi",
+    "name": "Ubbi Dubbi 2021",
+    "year": 2021,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2021-04-24",
+        "Saturday"
+      ],
+      [
+        "2021-04-25",
+        "Sunday"
+      ]
+    ]
+  },
+  "ubbi-dubbi-2019": {
+    "festivalId": "ubbi-dubbi",
+    "name": "Ubbi Dubbi 2019",
+    "year": 2019,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2019-04-27",
+        "Saturday"
+      ],
+      [
+        "2019-04-28",
+        "Sunday"
+      ]
+    ]
+  }
+}

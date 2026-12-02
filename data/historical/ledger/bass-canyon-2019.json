@@ -1,0 +1,37 @@
+{
+  "id": "bass-canyon-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "emeraldcityedm.com",
+    "url": "https://www.emeraldcityedm.com/bass-canyon-2019/",
+    "title": "Bass Canyon Festival",
+    "publisher": "EmeraldCityEDM",
+    "published": "2019-01-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "8bc8465e6dcb6d776b7bb0fa0e439f992c8bac3e792391ec268d058afe1526a4",
+    "bytes": 2360
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-canyon",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-08-23..2019-08-25",
+    "evidence": "https://edm.com/events/bass-canyon-2019-review/",
+    "published": "2019-09-01"
+  },
+  "note": "EmeraldCityEDM's Seattle event listing for the 2019 edition, first published on 11 January 2019 and later updated with the acts added to the lineup (the closing Excision back-to-back partners among them); it prints no days, and later changes are not shown.",
+  "verified": {
+    "billings": 40,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

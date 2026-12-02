@@ -1,0 +1,988 @@
+{
+ "id": "bass-coast-2016",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2016",
+ "year": 2016,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-07-08",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-07-09",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2016-07-10",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2016-07-11",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2016:and-me",
+   "name": "&ME",
+   "key": "and-me",
+   "performers": [
+    "and-me"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:aden",
+   "name": "Aden",
+   "key": "aden",
+   "performers": [
+    "aden"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:ardalan",
+   "name": "Ardalan",
+   "key": "ardalan",
+   "performers": [
+    "ardalan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:avalon-emerson",
+   "name": "Avalon Emerson",
+   "key": "avalon-emerson",
+   "performers": [
+    "avalon-emerson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:b-bravo",
+   "name": "B.Bravo",
+   "key": "b-bravo",
+   "performers": [
+    "b-bravo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:bleep-bloop",
+   "name": "Bleep Bloop",
+   "key": "bleep-bloop",
+   "performers": [
+    "bleep-bloop"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:ekali",
+   "name": "Ekali",
+   "key": "ekali",
+   "performers": [
+    "ekali"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:el-papa-chango",
+   "name": "El Papa Chango",
+   "key": "el-papa-chango",
+   "performers": [
+    "el-papa-chango"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:humans",
+   "name": "HUMANS",
+   "key": "humans",
+   "performers": [
+    "humans"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:ivy-lab",
+   "name": "Ivy Lab",
+   "key": "ivy-lab",
+   "performers": [
+    "ivy-lab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:kahn",
+   "name": "Kahn",
+   "key": "kahn",
+   "performers": [
+    "kahn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:kmln",
+   "name": "KMLN",
+   "key": "kmln",
+   "performers": [
+    "kmln"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:leon-vynehall",
+   "name": "Leon Vynehall",
+   "key": "leon-vynehall",
+   "performers": [
+    "leon-vynehall"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:machinedrum",
+   "name": "Machinedrum",
+   "key": "machinedrum",
+   "performers": [
+    "machinedrum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:mat-the-alien",
+   "name": "Mat the Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:nathan-jonson",
+   "name": "Nathan Jonson",
+   "key": "nathan-jonson",
+   "performers": [
+    "nathan-jonson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:nickodemus",
+   "name": "Nickodemus",
+   "key": "nickodemus",
+   "performers": [
+    "nickodemus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:octo-octa",
+   "name": "Octo Octa",
+   "key": "octo-octa",
+   "performers": [
+    "octo-octa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:reva-devito",
+   "name": "Reva Devito",
+   "key": "reva-devito",
+   "performers": [
+    "reva-devito"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:rider-shafique",
+   "name": "Rider Shafique",
+   "key": "rider-shafique",
+   "performers": [
+    "rider-shafique"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:roman-flugel",
+   "name": "Roman Flugel",
+   "key": "roman-flugel",
+   "performers": [
+    "roman-flugel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:sabo",
+   "name": "Sabo",
+   "key": "sabo",
+   "performers": [
+    "sabo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:sabre",
+   "name": "Sabre",
+   "key": "sabre",
+   "performers": [
+    "sabre"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:scratcha-dva",
+   "name": "Scratcha DVA",
+   "key": "scratcha-dva",
+   "performers": [
+    "scratcha-dva"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:smalltown-djs",
+   "name": "Smalltown DJs",
+   "key": "smalltown-djs",
+   "performers": [
+    "smalltown-djs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:stray",
+   "name": "Stray",
+   "key": "stray",
+   "performers": [
+    "stray"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:sweatson-klank",
+   "name": "Sweatson Klank",
+   "key": "sweatson-klank",
+   "performers": [
+    "sweatson-klank"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:the-funk-hunters",
+   "name": "The Funk Hunters",
+   "key": "the-funk-hunters",
+   "performers": [
+    "the-funk-hunters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:todd-edwards",
+   "name": "Todd Edwards",
+   "key": "todd-edwards",
+   "performers": [
+    "todd-edwards"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:barisone",
+   "name": "Barisone",
+   "key": "barisone",
+   "performers": [
+    "barisone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:bassos-rancheros",
+   "name": "Bassos Rancheros",
+   "key": "bassos-rancheros",
+   "performers": [
+    "bassos-rancheros"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:blondtron-and-waspy",
+   "name": "Blondtron & Waspy",
+   "key": "blondtron-and-waspy",
+   "performers": [
+    "blondtron-and-waspy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:bogl",
+   "name": "Bogl",
+   "key": "bogl",
+   "performers": [
+    "bogl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:daega-sound",
+   "name": "Daega Sound",
+   "key": "daega-sound",
+   "performers": [
+    "daega-sound"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:dane",
+   "name": "Dane",
+   "key": "dane",
+   "performers": [
+    "dane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:danny-corn",
+   "name": "Danny Corn",
+   "key": "danny-corn",
+   "performers": [
+    "danny-corn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:dj-ktel",
+   "name": "DJ Ktel",
+   "key": "dj-ktel",
+   "performers": [
+    "dj-ktel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:esette",
+   "name": "Esette",
+   "key": "esette",
+   "performers": [
+    "esette"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:fort-knox-five",
+   "name": "Fort Knox Five",
+   "key": "fort-knox-five",
+   "performers": [
+    "fort-knox-five"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:goopsteppa",
+   "name": "Goopsteppa",
+   "key": "goopsteppa",
+   "performers": [
+    "goopsteppa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:greazus",
+   "name": "Greazus",
+   "key": "greazus",
+   "performers": [
+    "greazus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:honey-larochelle",
+   "name": "Honey Larochelle",
+   "key": "honey-larochelle",
+   "performers": [
+    "honey-larochelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:jpod",
+   "name": "Jpod",
+   "key": "jpod",
+   "performers": [
+    "jpod"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:lion-s",
+   "name": "Lion-S",
+   "key": "lion-s",
+   "performers": [
+    "lion-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:little-john",
+   "name": "Little John",
+   "key": "little-john",
+   "performers": [
+    "little-john"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:longwalkshortdock",
+   "name": "Longwalkshortdock",
+   "key": "longwalkshortdock",
+   "performers": [
+    "longwalkshortdock"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:lorne-b",
+   "name": "Lorne B",
+   "key": "lorne-b",
+   "performers": [
+    "lorne-b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:mandai-and-tank-gyal",
+   "name": "Mandai & Tank Gyal",
+   "key": "mandai-and-tank-gyal",
+   "performers": [
+    "mandai-and-tank-gyal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:max-ulis",
+   "name": "Max Ulis",
+   "key": "max-ulis",
+   "performers": [
+    "max-ulis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:metafloor",
+   "name": "Metafloor",
+   "key": "metafloor",
+   "performers": [
+    "metafloor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:michael-red",
+   "name": "Michael Red",
+   "key": "michael-red",
+   "performers": [
+    "michael-red"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:mirage-inc",
+   "name": "Mirage Inc.",
+   "key": "mirage-inc",
+   "performers": [
+    "mirage-inc"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:neon-steve",
+   "name": "Neon Steve",
+   "key": "neon-steve",
+   "performers": [
+    "neon-steve"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:philthkids",
+   "name": "Philthkids",
+   "key": "philthkids",
+   "performers": [
+    "philthkids"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:ryan-wells",
+   "name": "Ryan Wells",
+   "key": "ryan-wells",
+   "performers": [
+    "ryan-wells"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:sabota",
+   "name": "Sabota",
+   "key": "sabota",
+   "performers": [
+    "sabota"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:sam-demoe",
+   "name": "Sam Demoe",
+   "key": "sam-demoe",
+   "performers": [
+    "sam-demoe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:self-evident",
+   "name": "Self Evident",
+   "key": "self-evident",
+   "performers": [
+    "self-evident"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:sergio-levels",
+   "name": "Sergio Levels",
+   "key": "sergio-levels",
+   "performers": [
+    "sergio-levels"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:shahdjs",
+   "name": "SHAHdjs",
+   "key": "shahdjs",
+   "performers": [
+    "shahdjs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:skii-tour",
+   "name": "Skii Tour",
+   "key": "skii-tour",
+   "performers": [
+    "skii-tour"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:smalltown-pete",
+   "name": "Smalltown Pete",
+   "key": "smalltown-pete",
+   "performers": [
+    "smalltown-pete"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:taal-mala",
+   "name": "Taal Mala",
+   "key": "taal-mala",
+   "performers": [
+    "taal-mala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:tyler-stadius",
+   "name": "Tyler Stadius",
+   "key": "tyler-stadius",
+   "performers": [
+    "tyler-stadius"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:westerley",
+   "name": "Westerley",
+   "key": "westerley",
+   "performers": [
+    "westerley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:22-22",
+   "name": "22:22",
+   "key": "22-22",
+   "performers": [
+    "22-22"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:andy-soloman",
+   "name": "Andy Soloman",
+   "key": "andy-soloman",
+   "performers": [
+    "andy-soloman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:beli3ver",
+   "name": "BELI3VER",
+   "key": "beli3ver",
+   "performers": [
+    "beli3ver"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:bevvy-swift",
+   "name": "Bevvy Swift",
+   "key": "bevvy-swift",
+   "performers": [
+    "bevvy-swift"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:body-language",
+   "name": "Body Language",
+   "key": "body-language",
+   "performers": [
+    "body-language"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:brothel-cats",
+   "name": "Brothel Cats",
+   "key": "brothel-cats",
+   "performers": [
+    "brothel-cats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:chadio-and-barlee",
+   "name": "Chadio & Barlee",
+   "key": "chadio-and-barlee",
+   "performers": [
+    "chadio-and-barlee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:dj-dubconscious",
+   "name": "DJ Dubconscious",
+   "key": "dj-dubconscious",
+   "performers": [
+    "dj-dubconscious"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:eli-muro",
+   "name": "Eli Muro",
+   "key": "eli-muro",
+   "performers": [
+    "eli-muro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:excursions",
+   "name": "Excursions",
+   "key": "excursions",
+   "performers": [
+    "excursions"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:foxy-moron",
+   "name": "Foxy Moron",
+   "key": "foxy-moron",
+   "performers": [
+    "foxy-moron"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:frumlater",
+   "name": "Frumlater",
+   "key": "frumlater",
+   "performers": [
+    "frumlater"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:howl-sound",
+   "name": "Howl Sound",
+   "key": "howl-sound",
+   "performers": [
+    "howl-sound"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:jah-raven",
+   "name": "Jah Raven",
+   "key": "jah-raven",
+   "performers": [
+    "jah-raven"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:jefe",
+   "name": "Jefe",
+   "key": "jefe",
+   "performers": [
+    "jefe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:jesse-bru",
+   "name": "Jesse Bru",
+   "key": "jesse-bru",
+   "performers": [
+    "jesse-bru"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:kafka",
+   "name": "Kafka",
+   "key": "kafka",
+   "performers": [
+    "kafka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:lazy-syrup-orchestra",
+   "name": "Lazy Syrup Orchestra",
+   "key": "lazy-syrup-orchestra",
+   "performers": [
+    "lazy-syrup-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:ma-am",
+   "name": "MA/AM",
+   "key": "ma-am",
+   "performers": [
+    "ma-am"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:marin-patenaude",
+   "name": "Marin Patenaude",
+   "key": "marin-patenaude",
+   "performers": [
+    "marin-patenaude"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:matsya",
+   "name": "Matsya",
+   "key": "matsya",
+   "performers": [
+    "matsya"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:mc-crystal-precious",
+   "name": "MC Crystal Precious",
+   "key": "mc-crystal-precious",
+   "performers": [
+    "mc-crystal-precious"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:mc-thinktank",
+   "name": "MC Thinktank",
+   "key": "mc-thinktank",
+   "performers": [
+    "mc-thinktank"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:myles-away",
+   "name": "Myles Away",
+   "key": "myles-away",
+   "performers": [
+    "myles-away"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:naasko",
+   "name": "Naasko",
+   "key": "naasko",
+   "performers": [
+    "naasko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:night-vision",
+   "name": "Night Vision",
+   "key": "night-vision",
+   "performers": [
+    "night-vision"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:pacific-rhythm",
+   "name": "Pacific Rhythm",
+   "key": "pacific-rhythm",
+   "performers": [
+    "pacific-rhythm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:phatcat",
+   "name": "Phatcat",
+   "key": "phatcat",
+   "performers": [
+    "phatcat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:prince-sho",
+   "name": "Prince Sho",
+   "key": "prince-sho",
+   "performers": [
+    "prince-sho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:reuptrippyshit",
+   "name": "REUPTRIPPYSHIT",
+   "key": "reuptrippyshit",
+   "performers": [
+    "reuptrippyshit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:righteous-rainbows-of-togetherness",
+   "name": "Righteous Rainbows Of Togetherness",
+   "key": "righteous-rainbows-of-togetherness",
+   "performers": [
+    "righteous-rainbows-of-togetherness"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:rusty-meeks",
+   "name": "Rusty Meeks",
+   "key": "rusty-meeks",
+   "performers": [
+    "rusty-meeks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:s2",
+   "name": "S2",
+   "key": "s2",
+   "performers": [
+    "s2"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:shiny-things",
+   "name": "Shiny Things",
+   "key": "shiny-things",
+   "performers": [
+    "shiny-things"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:subversive",
+   "name": "Subversive",
+   "key": "subversive",
+   "performers": [
+    "subversive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:the-tailor",
+   "name": "The Tailor",
+   "key": "the-tailor",
+   "performers": [
+    "the-tailor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2016:tropidelica",
+   "name": "Tropidelica",
+   "key": "tropidelica",
+   "performers": [
+    "tropidelica"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "earmilk.com",
+   "url": "https://earmilk.com/news/bass-coast-festival-announces-2016-lineup-event-is-officially-sold-out/",
+   "title": "Bass Coast Festival announces 2016 lineup [event is officially sold out!]",
+   "publisher": "EARMILK",
+   "published": "2016-04-26",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "3fbc40b5d88aa8a5bbd4cbdcfa3a8c13454d591661b0be508f3a112a7a0793d3",
+   "bytes": 1665
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://earmilk.com/news/bass-coast-festival-announces-2016-lineup-event-is-officially-sold-out/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "3fbc40b5d88aa8a5bbd4cbdcfa3a8c13454d591661b0be508f3a112a7a0793d3"
+   }
+  ]
+ }
+}

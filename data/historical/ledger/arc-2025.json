@@ -1,0 +1,37 @@
+{
+  "id": "arc-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "5mag.net",
+    "url": "https://5mag.net/calendar/festivals/arc-music-festival-2025-lineup-announce/",
+    "title": "ARC Music Festival announces 2025 lineup",
+    "publisher": "5 Magazine",
+    "published": "2025-03-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c11e47f9870a2419cde79d8d029a3ebe87aa2b8301dda63a01ebb8ea8ace82e4",
+    "bytes": 1640
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "arc",
+    "year": 2025,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2025-08-29..2025-08-31",
+    "evidence": "https://arcmusicfestival.com/2025/05/set-times-2025/",
+    "published": ""
+  },
+  "note": "The full lineup as announced on 11 March 2025, in alphabetical order and without days; artists in back-to-back sets are listed singly, and spellings are as printed (\"Superglass\" for Supergloss). Later changes are not shown.",
+  "verified": {
+    "billings": 93,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

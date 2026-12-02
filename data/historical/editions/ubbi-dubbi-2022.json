@@ -1,0 +1,426 @@
+{
+ "id": "ubbi-dubbi-2022",
+ "festivalId": "ubbi-dubbi",
+ "name": "Ubbi Dubbi 2022",
+ "year": 2022,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-04-23",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "ubbi-dubbi-2022:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:au5",
+   "name": "Au5",
+   "key": "au5",
+   "performers": [
+    "au5"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:chime",
+   "name": "Chime",
+   "key": "chime",
+   "performers": [
+    "chime"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:blanke",
+   "name": "Blanke",
+   "key": "blanke",
+   "performers": [
+    "blanke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:covex",
+   "name": "Covex",
+   "key": "covex",
+   "performers": [
+    "covex"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:dabin",
+   "name": "Dabin",
+   "key": "dabin",
+   "performers": [
+    "dabin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:decadon",
+   "name": "Decadon",
+   "key": "decadon",
+   "performers": [
+    "decadon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:deeper-purpose",
+   "name": "Deeper Purpose",
+   "key": "deeper-purpose",
+   "performers": [
+    "deeper-purpose"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:honeyluv",
+   "name": "HoneyLuv",
+   "key": "honeyluv",
+   "performers": [
+    "honeyluv"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:jantsen",
+   "name": "Jantsen",
+   "key": "jantsen",
+   "performers": [
+    "jantsen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:kumarion",
+   "name": "Kumarion",
+   "key": "kumarion",
+   "performers": [
+    "kumarion"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:kyle-kinch",
+   "name": "Kyle Kinch",
+   "key": "kyle-kinch",
+   "performers": [
+    "kyle-kinch"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:kyle-walker",
+   "name": "Kyle Walker",
+   "key": "kyle-walker",
+   "performers": [
+    "kyle-walker"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:minnesota",
+   "name": "Minnesota",
+   "key": "minnesota",
+   "performers": [
+    "minnesota"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:mize",
+   "name": "Mize",
+   "key": "mize",
+   "performers": [
+    "mize"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:buku",
+   "name": "Buku",
+   "key": "buku",
+   "performers": [
+    "buku"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:peekaboo",
+   "name": "Peekaboo",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:ravenscoon",
+   "name": "Ravenscoon",
+   "key": "ravenscoon",
+   "performers": [
+    "ravenscoon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:smoakland",
+   "name": "Smoakland",
+   "key": "smoakland",
+   "performers": [
+    "smoakland"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:will-clarke",
+   "name": "Will Clarke",
+   "key": "will-clarke",
+   "performers": [
+    "will-clarke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:wreckno",
+   "name": "Wreckno",
+   "key": "wreckno",
+   "performers": [
+    "wreckno"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:jfrank",
+   "name": "JFrank",
+   "key": "jfrank",
+   "performers": [
+    "jfrank"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2022:flexxas",
+   "name": "Flexxas",
+   "key": "flexxas",
+   "performers": [
+    "flexxas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2022",
+   "title": "Ubbi Dubbi Festival 2022 Lineup - Apr 23 - 24, 2022",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "68724359dec067b06c595a4e908f64a44dbaaac6e0a4ed69faf9c5c0e2c253a7",
+   "bytes": 1114
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2022",
+    "fetchedAt": "2026-12-02",
+    "sha256": "68724359dec067b06c595a4e908f64a44dbaaac6e0a4ed69faf9c5c0e2c253a7"
+   }
+  ],
+  "cancelledDays": [
+   {
+    "date": "2022-04-24",
+    "weekday": "Sunday",
+    "reason": "forecast hail, high winds and lightning",
+    "quote": "Ubbi Dubbi is devastated to announce that the second day of Ubbi Dubbi 2022 (Sunday, April 24, 2022) is canceled",
+    "source": {
+     "url": "https://www.edmtunes.com/2022/04/24/ubbi-dubbi-cancels-day-2-weather/",
+     "site": "edmtunes.com",
+     "title": "Ubbi Dubbi Cancels Day 2 Due to Severe Weather Threat",
+     "publisher": "EDMTunes",
+     "published": "2022-04-24",
+     "fetchedAt": "2026-12-02",
+     "sha256": "6f28e3e6eebf5927c1ad94f6e4bf042a86dda5ea45e99864e94247c61390b953"
+    },
+    "dropped": 26
+   }
+  ]
+ }
+}

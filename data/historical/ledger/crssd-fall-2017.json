@@ -1,0 +1,36 @@
+{
+  "id": "crssd-fall-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+    "title": "CRSSD Festival",
+    "publisher": "Wikipedia (en)",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
+    "bytes": 9519
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "crssd-fall",
+    "year": 2017,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2017-09-30..2017-10-01",
+    "evidence": "https://web.archive.org/web/20170930142150/https://www.crssdfest.com/",
+    "published": "2017-09-30"
+  },
+  "note": "English Wikipedia's 'Information per edition' table, the On stage cell for this edition (one list for both days, so the edition is undated); no revision date read. The cell splits Patrick Topping with a stray comma ('Patrick, Topping'); listed as one act.",
+  "verified": {
+    "billings": 42,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

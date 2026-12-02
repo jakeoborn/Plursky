@@ -1,0 +1,37 @@
+{
+  "id": "tomorrowland-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "djlifemag.com",
+    "url": "https://djlifemag.com/2025/01/tomorrowland-belgium-2025-lineup-announced/",
+    "title": "Tomorrowland Belgium 2025 Lineup Announced",
+    "publisher": "DJ LIFE Magazine",
+    "published": "2025-01-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "734bd08fc945c09ab9b99fd5b25cfd482b06096b5893c90941b197c17dc7fcb1",
+    "bytes": 2641
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "W1 2025-07-18..2025-07-20; W2 2025-07-25..2025-07-27",
+    "evidence": "https://en.wikipedia.org/wiki/Tomorrowland_(festival)",
+    "published": "2026-11-04T04:51:44Z rev 1383688823"
+  },
+  "note": "Press article on the lineup announcement, naming about 130 of the more than 600 acts in one comma list (\"and many more\"), without weekends, days or stages. Partial and kept without days; the full by-day timetable was not available from a source that could be saved whole.",
+  "verified": {
+    "billings": 129,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

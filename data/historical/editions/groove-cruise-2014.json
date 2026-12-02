@@ -1,0 +1,440 @@
+{
+ "id": "groove-cruise-2014",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2014",
+ "year": 2014,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-01-30",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2014-01-31",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2014-02-01",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2014-02-02",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2014:dberrie",
+   "name": "DBerrie",
+   "key": "dberrie",
+   "performers": [
+    "dberrie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:rebecca-and-fiona",
+   "name": "Rebecca & Fiona",
+   "key": "rebecca-and-fiona",
+   "performers": [
+    "rebecca-and-fiona"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:rony-seikaly",
+   "name": "Rony Seikaly",
+   "key": "rony-seikaly",
+   "performers": [
+    "rony-seikaly"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:stacey-pullen",
+   "name": "Stacey Pullen",
+   "key": "stacey-pullen",
+   "performers": [
+    "stacey-pullen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:funkagenda",
+   "name": "Funkagenda",
+   "key": "funkagenda",
+   "performers": [
+    "funkagenda"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:edx",
+   "name": "EDX",
+   "key": "edx",
+   "performers": [
+    "edx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:chus-ceballos",
+   "name": "Chus + Ceballos",
+   "key": "chus-ceballos",
+   "performers": [
+    "chus-ceballos"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:ben-gold",
+   "name": "Ben Gold",
+   "key": "ben-gold",
+   "performers": [
+    "ben-gold"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:marco-bailey",
+   "name": "Marco Bailey",
+   "key": "marco-bailey",
+   "performers": [
+    "marco-bailey"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:sultan-and-ned-shepard",
+   "name": "Sultan & Ned Shepard",
+   "key": "sultan-and-ned-shepard",
+   "performers": [
+    "sultan-and-ned-shepard"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:john-dahlback",
+   "name": "John Dahlback",
+   "key": "john-dahlback",
+   "performers": [
+    "john-dahlback"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:deniz-koyu",
+   "name": "Deniz Koyu",
+   "key": "deniz-koyu",
+   "performers": [
+    "deniz-koyu"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:firebeatz",
+   "name": "Firebeatz",
+   "key": "firebeatz",
+   "performers": [
+    "firebeatz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:brass-knuckles",
+   "name": "Brass Knuckles",
+   "key": "brass-knuckles",
+   "performers": [
+    "brass-knuckles"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
+   "performers": [
+    "cedric-gervais"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:marco-lys",
+   "name": "Marco Lys",
+   "key": "marco-lys",
+   "performers": [
+    "marco-lys"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:cocodrills",
+   "name": "Cocodrills",
+   "key": "cocodrills",
+   "performers": [
+    "cocodrills"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:adrian-lux",
+   "name": "Adrian Lux",
+   "key": "adrian-lux",
+   "performers": [
+    "adrian-lux"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:feenixpawl",
+   "name": "Feenixpawl",
+   "key": "feenixpawl",
+   "performers": [
+    "feenixpawl"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:darude",
+   "name": "Darude",
+   "key": "darude",
+   "performers": [
+    "darude"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:pierce-fulton",
+   "name": "Pierce Fulton",
+   "key": "pierce-fulton",
+   "performers": [
+    "pierce-fulton"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:hook-n-sling",
+   "name": "Hook N Sling",
+   "key": "hook-n-sling",
+   "performers": [
+    "hook-n-sling"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2014:michael-woods",
+   "name": "Michael Woods",
+   "key": "michael-woods",
+   "performers": [
+    "michael-woods"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dancingastronaut.com",
+   "url": "https://dancingastronaut.com/2014/02/groove-cruise-x-four-days-on-a-floating-festival/",
+   "title": "Groove Cruise X: Four Days on a Floating Festival",
+   "publisher": "Dancing Astronaut",
+   "published": "2014-02-06",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "cd8b6be4151cb0741181454de6eb145cf0000a8bdeb15b040b2fb507309dd900",
+   "bytes": 7575
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://dancingastronaut.com/2014/02/groove-cruise-x-four-days-on-a-floating-festival/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "cd8b6be4151cb0741181454de6eb145cf0000a8bdeb15b040b2fb507309dd900"
+   }
+  ]
+ }
+}

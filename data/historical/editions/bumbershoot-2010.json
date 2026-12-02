@@ -1,0 +1,1037 @@
+{
+ "id": "bumbershoot-2010",
+ "festivalId": "bumbershoot",
+ "name": "Bumbershoot 2010",
+ "year": 2010,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-09-04",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2010-09-05",
+   "label": "Sunday"
+  },
+  {
+   "day": 3,
+   "date": "2010-09-06",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bumbershoot-2010:bob-dylan",
+   "name": "Bob Dylan",
+   "key": "bob-dylan",
+   "performers": [
+    "bob-dylan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:mary-j-blige",
+   "name": "Mary J. Blige",
+   "key": "mary-j-blige",
+   "performers": [
+    "mary-j-blige"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:weezer",
+   "name": "Weezer",
+   "key": "weezer",
+   "performers": [
+    "weezer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:hole",
+   "name": "Hole",
+   "key": "hole",
+   "performers": [
+    "hole"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:rise-against",
+   "name": "Rise Against",
+   "key": "rise-against",
+   "performers": [
+    "rise-against"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:neko-case",
+   "name": "Neko Case",
+   "key": "neko-case",
+   "performers": [
+    "neko-case"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-decemberists",
+   "name": "The Decemberists",
+   "key": "the-decemberists",
+   "performers": [
+    "the-decemberists"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:j-cole",
+   "name": "J. Cole",
+   "key": "j-cole",
+   "performers": [
+    "j-cole"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:lmfao",
+   "name": "LMFAO",
+   "key": "lmfao",
+   "performers": [
+    "lmfao"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:billy-bragg",
+   "name": "Billy Bragg",
+   "key": "billy-bragg",
+   "performers": [
+    "billy-bragg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:ozomatli",
+   "name": "Ozomatli",
+   "key": "ozomatli",
+   "performers": [
+    "ozomatli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:angelique-kidjo",
+   "name": "Angelique Kidjo",
+   "key": "angelique-kidjo",
+   "performers": [
+    "angelique-kidjo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:solomon-burke",
+   "name": "Solomon Burke",
+   "key": "solomon-burke",
+   "performers": [
+    "solomon-burke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-dandy-warhols",
+   "name": "The Dandy Warhols",
+   "key": "the-dandy-warhols",
+   "performers": [
+    "the-dandy-warhols"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:edward-sharpe-and-the-magnetic-zeros",
+   "name": "Edward Sharpe & The Magnetic Zeros",
+   "key": "edward-sharpe-and-the-magnetic-zeros",
+   "performers": [
+    "edward-sharpe-and-the-magnetic-zeros"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:jenny-and-johnny",
+   "name": "Jenny and Johnny",
+   "key": "jenny-and-johnny",
+   "performers": [
+    "jenny-and-johnny"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:jamie-lidell",
+   "name": "Jamie Lidell",
+   "key": "jamie-lidell",
+   "performers": [
+    "jamie-lidell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-raveonettes",
+   "name": "The Raveonettes",
+   "key": "the-raveonettes",
+   "performers": [
+    "the-raveonettes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:balkan-beat-box",
+   "name": "Balkan Beat Box",
+   "key": "balkan-beat-box",
+   "performers": [
+    "balkan-beat-box"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:motion-city-soundtrack",
+   "name": "Motion City Soundtrack",
+   "key": "motion-city-soundtrack",
+   "performers": [
+    "motion-city-soundtrack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-thermals",
+   "name": "The Thermals",
+   "key": "the-thermals",
+   "performers": [
+    "the-thermals"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:ra-ra-riot",
+   "name": "Ra Ra Riot",
+   "key": "ra-ra-riot",
+   "performers": [
+    "ra-ra-riot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-english-beat",
+   "name": "The English Beat",
+   "key": "the-english-beat",
+   "performers": [
+    "the-english-beat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:justin-townes-earle",
+   "name": "Justin Townes Earle",
+   "key": "justin-townes-earle",
+   "performers": [
+    "justin-townes-earle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:booker-t",
+   "name": "Booker T.",
+   "key": "booker-t",
+   "performers": [
+    "booker-t"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:surfer-blood",
+   "name": "Surfer Blood",
+   "key": "surfer-blood",
+   "performers": [
+    "surfer-blood"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-bouncing-souls",
+   "name": "The Bouncing Souls",
+   "key": "the-bouncing-souls",
+   "performers": [
+    "the-bouncing-souls"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:japandroids",
+   "name": "Japandroids",
+   "key": "japandroids",
+   "performers": [
+    "japandroids"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:bob-schneider",
+   "name": "Bob Schneider",
+   "key": "bob-schneider",
+   "performers": [
+    "bob-schneider"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:anvil",
+   "name": "Anvil",
+   "key": "anvil",
+   "performers": [
+    "anvil"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:bomba-estereo",
+   "name": "Bomba Estereo",
+   "key": "bomba-estereo",
+   "performers": [
+    "bomba-estereo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:jay-electronica",
+   "name": "Jay Electronica",
+   "key": "jay-electronica",
+   "performers": [
+    "jay-electronica"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:aterciopelados",
+   "name": "Aterciopelados",
+   "key": "aterciopelados",
+   "performers": [
+    "aterciopelados"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:baroness",
+   "name": "Baroness",
+   "key": "baroness",
+   "performers": [
+    "baroness"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:james-cotton-superharp-blues-band",
+   "name": "James Cotton \"Superharp\" Blues Band",
+   "key": "james-cotton-superharp-blues-band",
+   "performers": [
+    "james-cotton-superharp-blues-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:david-bazan",
+   "name": "David Bazan",
+   "key": "david-bazan",
+   "performers": [
+    "david-bazan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:meat-puppets",
+   "name": "Meat Puppets",
+   "key": "meat-puppets",
+   "performers": [
+    "meat-puppets"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:crash-kings",
+   "name": "Crash Kings",
+   "key": "crash-kings",
+   "performers": [
+    "crash-kings"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:this-providence",
+   "name": "This Providence",
+   "key": "this-providence",
+   "performers": [
+    "this-providence"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:brian-auger-s-oblivion-express",
+   "name": "Brian Auger’s Oblivion Express",
+   "key": "brian-auger-s-oblivion-express",
+   "performers": [
+    "brian-auger-s-oblivion-express"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-moondoggies",
+   "name": "The Moondoggies",
+   "key": "the-moondoggies",
+   "performers": [
+    "the-moondoggies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-whigs",
+   "name": "The Whigs",
+   "key": "the-whigs",
+   "performers": [
+    "the-whigs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:greg-laswell",
+   "name": "Greg Laswell",
+   "key": "greg-laswell",
+   "performers": [
+    "greg-laswell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:civil-twilight",
+   "name": "Civil Twilight",
+   "key": "civil-twilight",
+   "performers": [
+    "civil-twilight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:trampled-by-turtles",
+   "name": "Trampled By Turtles",
+   "key": "trampled-by-turtles",
+   "performers": [
+    "trampled-by-turtles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-clientele",
+   "name": "The Clientele",
+   "key": "the-clientele",
+   "performers": [
+    "the-clientele"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:atlas-sound",
+   "name": "Atlas Sound",
+   "key": "atlas-sound",
+   "performers": [
+    "atlas-sound"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:laura-veirs-and-the-hall-of-flames",
+   "name": "Laura Veirs & The Hall of Flames",
+   "key": "laura-veirs-and-the-hall-of-flames",
+   "performers": [
+    "laura-veirs-and-the-hall-of-flames"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-budos-band",
+   "name": "The Budos Band",
+   "key": "the-budos-band",
+   "performers": [
+    "the-budos-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:bobby-bare-jr",
+   "name": "Bobby Bare Jr.",
+   "key": "bobby-bare-jr",
+   "performers": [
+    "bobby-bare-jr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:horse-feathers",
+   "name": "Horse Feathers",
+   "key": "horse-feathers",
+   "performers": [
+    "horse-feathers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:vienna-teng-trio",
+   "name": "Vienna Teng Trio",
+   "key": "vienna-teng-trio",
+   "performers": [
+    "vienna-teng-trio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:health",
+   "name": "HEALTH",
+   "key": "health",
+   "performers": [
+    "health"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:plants-and-animals",
+   "name": "Plants and Animals",
+   "key": "plants-and-animals",
+   "performers": [
+    "plants-and-animals"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:georgia-anne-muldrow-and-declaime",
+   "name": "Georgia Anne Muldrow & Declaime",
+   "key": "georgia-anne-muldrow-and-declaime",
+   "performers": [
+    "georgia-anne-muldrow-and-declaime"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:wheedle-s-groove",
+   "name": "Wheedle's Groove",
+   "key": "wheedle-s-groove",
+   "performers": [
+    "wheedle-s-groove"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:hey-marseilles",
+   "name": "Hey Marseilles",
+   "key": "hey-marseilles",
+   "performers": [
+    "hey-marseilles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:kings-go-forth",
+   "name": "Kings Go Forth",
+   "key": "kings-go-forth",
+   "performers": [
+    "kings-go-forth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:sweet-water",
+   "name": "Sweet Water",
+   "key": "sweet-water",
+   "performers": [
+    "sweet-water"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:delorean",
+   "name": "Delorean",
+   "key": "delorean",
+   "performers": [
+    "delorean"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:jeff-the-brotherhood",
+   "name": "JEFF The Brotherhood",
+   "key": "jeff-the-brotherhood",
+   "performers": [
+    "jeff-the-brotherhood"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:chris-pureka",
+   "name": "Chris Pureka",
+   "key": "chris-pureka",
+   "performers": [
+    "chris-pureka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:shawn-lee-s-ping-pong-orchestra",
+   "name": "Shawn Lee's Ping Pong Orchestra",
+   "key": "shawn-lee-s-ping-pong-orchestra",
+   "performers": [
+    "shawn-lee-s-ping-pong-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:garotas-suecas",
+   "name": "Garotas Suecas",
+   "key": "garotas-suecas",
+   "performers": [
+    "garotas-suecas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-maldives",
+   "name": "The Maldives",
+   "key": "the-maldives",
+   "performers": [
+    "the-maldives"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-constellations",
+   "name": "The Constellations",
+   "key": "the-constellations",
+   "performers": [
+    "the-constellations"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:coryell-auger-sample-trio",
+   "name": "Coryell, Auger, Sample Trio",
+   "key": "coryell-auger-sample-trio",
+   "performers": [
+    "coryell-auger-sample-trio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:grynch",
+   "name": "Grynch",
+   "key": "grynch",
+   "performers": [
+    "grynch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:visqueen",
+   "name": "Visqueen",
+   "key": "visqueen",
+   "performers": [
+    "visqueen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:victor-shade",
+   "name": "Victor Shade",
+   "key": "victor-shade",
+   "performers": [
+    "victor-shade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:star-anna-and-the-laughing-dogs",
+   "name": "Star Anna & The Laughing Dogs",
+   "key": "star-anna-and-the-laughing-dogs",
+   "performers": [
+    "star-anna-and-the-laughing-dogs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:fresh-espresso",
+   "name": "Fresh Espresso",
+   "key": "fresh-espresso",
+   "performers": [
+    "fresh-espresso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:pete-molinari",
+   "name": "Pete Molinari",
+   "key": "pete-molinari",
+   "performers": [
+    "pete-molinari"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:sista-monica-s-singin-in-the-spirit",
+   "name": "Sista Monica's \"Singin in the Spirit\"",
+   "key": "sista-monica-s-singin-in-the-spirit",
+   "performers": [
+    "sista-monica-s-singin-in-the-spirit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:lay-low",
+   "name": "Lay Low",
+   "key": "lay-low",
+   "performers": [
+    "lay-low"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:unnatural-helpers",
+   "name": "Unnatural Helpers",
+   "key": "unnatural-helpers",
+   "performers": [
+    "unnatural-helpers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:idiot-pilot",
+   "name": "Idiot Pilot",
+   "key": "idiot-pilot",
+   "performers": [
+    "idiot-pilot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-round",
+   "name": "The Round",
+   "key": "the-round",
+   "performers": [
+    "the-round"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:wild-orchid-children",
+   "name": "Wild Orchid Children",
+   "key": "wild-orchid-children",
+   "performers": [
+    "wild-orchid-children"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-cute-lepers",
+   "name": "The Cute Lepers",
+   "key": "the-cute-lepers",
+   "performers": [
+    "the-cute-lepers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:feral-children",
+   "name": "Feral Children",
+   "key": "feral-children",
+   "performers": [
+    "feral-children"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:fences",
+   "name": "Fences",
+   "key": "fences",
+   "performers": [
+    "fences"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:caspar-babypants",
+   "name": "Caspar Babypants",
+   "key": "caspar-babypants",
+   "performers": [
+    "caspar-babypants"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-tripwires",
+   "name": "The Tripwires",
+   "key": "the-tripwires",
+   "performers": [
+    "the-tripwires"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:fatal-lucciauno",
+   "name": "Fatal Lucciauno",
+   "key": "fatal-lucciauno",
+   "performers": [
+    "fatal-lucciauno"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:loch-lomond",
+   "name": "Loch Lomond",
+   "key": "loch-lomond",
+   "performers": [
+    "loch-lomond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-physics",
+   "name": "The Physics",
+   "key": "the-physics",
+   "performers": [
+    "the-physics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:theesatisfaction",
+   "name": "THEESatisfaction",
+   "key": "theesatisfaction",
+   "performers": [
+    "theesatisfaction"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:school-of-rock-all-stars",
+   "name": "School of Rock All Stars",
+   "key": "school-of-rock-all-stars",
+   "performers": [
+    "school-of-rock-all-stars"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:see-me-river",
+   "name": "See Me River",
+   "key": "see-me-river",
+   "performers": [
+    "see-me-river"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:zoe-muth-and-the-lost-high-rollers",
+   "name": "Zoe Muth and The Lost High Rollers",
+   "key": "zoe-muth-and-the-lost-high-rollers",
+   "performers": [
+    "zoe-muth-and-the-lost-high-rollers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:people-eating-people",
+   "name": "People Eating People",
+   "key": "people-eating-people",
+   "performers": [
+    "people-eating-people"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:eldridge-gravy-and-the-court-supreme",
+   "name": "Eldridge Gravy & The Court Supreme",
+   "key": "eldridge-gravy-and-the-court-supreme",
+   "performers": [
+    "eldridge-gravy-and-the-court-supreme"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:brent-amaker-and-the-rodeo",
+   "name": "Brent Amaker & The Rodeo",
+   "key": "brent-amaker-and-the-rodeo",
+   "performers": [
+    "brent-amaker-and-the-rodeo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:born-anchors",
+   "name": "Born Anchors",
+   "key": "born-anchors",
+   "performers": [
+    "born-anchors"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:slender-means",
+   "name": "Slender Means",
+   "key": "slender-means",
+   "performers": [
+    "slender-means"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:boat",
+   "name": "BOAT",
+   "key": "boat",
+   "performers": [
+    "boat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:mctuff-trio",
+   "name": "McTuff Trio",
+   "key": "mctuff-trio",
+   "performers": [
+    "mctuff-trio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:parlour-steps",
+   "name": "Parlour Steps",
+   "key": "parlour-steps",
+   "performers": [
+    "parlour-steps"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-redwood-plan",
+   "name": "The Redwood Plan",
+   "key": "the-redwood-plan",
+   "performers": [
+    "the-redwood-plan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:helladope",
+   "name": "Helladope",
+   "key": "helladope",
+   "performers": [
+    "helladope"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:lisa-dank",
+   "name": "Lisa Dank",
+   "key": "lisa-dank",
+   "performers": [
+    "lisa-dank"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:greta-matassa-quartet",
+   "name": "Greta Matassa Quartet",
+   "key": "greta-matassa-quartet",
+   "performers": [
+    "greta-matassa-quartet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:the-lonely-h",
+   "name": "The Lonely H",
+   "key": "the-lonely-h",
+   "performers": [
+    "the-lonely-h"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:matt-jorgensen-quintet",
+   "name": "Matt Jorgensen Quintet",
+   "key": "matt-jorgensen-quintet",
+   "performers": [
+    "matt-jorgensen-quintet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:becki-sue-and-her-big-rockin-daddies",
+   "name": "Becki Sue & Her Big Rockin' Daddies!",
+   "key": "becki-sue-and-her-big-rockin-daddies",
+   "performers": [
+    "becki-sue-and-her-big-rockin-daddies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:great-waves",
+   "name": "Great Waves",
+   "key": "great-waves",
+   "performers": [
+    "great-waves"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:brian-vogan",
+   "name": "Brian Vogan",
+   "key": "brian-vogan",
+   "performers": [
+    "brian-vogan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bumbershoot-2010:johnny-bregar",
+   "name": "Johnny Bregar",
+   "key": "johnny-bregar",
+   "performers": [
+    "johnny-bregar"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "sunbreakmagazine.com",
+   "url": "https://sunbreakmagazine.com/2010/06/01/bumbershoot-2010-lineup-announced",
+   "title": "Bumbershoot 2010 Lineup Announced",
+   "publisher": "The SunBreak",
+   "published": "2010-06-01",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6940481a8cbf14eff1f2d917c9a1878d9ae947d5c13e576206752d9d7c142d88",
+   "bytes": 3743
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://sunbreakmagazine.com/2010/06/01/bumbershoot-2010-lineup-announced",
+    "fetchedAt": "2026-12-02",
+    "sha256": "6940481a8cbf14eff1f2d917c9a1878d9ae947d5c13e576206752d9d7c142d88"
+   }
+  ]
+ }
+}

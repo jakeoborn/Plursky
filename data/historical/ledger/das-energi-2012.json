@@ -1,0 +1,37 @@
+{
+  "id": "das-energi-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2023/08/21/the-evolution-of-das-energi-festival-reflections-after-the-2023-event/",
+    "title": "The Evolution of Das Energi Festival: Reflections After the 2023 Event",
+    "publisher": "EDM Identity",
+    "published": "2023-08-21",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d46b277e37ea91d62896bc4f7ae72038b52476644bbda94771d7e354cb706549",
+    "bytes": 2035
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "das-energi",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-05-26..2012-05-26",
+    "evidence": "https://edmidentity.com/2023/08/21/the-evolution-of-das-energi-festival-reflections-after-the-2023-event/",
+    "published": "2023-08-21"
+  },
+  "note": "EDM Identity's look back at the festival's history, written in 2023, which names only the three headliners of the one-day first edition in 2012 (\"and more\"); the rest of the lineup is not shown.",
+  "verified": {
+    "billings": 3,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

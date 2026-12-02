@@ -1,0 +1,44 @@
+{
+  "id": "lights-all-night-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dfwhappenings.com",
+    "url": "https://dfwhappenings.com/2011/12/29/2011-lights-all-night-schedule-announced/",
+    "title": "2011 Lights All Night Schedule Announced!",
+    "publisher": "dfwhappenings",
+    "published": "2011-12-29",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "2275384efef33a4915d9187bc07ca3faea96fe04cf7ecd07acd90c79b28a3575",
+    "bytes": 1489
+  },
+  "printed": {
+    "days": {
+      "1": "DECEMBER 30, 2011",
+      "2": "DECEMBER 31, 2011"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lights-all-night",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-12-30..2011-12-31",
+    "evidence": "https://www.dallasobserver.com/music/over-the-weekend-deb-does-lights-all-night-7052262/",
+    "published": "2012-01-03"
+  },
+  "note": "Set-time schedule by day and hall (times not used). Names are printed in capitals and are given in ordinary case with spelling as printed (e.g. 'Zed’s Dead', 'Skrause'). 'REMIX WINNER' (an unnamed contest-winner slot) is left out.",
+  "verified": {
+    "billings": 35,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "DANCE HALL",
+    "BASS HALL",
+    "GROOVE HALL"
+  ],
+  "dropped": []
+}

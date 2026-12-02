@@ -1,0 +1,36 @@
+{
+  "id": "crssd-fall-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
+    "title": "CRSSD Festival",
+    "publisher": "Wikipedia (en)",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
+    "bytes": 9519
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "crssd-fall",
+    "year": 2022,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2022-09-24..2022-09-25",
+    "evidence": "https://web.archive.org/web/20220923075443/https://www.crssdfest.com/set-times/",
+    "published": "2022-09-23"
+  },
+  "note": "English Wikipedia's 'Information per edition' table, the On stage cell for this edition (one list for both days, so the edition is undated); no revision date read. 'Sonny FOdera' is listed as Sonny Fodera. The cell's lone 'We' is not a recognisable act and is left out.",
+  "verified": {
+    "billings": 50,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

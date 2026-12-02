@@ -1,0 +1,214 @@
+{
+  "sunset-on-the-river-2023": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2023",
+    "year": 2023,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2023-05-27",
+        "Saturday"
+      ],
+      [
+        "2023-05-28",
+        "Sunday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2022": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2022",
+    "year": 2022,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-05-27",
+        "Friday"
+      ],
+      [
+        "2022-05-28",
+        "Saturday"
+      ],
+      [
+        "2022-05-29",
+        "Sunday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2021": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2021",
+    "year": 2021,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2021-05-29",
+        "Saturday"
+      ],
+      [
+        "2021-05-30",
+        "Sunday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2019": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2019",
+    "year": 2019,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2019-05-25",
+        "Saturday"
+      ],
+      [
+        "2019-05-26",
+        "Sunday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2018": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2018",
+    "year": 2018,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2018-05-26",
+        "Saturday"
+      ]
+    ],
+    "cancelledDays": [
+      {
+        "date": "2018-05-27",
+        "weekday": "Sunday",
+        "reason": "Subtropical Storm Alberto",
+        "quote": "we are sad to announce the second day of Sunset Music Festival 2018 (Sunday, May 27, 2018) has been cancelled",
+        "source": {
+          "url": "https://www.youredm.com/2018/05/27/sunset-2nd-day-cancelled/",
+          "title": "Sunset Music Festival’s 2nd Day Cancelled Due To Tropical Storm",
+          "publisher": "Your EDM",
+          "published": "2018-05-27",
+          "fetchedAt": "2026-12-02"
+        }
+      }
+    ]
+  },
+  "sunset-on-the-river-2017": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2017",
+    "year": 2017,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2017-05-27",
+        "Saturday"
+      ],
+      [
+        "2017-05-28",
+        "Sunday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2016": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2016",
+    "year": 2016,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2016-05-28",
+        "Saturday"
+      ],
+      [
+        "2016-05-29",
+        "Sunday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2015": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2015",
+    "year": 2015,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2015-05-23",
+        "Saturday"
+      ],
+      [
+        "2015-05-24",
+        "Sunday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2014": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2014",
+    "year": 2014,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2014-05-24",
+        "Saturday"
+      ],
+      [
+        "2014-05-25",
+        "Sunday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2013": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2013",
+    "year": 2013,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2013-05-25",
+        "Saturday"
+      ]
+    ]
+  },
+  "sunset-on-the-river-2012": {
+    "festivalId": "sunset-on-the-river",
+    "name": "Sunset Music Festival 2012",
+    "year": 2012,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2012-05-26",
+        "Saturday"
+      ]
+    ]
+  }
+}

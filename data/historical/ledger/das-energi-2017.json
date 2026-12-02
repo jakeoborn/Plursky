@@ -1,0 +1,39 @@
+{
+  "id": "das-energi-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/das-energi-2017",
+    "title": "Das Energi 2017 Lineup - Aug 18 - 19, 2017",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "4f4f5a61747375641ca631768ede5f1c16db32d962ceba641cb846c98c6a2fc0",
+    "bytes": 1040
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 18, 2017",
+      "2": "Aug 19, 2017"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "das-energi",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-08-18..2017-08-19",
+    "evidence": "https://www.dancemusicnw.com/das-energi-2017-utah-review/",
+    "published": "2017-08-31"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the two headliners of each date under that date and every other act under \"Dates Pending\", so most acts carry no day; the page carries no publication date.",
+  "verified": {
+    "billings": 42,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

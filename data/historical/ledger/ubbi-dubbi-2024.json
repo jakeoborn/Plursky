@@ -1,0 +1,36 @@
+{
+  "id": "ubbi-dubbi-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "thespacelab.tv",
+    "url": "https://www.thespacelab.tv/spaceLAB/theSHOW/MusicFestivals/Ubbi-Dubbi-2024-Lineup-Tickets-Schedule-Dates.html",
+    "title": "Ubbi Dubbi 2024 | Lineup | Tickets | Schedule | Dates | Map",
+    "publisher": "Spacelab Festival Guide",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e2ef608be6a1f4638109d88ac02865b82801e0a20a05e6c5a4e5bd48ae47c4f7",
+    "bytes": 2421
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ubbi-dubbi",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-05-25..2024-05-26",
+    "evidence": "https://thedailycougar.com/2024/05/30/festival-review-ubbi-dubbi/",
+    "published": "2024-05-30"
+  },
+  "note": "A festival-guide listing page for Ubbi Dubbi 2024 with the full lineup as one comma list, without days; no publication date. Names are kept as printed, including the guide's spellings Allecvt and Holi; b2b pairings are kept as single billings, as printed.",
+  "verified": {
+    "billings": 42,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

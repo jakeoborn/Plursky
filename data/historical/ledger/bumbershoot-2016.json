@@ -1,0 +1,40 @@
+{
+  "id": "bumbershoot-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bumbershoot-2016",
+    "title": "Bumbershoot 2016 Lineup - Sep 2 - 4, 2016",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "204c63f4125f934735b41e29194d3d671e515334531d8e696194c2964fa60229",
+    "bytes": 1954
+  },
+  "printed": {
+    "days": {
+      "1": "Sep 2, 2016",
+      "2": "Sep 3, 2016",
+      "3": "Sep 4, 2016"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-09-02..2016-09-04",
+    "evidence": "https://www.seattlemet.com/arts-and-culture/2016/09/bumbershoot-2016-nothing-in-the-right-place",
+    "published": "2016-09-07"
+  },
+  "note": "JamBase's festival listing page, music lineup by day; no publication date. A few smaller acts from the April 2016 announcement are not on it.",
+  "verified": {
+    "billings": 85,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

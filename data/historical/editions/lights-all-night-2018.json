@@ -1,0 +1,774 @@
+{
+ "id": "lights-all-night-2018",
+ "festivalId": "lights-all-night",
+ "name": "Lights All Night 2018",
+ "year": 2018,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-12-28",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-12-29",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lights-all-night-2018:supernova-stage",
+   "name": "SUPERNOVA STAGE"
+  },
+  {
+   "id": "lights-all-night-2018:intergalactic-stage",
+   "name": "INTERGALACTIC STAGE"
+  },
+  {
+   "id": "lights-all-night-2018:planet-prime",
+   "name": "PLANET PRIME"
+  },
+  {
+   "id": "lights-all-night-2018:galaxy-disco",
+   "name": "GALAXY DISCO"
+  },
+  {
+   "id": "lights-all-night-2018:space-station",
+   "name": "SPACE STATION"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lights-all-night-2018:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:sofi-tukker-dj-set",
+   "name": "Sofi Tukker (DJ Set)",
+   "key": "sofi-tukker-dj-set",
+   "performers": [
+    "sofi-tukker-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:nora-en-pure",
+   "name": "Nora En Pure",
+   "key": "nora-en-pure",
+   "performers": [
+    "nora-en-pure"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:young-bombs",
+   "name": "Young Bombs",
+   "key": "young-bombs",
+   "performers": [
+    "young-bombs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:jai-wolf",
+   "name": "Jai Wolf",
+   "key": "jai-wolf",
+   "performers": [
+    "jai-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:anti-up",
+   "name": "Anti Up",
+   "key": "anti-up",
+   "performers": [
+    "anti-up"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:oliver-tree",
+   "name": "Oliver Tree",
+   "key": "oliver-tree",
+   "performers": [
+    "oliver-tree"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:mr-carmack",
+   "name": "Mr. Carmack",
+   "key": "mr-carmack",
+   "performers": [
+    "mr-carmack"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:1788-l",
+   "name": "1788-L",
+   "key": "1788-l",
+   "performers": [
+    "1788-l"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:quix",
+   "name": "Quix",
+   "key": "quix",
+   "performers": [
+    "quix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:madhatter",
+   "name": "Madhatter",
+   "key": "madhatter",
+   "performers": [
+    "madhatter"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:charlesthefirst",
+   "name": "Charlesthefirst",
+   "key": "charlesthefirst",
+   "performers": [
+    "charlesthefirst"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:digital-ethos",
+   "name": "Digital Ethos",
+   "key": "digital-ethos",
+   "performers": [
+    "digital-ethos"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:phaseone",
+   "name": "Phaseone",
+   "key": "phaseone",
+   "performers": [
+    "phaseone"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:chee",
+   "name": "Chee.",
+   "key": "chee",
+   "performers": [
+    "chee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:nik-p-b2b-back-to-back-typo",
+   "name": "Nik P B2B (back-to-back) Typo",
+   "key": "nik-p-b2b-back-to-back-typo",
+   "performers": [
+    "nik-p",
+    "back-to-back-typo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:the-lost-boys",
+   "name": "The Lost Boys",
+   "key": "the-lost-boys",
+   "performers": [
+    "the-lost-boys"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:penthouse-penthouse",
+   "name": "Penthouse Penthouse",
+   "key": "penthouse-penthouse",
+   "performers": [
+    "penthouse-penthouse"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:lick",
+   "name": "Lick",
+   "key": "lick",
+   "performers": [
+    "lick"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:npnr",
+   "name": "NPNR",
+   "key": "npnr",
+   "performers": [
+    "npnr"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:chrs-roze",
+   "name": "Chrs Roze",
+   "key": "chrs-roze",
+   "performers": [
+    "chrs-roze"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:black-frames",
+   "name": "Black Frames",
+   "key": "black-frames",
+   "performers": [
+    "black-frames"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:stetra",
+   "name": "Stetra",
+   "key": "stetra",
+   "performers": [
+    "stetra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:space-station"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:milazzo",
+   "name": "Milazzo",
+   "key": "milazzo",
+   "performers": [
+    "milazzo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:space-station"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:shree",
+   "name": "Shree",
+   "key": "shree",
+   "performers": [
+    "shree"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2018:space-station"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:gucci-mane",
+   "name": "Gucci Mane",
+   "key": "gucci-mane",
+   "performers": [
+    "gucci-mane"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:ekali",
+   "name": "Ekali",
+   "key": "ekali",
+   "performers": [
+    "ekali"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:luca-lush",
+   "name": "Luca Lush",
+   "key": "luca-lush",
+   "performers": [
+    "luca-lush"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:carlyle",
+   "name": "Carlyle",
+   "key": "carlyle",
+   "performers": [
+    "carlyle"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:supernova-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
+   "performers": [
+    "what-so-not"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:eprom-b2b-back-to-back-bleep-bloop",
+   "name": "Eprom B2B (back-to-back) Bleep Bloop",
+   "key": "eprom-b2b-back-to-back-bleep-bloop",
+   "performers": [
+    "eprom",
+    "back-to-back-bleep-bloop"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:funtcase",
+   "name": "Funtcase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:tynan-b2b-back-to-back-g-rex",
+   "name": "Tynan B2B (back-to-back) G-Rex",
+   "key": "tynan-b2b-back-to-back-g-rex",
+   "performers": [
+    "tynan",
+    "back-to-back-g-rex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:he-h",
+   "name": "He$h",
+   "key": "he-h",
+   "performers": [
+    "he-h"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:intergalactic-stage"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:hotel-garuda",
+   "name": "Hotel Garuda",
+   "key": "hotel-garuda",
+   "performers": [
+    "hotel-garuda"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:josh-pan",
+   "name": "Josh Pan",
+   "key": "josh-pan",
+   "performers": [
+    "josh-pan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:pat-lok",
+   "name": "Pat Lok",
+   "key": "pat-lok",
+   "performers": [
+    "pat-lok"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:chuurch",
+   "name": "Chuurch",
+   "key": "chuurch",
+   "performers": [
+    "chuurch"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:carlyle-and-company-feat-special-guests",
+   "name": "Carlyle & Company (feat. special guests)",
+   "key": "carlyle-and-company-feat-special-guests",
+   "performers": [
+    "carlyle-and-company-feat-special-guests"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:caligula",
+   "name": "Caligula",
+   "key": "caligula",
+   "performers": [
+    "caligula"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:planet-prime"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:grensta",
+   "name": "Grensta",
+   "key": "grensta",
+   "performers": [
+    "grensta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:krewx",
+   "name": "Krewx",
+   "key": "krewx",
+   "performers": [
+    "krewx"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:oxigenate",
+   "name": "Oxigenate",
+   "key": "oxigenate",
+   "performers": [
+    "oxigenate"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:grime-tribe",
+   "name": "Grime Tribe",
+   "key": "grime-tribe",
+   "performers": [
+    "grime-tribe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2018:saratonin",
+   "name": "Saratonin",
+   "key": "saratonin",
+   "performers": [
+    "saratonin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2018:galaxy-disco"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edm.com",
+   "url": "https://edm.com/events/lights-all-night-esports-dreamhack-2018/",
+   "title": "Lights All Night to Feature Onsite eSports Gaming Lounge in 2018",
+   "publisher": "EDM.com",
+   "published": "2018-12-18",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "3f7f2d4928287f8b00ac3f87a1f6cf2d37f02bce1a6f7e8727685f290e534119",
+   "bytes": 3945
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edm.com/events/lights-all-night-esports-dreamhack-2018/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "3f7f2d4928287f8b00ac3f87a1f6cf2d37f02bce1a6f7e8727685f290e534119"
+   }
+  ]
+ }
+}

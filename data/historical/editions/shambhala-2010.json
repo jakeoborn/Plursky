@@ -1,0 +1,196 @@
+{
+ "id": "shambhala-2010",
+ "festivalId": "shambhala",
+ "name": "Shambhala 2010",
+ "year": 2010,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 10,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-08-06",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2010-08-07",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2010-08-08",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2010-08-09",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "shambhala-2010:subvert",
+   "name": "Subvert",
+   "key": "subvert",
+   "performers": [
+    "subvert"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:nero",
+   "name": "NERO",
+   "key": "nero",
+   "performers": [
+    "nero"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:holy-ghost",
+   "name": "Holy Ghost!",
+   "key": "holy-ghost",
+   "performers": [
+    "holy-ghost"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:shasta",
+   "name": "Shasta",
+   "key": "shasta",
+   "performers": [
+    "shasta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:lion-s",
+   "name": "Lion-S",
+   "key": "lion-s",
+   "performers": [
+    "lion-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:adham-shaikh",
+   "name": "Adham Shaikh",
+   "key": "adham-shaikh",
+   "performers": [
+    "adham-shaikh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:organic-mechanic",
+   "name": "Organic Mechanic",
+   "key": "organic-mechanic",
+   "performers": [
+    "organic-mechanic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:jpod",
+   "name": "JPOD",
+   "key": "jpod",
+   "performers": [
+    "jpod"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:longwalkshortdock",
+   "name": "Longwalkshortdock",
+   "key": "longwalkshortdock",
+   "performers": [
+    "longwalkshortdock"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:glitchy-and-scratchy",
+   "name": "Glitchy & Scratchy",
+   "key": "glitchy-and-scratchy",
+   "performers": [
+    "glitchy-and-scratchy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:love-and-electrik",
+   "name": "Love & Electrik",
+   "key": "love-and-electrik",
+   "performers": [
+    "love-and-electrik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:five-alarm-funk",
+   "name": "Five Alarm Funk",
+   "key": "five-alarm-funk",
+   "performers": [
+    "five-alarm-funk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "shambhala-2010:sweatshop-union",
+   "name": "Sweatshop Union",
+   "key": "sweatshop-union",
+   "performers": [
+    "sweatshop-union"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "sarahberms.com",
+   "url": "https://sarahberms.com/2010/09/05/sleepless-in-salmo/",
+   "title": "Sleepless in Salmo",
+   "publisher": "Discorder Magazine (reposted by the writer, Sarah Berman)",
+   "published": "2010-09-05",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "dfe10f9f085eb8a9160296bf8300970831aebf4ab50a1e00cf08e1fede2ca761",
+   "bytes": 4827
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://sarahberms.com/2010/09/05/sleepless-in-salmo/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "dfe10f9f085eb8a9160296bf8300970831aebf4ab50a1e00cf08e1fede2ca761"
+   }
+  ]
+ }
+}

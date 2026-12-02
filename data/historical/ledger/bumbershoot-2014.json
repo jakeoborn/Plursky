@@ -1,0 +1,41 @@
+{
+  "id": "bumbershoot-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "diffuser.fm",
+    "url": "https://diffuser.fm/bumbershoot-2014/",
+    "title": "Bumbershoot 2014 Lineup Revealed",
+    "publisher": "Diffuser",
+    "published": "2014-05-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d740fcef4ada6867a2d5a7f064c1f1a6ef1f648de8bda25340381a1d750ddc19",
+    "bytes": 2757
+  },
+  "printed": {
+    "days": {
+      "1": "SATURDAY, AUG. 30",
+      "2": "SUNDAY, AUG. 31",
+      "3": "MONDAY, SEPT. 1"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-08-30..2014-09-01",
+    "evidence": "https://www.thesnipenews.com/2014/09/bumbershoot-2014/",
+    "published": "2014-09-02"
+  },
+  "note": "The music lineup by day as announced on 9 May 2014; later changes are not shown.",
+  "verified": {
+    "billings": 97,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

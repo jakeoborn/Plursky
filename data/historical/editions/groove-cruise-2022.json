@@ -1,0 +1,2160 @@
+{
+ "id": "groove-cruise-2022",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2022",
+ "year": 2022,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-01-20",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2022-01-21",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2022-01-22",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2022-01-23",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2022:no-pants-party",
+   "name": "No Pants Party",
+   "key": "no-pants-party",
+   "performers": [
+    "no-pants-party"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:maddy-o-neal",
+   "name": "Maddy O'Neal",
+   "key": "maddy-o-neal",
+   "performers": [
+    "maddy-o-neal"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:kristina-sky",
+   "name": "Kristina Sky",
+   "key": "kristina-sky",
+   "performers": [
+    "kristina-sky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:luccio",
+   "name": "Luccio",
+   "key": "luccio",
+   "performers": [
+    "luccio"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:scooter-and-lavelle",
+   "name": "Scooter & Lavelle",
+   "key": "scooter-and-lavelle",
+   "performers": [
+    "scooter-and-lavelle"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:cicale",
+   "name": "Cicale",
+   "key": "cicale",
+   "performers": [
+    "cicale"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:yewplay",
+   "name": "Yewplay",
+   "key": "yewplay",
+   "performers": [
+    "yewplay"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:yokai",
+   "name": "Yōkai",
+   "key": "yokai",
+   "performers": [
+    "yokai"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:sqxo",
+   "name": "SQXO",
+   "key": "sqxo",
+   "performers": [
+    "sqxo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:liquid-todd",
+   "name": "Liquid Todd",
+   "key": "liquid-todd",
+   "performers": [
+    "liquid-todd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dose",
+   "name": "Dose",
+   "key": "dose",
+   "performers": [
+    "dose"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:los-hermanos-brothers",
+   "name": "Los Hermanos Brothers",
+   "key": "los-hermanos-brothers",
+   "performers": [
+    "los-hermanos-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:amber-lo-rae",
+   "name": "Amber Lo Rae",
+   "key": "amber-lo-rae",
+   "performers": [
+    "amber-lo-rae"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:marcola",
+   "name": "Marcola",
+   "key": "marcola",
+   "performers": [
+    "marcola"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:rambo",
+   "name": "Rambo",
+   "key": "rambo",
+   "performers": [
+    "rambo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-gbr",
+   "name": "DJ GBR",
+   "key": "dj-gbr",
+   "performers": [
+    "dj-gbr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:fatum",
+   "name": "Fatum",
+   "key": "fatum",
+   "performers": [
+    "fatum"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:don-gray",
+   "name": "Don Gray",
+   "key": "don-gray",
+   "performers": [
+    "don-gray"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:mike-rolo",
+   "name": "Mike Rolo",
+   "key": "mike-rolo",
+   "performers": [
+    "mike-rolo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:x13",
+   "name": "X13",
+   "key": "x13",
+   "performers": [
+    "x13"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:knucky",
+   "name": "Knucky",
+   "key": "knucky",
+   "performers": [
+    "knucky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:factore",
+   "name": "Factore",
+   "key": "factore",
+   "performers": [
+    "factore"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:kiko",
+   "name": "Kiko",
+   "key": "kiko",
+   "performers": [
+    "kiko"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:sidequest",
+   "name": "SIDEQUEST",
+   "key": "sidequest",
+   "performers": [
+    "sidequest"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:cakewalk",
+   "name": "Cakewalk",
+   "key": "cakewalk",
+   "performers": [
+    "cakewalk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:moxxie",
+   "name": "Moxxie",
+   "key": "moxxie",
+   "performers": [
+    "moxxie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dancetronauts",
+   "name": "Dancetronauts",
+   "key": "dancetronauts",
+   "performers": [
+    "dancetronauts"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:duke",
+   "name": "Duke",
+   "key": "duke",
+   "performers": [
+    "duke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:team-jetpack",
+   "name": "Team Jetpack",
+   "key": "team-jetpack",
+   "performers": [
+    "team-jetpack"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:doc-brown",
+   "name": "Doc Brown",
+   "key": "doc-brown",
+   "performers": [
+    "doc-brown"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:trance-jesus",
+   "name": "Trance Jesus",
+   "key": "trance-jesus",
+   "performers": [
+    "trance-jesus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:bryan-lubliner",
+   "name": "Bryan Lubliner",
+   "key": "bryan-lubliner",
+   "performers": [
+    "bryan-lubliner"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:j-worra",
+   "name": "J. Worra",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:felix-cartal",
+   "name": "Felix Cartal",
+   "key": "felix-cartal",
+   "performers": [
+    "felix-cartal"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:luke-alexander",
+   "name": "Luke Alexander",
+   "key": "luke-alexander",
+   "performers": [
+    "luke-alexander"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:david-penn",
+   "name": "David Penn",
+   "key": "david-penn",
+   "performers": [
+    "david-penn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:gene-farris",
+   "name": "Gene Farris",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:joeski",
+   "name": "Joeski",
+   "key": "joeski",
+   "performers": [
+    "joeski"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:lavelle-dupree",
+   "name": "Lavelle Dupree",
+   "key": "lavelle-dupree",
+   "performers": [
+    "lavelle-dupree"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:drums-of-the-sun",
+   "name": "Drums of The Sun",
+   "key": "drums-of-the-sun",
+   "performers": [
+    "drums-of-the-sun"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:adam-scott",
+   "name": "Adam Scott",
+   "key": "adam-scott",
+   "performers": [
+    "adam-scott"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:jeffrey-sutorius",
+   "name": "Jeffrey Sutorius",
+   "key": "jeffrey-sutorius",
+   "performers": [
+    "jeffrey-sutorius"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:scotty-boy",
+   "name": "Scotty Boy",
+   "key": "scotty-boy",
+   "performers": [
+    "scotty-boy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:lizzie-curious",
+   "name": "Lizzie Curious",
+   "key": "lizzie-curious",
+   "performers": [
+    "lizzie-curious"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:keith-christopher",
+   "name": "Keith Christopher",
+   "key": "keith-christopher",
+   "performers": [
+    "keith-christopher"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:shannon-williams",
+   "name": "Shannon Williams",
+   "key": "shannon-williams",
+   "performers": [
+    "shannon-williams"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:raquelevate",
+   "name": "RaquElevate",
+   "key": "raquelevate",
+   "performers": [
+    "raquelevate"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:vassalo",
+   "name": "Vassalo",
+   "key": "vassalo",
+   "performers": [
+    "vassalo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:teeso",
+   "name": "Teeso",
+   "key": "teeso",
+   "performers": [
+    "teeso"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:sax-sells",
+   "name": "Sax Sells",
+   "key": "sax-sells",
+   "performers": [
+    "sax-sells"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:jdisko",
+   "name": "JDISKO",
+   "key": "jdisko",
+   "performers": [
+    "jdisko"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:mamasauce",
+   "name": "Mamasauce",
+   "key": "mamasauce",
+   "performers": [
+    "mamasauce"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:alomoon",
+   "name": "Alomoon",
+   "key": "alomoon",
+   "performers": [
+    "alomoon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:caprisanj",
+   "name": "Caprisanj",
+   "key": "caprisanj",
+   "performers": [
+    "caprisanj"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:druu",
+   "name": "Druu",
+   "key": "druu",
+   "performers": [
+    "druu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:sriachaman",
+   "name": "Sriachaman",
+   "key": "sriachaman",
+   "performers": [
+    "sriachaman"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:diskopretty",
+   "name": "Diskopretty",
+   "key": "diskopretty",
+   "performers": [
+    "diskopretty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:lavelle",
+   "name": "Lavelle",
+   "key": "lavelle",
+   "performers": [
+    "lavelle"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:andy-ruiz",
+   "name": "Andy Ruiz",
+   "key": "andy-ruiz",
+   "performers": [
+    "andy-ruiz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-malone",
+   "name": "DJ Malone",
+   "key": "dj-malone",
+   "performers": [
+    "dj-malone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:nathan-bliss",
+   "name": "Nathan Bliss",
+   "key": "nathan-bliss",
+   "performers": [
+    "nathan-bliss"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:ez-mode",
+   "name": "EZ Mode",
+   "key": "ez-mode",
+   "performers": [
+    "ez-mode"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:mike-drop",
+   "name": "Mike Drop",
+   "key": "mike-drop",
+   "performers": [
+    "mike-drop"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-unk",
+   "name": "DJ Unk",
+   "key": "dj-unk",
+   "performers": [
+    "dj-unk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:bryan-g",
+   "name": "Bryan G",
+   "key": "bryan-g",
+   "performers": [
+    "bryan-g"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:nick-jagger",
+   "name": "Nick Jagger",
+   "key": "nick-jagger",
+   "performers": [
+    "nick-jagger"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:sunlit-britt",
+   "name": "Sunlit Britt",
+   "key": "sunlit-britt",
+   "performers": [
+    "sunlit-britt"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:22-weeks",
+   "name": "22 Weeks",
+   "key": "22-weeks",
+   "performers": [
+    "22-weeks"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:pax",
+   "name": "Pax",
+   "key": "pax",
+   "performers": [
+    "pax"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:scooter",
+   "name": "Scooter",
+   "key": "scooter",
+   "performers": [
+    "scooter"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:jetpack",
+   "name": "Jetpack",
+   "key": "jetpack",
+   "performers": [
+    "jetpack"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:evan-mark",
+   "name": "Evan Mark",
+   "key": "evan-mark",
+   "performers": [
+    "evan-mark"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:tommy-church",
+   "name": "Tommy Church",
+   "key": "tommy-church",
+   "performers": [
+    "tommy-church"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:chzy",
+   "name": "CHZY",
+   "key": "chzy",
+   "performers": [
+    "chzy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:greg-elliot",
+   "name": "Greg Elliot",
+   "key": "greg-elliot",
+   "performers": [
+    "greg-elliot"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:totem",
+   "name": "Totem",
+   "key": "totem",
+   "performers": [
+    "totem"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:brock-hegr",
+   "name": "Brock Hegr",
+   "key": "brock-hegr",
+   "performers": [
+    "brock-hegr"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:enberg",
+   "name": "Enberg",
+   "key": "enberg",
+   "performers": [
+    "enberg"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:adam-frek",
+   "name": "Adam Frek",
+   "key": "adam-frek",
+   "performers": [
+    "adam-frek"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:ksofresko",
+   "name": "Ksofresko",
+   "key": "ksofresko",
+   "performers": [
+    "ksofresko"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:walker-and-royce",
+   "name": "Walker & Royce",
+   "key": "walker-and-royce",
+   "performers": [
+    "walker-and-royce"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:myon",
+   "name": "Myon",
+   "key": "myon",
+   "performers": [
+    "myon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:elevven",
+   "name": "Elevven",
+   "key": "elevven",
+   "performers": [
+    "elevven"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:discopennylane",
+   "name": "DiscoPennyLane",
+   "key": "discopennylane",
+   "performers": [
+    "discopennylane"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:deepfake",
+   "name": "Deepfake",
+   "key": "deepfake",
+   "performers": [
+    "deepfake"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:clozee",
+   "name": "CloZee",
+   "key": "clozee",
+   "performers": [
+    "clozee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:wreckno",
+   "name": "Wreckno",
+   "key": "wreckno",
+   "performers": [
+    "wreckno"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:faucon",
+   "name": "Faucon",
+   "key": "faucon",
+   "performers": [
+    "faucon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:alyx-ander",
+   "name": "Alyx Ander",
+   "key": "alyx-ander",
+   "performers": [
+    "alyx-ander"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:sofi-tukker",
+   "name": "SOFI TUKKER",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:nala",
+   "name": "Nala",
+   "key": "nala",
+   "performers": [
+    "nala"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:spirit-motel",
+   "name": "Spirit Motel",
+   "key": "spirit-motel",
+   "performers": [
+    "spirit-motel"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:rizzo-vassalo",
+   "name": "Rizzo Vassalo",
+   "key": "rizzo-vassalo",
+   "performers": [
+    "rizzo-vassalo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dustin-husain",
+   "name": "Dustin Husain",
+   "key": "dustin-husain",
+   "performers": [
+    "dustin-husain"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:jordan-suckley",
+   "name": "Jordan Suckley",
+   "key": "jordan-suckley",
+   "performers": [
+    "jordan-suckley"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dave-neven",
+   "name": "Dave Neven",
+   "key": "dave-neven",
+   "performers": [
+    "dave-neven"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:cassandra",
+   "name": "Cassandra",
+   "key": "cassandra",
+   "performers": [
+    "cassandra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-butter",
+   "name": "DJ Butter",
+   "key": "dj-butter",
+   "performers": [
+    "dj-butter"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:story-of-one",
+   "name": "Story of One",
+   "key": "story-of-one",
+   "performers": [
+    "story-of-one"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dave-raven",
+   "name": "Dave Raven",
+   "key": "dave-raven",
+   "performers": [
+    "dave-raven"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:ben-bennett",
+   "name": "Ben Bennett",
+   "key": "ben-bennett",
+   "performers": [
+    "ben-bennett"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-hack-it",
+   "name": "DJ Hack It",
+   "key": "dj-hack-it",
+   "performers": [
+    "dj-hack-it"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-crucial-b",
+   "name": "DJ Crucial B",
+   "key": "dj-crucial-b",
+   "performers": [
+    "dj-crucial-b"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:grube-and-hovsepian",
+   "name": "Grube & Hovsepian",
+   "key": "grube-and-hovsepian",
+   "performers": [
+    "grube-and-hovsepian"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:barclay-crenshaw",
+   "name": "Barclay Crenshaw",
+   "key": "barclay-crenshaw",
+   "performers": [
+    "barclay-crenshaw"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-chus",
+   "name": "DJ Chus",
+   "key": "dj-chus",
+   "performers": [
+    "dj-chus"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:nytrix",
+   "name": "Nytrix",
+   "key": "nytrix",
+   "performers": [
+    "nytrix"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:mitis",
+   "name": "MitiS",
+   "key": "mitis",
+   "performers": [
+    "mitis"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:haliene",
+   "name": "HALIENE",
+   "key": "haliene",
+   "performers": [
+    "haliene"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:amidy",
+   "name": "AMIDY",
+   "key": "amidy",
+   "performers": [
+    "amidy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:awakened",
+   "name": "Awakened",
+   "key": "awakened",
+   "performers": [
+    "awakened"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:rico-and-miella",
+   "name": "Rico & Miella",
+   "key": "rico-and-miella",
+   "performers": [
+    "rico-and-miella"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:steve-darko",
+   "name": "Steve Darko",
+   "key": "steve-darko",
+   "performers": [
+    "steve-darko"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:the-frosty-rage",
+   "name": "The Frosty Rage",
+   "key": "the-frosty-rage",
+   "performers": [
+    "the-frosty-rage"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:da-casa",
+   "name": "Da Casa",
+   "key": "da-casa",
+   "performers": [
+    "da-casa"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:gary-di-marzio",
+   "name": "Gary Di Marzio",
+   "key": "gary-di-marzio",
+   "performers": [
+    "gary-di-marzio"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-fm",
+   "name": "DJ FM",
+   "key": "dj-fm",
+   "performers": [
+    "dj-fm"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:materia-blu",
+   "name": "Materia Blu",
+   "key": "materia-blu",
+   "performers": [
+    "materia-blu"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:djtz",
+   "name": "DJTZ",
+   "key": "djtz",
+   "performers": [
+    "djtz"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:dj-licious",
+   "name": "DJ Licious",
+   "key": "dj-licious",
+   "performers": [
+    "dj-licious"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:louis-dee",
+   "name": "Louis Dee",
+   "key": "louis-dee",
+   "performers": [
+    "louis-dee"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:lipps",
+   "name": "Lipps",
+   "key": "lipps",
+   "performers": [
+    "lipps"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:numolos",
+   "name": "Numolos",
+   "key": "numolos",
+   "performers": [
+    "numolos"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:turner",
+   "name": "Turner",
+   "key": "turner",
+   "performers": [
+    "turner"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:chris-hammett",
+   "name": "Chris Hammett",
+   "key": "chris-hammett",
+   "performers": [
+    "chris-hammett"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:daxson",
+   "name": "Daxson",
+   "key": "daxson",
+   "performers": [
+    "daxson"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "groove-cruise-2022:nomadsignal",
+   "name": "Nomadsignal",
+   "key": "nomadsignal",
+   "performers": [
+    "nomadsignal"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/groove-cruise-orlando-2022",
+   "title": "Groove Cruise Orlando 2022 Lineup - Jan 20 - 24, 2022",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6bebdbebead37bf116162b5870c067c1b1517c22525110de7552e40ae73995b4",
+   "bytes": 3480
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/groove-cruise-orlando-2022",
+    "fetchedAt": "2026-12-02",
+    "sha256": "6bebdbebead37bf116162b5870c067c1b1517c22525110de7552e40ae73995b4"
+   }
+  ]
+ }
+}

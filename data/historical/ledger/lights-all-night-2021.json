@@ -1,0 +1,39 @@
+{
+  "id": "lights-all-night-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/lights-all-night-2021",
+    "title": "Lights All Night 2021 Lineup - Dec 30 - 31, 2021",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ca8006de15d13caff7a7646eeb6af34a6b8597d366af84ba06fd5e3993d601ad",
+    "bytes": 1066
+  },
+  "printed": {
+    "days": {
+      "1": "Dec 30, 2021",
+      "2": "Dec 31, 2021"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lights-all-night",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-12-30..2021-12-31",
+    "evidence": "https://www.centraltrack.com/photos-the-return-of-lights-all-night-in-2021/",
+    "published": "2022-01-03"
+  },
+  "note": "JamBase festival listing page (no publication date) with the lineup by day, headliners and local support; it lists the paired sets (Hi I'm Ghost b2b Rated R, Eazybaked b2b Sumthin Sumthin) as separate names and prints Devault twice.",
+  "verified": {
+    "billings": 54,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

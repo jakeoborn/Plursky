@@ -1,0 +1,40 @@
+{
+  "id": "bass-canyon-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bass-canyon-2021",
+    "title": "Bass Canyon 2021 Lineup - Aug 20 - 22, 2021",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0fd6fd5e4bda75b053048f05abe279ab6d02425b1ab1e563b1a91ea108154450",
+    "bytes": 1296
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 20, 2021",
+      "2": "Aug 21, 2021",
+      "3": "Aug 22, 2021"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-canyon",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-08-20..2021-08-22",
+    "evidence": "https://edm.com/events/bass-canyon-2021-review/",
+    "published": "2021-09-01"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "verified": {
+    "billings": 65,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

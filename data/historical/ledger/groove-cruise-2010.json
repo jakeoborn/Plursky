@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mvremix.com",
+    "url": "https://mvremix.com/urban_blogs/2009/10/19/grammy-award-winner-benny-benassi-confirmed-to-join-15-djs-for-january-2010-miami-groove-cruise-to-the-bahamas-on-norwegian-sky/",
+    "title": "GRAMMY AWARD WINNER, BENNY BENASSI, CONFIRMED TO JOIN 15 DJs FOR JANUARY 2010 MIAMI GROOVE CRUISE TO THE BAHAMAS ON NORWEGIAN SKY",
+    "publisher": "MVRemix",
+    "published": "2009-10-19",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "189e4b15c98c541e7de5e9dbe4ef2819be81ef5a64087a48d756e65c6d7c9b94",
+    "bytes": 1519
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-01-29..2010-02-01",
+    "evidence": "https://www.djpushkin.com/the-first-ever-groove-cruise-nyc/",
+    "published": "2010-02-23"
+  },
+  "note": "October 2009 announcement (republished press release) naming the 13 DJs then confirmed, with no days; the headline speaks of 15 and more were added later, so this is a partial list. Names are printed in capitals and are given in ordinary case; 'Anthony Attala' kept as printed and 'Mind Control' without its member names. Past headliners named in the release are not part of this sailing. Saved text trimmed of the repeated copy of the release and quotes.",
+  "verified": {
+    "billings": 13,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bass-coast-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "ra.co",
+    "url": "https://ra.co/news/16489",
+    "title": "Justin & Christian Martin headline Bass Coast",
+    "publisher": "Resident Advisor",
+    "published": "2012-05-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "3db48bcddde677e6c88fee972b32d952a0563bad7b057b840ef128010b48eb0b",
+    "bytes": 478
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-08-03..2012-08-06",
+    "evidence": "https://theuntz.com/news/bass-coast-festival-2012-review-squamish-bc",
+    "published": "2012-08-27"
+  },
+  "note": "Resident Advisor's news item on the lineup announcement, with the festival's event listing attached; the listing names 31 acts with no days or stages, so the edition is undated. Local press put the bill at over 90 performers, so the scope is partial. Acts are kept as billed at announcement; a later review reports that Jack Sparrow did not play.",
+  "verified": {
+    "billings": 31,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

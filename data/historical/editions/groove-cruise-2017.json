@@ -1,0 +1,174 @@
+{
+ "id": "groove-cruise-2017",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2017",
+ "year": 2017,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-01-23",
+   "label": "Monday"
+  },
+  {
+   "day": 2,
+   "date": "2017-01-24",
+   "label": "Tuesday"
+  },
+  {
+   "day": 3,
+   "date": "2017-01-25",
+   "label": "Wednesday"
+  },
+  {
+   "day": 4,
+   "date": "2017-01-26",
+   "label": "Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2017-01-27",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2017:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:borgeous",
+   "name": "Borgeous",
+   "key": "borgeous",
+   "performers": [
+    "borgeous"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:edx",
+   "name": "EDX",
+   "key": "edx",
+   "performers": [
+    "edx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:lee-foss",
+   "name": "Lee Foss",
+   "key": "lee-foss",
+   "performers": [
+    "lee-foss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:sam-feldt",
+   "name": "Sam Feldt",
+   "key": "sam-feldt",
+   "performers": [
+    "sam-feldt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:umek",
+   "name": "UMEK",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:lavelle-dupree",
+   "name": "Lavelle Dupree",
+   "key": "lavelle-dupree",
+   "performers": [
+    "lavelle-dupree"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2017:drums-of-the-sun",
+   "name": "Drums of the Sun",
+   "key": "drums-of-the-sun",
+   "performers": [
+    "drums-of-the-sun"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2016/12/29/groove-cruise-miami-2017-lineup/",
+   "title": "Groove Cruise Miami 2017 | Full Lineup",
+   "publisher": "EDM Identity",
+   "published": "2016-12-29",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "f0d407b9012e77aaf38d566b2cb2018a6c51810cb16710c0f4891013d145badb",
+   "bytes": 875
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2016/12/29/groove-cruise-miami-2017-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "f0d407b9012e77aaf38d566b2cb2018a6c51810cb16710c0f4891013d145badb"
+   }
+  ]
+ }
+}

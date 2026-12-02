@@ -1,0 +1,553 @@
+{
+ "id": "lights-all-night-2011",
+ "festivalId": "lights-all-night",
+ "name": "Lights All Night 2011",
+ "year": 2011,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-12-30",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2011-12-31",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lights-all-night-2011:dance-hall",
+   "name": "DANCE HALL"
+  },
+  {
+   "id": "lights-all-night-2011:bass-hall",
+   "name": "BASS HALL"
+  },
+  {
+   "id": "lights-all-night-2011:groove-hall",
+   "name": "GROOVE HALL"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lights-all-night-2011:sandro-silva",
+   "name": "Sandro Silva",
+   "key": "sandro-silva",
+   "performers": [
+    "sandro-silva"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:archnemesis",
+   "name": "Archnemesis",
+   "key": "archnemesis",
+   "performers": [
+    "archnemesis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:rjd2",
+   "name": "RJD2",
+   "key": "rjd2",
+   "performers": [
+    "rjd2"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:skrause",
+   "name": "Skrause",
+   "key": "skrause",
+   "performers": [
+    "skrause"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:griz",
+   "name": "Griz",
+   "key": "griz",
+   "performers": [
+    "griz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:zoogma",
+   "name": "Zoogma",
+   "key": "zoogma",
+   "performers": [
+    "zoogma"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:white-panda",
+   "name": "White Panda",
+   "key": "white-panda",
+   "performers": [
+    "white-panda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:paper-diamond",
+   "name": "Paper Diamond",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:big-gigantic",
+   "name": "Big Gigantic",
+   "key": "big-gigantic",
+   "performers": [
+    "big-gigantic"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:bonobo-dj-set",
+   "name": "Bonobo (DJ Set)",
+   "key": "bonobo-dj-set",
+   "performers": [
+    "bonobo-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:neon-indian",
+   "name": "Neon Indian",
+   "key": "neon-indian",
+   "performers": [
+    "neon-indian"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:ghostland-observatory",
+   "name": "Ghostland Observatory",
+   "key": "ghostland-observatory",
+   "performers": [
+    "ghostland-observatory"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:girl-talk",
+   "name": "Girl Talk",
+   "key": "girl-talk",
+   "performers": [
+    "girl-talk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:mstrkrft",
+   "name": "MSTRKRFT",
+   "key": "mstrkrft",
+   "performers": [
+    "mstrkrft"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:wolfgang-gartner",
+   "name": "Wolfgang Gartner",
+   "key": "wolfgang-gartner",
+   "performers": [
+    "wolfgang-gartner"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:dance-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:the-m-machine",
+   "name": "The M Machine",
+   "key": "the-m-machine",
+   "performers": [
+    "the-m-machine"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:felix-cartal",
+   "name": "Felix Cartal",
+   "key": "felix-cartal",
+   "performers": [
+    "felix-cartal"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:zed-s-dead",
+   "name": "Zed’s Dead",
+   "key": "zed-s-dead",
+   "performers": [
+    "zed-s-dead"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:caspa",
+   "name": "Caspa",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:pendulum-dj-set",
+   "name": "Pendulum (DJ Set)",
+   "key": "pendulum-dj-set",
+   "performers": [
+    "pendulum-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:bass-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:govinda",
+   "name": "Govinda",
+   "key": "govinda",
+   "performers": [
+    "govinda"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:nadis-warriors",
+   "name": "Nadis Warriors",
+   "key": "nadis-warriors",
+   "performers": [
+    "nadis-warriors"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:michal-menert",
+   "name": "Michal Menert",
+   "key": "michal-menert",
+   "performers": [
+    "michal-menert"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:treasure-fingers",
+   "name": "Treasure Fingers",
+   "key": "treasure-fingers",
+   "performers": [
+    "treasure-fingers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:kill-the-noise",
+   "name": "Kill the Noise",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2011:savoy-live",
+   "name": "Savoy (Live)",
+   "key": "savoy-live",
+   "performers": [
+    "savoy-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lights-all-night-2011:groove-hall"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dfwhappenings.com",
+   "url": "https://dfwhappenings.com/2011/12/29/2011-lights-all-night-schedule-announced/",
+   "title": "2011 Lights All Night Schedule Announced!",
+   "publisher": "dfwhappenings",
+   "published": "2011-12-29",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "2275384efef33a4915d9187bc07ca3faea96fe04cf7ecd07acd90c79b28a3575",
+   "bytes": 1489
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://dfwhappenings.com/2011/12/29/2011-lights-all-night-schedule-announced/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "2275384efef33a4915d9187bc07ca3faea96fe04cf7ecd07acd90c79b28a3575"
+   }
+  ]
+ }
+}

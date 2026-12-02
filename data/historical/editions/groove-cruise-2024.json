@@ -1,0 +1,696 @@
+{
+ "id": "groove-cruise-2024",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2024",
+ "year": 2024,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-01-24",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2024-01-25",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2024-01-26",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2024-01-27",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2024-01-28",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2024:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:amidy",
+   "name": "AMIDY",
+   "key": "amidy",
+   "performers": [
+    "amidy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:biscits",
+   "name": "Biscits",
+   "key": "biscits",
+   "performers": [
+    "biscits"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:blastoyz",
+   "name": "Blastoyz",
+   "key": "blastoyz",
+   "performers": [
+    "blastoyz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:brennen-grey",
+   "name": "Brennen Grey",
+   "key": "brennen-grey",
+   "performers": [
+    "brennen-grey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:craig-connelly",
+   "name": "Craig Connelly",
+   "key": "craig-connelly",
+   "performers": [
+    "craig-connelly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:deeper-purpose",
+   "name": "Deeper Purpose",
+   "key": "deeper-purpose",
+   "performers": [
+    "deeper-purpose"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:deepfake",
+   "name": "DEEPFAKE",
+   "key": "deepfake",
+   "performers": [
+    "deepfake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:factor-b",
+   "name": "Factor B",
+   "key": "factor-b",
+   "performers": [
+    "factor-b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:gabriel-and-dresden",
+   "name": "Gabriel & Dresden",
+   "key": "gabriel-and-dresden",
+   "performers": [
+    "gabriel-and-dresden"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:gem-and-tauri",
+   "name": "Gem & Tauri",
+   "key": "gem-and-tauri",
+   "performers": [
+    "gem-and-tauri"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:gene-farris",
+   "name": "Gene Farris",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:haliene",
+   "name": "HALIENE",
+   "key": "haliene",
+   "performers": [
+    "haliene"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:joel-corry",
+   "name": "Joel Corry",
+   "key": "joel-corry",
+   "performers": [
+    "joel-corry"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
+   "performers": [
+    "joshwa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:kyle-walker",
+   "name": "Kyle Walker",
+   "key": "kyle-walker",
+   "performers": [
+    "kyle-walker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:marie-vaunt",
+   "name": "Marie Vaunt",
+   "key": "marie-vaunt",
+   "performers": [
+    "marie-vaunt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:max-low",
+   "name": "Max Low",
+   "key": "max-low",
+   "performers": [
+    "max-low"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:max-styler",
+   "name": "Max Styler",
+   "key": "max-styler",
+   "performers": [
+    "max-styler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:mitis",
+   "name": "MitiS",
+   "key": "mitis",
+   "performers": [
+    "mitis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:nifra",
+   "name": "Nifra",
+   "key": "nifra",
+   "performers": [
+    "nifra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:pig-and-dan",
+   "name": "Pig&Dan",
+   "key": "pig-and-dan",
+   "performers": [
+    "pig-and-dan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:ranger-trucco",
+   "name": "Ranger Trucco",
+   "key": "ranger-trucco",
+   "performers": [
+    "ranger-trucco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:san-pacho",
+   "name": "San Pacho",
+   "key": "san-pacho",
+   "performers": [
+    "san-pacho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:so-tuff-so-cute",
+   "name": "So Tuff So Cute",
+   "key": "so-tuff-so-cute",
+   "performers": [
+    "so-tuff-so-cute"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:speaker-honey",
+   "name": "Speaker Honey",
+   "key": "speaker-honey",
+   "performers": [
+    "speaker-honey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:vnssa",
+   "name": "VNSSA",
+   "key": "vnssa",
+   "performers": [
+    "vnssa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:adam-scott",
+   "name": "Adam Scott",
+   "key": "adam-scott",
+   "performers": [
+    "adam-scott"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:adina-butar",
+   "name": "Adina Butar",
+   "key": "adina-butar",
+   "performers": [
+    "adina-butar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:alley-kay",
+   "name": "Alley Kay",
+   "key": "alley-kay",
+   "performers": [
+    "alley-kay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:brian-g",
+   "name": "Brian G",
+   "key": "brian-g",
+   "performers": [
+    "brian-g"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:bryan-lubliner",
+   "name": "Bryan Lubliner",
+   "key": "bryan-lubliner",
+   "performers": [
+    "bryan-lubliner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:dancetronauts",
+   "name": "Dancetronauts",
+   "key": "dancetronauts",
+   "performers": [
+    "dancetronauts"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:danny-olson",
+   "name": "Danny Olson",
+   "key": "danny-olson",
+   "performers": [
+    "danny-olson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:davey-asprey",
+   "name": "Davey Asprey",
+   "key": "davey-asprey",
+   "performers": [
+    "davey-asprey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:dave-neven",
+   "name": "Dave Neven",
+   "key": "dave-neven",
+   "performers": [
+    "dave-neven"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:denzo",
+   "name": "Denzo",
+   "key": "denzo",
+   "performers": [
+    "denzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:doc-brown",
+   "name": "Doc Brown",
+   "key": "doc-brown",
+   "performers": [
+    "doc-brown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:dose",
+   "name": "Dose",
+   "key": "dose",
+   "performers": [
+    "dose"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:drums-of-the-sun",
+   "name": "Drums of the Sun",
+   "key": "drums-of-the-sun",
+   "performers": [
+    "drums-of-the-sun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:fisherman",
+   "name": "Fisherman",
+   "key": "fisherman",
+   "performers": [
+    "fisherman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:grube-and-hovsepian",
+   "name": "Grube & Hovsepian",
+   "key": "grube-and-hovsepian",
+   "performers": [
+    "grube-and-hovsepian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:j-disko",
+   "name": "J Disko",
+   "key": "j-disko",
+   "performers": [
+    "j-disko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:k3ss",
+   "name": "K3SS",
+   "key": "k3ss",
+   "performers": [
+    "k3ss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:keith-christopher",
+   "name": "Keith Christopher",
+   "key": "keith-christopher",
+   "performers": [
+    "keith-christopher"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:ksofresko",
+   "name": "Ksofresko",
+   "key": "ksofresko",
+   "performers": [
+    "ksofresko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:lizzie-curious",
+   "name": "Lizzie Curious",
+   "key": "lizzie-curious",
+   "performers": [
+    "lizzie-curious"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:luccio",
+   "name": "Luccio",
+   "key": "luccio",
+   "performers": [
+    "luccio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:nathan-bliss",
+   "name": "Nathan Bliss",
+   "key": "nathan-bliss",
+   "performers": [
+    "nathan-bliss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:nikita-page",
+   "name": "Nikita Page",
+   "key": "nikita-page",
+   "performers": [
+    "nikita-page"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:ollie-sanders",
+   "name": "Ollie Sanders",
+   "key": "ollie-sanders",
+   "performers": [
+    "ollie-sanders"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:raquelelvate",
+   "name": "Raquelelvate",
+   "key": "raquelelvate",
+   "performers": [
+    "raquelelvate"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:rico-and-miella",
+   "name": "Rico & Miella",
+   "key": "rico-and-miella",
+   "performers": [
+    "rico-and-miella"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:rizzo-vassalo",
+   "name": "Rizzo Vassalo",
+   "key": "rizzo-vassalo",
+   "performers": [
+    "rizzo-vassalo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:scooter-and-lavelle",
+   "name": "Scooter & Lavelle",
+   "key": "scooter-and-lavelle",
+   "performers": [
+    "scooter-and-lavelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:scotty-boy",
+   "name": "Scotty Boy",
+   "key": "scotty-boy",
+   "performers": [
+    "scotty-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:shannon-williams",
+   "name": "Shannon Williams",
+   "key": "shannon-williams",
+   "performers": [
+    "shannon-williams"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:tee-so",
+   "name": "Tee So",
+   "key": "tee-so",
+   "performers": [
+    "tee-so"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:trance-jesus",
+   "name": "Trance Jesus",
+   "key": "trance-jesus",
+   "performers": [
+    "trance-jesus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2024:years-of-war",
+   "name": "Years of War",
+   "key": "years-of-war",
+   "performers": [
+    "years-of-war"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "mp3-mag.com",
+   "url": "https://mp3-mag.com/groove-cruise-celebrates-20-years-with-star-studded-lineup-including-john-summit-diplo-more/",
+   "title": "Groove Cruise Celebrates 20 Years with Star-Studded Lineup Including John Summit, Diplo & More",
+   "publisher": "MP3 MAG",
+   "published": "2023-04-14",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "c9ad71aa999a04a06d7c7c0036549a2d5842433cd14971f6aeba13f7ef01984e",
+   "bytes": 2306
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://mp3-mag.com/groove-cruise-celebrates-20-years-with-star-studded-lineup-including-john-summit-diplo-more/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "c9ad71aa999a04a06d7c7c0036549a2d5842433cd14971f6aeba13f7ef01984e"
+   }
+  ]
+ }
+}

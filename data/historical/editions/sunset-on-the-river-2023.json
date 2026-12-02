@@ -1,0 +1,448 @@
+{
+ "id": "sunset-on-the-river-2023",
+ "festivalId": "sunset-on-the-river",
+ "name": "Sunset Music Festival 2023",
+ "year": 2023,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-05-27",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2023-05-28",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "sunset-on-the-river-2023:ac-slater",
+   "name": "AC SLATER",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:adventure-club",
+   "name": "ADVENTURE CLUB",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:audien",
+   "name": "AUDIEN",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:bear-grillz-bad-news-bears",
+   "name": "BEAR GRILLZ + BAD NEWS BEARS",
+   "key": "bear-grillz-bad-news-bears",
+   "performers": [
+    "bear-grillz-bad-news-bears"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:bernzikial",
+   "name": "BERNZIKIAL",
+   "key": "bernzikial",
+   "performers": [
+    "bernzikial"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:blunts-and-blondes",
+   "name": "BLUNTS & BLONDES",
+   "key": "blunts-and-blondes",
+   "performers": [
+    "blunts-and-blondes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:canabliss",
+   "name": "CANABLISS",
+   "key": "canabliss",
+   "performers": [
+    "canabliss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:champagne-drip-sunset-set",
+   "name": "CHAMPAGNE DRIP (sunset set)",
+   "key": "champagne-drip-sunset-set",
+   "performers": [
+    "champagne-drip-sunset-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:chris-lake",
+   "name": "CHRIS LAKE",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:dj-susan",
+   "name": "DJ SUSAN",
+   "key": "dj-susan",
+   "performers": [
+    "dj-susan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:dr-fresch",
+   "name": "DR. FRESCH",
+   "key": "dr-fresch",
+   "performers": [
+    "dr-fresch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:effin",
+   "name": "EFFIN",
+   "key": "effin",
+   "performers": [
+    "effin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:eptic-b2b-space-laces",
+   "name": "EPTIC B2B SPACE LACES",
+   "key": "eptic-b2b-space-laces",
+   "performers": [
+    "eptic",
+    "space-laces"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:flozone",
+   "name": "FLOZONE",
+   "key": "flozone",
+   "performers": [
+    "flozone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:habstrakt",
+   "name": "HABSTRAKT",
+   "key": "habstrakt",
+   "performers": [
+    "habstrakt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:hannah-wants",
+   "name": "HANNAH WANTS",
+   "key": "hannah-wants",
+   "performers": [
+    "hannah-wants"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:honeyluv",
+   "name": "HONEYLUV",
+   "key": "honeyluv",
+   "performers": [
+    "honeyluv"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:hugel",
+   "name": "HUGEL",
+   "key": "hugel",
+   "performers": [
+    "hugel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:jeanie",
+   "name": "JEANIE",
+   "key": "jeanie",
+   "performers": [
+    "jeanie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:kai-wachi",
+   "name": "KAI WACHI",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:kayzo",
+   "name": "KAYZO",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:khiva",
+   "name": "KHIVA",
+   "key": "khiva",
+   "performers": [
+    "khiva"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:kompany",
+   "name": "KOMPANY",
+   "key": "kompany",
+   "performers": [
+    "kompany"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:lsdream",
+   "name": "LSDREAM",
+   "key": "lsdream",
+   "performers": [
+    "lsdream"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:mason-maynard",
+   "name": "MASON MAYNARD",
+   "key": "mason-maynard",
+   "performers": [
+    "mason-maynard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:nurko",
+   "name": "NURKO",
+   "key": "nurko",
+   "performers": [
+    "nurko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:odd-mob",
+   "name": "ODD MOB",
+   "key": "odd-mob",
+   "performers": [
+    "odd-mob"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:plsma",
+   "name": "PLSMA",
+   "key": "plsma",
+   "performers": [
+    "plsma"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:ravenscoon",
+   "name": "RAVENSCOON",
+   "key": "ravenscoon",
+   "performers": [
+    "ravenscoon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:ray-volpe",
+   "name": "RAY VOLPE",
+   "key": "ray-volpe",
+   "performers": [
+    "ray-volpe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:san-pacho",
+   "name": "SAN PACHO",
+   "key": "san-pacho",
+   "performers": [
+    "san-pacho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:sharlitz-web",
+   "name": "SHARLITZ WEB",
+   "key": "sharlitz-web",
+   "performers": [
+    "sharlitz-web"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:slander",
+   "name": "SLANDER",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:slushii",
+   "name": "SLUSHII",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:smoakland",
+   "name": "SMOAKLAND",
+   "key": "smoakland",
+   "performers": [
+    "smoakland"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:taylorlace",
+   "name": "TAYLORLACE",
+   "key": "taylorlace",
+   "performers": [
+    "taylorlace"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:tvboo",
+   "name": "TVBOO",
+   "key": "tvboo",
+   "performers": [
+    "tvboo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:wax-motif",
+   "name": "WAX MOTIF",
+   "key": "wax-motif",
+   "performers": [
+    "wax-motif"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:westend",
+   "name": "WESTEND",
+   "key": "westend",
+   "performers": [
+    "westend"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:wuki",
+   "name": "WUKI",
+   "key": "wuki",
+   "performers": [
+    "wuki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:yokai",
+   "name": "YOKAI",
+   "key": "yokai",
+   "performers": [
+    "yokai"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:yookie",
+   "name": "YOOKIE",
+   "key": "yookie",
+   "performers": [
+    "yookie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "sunset-on-the-river-2023:myr",
+   "name": "MYR",
+   "key": "myr",
+   "performers": [
+    "myr"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dgspeaks.com",
+   "url": "https://dgspeaks.com/get-ready-to-groove-the-11th-annual-sunset-music-festival-is-here-2/",
+   "title": "Get Ready to Groove: The 11th Annual Sunset Music Festival is Here!",
+   "publisher": "DG Speaks",
+   "published": "2023-03-28",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "49e8d3c0fcb68f4bf6f7c649c7db2ebb79336deae56865f46546f1594ba31394",
+   "bytes": 3720
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://dgspeaks.com/get-ready-to-groove-the-11th-annual-sunset-music-festival-is-here-2/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "49e8d3c0fcb68f4bf6f7c649c7db2ebb79336deae56865f46546f1594ba31394"
+   }
+  ]
+ }
+}

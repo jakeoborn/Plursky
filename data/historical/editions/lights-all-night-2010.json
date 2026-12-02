@@ -1,0 +1,110 @@
+{
+ "id": "lights-all-night-2010",
+ "festivalId": "lights-all-night",
+ "name": "Lights All Night 2010",
+ "year": 2010,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-12-31",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lights-all-night-2010:ghostland-observatory",
+   "name": "Ghostland Observatory",
+   "key": "ghostland-observatory",
+   "performers": [
+    "ghostland-observatory"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2010:two-fresh",
+   "name": "Two Fresh",
+   "key": "two-fresh",
+   "performers": [
+    "two-fresh"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2010:archnemesis",
+   "name": "Archnemesis",
+   "key": "archnemesis",
+   "performers": [
+    "archnemesis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2010:gravity-feed",
+   "name": "Gravity Feed",
+   "key": "gravity-feed",
+   "performers": [
+    "gravity-feed"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2010:kool-dj-supa-mike",
+   "name": "Kool DJ Supa Mike",
+   "key": "kool-dj-supa-mike",
+   "performers": [
+    "kool-dj-supa-mike"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/article/lights-all-night-nye-in-dallas-ghostland-two-fresh-more",
+   "title": "“Lights All Night” NYE in Dallas: Ghostland, Two Fresh, & More",
+   "publisher": "JamBase",
+   "published": "2010-12-06",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "899b967ce01fbcc288acb3149de4b012dc618cd09e8d2770e2df12b8bb69ec26",
+   "bytes": 1479
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/article/lights-all-night-nye-in-dallas-ghostland-two-fresh-more",
+    "fetchedAt": "2026-12-02",
+    "sha256": "899b967ce01fbcc288acb3149de4b012dc618cd09e8d2770e2df12b8bb69ec26"
+   }
+  ]
+ }
+}

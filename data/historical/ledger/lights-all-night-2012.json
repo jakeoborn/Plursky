@@ -1,0 +1,45 @@
+{
+  "id": "lights-all-night-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "electronicmidwest.com",
+    "url": "https://electronicmidwest.com/news/dallas-nye-festival-lights-night-announces-2012-phase-lineup/",
+    "title": "Dallas NYE Festival, Lights All Night, announces 2012 phase one lineup",
+    "publisher": "Electronic Midwest",
+    "published": "2012-09-19",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "8b8a9eac1232bcf2d0d7d4f1eac3c7d08ff4365eccdc197fddf8eb43901f3bf1",
+    "bytes": 1639
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, Dec. 29",
+      "2": "Sun., Dec. 30",
+      "3": "New Year’s Eve, Dec. 31"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lights-all-night",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-12-29..2012-12-31",
+    "evidence": "http://electricghostpunk.blogspot.com/2013/01/new-years-eve-coverage-lights-all-night.html",
+    "published": "2013-01-29"
+  },
+  "note": "Phase-one lineup by day and stage announced 19 September 2012; later additions (Baauer, Herobust, Tritonal, Krewella and others) are not in it. Names kept as printed, including the typos 'Clavin Harris' and 'Minnensota'. Ticket paragraph trimmed from the saved text.",
+  "verified": {
+    "billings": 45,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "The Hanger",
+    "The Club @ LAN"
+  ],
+  "dropped": []
+}
