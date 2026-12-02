@@ -83,3 +83,12 @@ Jake approved reusing art for the 10 festivals that still showed letter tiles (P
 | `beyond-wonderland-midwest-2027.webp` | https://midwest.beyondwonderland.com/ | 2027 key-art background, no text; the site serves no photo. |
 | `lost-in-dreams-2027.webp` | https://www.lostindreamsfestival.com/ | Fireworks over the crowd (credit KNK). |
 | `wasteland-2027.webp` | https://www.wastelandfest.com/ | Lasers over the crowd (credit JAE). |
+
+## Last three letter-tile festivals (2026-12-01)
+Jake approved the same interim treatment for the three 2027 previews #650 left out. Same terms as the batch above: official sources, reuse not granted by the organisers. Cards 784x523 WebP q72, tiles 168x168 WebP q55.
+
+| File | Source page | What it shows |
+|---|---|---|
+| `veld-2027.webp` | https://veldmusicfestival.com/ | Right panel of the site's totems feature image: fans with a sign in front of the main stage. |
+| `ilesoniq-2027.webp` | https://ilesoniq.com/en | Home-page hero background, glowing mushroom key art with no text. Neither the site nor the festival's recent Instagram posts carry a usable festival photo. |
+| `wobbleland-2027.webp` | https://www.instagram.com/p/DdFK1XNyZOc/ | Cover frame of the festival's own post: stage, lasers and crowd. The post credits @Ojas.devanathan, @theafterhoursdigital and @changchangchaaaang. The site has only key art and a dated share card. |
