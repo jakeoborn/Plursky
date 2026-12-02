@@ -11,7 +11,8 @@
 //
 // Exits non-zero on the first failure.
 
-import { readFileSync, existsSync, readdirSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync, statfsSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
@@ -21,6 +22,24 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FESTIVAL_MODULES = readdirSync(join(ROOT, "data", "festivals"))
   .filter(f => f.endsWith(".js")).sort();
 const fail = m => { console.error(`\n✗ ${m}`); process.exit(1); };
+
+// ── Disk preflight ─────────────────────────────────────────────────────────
+// On 2026-12-01 a full disk made a later gate die with ENOSPC deep in the
+// run, which read like a flaky test rather than "the machine is full". Gates
+// write fixtures and browser profiles to the temp dir, so check both it and
+// the repo's volume up front and stop with one plain message.
+// VERIFY_MIN_FREE_GB overrides the floor (and lets the fail path be tested).
+{
+  const minGb = Number(process.env.VERIFY_MIN_FREE_GB ?? 2);
+  for (const dir of [...new Set([ROOT, tmpdir()])]) {
+    const s = statfsSync(dir);
+    const freeGb = (s.bavail * s.bsize) / 2 ** 30;
+    if (freeGb < minGb) {
+      fail(`Disk preflight: ${freeGb.toFixed(1)} GB free on the volume holding ${dir}; ` +
+        `verify needs at least ${minGb} GB. Free space first, or later gates fail with ENOSPC.`);
+    }
+  }
+}
 
 execFileSync(process.execPath, ["scripts/build-artist-photo-ledger.mjs", "--check"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-artist-photo-ledger.mjs"], { cwd: ROOT, stdio: "inherit" });
