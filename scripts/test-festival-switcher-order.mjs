@@ -121,6 +121,11 @@ check(!tbaWithDates.length, `TBA only for entries with no date at all: ${ids(tba
 const ups = real.filter((f, i) => phases[i] === "upcoming")
   .map(f => (_festivalEventDates(f.config) || {}).start || new Date(_festivalWindow(f.config).startMs).toISOString().slice(0, 10));
 check(ups.every((s, i) => i === 0 || ups[i - 1] <= s), `upcoming runs soonest first by printed date: ${ups.join(",")}`);
+// Every printed date the registry carries must parse, or the entry silently
+// sorts as TBA and its page loses JSON-LD and hotel dates. VELD 2027 shipped
+// as "Jul 30 – Aug 1, 2027" (a cross-month range needs the year on both ends).
+const unparsed = REG.filter(f => f.config.dates && !/\bTBA\b/.test(f.config.dates) && !_festivalEventDates(f.config));
+check(!unparsed.length, `printed dates the app can't read: ${unparsed.map(f => `${f.config.id} "${f.config.dates}"`).join(", ")}`);
 const count = p => phases.filter(x => x === p).length;
 
 console.log(`${checks - failed}/${checks} switcher-order checks passed ` +
