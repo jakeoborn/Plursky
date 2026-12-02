@@ -1,0 +1,41 @@
+{
+  "id": "bumbershoot-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "seattlemet.com",
+    "url": "https://www.seattlemet.com/arts-and-culture/the-full-lineup-of-bumbershoot-2011-june-2011/",
+    "title": "The Full Lineup of Bumbershoot 2011",
+    "publisher": "Seattle Met",
+    "published": "2011-06-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7b7af8311d01d46634e83d04f063a32427786c2b7da2822a00006aa6367dd187",
+    "bytes": 3131
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, September 3",
+      "2": "Sunday, September 4",
+      "3": "Monday, September 5"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-09-03..2011-09-05",
+    "evidence": "https://www.seattleweekly.com/2011/09/06/is-bumbershoot-still-a-historic-festival/",
+    "published": "2011-09-06"
+  },
+  "note": "The music lineup by day as announced on 1 June 2011; acts added or moved later (Big Boi and Kendrick Lamar among the additions) are not shown.",
+  "verified": {
+    "billings": 117,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

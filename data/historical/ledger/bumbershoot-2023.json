@@ -1,0 +1,40 @@
+{
+  "id": "bumbershoot-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "digitalmusicnews.com",
+    "url": "https://www.digitalmusicnews.com/2023/05/16/bumbershoot-daily-lineup-2023/",
+    "title": "Bumbershoot Announces Daily 2023 Lineup",
+    "publisher": "Digital Music News",
+    "published": "2023-05-16",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c2b79b6b3e8fbde692aa58c63c1efe1353ec563e0a0a17d808ca0e07205662a7",
+    "bytes": 4516
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, September 2",
+      "2": "Sunday, September 3"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-09-02..2023-09-03",
+    "evidence": "https://www.seattletimes.com/entertainment/music/review-revamped-bumbershoot-is-a-reassertion-of-seattles-identity/",
+    "published": "2023-09-04"
+  },
+  "note": "The daily music lineup as announced on 16 May 2023; acts added later (Warpaint, Bomba Estéreo's slot changes and others) are not shown.",
+  "verified": {
+    "billings": 68,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

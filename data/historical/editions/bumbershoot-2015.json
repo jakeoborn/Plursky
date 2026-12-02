@@ -1,0 +1,1160 @@
+{
+ "id": "bumbershoot-2015",
+ "festivalId": "bumbershoot",
+ "name": "Bumbershoot 2015",
+ "year": 2015,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-09-05",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2015-09-06",
+   "label": "Sunday"
+  },
+  {
+   "day": 3,
+   "date": "2015-09-07",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bumbershoot-2015:the-weeknd",
+   "name": "The Weeknd",
+   "key": "the-weeknd",
+   "performers": [
+    "the-weeknd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:chance-the-rapper",
+   "name": "Chance the Rapper",
+   "key": "chance-the-rapper",
+   "performers": [
+    "chance-the-rapper"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:cake",
+   "name": "Cake",
+   "key": "cake",
+   "performers": [
+    "cake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:flying-lotus",
+   "name": "Flying Lotus",
+   "key": "flying-lotus",
+   "performers": [
+    "flying-lotus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:fitz-and-the-tantrums",
+   "name": "Fitz and the Tantrums",
+   "key": "fitz-and-the-tantrums",
+   "performers": [
+    "fitz-and-the-tantrums"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:lindsey-stirling",
+   "name": "Lindsey Stirling",
+   "key": "lindsey-stirling",
+   "performers": [
+    "lindsey-stirling"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:jhene-aiko",
+   "name": "Jhené Aiko",
+   "key": "jhene-aiko",
+   "performers": [
+    "jhene-aiko"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:atmosphere",
+   "name": "Atmosphere",
+   "key": "atmosphere",
+   "performers": [
+    "atmosphere"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:the-airborne-toxic-event",
+   "name": "The Airborne Toxic Event",
+   "key": "the-airborne-toxic-event",
+   "performers": [
+    "the-airborne-toxic-event"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:keys-n-krates",
+   "name": "Keys N Krates",
+   "key": "keys-n-krates",
+   "performers": [
+    "keys-n-krates"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:babes-in-toyland",
+   "name": "Babes in Toyland",
+   "key": "babes-in-toyland",
+   "performers": [
+    "babes-in-toyland"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:kacey-musgraves",
+   "name": "Kacey Musgraves",
+   "key": "kacey-musgraves",
+   "performers": [
+    "kacey-musgraves"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:elephant-revival",
+   "name": "Elephant Revival",
+   "key": "elephant-revival",
+   "performers": [
+    "elephant-revival"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:rac-live",
+   "name": "Rac Live",
+   "key": "rac-live",
+   "performers": [
+    "rac-live"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:deep-creep",
+   "name": "Deep Creep",
+   "key": "deep-creep",
+   "performers": [
+    "deep-creep"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:jamestown-revival",
+   "name": "Jamestown Revival",
+   "key": "jamestown-revival",
+   "performers": [
+    "jamestown-revival"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:chris-stapleton",
+   "name": "Chris Stapleton",
+   "key": "chris-stapleton",
+   "performers": [
+    "chris-stapleton"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:the-white-buffalo",
+   "name": "The White Buffalo",
+   "key": "the-white-buffalo",
+   "performers": [
+    "the-white-buffalo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:ell-king",
+   "name": "Ell King",
+   "key": "ell-king",
+   "performers": [
+    "ell-king"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:phoebe-bridgers",
+   "name": "Phoebe Bridgers",
+   "key": "phoebe-bridgers",
+   "performers": [
+    "phoebe-bridgers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:on-an-on",
+   "name": "On an On",
+   "key": "on-an-on",
+   "performers": [
+    "on-an-on"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:raz-simone",
+   "name": "Raz Simone",
+   "key": "raz-simone",
+   "performers": [
+    "raz-simone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:lil-dicky",
+   "name": "Lil Dicky",
+   "key": "lil-dicky",
+   "performers": [
+    "lil-dicky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:soft-sleep",
+   "name": "Soft Sleep",
+   "key": "soft-sleep",
+   "performers": [
+    "soft-sleep"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:grace-love-and-the-true-loves",
+   "name": "Grace Love and the True Loves",
+   "key": "grace-love-and-the-true-loves",
+   "performers": [
+    "grace-love-and-the-true-loves"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:big-scary",
+   "name": "Big Scary",
+   "key": "big-scary",
+   "performers": [
+    "big-scary"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:motopony",
+   "name": "Motopony",
+   "key": "motopony",
+   "performers": [
+    "motopony"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:smokey-brights",
+   "name": "Smokey Brights",
+   "key": "smokey-brights",
+   "performers": [
+    "smokey-brights"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:k-flay",
+   "name": "K. Flay",
+   "key": "k-flay",
+   "performers": [
+    "k-flay"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:duke-evers",
+   "name": "Duke Evers",
+   "key": "duke-evers",
+   "performers": [
+    "duke-evers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:zach-van-lue",
+   "name": "Zach Van Lue",
+   "key": "zach-van-lue",
+   "performers": [
+    "zach-van-lue"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:faith-no-more",
+   "name": "Faith No More",
+   "key": "faith-no-more",
+   "performers": [
+    "faith-no-more"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:social-distortion",
+   "name": "Social Distortion",
+   "key": "social-distortion",
+   "performers": [
+    "social-distortion"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:brand-new",
+   "name": "Brand New",
+   "key": "brand-new",
+   "performers": [
+    "brand-new"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:neko-case",
+   "name": "Neko Case",
+   "key": "neko-case",
+   "performers": [
+    "neko-case"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:punch-brothers",
+   "name": "Punch Brothers",
+   "key": "punch-brothers",
+   "performers": [
+    "punch-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:the-melvins",
+   "name": "The Melvins",
+   "key": "the-melvins",
+   "performers": [
+    "the-melvins"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:paper-diamond",
+   "name": "Paper Diamond",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:lee-scratch-perry-and-subatomic-sound-system",
+   "name": "Lee “Scratch” Perry and Subatomic Sound System",
+   "key": "lee-scratch-perry-and-subatomic-sound-system",
+   "performers": [
+    "lee-scratch-perry-and-subatomic-sound-system"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:the-cave-singers",
+   "name": "The Cave Singers",
+   "key": "the-cave-singers",
+   "performers": [
+    "the-cave-singers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:classixx",
+   "name": "Classixx",
+   "key": "classixx",
+   "performers": [
+    "classixx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:dead-moon",
+   "name": "Dead Moon",
+   "key": "dead-moon",
+   "performers": [
+    "dead-moon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:nikki-lane",
+   "name": "Nikki Lane",
+   "key": "nikki-lane",
+   "performers": [
+    "nikki-lane"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:salva",
+   "name": "Salva",
+   "key": "salva",
+   "performers": [
+    "salva"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:moon-hooch",
+   "name": "Moon Hooch",
+   "key": "moon-hooch",
+   "performers": [
+    "moon-hooch"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:mikal-cronin",
+   "name": "Mikal Cronin",
+   "key": "mikal-cronin",
+   "performers": [
+    "mikal-cronin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:fox-and-the-law",
+   "name": "Fox and the Law",
+   "key": "fox-and-the-law",
+   "performers": [
+    "fox-and-the-law"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:isreal-nash",
+   "name": "Isreal Nash",
+   "key": "isreal-nash",
+   "performers": [
+    "isreal-nash"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:chimurenga-renaissance",
+   "name": "Chimurenga Renaissance",
+   "key": "chimurenga-renaissance",
+   "performers": [
+    "chimurenga-renaissance"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:unlikely-friends",
+   "name": "Unlikely Friends",
+   "key": "unlikely-friends",
+   "performers": [
+    "unlikely-friends"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:hibou",
+   "name": "Hibou",
+   "key": "hibou",
+   "performers": [
+    "hibou"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:cambodian-space-project",
+   "name": "Cambodian Space Project",
+   "key": "cambodian-space-project",
+   "performers": [
+    "cambodian-space-project"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:constant-lovers",
+   "name": "Constant Lovers",
+   "key": "constant-lovers",
+   "performers": [
+    "constant-lovers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:the-fame-riot",
+   "name": "The Fame Riot",
+   "key": "the-fame-riot",
+   "performers": [
+    "the-fame-riot"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:tracksuit-wedding",
+   "name": "Tracksuit Wedding",
+   "key": "tracksuit-wedding",
+   "performers": [
+    "tracksuit-wedding"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:jaden-carlson-band",
+   "name": "Jaden Carlson Band",
+   "key": "jaden-carlson-band",
+   "performers": [
+    "jaden-carlson-band"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:ellie-goulding",
+   "name": "Ellie Goulding",
+   "key": "ellie-goulding",
+   "performers": [
+    "ellie-goulding"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:hozier",
+   "name": "Hozier",
+   "key": "hozier",
+   "performers": [
+    "hozier"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:ben-harper-and-the-innocent-criminals",
+   "name": "Ben Harper and the Innocent Criminals",
+   "key": "ben-harper-and-the-innocent-criminals",
+   "performers": [
+    "ben-harper-and-the-innocent-criminals"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:brandon-flowers",
+   "name": "Brandon Flowers",
+   "key": "brandon-flowers",
+   "performers": [
+    "brandon-flowers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:devotchka",
+   "name": "Devotchka",
+   "key": "devotchka",
+   "performers": [
+    "devotchka"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:peaches",
+   "name": "Peaches",
+   "key": "peaches",
+   "performers": [
+    "peaches"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:minus-the-bear",
+   "name": "Minus the Bear",
+   "key": "minus-the-bear",
+   "performers": [
+    "minus-the-bear"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:big-data",
+   "name": "Big Data",
+   "key": "big-data",
+   "performers": [
+    "big-data"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:the-floozies",
+   "name": "The Floozies",
+   "key": "the-floozies",
+   "performers": [
+    "the-floozies"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:hey-marseilles",
+   "name": "Hey Marseilles",
+   "key": "hey-marseilles",
+   "performers": [
+    "hey-marseilles"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:b-rns",
+   "name": "Børns",
+   "key": "b-rns",
+   "performers": [
+    "b-rns"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:emancipator",
+   "name": "Emancipator",
+   "key": "emancipator",
+   "performers": [
+    "emancipator"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:nahko-and-medicine-for-the-people",
+   "name": "Nahko and Medicine for the People",
+   "key": "nahko-and-medicine-for-the-people",
+   "performers": [
+    "nahko-and-medicine-for-the-people"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:kris-orlowski",
+   "name": "Kris Orlowski",
+   "key": "kris-orlowski",
+   "performers": [
+    "kris-orlowski"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:nacho-picasso",
+   "name": "Nacho Picasso",
+   "key": "nacho-picasso",
+   "performers": [
+    "nacho-picasso"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:colony-house",
+   "name": "Colony House",
+   "key": "colony-house",
+   "performers": [
+    "colony-house"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:finish-ticket",
+   "name": "Finish Ticket",
+   "key": "finish-ticket",
+   "performers": [
+    "finish-ticket"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:the-grizzled-mighty",
+   "name": "The Grizzled Mighty",
+   "key": "the-grizzled-mighty",
+   "performers": [
+    "the-grizzled-mighty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:nathaniel-rateliff-and-the-night-sweats",
+   "name": "Nathaniel Rateliff and the Night Sweats",
+   "key": "nathaniel-rateliff-and-the-night-sweats",
+   "performers": [
+    "nathaniel-rateliff-and-the-night-sweats"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:brothers-from-another",
+   "name": "Brothers From Another",
+   "key": "brothers-from-another",
+   "performers": [
+    "brothers-from-another"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:dave-b",
+   "name": "Dave B",
+   "key": "dave-b",
+   "performers": [
+    "dave-b"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:bread-and-butter",
+   "name": "Bread and Butter",
+   "key": "bread-and-butter",
+   "performers": [
+    "bread-and-butter"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:lonesome-shack",
+   "name": "Lonesome Shack",
+   "key": "lonesome-shack",
+   "performers": [
+    "lonesome-shack"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2015:sisters",
+   "name": "Sisters",
+   "key": "sisters",
+   "performers": [
+    "sisters"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "seattlemet.com",
+   "url": "https://www.seattlemet.com/arts-and-culture/bumbershoot-2015-features-elle-goulding-faith-no-more-and-the-weeknd-april-2015/",
+   "title": "Bumbershoot 2015 Features Ellie Goulding, Faith No More, and the Weeknd",
+   "publisher": "Seattle Met",
+   "published": "2015-04-29",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "cb69456bc0c9835a29b73232b8975e2ab2bd0b5b2c62cd7e18d92846049b3240",
+   "bytes": 3280
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.seattlemet.com/arts-and-culture/bumbershoot-2015-features-elle-goulding-faith-no-more-and-the-weeknd-april-2015/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "cb69456bc0c9835a29b73232b8975e2ab2bd0b5b2c62cd7e18d92846049b3240"
+   }
+  ]
+ }
+}

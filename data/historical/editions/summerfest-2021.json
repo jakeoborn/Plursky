@@ -1,0 +1,6678 @@
+{
+ "id": "summerfest-2021",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2021",
+ "year": 2021,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-09-02",
+   "label": "Weekend 1 · Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2021-09-03",
+   "label": "Weekend 1 · Friday"
+  },
+  {
+   "day": 3,
+   "date": "2021-09-04",
+   "label": "Weekend 1 · Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2021-09-09",
+   "label": "Weekend 2 · Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2021-09-10",
+   "label": "Weekend 2 · Friday"
+  },
+  {
+   "day": 6,
+   "date": "2021-09-11",
+   "label": "Weekend 2 · Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2021-09-16",
+   "label": "Weekend 3 · Thursday"
+  },
+  {
+   "day": 8,
+   "date": "2021-09-17",
+   "label": "Weekend 3 · Friday"
+  },
+  {
+   "day": 9,
+   "date": "2021-09-18",
+   "label": "Weekend 3 · Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "summerfest-2021:american-family-insurance-amphitheater",
+   "name": "American Family Insurance Amphitheater"
+  },
+  {
+   "id": "summerfest-2021:bmo-harris-pavilion",
+   "name": "BMO Harris Pavilion"
+  },
+  {
+   "id": "summerfest-2021:briggs-and-stratton-big-backyard",
+   "name": "Briggs & Stratton Big Backyard"
+  },
+  {
+   "id": "summerfest-2021:generac-power-stage",
+   "name": "Generac Power Stage"
+  },
+  {
+   "id": "summerfest-2021:jojo-s-martini-lounge",
+   "name": "JoJo’s Martini Lounge"
+  },
+  {
+   "id": "summerfest-2021:johnson-controls-world-soundstage",
+   "name": "Johnson Controls World Soundstage"
+  },
+  {
+   "id": "summerfest-2021:klement-s-sausage-and-beer-garden",
+   "name": "Klement’s Sausage & Beer Garden"
+  },
+  {
+   "id": "summerfest-2021:miller-lite-oasis",
+   "name": "Miller Lite Oasis"
+  },
+  {
+   "id": "summerfest-2021:uline-warehouse",
+   "name": "Uline Warehouse"
+  },
+  {
+   "id": "summerfest-2021:uscellular-connection-stage",
+   "name": "UScellular Connection Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "summerfest-2021:luke-bryan",
+   "name": "Luke Bryan",
+   "key": "luke-bryan",
+   "performers": [
+    "luke-bryan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dylan-scott",
+   "name": "Dylan Scott",
+   "key": "dylan-scott",
+   "performers": [
+    "dylan-scott"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:starlifter-usaf-band-of-mid-america",
+   "name": "Starlifter – USAF Band Of Mid-America",
+   "key": "starlifter-usaf-band-of-mid-america",
+   "performers": [
+    "starlifter-usaf-band-of-mid-america"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:riley-s-l-a-guns",
+   "name": "Riley’s L.A. Guns",
+   "key": "riley-s-l-a-guns",
+   "performers": [
+    "riley-s-l-a-guns"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:vixen",
+   "name": "Vixen",
+   "key": "vixen",
+   "performers": [
+    "vixen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bad-boy",
+   "name": "Bad Boy",
+   "key": "bad-boy",
+   "performers": [
+    "bad-boy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:reo-speedwagon",
+   "name": "REO Speedwagon",
+   "key": "reo-speedwagon",
+   "performers": [
+    "reo-speedwagon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:alex-wilson-band",
+   "name": "Alex Wilson Band",
+   "key": "alex-wilson-band",
+   "performers": [
+    "alex-wilson-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:reverend-raven-and-the-chain-smokin-alter-boys-ft-westside-andy",
+   "name": "Reverend Raven & The Chain Smokin’ Alter Boys ft. Westside Andy",
+   "key": "reverend-raven-and-the-chain-smokin-alter-boys-ft-westside-andy",
+   "performers": [
+    "reverend-raven-and-the-chain-smokin-alter-boys-ft-westside-andy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ozomatli",
+   "name": "Ozomatli",
+   "key": "ozomatli",
+   "performers": [
+    "ozomatli"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:almighty-vinyl",
+   "name": "Almighty Vinyl",
+   "key": "almighty-vinyl",
+   "performers": [
+    "almighty-vinyl"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kix",
+   "name": "KIX",
+   "key": "kix",
+   "performers": [
+    "kix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:queensryche",
+   "name": "Queensrÿche",
+   "key": "queensryche",
+   "performers": [
+    "queensryche"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:listening-party",
+   "name": "Listening Party",
+   "key": "listening-party",
+   "performers": [
+    "listening-party"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sacred",
+   "name": "SACRED",
+   "key": "sacred",
+   "performers": [
+    "sacred"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kennyhoopla",
+   "name": "KennyHoopla",
+   "key": "kennyhoopla",
+   "performers": [
+    "kennyhoopla"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:almost-monday",
+   "name": "Almost Monday",
+   "key": "almost-monday",
+   "performers": [
+    "almost-monday"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:miloe",
+   "name": "Miloe",
+   "key": "miloe",
+   "performers": [
+    "miloe"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:cold-war-kids",
+   "name": "Cold War Kids",
+   "key": "cold-war-kids",
+   "performers": [
+    "cold-war-kids"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:alyssia-dominquez",
+   "name": "Alyssia Dominquez",
+   "key": "alyssia-dominquez",
+   "performers": [
+    "alyssia-dominquez"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:geoff-landon-and-friends",
+   "name": "Geoff Landon And Friends",
+   "key": "geoff-landon-and-friends",
+   "performers": [
+    "geoff-landon-and-friends"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-cougars",
+   "name": "The Cougars",
+   "key": "the-cougars",
+   "performers": [
+    "the-cougars"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-imaginaries",
+   "name": "The Imaginaries",
+   "key": "the-imaginaries",
+   "performers": [
+    "the-imaginaries"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-wildwoods",
+   "name": "The Wildwoods",
+   "key": "the-wildwoods",
+   "performers": [
+    "the-wildwoods"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:phangs",
+   "name": "PHANGS",
+   "key": "phangs",
+   "performers": [
+    "phangs"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:emily-blue",
+   "name": "Emily Blue",
+   "key": "emily-blue",
+   "performers": [
+    "emily-blue"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:you-win",
+   "name": "You Win !!!",
+   "key": "you-win",
+   "performers": [
+    "you-win"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:foushee",
+   "name": "Fousheé",
+   "key": "foushee",
+   "performers": [
+    "foushee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-bizzon",
+   "name": "DJ Bizzon",
+   "key": "dj-bizzon",
+   "performers": [
+    "dj-bizzon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-whyte-nite",
+   "name": "DJ Whyte Nite",
+   "key": "dj-whyte-nite",
+   "performers": [
+    "dj-whyte-nite"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:barb-stephan-and-peter-mac",
+   "name": "Barb Stephan And Peter Mac",
+   "key": "barb-stephan-and-peter-mac",
+   "performers": [
+    "barb-stephan-and-peter-mac"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:frogwater",
+   "name": "Frogwater",
+   "key": "frogwater",
+   "performers": [
+    "frogwater"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:spike-and-april",
+   "name": "Spike And April",
+   "key": "spike-and-april",
+   "performers": [
+    "spike-and-april"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:robin-pluer-and-the-r-and-b-coquettes",
+   "name": "Robin Pluer And The R&B Coquettes",
+   "key": "robin-pluer-and-the-r-and-b-coquettes",
+   "performers": [
+    "robin-pluer-and-the-r-and-b-coquettes"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:superfly",
+   "name": "Superfly",
+   "key": "superfly",
+   "performers": [
+    "superfly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:crystal-knives",
+   "name": "Crystal Knives",
+   "key": "crystal-knives",
+   "performers": [
+    "crystal-knives"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:missio",
+   "name": "MISSIO",
+   "key": "missio",
+   "performers": [
+    "missio"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:phantoms",
+   "name": "Phantoms",
+   "key": "phantoms",
+   "performers": [
+    "phantoms"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jai-wolf",
+   "name": "Jai Wolf",
+   "key": "jai-wolf",
+   "performers": [
+    "jai-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:big-wild",
+   "name": "Big Wild",
+   "key": "big-wild",
+   "performers": [
+    "big-wild"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:early-james",
+   "name": "Early James",
+   "key": "early-james",
+   "performers": [
+    "early-james"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:robert-randolph-and-the-family-band",
+   "name": "Robert Randolph And The Family Band",
+   "key": "robert-randolph-and-the-family-band",
+   "performers": [
+    "robert-randolph-and-the-family-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:steepwater-band",
+   "name": "Steepwater Band",
+   "key": "steepwater-band",
+   "performers": [
+    "steepwater-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jackie-venson",
+   "name": "Jackie Venson",
+   "key": "jackie-venson",
+   "performers": [
+    "jackie-venson"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:blackberry-smoke",
+   "name": "Blackberry Smoke",
+   "key": "blackberry-smoke",
+   "performers": [
+    "blackberry-smoke"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:v-funk",
+   "name": "V-Funk",
+   "key": "v-funk",
+   "performers": [
+    "v-funk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:christopher-s-project",
+   "name": "Christopher’s Project",
+   "key": "christopher-s-project",
+   "performers": [
+    "christopher-s-project"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:third-coast-bluegrass",
+   "name": "Third Coast Bluegrass",
+   "key": "third-coast-bluegrass",
+   "performers": [
+    "third-coast-bluegrass"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kurtis-blow",
+   "name": "Kurtis Blow",
+   "key": "kurtis-blow",
+   "performers": [
+    "kurtis-blow"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:brandis-frater-a-k-a-mr-new-york",
+   "name": "Brandis Frater a.k.a. Mr. New York",
+   "key": "brandis-frater-a-k-a-mr-new-york",
+   "performers": [
+    "brandis-frater-a-k-a-mr-new-york"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:unusual-demont",
+   "name": "Unusual Demont",
+   "key": "unusual-demont",
+   "performers": [
+    "unusual-demont"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:joe-jordan-and-the-soul-trio",
+   "name": "Joe Jordan And The Soul Trio",
+   "key": "joe-jordan-and-the-soul-trio",
+   "performers": [
+    "joe-jordan-and-the-soul-trio"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:t-pain",
+   "name": "T-Pain",
+   "key": "t-pain",
+   "performers": [
+    "t-pain"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:chance-the-rapper",
+   "name": "Chance The Rapper",
+   "key": "chance-the-rapper",
+   "performers": [
+    "chance-the-rapper"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:24kgoldn",
+   "name": "24kGoldn",
+   "key": "24kgoldn",
+   "performers": [
+    "24kgoldn"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:teezo-touchdown",
+   "name": "Teezo Touchdown",
+   "key": "teezo-touchdown",
+   "performers": [
+    "teezo-touchdown"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-oreo",
+   "name": "DJ Oreo",
+   "key": "dj-oreo",
+   "performers": [
+    "dj-oreo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:respect-a-tribute-to-the-queen-of-soul",
+   "name": "Respect! A Tribute To The Queen Of Soul",
+   "key": "respect-a-tribute-to-the-queen-of-soul",
+   "performers": [
+    "respect-a-tribute-to-the-queen-of-soul"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:yola",
+   "name": "Yola",
+   "key": "yola",
+   "performers": [
+    "yola"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sky-mccreery",
+   "name": "Sky McCreery",
+   "key": "sky-mccreery",
+   "performers": [
+    "sky-mccreery"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:abby-jeanne",
+   "name": "Abby Jeanne",
+   "key": "abby-jeanne",
+   "performers": [
+    "abby-jeanne"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:leon-bridges",
+   "name": "Leon Bridges",
+   "key": "leon-bridges",
+   "performers": [
+    "leon-bridges"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:craig-omick-s-third-coast-grooves",
+   "name": "Craig Omick’s Third Coast Grooves",
+   "key": "craig-omick-s-third-coast-grooves",
+   "performers": [
+    "craig-omick-s-third-coast-grooves"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-first-wave",
+   "name": "The First Wave",
+   "key": "the-first-wave",
+   "performers": [
+    "the-first-wave"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:primary",
+   "name": "PriMary",
+   "key": "primary",
+   "performers": [
+    "primary"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:annabella-s-bow-wow-wow",
+   "name": "Annabella’s Bow Wow Wow",
+   "key": "annabella-s-bow-wow-wow",
+   "performers": [
+    "annabella-s-bow-wow-wow"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:men-without-hats",
+   "name": "Men Without Hats",
+   "key": "men-without-hats",
+   "performers": [
+    "men-without-hats"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:berlin",
+   "name": "Berlin",
+   "key": "berlin",
+   "performers": [
+    "berlin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:heaven-and-hell",
+   "name": "Heaven & Hell",
+   "key": "heaven-and-hell",
+   "performers": [
+    "heaven-and-hell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:big-bang-theory",
+   "name": "Big Bang Theory",
+   "key": "big-bang-theory",
+   "performers": [
+    "big-bang-theory"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:better-than-ezra",
+   "name": "Better Than Ezra",
+   "key": "better-than-ezra",
+   "performers": [
+    "better-than-ezra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:american-bandit",
+   "name": "American Bandit",
+   "key": "american-bandit",
+   "performers": [
+    "american-bandit"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:spirit-box",
+   "name": "Spirit Box",
+   "key": "spirit-box",
+   "performers": [
+    "spirit-box"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:falling-in-reverse",
+   "name": "Falling In Reverse",
+   "key": "falling-in-reverse",
+   "performers": [
+    "falling-in-reverse"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:scott-meissner",
+   "name": "Scott Meissner",
+   "key": "scott-meissner",
+   "performers": [
+    "scott-meissner"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-playlist",
+   "name": "The Playlist",
+   "key": "the-playlist",
+   "performers": [
+    "the-playlist"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-lovemonkeys",
+   "name": "The LoveMonkeys",
+   "key": "the-lovemonkeys",
+   "performers": [
+    "the-lovemonkeys"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:running-in-rain",
+   "name": "Running In Rain",
+   "key": "running-in-rain",
+   "performers": [
+    "running-in-rain"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:alley-katz",
+   "name": "Alley Katz",
+   "key": "alley-katz",
+   "performers": [
+    "alley-katz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:vegan-steakhouse",
+   "name": "Vegan Steakhouse",
+   "key": "vegan-steakhouse",
+   "performers": [
+    "vegan-steakhouse"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:you-got-the-message",
+   "name": "You Got The Message",
+   "key": "you-got-the-message",
+   "performers": [
+    "you-got-the-message"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:what-we-once-had",
+   "name": "What We Once Had",
+   "key": "what-we-once-had",
+   "performers": [
+    "what-we-once-had"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:flying-fuzz",
+   "name": "Flying Fuzz",
+   "key": "flying-fuzz",
+   "performers": [
+    "flying-fuzz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    },
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:skylar-love",
+   "name": "Skylar Love",
+   "key": "skylar-love",
+   "performers": [
+    "skylar-love"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:emmett-mulrooney",
+   "name": "Emmett Mulrooney",
+   "key": "emmett-mulrooney",
+   "performers": [
+    "emmett-mulrooney"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:lo-st",
+   "name": "LO/ST",
+   "key": "lo-st",
+   "performers": [
+    "lo-st"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:victoria-canal",
+   "name": "Victoria Canal",
+   "key": "victoria-canal",
+   "performers": [
+    "victoria-canal"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:guster",
+   "name": "Guster",
+   "key": "guster",
+   "performers": [
+    "guster"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-e-rich",
+   "name": "DJ E.Rich",
+   "key": "dj-e-rich",
+   "performers": [
+    "dj-e-rich"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:annie-b-and-jahmes",
+   "name": "Annie B & Jahmes",
+   "key": "annie-b-and-jahmes",
+   "performers": [
+    "annie-b-and-jahmes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:funky-chemist",
+   "name": "Funky Chemist",
+   "key": "funky-chemist",
+   "performers": [
+    "funky-chemist"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:pete-nuemer",
+   "name": "Pete Nuemer",
+   "key": "pete-nuemer",
+   "performers": [
+    "pete-nuemer"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:brian-dale-band",
+   "name": "Brian Dale Band",
+   "key": "brian-dale-band",
+   "performers": [
+    "brian-dale-band"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:rocket-cat",
+   "name": "Rocket Cat",
+   "key": "rocket-cat",
+   "performers": [
+    "rocket-cat"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:johnny-fury-band",
+   "name": "Johnny Fury Band",
+   "key": "johnny-fury-band",
+   "performers": [
+    "johnny-fury-band"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:grace-weber",
+   "name": "Grace Weber",
+   "key": "grace-weber",
+   "performers": [
+    "grace-weber"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:taylor-bennett",
+   "name": "Taylor Bennett",
+   "key": "taylor-bennett",
+   "performers": [
+    "taylor-bennett"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-stevie-j",
+   "name": "DJ Stevie J",
+   "key": "dj-stevie-j",
+   "performers": [
+    "dj-stevie-j"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-shawna",
+   "name": "DJ Shawna",
+   "key": "dj-shawna",
+   "performers": [
+    "dj-shawna"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    },
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:vo-williams",
+   "name": "Vo Williams",
+   "key": "vo-williams",
+   "performers": [
+    "vo-williams"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-diesel",
+   "name": "DJ Diesel",
+   "key": "dj-diesel",
+   "performers": [
+    "dj-diesel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:11-one-louder",
+   "name": "11.One Louder",
+   "key": "11-one-louder",
+   "performers": [
+    "11-one-louder"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kb-and-the-dungarees",
+   "name": "KB & The Dungarees",
+   "key": "kb-and-the-dungarees",
+   "performers": [
+    "kb-and-the-dungarees"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:north-coast-orchestra",
+   "name": "North Coast Orchestra",
+   "key": "north-coast-orchestra",
+   "performers": [
+    "north-coast-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:night-ranger",
+   "name": "Night Ranger",
+   "key": "night-ranger",
+   "performers": [
+    "night-ranger"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jay-stulo",
+   "name": "Jay Stulo",
+   "key": "jay-stulo",
+   "performers": [
+    "jay-stulo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-velveetatones",
+   "name": "The Velveetatones",
+   "key": "the-velveetatones",
+   "performers": [
+    "the-velveetatones"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tenille-arts",
+   "name": "Tenille Arts",
+   "key": "tenille-arts",
+   "performers": [
+    "tenille-arts"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:king-calaway",
+   "name": "King Calaway",
+   "key": "king-calaway",
+   "performers": [
+    "king-calaway"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:reyna-roberts",
+   "name": "Reyna Roberts",
+   "key": "reyna-roberts",
+   "performers": [
+    "reyna-roberts"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:chris-janson",
+   "name": "Chris Janson",
+   "key": "chris-janson",
+   "performers": [
+    "chris-janson"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:twenty-one-pilots",
+   "name": "Twenty One Pilots",
+   "key": "twenty-one-pilots",
+   "performers": [
+    "twenty-one-pilots"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:mob-rich",
+   "name": "Mob Rich",
+   "key": "mob-rich",
+   "performers": [
+    "mob-rich"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bobby-way-and-the-fabulous-wayouts",
+   "name": "Bobby Way And The Fabulous Wayouts",
+   "key": "bobby-way-and-the-fabulous-wayouts",
+   "performers": [
+    "bobby-way-and-the-fabulous-wayouts"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:john-waite",
+   "name": "John Waite",
+   "key": "john-waite",
+   "performers": [
+    "john-waite"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bad-medicine",
+   "name": "Bad Medicine",
+   "key": "bad-medicine",
+   "performers": [
+    "bad-medicine"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:steely-dane",
+   "name": "Steely Dane",
+   "key": "steely-dane",
+   "performers": [
+    "steely-dane"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:styx",
+   "name": "STYX",
+   "key": "styx",
+   "performers": [
+    "styx"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:eric-look-band",
+   "name": "Eric Look Band",
+   "key": "eric-look-band",
+   "performers": [
+    "eric-look-band"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-incorruptibles",
+   "name": "The Incorruptibles",
+   "key": "the-incorruptibles",
+   "performers": [
+    "the-incorruptibles"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:willy-porter",
+   "name": "Willy Porter",
+   "key": "willy-porter",
+   "performers": [
+    "willy-porter"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:pat-mccurdy",
+   "name": "Pat McCurdy",
+   "key": "pat-mccurdy",
+   "performers": [
+    "pat-mccurdy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:harper-and-midwest-kind",
+   "name": "Harper And Midwest Kind",
+   "key": "harper-and-midwest-kind",
+   "performers": [
+    "harper-and-midwest-kind"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:shaggy",
+   "name": "Shaggy",
+   "key": "shaggy",
+   "performers": [
+    "shaggy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:black-star-drum-line",
+   "name": "Black Star Drum Line",
+   "key": "black-star-drum-line",
+   "performers": [
+    "black-star-drum-line"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:eve-6",
+   "name": "Eve 6",
+   "key": "eve-6",
+   "performers": [
+    "eve-6"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:avenues",
+   "name": "Avenues",
+   "key": "avenues",
+   "performers": [
+    "avenues"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:city-of-the-weak",
+   "name": "City Of The Weak",
+   "key": "city-of-the-weak",
+   "performers": [
+    "city-of-the-weak"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:spanish-love-songs",
+   "name": "Spanish Love Songs",
+   "key": "spanish-love-songs",
+   "performers": [
+    "spanish-love-songs"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:rise-against",
+   "name": "Rise Against",
+   "key": "rise-against",
+   "performers": [
+    "rise-against"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ben-stueve",
+   "name": "Ben Stueve",
+   "key": "ben-stueve",
+   "performers": [
+    "ben-stueve"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:grooveline",
+   "name": "GrooveLine",
+   "key": "grooveline",
+   "performers": [
+    "grooveline"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-toys",
+   "name": "The Toys",
+   "key": "the-toys",
+   "performers": [
+    "the-toys"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-recovery",
+   "name": "The Recovery",
+   "key": "the-recovery",
+   "performers": [
+    "the-recovery"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-public",
+   "name": "The Public",
+   "key": "the-public",
+   "performers": [
+    "the-public"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-main-characters",
+   "name": "The Main Characters",
+   "key": "the-main-characters",
+   "performers": [
+    "the-main-characters"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:just-jonas",
+   "name": "Just Jonas",
+   "key": "just-jonas",
+   "performers": [
+    "just-jonas"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:venganza",
+   "name": "Venganza",
+   "key": "venganza",
+   "performers": [
+    "venganza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sugar-high",
+   "name": "Sugar High",
+   "key": "sugar-high",
+   "performers": [
+    "sugar-high"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tommy-odetto",
+   "name": "Tommy Odetto",
+   "key": "tommy-odetto",
+   "performers": [
+    "tommy-odetto"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:vella",
+   "name": "Vella",
+   "key": "vella",
+   "performers": [
+    "vella"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tyler-boone",
+   "name": "Tyler Boone",
+   "key": "tyler-boone",
+   "performers": [
+    "tyler-boone"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jd-mcpherson",
+   "name": "JD McPherson",
+   "key": "jd-mcpherson",
+   "performers": [
+    "jd-mcpherson"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:drive-by-truckers",
+   "name": "Drive By Truckers",
+   "key": "drive-by-truckers",
+   "performers": [
+    "drive-by-truckers"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:moses",
+   "name": "Moses",
+   "key": "moses",
+   "performers": [
+    "moses"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:peter-pancake",
+   "name": "Peter Pancake",
+   "key": "peter-pancake",
+   "performers": [
+    "peter-pancake"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:mc-smith-and-john-minard",
+   "name": "MC Smith & John Minard",
+   "key": "mc-smith-and-john-minard",
+   "performers": [
+    "mc-smith-and-john-minard"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:cache-milwaukee",
+   "name": "Cache Milwaukee",
+   "key": "cache-milwaukee",
+   "performers": [
+    "cache-milwaukee"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:harmonious-wail",
+   "name": "Harmonious Wail",
+   "key": "harmonious-wail",
+   "performers": [
+    "harmonious-wail"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:senri-oe",
+   "name": "Senri Oe",
+   "key": "senri-oe",
+   "performers": [
+    "senri-oe"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:left-on-sunset",
+   "name": "Left On Sunset",
+   "key": "left-on-sunset",
+   "performers": [
+    "left-on-sunset"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:cannons",
+   "name": "Cannons",
+   "key": "cannons",
+   "performers": [
+    "cannons"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:gilligan-moss",
+   "name": "Gilligan Moss",
+   "key": "gilligan-moss",
+   "performers": [
+    "gilligan-moss"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-gemini-gilly",
+   "name": "DJ Gemini Gilly",
+   "key": "dj-gemini-gilly",
+   "performers": [
+    "dj-gemini-gilly"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    },
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:zed-kenzo",
+   "name": "Zed Kenzo",
+   "key": "zed-kenzo",
+   "performers": [
+    "zed-kenzo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:flo-rida",
+   "name": "Flo Rida",
+   "key": "flo-rida",
+   "performers": [
+    "flo-rida"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:past-curfew",
+   "name": "Past Curfew",
+   "key": "past-curfew",
+   "performers": [
+    "past-curfew"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bel-airs",
+   "name": "Bel Airs",
+   "key": "bel-airs",
+   "performers": [
+    "bel-airs"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:substitute-tales-from-the-who",
+   "name": "Substitute: Tales From The Who",
+   "key": "substitute-tales-from-the-who",
+   "performers": [
+    "substitute-tales-from-the-who"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:shinyribs",
+   "name": "Shinyribs",
+   "key": "shinyribs",
+   "performers": [
+    "shinyribs"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:black-belt-theatre",
+   "name": "Black Belt Theatre",
+   "key": "black-belt-theatre",
+   "performers": [
+    "black-belt-theatre"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:vince-neil-of-motley-crue",
+   "name": "Vince Neil of Mötley Crüe",
+   "key": "vince-neil-of-motley-crue",
+   "performers": [
+    "vince-neil-of-motley-crue"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jonny-t-bird-and-the-mps",
+   "name": "Jonny T-Bird & The MPs",
+   "key": "jonny-t-bird-and-the-mps",
+   "performers": [
+    "jonny-t-bird-and-the-mps"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ken-saydak-band",
+   "name": "Ken Saydak Band",
+   "key": "ken-saydak-band",
+   "performers": [
+    "ken-saydak-band"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:blanco-brown",
+   "name": "Blanco Brown",
+   "key": "blanco-brown",
+   "performers": [
+    "blanco-brown"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:chayce-beckham",
+   "name": "Chayce Beckham",
+   "key": "chayce-beckham",
+   "performers": [
+    "chayce-beckham"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:yung-bleu",
+   "name": "Yung Bleu",
+   "key": "yung-bleu",
+   "performers": [
+    "yung-bleu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:chris-stapleton",
+   "name": "Chris Stapleton",
+   "key": "chris-stapleton",
+   "performers": [
+    "chris-stapleton"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sheryl-crow",
+   "name": "Sheryl Crow",
+   "key": "sheryl-crow",
+   "performers": [
+    "sheryl-crow"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:boomer-nation",
+   "name": "Boomer Nation",
+   "key": "boomer-nation",
+   "performers": [
+    "boomer-nation"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:soul-asylum",
+   "name": "Soul Asylum",
+   "key": "soul-asylum",
+   "performers": [
+    "soul-asylum"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-whiskeybelles",
+   "name": "The WhiskeyBelles",
+   "key": "the-whiskeybelles",
+   "performers": [
+    "the-whiskeybelles"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ronnie-nyles",
+   "name": "Ronnie Nyles",
+   "key": "ronnie-nyles",
+   "performers": [
+    "ronnie-nyles"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:joan-jett-and-the-blackhearts",
+   "name": "Joan Jett And The Blackhearts",
+   "key": "joan-jett-and-the-blackhearts",
+   "performers": [
+    "joan-jett-and-the-blackhearts"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:los-3-amigos",
+   "name": "Los 3 Amigos",
+   "key": "los-3-amigos",
+   "performers": [
+    "los-3-amigos"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:abraxas",
+   "name": "Abraxas",
+   "key": "abraxas",
+   "performers": [
+    "abraxas"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:third-world",
+   "name": "Third World",
+   "key": "third-world",
+   "performers": [
+    "third-world"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:victor-manuel-campos",
+   "name": "Victor Manuel Campos",
+   "key": "victor-manuel-campos",
+   "performers": [
+    "victor-manuel-campos"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:j-torres",
+   "name": "J. Torres",
+   "key": "j-torres",
+   "performers": [
+    "j-torres"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:el-gran-combo",
+   "name": "El Gran Combo",
+   "key": "el-gran-combo",
+   "performers": [
+    "el-gran-combo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-blues-disciples",
+   "name": "The Blues Disciples",
+   "key": "the-blues-disciples",
+   "performers": [
+    "the-blues-disciples"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:leroy-airmaster-with-junior-brantley",
+   "name": "Leroy Airmaster With Junior Brantley",
+   "key": "leroy-airmaster-with-junior-brantley",
+   "performers": [
+    "leroy-airmaster-with-junior-brantley"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-jazzy-jeff",
+   "name": "DJ Jazzy Jeff",
+   "key": "dj-jazzy-jeff",
+   "performers": [
+    "dj-jazzy-jeff"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:niko-rubio",
+   "name": "Niko Rubio",
+   "key": "niko-rubio",
+   "performers": [
+    "niko-rubio"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tai-verdes",
+   "name": "Tai Verdes",
+   "key": "tai-verdes",
+   "performers": [
+    "tai-verdes"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:alexander-23",
+   "name": "Alexander 23",
+   "key": "alexander-23",
+   "performers": [
+    "alexander-23"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:quinn-xcii",
+   "name": "Quinn XCII",
+   "key": "quinn-xcii",
+   "performers": [
+    "quinn-xcii"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:eric-diamond-as-neil-diamond",
+   "name": "Eric Diamond as Neil Diamond",
+   "key": "eric-diamond-as-neil-diamond",
+   "performers": [
+    "eric-diamond-as-neil-diamond"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:driftwood",
+   "name": "Driftwood",
+   "key": "driftwood",
+   "performers": [
+    "driftwood"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:eddie-butts-band",
+   "name": "Eddie Butts Band",
+   "key": "eddie-butts-band",
+   "performers": [
+    "eddie-butts-band"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bad-habitz",
+   "name": "Bad Habitz",
+   "key": "bad-habitz",
+   "performers": [
+    "bad-habitz"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-zach-pietrini-band",
+   "name": "The Zach Pietrini Band",
+   "key": "the-zach-pietrini-band",
+   "performers": [
+    "the-zach-pietrini-band"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:lauren-calve",
+   "name": "Lauren Calve",
+   "key": "lauren-calve",
+   "performers": [
+    "lauren-calve"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tae-and-the-neighborly",
+   "name": "Tae & The Neighborly",
+   "key": "tae-and-the-neighborly",
+   "performers": [
+    "tae-and-the-neighborly"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:peter-mulvey-and-sistastrings",
+   "name": "Peter Mulvey & SistaStrings",
+   "key": "peter-mulvey-and-sistastrings",
+   "performers": [
+    "peter-mulvey-and-sistastrings"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ani-difranco",
+   "name": "Ani DiFranco",
+   "key": "ani-difranco",
+   "performers": [
+    "ani-difranco"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jon-rouse",
+   "name": "Jon Rouse",
+   "key": "jon-rouse",
+   "performers": [
+    "jon-rouse"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sigmund-snopek",
+   "name": "Sigmund Snopek",
+   "key": "sigmund-snopek",
+   "performers": [
+    "sigmund-snopek"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:pangaea",
+   "name": "Pangaea",
+   "key": "pangaea",
+   "performers": [
+    "pangaea"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:vivo",
+   "name": "Vivo",
+   "key": "vivo",
+   "performers": [
+    "vivo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:a-friend-called-fire",
+   "name": "A Friend Called Fire",
+   "key": "a-friend-called-fire",
+   "performers": [
+    "a-friend-called-fire"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sunspot",
+   "name": "Sunspot",
+   "key": "sunspot",
+   "performers": [
+    "sunspot"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:everclear",
+   "name": "Everclear",
+   "key": "everclear",
+   "performers": [
+    "everclear"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:grandson",
+   "name": "grandson",
+   "key": "grandson",
+   "performers": [
+    "grandson"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:k-flay",
+   "name": "K. Flay",
+   "key": "k-flay",
+   "performers": [
+    "k-flay"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:coheed-and-cambria",
+   "name": "Coheed And Cambria",
+   "key": "coheed-and-cambria",
+   "performers": [
+    "coheed-and-cambria"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:look-sharp",
+   "name": "Look Sharp!",
+   "key": "look-sharp",
+   "performers": [
+    "look-sharp"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:armchair-boogie",
+   "name": "Armchair Boogie",
+   "key": "armchair-boogie",
+   "performers": [
+    "armchair-boogie"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:hotel-california",
+   "name": "Hotel California",
+   "key": "hotel-california",
+   "performers": [
+    "hotel-california"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:them-coulee-boys",
+   "name": "Them Coulee Boys",
+   "key": "them-coulee-boys",
+   "performers": [
+    "them-coulee-boys"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:chicken-wire-empire",
+   "name": "Chicken Wire Empire",
+   "key": "chicken-wire-empire",
+   "performers": [
+    "chicken-wire-empire"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:greensky-bluegrass",
+   "name": "Greensky Bluegrass",
+   "key": "greensky-bluegrass",
+   "performers": [
+    "greensky-bluegrass"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:greatest-hits-band",
+   "name": "Greatest Hits Band",
+   "key": "greatest-hits-band",
+   "performers": [
+    "greatest-hits-band"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kenneth-brian-band",
+   "name": "Kenneth Brian Band",
+   "key": "kenneth-brian-band",
+   "performers": [
+    "kenneth-brian-band"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kentucky-headhunters",
+   "name": "Kentucky Headhunters",
+   "key": "kentucky-headhunters",
+   "performers": [
+    "kentucky-headhunters"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:southbound",
+   "name": "Southbound",
+   "key": "southbound",
+   "performers": [
+    "southbound"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:johnny-wad",
+   "name": "Johnny Wad",
+   "key": "johnny-wad",
+   "performers": [
+    "johnny-wad"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:george-thorogood-and-the-destroyers",
+   "name": "George Thorogood & The Destroyers",
+   "key": "george-thorogood-and-the-destroyers",
+   "performers": [
+    "george-thorogood-and-the-destroyers"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:zac-brown-band",
+   "name": "Zac Brown Band",
+   "key": "zac-brown-band",
+   "performers": [
+    "zac-brown-band"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:gabby-barrett",
+   "name": "Gabby Barrett",
+   "key": "gabby-barrett",
+   "performers": [
+    "gabby-barrett"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:spiders-from-milwaukee",
+   "name": "Spiders From Milwaukee",
+   "key": "spiders-from-milwaukee",
+   "performers": [
+    "spiders-from-milwaukee"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jefferson-starship",
+   "name": "Jefferson Starship",
+   "key": "jefferson-starship",
+   "performers": [
+    "jefferson-starship"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:joe-2-0",
+   "name": "Joe 2.0",
+   "key": "joe-2-0",
+   "performers": [
+    "joe-2-0"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:u2-zoo",
+   "name": "U2 Zoo",
+   "key": "u2-zoo",
+   "performers": [
+    "u2-zoo"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:goo-goo-dolls",
+   "name": "Goo Goo Dolls",
+   "key": "goo-goo-dolls",
+   "performers": [
+    "goo-goo-dolls"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jim-hudson",
+   "name": "Jim Hudson",
+   "key": "jim-hudson",
+   "performers": [
+    "jim-hudson"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:reilly",
+   "name": "Reilly",
+   "key": "reilly",
+   "performers": [
+    "reilly"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:h2-oh",
+   "name": "H2-OH",
+   "key": "h2-oh",
+   "performers": [
+    "h2-oh"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:spoof-fest",
+   "name": "Spoof Fest",
+   "key": "spoof-fest",
+   "performers": [
+    "spoof-fest"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:o-a-r",
+   "name": "O.A.R.",
+   "key": "o-a-r",
+   "performers": [
+    "o-a-r"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:funkee-jbeez",
+   "name": "Funkee JBeez",
+   "key": "funkee-jbeez",
+   "performers": [
+    "funkee-jbeez"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kic-reunion",
+   "name": "KIC Reunion",
+   "key": "kic-reunion",
+   "performers": [
+    "kic-reunion"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:calenraps",
+   "name": "CalenRaps",
+   "key": "calenraps",
+   "performers": [
+    "calenraps"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-devast8",
+   "name": "DJ Devast8",
+   "key": "dj-devast8",
+   "performers": [
+    "dj-devast8"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sophia-messa",
+   "name": "Sophia Messa",
+   "key": "sophia-messa",
+   "performers": [
+    "sophia-messa"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jahmed",
+   "name": "JAHMED",
+   "key": "jahmed",
+   "performers": [
+    "jahmed"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:g-eazy",
+   "name": "G-Eazy",
+   "key": "g-eazy",
+   "performers": [
+    "g-eazy"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:superdave",
+   "name": "SuperDave",
+   "key": "superdave",
+   "performers": [
+    "superdave"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    },
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    },
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:breaking-cadence",
+   "name": "Breaking Cadence",
+   "key": "breaking-cadence",
+   "performers": [
+    "breaking-cadence"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:totally-neon",
+   "name": "Totally Neon",
+   "key": "totally-neon",
+   "performers": [
+    "totally-neon"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:throwback-stereo",
+   "name": "Throwback Stereo",
+   "key": "throwback-stereo",
+   "performers": [
+    "throwback-stereo"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:shonn-hinton",
+   "name": "Shonn Hinton",
+   "key": "shonn-hinton",
+   "performers": [
+    "shonn-hinton"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:quinn-sullivan",
+   "name": "Quinn Sullivan",
+   "key": "quinn-sullivan",
+   "performers": [
+    "quinn-sullivan"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:gina-brooklyn",
+   "name": "Gina Brooklyn",
+   "key": "gina-brooklyn",
+   "performers": [
+    "gina-brooklyn"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:torres",
+   "name": "TORRES",
+   "key": "torres",
+   "performers": [
+    "torres"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jade-bird",
+   "name": "Jade Bird",
+   "key": "jade-bird",
+   "performers": [
+    "jade-bird"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:fortune",
+   "name": "Fortune",
+   "key": "fortune",
+   "performers": [
+    "fortune"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:lady-d",
+   "name": "Lady D",
+   "key": "lady-d",
+   "performers": [
+    "lady-d"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:milwaukee-jazz-institute-ensemble",
+   "name": "Milwaukee Jazz Institute Ensemble",
+   "key": "milwaukee-jazz-institute-ensemble",
+   "performers": [
+    "milwaukee-jazz-institute-ensemble"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:boney-fingers",
+   "name": "Boney Fingers",
+   "key": "boney-fingers",
+   "performers": [
+    "boney-fingers"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:wade-fernandez",
+   "name": "Wade Fernandez",
+   "key": "wade-fernandez",
+   "performers": [
+    "wade-fernandez"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:wait-for-morning",
+   "name": "Wait For Morning",
+   "key": "wait-for-morning",
+   "performers": [
+    "wait-for-morning"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:water-street-jacks",
+   "name": "Water Street Jacks",
+   "key": "water-street-jacks",
+   "performers": [
+    "water-street-jacks"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:milquetoast-and-co",
+   "name": "Milquetoast & Co.",
+   "key": "milquetoast-and-co",
+   "performers": [
+    "milquetoast-and-co"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sugarhill-gang",
+   "name": "Sugarhill Gang",
+   "key": "sugarhill-gang",
+   "performers": [
+    "sugarhill-gang"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:grandmaster-melle-mel-and-scoropio-and-the-furious-five",
+   "name": "Grandmaster Melle Mel & Scoropio And The Furious Five",
+   "key": "grandmaster-melle-mel-and-scoropio-and-the-furious-five",
+   "performers": [
+    "grandmaster-melle-mel-and-scoropio-and-the-furious-five"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:trapper-schoepp",
+   "name": "Trapper Schoepp",
+   "key": "trapper-schoepp",
+   "performers": [
+    "trapper-schoepp"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:wilco",
+   "name": "Wilco",
+   "key": "wilco",
+   "performers": [
+    "wilco"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:pacific",
+   "name": "Pacific",
+   "key": "pacific",
+   "performers": [
+    "pacific"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sub-radio",
+   "name": "Sub-Radio",
+   "key": "sub-radio",
+   "performers": [
+    "sub-radio"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jesse-mccartney",
+   "name": "Jesse McCartney",
+   "key": "jesse-mccartney",
+   "performers": [
+    "jesse-mccartney"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:raine-stern",
+   "name": "Raine Stern",
+   "key": "raine-stern",
+   "performers": [
+    "raine-stern"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:lindsey-stirling",
+   "name": "Lindsey Stirling",
+   "key": "lindsey-stirling",
+   "performers": [
+    "lindsey-stirling"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dianna-jone",
+   "name": "Dianna Jone",
+   "key": "dianna-jone",
+   "performers": [
+    "dianna-jone"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:liam-ford-band",
+   "name": "Liam Ford Band",
+   "key": "liam-ford-band",
+   "performers": [
+    "liam-ford-band"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:maddie-and-tae",
+   "name": "Maddie & Tae",
+   "key": "maddie-and-tae",
+   "performers": [
+    "maddie-and-tae"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tyler-farr",
+   "name": "Tyler Farr",
+   "key": "tyler-farr",
+   "performers": [
+    "tyler-farr"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:djay-mando",
+   "name": "DJay Mando",
+   "key": "djay-mando",
+   "performers": [
+    "djay-mando"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:rodney-poe",
+   "name": "Rodney Poe",
+   "key": "rodney-poe",
+   "performers": [
+    "rodney-poe"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:nelly",
+   "name": "Nelly",
+   "key": "nelly",
+   "performers": [
+    "nelly"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-cuz",
+   "name": "The Cuz",
+   "key": "the-cuz",
+   "performers": [
+    "the-cuz"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:betty-who",
+   "name": "Betty Who",
+   "key": "betty-who",
+   "performers": [
+    "betty-who"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:frederic-yonnet",
+   "name": "Frédéric Yonnet",
+   "key": "frederic-yonnet",
+   "performers": [
+    "frederic-yonnet"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:reyna",
+   "name": "REYNA",
+   "key": "reyna",
+   "performers": [
+    "reyna"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kesha",
+   "name": "Kesha",
+   "key": "kesha",
+   "performers": [
+    "kesha"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:school-of-rock-shorewood",
+   "name": "School Of Rock – Shorewood",
+   "key": "school-of-rock-shorewood",
+   "performers": [
+    "school-of-rock-shorewood"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:brett-newski-and-the-no-tomorrow",
+   "name": "Brett Newski & The No Tomorrow",
+   "key": "brett-newski-and-the-no-tomorrow",
+   "performers": [
+    "brett-newski-and-the-no-tomorrow"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:toad-the-wet-sprocket",
+   "name": "Toad The Wet Sprocket",
+   "key": "toad-the-wet-sprocket",
+   "performers": [
+    "toad-the-wet-sprocket"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-gufs",
+   "name": "The Gufs",
+   "key": "the-gufs",
+   "performers": [
+    "the-gufs"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-weather-station",
+   "name": "The Weather Station",
+   "key": "the-weather-station",
+   "performers": [
+    "the-weather-station"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:manchester-orchestra",
+   "name": "Manchester Orchestra",
+   "key": "manchester-orchestra",
+   "performers": [
+    "manchester-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:iration",
+   "name": "Iration",
+   "key": "iration",
+   "performers": [
+    "iration"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:iya-terra",
+   "name": "Iya Terra",
+   "key": "iya-terra",
+   "performers": [
+    "iya-terra"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:311",
+   "name": "311",
+   "key": "311",
+   "performers": [
+    "311"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jake-warne",
+   "name": "Jake Warne",
+   "key": "jake-warne",
+   "performers": [
+    "jake-warne"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:marcell-of-the-rhythm-kings",
+   "name": "Marcell Of The Rhythm Kings",
+   "key": "marcell-of-the-rhythm-kings",
+   "performers": [
+    "marcell-of-the-rhythm-kings"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:rhythm-kings",
+   "name": "Rhythm Kings",
+   "key": "rhythm-kings",
+   "performers": [
+    "rhythm-kings"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:litmus-vinyl",
+   "name": "Litmus Vinyl",
+   "key": "litmus-vinyl",
+   "performers": [
+    "litmus-vinyl"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:hunter-cross",
+   "name": "Hunter Cross",
+   "key": "hunter-cross",
+   "performers": [
+    "hunter-cross"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:phillip-michael-scales",
+   "name": "Phillip Michael Scales",
+   "key": "phillip-michael-scales",
+   "performers": [
+    "phillip-michael-scales"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:naia-izumi",
+   "name": "Naia Izumi",
+   "key": "naia-izumi",
+   "performers": [
+    "naia-izumi"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:klassik",
+   "name": "Klassik",
+   "key": "klassik",
+   "performers": [
+    "klassik"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tank-and-the-bangas",
+   "name": "Tank & The Bangas",
+   "key": "tank-and-the-bangas",
+   "performers": [
+    "tank-and-the-bangas"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-dripsweat",
+   "name": "DJ DRiPSweat",
+   "key": "dj-dripsweat",
+   "performers": [
+    "dj-dripsweat"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    },
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jim-olschmidt-and-steve-cohen",
+   "name": "Jim Olschmidt & Steve Cohen",
+   "key": "jim-olschmidt-and-steve-cohen",
+   "performers": [
+    "jim-olschmidt-and-steve-cohen"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:big-al-dorn",
+   "name": "Big Al Dorn",
+   "key": "big-al-dorn",
+   "performers": [
+    "big-al-dorn"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:mighty-ms-erica-and-the-sound-production",
+   "name": "Mighty Ms. Erica And The Sound Production",
+   "key": "mighty-ms-erica-and-the-sound-production",
+   "performers": [
+    "mighty-ms-erica-and-the-sound-production"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:johnny-burgin",
+   "name": "Johnny Burgin",
+   "key": "johnny-burgin",
+   "performers": [
+    "johnny-burgin"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-screamin-cucmbers",
+   "name": "The Screamin’ Cucmbers",
+   "key": "the-screamin-cucmbers",
+   "performers": [
+    "the-screamin-cucmbers"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jay-matthes",
+   "name": "Jay Matthes",
+   "key": "jay-matthes",
+   "performers": [
+    "jay-matthes"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:willow-hill",
+   "name": "Willow Hill",
+   "key": "willow-hill",
+   "performers": [
+    "willow-hill"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bobby-friss",
+   "name": "Bobby Friss",
+   "key": "bobby-friss",
+   "performers": [
+    "bobby-friss"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jackson-michaelson",
+   "name": "Jackson Michaelson",
+   "key": "jackson-michaelson",
+   "performers": [
+    "jackson-michaelson"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:brett-eldredge",
+   "name": "Brett Eldredge",
+   "key": "brett-eldredge",
+   "performers": [
+    "brett-eldredge"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-gingers",
+   "name": "The Gingers",
+   "key": "the-gingers",
+   "performers": [
+    "the-gingers"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-gelheads",
+   "name": "The Gelheads",
+   "key": "the-gelheads",
+   "performers": [
+    "the-gelheads"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:filter",
+   "name": "Filter",
+   "key": "filter",
+   "performers": [
+    "filter"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:living-colour",
+   "name": "Living Colour",
+   "key": "living-colour",
+   "performers": [
+    "living-colour"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:hinder",
+   "name": "Hinder",
+   "key": "hinder",
+   "performers": [
+    "hinder"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:buckcherry",
+   "name": "Buckcherry",
+   "key": "buckcherry",
+   "performers": [
+    "buckcherry"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dirty-deuce",
+   "name": "Dirty Deuce",
+   "key": "dirty-deuce",
+   "performers": [
+    "dirty-deuce"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:altered-five-blues-band",
+   "name": "Altered Five Blues Band",
+   "key": "altered-five-blues-band",
+   "performers": [
+    "altered-five-blues-band"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:reverend-peyton-s-big-damn-band",
+   "name": "Reverend Peyton’s Big Damn Band",
+   "key": "reverend-peyton-s-big-damn-band",
+   "performers": [
+    "reverend-peyton-s-big-damn-band"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:nikhil-korula-band",
+   "name": "Nikhil Korula Band",
+   "key": "nikhil-korula-band",
+   "performers": [
+    "nikhil-korula-band"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:koch-marshall-organ-trio",
+   "name": "Koch Marshall Organ Trio",
+   "key": "koch-marshall-organ-trio",
+   "performers": [
+    "koch-marshall-organ-trio"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:zz-top",
+   "name": "ZZ Top",
+   "key": "zz-top",
+   "performers": [
+    "zz-top"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:megan-thee-stallion",
+   "name": "Megan Thee Stallion",
+   "key": "megan-thee-stallion",
+   "performers": [
+    "megan-thee-stallion"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:polo-g",
+   "name": "Polo G",
+   "key": "polo-g",
+   "performers": [
+    "polo-g"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:st-oshun",
+   "name": "St. Oshun",
+   "key": "st-oshun",
+   "performers": [
+    "st-oshun"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tower-of-power",
+   "name": "Tower Of Power",
+   "key": "tower-of-power",
+   "performers": [
+    "tower-of-power"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:derrick-procell-and-the-redeemers",
+   "name": "Derrick Procell & The Redeemers",
+   "key": "derrick-procell-and-the-redeemers",
+   "performers": [
+    "derrick-procell-and-the-redeemers"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:reignwolf",
+   "name": "Reignwolf",
+   "key": "reignwolf",
+   "performers": [
+    "reignwolf"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dropkick-murphys",
+   "name": "Dropkick Murphys",
+   "key": "dropkick-murphys",
+   "performers": [
+    "dropkick-murphys"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:doo-wop-daddies-gold",
+   "name": "Doo-Wop Daddies Gold",
+   "key": "doo-wop-daddies-gold",
+   "performers": [
+    "doo-wop-daddies-gold"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-grass-roots",
+   "name": "The Grass Roots",
+   "key": "the-grass-roots",
+   "performers": [
+    "the-grass-roots"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ggoolldd",
+   "name": "GGOOLLDD",
+   "key": "ggoolldd",
+   "performers": [
+    "ggoolldd"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:valerie-lighthart",
+   "name": "Valerie Lighthart",
+   "key": "valerie-lighthart",
+   "performers": [
+    "valerie-lighthart"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:world-s-first-cinema",
+   "name": "World’s First Cinema",
+   "key": "world-s-first-cinema",
+   "performers": [
+    "world-s-first-cinema"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:fitz-and-the-tantrums",
+   "name": "Fitz And The Tantrums",
+   "key": "fitz-and-the-tantrums",
+   "performers": [
+    "fitz-and-the-tantrums"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:geoff-landon-show",
+   "name": "Geoff Landon Show",
+   "key": "geoff-landon-show",
+   "performers": [
+    "geoff-landon-show"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:cathy-grier-and-the-troublemakers",
+   "name": "Cathy Grier And The Troublemakers",
+   "key": "cathy-grier-and-the-troublemakers",
+   "performers": [
+    "cathy-grier-and-the-troublemakers"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:masked-wolf",
+   "name": "Masked Wolf",
+   "key": "masked-wolf",
+   "performers": [
+    "masked-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:luxi",
+   "name": "LUXI",
+   "key": "luxi",
+   "performers": [
+    "luxi"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dot",
+   "name": "Dot",
+   "key": "dot",
+   "performers": [
+    "dot"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:amtrac",
+   "name": "Amtrac",
+   "key": "amtrac",
+   "performers": [
+    "amtrac"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dirty-boogie",
+   "name": "Dirty Boogie",
+   "key": "dirty-boogie",
+   "performers": [
+    "dirty-boogie"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:76-juliet",
+   "name": "76 Juliet",
+   "key": "76-juliet",
+   "performers": [
+    "76-juliet"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:stephen-cooper-and-the-nobody-famous",
+   "name": "Stephen Cooper & The Nobody Famous",
+   "key": "stephen-cooper-and-the-nobody-famous",
+   "performers": [
+    "stephen-cooper-and-the-nobody-famous"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:eyedress",
+   "name": "Eyedress",
+   "key": "eyedress",
+   "performers": [
+    "eyedress"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:fishbone",
+   "name": "Fishbone",
+   "key": "fishbone",
+   "performers": [
+    "fishbone"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kase",
+   "name": "KASE",
+   "key": "kase",
+   "performers": [
+    "kase"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:caley-conway",
+   "name": "Caley Conway",
+   "key": "caley-conway",
+   "performers": [
+    "caley-conway"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:spin-doctors",
+   "name": "Spin Doctors",
+   "key": "spin-doctors",
+   "performers": [
+    "spin-doctors"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    },
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:treat-yo-self",
+   "name": "Treat Yo Self",
+   "key": "treat-yo-self",
+   "performers": [
+    "treat-yo-self"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:neil-davis-quartet",
+   "name": "Neil Davis Quartet",
+   "key": "neil-davis-quartet",
+   "performers": [
+    "neil-davis-quartet"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-stephen-hull-experience",
+   "name": "The Stephen Hull Experience",
+   "key": "the-stephen-hull-experience",
+   "performers": [
+    "the-stephen-hull-experience"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:mrs-fun",
+   "name": "Mrs. Fun",
+   "key": "mrs-fun",
+   "performers": [
+    "mrs-fun"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-group",
+   "name": "The Group",
+   "key": "the-group",
+   "performers": [
+    "the-group"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:titan-fun-key",
+   "name": "Titan Fun Key",
+   "key": "titan-fun-key",
+   "performers": [
+    "titan-fun-key"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:twan-mack",
+   "name": "Twan Mack",
+   "key": "twan-mack",
+   "performers": [
+    "twan-mack"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:big-daddy-kane",
+   "name": "Big Daddy Kane",
+   "key": "big-daddy-kane",
+   "performers": [
+    "big-daddy-kane"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:daydream-masi",
+   "name": "Daydream Masi",
+   "key": "daydream-masi",
+   "performers": [
+    "daydream-masi"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:vincent-van-great",
+   "name": "Vincent Van Great",
+   "key": "vincent-van-great",
+   "performers": [
+    "vincent-van-great"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ludacris",
+   "name": "Ludacris",
+   "key": "ludacris",
+   "performers": [
+    "ludacris"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-noize",
+   "name": "The Noize",
+   "key": "the-noize",
+   "performers": [
+    "the-noize"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:paper-holland",
+   "name": "Paper Holland",
+   "key": "paper-holland",
+   "performers": [
+    "paper-holland"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:versio-curs",
+   "name": "Versio Curs",
+   "key": "versio-curs",
+   "performers": [
+    "versio-curs"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:artikal-sound-system",
+   "name": "Artikal Sound System",
+   "key": "artikal-sound-system",
+   "performers": [
+    "artikal-sound-system"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dirty-heads",
+   "name": "Dirty Heads",
+   "key": "dirty-heads",
+   "performers": [
+    "dirty-heads"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bonn-e-maiy",
+   "name": "Bonn E Maiy",
+   "key": "bonn-e-maiy",
+   "performers": [
+    "bonn-e-maiy"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:fire-on-high",
+   "name": "Fire On High",
+   "key": "fire-on-high",
+   "performers": [
+    "fire-on-high"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:elizabeth-lyons",
+   "name": "Elizabeth Lyons",
+   "key": "elizabeth-lyons",
+   "performers": [
+    "elizabeth-lyons"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:thompson-square",
+   "name": "Thompson Square",
+   "key": "thompson-square",
+   "performers": [
+    "thompson-square"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jimmie-allen",
+   "name": "Jimmie Allen",
+   "key": "jimmie-allen",
+   "performers": [
+    "jimmie-allen"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jordan-davis",
+   "name": "Jordan Davis",
+   "key": "jordan-davis",
+   "performers": [
+    "jordan-davis"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:miley-cyrus",
+   "name": "Miley Cyrus",
+   "key": "miley-cyrus",
+   "performers": [
+    "miley-cyrus"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:wiz-khalifa",
+   "name": "Wiz Khalifa",
+   "key": "wiz-khalifa",
+   "performers": [
+    "wiz-khalifa"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:love-peace-and-soul",
+   "name": "Love, Peace And Soul",
+   "key": "love-peace-and-soul",
+   "performers": [
+    "love-peace-and-soul"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ohio-players",
+   "name": "Ohio Players",
+   "key": "ohio-players",
+   "performers": [
+    "ohio-players"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-terry-sims-band",
+   "name": "The Terry Sims Band",
+   "key": "the-terry-sims-band",
+   "performers": [
+    "the-terry-sims-band"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tommygunn-and-fast-company",
+   "name": "TommyGunn And Fast Company",
+   "key": "tommygunn-and-fast-company",
+   "performers": [
+    "tommygunn-and-fast-company"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:charlie-wilson",
+   "name": "Charlie Wilson",
+   "key": "charlie-wilson",
+   "performers": [
+    "charlie-wilson"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:thriftones",
+   "name": "Thriftones",
+   "key": "thriftones",
+   "performers": [
+    "thriftones"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:hell-on-heels",
+   "name": "Hell On Heels",
+   "key": "hell-on-heels",
+   "performers": [
+    "hell-on-heels"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:candlebox",
+   "name": "Candlebox",
+   "key": "candlebox",
+   "performers": [
+    "candlebox"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:cerfus-project",
+   "name": "Cerfus Project",
+   "key": "cerfus-project",
+   "performers": [
+    "cerfus-project"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:5-card-studs",
+   "name": "5 Card Studs",
+   "key": "5-card-studs",
+   "performers": [
+    "5-card-studs"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:psychedelic-furs",
+   "name": "Psychedelic Furs",
+   "key": "psychedelic-furs",
+   "performers": [
+    "psychedelic-furs"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:tle-top-10",
+   "name": "TLE/Top 10",
+   "key": "tle-top-10",
+   "performers": [
+    "tle-top-10"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ahvantsou-w-katt-webb-rai-hudson-sandra-soul-wikkedness",
+   "name": "AhVantSou w/ Katt Webb, Rai Hudson, Sandra Soul, Wikkedness",
+   "key": "ahvantsou-w-katt-webb-rai-hudson-sandra-soul-wikkedness",
+   "performers": [
+    "ahvantsou-w-katt-webb-rai-hudson-sandra-soul-wikkedness"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:blu-detiger",
+   "name": "Blu DeTiger",
+   "key": "blu-detiger",
+   "performers": [
+    "blu-detiger"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ekoh",
+   "name": "Ekoh",
+   "key": "ekoh",
+   "performers": [
+    "ekoh"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:websterx",
+   "name": "WebsterX",
+   "key": "websterx",
+   "performers": [
+    "websterx"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kid-cut-up",
+   "name": "Kid Cut Up",
+   "key": "kid-cut-up",
+   "performers": [
+    "kid-cut-up"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:run-the-jewels",
+   "name": "Run The Jewels",
+   "key": "run-the-jewels",
+   "performers": [
+    "run-the-jewels"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:panic-station",
+   "name": "Panic Station",
+   "key": "panic-station",
+   "performers": [
+    "panic-station"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:cold-sweat-and-the-brew-city-horns",
+   "name": "Cold Sweat And The Brew City Horns",
+   "key": "cold-sweat-and-the-brew-city-horns",
+   "performers": [
+    "cold-sweat-and-the-brew-city-horns"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-oxleys",
+   "name": "The Oxleys",
+   "key": "the-oxleys",
+   "performers": [
+    "the-oxleys"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:maxwell-james",
+   "name": "Maxwell James",
+   "key": "maxwell-james",
+   "performers": [
+    "maxwell-james"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:carolyn-miller",
+   "name": "Carolyn Miller",
+   "key": "carolyn-miller",
+   "performers": [
+    "carolyn-miller"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-keystones",
+   "name": "The Keystones",
+   "key": "the-keystones",
+   "performers": [
+    "the-keystones"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:michigander",
+   "name": "Michigander",
+   "key": "michigander",
+   "performers": [
+    "michigander"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:future-islands",
+   "name": "Future Islands",
+   "key": "future-islands",
+   "performers": [
+    "future-islands"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jayx",
+   "name": "Jayx",
+   "key": "jayx",
+   "performers": [
+    "jayx"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:gene-gruber",
+   "name": "Gene Gruber",
+   "key": "gene-gruber",
+   "performers": [
+    "gene-gruber"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jackie-brown",
+   "name": "Jackie Brown",
+   "key": "jackie-brown",
+   "performers": [
+    "jackie-brown"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:lil-rev-and-jawbone-jimmy",
+   "name": "Lil Rev And Jawbone Jimmy",
+   "key": "lil-rev-and-jawbone-jimmy",
+   "performers": [
+    "lil-rev-and-jawbone-jimmy"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:3d-the-debraal-brothers",
+   "name": "3D – The DeBraal Brothers",
+   "key": "3d-the-debraal-brothers",
+   "performers": [
+    "3d-the-debraal-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-orphan-the-poet",
+   "name": "The Orphan The Poet",
+   "key": "the-orphan-the-poet",
+   "performers": [
+    "the-orphan-the-poet"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:letdown",
+   "name": "Letdown",
+   "key": "letdown",
+   "performers": [
+    "letdown"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:joywave",
+   "name": "Joywave",
+   "key": "joywave",
+   "performers": [
+    "joywave"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:joan",
+   "name": "Joan",
+   "key": "joan",
+   "performers": [
+    "joan"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:claud",
+   "name": "Claud",
+   "key": "claud",
+   "performers": [
+    "claud"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bleachers",
+   "name": "Bleachers",
+   "key": "bleachers",
+   "performers": [
+    "bleachers"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:random-maxx",
+   "name": "Random Maxx",
+   "key": "random-maxx",
+   "performers": [
+    "random-maxx"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kitty-soft-paw",
+   "name": "Kitty Soft Paw",
+   "key": "kitty-soft-paw",
+   "performers": [
+    "kitty-soft-paw"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:mother-mother",
+   "name": "Mother Mother",
+   "key": "mother-mother",
+   "performers": [
+    "mother-mother"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:velvet-starlings",
+   "name": "Velvet Starlings",
+   "key": "velvet-starlings",
+   "performers": [
+    "velvet-starlings"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dead-sara",
+   "name": "Dead Sara",
+   "key": "dead-sara",
+   "performers": [
+    "dead-sara"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-struts",
+   "name": "The Struts",
+   "key": "the-struts",
+   "performers": [
+    "the-struts"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:haley-grace-and-the-rebels",
+   "name": "Haley Grace & The Rebels",
+   "key": "haley-grace-and-the-rebels",
+   "performers": [
+    "haley-grace-and-the-rebels"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:rebecca-and-the-grey-notes",
+   "name": "Rebecca And The Grey Notes",
+   "key": "rebecca-and-the-grey-notes",
+   "performers": [
+    "rebecca-and-the-grey-notes"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:madison-county",
+   "name": "Madison County",
+   "key": "madison-county",
+   "performers": [
+    "madison-county"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:nora-collins",
+   "name": "Nora Collins",
+   "key": "nora-collins",
+   "performers": [
+    "nora-collins"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:ray-fulcher",
+   "name": "Ray Fulcher",
+   "key": "ray-fulcher",
+   "performers": [
+    "ray-fulcher"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jake-owen",
+   "name": "Jake Owen",
+   "key": "jake-owen",
+   "performers": [
+    "jake-owen"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:guns-n-roses",
+   "name": "Guns N’ Roses",
+   "key": "guns-n-roses",
+   "performers": [
+    "guns-n-roses"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:mammothwvh-ft-wolfgang-van-halen",
+   "name": "MammothWVH ft. Wolfgang Van Halen",
+   "key": "mammothwvh-ft-wolfgang-van-halen",
+   "performers": [
+    "mammothwvh-ft-wolfgang-van-halen"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-heavy-hours",
+   "name": "The Heavy Hours",
+   "key": "the-heavy-hours",
+   "performers": [
+    "the-heavy-hours"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:fancy-hagood",
+   "name": "Fancy Hagood",
+   "key": "fancy-hagood",
+   "performers": [
+    "fancy-hagood"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:neal-francis",
+   "name": "Neal Francis",
+   "key": "neal-francis",
+   "performers": [
+    "neal-francis"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:black-pumas",
+   "name": "Black Pumas",
+   "key": "black-pumas",
+   "performers": [
+    "black-pumas"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jessie-marie-and-the-rippers",
+   "name": "Jessie Marie & The Rippers",
+   "key": "jessie-marie-and-the-rippers",
+   "performers": [
+    "jessie-marie-and-the-rippers"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:cam",
+   "name": "CAM",
+   "key": "cam",
+   "performers": [
+    "cam"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:derek-joseph",
+   "name": "Derek Joseph",
+   "key": "derek-joseph",
+   "performers": [
+    "derek-joseph"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dillon-carmichael",
+   "name": "Dillon Carmichael",
+   "key": "dillon-carmichael",
+   "performers": [
+    "dillon-carmichael"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:scotty-mccreery",
+   "name": "Scotty McCreery",
+   "key": "scotty-mccreery",
+   "performers": [
+    "scotty-mccreery"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:fbi-and-the-untouchable-horns",
+   "name": "FBI And The Untouchable Horns",
+   "key": "fbi-and-the-untouchable-horns",
+   "performers": [
+    "fbi-and-the-untouchable-horns"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:mascot-theory",
+   "name": "Mascot Theory",
+   "key": "mascot-theory",
+   "performers": [
+    "mascot-theory"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-lemonheads",
+   "name": "The Lemonheads",
+   "key": "the-lemonheads",
+   "performers": [
+    "the-lemonheads"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jeff-the-brotherhood",
+   "name": "JEFF The Brotherhood",
+   "key": "jeff-the-brotherhood",
+   "performers": [
+    "jeff-the-brotherhood"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:thurston-moore",
+   "name": "Thurston Moore",
+   "key": "thurston-moore",
+   "performers": [
+    "thurston-moore"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:mission-accomplished",
+   "name": "Mission Accomplished",
+   "key": "mission-accomplished",
+   "performers": [
+    "mission-accomplished"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-cheap-shots",
+   "name": "The Cheap Shots",
+   "key": "the-cheap-shots",
+   "performers": [
+    "the-cheap-shots"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:jojo-s-martini-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:doozey",
+   "name": "Doozey",
+   "key": "doozey",
+   "performers": [
+    "doozey"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:holy-pinto",
+   "name": "Holy Pinto",
+   "key": "holy-pinto",
+   "performers": [
+    "holy-pinto"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:fuzzysurf",
+   "name": "Fuzzysurf",
+   "key": "fuzzysurf",
+   "performers": [
+    "fuzzysurf"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:susu",
+   "name": "SUSU",
+   "key": "susu",
+   "performers": [
+    "susu"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:the-moon-city-masters",
+   "name": "The Moon City Masters",
+   "key": "the-moon-city-masters",
+   "performers": [
+    "the-moon-city-masters"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:sheila-e",
+   "name": "Sheila E.",
+   "key": "sheila-e",
+   "performers": [
+    "sheila-e"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-doc-b",
+   "name": "DJ Doc B",
+   "key": "dj-doc-b",
+   "performers": [
+    "dj-doc-b"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:johnson-controls-world-soundstage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:jon-dietz-and-the-twin-lakes-trio",
+   "name": "Jon Dietz & The Twin Lakes Trio",
+   "key": "jon-dietz-and-the-twin-lakes-trio",
+   "performers": [
+    "jon-dietz-and-the-twin-lakes-trio"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:bryan-o-donnell",
+   "name": "Bryan O’Donnell",
+   "key": "bryan-o-donnell",
+   "performers": [
+    "bryan-o-donnell"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:steve-meisner-polka-band",
+   "name": "Steve Meisner Polka Band",
+   "key": "steve-meisner-polka-band",
+   "performers": [
+    "steve-meisner-polka-band"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:klement-s-sausage-and-beer-garden"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:in-the-know",
+   "name": "In The Know",
+   "key": "in-the-know",
+   "performers": [
+    "in-the-know"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:de-la-buena",
+   "name": "De La Buena",
+   "key": "de-la-buena",
+   "performers": [
+    "de-la-buena"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:de-la-luz",
+   "name": "De La Luz",
+   "key": "de-la-luz",
+   "performers": [
+    "de-la-luz"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:dj-kenny-perez",
+   "name": "DJ Kenny Perez",
+   "key": "dj-kenny-perez",
+   "performers": [
+    "dj-kenny-perez"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:browns-crew",
+   "name": "Browns Crew",
+   "key": "browns-crew",
+   "performers": [
+    "browns-crew"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:gego-y-nony",
+   "name": "Gego y Nony",
+   "key": "gego-y-nony",
+   "performers": [
+    "gego-y-nony"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:lunay",
+   "name": "Lunay",
+   "key": "lunay",
+   "performers": [
+    "lunay"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:hungry-williams",
+   "name": "Hungry Williams",
+   "key": "hungry-williams",
+   "performers": [
+    "hungry-williams"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:paul-cebar-tomorrow-sound",
+   "name": "Paul Cebar Tomorrow Sound",
+   "key": "paul-cebar-tomorrow-sound",
+   "performers": [
+    "paul-cebar-tomorrow-sound"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:galactic-ft-anjelika-jelly-joseph",
+   "name": "Galactic ft. Anjelika Jelly Joseph",
+   "key": "galactic-ft-anjelika-jelly-joseph",
+   "performers": [
+    "galactic-ft-anjelika-jelly-joseph"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:day-tvvo",
+   "name": "Day Tvvo",
+   "key": "day-tvvo",
+   "performers": [
+    "day-tvvo"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:kesley-bou",
+   "name": "Kesley Bou",
+   "key": "kesley-bou",
+   "performers": [
+    "kesley-bou"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:neon-trees",
+   "name": "Neon Trees",
+   "key": "neon-trees",
+   "performers": [
+    "neon-trees"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:negative-positive",
+   "name": "Negative/Positive",
+   "key": "negative-positive",
+   "performers": [
+    "negative-positive"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:something-to-do",
+   "name": "Something To Do",
+   "key": "something-to-do",
+   "performers": [
+    "something-to-do"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:poi-dog-pondering",
+   "name": "Poi Dog Pondering",
+   "key": "poi-dog-pondering",
+   "performers": [
+    "poi-dog-pondering"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:gabe-burdulis",
+   "name": "Gabe Burdulis",
+   "key": "gabe-burdulis",
+   "performers": [
+    "gabe-burdulis"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:beatallica",
+   "name": "Beatallica",
+   "key": "beatallica",
+   "performers": [
+    "beatallica"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2021:turkuaz-ft-jerry-harrison-and-adrian-belew",
+   "name": "Turkuaz ft. Jerry Harrison & Adrian Belew",
+   "key": "turkuaz-ft-jerry-harrison-and-adrian-belew",
+   "performers": [
+    "turkuaz-ft-jerry-harrison-and-adrian-belew"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2021:uscellular-connection-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "milwaukeerecord.com",
+   "url": "https://milwaukeerecord.com/music/okay-heres-the-full-summerfest-2021-lineup-for-every-day-and-every-stage/",
+   "title": "Here’s the full Summerfest 2021 lineup for every day and every stage",
+   "publisher": "Milwaukee Record",
+   "published": "2021-06-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "9e3ebd36489f49f56b8165689394160d567aadc23d653b862804ddfaf1cb885e",
+   "bytes": 15786
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://milwaukeerecord.com/music/okay-heres-the-full-summerfest-2021-lineup-for-every-day-and-every-stage/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "9e3ebd36489f49f56b8165689394160d567aadc23d653b862804ddfaf1cb885e"
+   }
+  ]
+ }
+}

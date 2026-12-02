@@ -2194,6 +2194,459 @@
    }
   },
   {
+   "id": "bumbershoot-2025",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2025",
+   "year": 2025,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fox13seattle.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-08-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2025-08-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 50,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2024",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2024",
+   "year": 2024,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "joyofviolentmovement.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-08-31",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2024-09-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 65,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2023",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2023",
+   "year": 2023,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "digitalmusicnews.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-09-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2023-09-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 68,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2019",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2019",
+   "year": 2019,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "ultra5280.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-08-30",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-08-31",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-09-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 62,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2018",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "beyondthestagemagazine.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-08-31",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-09-01",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-09-02",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 99,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2017",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2017",
+   "year": 2017,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-09-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-09-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-09-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 89,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2016",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2016",
+   "year": 2016,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-09-02",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-09-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2016-09-04",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 85,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2015",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2015",
+   "year": 2015,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "seattlemet.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-09-05",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2015-09-06",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2015-09-07",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 85,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2014",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2014",
+   "year": 2014,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "diffuser.fm",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-08-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-08-31",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2014-09-01",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 97,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2013",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2013",
+   "year": 2013,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-08-31",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2013-09-01",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2013-09-02",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 99,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2012",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2012",
+   "year": 2012,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "seattlemet.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-09-01",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2012-09-02",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2012-09-03",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 88,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2011",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2011",
+   "year": 2011,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "seattlemet.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-09-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2011-09-04",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2011-09-05",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 117,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2010",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2010",
+   "year": 2010,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "sunbreakmagazine.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-09-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2010-09-05",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2010-09-06",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 109,
+    "sets": 0
+   }
+  },
+  {
    "id": "coachella-2026",
    "festivalId": "coachella",
    "festivalName": "Coachella",
@@ -14029,6 +14482,589 @@
    "counts": {
     "stages": 0,
     "artists": 20,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2025",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2025",
+   "year": 2025,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeerecord.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-19",
+     "label": "Weekend 1 · Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-20",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 3,
+     "date": "2025-06-21",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2025-06-26",
+     "label": "Weekend 2 · Thursday"
+    },
+    {
+     "day": 5,
+     "date": "2025-06-27",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 6,
+     "date": "2025-06-28",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 7,
+     "date": "2025-07-03",
+     "label": "Weekend 3 · Thursday"
+    },
+    {
+     "day": 8,
+     "date": "2025-07-04",
+     "label": "Weekend 3 · Friday"
+    },
+    {
+     "day": 9,
+     "date": "2025-07-05",
+     "label": "Weekend 3 · Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 421,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2024",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2024",
+   "year": 2024,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeerecord.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-06-20",
+     "label": "Weekend 1 · Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2024-06-21",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 3,
+     "date": "2024-06-22",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2024-06-27",
+     "label": "Weekend 2 · Thursday"
+    },
+    {
+     "day": 5,
+     "date": "2024-06-28",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 6,
+     "date": "2024-06-29",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 7,
+     "date": "2024-07-04",
+     "label": "Weekend 3 · Thursday"
+    },
+    {
+     "day": 8,
+     "date": "2024-07-05",
+     "label": "Weekend 3 · Friday"
+    },
+    {
+     "day": 9,
+     "date": "2024-07-06",
+     "label": "Weekend 3 · Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 425,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2023",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2023",
+   "year": 2023,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeerecord.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-22",
+     "label": "Weekend 1 · Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-23",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 3,
+     "date": "2023-06-24",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2023-06-29",
+     "label": "Weekend 2 · Thursday"
+    },
+    {
+     "day": 5,
+     "date": "2023-06-30",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 6,
+     "date": "2023-07-01",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 7,
+     "date": "2023-07-06",
+     "label": "Weekend 3 · Thursday"
+    },
+    {
+     "day": 8,
+     "date": "2023-07-07",
+     "label": "Weekend 3 · Friday"
+    },
+    {
+     "day": 9,
+     "date": "2023-07-08",
+     "label": "Weekend 3 · Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 11,
+    "artists": 372,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2021",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2021",
+   "year": 2021,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeerecord.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-09-02",
+     "label": "Weekend 1 · Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2021-09-03",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 3,
+     "date": "2021-09-04",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2021-09-09",
+     "label": "Weekend 2 · Thursday"
+    },
+    {
+     "day": 5,
+     "date": "2021-09-10",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 6,
+     "date": "2021-09-11",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 7,
+     "date": "2021-09-16",
+     "label": "Weekend 3 · Thursday"
+    },
+    {
+     "day": 8,
+     "date": "2021-09-17",
+     "label": "Weekend 3 · Friday"
+    },
+    {
+     "day": 9,
+     "date": "2021-09-18",
+     "label": "Weekend 3 · Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 466,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2019",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2019",
+   "year": 2019,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeerecord.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-06-26",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2019-06-27",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2019-06-28",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2019-06-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2019-06-30",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2019-07-01",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2019-07-02",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2019-07-03",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2019-07-04",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2019-07-05",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2019-07-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2019-07-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 159,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2016",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2016",
+   "year": 2016,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeemag.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-06-29",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2016-06-30",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2016-07-01",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2016-07-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2016-07-03",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2016-07-04",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2016-07-05",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2016-07-06",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2016-07-07",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2016-07-08",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2016-07-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2016-07-10",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 1,
+    "artists": 113,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2011",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2011",
+   "year": 2011,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "archive.jsonline.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-06-29",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2011-06-30",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2011-07-01",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2011-07-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2011-07-03",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2011-07-04",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2011-07-05",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2011-07-06",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2011-07-07",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2011-07-08",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2011-07-09",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2011-07-10",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 533,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2010",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2010",
+   "year": 2010,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "archive.jsonline.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-06-24",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2010-06-25",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2010-06-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2010-06-27",
+     "label": "Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2010-06-28",
+     "label": "Monday"
+    },
+    {
+     "day": 6,
+     "date": "2010-06-29",
+     "label": "Tuesday"
+    },
+    {
+     "day": 7,
+     "date": "2010-06-30",
+     "label": "Wednesday"
+    },
+    {
+     "day": 8,
+     "date": "2010-07-01",
+     "label": "Thursday"
+    },
+    {
+     "day": 9,
+     "date": "2010-07-02",
+     "label": "Friday"
+    },
+    {
+     "day": 10,
+     "date": "2010-07-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 11,
+     "date": "2010-07-04",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 10,
+    "artists": 506,
     "sets": 0
    }
   },
