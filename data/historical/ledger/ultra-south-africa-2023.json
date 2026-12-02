@@ -1,0 +1,44 @@
+{
+  "id": "ultra-south-africa-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "news24.com",
+    "url": "https://www.news24.com/life/arts-and-entertainment/music/grammy-winner-zakes-bantwini-joins-ultra-sa-line-up-20230216-2",
+    "title": "Grammy-winner Zakes Bantwini joins Ultra SA line-up",
+    "publisher": "News24",
+    "published": "2023-02-16",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "86fdaf0f2bea34161eb3b32a7ae63b34d64009e017ca3c7297d7d7dcddfff699",
+    "bytes": 3571
+  },
+  "printed": {
+    "days": {
+      "1": "11 March 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-south-africa",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-03-11..2023-03-11",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Ultra_South_Africa&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-08T14:56:45Z rev 1384498643"
+  },
+  "note": "The complete Johannesburg lineup by stage as printed on 16 February 2023 (the Cape Town list is left out); later changes are not shown. Karyendasoul is billed on two stages.",
+  "verified": {
+    "billings": 40,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Resistance",
+    "Smirnoff Storm Room",
+    "Clubhouse Stage"
+  ],
+  "dropped": []
+}

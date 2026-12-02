@@ -1,0 +1,1614 @@
+{
+ "id": "boom-festival-2025",
+ "festivalId": "boom-festival",
+ "name": "Boom Festival 2025",
+ "year": 2025,
+ "timezone": "Europe/Lisbon",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-07-17",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2025-07-18",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2025-07-19",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2025-07-20",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2025-07-21",
+   "label": "Monday"
+  },
+  {
+   "day": 6,
+   "date": "2025-07-22",
+   "label": "Tuesday"
+  },
+  {
+   "day": 7,
+   "date": "2025-07-23",
+   "label": "Wednesday"
+  },
+  {
+   "day": 8,
+   "date": "2025-07-24",
+   "label": "Thursday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "boom-festival-2025:dance-temple",
+   "name": "Dance Temple"
+  },
+  {
+   "id": "boom-festival-2025:alchemy-circle",
+   "name": "Alchemy Circle"
+  }
+ ],
+ "artists": [
+  {
+   "id": "boom-festival-2025:8ternal-beings",
+   "name": "8ternal Beings",
+   "key": "8ternal-beings",
+   "performers": [
+    "8ternal-beings"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:aardvarkk",
+   "name": "Aardvarkk",
+   "key": "aardvarkk",
+   "performers": [
+    "aardvarkk"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:act-one",
+   "name": "Act One",
+   "key": "act-one",
+   "performers": [
+    "act-one"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:altruism",
+   "name": "Altruism",
+   "key": "altruism",
+   "performers": [
+    "altruism"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:anarkick",
+   "name": "Anarkick",
+   "key": "anarkick",
+   "performers": [
+    "anarkick"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:anoebis",
+   "name": "Anoebis",
+   "key": "anoebis",
+   "performers": [
+    "anoebis"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:archaic",
+   "name": "Archaic",
+   "key": "archaic",
+   "performers": [
+    "archaic"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:arche-goah",
+   "name": "Arche Goah",
+   "key": "arche-goah",
+   "performers": [
+    "arche-goah"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:arjuna",
+   "name": "Arjuna",
+   "key": "arjuna",
+   "performers": [
+    "arjuna"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:atmos",
+   "name": "Atmos",
+   "key": "atmos",
+   "performers": [
+    "atmos"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:aural-eye",
+   "name": "Aural Eye",
+   "key": "aural-eye",
+   "performers": [
+    "aural-eye"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:avalon",
+   "name": "Avalon",
+   "key": "avalon",
+   "performers": [
+    "avalon"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:avan7",
+   "name": "Avan7",
+   "key": "avan7",
+   "performers": [
+    "avan7"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:boogie-knight",
+   "name": "Boogie Knight",
+   "key": "boogie-knight",
+   "performers": [
+    "boogie-knight"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:celestial-intelligence",
+   "name": "Celestial Intelligence",
+   "key": "celestial-intelligence",
+   "performers": [
+    "celestial-intelligence"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:celli",
+   "name": "Celli",
+   "key": "celli",
+   "performers": [
+    "celli"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:digital-hippie",
+   "name": "Digital Hippie",
+   "key": "digital-hippie",
+   "performers": [
+    "digital-hippie"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:dj-mailise",
+   "name": "DJ Mailise",
+   "key": "dj-mailise",
+   "performers": [
+    "dj-mailise"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:djantrix",
+   "name": "Djantrix",
+   "key": "djantrix",
+   "performers": [
+    "djantrix"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:drip-drop",
+   "name": "Drip Drop",
+   "key": "drip-drop",
+   "performers": [
+    "drip-drop"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:e-clip",
+   "name": "E-Clip",
+   "key": "e-clip",
+   "performers": [
+    "e-clip"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:emok",
+   "name": "Emok",
+   "key": "emok",
+   "performers": [
+    "emok"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:etnica-and-pleiadians",
+   "name": "Etnica & Pleiadians",
+   "key": "etnica-and-pleiadians",
+   "performers": [
+    "etnica-and-pleiadians"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:evp",
+   "name": "EVP",
+   "key": "evp",
+   "performers": [
+    "evp"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:farebi-jalebi",
+   "name": "Farebi Jalebi",
+   "key": "farebi-jalebi",
+   "performers": [
+    "farebi-jalebi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:fiddle-faddle",
+   "name": "Fiddle Faddle",
+   "key": "fiddle-faddle",
+   "performers": [
+    "fiddle-faddle"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:fisheye",
+   "name": "Fisheye",
+   "key": "fisheye",
+   "performers": [
+    "fisheye"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:futuremoon",
+   "name": "Futuremoon",
+   "key": "futuremoon",
+   "performers": [
+    "futuremoon"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:giuseppe",
+   "name": "Giuseppe",
+   "key": "giuseppe",
+   "performers": [
+    "giuseppe"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:global-illumination",
+   "name": "Global Illumination",
+   "key": "global-illumination",
+   "performers": [
+    "global-illumination"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:govinda",
+   "name": "Govinda",
+   "key": "govinda",
+   "performers": [
+    "govinda"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:igor-swamp",
+   "name": "Igor Swamp",
+   "key": "igor-swamp",
+   "performers": [
+    "igor-swamp"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:ital",
+   "name": "Ital",
+   "key": "ital",
+   "performers": [
+    "ital"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:jahbo",
+   "name": "Jahbo",
+   "key": "jahbo",
+   "performers": [
+    "jahbo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:konebu",
+   "name": "Konebu",
+   "key": "konebu",
+   "performers": [
+    "konebu"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:nasha",
+   "name": "Nasha",
+   "key": "nasha",
+   "performers": [
+    "nasha"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:magik",
+   "name": "Magik",
+   "key": "magik",
+   "performers": [
+    "magik"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:menog",
+   "name": "Menog",
+   "key": "menog",
+   "performers": [
+    "menog"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:metaphyz",
+   "name": "Metaphyz",
+   "key": "metaphyz",
+   "performers": [
+    "metaphyz"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:ninesense",
+   "name": "Ninesense",
+   "key": "ninesense",
+   "performers": [
+    "ninesense"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:nitin",
+   "name": "Nitin",
+   "key": "nitin",
+   "performers": [
+    "nitin"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:nuky",
+   "name": "Nuky",
+   "key": "nuky",
+   "performers": [
+    "nuky"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:orestis",
+   "name": "Orestis",
+   "key": "orestis",
+   "performers": [
+    "orestis"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:outsiders",
+   "name": "Outsiders",
+   "key": "outsiders",
+   "performers": [
+    "outsiders"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:prometheus",
+   "name": "Prometheus",
+   "key": "prometheus",
+   "performers": [
+    "prometheus"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:rugrats",
+   "name": "Rugrats",
+   "key": "rugrats",
+   "performers": [
+    "rugrats"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:sabedoria",
+   "name": "Sabedoria",
+   "key": "sabedoria",
+   "performers": [
+    "sabedoria"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:sator-arepo",
+   "name": "Sator Arepo",
+   "key": "sator-arepo",
+   "performers": [
+    "sator-arepo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:sectio-aurea",
+   "name": "Sectio Aurea",
+   "key": "sectio-aurea",
+   "performers": [
+    "sectio-aurea"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:shanti-v-deedrah",
+   "name": "Shanti V Deedrah",
+   "key": "shanti-v-deedrah",
+   "performers": [
+    "shanti-v-deedrah"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:spectra-sonics",
+   "name": "Spectra Sonics",
+   "key": "spectra-sonics",
+   "performers": [
+    "spectra-sonics"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:spinal-fusion",
+   "name": "Spinal Fusion",
+   "key": "spinal-fusion",
+   "performers": [
+    "spinal-fusion"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:starlab",
+   "name": "Starlab",
+   "key": "starlab",
+   "performers": [
+    "starlab"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:taolind",
+   "name": "Taolind",
+   "key": "taolind",
+   "performers": [
+    "taolind"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:tas",
+   "name": "TAS",
+   "key": "tas",
+   "performers": [
+    "tas"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    },
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:techyon",
+   "name": "Techyon",
+   "key": "techyon",
+   "performers": [
+    "techyon"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:third-eye-of-monkey",
+   "name": "Third Eye of Monkey",
+   "key": "third-eye-of-monkey",
+   "performers": [
+    "third-eye-of-monkey"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:tristan",
+   "name": "Tristan",
+   "key": "tristan",
+   "performers": [
+    "tristan"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:tsuyoshi-suzuki",
+   "name": "Tsuyoshi Suzuki",
+   "key": "tsuyoshi-suzuki",
+   "performers": [
+    "tsuyoshi-suzuki"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:ulvae",
+   "name": "Ulvae",
+   "key": "ulvae",
+   "performers": [
+    "ulvae"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:umber-sonus",
+   "name": "Umber Sonus",
+   "key": "umber-sonus",
+   "performers": [
+    "umber-sonus"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:yabba-dabba",
+   "name": "Yabba Dabba",
+   "key": "yabba-dabba",
+   "performers": [
+    "yabba-dabba"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:zen-mechanics",
+   "name": "Zen Mechanics",
+   "key": "zen-mechanics",
+   "performers": [
+    "zen-mechanics"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:airi",
+   "name": "Airi",
+   "key": "airi",
+   "performers": [
+    "airi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:akari-system",
+   "name": "Akari System",
+   "key": "akari-system",
+   "performers": [
+    "akari-system"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:alex-stein-and-victor-ruiz",
+   "name": "Alex Stein & Victor Ruiz",
+   "key": "alex-stein-and-victor-ruiz",
+   "performers": [
+    "alex-stein-and-victor-ruiz"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:alex-tolstey",
+   "name": "Alex Tolstey",
+   "key": "alex-tolstey",
+   "performers": [
+    "alex-tolstey"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:alien-art",
+   "name": "Alien Art",
+   "key": "alien-art",
+   "performers": [
+    "alien-art"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:anah",
+   "name": "Anah",
+   "key": "anah",
+   "performers": [
+    "anah"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:anais-lin",
+   "name": "Anaïs-Lin",
+   "key": "anais-lin",
+   "performers": [
+    "anais-lin"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:andre-cascais",
+   "name": "André Cascais",
+   "key": "andre-cascais",
+   "performers": [
+    "andre-cascais"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:anna",
+   "name": "Anna",
+   "key": "anna",
+   "performers": [
+    "anna"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:atia",
+   "name": "Atia",
+   "key": "atia",
+   "performers": [
+    "atia"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:banel",
+   "name": "Banel",
+   "key": "banel",
+   "performers": [
+    "banel"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:beatbombers-special-psychedelic-turntablism-show",
+   "name": "Beatbombers Special Psychedelic Turntablism Show",
+   "key": "beatbombers-special-psychedelic-turntablism-show",
+   "performers": [
+    "beatbombers-special-psychedelic-turntablism-show"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:boundless",
+   "name": "Boundless",
+   "key": "boundless",
+   "performers": [
+    "boundless"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:captain-hook",
+   "name": "Captain Hook",
+   "key": "captain-hook",
+   "performers": [
+    "captain-hook"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:carbon",
+   "name": "Carbon",
+   "key": "carbon",
+   "performers": [
+    "carbon"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:colective-warehouse",
+   "name": "Colective Warehouse",
+   "key": "colective-warehouse",
+   "performers": [
+    "colective-warehouse"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:champirolls",
+   "name": "Champirolls",
+   "key": "champirolls",
+   "performers": [
+    "champirolls"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:datagrama",
+   "name": "Datagrama",
+   "key": "datagrama",
+   "performers": [
+    "datagrama"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:d-nox-and-beckers",
+   "name": "D-Nox & Beckers",
+   "key": "d-nox-and-beckers",
+   "performers": [
+    "d-nox-and-beckers"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:dj-maria",
+   "name": "DJ Maria",
+   "key": "dj-maria",
+   "performers": [
+    "dj-maria"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:dj-marky",
+   "name": "DJ Marky",
+   "key": "dj-marky",
+   "performers": [
+    "dj-marky"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:ele-luz",
+   "name": "Ele Luz",
+   "key": "ele-luz",
+   "performers": [
+    "ele-luz"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:error-43",
+   "name": "Error 43",
+   "key": "error-43",
+   "performers": [
+    "error-43"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:fernanda-pistelli",
+   "name": "Fernanda Pistelli",
+   "key": "fernanda-pistelli",
+   "performers": [
+    "fernanda-pistelli"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:freedom-fighters",
+   "name": "Freedom Fighters",
+   "key": "freedom-fighters",
+   "performers": [
+    "freedom-fighters"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:freshkitos",
+   "name": "Freshkitos",
+   "key": "freshkitos",
+   "performers": [
+    "freshkitos"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:ida-engberg",
+   "name": "Ida Engberg",
+   "key": "ida-engberg",
+   "performers": [
+    "ida-engberg"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:james-monro",
+   "name": "James Monro",
+   "key": "james-monro",
+   "performers": [
+    "james-monro"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:john-00-fleming",
+   "name": "John 00 Fleming",
+   "key": "john-00-fleming",
+   "performers": [
+    "john-00-fleming"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:julius-horsthuis",
+   "name": "Julius Horsthuis",
+   "key": "julius-horsthuis",
+   "performers": [
+    "julius-horsthuis"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:karim-alkhayat",
+   "name": "Karim Alkhayat",
+   "key": "karim-alkhayat",
+   "performers": [
+    "karim-alkhayat"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:kaufmann",
+   "name": "Kaufmann",
+   "key": "kaufmann",
+   "performers": [
+    "kaufmann"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:kliment",
+   "name": "Kliment",
+   "key": "kliment",
+   "performers": [
+    "kliment"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:kokeshi",
+   "name": "Kokeshi",
+   "key": "kokeshi",
+   "performers": [
+    "kokeshi"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:krumelur",
+   "name": "Krumelur",
+   "key": "krumelur",
+   "performers": [
+    "krumelur"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:marycroft",
+   "name": "Marycroft",
+   "key": "marycroft",
+   "performers": [
+    "marycroft"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:merkaba",
+   "name": "Merkaba",
+   "key": "merkaba",
+   "performers": [
+    "merkaba"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:methodic-spin",
+   "name": "Methodic Spin",
+   "key": "methodic-spin",
+   "performers": [
+    "methodic-spin"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:midinoize",
+   "name": "Midinoize",
+   "key": "midinoize",
+   "performers": [
+    "midinoize"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:miles-from-mars",
+   "name": "Miles from Mars",
+   "key": "miles-from-mars",
+   "performers": [
+    "miles-from-mars"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:negrao",
+   "name": "Negrão",
+   "key": "negrao",
+   "performers": [
+    "negrao"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:neurolabz",
+   "name": "Neurolabz",
+   "key": "neurolabz",
+   "performers": [
+    "neurolabz"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:patrice-baumel",
+   "name": "Patrice Bäumel",
+   "key": "patrice-baumel",
+   "performers": [
+    "patrice-baumel"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:ritmo",
+   "name": "Ritmo",
+   "key": "ritmo",
+   "performers": [
+    "ritmo"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:r-dhad",
+   "name": "Rødhåd",
+   "key": "r-dhad",
+   "performers": [
+    "r-dhad"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:reliquarium",
+   "name": "Reliquarium",
+   "key": "reliquarium",
+   "performers": [
+    "reliquarium"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:sourone",
+   "name": "Sourone",
+   "key": "sourone",
+   "performers": [
+    "sourone"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:uncharted-territory",
+   "name": "Uncharted Territory",
+   "key": "uncharted-territory",
+   "performers": [
+    "uncharted-territory"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:val-vashar",
+   "name": "Val Vashar",
+   "key": "val-vashar",
+   "performers": [
+    "val-vashar"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:yuss",
+   "name": "Yuss",
+   "key": "yuss",
+   "performers": [
+    "yuss"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2025:zigmon",
+   "name": "Zigmon",
+   "key": "zigmon",
+   "performers": [
+    "zigmon"
+   ],
+   "appearances": [
+    {
+     "stageId": "boom-festival-2025:alchemy-circle"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "psychedelicmagazine.org",
+   "url": "https://psychedelicmagazine.org/the-boom-festival-lineup-2025-is-here/",
+   "title": "The Boom Festival Lineup 2025 is here!",
+   "publisher": "Psychedelic Magazine",
+   "published": "2025-04-25",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b58268c78ec1dd26857ecf534ea7c867a08f619c3eb5e2472f8a9ea8da450e6f",
+   "bytes": 3317
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://psychedelicmagazine.org/the-boom-festival-lineup-2025-is-here/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b58268c78ec1dd26857ecf534ea7c867a08f619c3eb5e2472f8a9ea8da450e6f"
+   }
+  ]
+ }
+}

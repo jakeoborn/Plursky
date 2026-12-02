@@ -1,0 +1,41 @@
+{
+  "id": "dwp-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "cnnindonesia.com",
+    "url": "https://www.cnnindonesia.com/hiburan/20221111151459-227-872572/daftar-line-up-djakarta-warehouse-project-2022-zedd-hingga-dj-snake",
+    "title": "Daftar Line-Up Djakarta Warehouse Project 2022, Zedd hingga DJ Snake",
+    "publisher": "CNN Indonesia",
+    "published": "2022-11-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c703ce80a27614c6636b4e87d1811100b6a418e34f8f821dd46851f7471d8f39",
+    "bytes": 1786
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1 (9 Desember)",
+      "2": "Day 2 (10 Desember)",
+      "3": "Day 3 (11 Desember)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-12-09..2022-12-11",
+    "evidence": "https://indonesiaexpat.id/lifestyle/arts-entertainment/fondly-party-with-djakarta-warehouse-projects-return/",
+    "published": "2023-01-10"
+  },
+  "note": "The full daily lineup (in Indonesian) as announced a month before; a few names run together in the article and are read apart (Shiba San / Chace, Whethan / the Barong Family showcase acts, W.W / Aoy), and later changes are not shown.",
+  "verified": {
+    "billings": 44,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

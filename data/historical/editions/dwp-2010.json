@@ -1,0 +1,91 @@
+{
+ "id": "dwp-2010",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2010",
+ "year": 2010,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-04-24",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2010:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2010:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2010:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2010:fischer-spooner",
+   "name": "Fischer Spooner",
+   "key": "fischer-spooner",
+   "performers": [
+    "fischer-spooner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2010:marco-v",
+   "name": "Marco V",
+   "key": "marco-v",
+   "performers": [
+    "marco-v"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "hai.grid.id",
+   "url": "https://hai.grid.id/read/07603884/sempat-ganti-nama-dan-vakum-inilah-sejarah-panjang-dwp-dari-tahun-ke-tahun-sampai-sepecah-sekarang?page=1",
+   "title": "Sempat Ganti Nama dan Vakum, Inilah Sejarah Panjang DWP dari Tahun ke Tahun Sampai Sepecah Sekarang",
+   "publisher": "Hai",
+   "published": "2017-12-14",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "9e3e7c3fb74fb5728239beedabb809e757645e7664f45356b84dd62ee5f0bb39",
+   "bytes": 977
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://hai.grid.id/read/07603884/sempat-ganti-nama-dan-vakum-inilah-sejarah-panjang-dwp-dari-tahun-ke-tahun-sampai-sepecah-sekarang?page=1",
+    "fetchedAt": "2026-12-02",
+    "sha256": "9e3e7c3fb74fb5728239beedabb809e757645e7664f45356b84dd62ee5f0bb39"
+   }
+  ]
+ }
+}

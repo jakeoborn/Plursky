@@ -1,0 +1,2987 @@
+{
+ "id": "ozora-2025",
+ "festivalId": "ozora",
+ "name": "O.Z.O.R.A. Festival 2025",
+ "year": 2025,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-07-25",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2025-07-26",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2025-07-27",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2025-07-28",
+   "label": "Monday"
+  },
+  {
+   "day": 5,
+   "date": "2025-07-29",
+   "label": "Tuesday"
+  },
+  {
+   "day": 6,
+   "date": "2025-07-30",
+   "label": "Wednesday"
+  },
+  {
+   "day": 7,
+   "date": "2025-07-31",
+   "label": "Thursday"
+  },
+  {
+   "day": 8,
+   "date": "2025-08-01",
+   "label": "Friday"
+  },
+  {
+   "day": 9,
+   "date": "2025-08-02",
+   "label": "Saturday"
+  },
+  {
+   "day": 10,
+   "date": "2025-08-03",
+   "label": "Sunday"
+  },
+  {
+   "day": 11,
+   "date": "2025-08-04",
+   "label": "Monday"
+  },
+  {
+   "day": 12,
+   "date": "2025-08-05",
+   "label": "Tuesday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ozora-2025:ozora-stage",
+   "name": "Ozora Stage"
+  },
+  {
+   "id": "ozora-2025:the-dome",
+   "name": "The Dome"
+  },
+  {
+   "id": "ozora-2025:dragon-nest",
+   "name": "Dragon Nest"
+  },
+  {
+   "id": "ozora-2025:pumpui",
+   "name": "Pumpui"
+  },
+  {
+   "id": "ozora-2025:ambyss",
+   "name": "Ambyss"
+  },
+  {
+   "id": "ozora-2025:cooking-groove",
+   "name": "Cooking Groove"
+  },
+  {
+   "id": "ozora-2025:dome-zero",
+   "name": "Dome Zero"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ozora-2025:juno-reactor-live-band",
+   "name": "Juno Reactor Live Band",
+   "key": "juno-reactor-live-band",
+   "performers": [
+    "juno-reactor-live-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:blue-planet-corporation",
+   "name": "Blue Planet Corporation",
+   "key": "blue-planet-corporation",
+   "performers": [
+    "blue-planet-corporation"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    },
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:merkaba-and-eve-de-voke",
+   "name": "Merkaba & Eve De Voke",
+   "key": "merkaba-and-eve-de-voke",
+   "performers": [
+    "merkaba-and-eve-de-voke"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:bumbling-loons",
+   "name": "Bumbling Loons",
+   "key": "bumbling-loons",
+   "performers": [
+    "bumbling-loons"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:hallucinogen",
+   "name": "Hallucinogen",
+   "key": "hallucinogen",
+   "performers": [
+    "hallucinogen"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:krapul",
+   "name": "Krapul",
+   "key": "krapul",
+   "performers": [
+    "krapul"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:shpongle",
+   "name": "Shpongle",
+   "key": "shpongle",
+   "performers": [
+    "shpongle"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:liquid-soul",
+   "name": "Liquid Soul",
+   "key": "liquid-soul",
+   "performers": [
+    "liquid-soul"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dekel",
+   "name": "Dekel",
+   "key": "dekel",
+   "performers": [
+    "dekel"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:system7",
+   "name": "System7",
+   "key": "system7",
+   "performers": [
+    "system7"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:man-with-no-name",
+   "name": "Man With No Name",
+   "key": "man-with-no-name",
+   "performers": [
+    "man-with-no-name"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ritmo",
+   "name": "Ritmo",
+   "key": "ritmo",
+   "performers": [
+    "ritmo"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:prometheus",
+   "name": "Prometheus",
+   "key": "prometheus",
+   "performers": [
+    "prometheus"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:melting-point",
+   "name": "Melting Point",
+   "key": "melting-point",
+   "performers": [
+    "melting-point"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:regan-and-dala",
+   "name": "Regan & Dala",
+   "key": "regan-and-dala",
+   "performers": [
+    "regan-and-dala"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:trold",
+   "name": "Trold",
+   "key": "trold",
+   "performers": [
+    "trold"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:modus",
+   "name": "Modus",
+   "key": "modus",
+   "performers": [
+    "modus"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:goa-jonas",
+   "name": "Goa Jonas",
+   "key": "goa-jonas",
+   "performers": [
+    "goa-jonas"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:bootysattva",
+   "name": "Bootysattva",
+   "key": "bootysattva",
+   "performers": [
+    "bootysattva"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:yara",
+   "name": "Yara",
+   "key": "yara",
+   "performers": [
+    "yara"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:yudhisthira",
+   "name": "Yudhisthira",
+   "key": "yudhisthira",
+   "performers": [
+    "yudhisthira"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ajja",
+   "name": "Ajja",
+   "key": "ajja",
+   "performers": [
+    "ajja"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:holy-manullu",
+   "name": "Holy Manullu",
+   "key": "holy-manullu",
+   "performers": [
+    "holy-manullu"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:naima",
+   "name": "Naima",
+   "key": "naima",
+   "performers": [
+    "naima"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:killatk",
+   "name": "Killatk",
+   "key": "killatk",
+   "performers": [
+    "killatk"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:emiel-and-daksinamurti",
+   "name": "Emiel & Daksinamurti",
+   "key": "emiel-and-daksinamurti",
+   "performers": [
+    "emiel-and-daksinamurti"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:aurafood",
+   "name": "Aurafood",
+   "key": "aurafood",
+   "performers": [
+    "aurafood"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:sectio-aurea",
+   "name": "Sectio Aurea",
+   "key": "sectio-aurea",
+   "performers": [
+    "sectio-aurea"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:tristan",
+   "name": "Tristan",
+   "key": "tristan",
+   "performers": [
+    "tristan"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:mentalecho",
+   "name": "Mentalecho",
+   "key": "mentalecho",
+   "performers": [
+    "mentalecho"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:nigel",
+   "name": "Nigel",
+   "key": "nigel",
+   "performers": [
+    "nigel"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:virtuanoise",
+   "name": "Virtuanoise",
+   "key": "virtuanoise",
+   "performers": [
+    "virtuanoise"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ingrained-instincts",
+   "name": "Ingrained Instincts",
+   "key": "ingrained-instincts",
+   "performers": [
+    "ingrained-instincts"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:jimi-green",
+   "name": "Jimi Green",
+   "key": "jimi-green",
+   "performers": [
+    "jimi-green"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:kindzadza",
+   "name": "Kindzadza",
+   "key": "kindzadza",
+   "performers": [
+    "kindzadza"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dickster",
+   "name": "Dickster",
+   "key": "dickster",
+   "performers": [
+    "dickster"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:megapixel",
+   "name": "Megapixel",
+   "key": "megapixel",
+   "performers": [
+    "megapixel"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:hatta",
+   "name": "Hatta",
+   "key": "hatta",
+   "performers": [
+    "hatta"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:groovebox",
+   "name": "Groovebox",
+   "key": "groovebox",
+   "performers": [
+    "groovebox"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-taku",
+   "name": "DJ Taku",
+   "key": "dj-taku",
+   "performers": [
+    "dj-taku"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:pepe-s-bodega",
+   "name": "Pepe’s Bodega",
+   "key": "pepe-s-bodega",
+   "performers": [
+    "pepe-s-bodega"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:cosinus",
+   "name": "Cosinus",
+   "key": "cosinus",
+   "performers": [
+    "cosinus"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:technology",
+   "name": "Technology",
+   "key": "technology",
+   "performers": [
+    "technology"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:boom-shankar",
+   "name": "Boom Shankar",
+   "key": "boom-shankar",
+   "performers": [
+    "boom-shankar"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dr-space",
+   "name": "Dr Space",
+   "key": "dr-space",
+   "performers": [
+    "dr-space"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:microdot",
+   "name": "Microdot",
+   "key": "microdot",
+   "performers": [
+    "microdot"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:atmos",
+   "name": "Atmos",
+   "key": "atmos",
+   "performers": [
+    "atmos"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:peyotes",
+   "name": "Peyotes",
+   "key": "peyotes",
+   "performers": [
+    "peyotes"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:menog",
+   "name": "Menog",
+   "key": "menog",
+   "performers": [
+    "menog"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:eat-static",
+   "name": "Eat Static",
+   "key": "eat-static",
+   "performers": [
+    "eat-static"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:metaphyz",
+   "name": "Metaphyz",
+   "key": "metaphyz",
+   "performers": [
+    "metaphyz"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:burn-in-noise",
+   "name": "Burn In Noise",
+   "key": "burn-in-noise",
+   "performers": [
+    "burn-in-noise"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:hypogeo",
+   "name": "Hypogeo",
+   "key": "hypogeo",
+   "performers": [
+    "hypogeo"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:atia",
+   "name": "Atia",
+   "key": "atia",
+   "performers": [
+    "atia"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:transient-disorder",
+   "name": "Transient Disorder",
+   "key": "transient-disorder",
+   "performers": [
+    "transient-disorder"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:chronosphere",
+   "name": "Chronosphere",
+   "key": "chronosphere",
+   "performers": [
+    "chronosphere"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:silent-sphere",
+   "name": "Silent Sphere",
+   "key": "silent-sphere",
+   "performers": [
+    "silent-sphere"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:kala",
+   "name": "Kala",
+   "key": "kala",
+   "performers": [
+    "kala"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-tsubi",
+   "name": "DJ Tsubi",
+   "key": "dj-tsubi",
+   "performers": [
+    "dj-tsubi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:irgumburgum",
+   "name": "Irgumburgum",
+   "key": "irgumburgum",
+   "performers": [
+    "irgumburgum"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:botond",
+   "name": "Botond",
+   "key": "botond",
+   "performers": [
+    "botond"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:artyficial",
+   "name": "Artyficial",
+   "key": "artyficial",
+   "performers": [
+    "artyficial"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:aram",
+   "name": "Aram",
+   "key": "aram",
+   "performers": [
+    "aram"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:justin-chaos",
+   "name": "Justin Chaos",
+   "key": "justin-chaos",
+   "performers": [
+    "justin-chaos"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:alphakey",
+   "name": "AlphaKey",
+   "key": "alphakey",
+   "performers": [
+    "alphakey"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:yury",
+   "name": "Yury",
+   "key": "yury",
+   "performers": [
+    "yury"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ozora-stage"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:hashashin-chill",
+   "name": "Hashashin Chill",
+   "key": "hashashin-chill",
+   "performers": [
+    "hashashin-chill"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:banco-de-gaia",
+   "name": "Banco De Gaia",
+   "key": "banco-de-gaia",
+   "performers": [
+    "banco-de-gaia"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:don-pepe",
+   "name": "Don Pepe",
+   "key": "don-pepe",
+   "performers": [
+    "don-pepe"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:kalya-scintilla-and-eve-de-voke",
+   "name": "Kalya Scintilla & Eve De Voke",
+   "key": "kalya-scintilla-and-eve-de-voke",
+   "performers": [
+    "kalya-scintilla-and-eve-de-voke"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:renil-edis",
+   "name": "Renil Edis",
+   "key": "renil-edis",
+   "performers": [
+    "renil-edis"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:fada",
+   "name": "Fada",
+   "key": "fada",
+   "performers": [
+    "fada"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:symbolico",
+   "name": "Symbolico",
+   "key": "symbolico",
+   "performers": [
+    "symbolico"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:the-orb",
+   "name": "The Orb",
+   "key": "the-orb",
+   "performers": [
+    "the-orb"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:aes-dana",
+   "name": "Aes Dana",
+   "key": "aes-dana",
+   "performers": [
+    "aes-dana"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:kalya-scintilla",
+   "name": "Kalya Scintilla",
+   "key": "kalya-scintilla",
+   "performers": [
+    "kalya-scintilla"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:asura",
+   "name": "Asura",
+   "key": "asura",
+   "performers": [
+    "asura"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:jaia",
+   "name": "Jaïa",
+   "key": "jaia",
+   "performers": [
+    "jaia"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    },
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:benji-vaughan",
+   "name": "Benji Vaughan",
+   "key": "benji-vaughan",
+   "performers": [
+    "benji-vaughan"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:deep-in-mind",
+   "name": "Deep in Mind",
+   "key": "deep-in-mind",
+   "performers": [
+    "deep-in-mind"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:volodymyr-gnatenko",
+   "name": "Volodymyr Gnatenko",
+   "key": "volodymyr-gnatenko",
+   "performers": [
+    "volodymyr-gnatenko"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:gumi",
+   "name": "Gumi",
+   "key": "gumi",
+   "performers": [
+    "gumi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:mirror-system",
+   "name": "Mirror System",
+   "key": "mirror-system",
+   "performers": [
+    "mirror-system"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:unknown-reality-band",
+   "name": "Unknown Reality Band",
+   "key": "unknown-reality-band",
+   "performers": [
+    "unknown-reality-band"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-josko",
+   "name": "Dj Josko",
+   "key": "dj-josko",
+   "performers": [
+    "dj-josko"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:kukan-dub-lagan",
+   "name": "Kukan Dub Lagan",
+   "key": "kukan-dub-lagan",
+   "performers": [
+    "kukan-dub-lagan"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dub-puffin",
+   "name": "Dub Puffin",
+   "key": "dub-puffin",
+   "performers": [
+    "dub-puffin"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:switch-nollie",
+   "name": "Switch Nollie",
+   "key": "switch-nollie",
+   "performers": [
+    "switch-nollie"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-crimson",
+   "name": "DJ Crimson",
+   "key": "dj-crimson",
+   "performers": [
+    "dj-crimson"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:alpha-hypnotica",
+   "name": "Alpha Hypnotica",
+   "key": "alpha-hypnotica",
+   "performers": [
+    "alpha-hypnotica"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    },
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:anders-navigare",
+   "name": "Anders Navigare",
+   "key": "anders-navigare",
+   "performers": [
+    "anders-navigare"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:harmoniusz",
+   "name": "Harmoniusz",
+   "key": "harmoniusz",
+   "performers": [
+    "harmoniusz"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:shjva-live",
+   "name": "Shjva live",
+   "key": "shjva-live",
+   "performers": [
+    "shjva-live"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:kalumet",
+   "name": "Kalumet",
+   "key": "kalumet",
+   "performers": [
+    "kalumet"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:side-liner",
+   "name": "Side Liner",
+   "key": "side-liner",
+   "performers": [
+    "side-liner"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:the-dome"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:younger-brother",
+   "name": "Younger Brother",
+   "key": "younger-brother",
+   "performers": [
+    "younger-brother"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:subcarpati",
+   "name": "Subcarpați",
+   "key": "subcarpati",
+   "performers": [
+    "subcarpati"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:shtuby",
+   "name": "Shtuby",
+   "key": "shtuby",
+   "performers": [
+    "shtuby"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:el-buho-and-minuk",
+   "name": "El Búho & Minük",
+   "key": "el-buho-and-minuk",
+   "performers": [
+    "el-buho-and-minuk"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:garza-of-thievery-corporation-dj-set",
+   "name": "GARZA of Thievery Corporation (DJ Set)",
+   "key": "garza-of-thievery-corporation-dj-set",
+   "performers": [
+    "garza-of-thievery-corporation-dj-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:gaudi-kosmisches-trio",
+   "name": "Gaudi Kosmisches Trio",
+   "key": "gaudi-kosmisches-trio",
+   "performers": [
+    "gaudi-kosmisches-trio"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:son-rompe-pera",
+   "name": "Son Rompe Pera",
+   "key": "son-rompe-pera",
+   "performers": [
+    "son-rompe-pera"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:light-in-babylon",
+   "name": "Light In Babylon",
+   "key": "light-in-babylon",
+   "performers": [
+    "light-in-babylon"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:nickodemus-and-turntables-on-the-hudson",
+   "name": "Nickodemus & Turntables on the Hudson",
+   "key": "nickodemus-and-turntables-on-the-hudson",
+   "performers": [
+    "nickodemus-and-turntables-on-the-hudson"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:subatomic-sound-system-and-screechy-dan",
+   "name": "Subatomic Sound System & Screechy Dan",
+   "key": "subatomic-sound-system-and-screechy-dan",
+   "performers": [
+    "subatomic-sound-system-and-screechy-dan"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:freakin-disco",
+   "name": "Freakin’ Disco",
+   "key": "freakin-disco",
+   "performers": [
+    "freakin-disco"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:henge",
+   "name": "HENGE",
+   "key": "henge",
+   "performers": [
+    "henge"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:fulu-miziki",
+   "name": "Fulu Miziki",
+   "key": "fulu-miziki",
+   "performers": [
+    "fulu-miziki"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:pachyman",
+   "name": "Pachyman",
+   "key": "pachyman",
+   "performers": [
+    "pachyman"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:sababa-5",
+   "name": "Sababa 5",
+   "key": "sababa-5",
+   "performers": [
+    "sababa-5"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:britta-arnold",
+   "name": "Britta Arnold",
+   "key": "britta-arnold",
+   "performers": [
+    "britta-arnold"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:indus",
+   "name": "Indus",
+   "key": "indus",
+   "performers": [
+    "indus"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-flight",
+   "name": "DJ FLIGHT",
+   "key": "dj-flight",
+   "performers": [
+    "dj-flight"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:hugo-kant",
+   "name": "Hugo Kant",
+   "key": "hugo-kant",
+   "performers": [
+    "hugo-kant"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:rey-and-kjavik",
+   "name": "Rey&Kjavik",
+   "key": "rey-and-kjavik",
+   "performers": [
+    "rey-and-kjavik"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:super-jet-kinoko",
+   "name": "Super Jet Kinoko",
+   "key": "super-jet-kinoko",
+   "performers": [
+    "super-jet-kinoko"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:iamyank",
+   "name": "Iamyank",
+   "key": "iamyank",
+   "performers": [
+    "iamyank"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:jinje-and-a-brief-utopia",
+   "name": "Jinjé & A Brief Utopia",
+   "key": "jinje-and-a-brief-utopia",
+   "performers": [
+    "jinje-and-a-brief-utopia"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ustad-noor-bakhsh",
+   "name": "Ustad Noor Bakhsh",
+   "key": "ustad-noor-bakhsh",
+   "performers": [
+    "ustad-noor-bakhsh"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:passive-attack",
+   "name": "Passive Attack",
+   "key": "passive-attack",
+   "performers": [
+    "passive-attack"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:earthly-measures",
+   "name": "Earthly Measures",
+   "key": "earthly-measures",
+   "performers": [
+    "earthly-measures"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:earthjam",
+   "name": "Earthjam",
+   "key": "earthjam",
+   "performers": [
+    "earthjam"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dragon-nest"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:bellegance-and-fraser",
+   "name": "Bellegance & Fraser",
+   "key": "bellegance-and-fraser",
+   "performers": [
+    "bellegance-and-fraser"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:infragandhi",
+   "name": "Infragandhi",
+   "key": "infragandhi",
+   "performers": [
+    "infragandhi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:loopus-in-fabula",
+   "name": "Loopus In Fabula",
+   "key": "loopus-in-fabula",
+   "performers": [
+    "loopus-in-fabula"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:tom-baker",
+   "name": "Tom Baker",
+   "key": "tom-baker",
+   "performers": [
+    "tom-baker"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:zigmon",
+   "name": "ZigMon",
+   "key": "zigmon",
+   "performers": [
+    "zigmon"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:jossie-telch",
+   "name": "Jossie Telch",
+   "key": "jossie-telch",
+   "performers": [
+    "jossie-telch"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:james-monro",
+   "name": "James Monro",
+   "key": "james-monro",
+   "performers": [
+    "james-monro"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-nobu",
+   "name": "Dj Nobu",
+   "key": "dj-nobu",
+   "performers": [
+    "dj-nobu"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:broosh",
+   "name": "Broosh",
+   "key": "broosh",
+   "performers": [
+    "broosh"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dr-rubinstein",
+   "name": "Dr Rubinstein",
+   "key": "dr-rubinstein",
+   "performers": [
+    "dr-rubinstein"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:vegan-cake",
+   "name": "Vegan Cake",
+   "key": "vegan-cake",
+   "performers": [
+    "vegan-cake"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:wata-igarashi",
+   "name": "Wata Igarashi",
+   "key": "wata-igarashi",
+   "performers": [
+    "wata-igarashi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:gigi-fm",
+   "name": "Gigi FM",
+   "key": "gigi-fm",
+   "performers": [
+    "gigi-fm"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:titusz",
+   "name": "Titusz",
+   "key": "titusz",
+   "performers": [
+    "titusz"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:bernathy",
+   "name": "Bernathy",
+   "key": "bernathy",
+   "performers": [
+    "bernathy"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:regan",
+   "name": "Regan",
+   "key": "regan",
+   "performers": [
+    "regan"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:lensky",
+   "name": "Lensky",
+   "key": "lensky",
+   "performers": [
+    "lensky"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:gero",
+   "name": "Gerő",
+   "key": "gero",
+   "performers": [
+    "gero"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:heller",
+   "name": "Heller",
+   "key": "heller",
+   "performers": [
+    "heller"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:benho-and-psymon",
+   "name": "Benho & Psymon",
+   "key": "benho-and-psymon",
+   "performers": [
+    "benho-and-psymon"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:octile",
+   "name": "Octile",
+   "key": "octile",
+   "performers": [
+    "octile"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:symbionts",
+   "name": "Symbionts",
+   "key": "symbionts",
+   "performers": [
+    "symbionts"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:szamy",
+   "name": "Szamy",
+   "key": "szamy",
+   "performers": [
+    "szamy"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:eltawave",
+   "name": "EltaWave",
+   "key": "eltawave",
+   "performers": [
+    "eltawave"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:nova-gravity",
+   "name": "Nova Gravity",
+   "key": "nova-gravity",
+   "performers": [
+    "nova-gravity"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:subotage",
+   "name": "Subotage",
+   "key": "subotage",
+   "performers": [
+    "subotage"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-danger-and-beyond",
+   "name": "DJ Danger & Beyond",
+   "key": "dj-danger-and-beyond",
+   "performers": [
+    "dj-danger-and-beyond"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:techmesi",
+   "name": "Techmesi",
+   "key": "techmesi",
+   "performers": [
+    "techmesi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:gahabbi-and-paradiddle",
+   "name": "Gahabbi & Paradiddle",
+   "key": "gahabbi-and-paradiddle",
+   "performers": [
+    "gahabbi-and-paradiddle"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:digital-rise",
+   "name": "Digital Rise",
+   "key": "digital-rise",
+   "performers": [
+    "digital-rise"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ikoza",
+   "name": "Ikoza",
+   "key": "ikoza",
+   "performers": [
+    "ikoza"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:psyletzky",
+   "name": "Psyletzky",
+   "key": "psyletzky",
+   "performers": [
+    "psyletzky"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:katamii",
+   "name": "Katamii",
+   "key": "katamii",
+   "performers": [
+    "katamii"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:baumb",
+   "name": "Baumb",
+   "key": "baumb",
+   "performers": [
+    "baumb"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:hori",
+   "name": "HORI",
+   "key": "hori",
+   "performers": [
+    "hori"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:tadan",
+   "name": "Tadan",
+   "key": "tadan",
+   "performers": [
+    "tadan"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:tsu",
+   "name": "Tsu",
+   "key": "tsu",
+   "performers": [
+    "tsu"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-mozza",
+   "name": "DJ Mozza",
+   "key": "dj-mozza",
+   "performers": [
+    "dj-mozza"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:bobby-shyze",
+   "name": "Bobby Shyze",
+   "key": "bobby-shyze",
+   "performers": [
+    "bobby-shyze"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ypnotika",
+   "name": "Ypnotika",
+   "key": "ypnotika",
+   "performers": [
+    "ypnotika"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:hypnoxock",
+   "name": "Hypnoxock",
+   "key": "hypnoxock",
+   "performers": [
+    "hypnoxock"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:bioterranean",
+   "name": "Bioterranean",
+   "key": "bioterranean",
+   "performers": [
+    "bioterranean"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:slym-b2b-szoliver",
+   "name": "Slym b2b Szoliver",
+   "key": "slym-b2b-szoliver",
+   "performers": [
+    "slym",
+    "szoliver"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:herrmann-stohr",
+   "name": "Herrmann Stöhr",
+   "key": "herrmann-stohr",
+   "performers": [
+    "herrmann-stohr"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:acideal-live",
+   "name": "Acideal (live)",
+   "key": "acideal-live",
+   "performers": [
+    "acideal-live"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:siblicity",
+   "name": "Siblicity",
+   "key": "siblicity",
+   "performers": [
+    "siblicity"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:sundi-and-tatoo",
+   "name": "Sundi & Tatoo",
+   "key": "sundi-and-tatoo",
+   "performers": [
+    "sundi-and-tatoo"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:pumpui"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:bandua",
+   "name": "Bandua",
+   "key": "bandua",
+   "performers": [
+    "bandua"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ario",
+   "name": "Ario",
+   "key": "ario",
+   "performers": [
+    "ario"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:juno-reactor-cinematic-set",
+   "name": "Juno Reactor – Cinematic Set",
+   "key": "juno-reactor-cinematic-set",
+   "performers": [
+    "juno-reactor-cinematic-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:oco",
+   "name": "OCO",
+   "key": "oco",
+   "performers": [
+    "oco"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:sonic-samadhi",
+   "name": "Sonic Samadhi",
+   "key": "sonic-samadhi",
+   "performers": [
+    "sonic-samadhi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:the-spy-from-cairo",
+   "name": "The Spy from Cairo",
+   "key": "the-spy-from-cairo",
+   "performers": [
+    "the-spy-from-cairo"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:aluna-project",
+   "name": "Aluna Project",
+   "key": "aluna-project",
+   "performers": [
+    "aluna-project"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-triton-feat-said-tichiti",
+   "name": "Dj Triton feat. Saïd Tichiti",
+   "key": "dj-triton-feat-said-tichiti",
+   "performers": [
+    "dj-triton-feat-said-tichiti"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:sena-dagadub",
+   "name": "Sena Dagadub",
+   "key": "sena-dagadub",
+   "performers": [
+    "sena-dagadub"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:aythar",
+   "name": "Aythar",
+   "key": "aythar",
+   "performers": [
+    "aythar"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:mike-stellar",
+   "name": "Mike Stellar",
+   "key": "mike-stellar",
+   "performers": [
+    "mike-stellar"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:shantiago",
+   "name": "Shantiago",
+   "key": "shantiago",
+   "performers": [
+    "shantiago"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:sergio-walgood",
+   "name": "Sérgio Walgood",
+   "key": "sergio-walgood",
+   "performers": [
+    "sergio-walgood"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:man-of-no-ego",
+   "name": "Man of No Ego",
+   "key": "man-of-no-ego",
+   "performers": [
+    "man-of-no-ego"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:further",
+   "name": "Further",
+   "key": "further",
+   "performers": [
+    "further"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:mayiia",
+   "name": "Mayiia",
+   "key": "mayiia",
+   "performers": [
+    "mayiia"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ayapana-and-to-anjo",
+   "name": "Ayapana & Tó Anjo",
+   "key": "ayapana-and-to-anjo",
+   "performers": [
+    "ayapana-and-to-anjo"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:misled-convoy",
+   "name": "Misled Convoy",
+   "key": "misled-convoy",
+   "performers": [
+    "misled-convoy"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:i-m-d",
+   "name": "I.M.D.",
+   "key": "i-m-d",
+   "performers": [
+    "i-m-d"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:takkra-ambient-set",
+   "name": "Takkra ambient set",
+   "key": "takkra-ambient-set",
+   "performers": [
+    "takkra-ambient-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:wacamolo",
+   "name": "Wacamolo",
+   "key": "wacamolo",
+   "performers": [
+    "wacamolo"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:veni",
+   "name": "Veni",
+   "key": "veni",
+   "performers": [
+    "veni"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:fishimself",
+   "name": "Fishimself",
+   "key": "fishimself",
+   "performers": [
+    "fishimself"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dst",
+   "name": "DST",
+   "key": "dst",
+   "performers": [
+    "dst"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:s-and-a-in-dub",
+   "name": "S&A in Dub",
+   "key": "s-and-a-in-dub",
+   "performers": [
+    "s-and-a-in-dub"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:ambyss"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:atalaya",
+   "name": "ATALAYA",
+   "key": "atalaya",
+   "performers": [
+    "atalaya"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:santi-and-tugce",
+   "name": "Santi & Tuğçe",
+   "key": "santi-and-tugce",
+   "performers": [
+    "santi-and-tugce"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:tribalneed",
+   "name": "TribalNeed",
+   "key": "tribalneed",
+   "performers": [
+    "tribalneed"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:andi-andean",
+   "name": "Andi Andean",
+   "key": "andi-andean",
+   "performers": [
+    "andi-andean"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:woody-with-hiboo-and-tianova",
+   "name": "Woody with HiBoo & TiaNova",
+   "key": "woody-with-hiboo-and-tianova",
+   "performers": [
+    "woody-with-hiboo-and-tianova"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:playroots",
+   "name": "Playroots",
+   "key": "playroots",
+   "performers": [
+    "playroots"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:non-project",
+   "name": "NoN Project",
+   "key": "non-project",
+   "performers": [
+    "non-project"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:dj-omlet",
+   "name": "DJ Omlet",
+   "key": "dj-omlet",
+   "performers": [
+    "dj-omlet"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:buddhasmile",
+   "name": "Buddhasmile",
+   "key": "buddhasmile",
+   "performers": [
+    "buddhasmile"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:palo-canto",
+   "name": "Palo Canto",
+   "key": "palo-canto",
+   "performers": [
+    "palo-canto"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:selfawareness-disco",
+   "name": "Selfawareness Disco",
+   "key": "selfawareness-disco",
+   "performers": [
+    "selfawareness-disco"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:cooking-groove"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:atriohm-vs-tengri",
+   "name": "Atriohm vs Tengri",
+   "key": "atriohm-vs-tengri",
+   "performers": [
+    "atriohm-vs-tengri"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:elowinz",
+   "name": "Elowinz",
+   "key": "elowinz",
+   "performers": [
+    "elowinz"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:nobot",
+   "name": "Nobot",
+   "key": "nobot",
+   "performers": [
+    "nobot"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ectogasmics",
+   "name": "Ectogasmics",
+   "key": "ectogasmics",
+   "performers": [
+    "ectogasmics"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:third-eye-of-monkey",
+   "name": "Third Eye Of Monkey",
+   "key": "third-eye-of-monkey",
+   "performers": [
+    "third-eye-of-monkey"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:audiofools",
+   "name": "AudioFools",
+   "key": "audiofools",
+   "performers": [
+    "audiofools"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:ulvae",
+   "name": "Ulvae",
+   "key": "ulvae",
+   "performers": [
+    "ulvae"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:sutemi",
+   "name": "Sutemi",
+   "key": "sutemi",
+   "performers": [
+    "sutemi"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:iguana",
+   "name": "Iguana",
+   "key": "iguana",
+   "performers": [
+    "iguana"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:full-lotus",
+   "name": "Full Lotus",
+   "key": "full-lotus",
+   "performers": [
+    "full-lotus"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:kimmei",
+   "name": "Kimmei",
+   "key": "kimmei",
+   "performers": [
+    "kimmei"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  },
+  {
+   "id": "ozora-2025:giuseppe-parvati",
+   "name": "Giuseppe Parvati",
+   "key": "giuseppe-parvati",
+   "performers": [
+    "giuseppe-parvati"
+   ],
+   "appearances": [
+    {
+     "stageId": "ozora-2025:dome-zero"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "psychedelicmagazine.org",
+   "url": "https://psychedelicmagazine.org/ozora-festival-lineup-for-2025-is-out/",
+   "title": "Ozora Festival lineup for 2025 is out!",
+   "publisher": "Psychedelic Magazine",
+   "published": "2025-02-20",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "3d47723a1a6f7862d6ef95b9fcaeef3ed46a43107fbc236415e13a74ddd8c511",
+   "bytes": 4493
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://psychedelicmagazine.org/ozora-festival-lineup-for-2025-is-out/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "3d47723a1a6f7862d6ef95b9fcaeef3ed46a43107fbc236415e13a74ddd8c511"
+   }
+  ]
+ }
+}

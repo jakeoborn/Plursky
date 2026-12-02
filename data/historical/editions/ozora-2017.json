@@ -1,0 +1,103 @@
+{
+ "id": "ozora-2017",
+ "festivalId": "ozora",
+ "name": "O.Z.O.R.A. Festival 2017",
+ "year": 2017,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-07-31",
+   "label": "Monday"
+  },
+  {
+   "day": 2,
+   "date": "2017-08-01",
+   "label": "Tuesday"
+  },
+  {
+   "day": 3,
+   "date": "2017-08-02",
+   "label": "Wednesday"
+  },
+  {
+   "day": 4,
+   "date": "2017-08-03",
+   "label": "Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2017-08-04",
+   "label": "Friday"
+  },
+  {
+   "day": 6,
+   "date": "2017-08-05",
+   "label": "Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2017-08-06",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "ozora-2017:tinariwen",
+   "name": "Tinariwen",
+   "key": "tinariwen",
+   "performers": [
+    "tinariwen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2017:adrian-sherwood",
+   "name": "Adrian Sherwood",
+   "key": "adrian-sherwood",
+   "performers": [
+    "adrian-sherwood"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2017:squarepusher",
+   "name": "Squarepusher",
+   "key": "squarepusher",
+   "performers": [
+    "squarepusher"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "index.hu",
+   "url": "https://index.hu/kultur/zene/2017/08/08/ozora_fesztival_beszamolo/",
+   "title": "Egy fesztivál, amire méltán lehetünk büszkék",
+   "publisher": "Index",
+   "published": "2017-08-08",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "a74978e21e843445250d12e284623dc320f682d7cda124f9eb1a6d1e331b1ad1",
+   "bytes": 3133
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://index.hu/kultur/zene/2017/08/08/ozora_fesztival_beszamolo/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "a74978e21e843445250d12e284623dc320f682d7cda124f9eb1a6d1e331b1ad1"
+   }
+  ]
+ }
+}

@@ -1,0 +1,455 @@
+{
+ "id": "ultra-south-africa-2017",
+ "festivalId": "ultra-south-africa",
+ "name": "Ultra South Africa 2017",
+ "year": 2017,
+ "timezone": "Africa/Johannesburg",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-02-25",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-south-africa-2017:resistance",
+   "name": "Resistance"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-south-africa-2017:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:felix-jahen",
+   "name": "Felix Jahen",
+   "key": "felix-jahen",
+   "performers": [
+    "felix-jahen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:nic-fanciulli",
+   "name": "Nic Fanciulli",
+   "key": "nic-fanciulli",
+   "performers": [
+    "nic-fanciulli"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2017:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2017:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:timo-odv",
+   "name": "Timo ODV",
+   "key": "timo-odv",
+   "performers": [
+    "timo-odv"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:pascal-and-pearce",
+   "name": "Pascal & Pearce",
+   "key": "pascal-and-pearce",
+   "performers": [
+    "pascal-and-pearce"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:dj-fresh",
+   "name": "DJ Fresh",
+   "key": "dj-fresh",
+   "performers": [
+    "dj-fresh"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:euphonik",
+   "name": "Euphonik",
+   "key": "euphonik",
+   "performers": [
+    "euphonik"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:crazy-white-boy",
+   "name": "Crazy White Boy",
+   "key": "crazy-white-boy",
+   "performers": [
+    "crazy-white-boy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:p-h",
+   "name": "P.H",
+   "key": "p-h",
+   "performers": [
+    "p-h"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:dj-milkshake",
+   "name": "DJ Milkshake",
+   "key": "dj-milkshake",
+   "performers": [
+    "dj-milkshake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:dj-shimza",
+   "name": "DJ Shimza",
+   "key": "dj-shimza",
+   "performers": [
+    "dj-shimza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:vigilante",
+   "name": "Vigilante",
+   "key": "vigilante",
+   "performers": [
+    "vigilante"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:dj-dimplez",
+   "name": "DJ Dimplez",
+   "key": "dj-dimplez",
+   "performers": [
+    "dj-dimplez"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:kyle-watson",
+   "name": "Kyle Watson",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:strange-loving",
+   "name": "Strange Loving",
+   "key": "strange-loving",
+   "performers": [
+    "strange-loving"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:mark-stent",
+   "name": "Mark Stent",
+   "key": "mark-stent",
+   "performers": [
+    "mark-stent"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:ryan-murgatroyd",
+   "name": "Ryan Murgatroyd",
+   "key": "ryan-murgatroyd",
+   "performers": [
+    "ryan-murgatroyd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:vimo",
+   "name": "Vimo",
+   "key": "vimo",
+   "performers": [
+    "vimo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:chunda-munki",
+   "name": "Chunda Munki",
+   "key": "chunda-munki",
+   "performers": [
+    "chunda-munki"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:kyle-cassim",
+   "name": "Kyle Cassim",
+   "key": "kyle-cassim",
+   "performers": [
+    "kyle-cassim"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:yeti",
+   "name": "Yeti",
+   "key": "yeti",
+   "performers": [
+    "yeti"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:dean-fuel",
+   "name": "Dean Fuel",
+   "key": "dean-fuel",
+   "performers": [
+    "dean-fuel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:household-funk",
+   "name": "Household Funk",
+   "key": "household-funk",
+   "performers": [
+    "household-funk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:saubomb",
+   "name": "Saubomb",
+   "key": "saubomb",
+   "performers": [
+    "saubomb"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2017:ricardo-da-costa",
+   "name": "Ricardo da Costa",
+   "key": "ricardo-da-costa",
+   "performers": [
+    "ricardo-da-costa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "bizcommunity.com",
+   "url": "https://www.bizcommunity.com/Article/196/480/154588.html",
+   "title": "Ultra South Africa adds Dash Berlin, KSHMR, DJ Snake to lineup",
+   "publisher": "Bizcommunity",
+   "published": "2016-11-30",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "8e2bd7c8bb634e0eb554d29664a48763461b4ba358a88ad620550729418473f7",
+   "bytes": 3475
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.bizcommunity.com/Article/196/480/154588.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "8e2bd7c8bb634e0eb554d29664a48763461b4ba358a88ad620550729418473f7"
+   }
+  ]
+ }
+}

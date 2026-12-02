@@ -1,0 +1,39 @@
+{
+  "id": "ozora-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "last.fm",
+    "url": "https://www.last.fm/festival/1299811+O.Z.O.R.A.+Festival+2010",
+    "title": "O.Z.O.R.A. Festival 2010 at Dádpuszta (Ozora) on 3 Aug 2010",
+    "publisher": "Last.fm",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "a4bc0fd1377bcc3cf314dd6a167a1418381d3e40ddb67635a19fbff6426b3d04",
+    "bytes": 3816
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-08-03..2010-08-08",
+    "evidence": "https://kulturpart.hu/2010/08/10/neohippik_a_birkalegelon",
+    "published": "2010-08-10"
+  },
+  "note": "The lineup copied into Last.fm's event page for the 3-8 August 2010 edition by stage, without days and with no publication date, taken from the search excerpt Exa returned; it says more acts were still to be announced, and the \"LIVE IN CONCERT\" tags after Shpongle and Younger Brother are left off.",
+  "verified": {
+    "billings": 79,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Chill Stage"
+  ],
+  "dropped": []
+}

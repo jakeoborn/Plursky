@@ -1,0 +1,604 @@
+{
+ "id": "ultra-south-africa-2014",
+ "festivalId": "ultra-south-africa",
+ "name": "Ultra South Africa 2014",
+ "year": 2014,
+ "timezone": "Africa/Johannesburg",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-02-15",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-south-africa-2014:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ultra-south-africa-2014:soul-candi-stage",
+   "name": "Soul Candi Stage"
+  },
+  {
+   "id": "ultra-south-africa-2014:nicci-beach-stage",
+   "name": "Nicci Beach Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-south-africa-2014:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:w-and-w",
+   "name": "W & W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:goldfish",
+   "name": "Goldfish",
+   "key": "goldfish",
+   "performers": [
+    "goldfish"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:feu",
+   "name": "FeU",
+   "key": "feu",
+   "performers": [
+    "feu"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:roger-goode",
+   "name": "Roger Goode",
+   "key": "roger-goode",
+   "performers": [
+    "roger-goode"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:tashy",
+   "name": "Tashy",
+   "key": "tashy",
+   "performers": [
+    "tashy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:vinny-da-vinci",
+   "name": "Vinny da Vinci",
+   "key": "vinny-da-vinci",
+   "performers": [
+    "vinny-da-vinci"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:claude-von-stroke",
+   "name": "Claude Von Stroke",
+   "key": "claude-von-stroke",
+   "performers": [
+    "claude-von-stroke"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:household-funk",
+   "name": "Household Funk",
+   "key": "household-funk",
+   "performers": [
+    "household-funk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:mi-casa",
+   "name": "Mi Casa",
+   "key": "mi-casa",
+   "performers": [
+    "mi-casa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:harael-salkow",
+   "name": "Harael Salkow",
+   "key": "harael-salkow",
+   "performers": [
+    "harael-salkow"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:crazy-white-boy",
+   "name": "Crazy White Boy",
+   "key": "crazy-white-boy",
+   "performers": [
+    "crazy-white-boy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:dj-franky",
+   "name": "DJ Franky",
+   "key": "dj-franky",
+   "performers": [
+    "dj-franky"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:phat-jack",
+   "name": "Phat Jack",
+   "key": "phat-jack",
+   "performers": [
+    "phat-jack"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:kyle-worde",
+   "name": "Kyle Worde",
+   "key": "kyle-worde",
+   "performers": [
+    "kyle-worde"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:2lani-the-warrior",
+   "name": "2lani the warrior",
+   "key": "2lani-the-warrior",
+   "performers": [
+    "2lani-the-warrior"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:cuebar",
+   "name": "Cuebar",
+   "key": "cuebar",
+   "performers": [
+    "cuebar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:kid-fonque",
+   "name": "Kid Fonque",
+   "key": "kid-fonque",
+   "performers": [
+    "kid-fonque"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:soul-candi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:haezer",
+   "name": "Haezer",
+   "key": "haezer",
+   "performers": [
+    "haezer"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:rocca-and-martini",
+   "name": "Rocca & Martini",
+   "key": "rocca-and-martini",
+   "performers": [
+    "rocca-and-martini"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:mark-stent-vs-royal-k",
+   "name": "Mark Stent VS Royal K",
+   "key": "mark-stent-vs-royal-k",
+   "performers": [
+    "mark-stent-vs-royal-k"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:tony-cha-cha",
+   "name": "Tony Cha Cha",
+   "key": "tony-cha-cha",
+   "performers": [
+    "tony-cha-cha"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:ricardo-da-costa",
+   "name": "Ricardo Da Costa",
+   "key": "ricardo-da-costa",
+   "performers": [
+    "ricardo-da-costa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:pat-la-funk-vs-mike-delicious",
+   "name": "pat la funk VS mike delicious",
+   "key": "pat-la-funk-vs-mike-delicious",
+   "performers": [
+    "pat-la-funk-vs-mike-delicious"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:tommy-d-vs-pretty-filthy",
+   "name": "Tommy D VS Pretty Filthy",
+   "key": "tommy-d-vs-pretty-filthy",
+   "performers": [
+    "tommy-d-vs-pretty-filthy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:ryan-dent-vs-lady-lea",
+   "name": "Ryan Dent VS Lady Lea",
+   "key": "ryan-dent-vs-lady-lea",
+   "performers": [
+    "ryan-dent-vs-lady-lea"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:vimo-vs-roger-dlux",
+   "name": "Vimo VS Roger Dlux",
+   "key": "vimo-vs-roger-dlux",
+   "performers": [
+    "vimo-vs-roger-dlux"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:elrico-marx",
+   "name": "Elrico Marx",
+   "key": "elrico-marx",
+   "performers": [
+    "elrico-marx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:nilesh-vs-kyle-cassim",
+   "name": "Nilesh VS Kyle Cassim",
+   "key": "nilesh-vs-kyle-cassim",
+   "performers": [
+    "nilesh-vs-kyle-cassim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:essential-groove",
+   "name": "Essential Groove",
+   "key": "essential-groove",
+   "performers": [
+    "essential-groove"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:pimp-squad",
+   "name": "Pimp Squad",
+   "key": "pimp-squad",
+   "performers": [
+    "pimp-squad"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2014:nick-essential",
+   "name": "Nick Essential",
+   "key": "nick-essential",
+   "performers": [
+    "nick-essential"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-south-africa-2014:nicci-beach-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmtunes.com",
+   "url": "https://www.edmtunes.com/2014/01/16/ultra-south-africa-reveals-final-lineup-and-floor-plans-afrojack-nicky-romero-and-tiesto-to-headline/",
+   "title": "Ultra South Africa Reveals Final Lineup and Floor Plans; Afrojack, Nicky Romero and Tiesto to Headline",
+   "publisher": "EDMTunes",
+   "published": "2014-01-16",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "b2889ac86baac4b925094575fe32eb134d70dc9f9aae2f9f8a1d77f0d3d34ac3",
+   "bytes": 4041
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.edmtunes.com/2014/01/16/ultra-south-africa-reveals-final-lineup-and-floor-plans-afrojack-nicky-romero-and-tiesto-to-headline/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b2889ac86baac4b925094575fe32eb134d70dc9f9aae2f9f8a1d77f0d3d34ac3"
+   }
+  ]
+ }
+}

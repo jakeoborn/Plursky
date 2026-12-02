@@ -1,0 +1,40 @@
+{
+  "id": "boom-festival-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "psicodelia.org",
+    "url": "https://psicodelia.org/noticias/boom-festival-lanca-novo-site-e-anuncia-os-primeiros-nomes-para-2014/",
+    "title": "Boom Festival lança novo site e anuncia os primeiros nomes para 2014",
+    "publisher": "Psicodelia.org",
+    "published": "2013-10-16",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "a0d82206209f16b19044fa95073eafebcdc3e9caa49ee6dc0873bbe59c47b8a1",
+    "bytes": 4050
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "boom-festival",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-08-04..2014-08-11",
+    "evidence": "https://www.rtp.pt/noticias/cultura/boom-festival-galardoado-pela-terceira-vez-pela-sustentabilidade_n811596",
+    "published": "2015-03-12"
+  },
+  "note": "A Brazilian psytrance site's report of the first names announced for 2014, by stage without days, taken from the search excerpt Exa returned; the third list carries no stage heading so its acts have no stage, and acts added later are not shown.",
+  "verified": {
+    "billings": 52,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Dance Temple",
+    "Alchemy Circle"
+  ],
+  "dropped": []
+}

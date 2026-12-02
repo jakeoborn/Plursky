@@ -1,0 +1,41 @@
+{
+  "id": "ozora-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "napok.4t.hu",
+    "url": "https://napok.4t.hu/esemeny/fesztival/o-z-o-r-a-ozora-fesztival-2014",
+    "title": "O.Z.O.R.A. – Ozora fesztivál 2014",
+    "publisher": "Napok 4T",
+    "published": "2014-07-20",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7125475e39ba83c8a4ae93f5b1fb92ed2f8a8934500d7e84ff85d616d85d9151",
+    "bytes": 2691
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-07-29..2014-08-03",
+    "evidence": "https://recorder.blog.hu/2014/08/10/legbekesebb_legszebb_az_o_z_o_r_a_fesztival_kepekben",
+    "published": "2014-08-10"
+  },
+  "note": "A Hungarian event calendar's program tables by stage, without days, posted a week before the festival and based on the festival's own listing (the page says it was last updated on 2015-07-29); taken from the search excerpt Exa returned.",
+  "verified": {
+    "billings": 123,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Chill Out Stage",
+    "Dragon Nest Stage"
+  ],
+  "dropped": []
+}

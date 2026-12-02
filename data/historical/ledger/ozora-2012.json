@@ -1,0 +1,39 @@
+{
+  "id": "ozora-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "trancegoa.org",
+    "url": "https://www.trancegoa.org/event/view/id/298/07082012-12082012-ozora-festival-hongrie",
+    "title": "Trancegoa.org",
+    "publisher": "Trancegoa.org",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "3f88e0e5cf1b61b472c400fb5b1e587dd571d1030576b7d4b8cbe5d79b9c5355",
+    "bytes": 2538
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-08-07..2012-08-12",
+    "evidence": "https://www.duol.hu/hetvege/2012/08/ozora-fuvel-mezzel-folyo-kanaan",
+    "published": "2012-08-25"
+  },
+  "note": "A French psytrance event directory's listing of the 7-12 August 2012 edition by stage, without days and with no publication date on the page, taken from the search excerpt Exa returned; \"Jon Sangita Josko\" is printed without a separator and is split into Jon Sangita and Josko.",
+  "verified": {
+    "billings": 130,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Chill Out Stage"
+  ],
+  "dropped": []
+}

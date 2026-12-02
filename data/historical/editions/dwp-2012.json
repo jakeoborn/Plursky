@@ -1,0 +1,383 @@
+{
+ "id": "dwp-2012",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2012",
+ "year": 2012,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2012-12-07",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2012:avicii",
+   "name": "Avicii",
+   "key": "avicii",
+   "performers": [
+    "avicii"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:brodinski",
+   "name": "Brodinski",
+   "key": "brodinski",
+   "performers": [
+    "brodinski"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:gesaffelstein",
+   "name": "Gesaffelstein",
+   "key": "gesaffelstein",
+   "performers": [
+    "gesaffelstein"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:late-night-alumni",
+   "name": "Late Night Alumni",
+   "key": "late-night-alumni",
+   "performers": [
+    "late-night-alumni"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:knife-party",
+   "name": "Knife Party",
+   "key": "knife-party",
+   "performers": [
+    "knife-party"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:angger-dimas",
+   "name": "Angger Dimas",
+   "key": "angger-dimas",
+   "performers": [
+    "angger-dimas"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:dj-aay",
+   "name": "DJ Aay",
+   "key": "dj-aay",
+   "performers": [
+    "dj-aay"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:dj-joyo",
+   "name": "DJ Joyo",
+   "key": "dj-joyo",
+   "performers": [
+    "dj-joyo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:dj-justeen",
+   "name": "DJ Justeen",
+   "key": "dj-justeen",
+   "performers": [
+    "dj-justeen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:dj-wewe",
+   "name": "DJ Wewe",
+   "key": "dj-wewe",
+   "performers": [
+    "dj-wewe"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:dj-hizkia",
+   "name": "DJ Hizkia",
+   "key": "dj-hizkia",
+   "performers": [
+    "dj-hizkia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:top-dj",
+   "name": "TOP DJ",
+   "key": "top-dj",
+   "performers": [
+    "top-dj"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:dj-dipha",
+   "name": "DJ Dipha",
+   "key": "dj-dipha",
+   "performers": [
+    "dj-dipha"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:soundsystem-soulmenace",
+   "name": "Soundsystem Soulmenace",
+   "key": "soundsystem-soulmenace",
+   "performers": [
+    "soundsystem-soulmenace"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:midnight-quickie",
+   "name": "Midnight Quickie",
+   "key": "midnight-quickie",
+   "performers": [
+    "midnight-quickie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:massive-kontrol",
+   "name": "Massive Kontrol",
+   "key": "massive-kontrol",
+   "performers": [
+    "massive-kontrol"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:winky",
+   "name": "Winky",
+   "key": "winky",
+   "performers": [
+    "winky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:anzamarch",
+   "name": "Anzamarch",
+   "key": "anzamarch",
+   "performers": [
+    "anzamarch"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:dymz",
+   "name": "DYMZ",
+   "key": "dymz",
+   "performers": [
+    "dymz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2012:jerome",
+   "name": "Jerome",
+   "key": "jerome",
+   "performers": [
+    "jerome"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jakartakita.com",
+   "url": "https://jakartakita.com/2012/12/07/hari-ini-djakarta-warehouse-project-digelar/",
+   "title": "Hari ini Djakarta Warehouse Project Digelar",
+   "publisher": "Jakartakita.com",
+   "published": "2012-12-07",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "585ce72bb0cd37ca2f18f88c449f638bd92815b87f33d6201344fb805fc5e7e3",
+   "bytes": 2031
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://jakartakita.com/2012/12/07/hari-ini-djakarta-warehouse-project-digelar/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "585ce72bb0cd37ca2f18f88c449f638bd92815b87f33d6201344fb805fc5e7e3"
+   }
+  ]
+ }
+}

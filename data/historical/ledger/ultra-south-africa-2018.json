@@ -1,0 +1,37 @@
+{
+  "id": "ultra-south-africa-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "samusicmag.co.za",
+    "url": "https://samusicmag.co.za/2017/12/dj-eats-everything-added-to-the-ultra-sa-2018-artist-line-up/",
+    "title": "DJ Eats Everything Added To The Ultra SA 2018 Artist Line-Up",
+    "publisher": "SA Music Magazine",
+    "published": "2017-12-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "1e7e4a59396efaed2fd8c440f95bab3a8ae2187146e1a6c3d1069c60116c9970",
+    "bytes": 1885
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-south-africa",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-02-10..2018-02-10",
+    "evidence": "https://www.news24.com/citypress/trending/ultra-south-africa-2018-20180212",
+    "published": "2018-02-12"
+  },
+  "note": "The final lineup as announced in December 2017 for both the Cape Town and Johannesburg shows together (the article does not say which acts played which city) and without stages; later changes are not shown. The regional list runs names together, read here as printed (\"Sonic Bloom & Venture\" as one billing).",
+  "verified": {
+    "billings": 62,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

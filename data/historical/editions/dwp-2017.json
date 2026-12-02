@@ -1,0 +1,578 @@
+{
+ "id": "dwp-2017",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2017",
+ "year": 2017,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-12-15",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2017-12-16",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2017:cesqeaux",
+   "name": "Cesqeaux",
+   "key": "cesqeaux",
+   "performers": [
+    "cesqeaux"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:david-gravell",
+   "name": "David Gravell",
+   "key": "david-gravell",
+   "performers": [
+    "david-gravell"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:flume-dj-set",
+   "name": "Flume (DJ set)",
+   "key": "flume-dj-set",
+   "performers": [
+    "flume-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:nwyr",
+   "name": "NWYR",
+   "key": "nwyr",
+   "performers": [
+    "nwyr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:ookay",
+   "name": "Ookay",
+   "key": "ookay",
+   "performers": [
+    "ookay"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:purple-haze",
+   "name": "Purple Haze",
+   "key": "purple-haze",
+   "performers": [
+    "purple-haze"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:r3hab",
+   "name": "R3HAB",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:slander",
+   "name": "Slander",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:zatox",
+   "name": "Zatox",
+   "key": "zatox",
+   "performers": [
+    "zatox"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
+   "performers": [
+    "bassjackers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:desiigner",
+   "name": "Desiigner",
+   "key": "desiigner",
+   "performers": [
+    "desiigner"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2017:rich-chigga",
+   "name": "Rich Chigga",
+   "key": "rich-chigga",
+   "performers": [
+    "rich-chigga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:higher-brothers",
+   "name": "Higher Brothers",
+   "key": "higher-brothers",
+   "performers": [
+    "higher-brothers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:keith-ape",
+   "name": "Keith Ape",
+   "key": "keith-ape",
+   "performers": [
+    "keith-ape"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:joji",
+   "name": "Joji",
+   "key": "joji",
+   "performers": [
+    "joji"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:andre-dunant",
+   "name": "Andre Dunant",
+   "key": "andre-dunant",
+   "performers": [
+    "andre-dunant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:chelina-manuhutu",
+   "name": "Chelina Manuhutu",
+   "key": "chelina-manuhutu",
+   "performers": [
+    "chelina-manuhutu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:devarra",
+   "name": "Devarra",
+   "key": "devarra",
+   "performers": [
+    "devarra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:dj-l",
+   "name": "DJ L",
+   "key": "dj-l",
+   "performers": [
+    "dj-l"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:yaksa",
+   "name": "Yaksa",
+   "key": "yaksa",
+   "performers": [
+    "yaksa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:jade-rasif",
+   "name": "Jade Rasif",
+   "key": "jade-rasif",
+   "performers": [
+    "jade-rasif"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:junior-kyle",
+   "name": "Junior Kyle",
+   "key": "junior-kyle",
+   "performers": [
+    "junior-kyle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:kingchain",
+   "name": "Kingchain",
+   "key": "kingchain",
+   "performers": [
+    "kingchain"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:march-maya",
+   "name": "March Maya",
+   "key": "march-maya",
+   "performers": [
+    "march-maya"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:moe",
+   "name": "Moe",
+   "key": "moe",
+   "performers": [
+    "moe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:ray-ray",
+   "name": "Ray Ray",
+   "key": "ray-ray",
+   "performers": [
+    "ray-ray"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:toni-varga",
+   "name": "Toni Varga",
+   "key": "toni-varga",
+   "performers": [
+    "toni-varga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:tony-romera",
+   "name": "Tony Romera",
+   "key": "tony-romera",
+   "performers": [
+    "tony-romera"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:w-w",
+   "name": "w.W",
+   "key": "w-w",
+   "performers": [
+    "w-w"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:fun-on-a-weekend",
+   "name": "Fun On A Weekend",
+   "key": "fun-on-a-weekend",
+   "performers": [
+    "fun-on-a-weekend"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:hizkia",
+   "name": "Hizkia",
+   "key": "hizkia",
+   "performers": [
+    "hizkia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:iyal-noor",
+   "name": "Iyal Noor",
+   "key": "iyal-noor",
+   "performers": [
+    "iyal-noor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:patricia-schuldtz",
+   "name": "Patricia Schuldtz",
+   "key": "patricia-schuldtz",
+   "performers": [
+    "patricia-schuldtz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:stan",
+   "name": "Stan",
+   "key": "stan",
+   "performers": [
+    "stan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "dwp-2017:yesterday-afternoon-boys",
+   "name": "Yesterday Afternoon Boys",
+   "key": "yesterday-afternoon-boys",
+   "performers": [
+    "yesterday-afternoon-boys"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "thedisplay.net",
+   "url": "https://thedisplay.net/2017/11/30/dwp-2017-daily-performers-lineup/",
+   "title": "DWP 2017 Announces Daily Performers and More Line-Up",
+   "publisher": "The Display",
+   "published": "2017-11-30",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "205fde7911a6141dbeaaae36b7d78010ce8e43ead43e75255866d4c60b7902b9",
+   "bytes": 2278
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://thedisplay.net/2017/11/30/dwp-2017-daily-performers-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "205fde7911a6141dbeaaae36b7d78010ce8e43ead43e75255866d4c60b7902b9"
+   }
+  ]
+ }
+}

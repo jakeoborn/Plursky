@@ -1,0 +1,46 @@
+{
+  "id": "dwp-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "concertkaki.com",
+    "url": "https://concertkaki.com/djakarta-warehouse-project-2016-review/",
+    "title": "Djakarta Warehouse Project 2016 [REVIEW]",
+    "publisher": "concertkaki.com",
+    "published": "2016-12-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f825e7ee2ba2caca918d395155cf46af3dcd5842e55dfe02d861d01fd05806ba",
+    "bytes": 2426
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1",
+      "2": "Day 2"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-12-09..2016-12-10",
+    "evidence": "https://www.medcom.id/hiburan/musik/0KvmoW9k-90-ribu-penonton-hadir-di-djakarta-warehouse-project-2016",
+    "published": "2016-12-13"
+  },
+  "note": "A post-festival review that lists every stage's acts for both days; names are kept as printed (including \"Mix\", which the pre-festival announcements spell NIX), and Jason Ross, announced earlier, does not appear in it.",
+  "verified": {
+    "billings": 52,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Garudha Land",
+    "Neon Jungle",
+    "Cosmic Station",
+    "Life In Colour Kingdom",
+    "The Darker Side"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,1226 @@
+{
+ "id": "boom-festival-2023",
+ "festivalId": "boom-festival",
+ "name": "Boom Festival 2023",
+ "year": 2023,
+ "timezone": "Europe/Lisbon",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2023-07-20",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2023-07-21",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2023-07-22",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2023-07-23",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2023-07-24",
+   "label": "Monday"
+  },
+  {
+   "day": 6,
+   "date": "2023-07-25",
+   "label": "Tuesday"
+  },
+  {
+   "day": 7,
+   "date": "2023-07-26",
+   "label": "Wednesday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "boom-festival-2023:dance-temple",
+   "name": "Dance Temple"
+  },
+  {
+   "id": "boom-festival-2023:alchemy-circle",
+   "name": "Alchemy Circle"
+  },
+  {
+   "id": "boom-festival-2023:sacred-fire",
+   "name": "Sacred Fire"
+  }
+ ],
+ "artists": [
+  {
+   "id": "boom-festival-2023:hilight-tribe",
+   "name": "Hilight Tribe",
+   "key": "hilight-tribe",
+   "performers": [
+    "hilight-tribe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:regan",
+   "name": "Regan",
+   "key": "regan",
+   "performers": [
+    "regan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:hypnocoustics",
+   "name": "Hypnocoustics",
+   "key": "hypnocoustics",
+   "performers": [
+    "hypnocoustics"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:pantomiman",
+   "name": "Pantomiman",
+   "key": "pantomiman",
+   "performers": [
+    "pantomiman"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:radikal-moodz",
+   "name": "Radikal Moodz",
+   "key": "radikal-moodz",
+   "performers": [
+    "radikal-moodz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:nuky",
+   "name": "Nuky",
+   "key": "nuky",
+   "performers": [
+    "nuky"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:gandhabba",
+   "name": "Gandhabba",
+   "key": "gandhabba",
+   "performers": [
+    "gandhabba"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:oxyflux",
+   "name": "Oxyflux",
+   "key": "oxyflux",
+   "performers": [
+    "oxyflux"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:frostbite",
+   "name": "Frostbite",
+   "key": "frostbite",
+   "performers": [
+    "frostbite"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:zephirus-kane",
+   "name": "Zephirus Kane",
+   "key": "zephirus-kane",
+   "performers": [
+    "zephirus-kane"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:burn-in-noise",
+   "name": "Burn In Noise",
+   "key": "burn-in-noise",
+   "performers": [
+    "burn-in-noise"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:headroom",
+   "name": "Headroom",
+   "key": "headroom",
+   "performers": [
+    "headroom"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:atmos",
+   "name": "Atmos",
+   "key": "atmos",
+   "performers": [
+    "atmos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:back-to-mars",
+   "name": "Back To Mars",
+   "key": "back-to-mars",
+   "performers": [
+    "back-to-mars"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:weirdos",
+   "name": "Weirdos",
+   "key": "weirdos",
+   "performers": [
+    "weirdos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:krapul",
+   "name": "Krapul",
+   "key": "krapul",
+   "performers": [
+    "krapul"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:atriohm",
+   "name": "Atriohm",
+   "key": "atriohm",
+   "performers": [
+    "atriohm"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:transient-disorder",
+   "name": "Transient Disorder",
+   "key": "transient-disorder",
+   "performers": [
+    "transient-disorder"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:lunatica",
+   "name": "Lunatica",
+   "key": "lunatica",
+   "performers": [
+    "lunatica"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:dick-trevor",
+   "name": "Dick Trevor",
+   "key": "dick-trevor",
+   "performers": [
+    "dick-trevor"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:goasia-b2b-m-run",
+   "name": "Goasia b2b M-Run",
+   "key": "goasia-b2b-m-run",
+   "performers": [
+    "goasia",
+    "m-run"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:astral-projection",
+   "name": "Astral Projection",
+   "key": "astral-projection",
+   "performers": [
+    "astral-projection"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:govinda",
+   "name": "Govinda",
+   "key": "govinda",
+   "performers": [
+    "govinda"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:alien-trancesistor",
+   "name": "Alien Trancesistor",
+   "key": "alien-trancesistor",
+   "performers": [
+    "alien-trancesistor"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:daksinamurti",
+   "name": "Daksinamurti",
+   "key": "daksinamurti",
+   "performers": [
+    "daksinamurti"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:swarup",
+   "name": "Swarup",
+   "key": "swarup",
+   "performers": [
+    "swarup"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:dj-thatha",
+   "name": "Dj Thatha",
+   "key": "dj-thatha",
+   "performers": [
+    "dj-thatha"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:james-monro",
+   "name": "James Monro",
+   "key": "james-monro",
+   "performers": [
+    "james-monro"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:okapi",
+   "name": "Okapi",
+   "key": "okapi",
+   "performers": [
+    "okapi"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:atropp",
+   "name": "Atropp",
+   "key": "atropp",
+   "performers": [
+    "atropp"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:elowinz",
+   "name": "Elowinz",
+   "key": "elowinz",
+   "performers": [
+    "elowinz"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:dinosaur-spaceship",
+   "name": "Dinosaur Spaceship",
+   "key": "dinosaur-spaceship",
+   "performers": [
+    "dinosaur-spaceship"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:rezonant",
+   "name": "Rezonant",
+   "key": "rezonant",
+   "performers": [
+    "rezonant"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:anestetic",
+   "name": "Anestetic",
+   "key": "anestetic",
+   "performers": [
+    "anestetic"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:laughing-buddha",
+   "name": "Laughing Buddha",
+   "key": "laughing-buddha",
+   "performers": [
+    "laughing-buddha"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:animato",
+   "name": "Animato",
+   "key": "animato",
+   "performers": [
+    "animato"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:silent-sphere",
+   "name": "Silent Sphere",
+   "key": "silent-sphere",
+   "performers": [
+    "silent-sphere"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:eat-static",
+   "name": "Eat Static",
+   "key": "eat-static",
+   "performers": [
+    "eat-static"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    },
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:sacred-fire"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:killerwatts",
+   "name": "Killerwatts",
+   "key": "killerwatts",
+   "performers": [
+    "killerwatts"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:martian-arts",
+   "name": "Martian Arts",
+   "key": "martian-arts",
+   "performers": [
+    "martian-arts"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:yebah",
+   "name": "Yebah",
+   "key": "yebah",
+   "performers": [
+    "yebah"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:ingrained-instincts",
+   "name": "Ingrained Instincts",
+   "key": "ingrained-instincts",
+   "performers": [
+    "ingrained-instincts"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:pollyfonika",
+   "name": "Pollyfonika",
+   "key": "pollyfonika",
+   "performers": [
+    "pollyfonika"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:james-west",
+   "name": "James West",
+   "key": "james-west",
+   "performers": [
+    "james-west"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:imagine-mars",
+   "name": "Imagine Mars",
+   "key": "imagine-mars",
+   "performers": [
+    "imagine-mars"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:gms-and-dickster",
+   "name": "GMS & Dickster",
+   "key": "gms-and-dickster",
+   "performers": [
+    "gms-and-dickster"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:dance-temple"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:magupi-n-liquid-bass",
+   "name": "Magupi 'N' Liquid Bass",
+   "key": "magupi-n-liquid-bass",
+   "performers": [
+    "magupi-n-liquid-bass"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:dela-moon",
+   "name": "Dela Moon",
+   "key": "dela-moon",
+   "performers": [
+    "dela-moon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:ltj-bukem",
+   "name": "LTJ Bukem",
+   "key": "ltj-bukem",
+   "performers": [
+    "ltj-bukem"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:luis-m",
+   "name": "Luís M",
+   "key": "luis-m",
+   "performers": [
+    "luis-m"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:tom-baker",
+   "name": "Tom Baker",
+   "key": "tom-baker",
+   "performers": [
+    "tom-baker"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:d-nox",
+   "name": "D-Nox",
+   "key": "d-nox",
+   "performers": [
+    "d-nox"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:patrice-baumel",
+   "name": "Patrice Baumel",
+   "key": "patrice-baumel",
+   "performers": [
+    "patrice-baumel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:maria-callapez",
+   "name": "Maria Callapez",
+   "key": "maria-callapez",
+   "performers": [
+    "maria-callapez"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:wata-igarashi",
+   "name": "Wata Igarashi",
+   "key": "wata-igarashi",
+   "performers": [
+    "wata-igarashi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:lewis-fautzi",
+   "name": "Lewis Fautzi",
+   "key": "lewis-fautzi",
+   "performers": [
+    "lewis-fautzi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:amulador",
+   "name": "Amulador",
+   "key": "amulador",
+   "performers": [
+    "amulador"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:luisa",
+   "name": "Luisa",
+   "key": "luisa",
+   "performers": [
+    "luisa"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:victor-rizzo",
+   "name": "Victor Rizzo",
+   "key": "victor-rizzo",
+   "performers": [
+    "victor-rizzo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:sama-abdulhadi",
+   "name": "Sama' Abdulhadi",
+   "key": "sama-abdulhadi",
+   "performers": [
+    "sama-abdulhadi"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:solid-funk",
+   "name": "Solid Funk",
+   "key": "solid-funk",
+   "performers": [
+    "solid-funk"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:electrypnose",
+   "name": "Electrypnose",
+   "key": "electrypnose",
+   "performers": [
+    "electrypnose"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:gabi-2b",
+   "name": "Gabi 2b",
+   "key": "gabi-2b",
+   "performers": [
+    "gabi-2b"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:anii",
+   "name": "Anii",
+   "key": "anii",
+   "performers": [
+    "anii"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:pena",
+   "name": "Pena",
+   "key": "pena",
+   "performers": [
+    "pena"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:enrico-sangiuliano",
+   "name": "Enrico Sangiuliano",
+   "key": "enrico-sangiuliano",
+   "performers": [
+    "enrico-sangiuliano"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:mary-b",
+   "name": "Mary B",
+   "key": "mary-b",
+   "performers": [
+    "mary-b"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:adama",
+   "name": "Adama",
+   "key": "adama",
+   "performers": [
+    "adama"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:sensient",
+   "name": "Sensient",
+   "key": "sensient",
+   "performers": [
+    "sensient"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:captain-hook",
+   "name": "Captain Hook",
+   "key": "captain-hook",
+   "performers": [
+    "captain-hook"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:rui-vargas",
+   "name": "Rui Vargas",
+   "key": "rui-vargas",
+   "performers": [
+    "rui-vargas"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:smilk",
+   "name": "Smilk",
+   "key": "smilk",
+   "performers": [
+    "smilk"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:dominic-thomas",
+   "name": "Dominic Thomas",
+   "key": "dominic-thomas",
+   "performers": [
+    "dominic-thomas"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:fernanda-pistelli",
+   "name": "Fernanda Pistelli",
+   "key": "fernanda-pistelli",
+   "performers": [
+    "fernanda-pistelli"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:gorovich",
+   "name": "Gorovich",
+   "key": "gorovich",
+   "performers": [
+    "gorovich"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:kobi",
+   "name": "Kobi",
+   "key": "kobi",
+   "performers": [
+    "kobi"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:liquid-soul",
+   "name": "Liquid Soul",
+   "key": "liquid-soul",
+   "performers": [
+    "liquid-soul"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "boom-festival-2023:alchemy-circle"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:bluetech",
+   "name": "Bluetech",
+   "key": "bluetech",
+   "performers": [
+    "bluetech"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "boom-festival-2023:sacred-fire"
+    }
+   ]
+  },
+  {
+   "id": "boom-festival-2023:arutani",
+   "name": "Arutani",
+   "key": "arutani",
+   "performers": [
+    "arutani"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "boom-festival-2023:sacred-fire"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "raveradar.com.br",
+   "url": "https://www.raveradar.com.br/pt/events/boom-festival-2023",
+   "title": "Boom Festival 2023 — Rave Radar",
+   "publisher": "Rave Radar",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "eb9c2636caeb453b8e8149c930f6cf9129fef3aefdf294c5f3838c59d7623fdc",
+   "bytes": 3042
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.raveradar.com.br/pt/events/boom-festival-2023",
+    "fetchedAt": "2026-12-02",
+    "sha256": "eb9c2636caeb453b8e8149c930f6cf9129fef3aefdf294c5f3838c59d7623fdc"
+   }
+  ]
+ }
+}
