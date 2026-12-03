@@ -4279,6 +4279,32 @@
    }
   },
   {
+   "id": "countdown-nye-2025",
+   "festivalId": "countdown-nye",
+   "festivalName": "Countdown NYE",
+   "name": "Countdown NYE 2025",
+   "year": 2025,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDMTunes",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-12-31",
+     "label": "Wednesday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 24,
+    "sets": 0
+   }
+  },
+  {
    "id": "countdown-nye-2024",
    "festivalId": "countdown-nye",
    "festivalName": "Countdown NYE",
@@ -4352,6 +4378,37 @@
    }
   },
   {
+   "id": "countdown-nye-2021",
+   "festivalId": "countdown-nye",
+   "festivalName": "Countdown NYE",
+   "name": "Countdown NYE 2021",
+   "year": 2021,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-12-31",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-01-01",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 78,
+    "sets": 0
+   }
+  },
+  {
    "id": "countdown-nye-2019",
    "festivalId": "countdown-nye",
    "festivalName": "Countdown NYE",
@@ -4370,6 +4427,63 @@
     "stages": 6,
     "artists": 48,
     "sets": 49
+   }
+  },
+  {
+   "id": "countdown-nye-2018",
+   "festivalId": "countdown-nye",
+   "festivalName": "Countdown NYE",
+   "name": "Countdown NYE 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-12-31",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 36,
+    "sets": 0
+   }
+  },
+  {
+   "id": "countdown-nye-2017",
+   "festivalId": "countdown-nye",
+   "festivalName": "Countdown NYE",
+   "name": "Countdown NYE 2017",
+   "year": 2017,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-12-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-12-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 58,
+    "sets": 0
    }
   },
   {
@@ -4417,6 +4531,32 @@
     "stages": 3,
     "artists": 26,
     "sets": 26
+   }
+  },
+  {
+   "id": "countdown-nye-2014",
+   "festivalId": "countdown-nye",
+   "festivalName": "Countdown NYE",
+   "name": "Countdown NYE 2014",
+   "year": 2014,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thissongslaps.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-12-31",
+     "label": "Wednesday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 6,
+    "sets": 0
    }
   },
   {
@@ -7681,6 +7821,68 @@
    }
   },
   {
+   "id": "dreamstate-socal-2022",
+   "festivalId": "dreamstate-socal",
+   "festivalName": "Dreamstate SoCal",
+   "name": "Dreamstate SoCal 2022",
+   "year": 2022,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-11-18",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-11-19",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 68,
+    "sets": 0
+   }
+  },
+  {
+   "id": "dreamstate-socal-2021",
+   "festivalId": "dreamstate-socal",
+   "festivalName": "Dreamstate SoCal",
+   "name": "Dreamstate SoCal 2021",
+   "year": 2021,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-11-19",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-11-20",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 71,
+    "sets": 0
+   }
+  },
+  {
    "id": "dreamstate-socal-2019",
    "festivalId": "dreamstate-socal",
    "festivalName": "Dreamstate SoCal",
@@ -7707,6 +7909,68 @@
    }
   },
   {
+   "id": "dreamstate-socal-2018",
+   "festivalId": "dreamstate-socal",
+   "festivalName": "Dreamstate SoCal",
+   "name": "Dreamstate SoCal 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-11-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-11-24",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 68,
+    "sets": 0
+   }
+  },
+  {
+   "id": "dreamstate-socal-2017",
+   "festivalId": "dreamstate-socal",
+   "festivalName": "Dreamstate SoCal",
+   "name": "Dreamstate SoCal 2017",
+   "year": 2017,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-11-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-11-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 68,
+    "sets": 0
+   }
+  },
+  {
    "id": "dreamstate-socal-2016",
    "festivalId": "dreamstate-socal",
    "festivalName": "Dreamstate SoCal",
@@ -7730,6 +7994,37 @@
     "stages": 4,
     "artists": 64,
     "sets": 64
+   }
+  },
+  {
+   "id": "dreamstate-socal-2015",
+   "festivalId": "dreamstate-socal",
+   "festivalName": "Dreamstate SoCal",
+   "name": "Dreamstate SoCal 2015",
+   "year": 2015,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-11-27",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-11-28",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 20,
+    "sets": 0
    }
   },
   {
@@ -9547,6 +9842,223 @@
    }
   },
   {
+   "id": "forbidden-kingdom-2025",
+   "festivalId": "forbidden-kingdom",
+   "festivalName": "Forbidden Kingdom",
+   "name": "Forbidden Kingdom 2025",
+   "year": 2025,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-05-30",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-05-31",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 89,
+    "sets": 0
+   }
+  },
+  {
+   "id": "forbidden-kingdom-2024",
+   "festivalId": "forbidden-kingdom",
+   "festivalName": "Forbidden Kingdom",
+   "name": "Forbidden Kingdom 2024",
+   "year": 2024,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-06-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-06-08",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 101,
+    "sets": 0
+   }
+  },
+  {
+   "id": "forbidden-kingdom-2023",
+   "festivalId": "forbidden-kingdom",
+   "festivalName": "Forbidden Kingdom",
+   "name": "Forbidden Kingdom 2023",
+   "year": 2023,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-06-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-06-10",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 107,
+    "sets": 0
+   }
+  },
+  {
+   "id": "forbidden-kingdom-2022",
+   "festivalId": "forbidden-kingdom",
+   "festivalName": "Forbidden Kingdom",
+   "name": "Forbidden Kingdom 2022",
+   "year": 2022,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-05-06",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-05-07",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 131,
+    "sets": 0
+   }
+  },
+  {
+   "id": "forbidden-kingdom-2021",
+   "festivalId": "forbidden-kingdom",
+   "festivalName": "Forbidden Kingdom",
+   "name": "Forbidden Kingdom 2021",
+   "year": 2021,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-06-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-06-12",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 67,
+    "sets": 0
+   }
+  },
+  {
+   "id": "forbidden-kingdom-2020",
+   "festivalId": "forbidden-kingdom",
+   "festivalName": "Forbidden Kingdom",
+   "name": "Forbidden Kingdom 2020",
+   "year": 2020,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2020-02-15",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2020-02-16",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 73,
+    "sets": 0
+   }
+  },
+  {
+   "id": "forbidden-kingdom-2019",
+   "festivalId": "forbidden-kingdom",
+   "festivalName": "Forbidden Kingdom",
+   "name": "Forbidden Kingdom 2019",
+   "year": 2019,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "exronmusic.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-02-16",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2019-02-17",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 20,
+    "sets": 0
+   }
+  },
+  {
    "id": "governors-ball-2025",
    "festivalId": "governors-ball",
    "festivalName": "Governors Ball",
@@ -10751,6 +11263,37 @@
    }
   },
   {
+   "id": "hard-summer-2021",
+   "festivalId": "hard-summer",
+   "festivalName": "HARD Summer",
+   "name": "HARD Summer 2021",
+   "year": 2021,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-07-31",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2021-08-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 87,
+    "sets": 0
+   }
+  },
+  {
    "id": "hard-summer-2019",
    "festivalId": "hard-summer",
    "festivalName": "HARD Summer",
@@ -10803,6 +11346,161 @@
    }
   },
   {
+   "id": "hard-summer-2017",
+   "festivalId": "hard-summer",
+   "festivalName": "HARD Summer",
+   "name": "HARD Summer 2017",
+   "year": 2017,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-08-05",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-08-06",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 109,
+    "sets": 0
+   }
+  },
+  {
+   "id": "hard-summer-2016",
+   "festivalId": "hard-summer",
+   "festivalName": "HARD Summer",
+   "name": "HARD Summer 2016",
+   "year": 2016,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "news.pollstar.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-07-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2016-07-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 80,
+    "sets": 0
+   }
+  },
+  {
+   "id": "hard-summer-2015",
+   "festivalId": "hard-summer",
+   "festivalName": "HARD Summer",
+   "name": "HARD Summer 2015",
+   "year": 2015,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "music.mxdwn.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-08-01",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2015-08-02",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 90,
+    "sets": 0
+   }
+  },
+  {
+   "id": "hard-summer-2014",
+   "festivalId": "hard-summer",
+   "festivalName": "HARD Summer",
+   "name": "HARD Summer 2014",
+   "year": 2014,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "festivalsherpa.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-08-02",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-08-03",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 94,
+    "sets": 0
+   }
+  },
+  {
+   "id": "hard-summer-2013",
+   "festivalId": "hard-summer",
+   "festivalName": "HARD Summer",
+   "name": "HARD Summer 2013",
+   "year": 2013,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Dancing Astronaut",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-08-03",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2013-08-04",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 57,
+    "sets": 0
+   }
+  },
+  {
    "id": "hard-summer-2012",
    "festivalId": "hard-summer",
    "festivalName": "HARD Summer",
@@ -10826,6 +11524,58 @@
     "stages": 5,
     "artists": 56,
     "sets": 57
+   }
+  },
+  {
+   "id": "hard-summer-2011",
+   "festivalId": "hard-summer",
+   "festivalName": "HARD Summer",
+   "name": "HARD Summer 2011",
+   "year": 2011,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "music.mxdwn.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-08-06",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 26,
+    "sets": 0
+   }
+  },
+  {
+   "id": "hard-summer-2010",
+   "festivalId": "hard-summer",
+   "festivalName": "HARD Summer",
+   "name": "HARD Summer 2010",
+   "year": 2010,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "laist.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-08-07",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 2,
+    "artists": 24,
+    "sets": 0
    }
   },
   {

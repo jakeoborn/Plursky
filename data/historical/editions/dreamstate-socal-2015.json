@@ -1,0 +1,310 @@
+{
+ "id": "dreamstate-socal-2015",
+ "festivalId": "dreamstate-socal",
+ "name": "Dreamstate SoCal 2015",
+ "year": 2015,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-11-27",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2015-11-28",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dreamstate-socal-2015:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:allen-and-envy",
+   "name": "Allen & Envy",
+   "key": "allen-and-envy",
+   "performers": [
+    "allen-and-envy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:ben-nicky",
+   "name": "Ben Nicky",
+   "key": "ben-nicky",
+   "performers": [
+    "ben-nicky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:guiseppe-ottaviani",
+   "name": "Guiseppe Ottaviani",
+   "key": "guiseppe-ottaviani",
+   "performers": [
+    "guiseppe-ottaviani"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:indecent-noise",
+   "name": "Indecent Noise",
+   "key": "indecent-noise",
+   "performers": [
+    "indecent-noise"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:orjan-nilsen",
+   "name": "Orjan Nilsen",
+   "key": "orjan-nilsen",
+   "performers": [
+    "orjan-nilsen"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:paul-oakenfold",
+   "name": "Paul Oakenfold",
+   "key": "paul-oakenfold",
+   "performers": [
+    "paul-oakenfold"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:standerwick",
+   "name": "Standerwick",
+   "key": "standerwick",
+   "performers": [
+    "standerwick"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:sunny-lax",
+   "name": "Sunny Lax",
+   "key": "sunny-lax",
+   "performers": [
+    "sunny-lax"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:adam-ellis",
+   "name": "Adam Ellis",
+   "key": "adam-ellis",
+   "performers": [
+    "adam-ellis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:bryan-kearney",
+   "name": "Bryan Kearney",
+   "key": "bryan-kearney",
+   "performers": [
+    "bryan-kearney"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:john-o-callaghan",
+   "name": "John O’Callaghan",
+   "key": "john-o-callaghan",
+   "performers": [
+    "john-o-callaghan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:jordan-suckley",
+   "name": "Jordan Suckley",
+   "key": "jordan-suckley",
+   "performers": [
+    "jordan-suckley"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:paul-van-dyk",
+   "name": "Paul Van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:rank-1",
+   "name": "Rank 1",
+   "key": "rank-1",
+   "performers": [
+    "rank-1"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:simon-o-shine",
+   "name": "Simon O’Shine",
+   "key": "simon-o-shine",
+   "performers": [
+    "simon-o-shine"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:simon-patterson",
+   "name": "Simon Patterson",
+   "key": "simon-patterson",
+   "performers": [
+    "simon-patterson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2015:will-atkinson",
+   "name": "Will Atkinson",
+   "key": "will-atkinson",
+   "performers": [
+    "will-atkinson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2015/11/17/dreamstate-2015-artist-dates/",
+   "title": "Dreamstate 2015 || Artist Dates",
+   "publisher": "EDM Identity",
+   "published": "2015-11-17",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "4395ed69a6ecbd5660121029d1a92193555592b25d6a67ed14e208bc6a83c513",
+   "bytes": 1142
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2015/11/17/dreamstate-2015-artist-dates/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "4395ed69a6ecbd5660121029d1a92193555592b25d6a67ed14e208bc6a83c513"
+   }
+  ]
+ }
+}

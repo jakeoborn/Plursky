@@ -1,0 +1,40 @@
+{
+  "id": "hard-summer-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dancingastronaut.com",
+    "url": "https://dancingastronaut.com/2013/04/hard-summer-2013-announces-its-lineup-this-post-contains-dogs/",
+    "title": "HARD Summer 2013 announces its lineup, may contain puppies",
+    "publisher": "Dancing Astronaut",
+    "published": "2013-04-23",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f106473b779356fd64b79a880183f81eaf87609d77b0d70f31ed5cde304d2e4c",
+    "bytes": 2096
+  },
+  "printed": {
+    "days": {
+      "1": "SATURDAY AUGUST 3",
+      "2": "SUNDAY"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "hard-summer",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-08-03..2013-08-04",
+    "evidence": "https://www.billboard.com/music/music-news/hard-summer-keeps-it-simple-in-los-angeles-review-5638217/",
+    "published": "2013-08-05"
+  },
+  "note": "Dancing Astronaut's daily lineup as announced on 23 April 2013; the text drops the separator where the flyer broke a line (e.g. FLYING LOTUS 2 CHAINZ), and those pairs are listed as the two acts they name. Later changes are not shown.",
+  "verified": {
+    "billings": 57,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

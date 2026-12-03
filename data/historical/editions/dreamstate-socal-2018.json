@@ -1,0 +1,933 @@
+{
+ "id": "dreamstate-socal-2018",
+ "festivalId": "dreamstate-socal",
+ "name": "Dreamstate SoCal 2018",
+ "year": 2018,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-11-23",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2018-11-24",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dreamstate-socal-2018:alex-di-stefano",
+   "name": "Alex Di Stefano",
+   "key": "alex-di-stefano",
+   "performers": [
+    "alex-di-stefano"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:arkahm-knights",
+   "name": "Arkahm Knights",
+   "key": "arkahm-knights",
+   "performers": [
+    "arkahm-knights"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:ben-nicky",
+   "name": "Ben Nicky",
+   "key": "ben-nicky",
+   "performers": [
+    "ben-nicky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:bt",
+   "name": "BT",
+   "key": "bt",
+   "performers": [
+    "bt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:cold-blue",
+   "name": "Cold Blue",
+   "key": "cold-blue",
+   "performers": [
+    "cold-blue"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:craig-connelly",
+   "name": "Craig Connelly",
+   "key": "craig-connelly",
+   "performers": [
+    "craig-connelly"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:day-din",
+   "name": "Day.Din",
+   "key": "day-din",
+   "performers": [
+    "day-din"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:emok",
+   "name": "Emok",
+   "key": "emok",
+   "performers": [
+    "emok"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:estiva",
+   "name": "Estiva",
+   "key": "estiva",
+   "performers": [
+    "estiva"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:factor-b",
+   "name": "Factor B",
+   "key": "factor-b",
+   "performers": [
+    "factor-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:first-state",
+   "name": "First State",
+   "key": "first-state",
+   "performers": [
+    "first-state"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:freedom-fighters",
+   "name": "Freedom Fighters",
+   "key": "freedom-fighters",
+   "performers": [
+    "freedom-fighters"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:ganesh",
+   "name": "Ganesh",
+   "key": "ganesh",
+   "performers": [
+    "ganesh"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:giuseppe-ottaviani",
+   "name": "Giuseppe Ottaviani",
+   "key": "giuseppe-ottaviani",
+   "performers": [
+    "giuseppe-ottaviani"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:interactive-noise",
+   "name": "Interactive Noise",
+   "key": "interactive-noise",
+   "performers": [
+    "interactive-noise"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:morten-granau",
+   "name": "Morten Granau",
+   "key": "morten-granau",
+   "performers": [
+    "morten-granau"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:neelix",
+   "name": "Neelix",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:orla-feeney",
+   "name": "Orla Feeney",
+   "key": "orla-feeney",
+   "performers": [
+    "orla-feeney"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:kristina-sky",
+   "name": "Kristina Sky",
+   "key": "kristina-sky",
+   "performers": [
+    "kristina-sky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:simon-patterson",
+   "name": "Simon Patterson",
+   "key": "simon-patterson",
+   "performers": [
+    "simon-patterson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:solarstone",
+   "name": "Solarstone",
+   "key": "solarstone",
+   "performers": [
+    "solarstone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:will-rees",
+   "name": "Will Rees",
+   "key": "will-rees",
+   "performers": [
+    "will-rees"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:arctic-moon",
+   "name": "Arctic Moon",
+   "key": "arctic-moon",
+   "performers": [
+    "arctic-moon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:ram",
+   "name": "RAM",
+   "key": "ram",
+   "performers": [
+    "ram"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:astrophere",
+   "name": "Astrophere",
+   "key": "astrophere",
+   "performers": [
+    "astrophere"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:robert-nickson",
+   "name": "Robert Nickson",
+   "key": "robert-nickson",
+   "performers": [
+    "robert-nickson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:driftmoon",
+   "name": "Driftmoon",
+   "key": "driftmoon",
+   "performers": [
+    "driftmoon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:blastoyz",
+   "name": "Blastoyz",
+   "key": "blastoyz",
+   "performers": [
+    "blastoyz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:bryan-kearney",
+   "name": "Bryan Kearney",
+   "key": "bryan-kearney",
+   "performers": [
+    "bryan-kearney"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:chris-schweizer",
+   "name": "Chris Schweizer",
+   "key": "chris-schweizer",
+   "performers": [
+    "chris-schweizer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:heatbeat",
+   "name": "Heatbeat",
+   "key": "heatbeat",
+   "performers": [
+    "heatbeat"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:ciaran-mcauley",
+   "name": "Ciaran McAuley",
+   "key": "ciaran-mcauley",
+   "performers": [
+    "ciaran-mcauley"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:darren-porter",
+   "name": "Darren Porter",
+   "key": "darren-porter",
+   "performers": [
+    "darren-porter"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:talla-2xlc",
+   "name": "Talla 2XLC",
+   "key": "talla-2xlc",
+   "performers": [
+    "talla-2xlc"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:system-f",
+   "name": "System F",
+   "key": "system-f",
+   "performers": [
+    "system-f"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:gentech",
+   "name": "Gentech",
+   "key": "gentech",
+   "performers": [
+    "gentech"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:mark-sherry",
+   "name": "Mark Sherry",
+   "key": "mark-sherry",
+   "performers": [
+    "mark-sherry"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:scot-project",
+   "name": "Scot Project",
+   "key": "scot-project",
+   "performers": [
+    "scot-project"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:john-o-callaghan",
+   "name": "John O'Callaghan",
+   "key": "john-o-callaghan",
+   "performers": [
+    "john-o-callaghan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:khromata",
+   "name": "Khromata",
+   "key": "khromata",
+   "performers": [
+    "khromata"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:liquid-ace",
+   "name": "Liquid Ace",
+   "key": "liquid-ace",
+   "performers": [
+    "liquid-ace"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:liquid-soul",
+   "name": "Liquid Soul",
+   "key": "liquid-soul",
+   "performers": [
+    "liquid-soul"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:lost-in-noise",
+   "name": "Lost In Noise",
+   "key": "lost-in-noise",
+   "performers": [
+    "lost-in-noise"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:indecent-noise",
+   "name": "Indecent Noise",
+   "key": "indecent-noise",
+   "performers": [
+    "indecent-noise"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:laserface",
+   "name": "Laserface",
+   "key": "laserface",
+   "performers": [
+    "laserface"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:lostly",
+   "name": "Lostly",
+   "key": "lostly",
+   "performers": [
+    "lostly"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:ltn",
+   "name": "LTN",
+   "key": "ltn",
+   "performers": [
+    "ltn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:mandragora",
+   "name": "Mandragora",
+   "key": "mandragora",
+   "performers": [
+    "mandragora"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:niko-zografos",
+   "name": "Niko Zografos",
+   "key": "niko-zografos",
+   "performers": [
+    "niko-zografos"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:skylex",
+   "name": "Skylex",
+   "key": "skylex",
+   "performers": [
+    "skylex"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:ruben-de-ronde",
+   "name": "Ruben de Ronde",
+   "key": "ruben-de-ronde",
+   "performers": [
+    "ruben-de-ronde"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:sander-van-doorn",
+   "name": "Sander van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:purple-haze",
+   "name": "Purple Haze",
+   "key": "purple-haze",
+   "performers": [
+    "purple-haze"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:sentinel-7",
+   "name": "Sentinel 7",
+   "key": "sentinel-7",
+   "performers": [
+    "sentinel-7"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:shugz",
+   "name": "Shugz",
+   "key": "shugz",
+   "performers": [
+    "shugz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:david-rust",
+   "name": "David Rust",
+   "key": "david-rust",
+   "performers": [
+    "david-rust"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:sneijder",
+   "name": "Sneijder",
+   "key": "sneijder",
+   "performers": [
+    "sneijder"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:sied-van-riel",
+   "name": "Sied Van Riel",
+   "key": "sied-van-riel",
+   "performers": [
+    "sied-van-riel"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:static-movement",
+   "name": "Static Movement",
+   "key": "static-movement",
+   "performers": [
+    "static-movement"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2018:waio",
+   "name": "WAIO",
+   "key": "waio",
+   "performers": [
+    "waio"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/dreamstate-socal-2018",
+   "title": "Dreamstate SoCal 2018 Lineup - Nov 23 - 24, 2018",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "9d337e24bf693a6d817e3cb0132939140b7fedb2b8b77bc4de854200e05ad1ff",
+   "bytes": 1621
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/dreamstate-socal-2018",
+    "fetchedAt": "2026-12-03",
+    "sha256": "9d337e24bf693a6d817e3cb0132939140b7fedb2b8b77bc4de854200e05ad1ff"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "dreamstate-socal-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/dreamstate-socal-2021",
+    "title": "Dreamstate SoCal 2021 Lineup - Nov 19 - 20, 2021",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "64cb88a4b8ed8d6137d8e865f27deeb7b5435c362ba134cb372cd58e749db3e7",
+    "bytes": 1600
+  },
+  "printed": {
+    "days": {
+      "1": "Nov 19, 2021",
+      "2": "Nov 20, 2021"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dreamstate-socal",
+    "year": 2021,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2021-11-19..2021-11-20",
+    "evidence": "https://www.jambase.com/festival/dreamstate-socal-2021",
+    "published": ""
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "verified": {
+    "billings": 71,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
