@@ -1,0 +1,361 @@
+{
+ "id": "escape-halloween-2011",
+ "festivalId": "escape-halloween",
+ "name": "Escape Halloween 2011",
+ "year": 2011,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-10-29",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "escape-halloween-2011:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:an21",
+   "name": "AN21",
+   "key": "an21",
+   "performers": [
+    "an21"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:bobina",
+   "name": "Bobina",
+   "key": "bobina",
+   "performers": [
+    "bobina"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:bobby-burns",
+   "name": "Bobby Burns",
+   "key": "bobby-burns",
+   "performers": [
+    "bobby-burns"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:brookes-brothers",
+   "name": "Brookes Brothers",
+   "key": "brookes-brothers",
+   "performers": [
+    "brookes-brothers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:cassy",
+   "name": "Cassy",
+   "key": "cassy",
+   "performers": [
+    "cassy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
+   "performers": [
+    "cedric-gervais"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:doctor-p",
+   "name": "Doctor P",
+   "key": "doctor-p",
+   "performers": [
+    "doctor-p"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:funtcase",
+   "name": "Funtcase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:heidi",
+   "name": "Heidi",
+   "key": "heidi",
+   "performers": [
+    "heidi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:jochen-miller",
+   "name": "Jochen Miller",
+   "key": "jochen-miller",
+   "performers": [
+    "jochen-miller"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:le-castle-vania",
+   "name": "Le Castle Vania",
+   "key": "le-castle-vania",
+   "performers": [
+    "le-castle-vania"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:martin-buttrich-live",
+   "name": "Martin Buttrich live",
+   "key": "martin-buttrich-live",
+   "performers": [
+    "martin-buttrich-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:max-vangeli",
+   "name": "Max Vangeli",
+   "key": "max-vangeli",
+   "performers": [
+    "max-vangeli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:moguai",
+   "name": "Moguai",
+   "key": "moguai",
+   "performers": [
+    "moguai"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
+   "performers": [
+    "paco-osuna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:pendulum-with-mc-verse",
+   "name": "Pendulum with MC Verse",
+   "key": "pendulum-with-mc-verse",
+   "performers": [
+    "pendulum-with-mc-verse"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:ramon-tapia",
+   "name": "Ramon Tapia",
+   "key": "ramon-tapia",
+   "performers": [
+    "ramon-tapia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:subfocus-with-mc-id",
+   "name": "Subfocus with MC ID",
+   "key": "subfocus-with-mc-id",
+   "performers": [
+    "subfocus-with-mc-id"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:sultan-and-ned-sheppard",
+   "name": "Sultan & Ned Sheppard",
+   "key": "sultan-and-ned-sheppard",
+   "performers": [
+    "sultan-and-ned-sheppard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:umek",
+   "name": "Umek",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:wally-lopez",
+   "name": "Wally Lopez",
+   "key": "wally-lopez",
+   "performers": [
+    "wally-lopez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2011:wilkinson-with-armanni-reign",
+   "name": "Wilkinson with Armanni Reign",
+   "key": "wilkinson-with-armanni-reign",
+   "performers": [
+    "wilkinson-with-armanni-reign"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "music.mxdwn.com",
+   "url": "https://music.mxdwn.com/2011/09/05/news/escape-from-wonderland-lineup-announced/",
+   "title": "Escape From Wonderland Lineup Announced",
+   "publisher": "mxdwn Music",
+   "published": "2011-09-05",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6eb02a668486052bb4ed277b32b37ed2152df53bd404bb59aac5cb81b426ca3c",
+   "bytes": 1308
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://music.mxdwn.com/2011/09/05/news/escape-from-wonderland-lineup-announced/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "6eb02a668486052bb4ed277b32b37ed2152df53bd404bb59aac5cb81b426ca3c"
+   }
+  ]
+ }
+}

@@ -2021,6 +2021,130 @@
    }
   },
   {
+   "id": "beyond-wonderland-gorge-2025",
+   "festivalId": "beyond-wonderland-gorge",
+   "festivalName": "Beyond Wonderland at The Gorge",
+   "name": "Beyond Wonderland at The Gorge 2025",
+   "year": 2025,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-06-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2025-06-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 61,
+    "sets": 0
+   }
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024",
+   "festivalId": "beyond-wonderland-gorge",
+   "festivalName": "Beyond Wonderland at The Gorge",
+   "name": "Beyond Wonderland at The Gorge 2024",
+   "year": 2024,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-06-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2024-06-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 63,
+    "sets": 0
+   }
+  },
+  {
+   "id": "beyond-wonderland-gorge-2022",
+   "festivalId": "beyond-wonderland-gorge",
+   "festivalName": "Beyond Wonderland at The Gorge",
+   "name": "Beyond Wonderland at The Gorge 2022",
+   "year": 2022,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-18",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-19",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 53,
+    "sets": 0
+   }
+  },
+  {
+   "id": "beyond-wonderland-gorge-2021",
+   "festivalId": "beyond-wonderland-gorge",
+   "festivalName": "Beyond Wonderland at The Gorge",
+   "name": "Beyond Wonderland at The Gorge 2021",
+   "year": 2021,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-10-01",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-10-02",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 75,
+    "sets": 0
+   }
+  },
+  {
    "id": "beyond-wonderland-socal-2026",
    "festivalId": "beyond-wonderland-socal",
    "festivalName": "Beyond Wonderland SoCal",
@@ -2099,6 +2223,37 @@
    }
   },
   {
+   "id": "beyond-wonderland-socal-2023",
+   "festivalId": "beyond-wonderland-socal",
+   "festivalName": "Beyond Wonderland SoCal",
+   "name": "Beyond Wonderland SoCal 2023",
+   "year": 2023,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-03-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-03-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 102,
+    "sets": 0
+   }
+  },
+  {
    "id": "beyond-wonderland-socal-2022",
    "festivalId": "beyond-wonderland-socal",
    "festivalName": "Beyond Wonderland SoCal",
@@ -2151,6 +2306,68 @@
    }
   },
   {
+   "id": "beyond-wonderland-socal-2018",
+   "festivalId": "beyond-wonderland-socal",
+   "festivalName": "Beyond Wonderland SoCal",
+   "name": "Beyond Wonderland SoCal 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-03-16",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-03-17",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 61,
+    "sets": 0
+   }
+  },
+  {
+   "id": "beyond-wonderland-socal-2017",
+   "festivalId": "beyond-wonderland-socal",
+   "festivalName": "Beyond Wonderland SoCal",
+   "name": "Beyond Wonderland SoCal 2017",
+   "year": 2017,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-03-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-03-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 74,
+    "sets": 0
+   }
+  },
+  {
    "id": "beyond-wonderland-socal-2016",
    "festivalId": "beyond-wonderland-socal",
    "festivalName": "Beyond Wonderland SoCal",
@@ -2174,6 +2391,37 @@
     "stages": 5,
     "artists": 65,
     "sets": 72
+   }
+  },
+  {
+   "id": "beyond-wonderland-socal-2015",
+   "festivalId": "beyond-wonderland-socal",
+   "festivalName": "Beyond Wonderland SoCal",
+   "name": "Beyond Wonderland SoCal 2015",
+   "year": 2015,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "orangecountyedm.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-03-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-03-21",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 59,
+    "sets": 0
    }
   },
   {
@@ -2216,6 +2464,58 @@
     "stages": 6,
     "artists": 46,
     "sets": 46
+   }
+  },
+  {
+   "id": "beyond-wonderland-socal-2011",
+   "festivalId": "beyond-wonderland-socal",
+   "festivalName": "Beyond Wonderland SoCal",
+   "name": "Beyond Wonderland SoCal 2011",
+   "year": 2011,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Resident Advisor",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-03-19",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 33,
+    "sets": 0
+   }
+  },
+  {
+   "id": "beyond-wonderland-socal-2010",
+   "festivalId": "beyond-wonderland-socal",
+   "festivalName": "Beyond Wonderland SoCal",
+   "name": "Beyond Wonderland SoCal 2010",
+   "year": 2010,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "wikipedia",
+    "name": "Wikipedia",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-03-20",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 7,
+    "sets": 0
    }
   },
   {
@@ -9495,6 +9795,37 @@
    }
   },
   {
+   "id": "escape-halloween-2018",
+   "festivalId": "escape-halloween",
+   "festivalName": "Escape Halloween",
+   "name": "Escape Halloween 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-10-26",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-10-27",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 59,
+    "sets": 0
+   }
+  },
+  {
    "id": "escape-halloween-2017",
    "festivalId": "escape-halloween",
    "festivalName": "Escape Halloween",
@@ -9521,6 +9852,37 @@
    }
   },
   {
+   "id": "escape-halloween-2016",
+   "festivalId": "escape-halloween",
+   "festivalName": "Escape Halloween",
+   "name": "Escape Halloween 2016",
+   "year": 2016,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-10-28",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-10-29",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 51,
+    "sets": 0
+   }
+  },
+  {
    "id": "escape-halloween-2015",
    "festivalId": "escape-halloween",
    "festivalName": "Escape Halloween",
@@ -9543,6 +9905,115 @@
    "counts": {
     "stages": 0,
     "artists": 72,
+    "sets": 0
+   }
+  },
+  {
+   "id": "escape-halloween-2014",
+   "festivalId": "escape-halloween",
+   "festivalName": "Escape Halloween",
+   "name": "Escape Halloween 2014",
+   "year": 2014,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "pressenterprise.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-10-31",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2014-11-01",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 68,
+    "sets": 0
+   }
+  },
+  {
+   "id": "escape-halloween-2013",
+   "festivalId": "escape-halloween",
+   "festivalName": "Escape Halloween",
+   "name": "Escape Halloween 2013",
+   "year": 2013,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "icangiveyouhouse.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-10-26",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 9,
+    "sets": 0
+   }
+  },
+  {
+   "id": "escape-halloween-2012",
+   "festivalId": "escape-halloween",
+   "festivalName": "Escape Halloween",
+   "name": "Escape Halloween 2012",
+   "year": 2012,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "electronicmidwest.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-10-27",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 17,
+    "sets": 0
+   }
+  },
+  {
+   "id": "escape-halloween-2011",
+   "festivalId": "escape-halloween",
+   "festivalName": "Escape Halloween",
+   "name": "Escape Halloween 2011",
+   "year": 2011,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "music.mxdwn.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-10-29",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 35,
     "sets": 0
    }
   },
@@ -15481,6 +15952,37 @@
    }
   },
   {
+   "id": "nocturnal-wonderland-2014",
+   "festivalId": "nocturnal-wonderland",
+   "festivalName": "Nocturnal Wonderland",
+   "name": "Nocturnal Wonderland 2014",
+   "year": 2014,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "edmlife.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-09-05",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2014-09-06",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 65,
+    "sets": 0
+   }
+  },
+  {
    "id": "nocturnal-wonderland-2013",
    "festivalId": "nocturnal-wonderland",
    "festivalName": "Nocturnal Wonderland",
@@ -15551,6 +16053,32 @@
     "stages": 5,
     "artists": 62,
     "sets": 62
+   }
+  },
+  {
+   "id": "nocturnal-wonderland-2010",
+   "festivalId": "nocturnal-wonderland",
+   "festivalName": "Nocturnal Wonderland",
+   "name": "Nocturnal Wonderland 2010",
+   "year": 2010,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Consequence",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-09-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 30,
+    "sets": 0
    }
   },
   {

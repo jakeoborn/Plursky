@@ -1,0 +1,37 @@
+{
+  "id": "escape-halloween-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "icangiveyouhouse.com",
+    "url": "https://www.icangiveyouhouse.com/2013/10/10/escape-from-wonderland-finally-has-a-line-up/",
+    "title": "Escape from Wonderland FINALLY has a line-up",
+    "publisher": "I Can Give You House",
+    "published": "2013-10-10",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "034b4d6267fa9f289c8e02b49b5246024b478fe5331cc543e7f487acfad278cb",
+    "bytes": 1390
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "escape-halloween",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-10-26..2013-10-26",
+    "evidence": "https://uofsdmedia.com/festival-review-escape-from-wonderland/",
+    "published": "2013-10-30"
+  },
+  "note": "The artists named in the article's text of 10 October 2013; the full lineup it refers to was an image and is not in the text, so this is not the complete lineup.",
+  "verified": {
+    "billings": 9,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

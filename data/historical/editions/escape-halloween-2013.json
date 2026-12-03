@@ -1,0 +1,127 @@
+{
+ "id": "escape-halloween-2013",
+ "festivalId": "escape-halloween",
+ "name": "Escape Halloween 2013",
+ "year": 2013,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-10-26",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "escape-halloween-2013:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2013:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2013:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2013:the-orb",
+   "name": "The Orb",
+   "key": "the-orb",
+   "performers": [
+    "the-orb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2013:guy-gerber",
+   "name": "Guy Gerber",
+   "key": "guy-gerber",
+   "performers": [
+    "guy-gerber"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2013:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2013:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2013:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "escape-halloween-2013:mat-zo",
+   "name": "Mat Zo",
+   "key": "mat-zo",
+   "performers": [
+    "mat-zo"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "icangiveyouhouse.com",
+   "url": "https://www.icangiveyouhouse.com/2013/10/10/escape-from-wonderland-finally-has-a-line-up/",
+   "title": "Escape from Wonderland FINALLY has a line-up",
+   "publisher": "I Can Give You House",
+   "published": "2013-10-10",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "034b4d6267fa9f289c8e02b49b5246024b478fe5331cc543e7f487acfad278cb",
+   "bytes": 1390
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.icangiveyouhouse.com/2013/10/10/escape-from-wonderland-finally-has-a-line-up/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "034b4d6267fa9f289c8e02b49b5246024b478fe5331cc543e7f487acfad278cb"
+   }
+  ]
+ }
+}
