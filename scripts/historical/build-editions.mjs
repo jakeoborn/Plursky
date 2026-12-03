@@ -174,6 +174,15 @@ export const droppedLineupRows = rows => rows.flatMap(r => {
 // treats it as a festival that happened.
 export const listedEdition = e => e.status !== "canceled";
 
+// The site a live_dataset edition's schedule was read from ("aclfestival.com"),
+// and whether it was the festival's own.
+export function liveSourceOf(pv) {
+  const s = pv?.sources?.scheduleSource || {};
+  let site = "";
+  try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
+  return { official: s.official === true, site };
+}
+
 export function editionIndex(editions) {
   return {
     editions: editions.filter(listedEdition).map(e => ({
@@ -182,6 +191,9 @@ export function editionIndex(editions) {
       ...(e.coverage && { missingStages: e.coverage.missing.map(m => ({ stage: m.stage, when: m.when })) }),
       // An unofficial lineup names its source in the list, not only inside.
       ...(e.provenance?.unofficial && { unofficialSource: { kind: e.provenance.source.kind, name: sourceShort(e.provenance.source), scope: e.provenance.source.scope } }),
+      // A 2026 edition kept from the app's own live schedule says so in the
+      // list, and whether that schedule came from the festival's own pages.
+      ...(e.provenance?.extractionMethod === "live_dataset" && { liveSource: liveSourceOf(e.provenance) }),
       days: e.days.map(d => ({ day: d.day, date: d.date, label: d.label })),
       counts: { stages: e.stages.length, artists: e.artists.length, sets: e.sets.length },
     })).sort((a, b) => a.festivalName.localeCompare(b.festivalName) || b.year - a.year),

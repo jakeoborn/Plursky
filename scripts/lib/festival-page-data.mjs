@@ -51,7 +51,11 @@ export function sourceDate(edition) {
   const pv = edition?.provenance || {};
   const ts = (pv.captures || []).map(c => c.captureTimestamp || c.pageCapture || c.imageCapture || (c.published || c.fetchedAt)?.replace(/-/g, ''))
     .filter(t => /^\d{8}/.test(t || '')).sort().pop();
-  if (!ts) return null;
+  if (!ts) {
+    // A 2026 edition kept from the app's live schedule: when that was read.
+    const at = pv.extractionMethod === 'live_dataset' ? pv.sources?.scheduleSource?.observedAt || '' : '';
+    return /^\d{4}-\d{2}-\d{2}$/.test(at) ? { date: at, label: 'Schedule source read' } : null;
+  }
   const latest = pv.extractionMethod === 'official_sources';
   // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
   return { date: `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`,
@@ -81,6 +85,9 @@ export function pastEditionsFor(id, root = ROOT) {
         ...(e.missingStages && { missingStages: e.missingStages }),
         // An unofficial lineup names its source; only such an edition adds the key.
         ...(e.unofficialSource && { unofficial: e.unofficialSource.name }),
+        // A 2026 edition kept from the app's own live schedule; only such an
+        // edition adds the key.
+        ...(e.liveSource && { liveSource: e.liveSource }),
         // Days the census dates but the source listed no acts for (the ledger's
         // emptyDays). Printing the listed days alone would pass a part of the
         // run off as all of it. Only such an edition adds the key.

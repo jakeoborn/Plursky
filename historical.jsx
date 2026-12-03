@@ -272,11 +272,44 @@ const _HIST_UNOFFICIAL = {
   social: n => `a post on ${n}`, poster: n => `a lineup poster found on ${n}`,
 };
 
+// When a live_dataset edition's schedule was read ("Aug 28, 2026", or
+// "May 2026" where the app's data records only the month).
+function _histLiveRead(p) {
+  const at = p?.extractionMethod === "live_dataset" ? p.sources?.scheduleSource?.observedAt || "" : "";
+  if (/^\d{4}-\d{2}-\d{2}$/.test(at)) return _histDate(at, { month: "short", day: "numeric", year: "numeric" });
+  if (/^\d{4}-\d{2}$/.test(at)) return _histDate(`${at}-15`, { month: "short", year: "numeric" });
+  return "";
+}
+
 function _HistProvenance({ edition, onClose }) {
   const p = edition.provenance || {};
   const stamp = ts => ts && /^\d{8}/.test(ts) ? _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, { month: "short", day: "numeric", year: "numeric" }) : "";
   const dayLabel = n => edition.days.find(d => d.day === n)?.label || `Day ${n}`;
   const link = { color: "var(--signal-ink)", overflowWrap: "anywhere" };
+  if (p.extractionMethod === "live_dataset") {
+    // The schedule the app showed while the festival was on, kept after it.
+    // Say where that schedule was read, and plainly when it wasn't the
+    // festival's own pages.
+    const s = p.sources?.scheduleSource || {};
+    let site = "";
+    try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
+    const read = _histLiveRead(p);
+    const n = (p.unconfirmed || []).length;
+    return (
+      <FieldSheet title="About this schedule" onClose={onClose}>
+        <div style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: "21px" }}>
+          <p data-live-dataset-source style={{ margin: 0, color: "var(--text-2)" }}>
+            This is the {edition.year} schedule Plursky showed while the festival was on, kept here now that it's over. {s.official ? "It was read from the festival's own schedule." : `It was read from ${site || "another site"}, not the festival's own pages.`} Artist and stage names appear as that schedule printed them. Non-music activities are left out.{n ? ` ${n} ${n === 1 ? "set" : "sets"} with no confirmed time ${n === 1 ? "is" : "are"} left out.` : ""}
+          </p>
+          <div>
+            <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Source</div>
+            {s.official && s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer" style={link}>{site}</a> : <div>{site}</div>}
+            {read && <div style={{ fontSize: 13, color: "var(--text-2)" }}>read {read}</div>}
+          </div>
+        </div>
+      </FieldSheet>
+    );
+  }
   if (p.unofficial) {
     // Not the festival's own: say where it came from, plainly, before anything else.
     const s = p.source || {}, site = (s.publisher || s.site || "").replace(/^www\./, "");
@@ -445,10 +478,13 @@ function _HistEdition({ meta, back }) {
   const lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
   const checked = React.useMemo(() => {
     const ts = (e?.provenance?.captures || []).map(c => c.captureTimestamp || c.pageCapture || c.imageCapture || (c.published || c.fetchedAt)?.replace(/-/g, "")).filter(t => /^\d{8}/.test(t || "")).sort().pop();
-    return ts ? _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, { month: "short", day: "numeric", year: "numeric" }) : "";
+    if (ts) return _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, { month: "short", day: "numeric", year: "numeric" });
+    return _histLiveRead(e?.provenance);
   }, [e]);
   const frozen = meta.unofficialSource
     ? `${meta.year} lineup · unofficial, from ${meta.unofficialSource.name}`
+    : meta.liveSource
+    ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}, not the festival's own`}`
     : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
 
   const view = React.useMemo(() => {
@@ -605,7 +641,7 @@ function _HistEdition({ meta, back }) {
             re-hosted graphic, published). */}
         <p data-edition-status style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
           <span style={{ fontWeight: 600, color: "var(--ink)" }}>Past edition</span> · {_histDateRange(meta.days)}
-          {checked && <> · {e?.provenance?.unofficial ? "source read" : e?.provenance?.extractionMethod === "official_sources" ? "latest source" : "source archived"} {checked}</>}
+          {checked && <> · {e?.provenance?.unofficial || e?.provenance?.extractionMethod === "live_dataset" ? "source read" : e?.provenance?.extractionMethod === "official_sources" ? "latest source" : "source archived"} {checked}</>}
         </p>
         <_HistYourPhotos editionId={meta.id} artistName={id => view?.artist[id]?.name || null} />
         {(!lineupOnly || lineupDays) && !query && groups.map(g => (

@@ -19,7 +19,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { validateEdition, hostIn, urlIn, OFFICIAL_HOSTS } from "./historical/validate.mjs";
-import { buildEdition, droppedRows, performerKeys, artistKey, readSheet } from "./historical/build-editions.mjs";
+import { buildEdition, droppedRows, performerKeys, artistKey, readSheet, liveSourceOf } from "./historical/build-editions.mjs";
 import { lineupDropReason, ACTIVITIES, EDITIONS, KEPT_STAGES, UNOFFICIAL_IDS, dropReason } from "./historical/editions.mjs";
 import { activeTab, parseDayTabs, stageFor } from "./historical/import-gather.mjs";
 import { datedLabel, graphicPrints, instant, sameGraphic, to24 } from "./historical/lib.mjs";
@@ -2608,6 +2608,11 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     if (!e) continue;
     ok(e.days.at(-1).date < today, `${id}: a live dataset edition is only for a festival that is over (its last day is ${e.days.at(-1).date})`);
     ok(!!liveRegistry().DS[meta.dataset] && meta.dataset.endsWith(`-${e.year}`), `${id}: names no live ${e.year} dataset (${meta.dataset})`);
+    // The Past Festivals list and the edition header say where the schedule
+    // was read, and whether that was the festival's own pages.
+    const row = JSON.parse(readFileSync(H("index.json"), "utf8")).editions.find(x => x.id === id);
+    const want = liveSourceOf(e.provenance);
+    ok(!!row?.liveSource?.site && JSON.stringify(row.liveSource) === JSON.stringify(want), `${id}: the list's liveSource ${JSON.stringify(row?.liveSource)} (want ${JSON.stringify(want)})`);
     // Every set is a time the app showed; every act it showed with no time is
     // listed as left out, never given one.
     const lv = liveDerived(id);
