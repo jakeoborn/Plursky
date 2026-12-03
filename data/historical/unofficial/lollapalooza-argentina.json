@@ -177,5 +177,27 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-argentina-2026": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2026",
+    "year": 2026,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-03-13",
+        "Friday"
+      ],
+      [
+        "2026-03-14",
+        "Saturday"
+      ],
+      [
+        "2026-03-15",
+        "Sunday"
+      ]
+    ]
   }
 }

@@ -1,0 +1,81 @@
+{
+  "countdown-nye-2025": {
+    "festivalId": "countdown-nye",
+    "name": "Countdown NYE 2025",
+    "year": 2025,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-12-31",
+        "Wednesday"
+      ]
+    ]
+  },
+  "countdown-nye-2021": {
+    "festivalId": "countdown-nye",
+    "name": "Countdown NYE 2021",
+    "year": 2021,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2021-12-31",
+        "Friday"
+      ],
+      [
+        "2022-01-01",
+        "Saturday"
+      ]
+    ]
+  },
+  "countdown-nye-2018": {
+    "festivalId": "countdown-nye",
+    "name": "Countdown NYE 2018",
+    "year": 2018,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2018-12-31",
+        "Monday"
+      ]
+    ]
+  },
+  "countdown-nye-2017": {
+    "festivalId": "countdown-nye",
+    "name": "Countdown NYE 2017",
+    "year": 2017,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2017-12-30",
+        "Saturday"
+      ],
+      [
+        "2017-12-31",
+        "Sunday"
+      ]
+    ]
+  },
+  "countdown-nye-2014": {
+    "festivalId": "countdown-nye",
+    "name": "Countdown NYE 2014",
+    "year": 2014,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2014-12-31",
+        "Wednesday"
+      ]
+    ]
+  }
+}

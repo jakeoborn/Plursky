@@ -200,5 +200,27 @@
         "Sunday"
       ]
     ]
+  },
+  "bottlerock-2026": {
+    "festivalId": "bottlerock",
+    "name": "BottleRock Napa Valley 2026",
+    "year": 2026,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-05-22",
+        "Friday"
+      ],
+      [
+        "2026-05-23",
+        "Saturday"
+      ],
+      [
+        "2026-05-24",
+        "Sunday"
+      ]
+    ]
   }
 }

@@ -1,0 +1,40 @@
+{
+  "id": "edc-mexico-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mehaceruido.com",
+    "url": "https://www.mehaceruido.com/2017/01/edc-mexico-2017/",
+    "title": "Cartel por día del EDC México 2017",
+    "publisher": "Me hace ruido",
+    "published": "2017-01-16",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "56ac7a7512d9bd84fefda1e7ab15f509b0057e4a3c3c7715462044fd29b959b0",
+    "bytes": 2307
+  },
+  "printed": {
+    "days": {
+      "1": "Sábado 25 de febrero",
+      "2": "Domingo 26 de febrero"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-mexico",
+    "year": 2017,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2017-02-25..2017-02-26",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "The lineup by day as printed six weeks before the festival, each day as one run of names; later changes are not shown, the names are split at their boundaries without changing a letter, the \"(NUEVO)\" markers and the stage billings Basscon and Bassrush Experience are left out, Cheat Codes is listed on both days as printed, and the Upside Down House list that repeats day-listed names is not counted again.",
+  "verified": {
+    "billings": 97,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

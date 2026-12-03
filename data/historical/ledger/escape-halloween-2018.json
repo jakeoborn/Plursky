@@ -1,0 +1,40 @@
+{
+  "id": "escape-halloween-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2018/08/30/escape-psycho-circus-2018-daily-lineup/",
+    "title": "Daily Lineups & Tickets Released For Escape: Psycho Circus 2018",
+    "publisher": "EDM Identity",
+    "published": "2018-08-30",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c0f2e71f249830e88250b562e09bfa21a189f19f02c604a00013fac23240831f",
+    "bytes": 2436
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, October 26",
+      "2": "Saturday, October 27"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "escape-halloween",
+    "year": 2018,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2018-10-26..2018-10-27",
+    "evidence": "https://edmidentity.com/2018/08/30/escape-psycho-circus-2018-daily-lineup/",
+    "published": "2018-08-30"
+  },
+  "note": "The daily lineups as released on 30 August 2018, without stages; later changes are not shown. The Discovery Project billing is left out, as is the list of stage hosts.",
+  "verified": {
+    "billings": 59,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

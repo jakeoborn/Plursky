@@ -274,5 +274,23 @@
         "Sunday"
       ]
     ]
+  },
+  "bumbershoot-2026": {
+    "festivalId": "bumbershoot",
+    "name": "Bumbershoot 2026",
+    "year": 2026,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-09-05",
+        "Saturday"
+      ],
+      [
+        "2026-09-06",
+        "Sunday"
+      ]
+    ]
   }
 }

@@ -329,5 +329,32 @@
         "Monday"
       ]
     ]
+  },
+  "bass-coast-2010": {
+    "festivalId": "bass-coast",
+    "name": "Bass Coast 2010",
+    "year": 2010,
+    "timezone": "America/Vancouver",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2010-07-23",
+        "Friday"
+      ],
+      [
+        "2010-07-24",
+        "Saturday"
+      ],
+      [
+        "2010-07-25",
+        "Sunday"
+      ],
+      [
+        "2010-07-26",
+        "Monday"
+      ]
+    ]
   }
 }

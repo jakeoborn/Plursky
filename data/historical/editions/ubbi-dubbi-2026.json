@@ -1,0 +1,384 @@
+{
+ "id": "ubbi-dubbi-2026",
+ "festivalId": "ubbi-dubbi",
+ "name": "Ubbi Dubbi 2026",
+ "year": 2026,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-04-24",
+   "label": "Friday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ubbi-dubbi-2026:ubbi-stage",
+   "name": "Ubbi Stage"
+  },
+  {
+   "id": "ubbi-dubbi-2026:dubbi-stage",
+   "name": "Dubbi Stage"
+  },
+  {
+   "id": "ubbi-dubbi-2026:zoom-room",
+   "name": "Zoom Room"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ubbi-dubbi-2026:within-the-void",
+   "name": "Within the Void",
+   "key": "within-the-void",
+   "performers": [
+    "within-the-void"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:deluluz",
+   "name": "Deluluz",
+   "key": "deluluz",
+   "performers": [
+    "deluluz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:dubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:bakkus",
+   "name": "Bakkus",
+   "key": "bakkus",
+   "performers": [
+    "bakkus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:zoom-room"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:rayray",
+   "name": "RayRay",
+   "key": "rayray",
+   "performers": [
+    "rayray"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:dot",
+   "name": "DOT",
+   "key": "dot",
+   "performers": [
+    "dot"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:dubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:slamm",
+   "name": "SLAMM",
+   "key": "slamm",
+   "performers": [
+    "slamm"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:zoom-room"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:gravagerz",
+   "name": "Gravagerz",
+   "key": "gravagerz",
+   "performers": [
+    "gravagerz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:onhell",
+   "name": "ONHELL",
+   "key": "onhell",
+   "performers": [
+    "onhell"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:dubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:starjunk-95",
+   "name": "Starjunk 95",
+   "key": "starjunk-95",
+   "performers": [
+    "starjunk-95"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:capochino",
+   "name": "Capochino",
+   "key": "capochino",
+   "performers": [
+    "capochino"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:dubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:honeyluv",
+   "name": "HoneyLuv",
+   "key": "honeyluv",
+   "performers": [
+    "honeyluv"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:zoom-room"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:omnom",
+   "name": "Omnom",
+   "key": "omnom",
+   "performers": [
+    "omnom"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:kaivon",
+   "name": "Kaivon",
+   "key": "kaivon",
+   "performers": [
+    "kaivon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:dubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:omar",
+   "name": "Omar+",
+   "key": "omar",
+   "performers": [
+    "omar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:zoom-room"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:dubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:whethan",
+   "name": "Whethan",
+   "key": "whethan",
+   "performers": [
+    "whethan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:dubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:obskur",
+   "name": "Obskür",
+   "key": "obskur",
+   "performers": [
+    "obskur"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:zoom-room"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:tape-b",
+   "name": "Tape B",
+   "key": "tape-b",
+   "performers": [
+    "tape-b"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:riordan",
+   "name": "Riordan",
+   "key": "riordan",
+   "performers": [
+    "riordan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:zoom-room"
+    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:kx5-kaskade-deadmau5",
+   "name": "Kx5 (Kaskade + Deadmau5)",
+   "key": "kx5-kaskade-deadmau5",
+   "performers": [
+    "kx5-kaskade-deadmau5"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ubbi-dubbi-2026:ubbi-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dallasobserver.com",
+   "url": "https://www.dallasobserver.com/music/all-of-the-ubbi-dubbi-set-times-for-this-weekends-rave-40664951/",
+   "title": "All of The Ubbi Dubbi Set Times For This Weekend’s Rave",
+   "publisher": "Dallas Observer",
+   "published": "2026-04-22",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "827c9db526d25a1c7615c1f4f887989cb5017f867fb310760d46ffbef9e39726",
+   "bytes": 3601
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.dallasobserver.com/music/all-of-the-ubbi-dubbi-set-times-for-this-weekends-rave-40664951/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "827c9db526d25a1c7615c1f4f887989cb5017f867fb310760d46ffbef9e39726"
+   }
+  ],
+  "cancelledDays": [
+   {
+    "date": "2026-04-25",
+    "weekday": "Saturday",
+    "reason": "storms and funnel-cloud reports",
+    "quote": "reports of funnel clouds caused an early cancellation of the festival",
+    "source": {
+     "url": "https://www.dallasobserver.com/music/ubbi-dubbi-edm-fest-day-2-was-good-while-it-lasted-40667993/",
+     "site": "dallasobserver.com",
+     "title": "Ubbi Dubbi EDM Fest Day 2 Was Good While it Lasted",
+     "publisher": "Dallas Observer",
+     "published": "2026-04-27",
+     "fetchedAt": "2026-12-03",
+     "sha256": "205bf6557ceb09ae68263c23c498759a2cf72a14312f8d56bfbc4b47e59d0622"
+    },
+    "dropped": 24
+   }
+  ]
+ }
+}

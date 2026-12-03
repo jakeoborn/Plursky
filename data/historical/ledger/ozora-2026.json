@@ -1,0 +1,36 @@
+{
+  "id": "ozora-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "telekomspots.hu",
+    "url": "https://telekomspots.hu/en/events/ynz6fe0tjmvxhsbnphf3rwtg/ozora-festival-2026",
+    "title": "OZORA Festival 2026",
+    "publisher": "Telekom Spots",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "2e0284bffe44bc5625eb43c2f408813000501d76c8add3e69dcca10dc76c4a4f",
+    "bytes": 1397
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-07-24..2026-08-04",
+    "evidence": "https://fmc.hu/2026/08/05/bucsuzik-a-2026-os-ozora-fesztival",
+    "published": "2026-08-05"
+  },
+  "note": "Telekom Spots' event listing for the 2026 edition (24 July to 4 August), which prints a selection of about seventy acts without days or stages; no publication date, and the festival's many other acts are not shown.",
+  "verified": {
+    "billings": 69,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

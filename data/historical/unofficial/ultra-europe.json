@@ -1,4 +1,26 @@
 {
+  "ultra-europe-2026": {
+    "festivalId": "ultra-europe",
+    "name": "Ultra Europe 2026",
+    "year": 2026,
+    "timezone": "Europe/Zagreb",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-07-10",
+        "Friday"
+      ],
+      [
+        "2026-07-11",
+        "Saturday"
+      ],
+      [
+        "2026-07-12",
+        "Sunday"
+      ]
+    ]
+  },
   "ultra-europe-2025": {
     "festivalId": "ultra-europe",
     "name": "Ultra Europe 2025",

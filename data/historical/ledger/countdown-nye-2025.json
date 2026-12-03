@@ -1,0 +1,39 @@
+{
+  "id": "countdown-nye-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmtunes.com",
+    "url": "https://www.edmtunes.com/2025/10/13/countdown-nye-2025-reveals-lineup-for-los-angeles-convention-center-debut/",
+    "title": "Countdown NYE 2025 Reveals Lineup for Los Angeles Convention Center Debut",
+    "publisher": "EDMTunes",
+    "published": "2025-10-13",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "65b75fc8ae0d9222fee5489fb998768673afab9f530e1106dfdd60bf8e71291a",
+    "bytes": 3104
+  },
+  "printed": {
+    "days": {
+      "1": "December 31st"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "countdown-nye",
+    "year": 2025,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2025-12-31..2025-12-31",
+    "evidence": "https://edmidentity.com/2025/12/24/countdown-nye-2025-set-times/",
+    "published": ""
+  },
+  "note": "EDMTunes' A-Z lineup as announced on 13 October 2025 for the one-night edition at the Los Angeles Convention Center; the Discovery Project billing is left out, and later additions are not shown.",
+  "verified": {
+    "billings": 24,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -162,6 +162,8 @@ export function extract(id) {
   // One row per billing, day and stage, in source order.
   const seen = new Set();
   rows = rows.filter(r => { const k = `${r.day}|${r.stage}|${r.artist}`; return !seen.has(k) && seen.add(k); });
+  // A stage that played only on a cancelled day is not part of the edition.
+  stageOrder = stageOrder.filter(s => rows.some(r => r.stage === s));
 
   const ledger = { id, method: METHOD, format: meta.format, source, printed,
     datesFrom: { census: CENSUS, family: cen.family, year: ed.year, lifecycle: cen.lifecycle, dates: cen.dates, evidence: cen.evidence_url, published: cen.published },

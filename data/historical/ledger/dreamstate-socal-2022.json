@@ -1,0 +1,39 @@
+{
+  "id": "dreamstate-socal-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/dreamstate-socal-2022",
+    "title": "Dreamstate SoCal 2022 Lineup - Nov 18 - 19, 2022",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "b2a90cf2b0cb4eb1b1b45a627b0955f40ac47b4b71f3a3143e0e2f1d94a1a024",
+    "bytes": 1569
+  },
+  "printed": {
+    "days": {
+      "1": "Nov 18, 2022",
+      "2": "Nov 19, 2022"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dreamstate-socal",
+    "year": 2022,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2022-11-18..2022-11-19",
+    "evidence": "https://web.archive.org/web/20230128133638/https://socal.dreamstateusa.com/lineup/",
+    "published": "2023-01-28"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "verified": {
+    "billings": 68,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

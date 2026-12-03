@@ -1,0 +1,346 @@
+{
+ "id": "defqon1-2026",
+ "festivalId": "defqon1",
+ "name": "Defqon.1 2026",
+ "year": 2026,
+ "timezone": "Europe/Amsterdam",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-06-25",
+   "label": "Thursday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "defqon1-2026:blue",
+   "name": "BLUE"
+  },
+  {
+   "id": "defqon1-2026:black",
+   "name": "BLACK"
+  },
+  {
+   "id": "defqon1-2026:indigo",
+   "name": "INDIGO"
+  }
+ ],
+ "artists": [
+  {
+   "id": "defqon1-2026:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:blue"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:d-block-and-s-te-fan",
+   "name": "D-Block & S-te-Fan",
+   "key": "d-block-and-s-te-fan",
+   "performers": [
+    "d-block-and-s-te-fan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:blue"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:d-sturb",
+   "name": "D-Sturb",
+   "key": "d-sturb",
+   "performers": [
+    "d-sturb"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:blue"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:dj-isaac",
+   "name": "DJ Isaac",
+   "key": "dj-isaac",
+   "performers": [
+    "dj-isaac"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:blue"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:ran-d-and-adaro",
+   "name": "Ran-D & Adaro",
+   "key": "ran-d-and-adaro",
+   "performers": [
+    "ran-d-and-adaro"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:blue"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:anime",
+   "name": "Anime",
+   "key": "anime",
+   "performers": [
+    "anime"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:black"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:evil-activities",
+   "name": "Evil Activities",
+   "key": "evil-activities",
+   "performers": [
+    "evil-activities"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:black"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:gezellige-uptempo",
+   "name": "Gezellige Uptempo",
+   "key": "gezellige-uptempo",
+   "performers": [
+    "gezellige-uptempo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:black"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:miss-k8",
+   "name": "Miss K8",
+   "key": "miss-k8",
+   "performers": [
+    "miss-k8"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:black"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:noxiouz",
+   "name": "Noxiouz",
+   "key": "noxiouz",
+   "performers": [
+    "noxiouz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:black"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:the-spotlight-with-hysta",
+   "name": "The Spotlight with Hysta",
+   "key": "the-spotlight-with-hysta",
+   "performers": [
+    "the-spotlight-with-hysta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:black"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:cryex",
+   "name": "Cryex",
+   "key": "cryex",
+   "performers": [
+    "cryex"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:indigo"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:deluzion",
+   "name": "Deluzion",
+   "key": "deluzion",
+   "performers": [
+    "deluzion"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:indigo"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:faceless-sanctuary-and-dark-entities",
+   "name": "Faceless, Sanctuary & Dark Entities",
+   "key": "faceless-sanctuary-and-dark-entities",
+   "performers": [
+    "faceless-sanctuary-and-dark-entities"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:indigo"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:mutilator-and-adjuzt",
+   "name": "Mutilator & Adjuzt",
+   "key": "mutilator-and-adjuzt",
+   "performers": [
+    "mutilator-and-adjuzt"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:indigo"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:rejecta",
+   "name": "Rejecta",
+   "key": "rejecta",
+   "performers": [
+    "rejecta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:indigo"
+    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:spitnoise-and-unlocked",
+   "name": "Spitnoise & Unlocked",
+   "key": "spitnoise-and-unlocked",
+   "performers": [
+    "spitnoise-and-unlocked"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "defqon1-2026:indigo"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "hardstyle.com",
+   "url": "https://hardstyle.com/en/news/defqon-1-line-up-2026jfiejfijVHJGLHFW",
+   "title": "This is the full Defqon.1 2026 weekend line-up",
+   "publisher": "Hardstyle.com",
+   "published": "2026-03-26",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6aeda6bfc3836cfa737efce72abcc3fd352db5b6bb0795ba28ebb560716b2cd8",
+   "bytes": 8423
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://hardstyle.com/en/news/defqon-1-line-up-2026jfiejfijVHJGLHFW",
+    "fetchedAt": "2026-11-27",
+    "sha256": "6aeda6bfc3836cfa737efce72abcc3fd352db5b6bb0795ba28ebb560716b2cd8"
+   }
+  ],
+  "cancelledDays": [
+   {
+    "date": "2026-06-26",
+    "weekday": "Friday",
+    "reason": "code red extreme heat warning",
+    "quote": "Defqon.1 2026 was officially cancelled for the remainder of the weekend during the evening hours on Thursday, June 25 into Friday.",
+    "source": {
+     "url": "https://nltimes.nl/2026/07/01/defqon1-visitors-offered-refunds-guaranteed-2027-tickets-code-red-cancellation",
+     "site": "nltimes.nl",
+     "title": "Defqon.1 visitors offered refunds or guaranteed 2027 tickets after Code Red cancellation",
+     "publisher": "NL Times",
+     "published": "2026-07-01",
+     "fetchedAt": "2026-12-03",
+     "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
+    },
+    "dropped": 116
+   },
+   {
+    "date": "2026-06-27",
+    "weekday": "Saturday",
+    "reason": "code red extreme heat warning",
+    "quote": "Defqon.1 2026 was officially cancelled for the remainder of the weekend during the evening hours on Thursday, June 25 into Friday.",
+    "source": {
+     "url": "https://nltimes.nl/2026/07/01/defqon1-visitors-offered-refunds-guaranteed-2027-tickets-code-red-cancellation",
+     "site": "nltimes.nl",
+     "title": "Defqon.1 visitors offered refunds or guaranteed 2027 tickets after Code Red cancellation",
+     "publisher": "NL Times",
+     "published": "2026-07-01",
+     "fetchedAt": "2026-12-03",
+     "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
+    },
+    "dropped": 116
+   },
+   {
+    "date": "2026-06-28",
+    "weekday": "Sunday",
+    "reason": "code red extreme heat warning",
+    "quote": "Defqon.1 2026 was officially cancelled for the remainder of the weekend during the evening hours on Thursday, June 25 into Friday.",
+    "source": {
+     "url": "https://nltimes.nl/2026/07/01/defqon1-visitors-offered-refunds-guaranteed-2027-tickets-code-red-cancellation",
+     "site": "nltimes.nl",
+     "title": "Defqon.1 visitors offered refunds or guaranteed 2027 tickets after Code Red cancellation",
+     "publisher": "NL Times",
+     "published": "2026-07-01",
+     "fetchedAt": "2026-12-03",
+     "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
+    },
+    "dropped": 92
+   }
+  ]
+ }
+}
