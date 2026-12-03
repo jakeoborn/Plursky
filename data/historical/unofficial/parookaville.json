@@ -188,5 +188,27 @@
         "Sunday"
       ]
     ]
+  },
+  "parookaville-2026": {
+    "festivalId": "parookaville",
+    "name": "Parookaville 2026",
+    "year": 2026,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-07-17",
+        "Friday"
+      ],
+      [
+        "2026-07-18",
+        "Saturday"
+      ],
+      [
+        "2026-07-19",
+        "Sunday"
+      ]
+    ]
   }
 }

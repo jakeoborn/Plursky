@@ -1,0 +1,826 @@
+{
+ "id": "beyond-wonderland-socal-2015",
+ "festivalId": "beyond-wonderland-socal",
+ "name": "Beyond Wonderland SoCal 2015",
+ "year": 2015,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-03-20",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2015-03-21",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "beyond-wonderland-socal-2015:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:carl-cox-and-friends",
+   "name": "Carl Cox & Friends",
+   "key": "carl-cox-and-friends",
+   "performers": [
+    "carl-cox-and-friends"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:dusky",
+   "name": "Dusky",
+   "key": "dusky",
+   "performers": [
+    "dusky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:firebeatz",
+   "name": "Firebeatz",
+   "key": "firebeatz",
+   "performers": [
+    "firebeatz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:funkadelic-lounge",
+   "name": "Funkadelic Lounge",
+   "key": "funkadelic-lounge",
+   "performers": [
+    "funkadelic-lounge"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:graham-funke",
+   "name": "Graham Funke",
+   "key": "graham-funke",
+   "performers": [
+    "graham-funke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:joaquin-bamaca",
+   "name": "Joaquin Bamaca",
+   "key": "joaquin-bamaca",
+   "performers": [
+    "joaquin-bamaca"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:jonnie-king",
+   "name": "Jonnie King",
+   "key": "jonnie-king",
+   "performers": [
+    "jonnie-king"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:josh-wink",
+   "name": "Josh Wink",
+   "key": "josh-wink",
+   "performers": [
+    "josh-wink"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:kidnap-kid",
+   "name": "Kidnap Kid",
+   "key": "kidnap-kid",
+   "performers": [
+    "kidnap-kid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:marlo",
+   "name": "MaRLo",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:myon-and-shane-54",
+   "name": "Myon & Shane 54",
+   "key": "myon-and-shane-54",
+   "performers": [
+    "myon-and-shane-54"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:oliver-dollar",
+   "name": "Oliver Dollar",
+   "key": "oliver-dollar",
+   "performers": [
+    "oliver-dollar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:orchard-lounge",
+   "name": "Orchard Lounge",
+   "key": "orchard-lounge",
+   "performers": [
+    "orchard-lounge"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:plastic-plates",
+   "name": "Plastic Plates",
+   "key": "plastic-plates",
+   "performers": [
+    "plastic-plates"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:simon-patterson",
+   "name": "Simon Patterson",
+   "key": "simon-patterson",
+   "performers": [
+    "simon-patterson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
+   "performers": [
+    "sunnery-james-and-ryan-marciano"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:z-trip",
+   "name": "Z-Trip",
+   "key": "z-trip",
+   "performers": [
+    "z-trip"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:armanni-reign",
+   "name": "Armanni Reign",
+   "key": "armanni-reign",
+   "performers": [
+    "armanni-reign"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:beat-junkies",
+   "name": "Beat Junkies",
+   "key": "beat-junkies",
+   "performers": [
+    "beat-junkies"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:brillz",
+   "name": "Brillz",
+   "key": "brillz",
+   "performers": [
+    "brillz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:d-block-and-s-te-fan",
+   "name": "D-Block & S-Te-Fan",
+   "key": "d-block-and-s-te-fan",
+   "performers": [
+    "d-block-and-s-te-fan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:delta-heavy",
+   "name": "Delta Heavy",
+   "key": "delta-heavy",
+   "performers": [
+    "delta-heavy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:dj-jazzy-jeff",
+   "name": "DJ Jazzy Jeff",
+   "key": "dj-jazzy-jeff",
+   "performers": [
+    "dj-jazzy-jeff"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:dotcom",
+   "name": "Dotcom",
+   "key": "dotcom",
+   "performers": [
+    "dotcom"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:funkadeic-lounge",
+   "name": "Funkadeic Lounge",
+   "key": "funkadeic-lounge",
+   "performers": [
+    "funkadeic-lounge"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:fury-mc-dino",
+   "name": "Fury + MC Dino",
+   "key": "fury-mc-dino",
+   "performers": [
+    "fury-mc-dino"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:getter",
+   "name": "Getter",
+   "key": "getter",
+   "performers": [
+    "getter"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:hkek",
+   "name": "Hkek",
+   "key": "hkek",
+   "performers": [
+    "hkek"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:knife-party",
+   "name": "Knife Party",
+   "key": "knife-party",
+   "performers": [
+    "knife-party"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:loadstar",
+   "name": "Loadstar",
+   "key": "loadstar",
+   "performers": [
+    "loadstar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:lookas",
+   "name": "Lookas",
+   "key": "lookas",
+   "performers": [
+    "lookas"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:nic-fanciulli",
+   "name": "Nic Fanciulli",
+   "key": "nic-fanciulli",
+   "performers": [
+    "nic-fanciulli"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:nicole-moudaber",
+   "name": "Nicole Moudaber",
+   "key": "nicole-moudaber",
+   "performers": [
+    "nicole-moudaber"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:party-favor",
+   "name": "Party Favor",
+   "key": "party-favor",
+   "performers": [
+    "party-favor"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:poolside",
+   "name": "Poolside",
+   "key": "poolside",
+   "performers": [
+    "poolside"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:route-94",
+   "name": "Route 94",
+   "key": "route-94",
+   "performers": [
+    "route-94"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:slander",
+   "name": "SLANDER",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:soul-clap",
+   "name": "Soul Clap",
+   "key": "soul-clap",
+   "performers": [
+    "soul-clap"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2015:umek",
+   "name": "Umek",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "orangecountyedm.com",
+   "url": "https://orangecountyedm.com/2015/02/07/beyond-wonderland-2015-lineup-march-20-21-san-manuel-amphitheater-san-bernardino/",
+   "title": "Beyond Wonderland 2015 Lineup - March 20 & 21 (San Manuel Amphitheater, San Bernardino)",
+   "publisher": "Orange County EDM",
+   "published": "2015-02-07",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "833b3907bcffc6b3999ada61691ae5e723b224c090875f7f697f2e6cacee0085",
+   "bytes": 2210
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://orangecountyedm.com/2015/02/07/beyond-wonderland-2015-lineup-march-20-21-san-manuel-amphitheater-san-bernardino/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "833b3907bcffc6b3999ada61691ae5e723b224c090875f7f697f2e6cacee0085"
+   }
+  ]
+ }
+}

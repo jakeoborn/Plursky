@@ -1,4 +1,93 @@
 {
+  "iii-points-2013": {
+    "festivalId": "iii-points",
+    "name": "III Points 2013",
+    "year": 2013,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2013-10-03",
+        "Thursday"
+      ],
+      [
+        "2013-10-04",
+        "Friday"
+      ],
+      [
+        "2013-10-05",
+        "Saturday"
+      ]
+    ]
+  },
+  "iii-points-2015": {
+    "festivalId": "iii-points",
+    "name": "III Points 2015",
+    "year": 2015,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2015-10-09",
+        "Friday"
+      ],
+      [
+        "2015-10-10",
+        "Saturday"
+      ],
+      [
+        "2015-10-11",
+        "Sunday"
+      ]
+    ]
+  },
+  "iii-points-2016": {
+    "festivalId": "iii-points",
+    "name": "III Points 2016",
+    "year": 2016,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2016-10-07",
+        "Friday"
+      ],
+      [
+        "2016-10-08",
+        "Saturday"
+      ],
+      [
+        "2016-10-09",
+        "Sunday"
+      ]
+    ]
+  },
+  "iii-points-2017": {
+    "festivalId": "iii-points",
+    "name": "III Points 2017",
+    "year": 2017,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2017-10-13",
+        "Friday"
+      ],
+      [
+        "2017-10-14",
+        "Saturday"
+      ],
+      [
+        "2017-10-15",
+        "Sunday"
+      ]
+    ]
+  },
   "iii-points-2019": {
     "festivalId": "iii-points",
     "name": "III Points 2019",
@@ -35,6 +124,24 @@
       ],
       [
         "2021-10-23",
+        "Saturday"
+      ]
+    ]
+  },
+  "iii-points-2022": {
+    "festivalId": "iii-points",
+    "name": "III Points 2022",
+    "year": 2022,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-10-21",
+        "Friday"
+      ],
+      [
+        "2022-10-22",
         "Saturday"
       ]
     ]

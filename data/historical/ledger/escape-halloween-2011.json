@@ -1,0 +1,37 @@
+{
+  "id": "escape-halloween-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "music.mxdwn.com",
+    "url": "https://music.mxdwn.com/2011/09/05/news/escape-from-wonderland-lineup-announced/",
+    "title": "Escape From Wonderland Lineup Announced",
+    "publisher": "mxdwn Music",
+    "published": "2011-09-05",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6eb02a668486052bb4ed277b32b37ed2152df53bd404bb59aac5cb81b426ca3c",
+    "bytes": 1308
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "escape-halloween",
+    "year": 2011,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2011-10-29..2011-10-29",
+    "evidence": "https://dancingastronaut.com/2011/08/insomniac-presents-nocturnal-wonderland-2011-at-nos-events-center-preview/",
+    "published": "2011-08-16"
+  },
+  "note": "The lineup of Escape From Wonderland as announced on 5 September 2011, with no days or stages; later changes are not shown. Size Matters, a label showcase that names no act, is left out; billings such as \"Pendulum with MC Verse\" are kept as printed.",
+  "verified": {
+    "billings": 35,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

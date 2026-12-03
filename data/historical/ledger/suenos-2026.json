@@ -1,0 +1,40 @@
+{
+  "id": "suenos-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "telemundochicago.com",
+    "url": "https://www.telemundochicago.com/entretenimiento/festival-suenos-cierre-calles-horarios/2631076/",
+    "title": "Festival Sueños 2026: cierre de calles, artistas y más – Telemundo Chicago",
+    "publisher": "Telemundo Chicago",
+    "published": "2026-05-21",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7c98e9ac859c20be57fce05553e35ad3ac4d83eb52ac690ab181a5db5d3303cb",
+    "bytes": 2516
+  },
+  "printed": {
+    "days": {
+      "1": "sábado, 23 de mayo",
+      "2": "domingo, 24 de mayo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "suenos",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-05-23..2026-05-24",
+    "evidence": "https://blockclubchicago.org/2026/05/25/suenos-music-fest-puts-latino-pride-front-and-center-after-year-of-ice-raids-trumps-attacks/",
+    "published": "2026-05-25"
+  },
+  "note": "Telemundo Chicago's festival-week guide listing every act by day, published two days before the festival; Los Tucanes de Tijuana's Sunday special performance is included. Later changes are not shown.",
+  "verified": {
+    "billings": 48,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

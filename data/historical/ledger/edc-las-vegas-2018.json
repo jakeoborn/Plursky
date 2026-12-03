@@ -1,0 +1,41 @@
+{
+  "id": "edc-las-vegas-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "orangecountyedm.com",
+    "url": "https://orangecountyedm.com/2018/02/15/edc-las-vegas-2018-lineup/",
+    "title": "EDC Las Vegas 2018 Lineup",
+    "publisher": "Orange County EDM",
+    "published": "2018-02-15",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "73804beee5206fb1f5766a401027204e5235abe77304c1844741ddc5c6df2ec8",
+    "bytes": 5668
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, May 18",
+      "2": "Saturday, May 19",
+      "3": "Sunday, May 20"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-lv",
+    "year": 2018,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2018-05-18..2018-05-20",
+    "evidence": "https://web.archive.org/web/20180625125909/https://lasvegas.electricdaisycarnival.com/lineup/set-times/",
+    "published": "2018-06-25"
+  },
+  "note": "The full daily lineup as announced on 15 February 2018, three months before the festival; later changes are not shown, and the blog's own spellings (e.g. Robotokai, Yuki Yoshiyama) are kept as printed. Rows come from the three day lists only, not the highlights paragraph above them.",
+  "verified": {
+    "billings": 228,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

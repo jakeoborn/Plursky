@@ -126,5 +126,27 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-brasil-2026": {
+    "festivalId": "lollapalooza-brasil",
+    "name": "Lollapalooza Brasil 2026",
+    "year": 2026,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-03-20",
+        "Friday"
+      ],
+      [
+        "2026-03-21",
+        "Saturday"
+      ],
+      [
+        "2026-03-22",
+        "Sunday"
+      ]
+    ]
   }
 }

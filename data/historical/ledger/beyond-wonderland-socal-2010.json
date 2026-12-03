@@ -1,0 +1,39 @@
+{
+  "id": "beyond-wonderland-socal-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
+    "title": "Beyond Wonderland",
+    "publisher": "Wikipedia",
+    "published": "2026-11-04",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "51ceec1bf6951d8cd3584d7d8be04b5da6a85e7d4303896edeca9275c040cf35",
+    "bytes": 2047
+  },
+  "printed": {
+    "days": {
+      "1": "March 20, 2010"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "beyond-wonderland-socal",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-03-20..2010-03-20",
+    "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
+    "published": "2026-11-04T04:47:33Z rev 1383688412"
+  },
+  "note": "The notable artists Wikipedia names for the one-day 2010 edition (revision of 4 November 2026), not the complete lineup. The saved text keeps the article's lead and its 2010 and 2011 sections.",
+  "verified": {
+    "billings": 7,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

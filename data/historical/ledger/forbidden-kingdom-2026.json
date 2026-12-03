@@ -1,0 +1,37 @@
+{
+  "id": "forbidden-kingdom-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "orlandoshine.com",
+    "url": "https://orlandoshine.com/forbidden-kingdom-dropped-the-full-lineup-for-its-april-25-26-fest-at-central-florida-fairgrounds/",
+    "title": "Forbidden Kingdom dropped the full lineup for its April 25-26 fest at Central Florida Fairgrounds",
+    "publisher": "Orlando Shine",
+    "published": "2026-04-16",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "da1e46f35dba7cdcf3ab72c3412694fa33c1e585fc84b93e5f4793b3e2449015",
+    "bytes": 1990
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "forbidden-kingdom",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-04-25..2026-04-26",
+    "evidence": "https://edmmaniac.com/festival-report-card-forbidden-kingdom-2026/",
+    "published": "2026-04-30"
+  },
+  "note": "Orlando Shine's report of the complete A-Z lineup on 16 April 2026, with the phase-two additions it names in the same article; it prints no days, and later changes are not shown. The Discovery Project slot is left out under a standing ruling.",
+  "verified": {
+    "billings": 64,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -9,7 +9,9 @@
 // This drives the REAL app in headless Chrome. Only native plugins are
 // stubbed: PhotoScan lists a fake library and exports canvas JPEGs. ACL 2026
 // is the active festival; the library holds two on-site Lollapalooza 2025
-// photos, one 3 km away, and one EDC Mexico 2019 photo (a calendar-only year).
+// photos, one 3 km away, and one photo from a calendar-only year (picked from
+// the data by scripts/lib/calendar-only-fixture.mjs, as the backfill keeps
+// adding lineups).
 //   found    the first screen is the scan; "Scan" finds 2 festivals and 3
 //            shots; "Add them to Memories" lands in Memories and imports all
 //            3 on the past-scan card, asking iOS for access exactly once
@@ -25,6 +27,13 @@ import { createServer } from "node:net";
 import { existsSync, mkdirSync, readFileSync } from "node:fs";
 import { serverReady } from "./lib/server-ready.mjs";
 import { wireVendor } from "./lib/vendor-cdn.mjs";
+import { calendarOnlyFixture } from "./lib/calendar-only-fixture.mjs";
+
+const CAL = calendarOnlyFixture();
+if (!CAL) {
+  console.error("✗ fixture: no calendar-only year before Lollapalooza 2025 is left in data/historical/scan-calendar.json; pick another fixture");
+  process.exit(1);
+}
 
 const reservePort = () => new Promise((resolve, reject) => {
   const s = createServer(); s.once("error", reject);
@@ -123,12 +132,12 @@ async function scenario(browser, build, { name, native = true, access = "authori
 
     // The fake library, built against the real festival-year calendar.
     if (lib === "full") {
-      const n = await page.evaluate(async () => {
+      const n = await page.evaluate(async (CALID) => {
         const index = await _histFetch("index.json");
         const cal = await _histFetch("scan-calendar.json");
         const targets = _histScanTargets(index, null, cal);
         const lol = targets.find(x => x.entry.id === "lollapalooza-2025").cfg;
-        const calOnly = targets.find(x => x.entry.id === "edc-mexico-2019");
+        const calOnly = targets.find(x => x.entry.id === CALID);
         const at = (h, m) => lol.dayDates[1].midnightUtc + (h * 60 + m) * 60000;
         const canvas = document.createElement("canvas"); canvas.width = canvas.height = 64;
         const c2 = canvas.getContext("2d");
@@ -146,8 +155,8 @@ async function scenario(browser, build, { name, native = true, access = "authori
           window.__lib.push({ id, createdMs, mediaType: "image", name: `IMG_${3000 + i}.jpg`, lat, lng, acc: 10 });
         }
         return window.__lib.length;
-      });
-      t(n === 4, `${name}: fixture library ${n} (want 4; EDC Mexico 2019 must be calendar-only)`);
+      }, CAL.id);
+      t(n === 4, `${name}: fixture library ${n} (want 4; ${CAL.name} must be calendar-only)`);
     }
 
     if (name === "skip") {
@@ -164,7 +173,7 @@ async function scenario(browser, build, { name, native = true, access = "authori
       await page.locator('[data-onb-scan="found"]').waitFor({ timeout: 120000 }).catch(() => {});
       const txt = await dlgText();
       const years = await page.$$eval("[data-onb-scan-year]", els => els.map(e => e.getAttribute("data-onb-scan-year")));
-      t(JSON.stringify(years) === JSON.stringify(["lollapalooza-2025", "edc-mexico-2019"]), `${name}: years listed ${JSON.stringify(years)} (want Lollapalooza 2025 then EDC Mexico 2019)`);
+      t(JSON.stringify(years) === JSON.stringify(["lollapalooza-2025", CAL.id]), `${name}: years listed ${JSON.stringify(years)} (want Lollapalooza 2025 then ${CAL.name})`);
       t(/You were there 2 times\./.test(txt) && /Found 3 photos\./.test(txt), `${name}: found screen says "${txt.replace(/\s+/g, " ").slice(0, 160)}"`);
       const stored = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}")).length);
       t(stored === 0, `${name}: something was imported before "Add them to Memories" (${stored} nights)`);
@@ -180,7 +189,8 @@ async function scenario(browser, build, { name, native = true, access = "authori
       t(await page.evaluate(() => localStorage.getItem("onboarded")) === "v1", `${name}: first run not recorded as done`);
       const moments = await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}")).flat());
       const ids = moments.map(m => m.festivalId).sort().join(",");
-      t(ids === "edc-mexico-2019,lollapalooza-2025,lollapalooza-2025", `${name}: moments filed under ${ids}`);
+      const wantIds = [CAL.id, "lollapalooza-2025", "lollapalooza-2025"].sort().join(",");
+      t(ids === wantIds, `${name}: moments filed under ${ids} (want ${wantIds})`);
       await shot(`${name}-imported`);
       // Pure: a video counts as a video.
       const line = await page.evaluate(() => {

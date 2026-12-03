@@ -1,0 +1,544 @@
+{
+ "id": "bumbershoot-2026",
+ "festivalId": "bumbershoot",
+ "name": "Bumbershoot 2026",
+ "year": 2026,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-09-05",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2026-09-06",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bumbershoot-2026:turnstile",
+   "name": "Turnstile",
+   "key": "turnstile",
+   "performers": [
+    "turnstile"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:japanese-breakfast",
+   "name": "Japanese Breakfast",
+   "key": "japanese-breakfast",
+   "performers": [
+    "japanese-breakfast"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:blood-orange",
+   "name": "Blood Orange",
+   "key": "blood-orange",
+   "performers": [
+    "blood-orange"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:bikini-kill",
+   "name": "Bikini Kill",
+   "key": "bikini-kill",
+   "performers": [
+    "bikini-kill"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:molchat-doma",
+   "name": "Molchat Doma",
+   "key": "molchat-doma",
+   "performers": [
+    "molchat-doma"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:joey-valence-and-brae",
+   "name": "Joey Valence & Brae",
+   "key": "joey-valence-and-brae",
+   "performers": [
+    "joey-valence-and-brae"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:peaches",
+   "name": "Peaches",
+   "key": "peaches",
+   "performers": [
+    "peaches"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:die-spitz",
+   "name": "Die Spitz",
+   "key": "die-spitz",
+   "performers": [
+    "die-spitz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:silvana-estrada",
+   "name": "Silvana Estrada",
+   "key": "silvana-estrada",
+   "performers": [
+    "silvana-estrada"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:pixel-grip",
+   "name": "Pixel Grip",
+   "key": "pixel-grip",
+   "performers": [
+    "pixel-grip"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:cain-culto",
+   "name": "Cain Culto",
+   "key": "cain-culto",
+   "performers": [
+    "cain-culto"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:travis-thompson",
+   "name": "Travis Thompson",
+   "key": "travis-thompson",
+   "performers": [
+    "travis-thompson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:oble-reed",
+   "name": "Oblé Reed",
+   "key": "oble-reed",
+   "performers": [
+    "oble-reed"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:xcomm",
+   "name": "XCOMM",
+   "key": "xcomm",
+   "performers": [
+    "xcomm"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:anthers",
+   "name": "Anthers",
+   "key": "anthers",
+   "performers": [
+    "anthers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:juliet-daniel",
+   "name": "Juliet Daniel",
+   "key": "juliet-daniel",
+   "performers": [
+    "juliet-daniel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:aryana-leon",
+   "name": "Aryana León",
+   "key": "aryana-leon",
+   "performers": [
+    "aryana-leon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:bexley",
+   "name": "Bexley",
+   "key": "bexley",
+   "performers": [
+    "bexley"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:death-cab-for-cutie",
+   "name": "Death Cab for Cutie",
+   "key": "death-cab-for-cutie",
+   "performers": [
+    "death-cab-for-cutie"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:orville-peck",
+   "name": "Orville Peck",
+   "key": "orville-peck",
+   "performers": [
+    "orville-peck"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:de-la-soul",
+   "name": "De La Soul",
+   "key": "de-la-soul",
+   "performers": [
+    "de-la-soul"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:yves-tumor",
+   "name": "Yves Tumor",
+   "key": "yves-tumor",
+   "performers": [
+    "yves-tumor"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:atarashii-gakko",
+   "name": "ATARASHII GAKKO!",
+   "key": "atarashii-gakko",
+   "performers": [
+    "atarashii-gakko"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:sudan-archives",
+   "name": "Sudan Archives",
+   "key": "sudan-archives",
+   "performers": [
+    "sudan-archives"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:tokimonsta",
+   "name": "Tokimonsta",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:goldie-boutilier",
+   "name": "Goldie Boutilier",
+   "key": "goldie-boutilier",
+   "performers": [
+    "goldie-boutilier"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:noname-10th-anniversary-of-telefone",
+   "name": "Noname - 10th Anniversary of “Telefone”",
+   "key": "noname-10th-anniversary-of-telefone",
+   "performers": [
+    "noname-10th-anniversary-of-telefone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:54-ultra",
+   "name": "54 Ultra",
+   "key": "54-ultra",
+   "performers": [
+    "54-ultra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:sextile",
+   "name": "Sextile",
+   "key": "sextile",
+   "performers": [
+    "sextile"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:pawpaw-rod",
+   "name": "PawPaw Rod",
+   "key": "pawpaw-rod",
+   "performers": [
+    "pawpaw-rod"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:w-i-t-c-h",
+   "name": "W.I.T.C.H.",
+   "key": "w-i-t-c-h",
+   "performers": [
+    "w-i-t-c-h"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:takuya-nakamura",
+   "name": "Takuya Nakamura",
+   "key": "takuya-nakamura",
+   "performers": [
+    "takuya-nakamura"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:daughters-of-venus",
+   "name": "Daughters of Venus",
+   "key": "daughters-of-venus",
+   "performers": [
+    "daughters-of-venus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:lucha-luna",
+   "name": "Lucha Luna",
+   "key": "lucha-luna",
+   "performers": [
+    "lucha-luna"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:hannah-duckworth",
+   "name": "Hannah Duckworth",
+   "key": "hannah-duckworth",
+   "performers": [
+    "hannah-duckworth"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:morgan-paris-lanza",
+   "name": "Morgan Paris Lanza",
+   "key": "morgan-paris-lanza",
+   "performers": [
+    "morgan-paris-lanza"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:american-flats",
+   "name": "American Flats",
+   "key": "american-flats",
+   "performers": [
+    "american-flats"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "kiro7.com",
+   "url": "https://www.kiro7.com/news/local/bumbershoot-announces-2026-music-lineup/6DOE7QFBINDHLEYUS72E2KWBOY/",
+   "title": "Bumbershoot announces 2026 music lineup",
+   "publisher": "KIRO 7 News",
+   "published": "2026-03-31",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "d4e6a9cb066ccc25825914866c63f6482423d9c6e5a15323ceb6e1a323b64d6b",
+   "bytes": 1629
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.kiro7.com/news/local/bumbershoot-announces-2026-music-lineup/6DOE7QFBINDHLEYUS72E2KWBOY/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "d4e6a9cb066ccc25825914866c63f6482423d9c6e5a15323ceb6e1a323b64d6b"
+   }
+  ]
+ }
+}

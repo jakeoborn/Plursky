@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-argentina-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "infobae.com",
+    "url": "https://www.infobae.com/teleshow/2026/02/19/todo-el-line-up-de-lollapalooza-argentina-2026-cuando-tocan-sabrina-carpenter-tyler-the-creator-y-chappell-roan/",
+    "title": "Todo el line up de Lollapalooza Argentina 2026: cuándo tocan Sabrina Carpenter, Tyler, The Creator y Chappell Roan",
+    "publisher": "Infobae",
+    "published": "2026-02-19",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "3e4240054a8b9ac932a48f0139cd4aaf87e9858e4b7acff38e10225e6a4a829b",
+    "bytes": 9066
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes",
+      "2": "Sábado",
+      "3": "Domingo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-03-13..2026-03-15",
+    "evidence": "https://billboard.ar/shows/lollapalooza-argentina-de-sabrina-carpenter-y-chappell-roan-a-tyler-the-creator-y-turnstile/",
+    "published": "2026-03-16"
+  },
+  "note": "Infobae's stage-by-stage grid of the lineup by day as released on 19 February 2026; later changes are not shown, a few names are spelled as Infobae printed them (Hamid for Hamdi), and the Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 72,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Flow Stage",
+    "Samsung Stage",
+    "Alternative Stage",
+    "Perry’s Stage"
+  ],
+  "dropped": []
+}

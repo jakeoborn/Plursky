@@ -1,0 +1,37 @@
+{
+  "id": "summerfest-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "wisn.com",
+    "url": "https://www.wisn.com/article/find-out-who-s-playing-at-summerfest-2013/6316158",
+    "title": "Find out who's playing at Summerfest 2013",
+    "publisher": "WISN",
+    "published": "2013-06-25",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "fdfdf6ea663e0d7fb61d62f249297178aedb2bf5436acdc374e8c3eb07f7c524",
+    "bytes": 6630
+  },
+  "printed": {
+    "days": {}
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2013,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2013-06-26..2013-07-07",
+    "evidence": "https://www.wisn.com/article/find-out-who-s-playing-at-summerfest-2013/6316158",
+    "published": "2013-06-25"
+  },
+  "note": "Headliners only: the Marcus Amphitheater shows and the evening headliners (with their named openers) of the larger grounds stages, as WISN's list stood at its last update on 25 June 2013; the many daytime and smaller-stage acts are not listed. Undated: the run has a planned off day on 1 July in the middle, which a dated edition cannot carry. Left out: comedian Lewis Black, tribute and \"presents\" acts, the backing players named after \"featuring\" or \"with\" in a few local bills, and two misspelled names (Umphrey's McGee and Cold War Kids) that do not match the page.",
+  "verified": {
+    "billings": 137,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

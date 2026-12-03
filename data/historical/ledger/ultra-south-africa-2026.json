@@ -1,0 +1,39 @@
+{
+  "id": "ultra-south-africa-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "anythinggoes.co.za",
+    "url": "https://anythinggoes.co.za/news/ultra-south-africa-reveals-full-lineup-for-2026-edition-main-stage-headliners-include-john-summit-dj-snake-axwell-and-afrojack-b2b-r3hab-resistance-will-feature-headlining-performances-from-dennis-ferrer-shimza",
+    "title": "ULTRA South Africa reveals full lineup for 2026 edition. Main Stage headliners include John Summit, DJ Snake, Axwell and Afrojack b2b R3hab. RESISTANCE will feature headlining performances from Dennis Ferrer & Shimza.",
+    "publisher": "Anything Goes",
+    "published": "2026-03-03",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ba76495fdfdd3b10270712c7c78092b98a90c2a55e57b4e19c79c484c80f8064",
+    "bytes": 3092
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, April 25, 2026"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-south-africa",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-04-25..2026-04-25",
+    "evidence": "https://www.citizen.co.za/lifestyle/ultra-south-africas-11th-edition/",
+    "published": "2026-04-27"
+  },
+  "note": "The festival's full-lineup press release (first issued 22 January 2026) as run by Anything Goes; its A-Z line-up covers both the Johannesburg show (25 April, the edition shown) and the Cape Town show (26 April) without saying who played which, so every act is listed on the Johannesburg day. Scorpion Kings, named only in the release's text and not in its line-up, is left out; later changes are not shown.",
+  "verified": {
+    "billings": 42,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

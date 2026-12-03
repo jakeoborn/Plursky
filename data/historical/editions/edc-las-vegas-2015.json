@@ -1,0 +1,2931 @@
+{
+ "id": "edc-las-vegas-2015",
+ "festivalId": "edc-lv",
+ "name": "EDC Las Vegas 2015",
+ "year": 2015,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-06-19",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2015-06-20",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2015-06-21",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "edc-las-vegas-2015:kineticfield",
+   "name": "kineticFIELD"
+  },
+  {
+   "id": "edc-las-vegas-2015:cosmicmeadow",
+   "name": "cosmicMEADOW"
+  },
+  {
+   "id": "edc-las-vegas-2015:circuitgrounds",
+   "name": "circuitGROUNDS"
+  },
+  {
+   "id": "edc-las-vegas-2015:neongarden",
+   "name": "neonGARDEN"
+  },
+  {
+   "id": "edc-las-vegas-2015:basspod",
+   "name": "bassPOD"
+  },
+  {
+   "id": "edc-las-vegas-2015:wasteland",
+   "name": "wasteLAND"
+  },
+  {
+   "id": "edc-las-vegas-2015:stage-7",
+   "name": "STAGE 7"
+  },
+  {
+   "id": "edc-las-vegas-2015:funkhouse",
+   "name": "funkHOUSE"
+  }
+ ],
+ "artists": [
+  {
+   "id": "edc-las-vegas-2015:danny-avila",
+   "name": "Danny Avila",
+   "key": "danny-avila",
+   "performers": [
+    "danny-avila"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:motez",
+   "name": "Motez",
+   "key": "motez",
+   "performers": [
+    "motez"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    },
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:sunnery-james-and-ryan-mariano",
+   "name": "Sunnery James & Ryan Mariano",
+   "key": "sunnery-james-and-ryan-mariano",
+   "performers": [
+    "sunnery-james-and-ryan-mariano"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:thee-mike-b",
+   "name": "Thee Mike B",
+   "key": "thee-mike-b",
+   "performers": [
+    "thee-mike-b"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:breach",
+   "name": "Breach",
+   "key": "breach",
+   "performers": [
+    "breach"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:kennedy-jones",
+   "name": "Kennedy Jones",
+   "key": "kennedy-jones",
+   "performers": [
+    "kennedy-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:bixel-boys",
+   "name": "Bixel Boys",
+   "key": "bixel-boys",
+   "performers": [
+    "bixel-boys"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:tokimonsta",
+   "name": "Tokimonsta",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:flume",
+   "name": "Flume",
+   "key": "flume",
+   "performers": [
+    "flume"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:moby",
+   "name": "Moby",
+   "key": "moby",
+   "performers": [
+    "moby"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:louis-b",
+   "name": "Louis B",
+   "key": "louis-b",
+   "performers": [
+    "louis-b"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:kidnap-kid",
+   "name": "Kidnap Kid",
+   "key": "kidnap-kid",
+   "performers": [
+    "kidnap-kid"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:baggi-begovic",
+   "name": "Baggi Begovic",
+   "key": "baggi-begovic",
+   "performers": [
+    "baggi-begovic"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:firebeatz",
+   "name": "Firebeatz",
+   "key": "firebeatz",
+   "performers": [
+    "firebeatz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    },
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:ummet-ozcan",
+   "name": "Ummet Ozcan",
+   "key": "ummet-ozcan",
+   "performers": [
+    "ummet-ozcan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:saeed-younan",
+   "name": "Saeed Younan",
+   "key": "saeed-younan",
+   "performers": [
+    "saeed-younan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dusky",
+   "name": "Dusky",
+   "key": "dusky",
+   "performers": [
+    "dusky"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:sasha",
+   "name": "Sasha",
+   "key": "sasha",
+   "performers": [
+    "sasha"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    },
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:carl-cox-b2b-loco-dice",
+   "name": "Carl Cox B2B Loco Dice",
+   "key": "carl-cox-b2b-loco-dice",
+   "performers": [
+    "carl-cox",
+    "loco-dice"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    },
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:definitive",
+   "name": "Definitive",
+   "key": "definitive",
+   "performers": [
+    "definitive"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:kove",
+   "name": "Kove",
+   "key": "kove",
+   "performers": [
+    "kove"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:trollphace-b2b-getter",
+   "name": "Trollphace B2B Getter",
+   "key": "trollphace-b2b-getter",
+   "performers": [
+    "trollphace",
+    "getter"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:sigma",
+   "name": "Sigma",
+   "key": "sigma",
+   "performers": [
+    "sigma"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:andy-c-armanni-reign",
+   "name": "Andy C + Armanni Reign",
+   "key": "andy-c-armanni-reign",
+   "performers": [
+    "andy-c-armanni-reign"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:skism-b2b-laxx",
+   "name": "Skism B2B Laxx",
+   "key": "skism-b2b-laxx",
+   "performers": [
+    "skism",
+    "laxx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:diselboy",
+   "name": "Diselboy",
+   "key": "diselboy",
+   "performers": [
+    "diselboy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:arterial",
+   "name": "Arterial",
+   "key": "arterial",
+   "performers": [
+    "arterial"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:darksiderz",
+   "name": "Darksiderz",
+   "key": "darksiderz",
+   "performers": [
+    "darksiderz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:lady-faith",
+   "name": "Lady Faith",
+   "key": "lady-faith",
+   "performers": [
+    "lady-faith"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:lny-tnz",
+   "name": "LNY TNZ",
+   "key": "lny-tnz",
+   "performers": [
+    "lny-tnz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:psyko-punkz",
+   "name": "Psyko Punkz",
+   "key": "psyko-punkz",
+   "performers": [
+    "psyko-punkz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:tuneboy",
+   "name": "Tuneboy",
+   "key": "tuneboy",
+   "performers": [
+    "tuneboy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:isaac",
+   "name": "Isaac",
+   "key": "isaac",
+   "performers": [
+    "isaac"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:technoboy",
+   "name": "Technoboy",
+   "key": "technoboy",
+   "performers": [
+    "technoboy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:angerfist",
+   "name": "Angerfist",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:neelix",
+   "name": "Neelix",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:juliet-fox",
+   "name": "Juliet Fox",
+   "key": "juliet-fox",
+   "performers": [
+    "juliet-fox"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:eelke-kleijn",
+   "name": "Eelke Kleijn",
+   "key": "eelke-kleijn",
+   "performers": [
+    "eelke-kleijn"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:harry-romero",
+   "name": "Harry Romero",
+   "key": "harry-romero",
+   "performers": [
+    "harry-romero"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:chus-and-ceballos",
+   "name": "Chus & Ceballos",
+   "key": "chus-and-ceballos",
+   "performers": [
+    "chus-and-ceballos"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:mark-knight",
+   "name": "Mark Knight",
+   "key": "mark-knight",
+   "performers": [
+    "mark-knight"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:prok-and-fitch",
+   "name": "Prok & Fitch",
+   "key": "prok-and-fitch",
+   "performers": [
+    "prok-and-fitch"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dosem",
+   "name": "Dosem",
+   "key": "dosem",
+   "performers": [
+    "dosem"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:burn-unit",
+   "name": "Burn Unit",
+   "key": "burn-unit",
+   "performers": [
+    "burn-unit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:jason-bentley",
+   "name": "Jason Bentley",
+   "key": "jason-bentley",
+   "performers": [
+    "jason-bentley"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dj-jazzy-jeff",
+   "name": "DJ Jazzy Jeff",
+   "key": "dj-jazzy-jeff",
+   "performers": [
+    "dj-jazzy-jeff"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:z-trip",
+   "name": "Z-Trip",
+   "key": "z-trip",
+   "performers": [
+    "z-trip"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    },
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    },
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:graham-funke",
+   "name": "Graham Funke",
+   "key": "graham-funke",
+   "performers": [
+    "graham-funke"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    },
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    },
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:brandon-elliot",
+   "name": "Brandon Elliot",
+   "key": "brandon-elliot",
+   "performers": [
+    "brandon-elliot"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:wiwek",
+   "name": "Wiwek",
+   "key": "wiwek",
+   "performers": [
+    "wiwek"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    },
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:moti",
+   "name": "Moti",
+   "key": "moti",
+   "performers": [
+    "moti"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:avicii",
+   "name": "Avicii",
+   "key": "avicii",
+   "performers": [
+    "avicii"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:speaker-of-the-house",
+   "name": "Speaker of the House",
+   "key": "speaker-of-the-house",
+   "performers": [
+    "speaker-of-the-house"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:grandtheft",
+   "name": "Grandtheft",
+   "key": "grandtheft",
+   "performers": [
+    "grandtheft"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:party-favor",
+   "name": "Party Favor",
+   "key": "party-favor",
+   "performers": [
+    "party-favor"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:loudpvck",
+   "name": "Loudpvck",
+   "key": "loudpvck",
+   "performers": [
+    "loudpvck"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:keys-n-krates",
+   "name": "Keys N Krates",
+   "key": "keys-n-krates",
+   "performers": [
+    "keys-n-krates"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:duke-dumont-live",
+   "name": "Duke Dumont (live)",
+   "key": "duke-dumont-live",
+   "performers": [
+    "duke-dumont-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:breathe-carolina",
+   "name": "Breathe Carolina",
+   "key": "breathe-carolina",
+   "performers": [
+    "breathe-carolina"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dzeko-and-torres",
+   "name": "Dzeko & Torres",
+   "key": "dzeko-and-torres",
+   "performers": [
+    "dzeko-and-torres"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:3lau",
+   "name": "3Lau",
+   "key": "3lau",
+   "performers": [
+    "3lau"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:amine-edge-and-dance",
+   "name": "Amine Edge & Dance",
+   "key": "amine-edge-and-dance",
+   "performers": [
+    "amine-edge-and-dance"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:tommy-trash",
+   "name": "Tommy Trash",
+   "key": "tommy-trash",
+   "performers": [
+    "tommy-trash"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dannic",
+   "name": "Dannic",
+   "key": "dannic",
+   "performers": [
+    "dannic"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:javi-row",
+   "name": "Javi Row",
+   "key": "javi-row",
+   "performers": [
+    "javi-row"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:jon-rundell",
+   "name": "Jon Rundell",
+   "key": "jon-rundell",
+   "performers": [
+    "jon-rundell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:victor-calderone",
+   "name": "Victor Calderone",
+   "key": "victor-calderone",
+   "performers": [
+    "victor-calderone"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:disclosure-dj-set",
+   "name": "Disclosure (DJ set)",
+   "key": "disclosure-dj-set",
+   "performers": [
+    "disclosure-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:carl-cox-b2b-victor-calderone",
+   "name": "Carl Cox B2B Victor Calderone",
+   "key": "carl-cox-b2b-victor-calderone",
+   "performers": [
+    "carl-cox",
+    "victor-calderone"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:fallen-mc-dino",
+   "name": "Fallen + MC Dino",
+   "key": "fallen-mc-dino",
+   "performers": [
+    "fallen-mc-dino"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:kasra-b2b-foreign-concept-b2b-enei",
+   "name": "Kasra B2B Foreign Concept B2B Enei",
+   "key": "kasra-b2b-foreign-concept-b2b-enei",
+   "performers": [
+    "kasra",
+    "foreign-concept",
+    "enei"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:ed-rush-and-optical",
+   "name": "Ed Rush & Optical",
+   "key": "ed-rush-and-optical",
+   "performers": [
+    "ed-rush-and-optical"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:slander",
+   "name": "Slander",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:cookie-monsta-b2b-funtcase",
+   "name": "Cookie Monsta B2B Funtcase",
+   "key": "cookie-monsta-b2b-funtcase",
+   "performers": [
+    "cookie-monsta",
+    "funtcase"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:brillz",
+   "name": "Brillz",
+   "key": "brillz",
+   "performers": [
+    "brillz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:metrik-b2b-tc",
+   "name": "Metrik B2B TC",
+   "key": "metrik-b2b-tc",
+   "performers": [
+    "metrik",
+    "tc"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:black-sun-empire-b2b-state-of-mind",
+   "name": "Black Sun Empire B2B State of Mind",
+   "key": "black-sun-empire-b2b-state-of-mind",
+   "performers": [
+    "black-sun-empire",
+    "state-of-mind"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:vena-cava",
+   "name": "Vena Cava",
+   "key": "vena-cava",
+   "performers": [
+    "vena-cava"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:a-lusion",
+   "name": "A-Lusion",
+   "key": "a-lusion",
+   "performers": [
+    "a-lusion"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:tnt",
+   "name": "TNT",
+   "key": "tnt",
+   "performers": [
+    "tnt"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
+   "performers": [
+    "darren-styles"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:technobabble",
+   "name": "Technobabble",
+   "key": "technobabble",
+   "performers": [
+    "technobabble"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:aaron-jackson",
+   "name": "Aaron Jackson",
+   "key": "aaron-jackson",
+   "performers": [
+    "aaron-jackson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:mako",
+   "name": "Mako",
+   "key": "mako",
+   "performers": [
+    "mako"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:wuki",
+   "name": "Wuki",
+   "key": "wuki",
+   "performers": [
+    "wuki"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:hook-n-sling",
+   "name": "Hook N Sling",
+   "key": "hook-n-sling",
+   "performers": [
+    "hook-n-sling"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dr-fresh",
+   "name": "Dr. Fresh",
+   "key": "dr-fresh",
+   "performers": [
+    "dr-fresh"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:hotel-garuda",
+   "name": "Hotel Garuda",
+   "key": "hotel-garuda",
+   "performers": [
+    "hotel-garuda"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:jackal",
+   "name": "Jackal",
+   "key": "jackal",
+   "performers": [
+    "jackal"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:troy-kurtz",
+   "name": "Troy Kurtz",
+   "key": "troy-kurtz",
+   "performers": [
+    "troy-kurtz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:posso",
+   "name": "Posso",
+   "key": "posso",
+   "performers": [
+    "posso"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:graff",
+   "name": "Graff",
+   "key": "graff",
+   "performers": [
+    "graff"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dyro",
+   "name": "Dyro",
+   "key": "dyro",
+   "performers": [
+    "dyro"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:sander-van-doorn",
+   "name": "Sander Van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
+   "performers": [
+    "bingo-players"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:popeska",
+   "name": "Popeska",
+   "key": "popeska",
+   "performers": [
+    "popeska"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:gladiator",
+   "name": "Gladiator",
+   "key": "gladiator",
+   "performers": [
+    "gladiator"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:kiesza",
+   "name": "Kiesza",
+   "key": "kiesza",
+   "performers": [
+    "kiesza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:martin-solveig",
+   "name": "Martin Solveig",
+   "key": "martin-solveig",
+   "performers": [
+    "martin-solveig"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:jack-beats",
+   "name": "Jack Beats",
+   "key": "jack-beats",
+   "performers": [
+    "jack-beats"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    },
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:cosmicmeadow"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:joaquin-bamaca",
+   "name": "Joaquin Bamaca",
+   "key": "joaquin-bamaca",
+   "performers": [
+    "joaquin-bamaca"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:myon-and-shane-54",
+   "name": "Myon & Shane 54",
+   "key": "myon-and-shane-54",
+   "performers": [
+    "myon-and-shane-54"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:orjan-nilsen",
+   "name": "Orjan Nilsen",
+   "key": "orjan-nilsen",
+   "performers": [
+    "orjan-nilsen"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:gaia",
+   "name": "Gaia",
+   "key": "gaia",
+   "performers": [
+    "gaia"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:trent-cantrelle",
+   "name": "Trent Cantrelle",
+   "key": "trent-cantrelle",
+   "performers": [
+    "trent-cantrelle"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:catz-n-dogz",
+   "name": "Catz ‘N Dogz",
+   "key": "catz-n-dogz",
+   "performers": [
+    "catz-n-dogz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:pan-pot",
+   "name": "Pan-Pot",
+   "key": "pan-pot",
+   "performers": [
+    "pan-pot"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:umek",
+   "name": "Umek",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:green-velvet-and-claude-vonstroke-get-real",
+   "name": "Green Velvet & Claude Vonstroke: Get Real",
+   "key": "green-velvet-and-claude-vonstroke-get-real",
+   "performers": [
+    "green-velvet-and-claude-vonstroke-get-real"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:neongarden"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:mitis-b2b-kicks-n-licks",
+   "name": "Mitis B2B Kicks N Licks",
+   "key": "mitis-b2b-kicks-n-licks",
+   "performers": [
+    "mitis",
+    "kicks-n-licks"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:protohype-b2b-lookas-b2b-kayzo",
+   "name": "Protohype B2B Lookas B2B Kayzo",
+   "key": "protohype-b2b-lookas-b2b-kayzo",
+   "performers": [
+    "protohype",
+    "lookas",
+    "kayzo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:eptic-b2b-habstrakt",
+   "name": "Eptic B2B Habstrakt",
+   "key": "eptic-b2b-habstrakt",
+   "performers": [
+    "eptic",
+    "habstrakt"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:friction",
+   "name": "Friction",
+   "key": "friction",
+   "performers": [
+    "friction"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:wilkinson",
+   "name": "Wilkinson",
+   "key": "wilkinson",
+   "performers": [
+    "wilkinson"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:ookay",
+   "name": "Ookay",
+   "key": "ookay",
+   "performers": [
+    "ookay"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:camo-and-krooked",
+   "name": "Camo & Krooked",
+   "key": "camo-and-krooked",
+   "performers": [
+    "camo-and-krooked"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:basspod"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:leiel",
+   "name": "Leiel",
+   "key": "leiel",
+   "performers": [
+    "leiel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:crisis-era",
+   "name": "Crisis Era",
+   "key": "crisis-era",
+   "performers": [
+    "crisis-era"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:alex-kidd",
+   "name": "Alex Kidd",
+   "key": "alex-kidd",
+   "performers": [
+    "alex-kidd"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:audiotricz",
+   "name": "Audiotricz",
+   "key": "audiotricz",
+   "performers": [
+    "audiotricz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:adrenalize-b2b-audiotricz",
+   "name": "Adrenalize B2B Audiotricz",
+   "key": "adrenalize-b2b-audiotricz",
+   "performers": [
+    "adrenalize",
+    "audiotricz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:d-block-and-s-te-fan",
+   "name": "D-Block & S-TE-FAN",
+   "key": "d-block-and-s-te-fan",
+   "performers": [
+    "d-block-and-s-te-fan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:ran-d",
+   "name": "Ran-D",
+   "key": "ran-d",
+   "performers": [
+    "ran-d"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:freedom-fighters",
+   "name": "Freedom Fighters",
+   "key": "freedom-fighters",
+   "performers": [
+    "freedom-fighters"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:wasteland"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:petey-clicks",
+   "name": "Petey Clicks",
+   "key": "petey-clicks",
+   "performers": [
+    "petey-clicks"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:bones",
+   "name": "Bones",
+   "key": "bones",
+   "performers": [
+    "bones"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:kry-wolf",
+   "name": "Kry Wolf",
+   "key": "kry-wolf",
+   "performers": [
+    "kry-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:low-steppa",
+   "name": "Low Steppa",
+   "key": "low-steppa",
+   "performers": [
+    "low-steppa"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:chris-lorenzo",
+   "name": "Chris Lorenzo",
+   "key": "chris-lorenzo",
+   "performers": [
+    "chris-lorenzo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dj-ez",
+   "name": "DJ EZ",
+   "key": "dj-ez",
+   "performers": [
+    "dj-ez"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:kastle",
+   "name": "Kastle",
+   "key": "kastle",
+   "performers": [
+    "kastle"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:stage-7"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:chevy-chase",
+   "name": "Chevy Chase",
+   "key": "chevy-chase",
+   "performers": [
+    "chevy-chase"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:cstnza",
+   "name": "CSTNZA",
+   "key": "cstnza",
+   "performers": [
+    "cstnza"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:royl-live",
+   "name": "ROYL (live)",
+   "key": "royl-live",
+   "performers": [
+    "royl-live"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dimitri-from-paris",
+   "name": "Dimitri From Paris",
+   "key": "dimitri-from-paris",
+   "performers": [
+    "dimitri-from-paris"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:soul-clap",
+   "name": "Soul Clap",
+   "key": "soul-clap",
+   "performers": [
+    "soul-clap"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2015:dj-dan",
+   "name": "DJ Dan",
+   "key": "dj-dan",
+   "performers": [
+    "dj-dan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-las-vegas-2015:funkhouse"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "neon.reviewjournal.com",
+   "url": "https://neon.reviewjournal.com/music/heres-the-full-edc-2015-schedule/",
+   "title": "Here’s the full EDC 2015 Schedule",
+   "publisher": "Las Vegas Review-Journal (Neon)",
+   "published": "2015-06-18",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "494ecefa73f94cdd2ac89edc5668a942ad410733cfd98f21da5ffe039631bf6c",
+   "bytes": 7996
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://neon.reviewjournal.com/music/heres-the-full-edc-2015-schedule/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "494ecefa73f94cdd2ac89edc5668a942ad410733cfd98f21da5ffe039631bf6c"
+   }
+  ]
+ }
+}

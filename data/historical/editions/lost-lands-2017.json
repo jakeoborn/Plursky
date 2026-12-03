@@ -1,0 +1,864 @@
+{
+ "id": "lost-lands-2017",
+ "festivalId": "lost-lands",
+ "name": "Lost Lands 2017",
+ "year": 2017,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-09-29",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2017-09-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2017-10-01",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lost-lands-2017:prehistoric-paradox",
+   "name": "Prehistoric Paradox"
+  },
+  {
+   "id": "lost-lands-2017:cave-of-souls",
+   "name": "Cave of Souls"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lost-lands-2017:ghost-gardens",
+   "name": "Ghost Gardens",
+   "key": "ghost-gardens",
+   "performers": [
+    "ghost-gardens"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:afk",
+   "name": "AFK",
+   "key": "afk",
+   "performers": [
+    "afk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:laxx",
+   "name": "LAXX",
+   "key": "laxx",
+   "performers": [
+    "laxx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:figure-b2b-midnight-tyrannosaurus",
+   "name": "Figure b2b Midnight Tyrannosaurus",
+   "key": "figure-b2b-midnight-tyrannosaurus",
+   "performers": [
+    "figure",
+    "midnight-tyrannosaurus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:ghastly",
+   "name": "Ghastly",
+   "key": "ghastly",
+   "performers": [
+    "ghastly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:kill-the-noise",
+   "name": "Kill The Noise",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:sean-216",
+   "name": "Sean 216",
+   "key": "sean-216",
+   "performers": [
+    "sean-216"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:squnto",
+   "name": "SQUNTO",
+   "key": "squnto",
+   "performers": [
+    "squnto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:buku",
+   "name": "Buku",
+   "key": "buku",
+   "performers": [
+    "buku"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:ephwurd",
+   "name": "Ephwurd",
+   "key": "ephwurd",
+   "performers": [
+    "ephwurd"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
+   "performers": [
+    "dieselboy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:trampa",
+   "name": "Trampa",
+   "key": "trampa",
+   "performers": [
+    "trampa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:kompany",
+   "name": "Kompany",
+   "key": "kompany",
+   "performers": [
+    "kompany"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:monxx",
+   "name": "MONXX",
+   "key": "monxx",
+   "performers": [
+    "monxx"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:jphelpz",
+   "name": "JPhelpz",
+   "key": "jphelpz",
+   "performers": [
+    "jphelpz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:spag-heddy",
+   "name": "Spag Heddy",
+   "key": "spag-heddy",
+   "performers": [
+    "spag-heddy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:funtcase",
+   "name": "FuntCase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:cookie-monsta",
+   "name": "Cookie Monsta",
+   "key": "cookie-monsta",
+   "performers": [
+    "cookie-monsta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:destroid",
+   "name": "Destroid",
+   "key": "destroid",
+   "performers": [
+    "destroid"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:downlink",
+   "name": "Downlink",
+   "key": "downlink",
+   "performers": [
+    "downlink"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:space-laces",
+   "name": "Space Laces",
+   "key": "space-laces",
+   "performers": [
+    "space-laces"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:kj-sawka",
+   "name": "KJ Sawka",
+   "key": "kj-sawka",
+   "performers": [
+    "kj-sawka"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:krimer",
+   "name": "Krimer",
+   "key": "krimer",
+   "performers": [
+    "krimer"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:cesqeaux",
+   "name": "Cesqeaux",
+   "key": "cesqeaux",
+   "performers": [
+    "cesqeaux"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:slander",
+   "name": "SLANDER",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:skellism",
+   "name": "Skellism",
+   "key": "skellism",
+   "performers": [
+    "skellism"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:the-frim",
+   "name": "The Frim",
+   "key": "the-frim",
+   "performers": [
+    "the-frim"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:trollphace",
+   "name": "TrollPhace",
+   "key": "trollphace",
+   "performers": [
+    "trollphace"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:protohype",
+   "name": "Protohype",
+   "key": "protohype",
+   "performers": [
+    "protohype"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:yheti",
+   "name": "Yheti",
+   "key": "yheti",
+   "performers": [
+    "yheti"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:truth",
+   "name": "Truth",
+   "key": "truth",
+   "performers": [
+    "truth"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:excision-detox-set",
+   "name": "Excision Detox Set",
+   "key": "excision-detox-set",
+   "performers": [
+    "excision-detox-set"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:dion-timmer",
+   "name": "Dion Timmer",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:phiso",
+   "name": "Phiso",
+   "key": "phiso",
+   "performers": [
+    "phiso"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:rezz",
+   "name": "REZZ",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:barely-alive-b2b-virtual-riot",
+   "name": "Barely Alive b2b Virtual Riot",
+   "key": "barely-alive-b2b-virtual-riot",
+   "performers": [
+    "barely-alive",
+    "virtual-riot"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:excision-b2b-datsik",
+   "name": "Excision b2b Datsik",
+   "key": "excision-b2b-datsik",
+   "performers": [
+    "excision",
+    "datsik"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:um",
+   "name": "Um..",
+   "key": "um",
+   "performers": [
+    "um"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:rsk",
+   "name": "RSK",
+   "key": "rsk",
+   "performers": [
+    "rsk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:roevy",
+   "name": "roeVy",
+   "key": "roevy",
+   "performers": [
+    "roevy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:ill-gates",
+   "name": "Ill.Gates",
+   "key": "ill-gates",
+   "performers": [
+    "ill-gates"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:phaseone",
+   "name": "PhaseOne",
+   "key": "phaseone",
+   "performers": [
+    "phaseone"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:dubloadz",
+   "name": "Dubloadz",
+   "key": "dubloadz",
+   "performers": [
+    "dubloadz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:delta-heavy",
+   "name": "Delta Heavy",
+   "key": "delta-heavy",
+   "performers": [
+    "delta-heavy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2017:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2017:cave-of-souls"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "edm.fandom.com",
+   "url": "https://edm.fandom.com/wiki/Lost_Lands_2017",
+   "title": "Lost Lands 2017",
+   "publisher": "EDM Wiki (Fandom)",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "672d1ba9ba623447495a79dab95acf6c116a4a24aef8ff62511e5c982c5d4e92",
+   "bytes": 3975
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edm.fandom.com/wiki/Lost_Lands_2017",
+    "fetchedAt": "2026-12-03",
+    "sha256": "672d1ba9ba623447495a79dab95acf6c116a4a24aef8ff62511e5c982c5d4e92"
+   }
+  ]
+ }
+}

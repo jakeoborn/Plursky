@@ -1,0 +1,40 @@
+{
+  "id": "edc-mexico-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/edc-mexico-2025",
+    "title": "EDC Mexico 2025 Lineup - Feb 21 - 23, 2025",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "54aba762a8273f0216aa3a600948900664b8398a951fd001620bbcd9adb22977",
+    "bytes": 2916
+  },
+  "printed": {
+    "days": {
+      "1": "Feb 21, 2025",
+      "2": "Feb 22, 2025",
+      "3": "Feb 23, 2025"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-mexico",
+    "year": 2025,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2025-02-21..2025-02-23",
+    "evidence": "https://edmidentity.com/2024/12/19/edc-mexico-2025-daily-lineups/",
+    "published": "2024-12-19"
+  },
+  "note": "A concert-listings page (no publication date) that prints the lineup by day; it lists the partners of back-to-back and group sets as separate names (Afroki as Afrojack and Steve Aoki, Hive Mind as Kayzo, Space Laces and MUST DIE!), and its spellings are kept as printed.",
+  "verified": {
+    "billings": 201,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

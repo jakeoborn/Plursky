@@ -1,0 +1,37 @@
+{
+  "id": "summerfest-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "gazettextra.com",
+    "url": "https://www.gazettextra.com/archives/summerfest-announces-ground-stage-headliners/article_b6c81450-c964-11e7-aef8-10604b9ffe60.html",
+    "title": "Summerfest announces ground stage headliners",
+    "publisher": "The Gazette (Janesville), from the Milwaukee Journal Sentinel",
+    "published": "2014-03-25",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "4bc3bf38c4500b7d640f17b605caa8b510ddbe021ef9594410f290bbb1cddb25",
+    "bytes": 3767
+  },
+  "printed": {
+    "days": {}
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2014,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2014-06-25..2014-07-06",
+    "evidence": "https://www.gazettextra.com/archives/summerfest-announces-ground-stage-headliners/article_b6c81450-c964-11e7-aef8-10604b9ffe60.html",
+    "published": "2014-03-25"
+  },
+  "note": "Headliners only: the 76 grounds stage headliners announced on 25 March 2014 and the Marcus Amphitheater shows (with their openers) announced by then; three amphitheater shows still to come, later headliners and smaller acts are not listed. Undated: the grounds headliners have no day yet, and the run has a planned off day on 30 June in the middle, which a dated edition cannot carry. \"and the music of Styx\" is dropped from Dennis DeYoung's billing.",
+  "verified": {
+    "billings": 89,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

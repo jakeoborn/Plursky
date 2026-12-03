@@ -1,0 +1,42 @@
+{
+  "id": "electric-forest-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mlive.com",
+    "url": "https://www.mlive.com/life/2026/05/electric-forest-releases-day-by-day-lineup-for-2026-festival-in-rothbury.html",
+    "title": "Electric Forest releases day-by-day lineup for 2026 festival in Rothbury",
+    "publisher": "MLive",
+    "published": "2026-05-13",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0583d9e0ff14c7b6643c60c5901d15066ea91d73a5361712e7ecb0b8d1439748",
+    "bytes": 3344
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday, June 25",
+      "2": "Friday, June 26",
+      "3": "Saturday, June 27",
+      "4": "Sunday, June 28"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-forest",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-06-25..2026-06-28",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
+    "published": "2026-11-04T04:09:15Z rev 1383684089"
+  },
+  "note": "Michigan's statewide news site printing the day-by-day lineup as released on 13 May 2026, without stages; later changes are not shown, and the curated stage events it names separately (Bassrush, Pride, Silent Disco and others) are not acts and are left out.",
+  "verified": {
+    "billings": 118,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

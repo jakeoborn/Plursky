@@ -1,0 +1,40 @@
+{
+  "id": "bumbershoot-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "kiro7.com",
+    "url": "https://www.kiro7.com/news/local/bumbershoot-announces-2026-music-lineup/6DOE7QFBINDHLEYUS72E2KWBOY/",
+    "title": "Bumbershoot announces 2026 music lineup",
+    "publisher": "KIRO 7 News",
+    "published": "2026-03-31",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d4e6a9cb066ccc25825914866c63f6482423d9c6e5a15323ceb6e1a323b64d6b",
+    "bytes": 1629
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, September 5",
+      "2": "Sunday, September 6"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-09-05..2026-09-06",
+    "evidence": "https://www.seattletimes.com/entertainment/music/bumbershoot-2026-proves-seattles-signature-festival-is-in-a-really-good-place/",
+    "published": "2026-09-07"
+  },
+  "note": "A Seattle TV station's report of the music lineup by day as announced on 31 March 2026, without stages; later changes are not shown, and the arts, comedy and other non-music programming is not included.",
+  "verified": {
+    "billings": 38,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

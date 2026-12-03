@@ -1,0 +1,37 @@
+{
+  "id": "edc-orlando-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "finance.yahoo.com",
+    "url": "https://finance.yahoo.com/news/insomniac-announces-exciting-production-details-184326432.html",
+    "title": "Insomniac Announces Exciting Production Details & Talent Roster for the 3rd Annual Electric Daisy Carnival, Orlando",
+    "publisher": "Marketwired (via Yahoo Finance)",
+    "published": "2013-10-18",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "79cdc860e201aa135d3a3e9bf08fff019f4841e6d98178ee7757de0c2925e19a",
+    "bytes": 3146
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-orlando",
+    "year": 2013,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2013-11-08..2013-11-09",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "The promoter's wire press release as syndicated on Yahoo Finance on 18 October 2013, three weeks before the festival; it prints the lineup as one run of names without days, which is split into acts by hand, keeping its spellings (e.g. \"12 th Planet\"); later changes are not shown.",
+  "verified": {
+    "billings": 49,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

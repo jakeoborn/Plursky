@@ -1,0 +1,1136 @@
+{
+ "id": "edc-las-vegas-2011",
+ "festivalId": "edc-lv",
+ "name": "EDC Las Vegas 2011",
+ "year": 2011,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-06-24",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2011-06-25",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2011-06-26",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "edc-las-vegas-2011:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:andy-c-with-mc-gq",
+   "name": "Andy C with MC GQ",
+   "key": "andy-c-with-mc-gq",
+   "performers": [
+    "andy-c-with-mc-gq"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:araabmuzik",
+   "name": "Araabmuzik",
+   "key": "araabmuzik",
+   "performers": [
+    "araabmuzik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:avicii",
+   "name": "Avicii",
+   "key": "avicii",
+   "performers": [
+    "avicii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:bare",
+   "name": "Bare",
+   "key": "bare",
+   "performers": [
+    "bare"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:bart-b-more",
+   "name": "Bart B More",
+   "key": "bart-b-more",
+   "performers": [
+    "bart-b-more"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:beats-antique",
+   "name": "Beats Antique",
+   "key": "beats-antique",
+   "performers": [
+    "beats-antique"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:bird-peterson",
+   "name": "Bird Peterson",
+   "key": "bird-peterson",
+   "performers": [
+    "bird-peterson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:bloody-beetroots-death-crew-77",
+   "name": "Bloody Beetroots Death Crew 77",
+   "key": "bloody-beetroots-death-crew-77",
+   "performers": [
+    "bloody-beetroots-death-crew-77"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:bunny",
+   "name": "Bunny",
+   "key": "bunny",
+   "performers": [
+    "bunny"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:christoper-lawrence",
+   "name": "Christoper Lawrence",
+   "key": "christoper-lawrence",
+   "performers": [
+    "christoper-lawrence"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:dave-nada",
+   "name": "Dave Nada",
+   "key": "dave-nada",
+   "performers": [
+    "dave-nada"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
+   "performers": [
+    "dieselboy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:dirty-south",
+   "name": "Dirty South",
+   "key": "dirty-south",
+   "performers": [
+    "dirty-south"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:dj-tatiana",
+   "name": "DJ Tatiana",
+   "key": "dj-tatiana",
+   "performers": [
+    "dj-tatiana"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:dj-vice",
+   "name": "DJ Vice",
+   "key": "dj-vice",
+   "performers": [
+    "dj-vice"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:doctor-p",
+   "name": "Doctor P",
+   "key": "doctor-p",
+   "performers": [
+    "doctor-p"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:droog",
+   "name": "Droog",
+   "key": "droog",
+   "performers": [
+    "droog"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:drop-the-lime",
+   "name": "Drop the Lime",
+   "key": "drop-the-lime",
+   "performers": [
+    "drop-the-lime"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:empire-of-the-sun",
+   "name": "Empire of the Sun",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:evol-intent",
+   "name": "Evol Intent",
+   "key": "evol-intent",
+   "performers": [
+    "evol-intent"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:feed-me",
+   "name": "Feed Me",
+   "key": "feed-me",
+   "performers": [
+    "feed-me"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:felguk",
+   "name": "Felguk",
+   "key": "felguk",
+   "performers": [
+    "felguk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:felix-cartal",
+   "name": "Felix Cartal",
+   "key": "felix-cartal",
+   "performers": [
+    "felix-cartal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:friction-with-dynamite",
+   "name": "Friction with Dynamite",
+   "key": "friction-with-dynamite",
+   "performers": [
+    "friction-with-dynamite"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:fury-with-mc-dino",
+   "name": "Fury with MC Dino",
+   "key": "fury-with-mc-dino",
+   "performers": [
+    "fury-with-mc-dino"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:gaiser",
+   "name": "Gaiser",
+   "key": "gaiser",
+   "performers": [
+    "gaiser"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:harvard-bass",
+   "name": "Harvard Bass",
+   "key": "harvard-bass",
+   "performers": [
+    "harvard-bass"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:hernan-cattaneo",
+   "name": "Hernan Cattaneo",
+   "key": "hernan-cattaneo",
+   "performers": [
+    "hernan-cattaneo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:high-contrast",
+   "name": "High Contrast",
+   "key": "high-contrast",
+   "performers": [
+    "high-contrast"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:hive",
+   "name": "Hive",
+   "key": "hive",
+   "performers": [
+    "hive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:hype-with-mc-daddy-earl",
+   "name": "Hype with MC Daddy Earl",
+   "key": "hype-with-mc-daddy-earl",
+   "performers": [
+    "hype-with-mc-daddy-earl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:j-majik",
+   "name": "J Majik",
+   "key": "j-majik",
+   "performers": [
+    "j-majik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:joaquin-bamaca",
+   "name": "Joaquin Bamaca",
+   "key": "joaquin-bamaca",
+   "performers": [
+    "joaquin-bamaca"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:john-o-callaghan",
+   "name": "John O’Callaghan",
+   "key": "john-o-callaghan",
+   "performers": [
+    "john-o-callaghan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:kastle",
+   "name": "Kastle",
+   "key": "kastle",
+   "performers": [
+    "kastle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:la-riots",
+   "name": "LA Riots",
+   "key": "la-riots",
+   "performers": [
+    "la-riots"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:loadstar",
+   "name": "Loadstar",
+   "key": "loadstar",
+   "performers": [
+    "loadstar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:ltj-bukem",
+   "name": "LTJ Bukem",
+   "key": "ltj-bukem",
+   "performers": [
+    "ltj-bukem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:manufactured-superstars",
+   "name": "Manufactured Superstars",
+   "key": "manufactured-superstars",
+   "performers": [
+    "manufactured-superstars"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:marcus-intalex-with-sharpness",
+   "name": "Marcus Intalex with Sharpness",
+   "key": "marcus-intalex-with-sharpness",
+   "performers": [
+    "marcus-intalex-with-sharpness"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:marky",
+   "name": "Marky",
+   "key": "marky",
+   "performers": [
+    "marky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:martin-solveig",
+   "name": "Martin Solveig",
+   "key": "martin-solveig",
+   "performers": [
+    "martin-solveig"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:moguai",
+   "name": "Moguai",
+   "key": "moguai",
+   "performers": [
+    "moguai"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:mstrkrft",
+   "name": "MSTRKRFT",
+   "key": "mstrkrft",
+   "performers": [
+    "mstrkrft"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:mt-eden",
+   "name": "Mt. Eden",
+   "key": "mt-eden",
+   "performers": [
+    "mt-eden"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:nu-tone",
+   "name": "Nu:tone",
+   "key": "nu-tone",
+   "performers": [
+    "nu-tone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:paul-oakenfold",
+   "name": "Paul Oakenfold",
+   "key": "paul-oakenfold",
+   "performers": [
+    "paul-oakenfold"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:planets-of-the-drums",
+   "name": "Planets of the Drums",
+   "key": "planets-of-the-drums",
+   "performers": [
+    "planets-of-the-drums"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:pleasurekraft",
+   "name": "Pleasurekraft",
+   "key": "pleasurekraft",
+   "performers": [
+    "pleasurekraft"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:richie-hawtin-presents-plastikman",
+   "name": "Richie Hawtin presents Plastikman",
+   "key": "richie-hawtin-presents-plastikman",
+   "performers": [
+    "richie-hawtin-presents-plastikman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:robbie-rivera",
+   "name": "Robbie Rivera",
+   "key": "robbie-rivera",
+   "performers": [
+    "robbie-rivera"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:roni-size-with-messinian",
+   "name": "Roni Size with Messinian",
+   "key": "roni-size-with-messinian",
+   "performers": [
+    "roni-size-with-messinian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:royksopp",
+   "name": "Röyksopp",
+   "key": "royksopp",
+   "performers": [
+    "royksopp"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:rusko",
+   "name": "Rusko",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:sander-van-doorn",
+   "name": "Sander Van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:sandro-silva",
+   "name": "Sandro Silva",
+   "key": "sandro-silva",
+   "performers": [
+    "sandro-silva"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:savage-skulls",
+   "name": "Savage Skulls",
+   "key": "savage-skulls",
+   "performers": [
+    "savage-skulls"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:shiftee",
+   "name": "Shiftee",
+   "key": "shiftee",
+   "performers": [
+    "shiftee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:shimon",
+   "name": "Shimon",
+   "key": "shimon",
+   "performers": [
+    "shimon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:sidney-samson",
+   "name": "Sidney Samson",
+   "key": "sidney-samson",
+   "performers": [
+    "sidney-samson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:simon-patterson-and-sean-tyas",
+   "name": "Simon Patterson & Sean Tyas",
+   "key": "simon-patterson-and-sean-tyas",
+   "performers": [
+    "simon-patterson-and-sean-tyas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:skism",
+   "name": "Skism",
+   "key": "skism",
+   "performers": [
+    "skism"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:skream-and-benga",
+   "name": "Skream & Benga",
+   "key": "skream-and-benga",
+   "performers": [
+    "skream-and-benga"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:staton-warriors",
+   "name": "Staton Warriors",
+   "key": "staton-warriors",
+   "performers": [
+    "staton-warriors"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:steve-bug",
+   "name": "Steve Bug",
+   "key": "steve-bug",
+   "performers": [
+    "steve-bug"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:swedish-house-mafia",
+   "name": "Swedish House Mafia",
+   "key": "swedish-house-mafia",
+   "performers": [
+    "swedish-house-mafia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:tara-brookes",
+   "name": "Tara Brookes",
+   "key": "tara-brookes",
+   "performers": [
+    "tara-brookes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:tc-with-armanni-reign",
+   "name": "TC with Armanni Reign",
+   "key": "tc-with-armanni-reign",
+   "performers": [
+    "tc-with-armanni-reign"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:terravita",
+   "name": "Terravita",
+   "key": "terravita",
+   "performers": [
+    "terravita"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:the-crystal-method",
+   "name": "The Crystal Method",
+   "key": "the-crystal-method",
+   "performers": [
+    "the-crystal-method"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:the-ec-twins",
+   "name": "The EC Twins",
+   "key": "the-ec-twins",
+   "performers": [
+    "the-ec-twins"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:the-glitch-mob",
+   "name": "The Glitch Mob",
+   "key": "the-glitch-mob",
+   "performers": [
+    "the-glitch-mob"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:the-juggernaut",
+   "name": "The Juggernaut",
+   "key": "the-juggernaut",
+   "performers": [
+    "the-juggernaut"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:them-jeans",
+   "name": "Them Jeans",
+   "key": "them-jeans",
+   "performers": [
+    "them-jeans"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:trent-cantrelle",
+   "name": "Trent Cantrelle",
+   "key": "trent-cantrelle",
+   "performers": [
+    "trent-cantrelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:umek",
+   "name": "UMEK",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:victor-calderone",
+   "name": "Victor Calderone",
+   "key": "victor-calderone",
+   "performers": [
+    "victor-calderone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:wippenberg",
+   "name": "Wippenberg",
+   "key": "wippenberg",
+   "performers": [
+    "wippenberg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:wolfgang-gartner",
+   "name": "Wolfgang Gartner",
+   "key": "wolfgang-gartner",
+   "performers": [
+    "wolfgang-gartner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-las-vegas-2011:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "music.mxdwn.com",
+   "url": "https://music.mxdwn.com/2011/06/13/news/electric-daisy-carnival-announces-las-vegas-2011-lineup/",
+   "title": "Electric Daisy Carnival Announces Las Vegas 2011 Lineup",
+   "publisher": "mxdwn Music",
+   "published": "2011-06-13",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "5018707945b85f4fd9b53a31bdbb966cfbf1bcacc9b4cb4c44d0695813546479",
+   "bytes": 3091
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://music.mxdwn.com/2011/06/13/news/electric-daisy-carnival-announces-las-vegas-2011-lineup/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "5018707945b85f4fd9b53a31bdbb966cfbf1bcacc9b4cb4c44d0695813546479"
+   }
+  ]
+ }
+}

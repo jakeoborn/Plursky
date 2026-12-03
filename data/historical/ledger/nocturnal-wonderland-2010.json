@@ -1,0 +1,39 @@
+{
+  "id": "nocturnal-wonderland-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "consequence.net",
+    "url": "https://consequence.net/festival/nocturnal-festival-2010/",
+    "title": "Nocturnal Festival 2010",
+    "publisher": "Consequence",
+    "published": "2010-09-05",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "ffe2c9cfd3db2fe1d9faba7d2f4bb5d542605e7bcf56be4d83c69e945d82e8c7",
+    "bytes": 972
+  },
+  "printed": {
+    "days": {
+      "1": "Sep 25 - Sep 25 2010"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "nocturnal-wonderland",
+    "year": 2010,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2010-09-25..2010-09-25",
+    "evidence": "https://consequence.net/festival/nocturnal-festival-2010/",
+    "published": "2010-09-05"
+  },
+  "note": "Consequence's Festival Outlook listing for the one-day edition, branded Nocturnal Festival that year, as published on 5 September 2010; its lineup list is short of the full bill, so this is not the complete lineup.",
+  "verified": {
+    "billings": 30,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
