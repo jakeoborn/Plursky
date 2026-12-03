@@ -48,7 +48,11 @@ function run(url, { native = false, gpc = false, dnt = null, pref = null } = {})
     const inst = {
       register: (p) => { inst.supers = p; },
       capture: (name, props) => {
-        const ev = { event: name, properties: { ...inst.supers, ...props, $current_url: url, $referrer: 'https://www.google.com/search?q=plursky' } };
+        const ev = { event: name, properties: { ...inst.supers, ...props, $current_url: url, $referrer: 'https://www.google.com/search?q=plursky',
+          // The real SDK copies the entry page into session-entry and previous-page properties too.
+          $session_entry_url: url, $session_entry_referrer: 'https://www.google.com/search?q=plursky', $session_entry_pathname: '/?lineup=abc',
+          $prev_pageview_url: url, $prev_pageview_pathname: '/f/edc-lv-2026/?code=xyz' },
+          $set_once: { $initial_person_info: { u: url, r: 'https://www.google.com/search?q=plursky' } } };
         const out = initCfg.before_send(ev);
         if (out) captured.push(out);
       },
@@ -100,6 +104,12 @@ for (const e of r.captured) {
   ok(p.app === 'plursky' && p.debug === false, `${e.event}: must carry app: plursky, debug: false`);
   ok(p.$current_url === 'https://plursky.com/?f=edc-lv-2026&tab=lineup&utm_source=ig', `${e.event}: URL must keep only screen params, got ${p.$current_url}`);
   ok(p.$referrer === 'https://www.google.com/search', `${e.event}: referrer must lose its query, got ${p.$referrer}`);
+  for (const k of ['$session_entry_url', '$prev_pageview_url']) ok(p[k] === 'https://plursky.com/?f=edc-lv-2026&tab=lineup&utm_source=ig', `${e.event}: ${k} must keep only screen params, got ${p[k]}`);
+  ok(p.$session_entry_referrer === 'https://www.google.com/search', `${e.event}: session entry referrer must lose its query, got ${p.$session_entry_referrer}`);
+  ok(p.$session_entry_pathname === '/' && p.$prev_pageview_pathname === '/f/edc-lv-2026/', `${e.event}: pathnames must lose any query`);
+  const ipi = e.$set_once && e.$set_once.$initial_person_info;
+  ok(ipi && ipi.u === 'https://plursky.com/?f=edc-lv-2026&tab=lineup&utm_source=ig' && ipi.r === 'https://www.google.com/search', `${e.event}: $initial_person_info must be cleaned too`);
+  ok(!JSON.stringify(e).includes('lineup=abc') && !JSON.stringify(e).includes('code=') && !JSON.stringify(e).includes('q=plursky'), `${e.event}: no share code or search query may survive anywhere in the event`);
   for (const k of ['email', 'obj', 'name', 'displayed_price', 'result']) ok(!(k in p), `${e.event}: property ${k} must be dropped`);
 }
 

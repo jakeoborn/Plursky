@@ -78,10 +78,17 @@
     if (ev.event === "$pageview" && w.__plkSwitching) return null;
     [ev.properties, ev.$set, ev.$set_once].forEach(function (bag) {
       if (!bag) return;
+      // By suffix, not exact name: the SDK also copies the entry page into
+      // $session_entry_url / _referrer / _pathname and $prev_pageview_*.
       Object.keys(bag).forEach(function (k) {
-        if (/^\$(initial_)?current_url$/.test(k)) bag[k] = cleanUrl(bag[k], true);
-        else if (/^\$(initial_)?referrer$/.test(k)) bag[k] = cleanUrl(bag[k], false);
-        else if (/^\$(initial_)?pathname$/.test(k) && typeof bag[k] === "string") bag[k] = bag[k].split("?")[0];
+        var v = bag[k];
+        if (/url$/i.test(k)) bag[k] = cleanUrl(v, true);
+        else if (/referrer$/i.test(k)) bag[k] = cleanUrl(v, false);
+        else if (/pathname$/i.test(k) && typeof v === "string") bag[k] = v.split("?")[0].split("#")[0];
+        else if (k === "$initial_person_info" && v && typeof v === "object") {
+          if ("u" in v) v.u = cleanUrl(v.u, true);
+          if ("r" in v) v.r = cleanUrl(v.r, false);
+        }
       });
     });
     return ev;
