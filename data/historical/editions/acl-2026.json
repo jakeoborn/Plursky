@@ -1,0 +1,2647 @@
+{
+ "id": "acl-2026",
+ "festivalId": "acl",
+ "name": "Austin City Limits 2026",
+ "year": 2026,
+ "timezone": "America/Chicago",
+ "rolloverHour": 8,
+ "completeness": "complete_schedule",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-10-02",
+   "label": "Weekend 1 · Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-10-03",
+   "label": "Weekend 1 · Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-10-04",
+   "label": "Weekend 1 · Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2026-10-09",
+   "label": "Weekend 2 · Friday"
+  },
+  {
+   "day": 5,
+   "date": "2026-10-10",
+   "label": "Weekend 2 · Saturday"
+  },
+  {
+   "day": 6,
+   "date": "2026-10-11",
+   "label": "Weekend 2 · Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "acl-2026:american-express",
+   "name": "American Express"
+  },
+  {
+   "id": "acl-2026:snapchat-stage",
+   "name": "Snapchat Stage"
+  },
+  {
+   "id": "acl-2026:tito-s-stage",
+   "name": "Tito's Stage"
+  },
+  {
+   "id": "acl-2026:miller-lite-stage",
+   "name": "Miller Lite Stage"
+  },
+  {
+   "id": "acl-2026:t-mobile-stage",
+   "name": "T-Mobile Stage"
+  },
+  {
+   "id": "acl-2026:bmi-stage",
+   "name": "BMI Stage"
+  },
+  {
+   "id": "acl-2026:beatbox",
+   "name": "BEATBOX"
+  }
+ ],
+ "artists": [
+  {
+   "id": "acl-2026:hunx-and-his-punx",
+   "name": "Hunx And His Punx",
+   "key": "hunx-and-his-punx",
+   "performers": [
+    "hunx-and-his-punx"
+   ]
+  },
+  {
+   "id": "acl-2026:cmat",
+   "name": "CMAT",
+   "key": "cmat",
+   "performers": [
+    "cmat"
+   ]
+  },
+  {
+   "id": "acl-2026:amyl-and-the-sniffers",
+   "name": "Amyl And The Sniffers",
+   "key": "amyl-and-the-sniffers",
+   "performers": [
+    "amyl-and-the-sniffers"
+   ]
+  },
+  {
+   "id": "acl-2026:labrinth",
+   "name": "Labrinth",
+   "key": "labrinth",
+   "performers": [
+    "labrinth"
+   ]
+  },
+  {
+   "id": "acl-2026:charli-xcx",
+   "name": "Charli XCX",
+   "key": "charli-xcx",
+   "performers": [
+    "charli-xcx"
+   ]
+  },
+  {
+   "id": "acl-2026:annie-dirusso",
+   "name": "Annie DiRusso",
+   "key": "annie-dirusso",
+   "performers": [
+    "annie-dirusso"
+   ]
+  },
+  {
+   "id": "acl-2026:finn-wolfhard",
+   "name": "Finn Wolfhard",
+   "key": "finn-wolfhard",
+   "performers": [
+    "finn-wolfhard"
+   ]
+  },
+  {
+   "id": "acl-2026:young-miko",
+   "name": "Young Miko",
+   "key": "young-miko",
+   "performers": [
+    "young-miko"
+   ]
+  },
+  {
+   "id": "acl-2026:lola-young",
+   "name": "Lola Young",
+   "key": "lola-young",
+   "performers": [
+    "lola-young"
+   ]
+  },
+  {
+   "id": "acl-2026:rufus-du-sol",
+   "name": "Rüfüs Du Sol",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
+   ]
+  },
+  {
+   "id": "acl-2026:villanelle",
+   "name": "Villanelle",
+   "key": "villanelle",
+   "performers": [
+    "villanelle"
+   ]
+  },
+  {
+   "id": "acl-2026:dexter-and-the-moonrocks",
+   "name": "Dexter And The Moonrocks",
+   "key": "dexter-and-the-moonrocks",
+   "performers": [
+    "dexter-and-the-moonrocks"
+   ]
+  },
+  {
+   "id": "acl-2026:max-mcnown",
+   "name": "Max McNown",
+   "key": "max-mcnown",
+   "performers": [
+    "max-mcnown"
+   ]
+  },
+  {
+   "id": "acl-2026:sofi-tukker",
+   "name": "Sofi Tukker",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ]
+  },
+  {
+   "id": "acl-2026:twenty-one-pilots",
+   "name": "Twenty One Pilots",
+   "key": "twenty-one-pilots",
+   "performers": [
+    "twenty-one-pilots"
+   ]
+  },
+  {
+   "id": "acl-2026:brigitte-calls-me-baby",
+   "name": "Brigitte Calls Me Baby",
+   "key": "brigitte-calls-me-baby",
+   "performers": [
+    "brigitte-calls-me-baby"
+   ]
+  },
+  {
+   "id": "acl-2026:faouzia",
+   "name": "Faouzia",
+   "key": "faouzia",
+   "performers": [
+    "faouzia"
+   ]
+  },
+  {
+   "id": "acl-2026:rum-jungle",
+   "name": "Rum Jungle",
+   "key": "rum-jungle",
+   "performers": [
+    "rum-jungle"
+   ]
+  },
+  {
+   "id": "acl-2026:ethan-regan",
+   "name": "Ethan Regan",
+   "key": "ethan-regan",
+   "performers": [
+    "ethan-regan"
+   ]
+  },
+  {
+   "id": "acl-2026:elijah-delgado",
+   "name": "Elijah Delgado",
+   "key": "elijah-delgado",
+   "performers": [
+    "elijah-delgado"
+   ]
+  },
+  {
+   "id": "acl-2026:lp",
+   "name": "LP",
+   "key": "lp",
+   "performers": [
+    "lp"
+   ]
+  },
+  {
+   "id": "acl-2026:bunt",
+   "name": "BUNT.",
+   "key": "bunt",
+   "performers": [
+    "bunt"
+   ]
+  },
+  {
+   "id": "acl-2026:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ]
+  },
+  {
+   "id": "acl-2026:rochelle-jordan",
+   "name": "Rochelle Jordan",
+   "key": "rochelle-jordan",
+   "performers": [
+    "rochelle-jordan"
+   ]
+  },
+  {
+   "id": "acl-2026:skye-newman",
+   "name": "Skye Newman",
+   "key": "skye-newman",
+   "performers": [
+    "skye-newman"
+   ]
+  },
+  {
+   "id": "acl-2026:it-s-murph",
+   "name": "It's Murph",
+   "key": "it-s-murph",
+   "performers": [
+    "it-s-murph"
+   ]
+  },
+  {
+   "id": "acl-2026:lykke-li",
+   "name": "Lykke Li",
+   "key": "lykke-li",
+   "performers": [
+    "lykke-li"
+   ]
+  },
+  {
+   "id": "acl-2026:sunday-1994",
+   "name": "Sunday (1994)",
+   "key": "sunday-1994",
+   "performers": [
+    "sunday-1994"
+   ]
+  },
+  {
+   "id": "acl-2026:britton",
+   "name": "Britton",
+   "key": "britton",
+   "performers": [
+    "britton"
+   ]
+  },
+  {
+   "id": "acl-2026:cannons",
+   "name": "Cannons",
+   "key": "cannons",
+   "performers": [
+    "cannons"
+   ]
+  },
+  {
+   "id": "acl-2026:the-war-on-drugs",
+   "name": "The War On Drugs",
+   "key": "the-war-on-drugs",
+   "performers": [
+    "the-war-on-drugs"
+   ]
+  },
+  {
+   "id": "acl-2026:dallas-wax",
+   "name": "Dallas Wax",
+   "key": "dallas-wax",
+   "performers": [
+    "dallas-wax"
+   ]
+  },
+  {
+   "id": "acl-2026:gabriel-jacoby",
+   "name": "Gabriel Jacoby",
+   "key": "gabriel-jacoby",
+   "performers": [
+    "gabriel-jacoby"
+   ]
+  },
+  {
+   "id": "acl-2026:grace-ives",
+   "name": "Grace Ives",
+   "key": "grace-ives",
+   "performers": [
+    "grace-ives"
+   ]
+  },
+  {
+   "id": "acl-2026:houndmouth",
+   "name": "Houndmouth",
+   "key": "houndmouth",
+   "performers": [
+    "houndmouth"
+   ]
+  },
+  {
+   "id": "acl-2026:the-4411",
+   "name": "The 4411",
+   "key": "the-4411",
+   "performers": [
+    "the-4411"
+   ]
+  },
+  {
+   "id": "acl-2026:solomon-hicks",
+   "name": "Solomon Hicks",
+   "key": "solomon-hicks",
+   "performers": [
+    "solomon-hicks"
+   ]
+  },
+  {
+   "id": "acl-2026:bo-staloch",
+   "name": "Bo Staloch",
+   "key": "bo-staloch",
+   "performers": [
+    "bo-staloch"
+   ]
+  },
+  {
+   "id": "acl-2026:rebecca-black",
+   "name": "Rebecca Black",
+   "key": "rebecca-black",
+   "performers": [
+    "rebecca-black"
+   ]
+  },
+  {
+   "id": "acl-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "acl-2026:left-lucid",
+   "name": "Left Lucid",
+   "key": "left-lucid",
+   "performers": [
+    "left-lucid"
+   ]
+  },
+  {
+   "id": "acl-2026:dj-cassandra",
+   "name": "DJ Cassandra",
+   "key": "dj-cassandra",
+   "performers": [
+    "dj-cassandra"
+   ]
+  },
+  {
+   "id": "acl-2026:don-west",
+   "name": "Don West",
+   "key": "don-west",
+   "performers": [
+    "don-west"
+   ]
+  },
+  {
+   "id": "acl-2026:rodrigo-y-gabriela",
+   "name": "Rodrigo Y Gabriela",
+   "key": "rodrigo-y-gabriela",
+   "performers": [
+    "rodrigo-y-gabriela"
+   ]
+  },
+  {
+   "id": "acl-2026:yousuke-yukimatsu",
+   "name": "Yousuke Yukimatsu",
+   "key": "yousuke-yukimatsu",
+   "performers": [
+    "yousuke-yukimatsu"
+   ]
+  },
+  {
+   "id": "acl-2026:the-moriah-sisters",
+   "name": "The Moriah Sisters",
+   "key": "the-moriah-sisters",
+   "performers": [
+    "the-moriah-sisters"
+   ]
+  },
+  {
+   "id": "acl-2026:girlsweetvoiced",
+   "name": "girlsweetvoiced",
+   "key": "girlsweetvoiced",
+   "performers": [
+    "girlsweetvoiced"
+   ]
+  },
+  {
+   "id": "acl-2026:calder-allen",
+   "name": "Calder Allen",
+   "key": "calder-allen",
+   "performers": [
+    "calder-allen"
+   ]
+  },
+  {
+   "id": "acl-2026:rio-kosta",
+   "name": "Rio Kosta",
+   "key": "rio-kosta",
+   "performers": [
+    "rio-kosta"
+   ]
+  },
+  {
+   "id": "acl-2026:fcukers",
+   "name": "Fcukers",
+   "key": "fcukers",
+   "performers": [
+    "fcukers"
+   ]
+  },
+  {
+   "id": "acl-2026:almost-heaven",
+   "name": "Almost Heaven",
+   "key": "almost-heaven",
+   "performers": [
+    "almost-heaven"
+   ]
+  },
+  {
+   "id": "acl-2026:cassandra-coleman",
+   "name": "Cassandra Coleman",
+   "key": "cassandra-coleman",
+   "performers": [
+    "cassandra-coleman"
+   ]
+  },
+  {
+   "id": "acl-2026:natasha-bedingfield",
+   "name": "Natasha Bedingfield",
+   "key": "natasha-bedingfield",
+   "performers": [
+    "natasha-bedingfield"
+   ]
+  },
+  {
+   "id": "acl-2026:montclair",
+   "name": "Montclair",
+   "key": "montclair",
+   "performers": [
+    "montclair"
+   ]
+  },
+  {
+   "id": "acl-2026:huston-tillotson-university-jazz-collective",
+   "name": "Huston-Tillotson University Jazz Collective",
+   "key": "huston-tillotson-university-jazz-collective",
+   "performers": [
+    "huston-tillotson-university-jazz-collective"
+   ]
+  },
+  {
+   "id": "acl-2026:paris-paloma",
+   "name": "Paris Paloma",
+   "key": "paris-paloma",
+   "performers": [
+    "paris-paloma"
+   ]
+  },
+  {
+   "id": "acl-2026:brandon-flowers",
+   "name": "Brandon Flowers",
+   "key": "brandon-flowers",
+   "performers": [
+    "brandon-flowers"
+   ]
+  },
+  {
+   "id": "acl-2026:leon-thomas",
+   "name": "Leon Thomas",
+   "key": "leon-thomas",
+   "performers": [
+    "leon-thomas"
+   ]
+  },
+  {
+   "id": "acl-2026:temper-city",
+   "name": "Temper City",
+   "key": "temper-city",
+   "performers": [
+    "temper-city"
+   ]
+  },
+  {
+   "id": "acl-2026:arcy-drive",
+   "name": "Arcy Drive",
+   "key": "arcy-drive",
+   "performers": [
+    "arcy-drive"
+   ]
+  },
+  {
+   "id": "acl-2026:palace",
+   "name": "Palace",
+   "key": "palace",
+   "performers": [
+    "palace"
+   ]
+  },
+  {
+   "id": "acl-2026:levity",
+   "name": "Levity",
+   "key": "levity",
+   "performers": [
+    "levity"
+   ]
+  },
+  {
+   "id": "acl-2026:jess-williamson",
+   "name": "Jess Williamson",
+   "key": "jess-williamson",
+   "performers": [
+    "jess-williamson"
+   ]
+  },
+  {
+   "id": "acl-2026:claire-rosinkranz",
+   "name": "Claire Rosinkranz",
+   "key": "claire-rosinkranz",
+   "performers": [
+    "claire-rosinkranz"
+   ]
+  },
+  {
+   "id": "acl-2026:saint-motel",
+   "name": "Saint Motel",
+   "key": "saint-motel",
+   "performers": [
+    "saint-motel"
+   ]
+  },
+  {
+   "id": "acl-2026:parcels",
+   "name": "Parcels",
+   "key": "parcels",
+   "performers": [
+    "parcels"
+   ]
+  },
+  {
+   "id": "acl-2026:radio-free-alice",
+   "name": "Radio Free Alice",
+   "key": "radio-free-alice",
+   "performers": [
+    "radio-free-alice"
+   ]
+  },
+  {
+   "id": "acl-2026:sienna-spiro",
+   "name": "Sienna Spiro",
+   "key": "sienna-spiro",
+   "performers": [
+    "sienna-spiro"
+   ]
+  },
+  {
+   "id": "acl-2026:laszewo",
+   "name": "Laszewo",
+   "key": "laszewo",
+   "performers": [
+    "laszewo"
+   ]
+  },
+  {
+   "id": "acl-2026:joshua-jensen",
+   "name": "Joshua Jensen",
+   "key": "joshua-jensen",
+   "performers": [
+    "joshua-jensen"
+   ]
+  },
+  {
+   "id": "acl-2026:asleep-at-the-wheel",
+   "name": "Asleep At The Wheel",
+   "key": "asleep-at-the-wheel",
+   "performers": [
+    "asleep-at-the-wheel"
+   ]
+  },
+  {
+   "id": "acl-2026:new-constellations",
+   "name": "New Constellations",
+   "key": "new-constellations",
+   "performers": [
+    "new-constellations"
+   ]
+  },
+  {
+   "id": "acl-2026:jesse-welles",
+   "name": "Jesse Welles",
+   "key": "jesse-welles",
+   "performers": [
+    "jesse-welles"
+   ]
+  },
+  {
+   "id": "acl-2026:turnstile",
+   "name": "Turnstile",
+   "key": "turnstile",
+   "performers": [
+    "turnstile"
+   ]
+  },
+  {
+   "id": "acl-2026:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ]
+  },
+  {
+   "id": "acl-2026:night-tapes",
+   "name": "Night Tapes",
+   "key": "night-tapes",
+   "performers": [
+    "night-tapes"
+   ]
+  },
+  {
+   "id": "acl-2026:balu-brigada",
+   "name": "Balu Brigada",
+   "key": "balu-brigada",
+   "performers": [
+    "balu-brigada"
+   ]
+  },
+  {
+   "id": "acl-2026:suki-waterhouse",
+   "name": "Suki Waterhouse",
+   "key": "suki-waterhouse",
+   "performers": [
+    "suki-waterhouse"
+   ]
+  },
+  {
+   "id": "acl-2026:bleachers",
+   "name": "Bleachers",
+   "key": "bleachers",
+   "performers": [
+    "bleachers"
+   ]
+  },
+  {
+   "id": "acl-2026:lorde",
+   "name": "Lorde",
+   "key": "lorde",
+   "performers": [
+    "lorde"
+   ]
+  },
+  {
+   "id": "acl-2026:solya",
+   "name": "Solya",
+   "key": "solya",
+   "performers": [
+    "solya"
+   ]
+  },
+  {
+   "id": "acl-2026:stella-lefty",
+   "name": "Stella Lefty",
+   "key": "stella-lefty",
+   "performers": [
+    "stella-lefty"
+   ]
+  },
+  {
+   "id": "acl-2026:audrey-hobert",
+   "name": "Audrey Hobert",
+   "key": "audrey-hobert",
+   "performers": [
+    "audrey-hobert"
+   ]
+  },
+  {
+   "id": "acl-2026:geese",
+   "name": "Geese",
+   "key": "geese",
+   "performers": [
+    "geese"
+   ]
+  },
+  {
+   "id": "acl-2026:the-xx",
+   "name": "The xx",
+   "key": "the-xx",
+   "performers": [
+    "the-xx"
+   ]
+  },
+  {
+   "id": "acl-2026:happy-landing",
+   "name": "Happy Landing",
+   "key": "happy-landing",
+   "performers": [
+    "happy-landing"
+   ]
+  },
+  {
+   "id": "acl-2026:bella-kay",
+   "name": "Bella Kay",
+   "key": "bella-kay",
+   "performers": [
+    "bella-kay"
+   ]
+  },
+  {
+   "id": "acl-2026:kings-of-leon",
+   "name": "Kings of Leon",
+   "key": "kings-of-leon",
+   "performers": [
+    "kings-of-leon"
+   ]
+  },
+  {
+   "id": "acl-2026:thomas-day",
+   "name": "Thomas Day",
+   "key": "thomas-day",
+   "performers": [
+    "thomas-day"
+   ]
+  },
+  {
+   "id": "acl-2026:charlotte-lawrence",
+   "name": "Charlotte Lawrence",
+   "key": "charlotte-lawrence",
+   "performers": [
+    "charlotte-lawrence"
+   ]
+  },
+  {
+   "id": "acl-2026:elle-coves",
+   "name": "Elle Coves",
+   "key": "elle-coves",
+   "performers": [
+    "elle-coves"
+   ]
+  },
+  {
+   "id": "acl-2026:izzy-escobar",
+   "name": "Izzy Escobar",
+   "key": "izzy-escobar",
+   "performers": [
+    "izzy-escobar"
+   ]
+  },
+  {
+   "id": "acl-2026:grocery-bag",
+   "name": "Grocery Bag",
+   "key": "grocery-bag",
+   "performers": [
+    "grocery-bag"
+   ]
+  },
+  {
+   "id": "acl-2026:fightmaster",
+   "name": "Fightmaster",
+   "key": "fightmaster",
+   "performers": [
+    "fightmaster"
+   ]
+  },
+  {
+   "id": "acl-2026:emma-ogier",
+   "name": "Emma Ogier",
+   "key": "emma-ogier",
+   "performers": [
+    "emma-ogier"
+   ]
+  },
+  {
+   "id": "acl-2026:coleman-jennings",
+   "name": "Coleman Jennings",
+   "key": "coleman-jennings",
+   "performers": [
+    "coleman-jennings"
+   ]
+  },
+  {
+   "id": "acl-2026:fai-laci",
+   "name": "Fai Laci",
+   "key": "fai-laci",
+   "performers": [
+    "fai-laci"
+   ]
+  },
+  {
+   "id": "acl-2026:vinny",
+   "name": "Vinny",
+   "key": "vinny",
+   "performers": [
+    "vinny"
+   ]
+  },
+  {
+   "id": "acl-2026:aaron-rowe",
+   "name": "Aaron Rowe",
+   "key": "aaron-rowe",
+   "performers": [
+    "aaron-rowe"
+   ]
+  },
+  {
+   "id": "acl-2026:fancy-hagood",
+   "name": "Fancy Hagood",
+   "key": "fancy-hagood",
+   "performers": [
+    "fancy-hagood"
+   ]
+  },
+  {
+   "id": "acl-2026:lauren-sanderson",
+   "name": "Lauren Sanderson",
+   "key": "lauren-sanderson",
+   "performers": [
+    "lauren-sanderson"
+   ]
+  },
+  {
+   "id": "acl-2026:leon-knight",
+   "name": "Leon Knight",
+   "key": "leon-knight",
+   "performers": [
+    "leon-knight"
+   ]
+  },
+  {
+   "id": "acl-2026:girlfriend",
+   "name": "Girlfriend",
+   "key": "girlfriend",
+   "performers": [
+    "girlfriend"
+   ]
+  },
+  {
+   "id": "acl-2026:joe-jordan",
+   "name": "Joe Jordan",
+   "key": "joe-jordan",
+   "performers": [
+    "joe-jordan"
+   ]
+  },
+  {
+   "id": "acl-2026:macy-todd",
+   "name": "Macy Todd",
+   "key": "macy-todd",
+   "performers": [
+    "macy-todd"
+   ]
+  },
+  {
+   "id": "acl-2026:damaris-bojor",
+   "name": "Damaris Bojor",
+   "key": "damaris-bojor",
+   "performers": [
+    "damaris-bojor"
+   ]
+  },
+  {
+   "id": "acl-2026:common-people",
+   "name": "Common People",
+   "key": "common-people",
+   "performers": [
+    "common-people"
+   ]
+  },
+  {
+   "id": "acl-2026:chloe-qisha",
+   "name": "Chloe Qisha",
+   "key": "chloe-qisha",
+   "performers": [
+    "chloe-qisha"
+   ]
+  },
+  {
+   "id": "acl-2026:marzz",
+   "name": "Marzz",
+   "key": "marzz",
+   "performers": [
+    "marzz"
+   ]
+  },
+  {
+   "id": "acl-2026:chelsea-jordan",
+   "name": "Chelsea Jordan",
+   "key": "chelsea-jordan",
+   "performers": [
+    "chelsea-jordan"
+   ]
+  },
+  {
+   "id": "acl-2026:vwillz",
+   "name": "Vwillz",
+   "key": "vwillz",
+   "performers": [
+    "vwillz"
+   ]
+  },
+  {
+   "id": "acl-2026:jason-scott-and-the-high-heat",
+   "name": "Jason Scott & The High Heat",
+   "key": "jason-scott-and-the-high-heat",
+   "performers": [
+    "jason-scott-and-the-high-heat"
+   ]
+  },
+  {
+   "id": "acl-2026:night-traveler",
+   "name": "Night Traveler",
+   "key": "night-traveler",
+   "performers": [
+    "night-traveler"
+   ]
+  },
+  {
+   "id": "acl-2026:marlon-funaki",
+   "name": "Marlon Funaki",
+   "key": "marlon-funaki",
+   "performers": [
+    "marlon-funaki"
+   ]
+  },
+  {
+   "id": "acl-2026:rusowsky",
+   "name": "Rusowsky",
+   "key": "rusowsky",
+   "performers": [
+    "rusowsky"
+   ]
+  },
+  {
+   "id": "acl-2026:molly-santana",
+   "name": "Molly Santana",
+   "key": "molly-santana",
+   "performers": [
+    "molly-santana"
+   ]
+  },
+  {
+   "id": "acl-2026:cure-for-paranoia",
+   "name": "Cure For Paranoia",
+   "key": "cure-for-paranoia",
+   "performers": [
+    "cure-for-paranoia"
+   ]
+  },
+  {
+   "id": "acl-2026:ryan-beatty",
+   "name": "Ryan Beatty",
+   "key": "ryan-beatty",
+   "performers": [
+    "ryan-beatty"
+   ]
+  },
+  {
+   "id": "acl-2026:snow-strippers",
+   "name": "Snow Strippers",
+   "key": "snow-strippers",
+   "performers": [
+    "snow-strippers"
+   ]
+  },
+  {
+   "id": "acl-2026:flight-by-nothing",
+   "name": "Flight By Nothing",
+   "key": "flight-by-nothing",
+   "performers": [
+    "flight-by-nothing"
+   ]
+  },
+  {
+   "id": "acl-2026:underscores",
+   "name": "Underscores",
+   "key": "underscores",
+   "performers": [
+    "underscores"
+   ]
+  },
+  {
+   "id": "acl-2026:noga-erez",
+   "name": "Noga Erez",
+   "key": "noga-erez",
+   "performers": [
+    "noga-erez"
+   ]
+  },
+  {
+   "id": "acl-2026:blood-orange",
+   "name": "Blood Orange",
+   "key": "blood-orange",
+   "performers": [
+    "blood-orange"
+   ]
+  },
+  {
+   "id": "acl-2026:s-g-goodman",
+   "name": "S.G. Goodman",
+   "key": "s-g-goodman",
+   "performers": [
+    "s-g-goodman"
+   ]
+  },
+  {
+   "id": "acl-2026:world-famous-pets",
+   "name": "World Famous Pets",
+   "key": "world-famous-pets",
+   "performers": [
+    "world-famous-pets"
+   ]
+  },
+  {
+   "id": "acl-2026:live",
+   "name": "Live",
+   "key": "live",
+   "performers": [
+    "live"
+   ]
+  },
+  {
+   "id": "acl-2026:lluvii",
+   "name": "LLUVII",
+   "key": "lluvii",
+   "performers": [
+    "lluvii"
+   ]
+  },
+  {
+   "id": "acl-2026:kevin-atwater",
+   "name": "Kevin Atwater",
+   "key": "kevin-atwater",
+   "performers": [
+    "kevin-atwater"
+   ]
+  },
+  {
+   "id": "acl-2026:bad-nerves",
+   "name": "Bad Nerves",
+   "key": "bad-nerves",
+   "performers": [
+    "bad-nerves"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "acl-2026:d1:american-express:1315:hunx-and-his-punx",
+   "artistId": "acl-2026:hunx-and-his-punx",
+   "day": 1,
+   "stageId": "acl-2026:american-express",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "acl-2026:d1:american-express:1445:cmat",
+   "artistId": "acl-2026:cmat",
+   "day": 1,
+   "stageId": "acl-2026:american-express",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "acl-2026:d1:american-express:1630:amyl-and-the-sniffers",
+   "artistId": "acl-2026:amyl-and-the-sniffers",
+   "day": 1,
+   "stageId": "acl-2026:american-express",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d1:american-express:1830:labrinth",
+   "artistId": "acl-2026:labrinth",
+   "day": 1,
+   "stageId": "acl-2026:american-express",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d1:american-express:2035:charli-xcx",
+   "artistId": "acl-2026:charli-xcx",
+   "day": 1,
+   "stageId": "acl-2026:american-express",
+   "start": "20:35",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d2:american-express:1315:annie-dirusso",
+   "artistId": "acl-2026:annie-dirusso",
+   "day": 2,
+   "stageId": "acl-2026:american-express",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "acl-2026:d2:american-express:1445:finn-wolfhard",
+   "artistId": "acl-2026:finn-wolfhard",
+   "day": 2,
+   "stageId": "acl-2026:american-express",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "acl-2026:d2:american-express:1630:young-miko",
+   "artistId": "acl-2026:young-miko",
+   "day": 2,
+   "stageId": "acl-2026:american-express",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d2:american-express:1830:lola-young",
+   "artistId": "acl-2026:lola-young",
+   "day": 2,
+   "stageId": "acl-2026:american-express",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d2:american-express:2030:rufus-du-sol",
+   "artistId": "acl-2026:rufus-du-sol",
+   "day": 2,
+   "stageId": "acl-2026:american-express",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d3:american-express:1315:villanelle",
+   "artistId": "acl-2026:villanelle",
+   "day": 3,
+   "stageId": "acl-2026:american-express",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "acl-2026:d3:american-express:1445:dexter-and-the-moonrocks",
+   "artistId": "acl-2026:dexter-and-the-moonrocks",
+   "day": 3,
+   "stageId": "acl-2026:american-express",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "acl-2026:d3:american-express:1630:max-mcnown",
+   "artistId": "acl-2026:max-mcnown",
+   "day": 3,
+   "stageId": "acl-2026:american-express",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d3:american-express:1830:sofi-tukker",
+   "artistId": "acl-2026:sofi-tukker",
+   "day": 3,
+   "stageId": "acl-2026:american-express",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d3:american-express:2030:twenty-one-pilots",
+   "artistId": "acl-2026:twenty-one-pilots",
+   "day": 3,
+   "stageId": "acl-2026:american-express",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d4:american-express:1315:brigitte-calls-me-baby",
+   "artistId": "acl-2026:brigitte-calls-me-baby",
+   "day": 4,
+   "stageId": "acl-2026:american-express",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "acl-2026:d4:american-express:1445:faouzia",
+   "artistId": "acl-2026:faouzia",
+   "day": 4,
+   "stageId": "acl-2026:american-express",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "acl-2026:d4:american-express:1630:amyl-and-the-sniffers",
+   "artistId": "acl-2026:amyl-and-the-sniffers",
+   "day": 4,
+   "stageId": "acl-2026:american-express",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d4:american-express:1830:labrinth",
+   "artistId": "acl-2026:labrinth",
+   "day": 4,
+   "stageId": "acl-2026:american-express",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d4:american-express:2035:charli-xcx",
+   "artistId": "acl-2026:charli-xcx",
+   "day": 4,
+   "stageId": "acl-2026:american-express",
+   "start": "20:35",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d5:american-express:1315:annie-dirusso",
+   "artistId": "acl-2026:annie-dirusso",
+   "day": 5,
+   "stageId": "acl-2026:american-express",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "acl-2026:d5:american-express:1445:finn-wolfhard",
+   "artistId": "acl-2026:finn-wolfhard",
+   "day": 5,
+   "stageId": "acl-2026:american-express",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "acl-2026:d5:american-express:1630:young-miko",
+   "artistId": "acl-2026:young-miko",
+   "day": 5,
+   "stageId": "acl-2026:american-express",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d5:american-express:1830:lola-young",
+   "artistId": "acl-2026:lola-young",
+   "day": 5,
+   "stageId": "acl-2026:american-express",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d5:american-express:2030:rufus-du-sol",
+   "artistId": "acl-2026:rufus-du-sol",
+   "day": 5,
+   "stageId": "acl-2026:american-express",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d6:american-express:1315:rum-jungle",
+   "artistId": "acl-2026:rum-jungle",
+   "day": 6,
+   "stageId": "acl-2026:american-express",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "acl-2026:d6:american-express:1445:ethan-regan",
+   "artistId": "acl-2026:ethan-regan",
+   "day": 6,
+   "stageId": "acl-2026:american-express",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "acl-2026:d6:american-express:1630:max-mcnown",
+   "artistId": "acl-2026:max-mcnown",
+   "day": 6,
+   "stageId": "acl-2026:american-express",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d6:american-express:1830:sofi-tukker",
+   "artistId": "acl-2026:sofi-tukker",
+   "day": 6,
+   "stageId": "acl-2026:american-express",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d6:american-express:2030:twenty-one-pilots",
+   "artistId": "acl-2026:twenty-one-pilots",
+   "day": 6,
+   "stageId": "acl-2026:american-express",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d1:snapchat-stage:1400:elijah-delgado",
+   "artistId": "acl-2026:elijah-delgado",
+   "day": 1,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d1:snapchat-stage:1530:lp",
+   "artistId": "acl-2026:lp",
+   "day": 1,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d1:snapchat-stage:1730:bunt",
+   "artistId": "acl-2026:bunt",
+   "day": 1,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d1:snapchat-stage:1930:the-chainsmokers",
+   "artistId": "acl-2026:the-chainsmokers",
+   "day": 1,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d2:snapchat-stage:1400:rochelle-jordan",
+   "artistId": "acl-2026:rochelle-jordan",
+   "day": 2,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d2:snapchat-stage:1530:skye-newman",
+   "artistId": "acl-2026:skye-newman",
+   "day": 2,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d2:snapchat-stage:1730:it-s-murph",
+   "artistId": "acl-2026:it-s-murph",
+   "day": 2,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d2:snapchat-stage:1930:lykke-li",
+   "artistId": "acl-2026:lykke-li",
+   "day": 2,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d3:snapchat-stage:1400:sunday-1994",
+   "artistId": "acl-2026:sunday-1994",
+   "day": 3,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d3:snapchat-stage:1530:britton",
+   "artistId": "acl-2026:britton",
+   "day": 3,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d3:snapchat-stage:1730:cannons",
+   "artistId": "acl-2026:cannons",
+   "day": 3,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d3:snapchat-stage:1930:the-war-on-drugs",
+   "artistId": "acl-2026:the-war-on-drugs",
+   "day": 3,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d4:snapchat-stage:1400:dallas-wax",
+   "artistId": "acl-2026:dallas-wax",
+   "day": 4,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d4:snapchat-stage:1530:lp",
+   "artistId": "acl-2026:lp",
+   "day": 4,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d4:snapchat-stage:1730:bunt",
+   "artistId": "acl-2026:bunt",
+   "day": 4,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d4:snapchat-stage:1930:the-chainsmokers",
+   "artistId": "acl-2026:the-chainsmokers",
+   "day": 4,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d5:snapchat-stage:1400:gabriel-jacoby",
+   "artistId": "acl-2026:gabriel-jacoby",
+   "day": 5,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d5:snapchat-stage:1530:skye-newman",
+   "artistId": "acl-2026:skye-newman",
+   "day": 5,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d5:snapchat-stage:1730:it-s-murph",
+   "artistId": "acl-2026:it-s-murph",
+   "day": 5,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d5:snapchat-stage:1930:lykke-li",
+   "artistId": "acl-2026:lykke-li",
+   "day": 5,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d6:snapchat-stage:1400:sunday-1994",
+   "artistId": "acl-2026:sunday-1994",
+   "day": 6,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d6:snapchat-stage:1530:grace-ives",
+   "artistId": "acl-2026:grace-ives",
+   "day": 6,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d6:snapchat-stage:1730:houndmouth",
+   "artistId": "acl-2026:houndmouth",
+   "day": 6,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d6:snapchat-stage:1930:the-war-on-drugs",
+   "artistId": "acl-2026:the-war-on-drugs",
+   "day": 6,
+   "stageId": "acl-2026:snapchat-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d1:tito-s-stage:1245:the-4411",
+   "artistId": "acl-2026:the-4411",
+   "day": 1,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "acl-2026:d1:tito-s-stage:1400:solomon-hicks",
+   "artistId": "acl-2026:solomon-hicks",
+   "day": 1,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d1:tito-s-stage:1515:bo-staloch",
+   "artistId": "acl-2026:bo-staloch",
+   "day": 1,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "acl-2026:d1:tito-s-stage:1630:rebecca-black",
+   "artistId": "acl-2026:rebecca-black",
+   "day": 1,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d1:tito-s-stage:1830:steve-aoki",
+   "artistId": "acl-2026:steve-aoki",
+   "day": 1,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d2:tito-s-stage:1245:left-lucid",
+   "artistId": "acl-2026:left-lucid",
+   "day": 2,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "acl-2026:d2:tito-s-stage:1400:dj-cassandra",
+   "artistId": "acl-2026:dj-cassandra",
+   "day": 2,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d2:tito-s-stage:1515:don-west",
+   "artistId": "acl-2026:don-west",
+   "day": 2,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "acl-2026:d2:tito-s-stage:1630:rodrigo-y-gabriela",
+   "artistId": "acl-2026:rodrigo-y-gabriela",
+   "day": 2,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d2:tito-s-stage:1830:yousuke-yukimatsu",
+   "artistId": "acl-2026:yousuke-yukimatsu",
+   "day": 2,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d3:tito-s-stage:1245:the-moriah-sisters",
+   "artistId": "acl-2026:the-moriah-sisters",
+   "day": 3,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "acl-2026:d3:tito-s-stage:1400:girlsweetvoiced",
+   "artistId": "acl-2026:girlsweetvoiced",
+   "day": 3,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d3:tito-s-stage:1515:calder-allen",
+   "artistId": "acl-2026:calder-allen",
+   "day": 3,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "acl-2026:d3:tito-s-stage:1630:rio-kosta",
+   "artistId": "acl-2026:rio-kosta",
+   "day": 3,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d3:tito-s-stage:1830:fcukers",
+   "artistId": "acl-2026:fcukers",
+   "day": 3,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d4:tito-s-stage:1245:almost-heaven",
+   "artistId": "acl-2026:almost-heaven",
+   "day": 4,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "acl-2026:d4:tito-s-stage:1400:cassandra-coleman",
+   "artistId": "acl-2026:cassandra-coleman",
+   "day": 4,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d4:tito-s-stage:1515:bo-staloch",
+   "artistId": "acl-2026:bo-staloch",
+   "day": 4,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "acl-2026:d4:tito-s-stage:1630:natasha-bedingfield",
+   "artistId": "acl-2026:natasha-bedingfield",
+   "day": 4,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d4:tito-s-stage:1830:steve-aoki",
+   "artistId": "acl-2026:steve-aoki",
+   "day": 4,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d5:tito-s-stage:1245:montclair",
+   "artistId": "acl-2026:montclair",
+   "day": 5,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "acl-2026:d5:tito-s-stage:1400:dj-cassandra",
+   "artistId": "acl-2026:dj-cassandra",
+   "day": 5,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d5:tito-s-stage:1515:don-west",
+   "artistId": "acl-2026:don-west",
+   "day": 5,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "acl-2026:d5:tito-s-stage:1630:rodrigo-y-gabriela",
+   "artistId": "acl-2026:rodrigo-y-gabriela",
+   "day": 5,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d5:tito-s-stage:1830:yousuke-yukimatsu",
+   "artistId": "acl-2026:yousuke-yukimatsu",
+   "day": 5,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d6:tito-s-stage:1245:huston-tillotson-university-jazz-collective",
+   "artistId": "acl-2026:huston-tillotson-university-jazz-collective",
+   "day": 6,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "acl-2026:d6:tito-s-stage:1400:girlsweetvoiced",
+   "artistId": "acl-2026:girlsweetvoiced",
+   "day": 6,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d6:tito-s-stage:1515:calder-allen",
+   "artistId": "acl-2026:calder-allen",
+   "day": 6,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "acl-2026:d6:tito-s-stage:1630:rio-kosta",
+   "artistId": "acl-2026:rio-kosta",
+   "day": 6,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "acl-2026:d6:tito-s-stage:1830:fcukers",
+   "artistId": "acl-2026:fcukers",
+   "day": 6,
+   "stageId": "acl-2026:tito-s-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "acl-2026:d1:miller-lite-stage:1345:faouzia",
+   "artistId": "acl-2026:faouzia",
+   "day": 1,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "acl-2026:d1:miller-lite-stage:1515:paris-paloma",
+   "artistId": "acl-2026:paris-paloma",
+   "day": 1,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d1:miller-lite-stage:1715:brandon-flowers",
+   "artistId": "acl-2026:brandon-flowers",
+   "day": 1,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "acl-2026:d1:miller-lite-stage:1915:leon-thomas",
+   "artistId": "acl-2026:leon-thomas",
+   "day": 1,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "acl-2026:d2:miller-lite-stage:1345:temper-city",
+   "artistId": "acl-2026:temper-city",
+   "day": 2,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "acl-2026:d2:miller-lite-stage:1515:arcy-drive",
+   "artistId": "acl-2026:arcy-drive",
+   "day": 2,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d2:miller-lite-stage:1715:palace",
+   "artistId": "acl-2026:palace",
+   "day": 2,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "acl-2026:d2:miller-lite-stage:1915:levity",
+   "artistId": "acl-2026:levity",
+   "day": 2,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "acl-2026:d3:miller-lite-stage:1400:jess-williamson",
+   "artistId": "acl-2026:jess-williamson",
+   "day": 3,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d3:miller-lite-stage:1530:claire-rosinkranz",
+   "artistId": "acl-2026:claire-rosinkranz",
+   "day": 3,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d3:miller-lite-stage:1720:saint-motel",
+   "artistId": "acl-2026:saint-motel",
+   "day": 3,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "acl-2026:d3:miller-lite-stage:1920:parcels",
+   "artistId": "acl-2026:parcels",
+   "day": 3,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "19:20",
+   "end": "20:35"
+  },
+  {
+   "id": "acl-2026:d4:miller-lite-stage:1345:radio-free-alice",
+   "artistId": "acl-2026:radio-free-alice",
+   "day": 4,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "acl-2026:d4:miller-lite-stage:1530:sienna-spiro",
+   "artistId": "acl-2026:sienna-spiro",
+   "day": 4,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d4:miller-lite-stage:1715:paris-paloma",
+   "artistId": "acl-2026:paris-paloma",
+   "day": 4,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "acl-2026:d4:miller-lite-stage:1915:leon-thomas",
+   "artistId": "acl-2026:leon-thomas",
+   "day": 4,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "acl-2026:d5:miller-lite-stage:1345:temper-city",
+   "artistId": "acl-2026:temper-city",
+   "day": 5,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "acl-2026:d5:miller-lite-stage:1515:laszewo",
+   "artistId": "acl-2026:laszewo",
+   "day": 5,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d5:miller-lite-stage:1715:arcy-drive",
+   "artistId": "acl-2026:arcy-drive",
+   "day": 5,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "acl-2026:d5:miller-lite-stage:1915:levity",
+   "artistId": "acl-2026:levity",
+   "day": 5,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "acl-2026:d6:miller-lite-stage:1400:joshua-jensen",
+   "artistId": "acl-2026:joshua-jensen",
+   "day": 6,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d6:miller-lite-stage:1530:claire-rosinkranz",
+   "artistId": "acl-2026:claire-rosinkranz",
+   "day": 6,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d6:miller-lite-stage:1720:saint-motel",
+   "artistId": "acl-2026:saint-motel",
+   "day": 6,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "acl-2026:d6:miller-lite-stage:1920:parcels",
+   "artistId": "acl-2026:parcels",
+   "day": 6,
+   "stageId": "acl-2026:miller-lite-stage",
+   "start": "19:20",
+   "end": "20:35"
+  },
+  {
+   "id": "acl-2026:d1:t-mobile-stage:1300:asleep-at-the-wheel",
+   "artistId": "acl-2026:asleep-at-the-wheel",
+   "day": 1,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "acl-2026:d1:t-mobile-stage:1430:new-constellations",
+   "artistId": "acl-2026:new-constellations",
+   "day": 1,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "acl-2026:d1:t-mobile-stage:1615:jesse-welles",
+   "artistId": "acl-2026:jesse-welles",
+   "day": 1,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "acl-2026:d1:t-mobile-stage:1815:turnstile",
+   "artistId": "acl-2026:turnstile",
+   "day": 1,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "acl-2026:d1:t-mobile-stage:2015:skrillex",
+   "artistId": "acl-2026:skrillex",
+   "day": 1,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d2:t-mobile-stage:1300:night-tapes",
+   "artistId": "acl-2026:night-tapes",
+   "day": 2,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "acl-2026:d2:t-mobile-stage:1430:balu-brigada",
+   "artistId": "acl-2026:balu-brigada",
+   "day": 2,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "acl-2026:d2:t-mobile-stage:1615:suki-waterhouse",
+   "artistId": "acl-2026:suki-waterhouse",
+   "day": 2,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "acl-2026:d2:t-mobile-stage:1815:bleachers",
+   "artistId": "acl-2026:bleachers",
+   "day": 2,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "acl-2026:d2:t-mobile-stage:2015:lorde",
+   "artistId": "acl-2026:lorde",
+   "day": 2,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d3:t-mobile-stage:1315:solya",
+   "artistId": "acl-2026:solya",
+   "day": 3,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "acl-2026:d3:t-mobile-stage:1445:stella-lefty",
+   "artistId": "acl-2026:stella-lefty",
+   "day": 3,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "acl-2026:d3:t-mobile-stage:1630:audrey-hobert",
+   "artistId": "acl-2026:audrey-hobert",
+   "day": 3,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "16:30",
+   "end": "17:20"
+  },
+  {
+   "id": "acl-2026:d3:t-mobile-stage:1820:geese",
+   "artistId": "acl-2026:geese",
+   "day": 3,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "acl-2026:d3:t-mobile-stage:2035:the-xx",
+   "artistId": "acl-2026:the-xx",
+   "day": 3,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "20:35",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d4:t-mobile-stage:1300:happy-landing",
+   "artistId": "acl-2026:happy-landing",
+   "day": 4,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "acl-2026:d4:t-mobile-stage:1430:bella-kay",
+   "artistId": "acl-2026:bella-kay",
+   "day": 4,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "acl-2026:d4:t-mobile-stage:1615:jesse-welles",
+   "artistId": "acl-2026:jesse-welles",
+   "day": 4,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "acl-2026:d4:t-mobile-stage:1815:turnstile",
+   "artistId": "acl-2026:turnstile",
+   "day": 4,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "acl-2026:d4:t-mobile-stage:2015:kings-of-leon",
+   "artistId": "acl-2026:kings-of-leon",
+   "day": 4,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d5:t-mobile-stage:1300:night-tapes",
+   "artistId": "acl-2026:night-tapes",
+   "day": 5,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "acl-2026:d5:t-mobile-stage:1430:balu-brigada",
+   "artistId": "acl-2026:balu-brigada",
+   "day": 5,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "acl-2026:d5:t-mobile-stage:1615:suki-waterhouse",
+   "artistId": "acl-2026:suki-waterhouse",
+   "day": 5,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "acl-2026:d5:t-mobile-stage:1815:bleachers",
+   "artistId": "acl-2026:bleachers",
+   "day": 5,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "acl-2026:d5:t-mobile-stage:2015:lorde",
+   "artistId": "acl-2026:lorde",
+   "day": 5,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d6:t-mobile-stage:1315:thomas-day",
+   "artistId": "acl-2026:thomas-day",
+   "day": 6,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "acl-2026:d6:t-mobile-stage:1445:charlotte-lawrence",
+   "artistId": "acl-2026:charlotte-lawrence",
+   "day": 6,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "acl-2026:d6:t-mobile-stage:1630:audrey-hobert",
+   "artistId": "acl-2026:audrey-hobert",
+   "day": 6,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "16:30",
+   "end": "17:20"
+  },
+  {
+   "id": "acl-2026:d6:t-mobile-stage:1820:geese",
+   "artistId": "acl-2026:geese",
+   "day": 6,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "acl-2026:d6:t-mobile-stage:2035:the-xx",
+   "artistId": "acl-2026:the-xx",
+   "day": 6,
+   "stageId": "acl-2026:t-mobile-stage",
+   "start": "20:35",
+   "end": "22:00"
+  },
+  {
+   "id": "acl-2026:d1:bmi-stage:1345:elle-coves",
+   "artistId": "acl-2026:elle-coves",
+   "day": 1,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "acl-2026:d1:bmi-stage:1530:izzy-escobar",
+   "artistId": "acl-2026:izzy-escobar",
+   "day": 1,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d1:bmi-stage:1715:grocery-bag",
+   "artistId": "acl-2026:grocery-bag",
+   "day": 1,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "acl-2026:d2:bmi-stage:1245:fightmaster",
+   "artistId": "acl-2026:fightmaster",
+   "day": 2,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "acl-2026:d2:bmi-stage:1345:emma-ogier",
+   "artistId": "acl-2026:emma-ogier",
+   "day": 2,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "acl-2026:d2:bmi-stage:1530:coleman-jennings",
+   "artistId": "acl-2026:coleman-jennings",
+   "day": 2,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d2:bmi-stage:1715:fai-laci",
+   "artistId": "acl-2026:fai-laci",
+   "day": 2,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "acl-2026:d3:bmi-stage:1245:vinny",
+   "artistId": "acl-2026:vinny",
+   "day": 3,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "acl-2026:d3:bmi-stage:1400:aaron-rowe",
+   "artistId": "acl-2026:aaron-rowe",
+   "day": 3,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d3:bmi-stage:1530:fancy-hagood",
+   "artistId": "acl-2026:fancy-hagood",
+   "day": 3,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d3:bmi-stage:1730:lauren-sanderson",
+   "artistId": "acl-2026:lauren-sanderson",
+   "day": 3,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d4:bmi-stage:1345:leon-knight",
+   "artistId": "acl-2026:leon-knight",
+   "day": 4,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "acl-2026:d4:bmi-stage:1530:girlfriend",
+   "artistId": "acl-2026:girlfriend",
+   "day": 4,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d4:bmi-stage:1715:joe-jordan",
+   "artistId": "acl-2026:joe-jordan",
+   "day": 4,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "acl-2026:d5:bmi-stage:1245:macy-todd",
+   "artistId": "acl-2026:macy-todd",
+   "day": 5,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "acl-2026:d5:bmi-stage:1345:damaris-bojor",
+   "artistId": "acl-2026:damaris-bojor",
+   "day": 5,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "acl-2026:d5:bmi-stage:1530:common-people",
+   "artistId": "acl-2026:common-people",
+   "day": 5,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d5:bmi-stage:1715:chloe-qisha",
+   "artistId": "acl-2026:chloe-qisha",
+   "day": 5,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "acl-2026:d6:bmi-stage:1245:marzz",
+   "artistId": "acl-2026:marzz",
+   "day": 6,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "acl-2026:d6:bmi-stage:1415:chelsea-jordan",
+   "artistId": "acl-2026:chelsea-jordan",
+   "day": 6,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "14:15",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d6:bmi-stage:1530:vwillz",
+   "artistId": "acl-2026:vwillz",
+   "day": 6,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d6:bmi-stage:1800:jason-scott-and-the-high-heat",
+   "artistId": "acl-2026:jason-scott-and-the-high-heat",
+   "day": 6,
+   "stageId": "acl-2026:bmi-stage",
+   "start": "18:00",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d1:beatbox:1400:night-traveler",
+   "artistId": "acl-2026:night-traveler",
+   "day": 1,
+   "stageId": "acl-2026:beatbox",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d1:beatbox:1530:marlon-funaki",
+   "artistId": "acl-2026:marlon-funaki",
+   "day": 1,
+   "stageId": "acl-2026:beatbox",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d1:beatbox:1730:rusowsky",
+   "artistId": "acl-2026:rusowsky",
+   "day": 1,
+   "stageId": "acl-2026:beatbox",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d1:beatbox:1930:molly-santana",
+   "artistId": "acl-2026:molly-santana",
+   "day": 1,
+   "stageId": "acl-2026:beatbox",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d2:beatbox:1500:cure-for-paranoia",
+   "artistId": "acl-2026:cure-for-paranoia",
+   "day": 2,
+   "stageId": "acl-2026:beatbox",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d2:beatbox:1730:ryan-beatty",
+   "artistId": "acl-2026:ryan-beatty",
+   "day": 2,
+   "stageId": "acl-2026:beatbox",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d2:beatbox:1930:snow-strippers",
+   "artistId": "acl-2026:snow-strippers",
+   "day": 2,
+   "stageId": "acl-2026:beatbox",
+   "start": "19:30",
+   "end": "20:10"
+  },
+  {
+   "id": "acl-2026:d3:beatbox:1400:flight-by-nothing",
+   "artistId": "acl-2026:flight-by-nothing",
+   "day": 3,
+   "stageId": "acl-2026:beatbox",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d3:beatbox:1530:underscores",
+   "artistId": "acl-2026:underscores",
+   "day": 3,
+   "stageId": "acl-2026:beatbox",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d3:beatbox:1730:noga-erez",
+   "artistId": "acl-2026:noga-erez",
+   "day": 3,
+   "stageId": "acl-2026:beatbox",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d3:beatbox:1930:blood-orange",
+   "artistId": "acl-2026:blood-orange",
+   "day": 3,
+   "stageId": "acl-2026:beatbox",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d4:beatbox:1400:s-g-goodman",
+   "artistId": "acl-2026:s-g-goodman",
+   "day": 4,
+   "stageId": "acl-2026:beatbox",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d4:beatbox:1530:world-famous-pets",
+   "artistId": "acl-2026:world-famous-pets",
+   "day": 4,
+   "stageId": "acl-2026:beatbox",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d4:beatbox:1730:rusowsky",
+   "artistId": "acl-2026:rusowsky",
+   "day": 4,
+   "stageId": "acl-2026:beatbox",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d4:beatbox:1930:live",
+   "artistId": "acl-2026:live",
+   "day": 4,
+   "stageId": "acl-2026:beatbox",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "acl-2026:d5:beatbox:1530:lluvii",
+   "artistId": "acl-2026:lluvii",
+   "day": 5,
+   "stageId": "acl-2026:beatbox",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "acl-2026:d5:beatbox:1730:ryan-beatty",
+   "artistId": "acl-2026:ryan-beatty",
+   "day": 5,
+   "stageId": "acl-2026:beatbox",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d5:beatbox:1930:snow-strippers",
+   "artistId": "acl-2026:snow-strippers",
+   "day": 5,
+   "stageId": "acl-2026:beatbox",
+   "start": "19:30",
+   "end": "20:10"
+  },
+  {
+   "id": "acl-2026:d6:beatbox:1400:kevin-atwater",
+   "artistId": "acl-2026:kevin-atwater",
+   "day": 6,
+   "stageId": "acl-2026:beatbox",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "acl-2026:d6:beatbox:1530:bad-nerves",
+   "artistId": "acl-2026:bad-nerves",
+   "day": 6,
+   "stageId": "acl-2026:beatbox",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "acl-2026:d6:beatbox:1730:noga-erez",
+   "artistId": "acl-2026:noga-erez",
+   "day": 6,
+   "stageId": "acl-2026:beatbox",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "acl-2026:d6:beatbox:1930:blood-orange",
+   "artistId": "acl-2026:blood-orange",
+   "day": 6,
+   "stageId": "acl-2026:beatbox",
+   "start": "19:30",
+   "end": "20:30"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "live_dataset",
+  "dataset": {
+   "registryId": "acl-2026",
+   "file": "data.jsx",
+   "sha256": "b87a0c7af8e411198bf60fd62472c7a6629a170ce43c0c3efc9219f9158d9779"
+  },
+  "sources": {
+   "scheduleSource": {
+    "url": "https://www.aclfestival.com/schedule",
+    "observedAt": "2026-09-30",
+    "official": true
+   },
+   "actSources": [
+    {
+     "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6fcc6ad76655bebdac03_ACL26-Schedule-Wk1-Fri-9.30.webp",
+     "observedAt": "2026-09-30",
+     "edition": "2026",
+     "weekend": "W1"
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6fead03949087f72e4c5_ACL26-Schedule-Wk2-Fri-9.30.webp",
+     "observedAt": "2026-09-30",
+     "edition": "2026",
+     "weekend": "W2"
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6fd9623ef973aebf98f1_ACL26-Schedule-Wk1-Sat-9.30.webp",
+     "observedAt": "2026-09-30",
+     "edition": "2026",
+     "weekend": "W1"
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6ff66f4136d6159bf16d_ACL26-Schedule-Wk2-Sat-9.30.webp",
+     "observedAt": "2026-09-30",
+     "edition": "2026",
+     "weekend": "W2"
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6fe2a62fc3440b25e577_ACL26-Schedule-Wk1-Sun-9.30.webp",
+     "observedAt": "2026-09-30",
+     "edition": "2026",
+     "weekend": "W1"
+    },
+    {
+     "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd70001d1b92085a8eedfa_ACL26-Schedule-Wk2-Sun-9.30.webp",
+     "observedAt": "2026-09-30",
+     "edition": "2026",
+     "weekend": "W2"
+    }
+   ]
+  },
+  "sourceComments": [
+   "// ── ACL 2026 lineup — OFFICIAL per-day schedule grid ────────────────",
+   "// Transcribed from the official posters on aclfestival.com/schedule",
+   "// (CDN assets ACL26-Schedule-Wk1/Wk2-...-9.30), September 30 2026;",
+   "// corroborated by CultureMap (Aug 17) and TEENS Media (Aug 18). This",
+   "// REPLACES the previous 2025-estimated grid.",
+   "//",
+   "// Conventions carried from the posters:",
+   "//  · An act on the same stage AND slot both weekends = ONE entry, no wk tag.",
+   "//  · One-weekend-only, or different slot/stage per weekend = paired W1/W2",
+   "//    entries (Faouzia, Paris Paloma, Arcy Drive, Ryan Beatty).",
+   "//  · Posters print START times only for nightly closers; end is 22:00 per",
+   "//    CultureMap (\"will close things out... at 10 pm\").",
+   "//  · \"Silent Disco\" (Tito's, 20:00-22:00 nightly) is a real poster slot.",
+   "//  · Kiddie Limits / side-stage strip excluded — not in the app stage model.",
+   "//",
+   "// 136 music entries across 7 programmed stages — which is now every stage the app",
+   "// defines for ACL music. The official September 30 grids now publish Bonus",
+   "// Tracks programming, recorded separately in data/programming/acl-2026.json",
+   "// (20 events, including three unnamed placeholders). That collection is data",
+   "// readiness only: no app consumer, stage coordinates or GPS anchor is added.",
+   "// Lady Bird remains an entrance/box office, not a programmed stage."
+  ],
+  "captures": [
+   {
+    "page": "dataset",
+    "file": "data.jsx",
+    "registryId": "acl-2026",
+    "sha256": "b87a0c7af8e411198bf60fd62472c7a6629a170ce43c0c3efc9219f9158d9779"
+   }
+  ]
+ }
+}

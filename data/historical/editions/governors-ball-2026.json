@@ -1,0 +1,1003 @@
+{
+ "id": "governors-ball-2026",
+ "festivalId": "governors-ball",
+ "name": "Governors Ball 2026",
+ "year": 2026,
+ "timezone": "America/New_York",
+ "rolloverHour": 8,
+ "completeness": "complete_schedule",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-06-05",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-06-06",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-06-07",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "governors-ball-2026:govballnyc",
+   "name": "GovBallNYC"
+  },
+  {
+   "id": "governors-ball-2026:snapchat-stage",
+   "name": "Snapchat Stage"
+  },
+  {
+   "id": "governors-ball-2026:the-grove",
+   "name": "The Grove"
+  }
+ ],
+ "artists": [
+  {
+   "id": "governors-ball-2026:school-of-rock-queens",
+   "name": "School of Rock Queens",
+   "key": "school-of-rock-queens",
+   "performers": [
+    "school-of-rock-queens"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:whatmore",
+   "name": "Whatmore",
+   "key": "whatmore",
+   "performers": [
+    "whatmore"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:audrey-hobert",
+   "name": "Audrey Hobert",
+   "key": "audrey-hobert",
+   "performers": [
+    "audrey-hobert"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:del-water-gap",
+   "name": "Del Water Gap",
+   "key": "del-water-gap",
+   "performers": [
+    "del-water-gap"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:mariah-the-scientist",
+   "name": "Mariah the Scientist",
+   "key": "mariah-the-scientist",
+   "performers": [
+    "mariah-the-scientist"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:katseye",
+   "name": "KATSEYE",
+   "key": "katseye",
+   "performers": [
+    "katseye"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:lorde",
+   "name": "Lorde",
+   "key": "lorde",
+   "performers": [
+    "lorde"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:jimmyboy",
+   "name": "Jimmyboy",
+   "key": "jimmyboy",
+   "performers": [
+    "jimmyboy"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:radio-free-alice",
+   "name": "Radio Free Alice",
+   "key": "radio-free-alice",
+   "performers": [
+    "radio-free-alice"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:wisp",
+   "name": "Wisp",
+   "key": "wisp",
+   "performers": [
+    "wisp"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:2hollis",
+   "name": "2hollis",
+   "key": "2hollis",
+   "performers": [
+    "2hollis"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:wet-leg",
+   "name": "Wet Leg",
+   "key": "wet-leg",
+   "performers": [
+    "wet-leg"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:stray-kids",
+   "name": "Stray Kids",
+   "key": "stray-kids",
+   "performers": [
+    "stray-kids"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:evening-elephants",
+   "name": "Evening Elephants",
+   "key": "evening-elephants",
+   "performers": [
+    "evening-elephants"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:lexa-gates",
+   "name": "Lexa Gates",
+   "key": "lexa-gates",
+   "performers": [
+    "lexa-gates"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:slayyyter",
+   "name": "Slayyyter",
+   "key": "slayyyter",
+   "performers": [
+    "slayyyter"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:holly-humberstone",
+   "name": "Holly Humberstone",
+   "key": "holly-humberstone",
+   "performers": [
+    "holly-humberstone"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:geese",
+   "name": "Geese",
+   "key": "geese",
+   "performers": [
+    "geese"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:dominic-fike",
+   "name": "Dominic Fike",
+   "key": "dominic-fike",
+   "performers": [
+    "dominic-fike"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:a-ap-rocky",
+   "name": "A$AP Rocky",
+   "key": "a-ap-rocky",
+   "performers": [
+    "a-ap-rocky"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:the-backfires",
+   "name": "The Backfires",
+   "key": "the-backfires",
+   "performers": [
+    "the-backfires"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:absolutely",
+   "name": "Absolutely",
+   "key": "absolutely",
+   "performers": [
+    "absolutely"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:king-princess",
+   "name": "King Princess",
+   "key": "king-princess",
+   "performers": [
+    "king-princess"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:the-dare",
+   "name": "The Dare",
+   "key": "the-dare",
+   "performers": [
+    "the-dare"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:pierce-the-veil",
+   "name": "Pierce the Veil",
+   "key": "pierce-the-veil",
+   "performers": [
+    "pierce-the-veil"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:baby-keem",
+   "name": "Baby Keem",
+   "key": "baby-keem",
+   "performers": [
+    "baby-keem"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:chanpan",
+   "name": "Chanpan",
+   "key": "chanpan",
+   "performers": [
+    "chanpan"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:flowerovlove",
+   "name": "Flowerovlove",
+   "key": "flowerovlove",
+   "performers": [
+    "flowerovlove"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:spacey-jane",
+   "name": "Spacey Jane",
+   "key": "spacey-jane",
+   "performers": [
+    "spacey-jane"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:ravyn-lenae",
+   "name": "Ravyn Lenae",
+   "key": "ravyn-lenae",
+   "performers": [
+    "ravyn-lenae"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:hemlocke-springs",
+   "name": "Hemlocke Springs",
+   "key": "hemlocke-springs",
+   "performers": [
+    "hemlocke-springs"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:rachel-chinouriri",
+   "name": "Rachel Chinouriri",
+   "key": "rachel-chinouriri",
+   "performers": [
+    "rachel-chinouriri"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:japanese-breakfast",
+   "name": "Japanese Breakfast",
+   "key": "japanese-breakfast",
+   "performers": [
+    "japanese-breakfast"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:blood-orange",
+   "name": "Blood Orange",
+   "key": "blood-orange",
+   "performers": [
+    "blood-orange"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:clipse",
+   "name": "Clipse",
+   "key": "clipse",
+   "performers": [
+    "clipse"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:jennie",
+   "name": "Jennie",
+   "key": "jennie",
+   "performers": [
+    "jennie"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:kids-rock-for-kids",
+   "name": "Kids Rock for Kids",
+   "key": "kids-rock-for-kids",
+   "performers": [
+    "kids-rock-for-kids"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:old-mervs",
+   "name": "Old Mervs",
+   "key": "old-mervs",
+   "performers": [
+    "old-mervs"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:confidence-man",
+   "name": "Confidence Man",
+   "key": "confidence-man",
+   "performers": [
+    "confidence-man"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:arcy-drive",
+   "name": "Arcy Drive",
+   "key": "arcy-drive",
+   "performers": [
+    "arcy-drive"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:turnover",
+   "name": "Turnover",
+   "key": "turnover",
+   "performers": [
+    "turnover"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:the-beths",
+   "name": "The Beths",
+   "key": "the-beths",
+   "performers": [
+    "the-beths"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:flipturn",
+   "name": "Flipturn",
+   "key": "flipturn",
+   "performers": [
+    "flipturn"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:jade-lemac",
+   "name": "Jade LeMac",
+   "key": "jade-lemac",
+   "performers": [
+    "jade-lemac"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:villanelle",
+   "name": "Villanelle",
+   "key": "villanelle",
+   "performers": [
+    "villanelle"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:midnight-generation",
+   "name": "Midnight Generation",
+   "key": "midnight-generation",
+   "performers": [
+    "midnight-generation"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:jane-remover",
+   "name": "Jane Remover",
+   "key": "jane-remover",
+   "performers": [
+    "jane-remover"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:snow-strippers",
+   "name": "Snow Strippers",
+   "key": "snow-strippers",
+   "performers": [
+    "snow-strippers"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:thee-sacred-souls",
+   "name": "Thee Sacred Souls",
+   "key": "thee-sacred-souls",
+   "performers": [
+    "thee-sacred-souls"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:school-of-rock-new-york",
+   "name": "School of Rock New York",
+   "key": "school-of-rock-new-york",
+   "performers": [
+    "school-of-rock-new-york"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:hannah-jadagu",
+   "name": "Hannah Jadagu",
+   "key": "hannah-jadagu",
+   "performers": [
+    "hannah-jadagu"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:after",
+   "name": "After",
+   "key": "after",
+   "performers": [
+    "after"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:between-friends",
+   "name": "Between Friends",
+   "key": "between-friends",
+   "performers": [
+    "between-friends"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:fcukers",
+   "name": "Fcukers",
+   "key": "fcukers",
+   "performers": [
+    "fcukers"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:khamari",
+   "name": "Khamari",
+   "key": "khamari",
+   "performers": [
+    "khamari"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:hot-mulligan",
+   "name": "Hot Mulligan",
+   "key": "hot-mulligan",
+   "performers": [
+    "hot-mulligan"
+   ]
+  },
+  {
+   "id": "governors-ball-2026:freddie-gibbs-and-the-alchemist",
+   "name": "Freddie Gibbs & The Alchemist",
+   "key": "freddie-gibbs-and-the-alchemist",
+   "performers": [
+    "freddie-gibbs-and-the-alchemist"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "governors-ball-2026:d1:govballnyc:1200:school-of-rock-queens",
+   "artistId": "governors-ball-2026:school-of-rock-queens",
+   "day": 1,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "governors-ball-2026:d1:govballnyc:1300:whatmore",
+   "artistId": "governors-ball-2026:whatmore",
+   "day": 1,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "governors-ball-2026:d1:govballnyc:1400:audrey-hobert",
+   "artistId": "governors-ball-2026:audrey-hobert",
+   "day": 1,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "14:00",
+   "end": "14:30"
+  },
+  {
+   "id": "governors-ball-2026:d1:govballnyc:1515:del-water-gap",
+   "artistId": "governors-ball-2026:del-water-gap",
+   "day": 1,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "governors-ball-2026:d1:govballnyc:1645:mariah-the-scientist",
+   "artistId": "governors-ball-2026:mariah-the-scientist",
+   "day": 1,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "governors-ball-2026:d1:govballnyc:1835:katseye",
+   "artistId": "governors-ball-2026:katseye",
+   "day": 1,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "18:35",
+   "end": "19:30"
+  },
+  {
+   "id": "governors-ball-2026:d1:govballnyc:2030:lorde",
+   "artistId": "governors-ball-2026:lorde",
+   "day": 1,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "governors-ball-2026:d2:govballnyc:1200:jimmyboy",
+   "artistId": "governors-ball-2026:jimmyboy",
+   "day": 2,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "governors-ball-2026:d2:govballnyc:1300:radio-free-alice",
+   "artistId": "governors-ball-2026:radio-free-alice",
+   "day": 2,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "governors-ball-2026:d2:govballnyc:1400:wisp",
+   "artistId": "governors-ball-2026:wisp",
+   "day": 2,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "14:00",
+   "end": "14:30"
+  },
+  {
+   "id": "governors-ball-2026:d2:govballnyc:1515:2hollis",
+   "artistId": "governors-ball-2026:2hollis",
+   "day": 2,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "15:15",
+   "end": "15:55"
+  },
+  {
+   "id": "governors-ball-2026:d2:govballnyc:1645:wet-leg",
+   "artistId": "governors-ball-2026:wet-leg",
+   "day": 2,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "governors-ball-2026:d2:govballnyc:1815:stray-kids",
+   "artistId": "governors-ball-2026:stray-kids",
+   "day": 2,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "governors-ball-2026:d3:govballnyc:1125:evening-elephants",
+   "artistId": "governors-ball-2026:evening-elephants",
+   "day": 3,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "11:25",
+   "end": "11:55"
+  },
+  {
+   "id": "governors-ball-2026:d3:govballnyc:1230:lexa-gates",
+   "artistId": "governors-ball-2026:lexa-gates",
+   "day": 3,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "governors-ball-2026:d3:govballnyc:1345:slayyyter",
+   "artistId": "governors-ball-2026:slayyyter",
+   "day": 3,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "governors-ball-2026:d3:govballnyc:1515:holly-humberstone",
+   "artistId": "governors-ball-2026:holly-humberstone",
+   "day": 3,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "governors-ball-2026:d3:govballnyc:1645:geese",
+   "artistId": "governors-ball-2026:geese",
+   "day": 3,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "governors-ball-2026:d3:govballnyc:1845:dominic-fike",
+   "artistId": "governors-ball-2026:dominic-fike",
+   "day": 3,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "governors-ball-2026:d3:govballnyc:2045:a-ap-rocky",
+   "artistId": "governors-ball-2026:a-ap-rocky",
+   "day": 3,
+   "stageId": "governors-ball-2026:govballnyc",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "governors-ball-2026:d1:snapchat-stage:1230:the-backfires",
+   "artistId": "governors-ball-2026:the-backfires",
+   "day": 1,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "governors-ball-2026:d1:snapchat-stage:1330:absolutely",
+   "artistId": "governors-ball-2026:absolutely",
+   "day": 1,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "governors-ball-2026:d1:snapchat-stage:1430:king-princess",
+   "artistId": "governors-ball-2026:king-princess",
+   "day": 1,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "governors-ball-2026:d1:snapchat-stage:1600:the-dare",
+   "artistId": "governors-ball-2026:the-dare",
+   "day": 1,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "governors-ball-2026:d1:snapchat-stage:1730:pierce-the-veil",
+   "artistId": "governors-ball-2026:pierce-the-veil",
+   "day": 1,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "governors-ball-2026:d1:snapchat-stage:1930:baby-keem",
+   "artistId": "governors-ball-2026:baby-keem",
+   "day": 1,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "governors-ball-2026:d2:snapchat-stage:1230:chanpan",
+   "artistId": "governors-ball-2026:chanpan",
+   "day": 2,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "governors-ball-2026:d2:snapchat-stage:1330:flowerovlove",
+   "artistId": "governors-ball-2026:flowerovlove",
+   "day": 2,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "governors-ball-2026:d2:snapchat-stage:1430:spacey-jane",
+   "artistId": "governors-ball-2026:spacey-jane",
+   "day": 2,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "governors-ball-2026:d2:snapchat-stage:1600:ravyn-lenae",
+   "artistId": "governors-ball-2026:ravyn-lenae",
+   "day": 2,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "governors-ball-2026:d2:snapchat-stage:1730:major-lazer",
+   "artistId": "governors-ball-2026:major-lazer",
+   "day": 2,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "governors-ball-2026:d3:snapchat-stage:1155:hemlocke-springs",
+   "artistId": "governors-ball-2026:hemlocke-springs",
+   "day": 3,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "11:55",
+   "end": "12:30"
+  },
+  {
+   "id": "governors-ball-2026:d3:snapchat-stage:1300:rachel-chinouriri",
+   "artistId": "governors-ball-2026:rachel-chinouriri",
+   "day": 3,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "governors-ball-2026:d3:snapchat-stage:1430:japanese-breakfast",
+   "artistId": "governors-ball-2026:japanese-breakfast",
+   "day": 3,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "governors-ball-2026:d3:snapchat-stage:1600:blood-orange",
+   "artistId": "governors-ball-2026:blood-orange",
+   "day": 3,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "governors-ball-2026:d3:snapchat-stage:1745:clipse",
+   "artistId": "governors-ball-2026:clipse",
+   "day": 3,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "governors-ball-2026:d3:snapchat-stage:1945:jennie",
+   "artistId": "governors-ball-2026:jennie",
+   "day": 3,
+   "stageId": "governors-ball-2026:snapchat-stage",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "governors-ball-2026:d1:the-grove:1215:kids-rock-for-kids",
+   "artistId": "governors-ball-2026:kids-rock-for-kids",
+   "day": 1,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "12:15",
+   "end": "12:45"
+  },
+  {
+   "id": "governors-ball-2026:d1:the-grove:1315:old-mervs",
+   "artistId": "governors-ball-2026:old-mervs",
+   "day": 1,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "governors-ball-2026:d1:the-grove:1415:confidence-man",
+   "artistId": "governors-ball-2026:confidence-man",
+   "day": 1,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "governors-ball-2026:d1:the-grove:1530:arcy-drive",
+   "artistId": "governors-ball-2026:arcy-drive",
+   "day": 1,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "governors-ball-2026:d1:the-grove:1645:turnover",
+   "artistId": "governors-ball-2026:turnover",
+   "day": 1,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "governors-ball-2026:d1:the-grove:1800:the-beths",
+   "artistId": "governors-ball-2026:the-beths",
+   "day": 1,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "governors-ball-2026:d1:the-grove:1930:flipturn",
+   "artistId": "governors-ball-2026:flipturn",
+   "day": 1,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "governors-ball-2026:d2:the-grove:1215:jade-lemac",
+   "artistId": "governors-ball-2026:jade-lemac",
+   "day": 2,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "12:15",
+   "end": "12:45"
+  },
+  {
+   "id": "governors-ball-2026:d2:the-grove:1315:villanelle",
+   "artistId": "governors-ball-2026:villanelle",
+   "day": 2,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "governors-ball-2026:d2:the-grove:1415:midnight-generation",
+   "artistId": "governors-ball-2026:midnight-generation",
+   "day": 2,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "governors-ball-2026:d2:the-grove:1550:jane-remover",
+   "artistId": "governors-ball-2026:jane-remover",
+   "day": 2,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "15:50",
+   "end": "16:30"
+  },
+  {
+   "id": "governors-ball-2026:d2:the-grove:1650:snow-strippers",
+   "artistId": "governors-ball-2026:snow-strippers",
+   "day": 2,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "16:50",
+   "end": "17:35"
+  },
+  {
+   "id": "governors-ball-2026:d2:the-grove:1800:thee-sacred-souls",
+   "artistId": "governors-ball-2026:thee-sacred-souls",
+   "day": 2,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "governors-ball-2026:d3:the-grove:1130:school-of-rock-new-york",
+   "artistId": "governors-ball-2026:school-of-rock-new-york",
+   "day": 3,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "11:30",
+   "end": "12:00"
+  },
+  {
+   "id": "governors-ball-2026:d3:the-grove:1230:hannah-jadagu",
+   "artistId": "governors-ball-2026:hannah-jadagu",
+   "day": 3,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "governors-ball-2026:d3:the-grove:1330:after",
+   "artistId": "governors-ball-2026:after",
+   "day": 3,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "governors-ball-2026:d3:the-grove:1430:between-friends",
+   "artistId": "governors-ball-2026:between-friends",
+   "day": 3,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "governors-ball-2026:d3:the-grove:1545:fcukers",
+   "artistId": "governors-ball-2026:fcukers",
+   "day": 3,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "governors-ball-2026:d3:the-grove:1700:khamari",
+   "artistId": "governors-ball-2026:khamari",
+   "day": 3,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "governors-ball-2026:d3:the-grove:1815:hot-mulligan",
+   "artistId": "governors-ball-2026:hot-mulligan",
+   "day": 3,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "governors-ball-2026:d3:the-grove:1945:freddie-gibbs-and-the-alchemist",
+   "artistId": "governors-ball-2026:freddie-gibbs-and-the-alchemist",
+   "day": 3,
+   "stageId": "governors-ball-2026:the-grove",
+   "start": "19:45",
+   "end": "20:45"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "live_dataset",
+  "dataset": {
+   "registryId": "governors-ball-2026",
+   "file": "data/festivals/governors-ball-2026.js",
+   "sha256": "fff5cb02f78e2ce2ef430e35424c5cd53c37ef9001a2f0891a5ed4e18f8b01ee"
+  },
+  "sources": {
+   "scheduleSource": {
+    "url": "https://governorsballmusicfestival.com/schedule",
+    "observedAt": "2026-08-28",
+    "official": true
+   }
+  },
+  "sourceComments": [
+   "// SOURCE lineup + set times: official daily schedule graphics,",
+   "//   governorsballmusicfestival.com/schedule (GB26-Schedule-Friday / -Sat-06.06-V2 /",
+   "//   -Sun-06.06A-WEB), accessed 2026-08-28.",
+   "// SOURCE hours: gates 11:30am, close 10pm — support.govball.com \"What are the dates &",
+   "//   hours of Gov Ball?\".",
+   "// SOURCE Unisphere position: OpenStreetMap."
+  ],
+  "captures": [
+   {
+    "page": "dataset",
+    "file": "data/festivals/governors-ball-2026.js",
+    "registryId": "governors-ball-2026",
+    "sha256": "fff5cb02f78e2ce2ef430e35424c5cd53c37ef9001a2f0891a5ed4e18f8b01ee"
+   }
+  ]
+ }
+}

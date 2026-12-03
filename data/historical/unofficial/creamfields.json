@@ -173,5 +173,31 @@
         "Sunday"
       ]
     ]
+  },
+  "creamfields-2026": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2026",
+    "year": 2026,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-08-27",
+        "Thursday"
+      ],
+      [
+        "2026-08-28",
+        "Friday"
+      ],
+      [
+        "2026-08-29",
+        "Saturday"
+      ],
+      [
+        "2026-08-30",
+        "Sunday"
+      ]
+    ]
   }
 }

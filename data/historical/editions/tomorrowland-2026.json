@@ -1,0 +1,8739 @@
+{
+ "id": "tomorrowland-2026",
+ "festivalId": "tomorrowland",
+ "name": "Tomorrowland 2026",
+ "year": 2026,
+ "timezone": "Europe/Brussels",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-07-17",
+   "label": "Weekend 1 · Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-07-18",
+   "label": "Weekend 1 · Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-07-19",
+   "label": "Weekend 1 · Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2026-07-24",
+   "label": "Weekend 2 · Friday"
+  },
+  {
+   "day": 5,
+   "date": "2026-07-25",
+   "label": "Weekend 2 · Saturday"
+  },
+  {
+   "day": 6,
+   "date": "2026-07-26",
+   "label": "Weekend 2 · Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "tomorrowland-2026:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "tomorrowland-2026:freedom-by-bud",
+   "name": "Freedom by Bud"
+  },
+  {
+   "id": "tomorrowland-2026:the-rose-garden",
+   "name": "The Rose Garden"
+  },
+  {
+   "id": "tomorrowland-2026:elixir",
+   "name": "Elixir"
+  },
+  {
+   "id": "tomorrowland-2026:cage",
+   "name": "Cage"
+  },
+  {
+   "id": "tomorrowland-2026:the-rave-cave",
+   "name": "The Rave Cave"
+  },
+  {
+   "id": "tomorrowland-2026:planaxis",
+   "name": "Planaxis"
+  },
+  {
+   "id": "tomorrowland-2026:melodia-by-corona",
+   "name": "Melodia by Corona"
+  },
+  {
+   "id": "tomorrowland-2026:atmosphere",
+   "name": "Atmosphere"
+  },
+  {
+   "id": "tomorrowland-2026:core",
+   "name": "Core"
+  },
+  {
+   "id": "tomorrowland-2026:crystal-garden",
+   "name": "Crystal Garden"
+  },
+  {
+   "id": "tomorrowland-2026:the-library",
+   "name": "The Library"
+  },
+  {
+   "id": "tomorrowland-2026:rise",
+   "name": "Rise"
+  },
+  {
+   "id": "tomorrowland-2026:moose-bar",
+   "name": "Moose Bar"
+  },
+  {
+   "id": "tomorrowland-2026:house-of-fortune-by-jbl",
+   "name": "House of Fortune by JBL"
+  }
+ ],
+ "artists": [
+  {
+   "id": "tomorrowland-2026:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
+   "performers": [
+    "bassjackers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:chainsmokers",
+   "name": "Chainsmokers",
+   "key": "chainsmokers",
+   "performers": [
+    "chainsmokers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:henri-pfr",
+   "name": "Henri PFR",
+   "key": "henri-pfr",
+   "performers": [
+    "henri-pfr"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:marlon-hoffstadt",
+   "name": "Marlon Hoffstadt",
+   "key": "marlon-hoffstadt",
+   "performers": [
+    "marlon-hoffstadt"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mattn",
+   "name": "MATTN",
+   "key": "mattn",
+   "performers": [
+    "mattn"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mc-stretch",
+   "name": "MC STRETCH",
+   "key": "mc-stretch",
+   "performers": [
+    "mc-stretch"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nervo",
+   "name": "NERVO",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:novah",
+   "name": "NOVAH",
+   "key": "novah",
+   "performers": [
+    "novah"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sebastian-ingrosso",
+   "name": "Sebastian Ingrosso",
+   "key": "sebastian-ingrosso",
+   "performers": [
+    "sebastian-ingrosso"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:mainstage"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:holy-priest",
+   "name": "Holy Priest",
+   "key": "holy-priest",
+   "performers": [
+    "holy-priest"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:max-styler",
+   "name": "Max Styler",
+   "key": "max-styler",
+   "performers": [
+    "max-styler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mind-against",
+   "name": "Mind Against",
+   "key": "mind-against",
+   "performers": [
+    "mind-against"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rose-ringed",
+   "name": "Rose Ringed",
+   "key": "rose-ringed",
+   "performers": [
+    "rose-ringed"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:semsei",
+   "name": "Semsei",
+   "key": "semsei",
+   "performers": [
+    "semsei"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:a-little-sound",
+   "name": "A Little Sound",
+   "key": "a-little-sound",
+   "performers": [
+    "a-little-sound"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:aeon-mode",
+   "name": "Aeon Mode",
+   "key": "aeon-mode",
+   "performers": [
+    "aeon-mode"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:blooom-b2b-sudley",
+   "name": "Blooom b2b Sudley",
+   "key": "blooom-b2b-sudley",
+   "performers": [
+    "blooom",
+    "sudley"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:camo-and-krooked",
+   "name": "Camo & Krooked",
+   "key": "camo-and-krooked",
+   "performers": [
+    "camo-and-krooked"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kanine",
+   "name": "Kanine",
+   "key": "kanine",
+   "performers": [
+    "kanine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mae-lien",
+   "name": "MAE.LIEN",
+   "key": "mae-lien",
+   "performers": [
+    "mae-lien"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:murdock",
+   "name": "Murdock",
+   "key": "murdock",
+   "performers": [
+    "murdock"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:primate",
+   "name": "Primate",
+   "key": "primate",
+   "performers": [
+    "primate"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:stoog3s",
+   "name": "STOOG3S",
+   "key": "stoog3s",
+   "performers": [
+    "stoog3s"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:audiowave",
+   "name": "Audiowave",
+   "key": "audiowave",
+   "performers": [
+    "audiowave"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:flavour-drop",
+   "name": "Flavour Drop",
+   "key": "flavour-drop",
+   "performers": [
+    "flavour-drop"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:high-grade-sound",
+   "name": "High Grade Sound",
+   "key": "high-grade-sound",
+   "performers": [
+    "high-grade-sound"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mc-rim",
+   "name": "MC RIM",
+   "key": "mc-rim",
+   "performers": [
+    "mc-rim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:milinguap",
+   "name": "Milinguap",
+   "key": "milinguap",
+   "performers": [
+    "milinguap"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:monsieur",
+   "name": "Monsieur",
+   "key": "monsieur",
+   "performers": [
+    "monsieur"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nona-van-braeckel",
+   "name": "Nona Van Braeckel",
+   "key": "nona-van-braeckel",
+   "performers": [
+    "nona-van-braeckel"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rick-and-james-80-s-party",
+   "name": "Rick & James 80's Party",
+   "key": "rick-and-james-80-s-party",
+   "performers": [
+    "rick-and-james-80-s-party"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:soul-shakers",
+   "name": "Soul Shakers",
+   "key": "soul-shakers",
+   "performers": [
+    "soul-shakers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tola-og",
+   "name": "Tola OG",
+   "key": "tola-og",
+   "performers": [
+    "tola-og"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:unregular",
+   "name": "Unregular",
+   "key": "unregular",
+   "performers": [
+    "unregular"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dither",
+   "name": "DITHER",
+   "key": "dither",
+   "performers": [
+    "dither"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:elmefti",
+   "name": "elMefti",
+   "key": "elmefti",
+   "performers": [
+    "elmefti"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:gpf-b2b-dr-donk",
+   "name": "GPF b2b DR DONK",
+   "key": "gpf-b2b-dr-donk",
+   "performers": [
+    "gpf",
+    "dr-donk"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lolalita-b2b-brennt",
+   "name": "LOLALITA b2b BRENNT",
+   "key": "lolalita-b2b-brennt",
+   "performers": [
+    "lolalita",
+    "brennt"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lunakorpz",
+   "name": "LUNAKORPZ",
+   "key": "lunakorpz",
+   "performers": [
+    "lunakorpz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mind-compressor",
+   "name": "MIND COMPRESSOR",
+   "key": "mind-compressor",
+   "performers": [
+    "mind-compressor"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rayzen",
+   "name": "RAYZEN",
+   "key": "rayzen",
+   "performers": [
+    "rayzen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sacha-malice",
+   "name": "Sacha Malice",
+   "key": "sacha-malice",
+   "performers": [
+    "sacha-malice"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sandy-warez-b2b-revenja",
+   "name": "SANDY WAREZ b2b REVENJA",
+   "key": "sandy-warez-b2b-revenja",
+   "performers": [
+    "sandy-warez",
+    "revenja"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:vernex-b2b-nrki",
+   "name": "VERNEX b2b NRKi",
+   "key": "vernex-b2b-nrki",
+   "performers": [
+    "vernex",
+    "nrki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:von-bikrav",
+   "name": "VON BIKRÄV",
+   "key": "von-bikrav",
+   "performers": [
+    "von-bikrav"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ben-malone",
+   "name": "Ben Malone",
+   "key": "ben-malone",
+   "performers": [
+    "ben-malone"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:zuke",
+   "name": "ZUKE",
+   "key": "zuke",
+   "performers": [
+    "zuke"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cyborg-18",
+   "name": "Cyborg-18",
+   "key": "cyborg-18",
+   "performers": [
+    "cyborg-18"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:fabio-fusco",
+   "name": "Fabio Fusco",
+   "key": "fabio-fusco",
+   "performers": [
+    "fabio-fusco"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:firaga",
+   "name": "Firaga",
+   "key": "firaga",
+   "performers": [
+    "firaga"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hi-profile",
+   "name": "Hi Profile",
+   "key": "hi-profile",
+   "performers": [
+    "hi-profile"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:john-oo-fleming",
+   "name": "John OO Fleming",
+   "key": "john-oo-fleming",
+   "performers": [
+    "john-oo-fleming"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mad-maxx",
+   "name": "Mad Maxx",
+   "key": "mad-maxx",
+   "performers": [
+    "mad-maxx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:neelix",
+   "name": "Neelix",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:omiki",
+   "name": "Omiki",
+   "key": "omiki",
+   "performers": [
+    "omiki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:somnia",
+   "name": "Somnia",
+   "key": "somnia",
+   "performers": [
+    "somnia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:trip-tamine",
+   "name": "Trip-Tamine",
+   "key": "trip-tamine",
+   "performers": [
+    "trip-tamine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:yannick-thiry",
+   "name": "Yannick Thiry",
+   "key": "yannick-thiry",
+   "performers": [
+    "yannick-thiry"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:awen",
+   "name": "AWEN",
+   "key": "awen",
+   "performers": [
+    "awen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:da-capo-b2b-caiiro-b2b-enoo-napa",
+   "name": "Da Capo b2b Caiiro b2b Enoo Napa",
+   "key": "da-capo-b2b-caiiro-b2b-enoo-napa",
+   "performers": [
+    "da-capo",
+    "caiiro",
+    "enoo-napa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:danni-gato",
+   "name": "Danni Gato",
+   "key": "danni-gato",
+   "performers": [
+    "danni-gato"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:isa-roos",
+   "name": "Isa Roos",
+   "key": "isa-roos",
+   "performers": [
+    "isa-roos"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lerato-tsotetsi",
+   "name": "Lerato Tsotetsi",
+   "key": "lerato-tsotetsi",
+   "performers": [
+    "lerato-tsotetsi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rosey-gold",
+   "name": "Rosey Gold",
+   "key": "rosey-gold",
+   "performers": [
+    "rosey-gold"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:thakzin",
+   "name": "Thakzin",
+   "key": "thakzin",
+   "performers": [
+    "thakzin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:vanco",
+   "name": "Vanco",
+   "key": "vanco",
+   "performers": [
+    "vanco"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bisoux",
+   "name": "Bisoux",
+   "key": "bisoux",
+   "performers": [
+    "bisoux"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:carv",
+   "name": "CARV",
+   "key": "carv",
+   "performers": [
+    "carv"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kuko",
+   "name": "KUKO",
+   "key": "kuko",
+   "performers": [
+    "kuko"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mandy-b2b-negitiv",
+   "name": "MANDY b2b Negitiv",
+   "key": "mandy-b2b-negitiv",
+   "performers": [
+    "mandy",
+    "negitiv"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nico-moreno",
+   "name": "Nico Moreno",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:atmosphere"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:peterblue",
+   "name": "Peterblue",
+   "key": "peterblue",
+   "performers": [
+    "peterblue"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:row1",
+   "name": "ROW1",
+   "key": "row1",
+   "performers": [
+    "row1"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:atmosphere"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bibi-seck",
+   "name": "Bibi Seck",
+   "key": "bibi-seck",
+   "performers": [
+    "bibi-seck"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:eileen",
+   "name": "Eileen",
+   "key": "eileen",
+   "performers": [
+    "eileen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kenny-montana-b2b-john-noseda",
+   "name": "Kenny Montana B2B John Noseda",
+   "key": "kenny-montana-b2b-john-noseda",
+   "performers": [
+    "kenny-montana",
+    "john-noseda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:modeselektor-dj-set",
+   "name": "Modeselektor (DJ-set)",
+   "key": "modeselektor-dj-set",
+   "performers": [
+    "modeselektor-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sally-c",
+   "name": "Sally C",
+   "key": "sally-c",
+   "performers": [
+    "sally-c"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sasha-b2b-young-marco",
+   "name": "Sasha B2B Young Marco",
+   "key": "sasha-b2b-young-marco",
+   "performers": [
+    "sasha",
+    "young-marco"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:eridu",
+   "name": "Eridu",
+   "key": "eridu",
+   "performers": [
+    "eridu"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:marsolo",
+   "name": "Marsolo",
+   "key": "marsolo",
+   "performers": [
+    "marsolo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:artbat",
+   "name": "Artbat",
+   "key": "artbat",
+   "performers": [
+    "artbat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-sally",
+   "name": "DJ Sally",
+   "key": "dj-sally",
+   "performers": [
+    "dj-sally"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hardwell-b2b-sub-zero-project",
+   "name": "Hardwell b2b Sub Zero Project",
+   "key": "hardwell-b2b-sub-zero-project",
+   "performers": [
+    "hardwell",
+    "sub-zero-project"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:magik",
+   "name": "MagiK",
+   "key": "magik",
+   "performers": [
+    "magik"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:manuals",
+   "name": "Manuals",
+   "key": "manuals",
+   "performers": [
+    "manuals"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mike-williams",
+   "name": "Mike Williams",
+   "key": "mike-williams",
+   "performers": [
+    "mike-williams"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ofenbach",
+   "name": "Ofenbach",
+   "key": "ofenbach",
+   "performers": [
+    "ofenbach"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sam-feldt",
+   "name": "Sam Feldt",
+   "key": "sam-feldt",
+   "performers": [
+    "sam-feldt"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tomas-grey",
+   "name": "Tomas Grey",
+   "key": "tomas-grey",
+   "performers": [
+    "tomas-grey"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:whisnu-santika",
+   "name": "Whisnu Santika",
+   "key": "whisnu-santika",
+   "performers": [
+    "whisnu-santika"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:halo",
+   "name": "HALŌ",
+   "key": "halo",
+   "performers": [
+    "halo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:john-newman",
+   "name": "John Newman",
+   "key": "john-newman",
+   "performers": [
+    "john-newman"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:merow",
+   "name": "Merow",
+   "key": "merow",
+   "performers": [
+    "merow"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:omdat-het-kan-and-average-rob",
+   "name": "Omdat Het Kan & Average Rob",
+   "key": "omdat-het-kan-and-average-rob",
+   "performers": [
+    "omdat-het-kan-and-average-rob"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:stephani-b",
+   "name": "Stephani B",
+   "key": "stephani-b",
+   "performers": [
+    "stephani-b"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dave-lambert",
+   "name": "Dave Lambert",
+   "key": "dave-lambert",
+   "performers": [
+    "dave-lambert"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:luna-and-lenthe",
+   "name": "Luna & Lenthe",
+   "key": "luna-and-lenthe",
+   "performers": [
+    "luna-and-lenthe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:meduza3",
+   "name": "Meduza³",
+   "key": "meduza3",
+   "performers": [
+    "meduza3"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:plastik-funk-b2b-olympe",
+   "name": "Plastik Funk b2b Olympe",
+   "key": "plastik-funk-b2b-olympe",
+   "performers": [
+    "plastik-funk",
+    "olympe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:space-92",
+   "name": "Space 92",
+   "key": "space-92",
+   "performers": [
+    "space-92"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:symphony-of-unity",
+   "name": "Symphony Of Unity",
+   "key": "symphony-of-unity",
+   "performers": [
+    "symphony-of-unity"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:blvckprint",
+   "name": "Blvckprint",
+   "key": "blvckprint",
+   "performers": [
+    "blvckprint"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bonzai-all-stars",
+   "name": "Bonzai All Stars",
+   "key": "bonzai-all-stars",
+   "performers": [
+    "bonzai-all-stars"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-furax",
+   "name": "DJ Furax",
+   "key": "dj-furax",
+   "performers": [
+    "dj-furax"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-ghost",
+   "name": "DJ Ghost",
+   "key": "dj-ghost",
+   "performers": [
+    "dj-ghost"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:franky-kloeck",
+   "name": "Franky Kloeck",
+   "key": "franky-kloeck",
+   "performers": [
+    "franky-kloeck"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:funkhauser",
+   "name": "Funkhauser",
+   "key": "funkhauser",
+   "performers": [
+    "funkhauser"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    },
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:greg-s",
+   "name": "Greg S.",
+   "key": "greg-s",
+   "performers": [
+    "greg-s"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jan-vervloet",
+   "name": "Jan Vervloet",
+   "key": "jan-vervloet",
+   "performers": [
+    "jan-vervloet"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jente-b2b-neall",
+   "name": "Jente b2b Neall",
+   "key": "jente-b2b-neall",
+   "performers": [
+    "jente",
+    "neall"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:just-k",
+   "name": "Just-K",
+   "key": "just-k",
+   "performers": [
+    "just-k"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mc-pyro",
+   "name": "MC Pyro",
+   "key": "mc-pyro",
+   "performers": [
+    "mc-pyro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:phi-phi",
+   "name": "Phi Phi",
+   "key": "phi-phi",
+   "performers": [
+    "phi-phi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:push",
+   "name": "Push",
+   "key": "push",
+   "performers": [
+    "push"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:x-tof",
+   "name": "X-Tof",
+   "key": "x-tof",
+   "performers": [
+    "x-tof"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:afrolosjes-soundsystem",
+   "name": "Afrolosjes Soundsystem",
+   "key": "afrolosjes-soundsystem",
+   "performers": [
+    "afrolosjes-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ballantine-and-dieux-pere",
+   "name": "Ballantine & Dieux-Pére",
+   "key": "ballantine-and-dieux-pere",
+   "performers": [
+    "ballantine-and-dieux-pere"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:encore-soundsystem",
+   "name": "Encore Soundsystem",
+   "key": "encore-soundsystem",
+   "performers": [
+    "encore-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kurashi-soundsystem",
+   "name": "Kurashi Soundsystem",
+   "key": "kurashi-soundsystem",
+   "performers": [
+    "kurashi-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lordesius-and-anders",
+   "name": "Lordesius & Anders",
+   "key": "lordesius-and-anders",
+   "performers": [
+    "lordesius-and-anders"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mc-claudio",
+   "name": "MC Claudio",
+   "key": "mc-claudio",
+   "performers": [
+    "mc-claudio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:melviee",
+   "name": "MELVIEE",
+   "key": "melviee",
+   "performers": [
+    "melviee"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:pretty-girls-like-trap-music-soundsystem",
+   "name": "Pretty Girls Like Trap Music Soundsystem",
+   "key": "pretty-girls-like-trap-music-soundsystem",
+   "performers": [
+    "pretty-girls-like-trap-music-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rockefellababe",
+   "name": "Rockefellababe",
+   "key": "rockefellababe",
+   "performers": [
+    "rockefellababe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sojuju-and-julian-jermain",
+   "name": "sojuju & Julian Jermain",
+   "key": "sojuju-and-julian-jermain",
+   "performers": [
+    "sojuju-and-julian-jermain"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:steww-soundsystem",
+   "name": "Steww Soundsystem",
+   "key": "steww-soundsystem",
+   "performers": [
+    "steww-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:vunzige-deuntjes-soundsystem",
+   "name": "Vunzige Deuntjes Soundsystem",
+   "key": "vunzige-deuntjes-soundsystem",
+   "performers": [
+    "vunzige-deuntjes-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:wef",
+   "name": "WEF",
+   "key": "wef",
+   "performers": [
+    "wef"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:a-n-i",
+   "name": "A.N.I.",
+   "key": "a-n-i",
+   "performers": [
+    "a-n-i"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:byorn",
+   "name": "Byorn",
+   "key": "byorn",
+   "performers": [
+    "byorn"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dex-phase",
+   "name": "Dex phase",
+   "key": "dex-phase",
+   "performers": [
+    "dex-phase"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:luna-fields",
+   "name": "Luna Fields",
+   "key": "luna-fields",
+   "performers": [
+    "luna-fields"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:maike-depas",
+   "name": "Maike Depas",
+   "key": "maike-depas",
+   "performers": [
+    "maike-depas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:shl-mo",
+   "name": "Shlømo",
+   "key": "shl-mo",
+   "performers": [
+    "shl-mo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:vieze-asbak",
+   "name": "Vieze Asbak",
+   "key": "vieze-asbak",
+   "performers": [
+    "vieze-asbak"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:aghatixx",
+   "name": "Aghatixx",
+   "key": "aghatixx",
+   "performers": [
+    "aghatixx"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bobby-and-djenko",
+   "name": "Bobby & Djenko",
+   "key": "bobby-and-djenko",
+   "performers": [
+    "bobby-and-djenko"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:brits-and-boen",
+   "name": "Brits & Boen",
+   "key": "brits-and-boen",
+   "performers": [
+    "brits-and-boen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jonas-van-opstal",
+   "name": "Jonas van Opstal",
+   "key": "jonas-van-opstal",
+   "performers": [
+    "jonas-van-opstal"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:los-bomberos",
+   "name": "Los Bomberos",
+   "key": "los-bomberos",
+   "performers": [
+    "los-bomberos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:monta",
+   "name": "Monta",
+   "key": "monta",
+   "performers": [
+    "monta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:soulcity",
+   "name": "Soulcity",
+   "key": "soulcity",
+   "performers": [
+    "soulcity"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:the-spook",
+   "name": "The Spook",
+   "key": "the-spook",
+   "performers": [
+    "the-spook"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:vitucci",
+   "name": "Vitucci",
+   "key": "vitucci",
+   "performers": [
+    "vitucci"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ian-asher",
+   "name": "Ian Asher",
+   "key": "ian-asher",
+   "performers": [
+    "ian-asher"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lucas-and-steve",
+   "name": "Lucas & Steve",
+   "key": "lucas-and-steve",
+   "performers": [
+    "lucas-and-steve"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:planaxis"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:marnik",
+   "name": "Marnik",
+   "key": "marnik",
+   "performers": [
+    "marnik"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:arado",
+   "name": "Arado",
+   "key": "arado",
+   "performers": [
+    "arado"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:chinonegro",
+   "name": "Chinonegro",
+   "key": "chinonegro",
+   "performers": [
+    "chinonegro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:emiliano-demarco",
+   "name": "Emiliano Demarco",
+   "key": "emiliano-demarco",
+   "performers": [
+    "emiliano-demarco"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hermanos-inglesos",
+   "name": "Hermanos Inglesos",
+   "key": "hermanos-inglesos",
+   "performers": [
+    "hermanos-inglesos"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:idemi",
+   "name": "Idemi",
+   "key": "idemi",
+   "performers": [
+    "idemi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sam-shure",
+   "name": "Sam Shure",
+   "key": "sam-shure",
+   "performers": [
+    "sam-shure"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:twenty-six",
+   "name": "Twenty Six",
+   "key": "twenty-six",
+   "performers": [
+    "twenty-six"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:unread",
+   "name": "UNREAD",
+   "key": "unread",
+   "performers": [
+    "unread"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:block-and-crown",
+   "name": "Block & Crown",
+   "key": "block-and-crown",
+   "performers": [
+    "block-and-crown"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:diego-miranda",
+   "name": "Diego Miranda",
+   "key": "diego-miranda",
+   "performers": [
+    "diego-miranda"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dimitri-vangelis-and-wyman",
+   "name": "Dimitri Vangelis & Wyman",
+   "key": "dimitri-vangelis-and-wyman",
+   "performers": [
+    "dimitri-vangelis-and-wyman"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-nano",
+   "name": "Dj Nano",
+   "key": "dj-nano",
+   "performers": [
+    "dj-nano"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:encure-b2b-honey-gee",
+   "name": "Encure b2b Honey Gee",
+   "key": "encure-b2b-honey-gee",
+   "performers": [
+    "encure",
+    "honey-gee"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:joyse-b2b-ryan-spicer",
+   "name": "Joyse b2b Ryan Spicer",
+   "key": "joyse-b2b-ryan-spicer",
+   "performers": [
+    "joyse",
+    "ryan-spicer"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:matisse-and-sadko",
+   "name": "Matisse & Sadko",
+   "key": "matisse-and-sadko",
+   "performers": [
+    "matisse-and-sadko"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:will-sparks",
+   "name": "Will Sparks",
+   "key": "will-sparks",
+   "performers": [
+    "will-sparks"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:yves-v",
+   "name": "Yves V",
+   "key": "yves-v",
+   "performers": [
+    "yves-v"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:rise"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ben-klock",
+   "name": "Ben Klock",
+   "key": "ben-klock",
+   "performers": [
+    "ben-klock"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:biia-b2b-charlie-sparks",
+   "name": "BIIA b2b Charlie Sparks",
+   "key": "biia-b2b-charlie-sparks",
+   "performers": [
+    "biia",
+    "charlie-sparks"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:elli-acula",
+   "name": "Elli Acula",
+   "key": "elli-acula",
+   "performers": [
+    "elli-acula"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:estella-boersma",
+   "name": "Estella Boersma",
+   "key": "estella-boersma",
+   "performers": [
+    "estella-boersma"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:indira-paganotto",
+   "name": "Indira Paganotto",
+   "key": "indira-paganotto",
+   "performers": [
+    "indira-paganotto"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:atmosphere"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:interactive-noise",
+   "name": "Interactive Noise",
+   "key": "interactive-noise",
+   "performers": [
+    "interactive-noise"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:marhu",
+   "name": "Marhu",
+   "key": "marhu",
+   "performers": [
+    "marhu"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:reinier-zonneveld-live",
+   "name": "Reinier Zonneveld (live)",
+   "key": "reinier-zonneveld-live",
+   "performers": [
+    "reinier-zonneveld-live"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:antdot",
+   "name": "Antdot",
+   "key": "antdot",
+   "performers": [
+    "antdot"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:betical",
+   "name": "Betical",
+   "key": "betical",
+   "performers": [
+    "betical"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:capoon",
+   "name": "Capoon",
+   "key": "capoon",
+   "performers": [
+    "capoon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:curol",
+   "name": "Curol",
+   "key": "curol",
+   "performers": [
+    "curol"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dino-lenny",
+   "name": "Dino Lenny",
+   "key": "dino-lenny",
+   "performers": [
+    "dino-lenny"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:samm-b2b-ajna",
+   "name": "SAMM b2b Ajna",
+   "key": "samm-b2b-ajna",
+   "performers": [
+    "samm",
+    "ajna"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ben-hemsley",
+   "name": "Ben Hemsley",
+   "key": "ben-hemsley",
+   "performers": [
+    "ben-hemsley"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cici-daze",
+   "name": "Cici Daze",
+   "key": "cici-daze",
+   "performers": [
+    "cici-daze"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dali",
+   "name": "Dali",
+   "key": "dali",
+   "performers": [
+    "dali"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:morten-b2b-malaa",
+   "name": "Morten b2b Malaa",
+   "key": "morten-b2b-malaa",
+   "performers": [
+    "morten",
+    "malaa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nosi",
+   "name": "NOSI",
+   "key": "nosi",
+   "performers": [
+    "nosi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:agents-of-time",
+   "name": "Agents Of Time",
+   "key": "agents-of-time",
+   "performers": [
+    "agents-of-time"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:andromedik",
+   "name": "Andromedik",
+   "key": "andromedik",
+   "performers": [
+    "andromedik"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ciel",
+   "name": "CIEL.",
+   "key": "ciel",
+   "performers": [
+    "ciel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jazzy",
+   "name": "Jazzy",
+   "key": "jazzy",
+   "performers": [
+    "jazzy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:linska",
+   "name": "Linska",
+   "key": "linska",
+   "performers": [
+    "linska"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:marwan-dua",
+   "name": "Marwan Dua",
+   "key": "marwan-dua",
+   "performers": [
+    "marwan-dua"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:odymel",
+   "name": "Odymel",
+   "key": "odymel",
+   "performers": [
+    "odymel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jelle-dk",
+   "name": "Jelle DK",
+   "key": "jelle-dk",
+   "performers": [
+    "jelle-dk"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jeroen-visser",
+   "name": "Jeroen Visser",
+   "key": "jeroen-visser",
+   "performers": [
+    "jeroen-visser"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:fonsi-nieto",
+   "name": "Fonsi Nieto",
+   "key": "fonsi-nieto",
+   "performers": [
+    "fonsi-nieto"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:house-of-fortune-by-jbl"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mark-roma",
+   "name": "Mark Roma",
+   "key": "mark-roma",
+   "performers": [
+    "mark-roma"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "tomorrowland-2026:house-of-fortune-by-jbl"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:b-jones",
+   "name": "B Jones",
+   "key": "b-jones",
+   "performers": [
+    "b-jones"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kevin-de-vries",
+   "name": "Kevin de Vries",
+   "key": "kevin-de-vries",
+   "performers": [
+    "kevin-de-vries"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alok-rave-the-world",
+   "name": "ALOK: Rave The World",
+   "key": "alok-rave-the-world",
+   "performers": [
+    "alok-rave-the-world"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:arielle-free",
+   "name": "Arielle Free",
+   "key": "arielle-free",
+   "performers": [
+    "arielle-free"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-licious",
+   "name": "DJ Licious",
+   "key": "dj-licious",
+   "performers": [
+    "dj-licious"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jack-shore",
+   "name": "Jack Shore",
+   "key": "jack-shore",
+   "performers": [
+    "jack-shore"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:neon",
+   "name": "Neon",
+   "key": "neon",
+   "performers": [
+    "neon"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:pegassi",
+   "name": "Pegassi",
+   "key": "pegassi",
+   "performers": [
+    "pegassi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:adrenalize",
+   "name": "Adrenalize",
+   "key": "adrenalize",
+   "performers": [
+    "adrenalize"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:digital-madness",
+   "name": "Digital Madness",
+   "key": "digital-madness",
+   "performers": [
+    "digital-madness"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:isaac",
+   "name": "Isaac",
+   "key": "isaac",
+   "performers": [
+    "isaac"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:pat-b",
+   "name": "Pat B",
+   "key": "pat-b",
+   "performers": [
+    "pat-b"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rebelion",
+   "name": "Rebelion",
+   "key": "rebelion",
+   "performers": [
+    "rebelion"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rooler",
+   "name": "Rooler",
+   "key": "rooler",
+   "performers": [
+    "rooler"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    },
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:the-saints",
+   "name": "The Saints",
+   "key": "the-saints",
+   "performers": [
+    "the-saints"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:the-z",
+   "name": "The Z.",
+   "key": "the-z",
+   "performers": [
+    "the-z"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tnt",
+   "name": "TNT",
+   "key": "tnt",
+   "performers": [
+    "tnt"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:villain",
+   "name": "Villain",
+   "key": "villain",
+   "performers": [
+    "villain"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-fasta",
+   "name": "DJ FASTA",
+   "key": "dj-fasta",
+   "performers": [
+    "dj-fasta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:favella-som-sistema",
+   "name": "Favella Som Sistema",
+   "key": "favella-som-sistema",
+   "performers": [
+    "favella-som-sistema"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:g-lo",
+   "name": "G-Lo",
+   "key": "g-lo",
+   "performers": [
+    "g-lo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:heaven-sam",
+   "name": "Heaven Sam",
+   "key": "heaven-sam",
+   "performers": [
+    "heaven-sam"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jeronimo",
+   "name": "Jeronimo",
+   "key": "jeronimo",
+   "performers": [
+    "jeronimo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:karyo",
+   "name": "Karyo",
+   "key": "karyo",
+   "performers": [
+    "karyo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:noah",
+   "name": "Noah",
+   "key": "noah",
+   "performers": [
+    "noah"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sako-glitch",
+   "name": "Sako Glitch",
+   "key": "sako-glitch",
+   "performers": [
+    "sako-glitch"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sleazy-stereo",
+   "name": "Sleazy Stereo",
+   "key": "sleazy-stereo",
+   "performers": [
+    "sleazy-stereo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:team-damp",
+   "name": "Team Damp",
+   "key": "team-damp",
+   "performers": [
+    "team-damp"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tribal-kush",
+   "name": "Tribal Kush",
+   "key": "tribal-kush",
+   "performers": [
+    "tribal-kush"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:adrian-mills-f2f-dj-sisu",
+   "name": "Adrián Mills F2F DJ SISU",
+   "key": "adrian-mills-f2f-dj-sisu",
+   "performers": [
+    "adrian-mills-f2f-dj-sisu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:david-lohlein-f2f-yasmin-regisford",
+   "name": "David Löhlein F2F Yasmin regisford",
+   "key": "david-lohlein-f2f-yasmin-regisford",
+   "performers": [
+    "david-lohlein-f2f-yasmin-regisford"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:emilija-f2f-frederic-selected",
+   "name": "EMILIJA F2F Frederic Selected",
+   "key": "emilija-f2f-frederic-selected",
+   "performers": [
+    "emilija-f2f-frederic-selected"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:fumi-f2f-hujus",
+   "name": "FUMI F2F HUJUS",
+   "key": "fumi-f2f-hujus",
+   "performers": [
+    "fumi-f2f-hujus"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hurts-f2f-row-1",
+   "name": "Hurts F2F ROW 1",
+   "key": "hurts-f2f-row-1",
+   "performers": [
+    "hurts-f2f-row-1"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:klaps-f2f-miamor",
+   "name": "Klaps F2F Miamor",
+   "key": "klaps-f2f-miamor",
+   "performers": [
+    "klaps-f2f-miamor"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:serafina-f2f-zwilling",
+   "name": "Serafina F2F Zwilling",
+   "key": "serafina-f2f-zwilling",
+   "performers": [
+    "serafina-f2f-zwilling"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:benny-plays",
+   "name": "Benny Plays",
+   "key": "benny-plays",
+   "performers": [
+    "benny-plays"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:coco-bevan",
+   "name": "Coco Bevan",
+   "key": "coco-bevan",
+   "performers": [
+    "coco-bevan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dries-smet",
+   "name": "Dries Smet",
+   "key": "dries-smet",
+   "performers": [
+    "dries-smet"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:foxed-up",
+   "name": "Foxed Up",
+   "key": "foxed-up",
+   "performers": [
+    "foxed-up"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:godtripper",
+   "name": "Godtripper",
+   "key": "godtripper",
+   "performers": [
+    "godtripper"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mell-tierra",
+   "name": "Mell Tierra",
+   "key": "mell-tierra",
+   "performers": [
+    "mell-tierra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mitched",
+   "name": "Mitched",
+   "key": "mitched",
+   "performers": [
+    "mitched"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nederhand",
+   "name": "Nederhand",
+   "key": "nederhand",
+   "performers": [
+    "nederhand"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:noaffection-b2b-om3n",
+   "name": "Noaffection b2b OM3N",
+   "key": "noaffection-b2b-om3n",
+   "performers": [
+    "noaffection",
+    "om3n"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:arcando",
+   "name": "Arcando",
+   "key": "arcando",
+   "performers": [
+    "arcando"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:exception",
+   "name": "Exception",
+   "key": "exception",
+   "performers": [
+    "exception"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:level-up",
+   "name": "LEVEL UP",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:malaa-s-alter-ego",
+   "name": "Malaa's Alter Ego",
+   "key": "malaa-s-alter-ego",
+   "performers": [
+    "malaa-s-alter-ego"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:punctual",
+   "name": "Punctual",
+   "key": "punctual",
+   "performers": [
+    "punctual"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sabai",
+   "name": "Sabai",
+   "key": "sabai",
+   "performers": [
+    "sabai"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:christian82",
+   "name": "Christian82",
+   "key": "christian82",
+   "performers": [
+    "christian82"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cris-tosio",
+   "name": "Cris Tosio",
+   "key": "cris-tosio",
+   "performers": [
+    "cris-tosio"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cristina-tosio",
+   "name": "CRISTINA TOSIO",
+   "key": "cristina-tosio",
+   "performers": [
+    "cristina-tosio"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dave-hang",
+   "name": "Dave Hang",
+   "key": "dave-hang",
+   "performers": [
+    "dave-hang"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:delafino",
+   "name": "Delafino",
+   "key": "delafino",
+   "performers": [
+    "delafino"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-gee",
+   "name": "DJ Gee",
+   "key": "dj-gee",
+   "performers": [
+    "dj-gee"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:felix-da-funk",
+   "name": "Felix Da Funk",
+   "key": "felix-da-funk",
+   "performers": [
+    "felix-da-funk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:le-windey",
+   "name": "Le Windey",
+   "key": "le-windey",
+   "performers": [
+    "le-windey"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lunnas",
+   "name": "Lunnas",
+   "key": "lunnas",
+   "performers": [
+    "lunnas"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:marta-loe-b2b-rebeca-ark",
+   "name": "Marta Loe b2b Rebeca Ark",
+   "key": "marta-loe-b2b-rebeca-ark",
+   "performers": [
+    "marta-loe",
+    "rebeca-ark"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tania-moon",
+   "name": "Tania Moon",
+   "key": "tania-moon",
+   "performers": [
+    "tania-moon"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cyria-hybrid",
+   "name": "Cyria (Hybrid)",
+   "key": "cyria-hybrid",
+   "performers": [
+    "cyria-hybrid"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:fake-mood",
+   "name": "Fake Mood",
+   "key": "fake-mood",
+   "performers": [
+    "fake-mood"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:helsloot",
+   "name": "Helsloot",
+   "key": "helsloot",
+   "performers": [
+    "helsloot"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mxgpu-hybrid",
+   "name": "MXGPU (Hybrid)",
+   "key": "mxgpu-hybrid",
+   "performers": [
+    "mxgpu-hybrid"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nico-morano-b2b-xinobi",
+   "name": "Nico Morano b2b Xinobi",
+   "key": "nico-morano-b2b-xinobi",
+   "performers": [
+    "nico-morano",
+    "xinobi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:oona-dahl",
+   "name": "Öona Dahl",
+   "key": "oona-dahl",
+   "performers": [
+    "oona-dahl"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sentin",
+   "name": "Sentin",
+   "key": "sentin",
+   "performers": [
+    "sentin"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:anetha",
+   "name": "Anetha",
+   "key": "anetha",
+   "performers": [
+    "anetha"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:blondex",
+   "name": "Blondex",
+   "key": "blondex",
+   "performers": [
+    "blondex"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:flour",
+   "name": "Flour",
+   "key": "flour",
+   "performers": [
+    "flour"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tta",
+   "name": "Øtta",
+   "key": "tta",
+   "performers": [
+    "tta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:shdw-b2b-uberkikz",
+   "name": "SHDW b2b ÜBERKIKZ",
+   "key": "shdw-b2b-uberkikz",
+   "performers": [
+    "shdw",
+    "uberkikz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ve-ra",
+   "name": "VE/RA",
+   "key": "ve-ra",
+   "performers": [
+    "ve-ra"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:avalon-emerson-b2b-ben-ufo",
+   "name": "Avalon Emerson B2B Ben UFO",
+   "key": "avalon-emerson-b2b-ben-ufo",
+   "performers": [
+    "avalon-emerson",
+    "ben-ufo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:fafi-abdel-nour",
+   "name": "Fafi Abdel Nour",
+   "key": "fafi-abdel-nour",
+   "performers": [
+    "fafi-abdel-nour"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ineffekt",
+   "name": "Ineffekt",
+   "key": "ineffekt",
+   "performers": [
+    "ineffekt"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:job-jobse",
+   "name": "Job Jobse",
+   "key": "job-jobse",
+   "performers": [
+    "job-jobse"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:massignan-y",
+   "name": "Massignan.y",
+   "key": "massignan-y",
+   "performers": [
+    "massignan-y"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sedef-adasi",
+   "name": "Sedef Adasï",
+   "key": "sedef-adasi",
+   "performers": [
+    "sedef-adasi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:camila-jun",
+   "name": "Camila Jun",
+   "key": "camila-jun",
+   "performers": [
+    "camila-jun"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-gigola",
+   "name": "DJ Gigola",
+   "key": "dj-gigola",
+   "performers": [
+    "dj-gigola"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-tennis-b2b-vintage-culture",
+   "name": "DJ Tennis b2b Vintage Culture",
+   "key": "dj-tennis-b2b-vintage-culture",
+   "performers": [
+    "dj-tennis",
+    "vintage-culture"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:elfigo",
+   "name": "ELFIGO",
+   "key": "elfigo",
+   "performers": [
+    "elfigo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:oscar-and-the-wolf",
+   "name": "Oscar and the Wolf",
+   "key": "oscar-and-the-wolf",
+   "performers": [
+    "oscar-and-the-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    },
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:wade",
+   "name": "Wade",
+   "key": "wade",
+   "performers": [
+    "wade"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dietro",
+   "name": "Diètro",
+   "key": "dietro",
+   "performers": [
+    "dietro"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dimitri-vegas-b2b-timmy-trumpet",
+   "name": "Dimitri Vegas b2b Timmy Trumpet",
+   "key": "dimitri-vegas-b2b-timmy-trumpet",
+   "performers": [
+    "dimitri-vegas",
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:gabry-ponte",
+   "name": "Gabry Ponte",
+   "key": "gabry-ponte",
+   "performers": [
+    "gabry-ponte"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:gryffin",
+   "name": "Gryffin",
+   "key": "gryffin",
+   "performers": [
+    "gryffin"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:james-carter",
+   "name": "James Carter",
+   "key": "james-carter",
+   "performers": [
+    "james-carter"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:joel-corry",
+   "name": "Joel Corry",
+   "key": "joel-corry",
+   "performers": [
+    "joel-corry"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kaaze",
+   "name": "Kaaze",
+   "key": "kaaze",
+   "performers": [
+    "kaaze"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:viktor",
+   "name": "Viktor",
+   "key": "viktor",
+   "performers": [
+    "viktor"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jerrooo",
+   "name": "Jerrooo",
+   "key": "jerrooo",
+   "performers": [
+    "jerrooo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:les-mecs-eclectics",
+   "name": "Les Mecs Eclectics",
+   "key": "les-mecs-eclectics",
+   "performers": [
+    "les-mecs-eclectics"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tom-cosyns",
+   "name": "Tom Cosyns",
+   "key": "tom-cosyns",
+   "performers": [
+    "tom-cosyns"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:adam-k",
+   "name": "Adam K",
+   "key": "adam-k",
+   "performers": [
+    "adam-k"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:krevix",
+   "name": "Krevix",
+   "key": "krevix",
+   "performers": [
+    "krevix"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sofia-cristo",
+   "name": "Sofia Cristo",
+   "key": "sofia-cristo",
+   "performers": [
+    "sofia-cristo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ely-oaks",
+   "name": "Ely Oaks",
+   "key": "ely-oaks",
+   "performers": [
+    "ely-oaks"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:aaron-hibell",
+   "name": "Aaron Hibell",
+   "key": "aaron-hibell",
+   "performers": [
+    "aaron-hibell"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:amber-broos-b2b-juliet-fox",
+   "name": "Amber Broos b2b Juliet Fox",
+   "key": "amber-broos-b2b-juliet-fox",
+   "performers": [
+    "amber-broos",
+    "juliet-fox"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:esin-boz",
+   "name": "Esin Boz",
+   "key": "esin-boz",
+   "performers": [
+    "esin-boz"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:joa",
+   "name": "JOA",
+   "key": "joa",
+   "performers": [
+    "joa"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alleycvt",
+   "name": "ALLEYCVT",
+   "key": "alleycvt",
+   "performers": [
+    "alleycvt"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:basstripper",
+   "name": "Basstripper",
+   "key": "basstripper",
+   "performers": [
+    "basstripper"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bou",
+   "name": "Bou",
+   "key": "bou",
+   "performers": [
+    "bou"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ghengar",
+   "name": "Ghengar",
+   "key": "ghengar",
+   "performers": [
+    "ghengar"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hirak",
+   "name": "$hirak",
+   "key": "hirak",
+   "performers": [
+    "hirak"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:brooke-bailey-b2b-taliyah-ayana",
+   "name": "Brooke Bailey b2b Taliyah Ayana",
+   "key": "brooke-bailey-b2b-taliyah-ayana",
+   "performers": [
+    "brooke-bailey",
+    "taliyah-ayana"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cham-b2b-uneak",
+   "name": "Cham B2B Uneak",
+   "key": "cham-b2b-uneak",
+   "performers": [
+    "cham",
+    "uneak"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dany-neville",
+   "name": "Dany Neville",
+   "key": "dany-neville",
+   "performers": [
+    "dany-neville"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:flash",
+   "name": "Flash",
+   "key": "flash",
+   "performers": [
+    "flash"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:iris-rooth",
+   "name": "Iris Rooth",
+   "key": "iris-rooth",
+   "performers": [
+    "iris-rooth"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:irwan",
+   "name": "Irwan",
+   "key": "irwan",
+   "performers": [
+    "irwan"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:miro",
+   "name": "Miro",
+   "key": "miro",
+   "performers": [
+    "miro"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nems",
+   "name": "Nems",
+   "key": "nems",
+   "performers": [
+    "nems"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rosh",
+   "name": "Rosh",
+   "key": "rosh",
+   "performers": [
+    "rosh"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:valentino-ignoto",
+   "name": "Valentino Ignoto",
+   "key": "valentino-ignoto",
+   "performers": [
+    "valentino-ignoto"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bazzy",
+   "name": "BAZZY",
+   "key": "bazzy",
+   "performers": [
+    "bazzy"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:drs-b2b-sandy-warez",
+   "name": "DRS b2b SANDY WAREZ",
+   "key": "drs-b2b-sandy-warez",
+   "performers": [
+    "drs",
+    "sandy-warez"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:imhappy",
+   "name": "IMHAPPY",
+   "key": "imhappy",
+   "performers": [
+    "imhappy"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lekkerfaces",
+   "name": "LEKKERFACES",
+   "key": "lekkerfaces",
+   "performers": [
+    "lekkerfaces"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:natte-visstick",
+   "name": "NATTE VISSTICK",
+   "key": "natte-visstick",
+   "performers": [
+    "natte-visstick"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:partyraiser-b2b-bulletproof",
+   "name": "PARTYRAISER b2b BULLETPROOF",
+   "key": "partyraiser-b2b-bulletproof",
+   "performers": [
+    "partyraiser",
+    "bulletproof"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:terrorclown",
+   "name": "TERRORCLOWN",
+   "key": "terrorclown",
+   "performers": [
+    "terrorclown"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:todiefor",
+   "name": "TODIEFOR",
+   "key": "todiefor",
+   "performers": [
+    "todiefor"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:toxic-twins",
+   "name": "TOXIC TWINS",
+   "key": "toxic-twins",
+   "performers": [
+    "toxic-twins"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:yoshiko",
+   "name": "YOSHIKO",
+   "key": "yoshiko",
+   "performers": [
+    "yoshiko"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lou8",
+   "name": "Lou8",
+   "key": "lou8",
+   "performers": [
+    "lou8"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mairee",
+   "name": "Mairee",
+   "key": "mairee",
+   "performers": [
+    "mairee"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mr-joy",
+   "name": "Mr. Joy",
+   "key": "mr-joy",
+   "performers": [
+    "mr-joy"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:xijaro-and-pitch",
+   "name": "Xijaro & Pitch",
+   "key": "xijaro-and-pitch",
+   "performers": [
+    "xijaro-and-pitch"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:avalon",
+   "name": "Avalon",
+   "key": "avalon",
+   "performers": [
+    "avalon"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:beat-controllers",
+   "name": "Beat Controllers",
+   "key": "beat-controllers",
+   "performers": [
+    "beat-controllers"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:blastoyz",
+   "name": "Blastoyz",
+   "key": "blastoyz",
+   "performers": [
+    "blastoyz"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:blazy",
+   "name": "Blazy",
+   "key": "blazy",
+   "performers": [
+    "blazy"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:domi-re",
+   "name": "Domi Re",
+   "key": "domi-re",
+   "performers": [
+    "domi-re"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:electric-universe",
+   "name": "Electric Universe",
+   "key": "electric-universe",
+   "performers": [
+    "electric-universe"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:locus",
+   "name": "Locus",
+   "key": "locus",
+   "performers": [
+    "locus"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:phaxe",
+   "name": "Phaxe",
+   "key": "phaxe",
+   "performers": [
+    "phaxe"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:vegas",
+   "name": "Vegas",
+   "key": "vegas",
+   "performers": [
+    "vegas"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:vitor-falabella",
+   "name": "Vitor Falabella",
+   "key": "vitor-falabella",
+   "performers": [
+    "vitor-falabella"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jeroen-delodder",
+   "name": "Jeroen Delodder",
+   "key": "jeroen-delodder",
+   "performers": [
+    "jeroen-delodder"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:john-noseda",
+   "name": "John Noseda",
+   "key": "john-noseda",
+   "performers": [
+    "john-noseda"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:joulie",
+   "name": "Joulie",
+   "key": "joulie",
+   "performers": [
+    "joulie"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:planet-groove-dj-s",
+   "name": "Planet Groove DJ's",
+   "key": "planet-groove-dj-s",
+   "performers": [
+    "planet-groove-dj-s"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:spiessens",
+   "name": "Spiessens",
+   "key": "spiessens",
+   "performers": [
+    "spiessens"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:aat",
+   "name": "AAT",
+   "key": "aat",
+   "performers": [
+    "aat"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:belters-only",
+   "name": "Belters Only",
+   "key": "belters-only",
+   "performers": [
+    "belters-only"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:gissa",
+   "name": "Gissa",
+   "key": "gissa",
+   "performers": [
+    "gissa"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mr-belt-and-wezol",
+   "name": "Mr. Belt & Wezol",
+   "key": "mr-belt-and-wezol",
+   "performers": [
+    "mr-belt-and-wezol"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ruze-b2b-ranger-trucco",
+   "name": "Ruze b2b Ranger Trucco",
+   "key": "ruze-b2b-ranger-trucco",
+   "performers": [
+    "ruze",
+    "ranger-trucco"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:saar-kuus",
+   "name": "Saar Kuus",
+   "key": "saar-kuus",
+   "performers": [
+    "saar-kuus"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:azyr",
+   "name": "Azyr",
+   "key": "azyr",
+   "performers": [
+    "azyr"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:boy-and-girl",
+   "name": "BOY&GIRL",
+   "key": "boy-and-girl",
+   "performers": [
+    "boy-and-girl"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:byorn-b2b-shl-mo",
+   "name": "Byorn B2B Shlømo",
+   "key": "byorn-b2b-shl-mo",
+   "performers": [
+    "byorn",
+    "shl-mo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:callush",
+   "name": "Callush",
+   "key": "callush",
+   "performers": [
+    "callush"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dyen-b2b-maddix",
+   "name": "Dyen b2b Maddix",
+   "key": "dyen-b2b-maddix",
+   "performers": [
+    "dyen",
+    "maddix"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mha-iri",
+   "name": "Mha Iri",
+   "key": "mha-iri",
+   "performers": [
+    "mha-iri"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:onlynumbers",
+   "name": "Onlynumbers",
+   "key": "onlynumbers",
+   "performers": [
+    "onlynumbers"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:skeletor-yogi",
+   "name": "Skeletor Yogi",
+   "key": "skeletor-yogi",
+   "performers": [
+    "skeletor-yogi"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bibi-seck-b2b-faisal",
+   "name": "Bibi Seck B2B Faisal",
+   "key": "bibi-seck-b2b-faisal",
+   "performers": [
+    "bibi-seck",
+    "faisal"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bullet-tooth",
+   "name": "Bullet Tooth",
+   "key": "bullet-tooth",
+   "performers": [
+    "bullet-tooth"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:fais-le-beau-b2b-sixsixsixties",
+   "name": "Fais Le Beau B2B Sixsixsixties",
+   "key": "fais-le-beau-b2b-sixsixsixties",
+   "performers": [
+    "fais-le-beau",
+    "sixsixsixties"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kamma",
+   "name": "Kamma",
+   "key": "kamma",
+   "performers": [
+    "kamma"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mall-grab",
+   "name": "Mall Grab",
+   "key": "mall-grab",
+   "performers": [
+    "mall-grab"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ogazon",
+   "name": "Ogazón",
+   "key": "ogazon",
+   "performers": [
+    "ogazon"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:deco",
+   "name": "Deco",
+   "key": "deco",
+   "performers": [
+    "deco"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hugel",
+   "name": "Hugel",
+   "key": "hugel",
+   "performers": [
+    "hugel"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:joezi",
+   "name": "Joezi",
+   "key": "joezi",
+   "performers": [
+    "joezi"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kitty-amor-b2b-curol",
+   "name": "Kitty Amor b2b Curol",
+   "key": "kitty-amor-b2b-curol",
+   "performers": [
+    "kitty-amor",
+    "curol"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mahmut-orhan",
+   "name": "Mahmut Orhan",
+   "key": "mahmut-orhan",
+   "performers": [
+    "mahmut-orhan"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:malive",
+   "name": "Malive",
+   "key": "malive",
+   "performers": [
+    "malive"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:shimza",
+   "name": "Shimza",
+   "key": "shimza",
+   "performers": [
+    "shimza"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:5napback",
+   "name": "5NAPBACK",
+   "key": "5napback",
+   "performers": [
+    "5napback"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mandy",
+   "name": "MANDY",
+   "key": "mandy",
+   "performers": [
+    "mandy"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:meaghan",
+   "name": "Meaghan",
+   "key": "meaghan",
+   "performers": [
+    "meaghan"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nome",
+   "name": "NOME.",
+   "key": "nome",
+   "performers": [
+    "nome"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jo-cox",
+   "name": "Jo Cox",
+   "key": "jo-cox",
+   "performers": [
+    "jo-cox"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:prosit",
+   "name": "Prosit",
+   "key": "prosit",
+   "performers": [
+    "prosit"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:the-bobmeister",
+   "name": "The Bobmeister",
+   "key": "the-bobmeister",
+   "performers": [
+    "the-bobmeister"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alan-alvarez-and-crazy-sir-g",
+   "name": "Alan Alvarez & CRAZY SIR-G",
+   "key": "alan-alvarez-and-crazy-sir-g",
+   "performers": [
+    "alan-alvarez-and-crazy-sir-g"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:house-of-fortune-by-jbl"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:martin-trevy",
+   "name": "Martin Trevy",
+   "key": "martin-trevy",
+   "performers": [
+    "martin-trevy"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "tomorrowland-2026:house-of-fortune-by-jbl"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:angemi",
+   "name": "Angemi",
+   "key": "angemi",
+   "performers": [
+    "angemi"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:morten",
+   "name": "Morten",
+   "key": "morten",
+   "performers": [
+    "morten"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:argy",
+   "name": "Argy",
+   "key": "argy",
+   "performers": [
+    "argy"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:massano",
+   "name": "Massano",
+   "key": "massano",
+   "performers": [
+    "massano"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mosimann-b2b-elfigo",
+   "name": "Mosimann b2b ELFIGO",
+   "key": "mosimann-b2b-elfigo",
+   "performers": [
+    "mosimann",
+    "elfigo"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bountyhunter",
+   "name": "BountyHunter",
+   "key": "bountyhunter",
+   "performers": [
+    "bountyhunter"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cherry-moon-legends-and-friends",
+   "name": "Cherry Moon Legends (& Friends)",
+   "key": "cherry-moon-legends-and-friends",
+   "performers": [
+    "cherry-moon-legends-and-friends"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:danny-corten",
+   "name": "Danny Corten",
+   "key": "danny-corten",
+   "performers": [
+    "danny-corten"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dimitri-cooman",
+   "name": "Dimitri Cooman",
+   "key": "dimitri-cooman",
+   "performers": [
+    "dimitri-cooman"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jamie-dill",
+   "name": "Jamie Dill",
+   "key": "jamie-dill",
+   "performers": [
+    "jamie-dill"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:maite-dedecker",
+   "name": "Maite Dedecker",
+   "key": "maite-dedecker",
+   "performers": [
+    "maite-dedecker"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:quincy",
+   "name": "Quincy",
+   "key": "quincy",
+   "performers": [
+    "quincy"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:youri-parker",
+   "name": "Youri Parker",
+   "key": "youri-parker",
+   "performers": [
+    "youri-parker"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:annabel-stop-it",
+   "name": "Annabel Stop It",
+   "key": "annabel-stop-it",
+   "performers": [
+    "annabel-stop-it"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-art",
+   "name": "DJ ART",
+   "key": "dj-art",
+   "performers": [
+    "dj-art"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:eimco",
+   "name": "Eimco",
+   "key": "eimco",
+   "performers": [
+    "eimco"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:knox-kind",
+   "name": "Knox Kind",
+   "key": "knox-kind",
+   "performers": [
+    "knox-kind"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nina-black",
+   "name": "Nina Black",
+   "key": "nina-black",
+   "performers": [
+    "nina-black"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:ruby-xx",
+   "name": "Ruby XX",
+   "key": "ruby-xx",
+   "performers": [
+    "ruby-xx"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sandersville",
+   "name": "Sandersville",
+   "key": "sandersville",
+   "performers": [
+    "sandersville"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:shoarma-soundsystem",
+   "name": "SHOARMA SOUNDSYSTEM",
+   "key": "shoarma-soundsystem",
+   "performers": [
+    "shoarma-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:iosio",
+   "name": "IOSIO",
+   "key": "iosio",
+   "performers": [
+    "iosio"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:macon",
+   "name": "Macon",
+   "key": "macon",
+   "performers": [
+    "macon"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mero-b2b-daire",
+   "name": "Mero B2B Daire",
+   "key": "mero-b2b-daire",
+   "performers": [
+    "mero",
+    "daire"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mondello",
+   "name": "Mondello",
+   "key": "mondello",
+   "performers": [
+    "mondello"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:niotech",
+   "name": "Niotech",
+   "key": "niotech",
+   "performers": [
+    "niotech"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rune-evens",
+   "name": "Rune Evens",
+   "key": "rune-evens",
+   "performers": [
+    "rune-evens"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:stanne",
+   "name": "Stanne",
+   "key": "stanne",
+   "performers": [
+    "stanne"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:uberjak-d-feat-ella-young",
+   "name": "Uberjak'd feat Ella Young",
+   "key": "uberjak-d-feat-ella-young",
+   "performers": [
+    "uberjak-d-feat-ella-young"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:x-and-trick",
+   "name": "X&Trick",
+   "key": "x-and-trick",
+   "performers": [
+    "x-and-trick"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:flowchief",
+   "name": "Flowchief",
+   "key": "flowchief",
+   "performers": [
+    "flowchief"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jorn-pricez",
+   "name": "Jorn Pricez",
+   "key": "jorn-pricez",
+   "performers": [
+    "jorn-pricez"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:justin-wilkes",
+   "name": "Justin Wilkes",
+   "key": "justin-wilkes",
+   "performers": [
+    "justin-wilkes"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:roma",
+   "name": "Roma",
+   "key": "roma",
+   "performers": [
+    "roma"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alicia-hahn",
+   "name": "Alicia Hahn",
+   "key": "alicia-hahn",
+   "performers": [
+    "alicia-hahn"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:colyn-b2b-sainte-vie",
+   "name": "Colyn b2b Sainte Vie",
+   "key": "colyn-b2b-sainte-vie",
+   "performers": [
+    "colyn",
+    "sainte-vie"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dyzen",
+   "name": "Dyzen",
+   "key": "dyzen",
+   "performers": [
+    "dyzen"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:joris-voorn-b2b-konstantin-sibold",
+   "name": "Joris Voorn b2b Konstantin Sibold",
+   "key": "joris-voorn-b2b-konstantin-sibold",
+   "performers": [
+    "joris-voorn",
+    "konstantin-sibold"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:na-tus",
+   "name": "NA:TUS",
+   "key": "na-tus",
+   "performers": [
+    "na-tus"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tim-bliss",
+   "name": "Tim Bliss",
+   "key": "tim-bliss",
+   "performers": [
+    "tim-bliss"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:yet-more",
+   "name": "Yet More",
+   "key": "yet-more",
+   "performers": [
+    "yet-more"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:yulia-niko",
+   "name": "Yulia Niko",
+   "key": "yulia-niko",
+   "performers": [
+    "yulia-niko"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:emilia-de-la-paz",
+   "name": "Emilia De La Paz",
+   "key": "emilia-de-la-paz",
+   "performers": [
+    "emilia-de-la-paz"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:geheimzinnig-soundsystem",
+   "name": "Geheimzinnig Soundsystem",
+   "key": "geheimzinnig-soundsystem",
+   "performers": [
+    "geheimzinnig-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:larry-masmero",
+   "name": "Larry Masmero",
+   "key": "larry-masmero",
+   "performers": [
+    "larry-masmero"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mooris",
+   "name": "Mooris",
+   "key": "mooris",
+   "performers": [
+    "mooris"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sam-girling",
+   "name": "Sam Girling",
+   "key": "sam-girling",
+   "performers": [
+    "sam-girling"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sea",
+   "name": "Séa",
+   "key": "sea",
+   "performers": [
+    "sea"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:soulastico-b2b-tohma",
+   "name": "Soulastico b2b Tohma",
+   "key": "soulastico-b2b-tohma",
+   "performers": [
+    "soulastico",
+    "tohma"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bingo-players-with-iceman",
+   "name": "Bingo Players with Iceman",
+   "key": "bingo-players-with-iceman",
+   "performers": [
+    "bingo-players-with-iceman"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:chocolate-puma",
+   "name": "Chocolate Puma",
+   "key": "chocolate-puma",
+   "performers": [
+    "chocolate-puma"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dannic-b2b-dyro",
+   "name": "Dannic b2b Dyro",
+   "key": "dannic-b2b-dyro",
+   "performers": [
+    "dannic",
+    "dyro"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:gregor-salto",
+   "name": "Gregor Salto",
+   "key": "gregor-salto",
+   "performers": [
+    "gregor-salto"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lny-tnz-jump-never-dies-take-over",
+   "name": "LNY TNZ: Jump Never Dies (Take-Over)",
+   "key": "lny-tnz-jump-never-dies-take-over",
+   "performers": [
+    "lny-tnz-jump-never-dies-take-over"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:odssey",
+   "name": "Odssey",
+   "key": "odssey",
+   "performers": [
+    "odssey"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sander-van-doorn",
+   "name": "Sander van doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:swanky-tunes",
+   "name": "Swanky Tunes",
+   "key": "swanky-tunes",
+   "performers": [
+    "swanky-tunes"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:yamo",
+   "name": "Yamo",
+   "key": "yamo",
+   "performers": [
+    "yamo"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:2hot2play",
+   "name": "2hot2play",
+   "key": "2hot2play",
+   "performers": [
+    "2hot2play"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:emilija-b2b-fenrick",
+   "name": "EMILIJA B2B Fenrick",
+   "key": "emilija-b2b-fenrick",
+   "performers": [
+    "emilija",
+    "fenrick"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kneiz",
+   "name": "Kneiz",
+   "key": "kneiz",
+   "performers": [
+    "kneiz"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:noise-mafia",
+   "name": "Noise Mafia",
+   "key": "noise-mafia",
+   "performers": [
+    "noise-mafia"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:haai-b2b-the-blessed-madonna",
+   "name": "HAAi B2B The Blessed Madonna",
+   "key": "haai-b2b-the-blessed-madonna",
+   "performers": [
+    "haai",
+    "the-blessed-madonna"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:guz",
+   "name": "GUZ",
+   "key": "guz",
+   "performers": [
+    "guz"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:naomi-cazier",
+   "name": "Naomi Cazier",
+   "key": "naomi-cazier",
+   "performers": [
+    "naomi-cazier"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:chris-lorenzo",
+   "name": "Chris Lorenzo",
+   "key": "chris-lorenzo",
+   "performers": [
+    "chris-lorenzo"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:me-n-u",
+   "name": "me n ü",
+   "key": "me-n-u",
+   "performers": [
+    "me-n-u"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mesto",
+   "name": "Mesto",
+   "key": "mesto",
+   "performers": [
+    "mesto"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:radio-cargo",
+   "name": "Radio Cargo",
+   "key": "radio-cargo",
+   "performers": [
+    "radio-cargo"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sonny-fodera",
+   "name": "Sonny Fodera",
+   "key": "sonny-fodera",
+   "performers": [
+    "sonny-fodera"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:wilkinson",
+   "name": "Wilkinson",
+   "key": "wilkinson",
+   "performers": [
+    "wilkinson"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:zhu",
+   "name": "ZHU",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kurt-verheyen",
+   "name": "Kurt Verheyen",
+   "key": "kurt-verheyen",
+   "performers": [
+    "kurt-verheyen"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mobius-one",
+   "name": "Mobius One",
+   "key": "mobius-one",
+   "performers": [
+    "mobius-one"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mr-e",
+   "name": "Mr E.",
+   "key": "mr-e",
+   "performers": [
+    "mr-e"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "tomorrowland-2026:moose-bar"
+    },
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:afrojack-b2b-r3hab",
+   "name": "Afrojack b2b R3hab",
+   "key": "afrojack-b2b-r3hab",
+   "performers": [
+    "afrojack",
+    "r3hab"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cyril",
+   "name": "Cyril",
+   "key": "cyril",
+   "performers": [
+    "cyril"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:odd-mob",
+   "name": "Odd Mob",
+   "key": "odd-mob",
+   "performers": [
+    "odd-mob"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:amelie-lens-presents-aura",
+   "name": "Amelie Lens presents Aura",
+   "key": "amelie-lens-presents-aura",
+   "performers": [
+    "amelie-lens-presents-aura"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:axel-haube",
+   "name": "Axel Haube",
+   "key": "axel-haube",
+   "performers": [
+    "axel-haube"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:fideles",
+   "name": "Fideles",
+   "key": "fideles",
+   "performers": [
+    "fideles"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:korolova",
+   "name": "Korolova",
+   "key": "korolova",
+   "performers": [
+    "korolova"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:push-only",
+   "name": "Push only",
+   "key": "push-only",
+   "performers": [
+    "push-only"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:freedom-by-bud"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bassbrain",
+   "name": "BassBrain",
+   "key": "bassbrain",
+   "performers": [
+    "bassbrain"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:d-charged-b2b-serzo",
+   "name": "D-Charged b2b Serzo",
+   "key": "d-charged-b2b-serzo",
+   "performers": [
+    "d-charged",
+    "serzo"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hard-driver",
+   "name": "Hard Driver",
+   "key": "hard-driver",
+   "performers": [
+    "hard-driver"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lost-identity",
+   "name": "Lost Identity",
+   "key": "lost-identity",
+   "performers": [
+    "lost-identity"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mark-with-a-k-and-mc-chucky",
+   "name": "Mark With A K & MC Chucky",
+   "key": "mark-with-a-k-and-mc-chucky",
+   "performers": [
+    "mark-with-a-k-and-mc-chucky"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sound-rush",
+   "name": "Sound Rush",
+   "key": "sound-rush",
+   "performers": [
+    "sound-rush"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:the-purge",
+   "name": "The Purge",
+   "key": "the-purge",
+   "performers": [
+    "the-purge"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:the-straikerz",
+   "name": "The Straikerz",
+   "key": "the-straikerz",
+   "performers": [
+    "the-straikerz"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:warface",
+   "name": "Warface",
+   "key": "warface",
+   "performers": [
+    "warface"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rose-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dino",
+   "name": "Dino",
+   "key": "dino",
+   "performers": [
+    "dino"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jael-ost-and-magik",
+   "name": "Jaël Ost & Magik",
+   "key": "jael-ost-and-magik",
+   "performers": [
+    "jael-ost-and-magik"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:karakals",
+   "name": "Karakals",
+   "key": "karakals",
+   "performers": [
+    "karakals"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kav-verhouzer-and-de-hofnar-presents-eurodance",
+   "name": "Kav Verhouzer & de Hofnar presents: Eurodance",
+   "key": "kav-verhouzer-and-de-hofnar-presents-eurodance",
+   "performers": [
+    "kav-verhouzer-and-de-hofnar-presents-eurodance"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lennert-wolfs",
+   "name": "Lennert Wolfs",
+   "key": "lennert-wolfs",
+   "performers": [
+    "lennert-wolfs"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:michael-amani",
+   "name": "Michael Amani",
+   "key": "michael-amani",
+   "performers": [
+    "michael-amani"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:michael-amani-and-friends",
+   "name": "Michael Amani & Friends",
+   "key": "michael-amani-and-friends",
+   "performers": [
+    "michael-amani-and-friends"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:reeze",
+   "name": "Reeze",
+   "key": "reeze",
+   "performers": [
+    "reeze"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:elixir"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:amalie",
+   "name": "Amalie",
+   "key": "amalie",
+   "performers": [
+    "amalie"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:amotik",
+   "name": "Amotik",
+   "key": "amotik",
+   "performers": [
+    "amotik"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:blasha-and-allatt",
+   "name": "Blasha & Allatt",
+   "key": "blasha-and-allatt",
+   "performers": [
+    "blasha-and-allatt"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:freddy-k",
+   "name": "Freddy K",
+   "key": "freddy-k",
+   "performers": [
+    "freddy-k"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:netty-hugo",
+   "name": "Netty Hugo",
+   "key": "netty-hugo",
+   "performers": [
+    "netty-hugo"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:quelza",
+   "name": "Quelza",
+   "key": "quelza",
+   "performers": [
+    "quelza"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:cage"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:d-guaetta-b2b-neon",
+   "name": "D. Guaetta b2b Neon",
+   "key": "d-guaetta-b2b-neon",
+   "performers": [
+    "d-guaetta",
+    "neon"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:eme",
+   "name": "EME",
+   "key": "eme",
+   "performers": [
+    "eme"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hyalyte",
+   "name": "Hyalyte",
+   "key": "hyalyte",
+   "performers": [
+    "hyalyte"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kriss-reeve",
+   "name": "Kriss Reeve",
+   "key": "kriss-reeve",
+   "performers": [
+    "kriss-reeve"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mr-rewind",
+   "name": "Mr. Rewind",
+   "key": "mr-rewind",
+   "performers": [
+    "mr-rewind"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:muze",
+   "name": "Muze",
+   "key": "muze",
+   "performers": [
+    "muze"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:yerun",
+   "name": "YERUN",
+   "key": "yerun",
+   "performers": [
+    "yerun"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-rave-cave"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:okayval",
+   "name": "Okayval",
+   "key": "okayval",
+   "performers": [
+    "okayval"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:quintino",
+   "name": "Quintino",
+   "key": "quintino",
+   "performers": [
+    "quintino"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:sick-individuals",
+   "name": "Sick individuals",
+   "key": "sick-individuals",
+   "performers": [
+    "sick-individuals"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:superheroes",
+   "name": "Superheroes",
+   "key": "superheroes",
+   "performers": [
+    "superheroes"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:yves-v-b2b-stadiumx",
+   "name": "Yves V b2b StadiumX",
+   "key": "yves-v-b2b-stadiumx",
+   "performers": [
+    "yves-v",
+    "stadiumx"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:planaxis"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alex-kennon",
+   "name": "Alex Kennon",
+   "key": "alex-kennon",
+   "performers": [
+    "alex-kennon"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bobbi-antonni",
+   "name": "Bobbi Antonni",
+   "key": "bobbi-antonni",
+   "performers": [
+    "bobbi-antonni"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:cristiano-da-silva",
+   "name": "Cristiano Da Silva",
+   "key": "cristiano-da-silva",
+   "performers": [
+    "cristiano-da-silva"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:delafino-and-luna-fino",
+   "name": "Delafino & Luna Fino",
+   "key": "delafino-and-luna-fino",
+   "performers": [
+    "delafino-and-luna-fino"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dominico",
+   "name": "Dominico",
+   "key": "dominico",
+   "performers": [
+    "dominico"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:eli-rojas",
+   "name": "Eli Rojas",
+   "key": "eli-rojas",
+   "performers": [
+    "eli-rojas"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:oriol-calvo",
+   "name": "Oriol Calvo",
+   "key": "oriol-calvo",
+   "performers": [
+    "oriol-calvo"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rayco-santos",
+   "name": "Rayco Santos",
+   "key": "rayco-santos",
+   "performers": [
+    "rayco-santos"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:valentin-huedo",
+   "name": "Valentín Huedo",
+   "key": "valentin-huedo",
+   "performers": [
+    "valentin-huedo"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:melodia-by-corona"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bella-claxton-b2b-paige-tomlinson",
+   "name": "Bella Claxton b2b Paige Tomlinson",
+   "key": "bella-claxton-b2b-paige-tomlinson",
+   "performers": [
+    "bella-claxton",
+    "paige-tomlinson"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hu",
+   "name": "HU",
+   "key": "hu",
+   "performers": [
+    "hu"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kyle-starkey",
+   "name": "Kyle Starkey",
+   "key": "kyle-starkey",
+   "performers": [
+    "kyle-starkey"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lisa-korver",
+   "name": "Lisa Korver",
+   "key": "lisa-korver",
+   "performers": [
+    "lisa-korver"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mendosa",
+   "name": "Mendosa",
+   "key": "mendosa",
+   "performers": [
+    "mendosa"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:morgan-seatree",
+   "name": "Morgan Seatree",
+   "key": "morgan-seatree",
+   "performers": [
+    "morgan-seatree"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:newtone",
+   "name": "Newtone",
+   "key": "newtone",
+   "performers": [
+    "newtone"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:rise"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:adrian-mills",
+   "name": "Adrián Mills",
+   "key": "adrian-mills",
+   "performers": [
+    "adrian-mills"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:alycia-bezgo-b2b-biianco",
+   "name": "Alycia Bezgo B2B Biianco",
+   "key": "alycia-bezgo-b2b-biianco",
+   "performers": [
+    "alycia-bezgo",
+    "biianco"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kobosil",
+   "name": "Kobosil",
+   "key": "kobosil",
+   "performers": [
+    "kobosil"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:mirage",
+   "name": "Mirage",
+   "key": "mirage",
+   "performers": [
+    "mirage"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:nikolina",
+   "name": "Nikolina",
+   "key": "nikolina",
+   "performers": [
+    "nikolina"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:portex",
+   "name": "Portex",
+   "key": "portex",
+   "performers": [
+    "portex"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:rianna-holley",
+   "name": "Rianna Holley",
+   "key": "rianna-holley",
+   "performers": [
+    "rianna-holley"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:trym",
+   "name": "Trym",
+   "key": "trym",
+   "performers": [
+    "trym"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:atmosphere"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:catalina",
+   "name": "Catalina",
+   "key": "catalina",
+   "performers": [
+    "catalina"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:helena-lauwaert",
+   "name": "Helena Lauwaert",
+   "key": "helena-lauwaert",
+   "performers": [
+    "helena-lauwaert"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kellar",
+   "name": "Kellar",
+   "key": "kellar",
+   "performers": [
+    "kellar"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:lammer",
+   "name": "Lammer",
+   "key": "lammer",
+   "performers": [
+    "lammer"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:malugi",
+   "name": "Malugi",
+   "key": "malugi",
+   "performers": [
+    "malugi"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:saidah",
+   "name": "Saidah",
+   "key": "saidah",
+   "performers": [
+    "saidah"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:core"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:bhaskar",
+   "name": "Bhaskar",
+   "key": "bhaskar",
+   "performers": [
+    "bhaskar"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:brina-knauss",
+   "name": "Brina Knauss",
+   "key": "brina-knauss",
+   "performers": [
+    "brina-knauss"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:franc-fala-b2b-benja",
+   "name": "Franc Fala b2b Benja",
+   "key": "franc-fala-b2b-benja",
+   "performers": [
+    "franc-fala",
+    "benja"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:kevin-de-vries-b2b-meduza",
+   "name": "Kevin de Vries b2b Meduza",
+   "key": "kevin-de-vries-b2b-meduza",
+   "performers": [
+    "kevin-de-vries",
+    "meduza"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:like-mike",
+   "name": "Like Mike",
+   "key": "like-mike",
+   "performers": [
+    "like-mike"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:crystal-garden"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
+   "performers": [
+    "darren-styles"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:diego-miranda-b2b-jerry-davila",
+   "name": "Diego Miranda b2b Jerry Davila",
+   "key": "diego-miranda-b2b-jerry-davila",
+   "performers": [
+    "diego-miranda",
+    "jerry-davila"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dimitri-vegas",
+   "name": "Dimitri Vegas",
+   "key": "dimitri-vegas",
+   "performers": [
+    "dimitri-vegas"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:hypaton",
+   "name": "Hypaton",
+   "key": "hypaton",
+   "performers": [
+    "hypaton"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:the-library"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:brian",
+   "name": "Brian",
+   "key": "brian",
+   "performers": [
+    "brian"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:jan-v",
+   "name": "Jan V",
+   "key": "jan-v",
+   "performers": [
+    "jan-v"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:moose-bar"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:dj-lex",
+   "name": "DJ Lex",
+   "key": "dj-lex",
+   "performers": [
+    "dj-lex"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:house-of-fortune-by-jbl"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:the-criminal-sounds",
+   "name": "The Criminal Sounds",
+   "key": "the-criminal-sounds",
+   "performers": [
+    "the-criminal-sounds"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:house-of-fortune-by-jbl"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:the-rocketman",
+   "name": "The Rocketman",
+   "key": "the-rocketman",
+   "performers": [
+    "the-rocketman"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:house-of-fortune-by-jbl"
+    }
+   ]
+  },
+  {
+   "id": "tomorrowland-2026:tigerlily",
+   "name": "TIGERLILY",
+   "key": "tigerlily",
+   "performers": [
+    "tigerlily"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "tomorrowland-2026:house-of-fortune-by-jbl"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dodmagazine.es",
+   "url": "https://www.dodmagazine.es/carteltomorrowland-2026/",
+   "title": "Tomorrowland 2026 desvela su impresionante cartel al completo",
+   "publisher": "DOD Magazine",
+   "published": "2026-01-22",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "abcd74567ff2c256a06541ab3e1a30a7b0107aec1d970822ea6da5cda94041a8",
+   "bytes": 14827
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.dodmagazine.es/carteltomorrowland-2026/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "abcd74567ff2c256a06541ab3e1a30a7b0107aec1d970822ea6da5cda94041a8"
+   }
+  ]
+ }
+}

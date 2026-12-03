@@ -196,5 +196,27 @@
         "Sunday"
       ]
     ]
+  },
+  "edc-mexico-2026": {
+    "festivalId": "edc-mexico",
+    "name": "EDC Mexico 2026",
+    "year": 2026,
+    "timezone": "America/Mexico_City",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-02-20",
+        "Friday"
+      ],
+      [
+        "2026-02-21",
+        "Saturday"
+      ],
+      [
+        "2026-02-22",
+        "Sunday"
+      ]
+    ]
   }
 }

@@ -1,0 +1,2190 @@
+{
+ "id": "edc-orlando-2026",
+ "festivalId": "edc-orlando",
+ "name": "EDC Orlando 2026",
+ "year": 2026,
+ "timezone": "America/New_York",
+ "rolloverHour": 8,
+ "completeness": "complete_schedule",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-11-06",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-11-07",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-11-08",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "edc-orlando-2026:kineticfield",
+   "name": "kineticFIELD"
+  },
+  {
+   "id": "edc-orlando-2026:circuitgrounds",
+   "name": "circuitGROUNDS"
+  },
+  {
+   "id": "edc-orlando-2026:neongarden",
+   "name": "neonGARDEN"
+  },
+  {
+   "id": "edc-orlando-2026:stereobloom",
+   "name": "stereoBLOOM"
+  },
+  {
+   "id": "edc-orlando-2026:casa-bacardi",
+   "name": "CASA BACARDÍ"
+  }
+ ],
+ "artists": [
+  {
+   "id": "edc-orlando-2026:zack-martino",
+   "name": "Zack Martino",
+   "key": "zack-martino",
+   "performers": [
+    "zack-martino"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:joa",
+   "name": "JOA",
+   "key": "joa",
+   "performers": [
+    "joa"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:hayla",
+   "name": "HAYLA",
+   "key": "hayla",
+   "performers": [
+    "hayla"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:pegassi",
+   "name": "Pegassi",
+   "key": "pegassi",
+   "performers": [
+    "pegassi"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:alesso-sunset-set",
+   "name": "Alesso (Sunset Set)",
+   "key": "alesso-sunset-set",
+   "performers": [
+    "alesso-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:kream",
+   "name": "KREAM",
+   "key": "kream",
+   "performers": [
+    "kream"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:monoky",
+   "name": "Monoky",
+   "key": "monoky",
+   "performers": [
+    "monoky"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:me-n-u",
+   "name": "Me n ü",
+   "key": "me-n-u",
+   "performers": [
+    "me-n-u"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:twinsick",
+   "name": "Twinsick",
+   "key": "twinsick",
+   "performers": [
+    "twinsick"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:aaron-hibell",
+   "name": "Aaron Hibell",
+   "key": "aaron-hibell",
+   "performers": [
+    "aaron-hibell"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:acraze-b2b-cid",
+   "name": "ACRAZE B2B CID",
+   "key": "acraze-b2b-cid",
+   "performers": [
+    "acraze",
+    "cid"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:alan-walker-sunset-set",
+   "name": "Alan Walker (Sunset Set)",
+   "key": "alan-walker-sunset-set",
+   "performers": [
+    "alan-walker-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:nico-moreno",
+   "name": "Nico Moreno",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:esse",
+   "name": "ESSE",
+   "key": "esse",
+   "performers": [
+    "esse"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:ar-co",
+   "name": "AR/CO",
+   "key": "ar-co",
+   "performers": [
+    "ar-co"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:ian-asher",
+   "name": "Ian Asher",
+   "key": "ian-asher",
+   "performers": [
+    "ian-asher"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:slander-sunset-set",
+   "name": "SLANDER (Sunset Set)",
+   "key": "slander-sunset-set",
+   "performers": [
+    "slander-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:sloth",
+   "name": "Sloth",
+   "key": "sloth",
+   "performers": [
+    "sloth"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:benda-b2b-vastive",
+   "name": "Benda B2B Vastive",
+   "key": "benda-b2b-vastive",
+   "performers": [
+    "benda",
+    "vastive"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:big-florida",
+   "name": "Big Florida",
+   "key": "big-florida",
+   "performers": [
+    "big-florida"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:kompany",
+   "name": "Kompany",
+   "key": "kompany",
+   "performers": [
+    "kompany"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:adventure-club-sunset-set",
+   "name": "Adventure Club (Sunset Set)",
+   "key": "adventure-club-sunset-set",
+   "performers": [
+    "adventure-club-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:bou-b2b-kanine",
+   "name": "Bou B2B Kanine",
+   "key": "bou-b2b-kanine",
+   "performers": [
+    "bou",
+    "kanine"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:whethan",
+   "name": "Whethan",
+   "key": "whethan",
+   "performers": [
+    "whethan"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:levity",
+   "name": "Levity",
+   "key": "levity",
+   "performers": [
+    "levity"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:fury-with-mc-dino",
+   "name": "Fury with MC Dino",
+   "key": "fury-with-mc-dino",
+   "performers": [
+    "fury-with-mc-dino"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:madvktm",
+   "name": "MADVKTM",
+   "key": "madvktm",
+   "performers": [
+    "madvktm"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:subsonic",
+   "name": "Subsonic",
+   "key": "subsonic",
+   "performers": [
+    "subsonic"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:avello",
+   "name": "AVELLO",
+   "key": "avello",
+   "performers": [
+    "avello"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:jkyl-and-hyde",
+   "name": "Jkyl & Hyde",
+   "key": "jkyl-and-hyde",
+   "performers": [
+    "jkyl-and-hyde"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:layz",
+   "name": "LAYZ",
+   "key": "layz",
+   "performers": [
+    "layz"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:alleycvt",
+   "name": "ALLEYCVT",
+   "key": "alleycvt",
+   "performers": [
+    "alleycvt"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:ray-volpe",
+   "name": "Ray Volpe",
+   "key": "ray-volpe",
+   "performers": [
+    "ray-volpe"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:skull-machine-black-tiger-sex-machine-x-kai-wachi",
+   "name": "Skull Machine (Black Tiger Sex Machine x Kai Wachi)",
+   "key": "skull-machine-black-tiger-sex-machine-x-kai-wachi",
+   "performers": [
+    "skull-machine-black-tiger-sex-machine-x-kai-wachi"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:dj3piece",
+   "name": "DJ3piece",
+   "key": "dj3piece",
+   "performers": [
+    "dj3piece"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:bella-grazia",
+   "name": "Bella Grazia",
+   "key": "bella-grazia",
+   "performers": [
+    "bella-grazia"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:a-little-sound",
+   "name": "A Little Sound",
+   "key": "a-little-sound",
+   "performers": [
+    "a-little-sound"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:kaivon",
+   "name": "Kaivon",
+   "key": "kaivon",
+   "performers": [
+    "kaivon"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:san-holo-wholesome-riddim-set",
+   "name": "San Holo (Wholesome Riddim Set)",
+   "key": "san-holo-wholesome-riddim-set",
+   "performers": [
+    "san-holo-wholesome-riddim-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:of-the-trees-sunset-set",
+   "name": "Of The Trees (Sunset Set)",
+   "key": "of-the-trees-sunset-set",
+   "performers": [
+    "of-the-trees-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:meduza",
+   "name": "Meduza",
+   "key": "meduza",
+   "performers": [
+    "meduza"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:deorro-b2b-dj-diesel",
+   "name": "Deorro B2B DJ Diesel",
+   "key": "deorro-b2b-dj-diesel",
+   "performers": [
+    "deorro",
+    "dj-diesel"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:holy-priest",
+   "name": "Holy Priest",
+   "key": "holy-priest",
+   "performers": [
+    "holy-priest"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:matthias",
+   "name": "Matthias",
+   "key": "matthias",
+   "performers": [
+    "matthias"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:inbal",
+   "name": "Inbal",
+   "key": "inbal",
+   "performers": [
+    "inbal"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:azzecca",
+   "name": "Azzecca",
+   "key": "azzecca",
+   "performers": [
+    "azzecca"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:obskur-sunset-set",
+   "name": "Obskûr (Sunset Set)",
+   "key": "obskur-sunset-set",
+   "performers": [
+    "obskur-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:omar",
+   "name": "Omar+",
+   "key": "omar",
+   "performers": [
+    "omar"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:brunello",
+   "name": "Brunello",
+   "key": "brunello",
+   "performers": [
+    "brunello"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:josh-baker",
+   "name": "Josh Baker",
+   "key": "josh-baker",
+   "performers": [
+    "josh-baker"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:mai-iachetti",
+   "name": "Mai Iachetti",
+   "key": "mai-iachetti",
+   "performers": [
+    "mai-iachetti"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:kinahau",
+   "name": "KinAhau",
+   "key": "kinahau",
+   "performers": [
+    "kinahau"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:miguelle-and-tons",
+   "name": "Miguelle & Tons",
+   "key": "miguelle-and-tons",
+   "performers": [
+    "miguelle-and-tons"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:luke-dean-b2b-george-smeddles-sunset-set",
+   "name": "Luke Dean B2B George Smeddles (Sunset Set)",
+   "key": "luke-dean-b2b-george-smeddles-sunset-set",
+   "performers": [
+    "luke-dean",
+    "george-smeddles-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:rossi",
+   "name": "Rossi.",
+   "key": "rossi",
+   "performers": [
+    "rossi"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:dennis-cruz",
+   "name": "Dennis Cruz",
+   "key": "dennis-cruz",
+   "performers": [
+    "dennis-cruz"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:franky-rizardo",
+   "name": "Franky Rizardo",
+   "key": "franky-rizardo",
+   "performers": [
+    "franky-rizardo"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:ultrathem",
+   "name": "Ultrathem",
+   "key": "ultrathem",
+   "performers": [
+    "ultrathem"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:shdw",
+   "name": "SHDW",
+   "key": "shdw",
+   "performers": [
+    "shdw"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:adrian-mills",
+   "name": "Adrián Mills",
+   "key": "adrian-mills",
+   "performers": [
+    "adrian-mills"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:marlon-hoffstadt-sunset-set",
+   "name": "Marlon Hoffstadt (Sunset Set)",
+   "key": "marlon-hoffstadt-sunset-set",
+   "performers": [
+    "marlon-hoffstadt-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:boys-noize-b2b-brutalismus-3000",
+   "name": "Boys Noize B2B Brutalismus 3000",
+   "key": "boys-noize-b2b-brutalismus-3000",
+   "performers": [
+    "boys-noize",
+    "brutalismus-3000"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:ki-ki",
+   "name": "KI/KI",
+   "key": "ki-ki",
+   "performers": [
+    "ki-ki"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:klangkuenstler",
+   "name": "Klangkuenstler",
+   "key": "klangkuenstler",
+   "performers": [
+    "klangkuenstler"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:raje",
+   "name": "RAJE",
+   "key": "raje",
+   "performers": [
+    "raje"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:aat",
+   "name": "AAT",
+   "key": "aat",
+   "performers": [
+    "aat"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:idemi",
+   "name": "IDEMI",
+   "key": "idemi",
+   "performers": [
+    "idemi"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
+   "performers": [
+    "joshwa"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:malugi-sunset-set",
+   "name": "MALUGI (Sunset Set)",
+   "key": "malugi-sunset-set",
+   "performers": [
+    "malugi-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:bullet-tooth-b2b-sidney-charles",
+   "name": "Bullet Tooth B2B Sidney Charles",
+   "key": "bullet-tooth-b2b-sidney-charles",
+   "performers": [
+    "bullet-tooth",
+    "sidney-charles"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:interplanetary-criminal",
+   "name": "Interplanetary Criminal",
+   "key": "interplanetary-criminal",
+   "performers": [
+    "interplanetary-criminal"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:mph",
+   "name": "MPH",
+   "key": "mph",
+   "performers": [
+    "mph"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:chris-lorenzo",
+   "name": "Chris Lorenzo",
+   "key": "chris-lorenzo",
+   "performers": [
+    "chris-lorenzo"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:alves",
+   "name": "Alves",
+   "key": "alves",
+   "performers": [
+    "alves"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:gabss",
+   "name": "Gabss",
+   "key": "gabss",
+   "performers": [
+    "gabss"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:greg-99",
+   "name": "Greg 99",
+   "key": "greg-99",
+   "performers": [
+    "greg-99"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:fallon",
+   "name": "Fallon",
+   "key": "fallon",
+   "performers": [
+    "fallon"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:devault-sunset-set",
+   "name": "Devault (Sunset Set)",
+   "key": "devault-sunset-set",
+   "performers": [
+    "devault-sunset-set"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:discip",
+   "name": "Discip",
+   "key": "discip",
+   "performers": [
+    "discip"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:roddy-lima",
+   "name": "Roddy Lima",
+   "key": "roddy-lima",
+   "performers": [
+    "roddy-lima"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:ayybo",
+   "name": "AYYBO",
+   "key": "ayybo",
+   "performers": [
+    "ayybo"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:chasewest",
+   "name": "ChaseWest",
+   "key": "chasewest",
+   "performers": [
+    "chasewest"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:m81",
+   "name": "M81!",
+   "key": "m81",
+   "performers": [
+    "m81"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:c-ntra",
+   "name": "CØNTRA",
+   "key": "c-ntra",
+   "performers": [
+    "c-ntra"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:chef-boyarbeatz",
+   "name": "Chef Boyarbeatz",
+   "key": "chef-boyarbeatz",
+   "performers": [
+    "chef-boyarbeatz"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:phrva",
+   "name": "phrva",
+   "key": "phrva",
+   "performers": [
+    "phrva"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:sippy",
+   "name": "Sippy",
+   "key": "sippy",
+   "performers": [
+    "sippy"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:know-good",
+   "name": "Know Good",
+   "key": "know-good",
+   "performers": [
+    "know-good"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:taiki-nulight",
+   "name": "Taiki Nulight",
+   "key": "taiki-nulight",
+   "performers": [
+    "taiki-nulight"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:ravenscoon",
+   "name": "Ravenscoon",
+   "key": "ravenscoon",
+   "performers": [
+    "ravenscoon"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:2ar",
+   "name": "2AR",
+   "key": "2ar",
+   "performers": [
+    "2ar"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:seeing-double",
+   "name": "Seeing Double",
+   "key": "seeing-double",
+   "performers": [
+    "seeing-double"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:night-tales",
+   "name": "Night Tales",
+   "key": "night-tales",
+   "performers": [
+    "night-tales"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:eve-lauren",
+   "name": "Eve Lauren",
+   "key": "eve-lauren",
+   "performers": [
+    "eve-lauren"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:crespo",
+   "name": "Crespo",
+   "key": "crespo",
+   "performers": [
+    "crespo"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:kashovski",
+   "name": "Kashovski",
+   "key": "kashovski",
+   "performers": [
+    "kashovski"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:chantel-jeffries",
+   "name": "Chantel Jeffries",
+   "key": "chantel-jeffries",
+   "performers": [
+    "chantel-jeffries"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:jfuse",
+   "name": "JFUSE",
+   "key": "jfuse",
+   "performers": [
+    "jfuse"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:landis",
+   "name": "Landis",
+   "key": "landis",
+   "performers": [
+    "landis"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:allnightkev",
+   "name": "Allnightkev",
+   "key": "allnightkev",
+   "performers": [
+    "allnightkev"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:cc-love",
+   "name": "CC Love",
+   "key": "cc-love",
+   "performers": [
+    "cc-love"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:juos",
+   "name": "Juos",
+   "key": "juos",
+   "performers": [
+    "juos"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:rommii",
+   "name": "Rommii",
+   "key": "rommii",
+   "performers": [
+    "rommii"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:bryan-softwell-b2b-chini",
+   "name": "Bryan Softwell B2B Chini",
+   "key": "bryan-softwell-b2b-chini",
+   "performers": [
+    "bryan-softwell",
+    "chini"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:marian-br",
+   "name": "Marian (BR)",
+   "key": "marian-br",
+   "performers": [
+    "marian-br"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:brosa",
+   "name": "BROSA",
+   "key": "brosa",
+   "performers": [
+    "brosa"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:joe-vanditti",
+   "name": "Joe Vanditti",
+   "key": "joe-vanditti",
+   "performers": [
+    "joe-vanditti"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:andrea-quintero",
+   "name": "Andrea Quintero",
+   "key": "andrea-quintero",
+   "performers": [
+    "andrea-quintero"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:kofla",
+   "name": "Kofla",
+   "key": "kofla",
+   "performers": [
+    "kofla"
+   ]
+  },
+  {
+   "id": "edc-orlando-2026:william-kiss",
+   "name": "William Kiss",
+   "key": "william-kiss",
+   "performers": [
+    "william-kiss"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:1300:zack-martino",
+   "artistId": "edc-orlando-2026:zack-martino",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "13:00",
+   "end": "14:25"
+  },
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:1425:joa",
+   "artistId": "edc-orlando-2026:joa",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "14:25",
+   "end": "15:25"
+  },
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:1525:hayla",
+   "artistId": "edc-orlando-2026:hayla",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "15:25",
+   "end": "16:25"
+  },
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:1625:pegassi",
+   "artistId": "edc-orlando-2026:pegassi",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "16:25",
+   "end": "17:28"
+  },
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:1728:alesso-sunset-set",
+   "artistId": "edc-orlando-2026:alesso-sunset-set",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "17:28",
+   "end": "18:43"
+  },
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:1847:kream",
+   "artistId": "edc-orlando-2026:kream",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "18:47",
+   "end": "19:57"
+  },
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:2000:afrojack",
+   "artistId": "edc-orlando-2026:afrojack",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "20:00",
+   "end": "21:10"
+  },
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:2113:mau-p",
+   "artistId": "edc-orlando-2026:mau-p",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "21:13",
+   "end": "22:28"
+  },
+  {
+   "id": "edc-orlando-2026:d1:kineticfield:2231:david-guetta",
+   "artistId": "edc-orlando-2026:david-guetta",
+   "day": 1,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "22:31",
+   "end": "23:56"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:1300:monoky",
+   "artistId": "edc-orlando-2026:monoky",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "13:00",
+   "end": "13:33"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:1333:me-n-u",
+   "artistId": "edc-orlando-2026:me-n-u",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "13:33",
+   "end": "14:33"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:1433:twinsick",
+   "artistId": "edc-orlando-2026:twinsick",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "14:33",
+   "end": "15:33"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:1533:aaron-hibell",
+   "artistId": "edc-orlando-2026:aaron-hibell",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "15:33",
+   "end": "16:33"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:1633:acraze-b2b-cid",
+   "artistId": "edc-orlando-2026:acraze-b2b-cid",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "16:33",
+   "end": "17:38"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:1738:alan-walker-sunset-set",
+   "artistId": "edc-orlando-2026:alan-walker-sunset-set",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "17:38",
+   "end": "18:53"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:1857:nico-moreno",
+   "artistId": "edc-orlando-2026:nico-moreno",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "18:57",
+   "end": "20:02"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:2005:steve-aoki",
+   "artistId": "edc-orlando-2026:steve-aoki",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "20:05",
+   "end": "21:10"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:2113:disco-lines",
+   "artistId": "edc-orlando-2026:disco-lines",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "21:13",
+   "end": "22:28"
+  },
+  {
+   "id": "edc-orlando-2026:d2:kineticfield:2231:kaskade",
+   "artistId": "edc-orlando-2026:kaskade",
+   "day": 2,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "22:31",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:1300:esse",
+   "artistId": "edc-orlando-2026:esse",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "13:00",
+   "end": "14:35"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:1435:ar-co",
+   "artistId": "edc-orlando-2026:ar-co",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "14:35",
+   "end": "15:35"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:1535:jessica-audiffred",
+   "artistId": "edc-orlando-2026:jessica-audiffred",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "15:35",
+   "end": "16:35"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:1635:ian-asher",
+   "artistId": "edc-orlando-2026:ian-asher",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "16:35",
+   "end": "17:35"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:1735:slander-sunset-set",
+   "artistId": "edc-orlando-2026:slander-sunset-set",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "17:35",
+   "end": "18:50"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:1854:i-hate-models",
+   "artistId": "edc-orlando-2026:i-hate-models",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "18:54",
+   "end": "19:59"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:2002:alok",
+   "artistId": "edc-orlando-2026:alok",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "20:02",
+   "end": "21:12"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:2115:hardwell",
+   "artistId": "edc-orlando-2026:hardwell",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "21:15",
+   "end": "22:25"
+  },
+  {
+   "id": "edc-orlando-2026:d3:kineticfield:2228:martin-garrix",
+   "artistId": "edc-orlando-2026:martin-garrix",
+   "day": 3,
+   "stageId": "edc-orlando-2026:kineticfield",
+   "start": "22:28",
+   "end": "23:56"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:1300:sloth",
+   "artistId": "edc-orlando-2026:sloth",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "13:00",
+   "end": "14:15"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:1415:benda-b2b-vastive",
+   "artistId": "edc-orlando-2026:benda-b2b-vastive",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "14:15",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:1530:big-florida",
+   "artistId": "edc-orlando-2026:big-florida",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:1630:kompany",
+   "artistId": "edc-orlando-2026:kompany",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:1730:adventure-club-sunset-set",
+   "artistId": "edc-orlando-2026:adventure-club-sunset-set",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:1830:bou-b2b-kanine",
+   "artistId": "edc-orlando-2026:bou-b2b-kanine",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:1930:level-up",
+   "artistId": "edc-orlando-2026:level-up",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:2030:whethan",
+   "artistId": "edc-orlando-2026:whethan",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "20:30",
+   "end": "21:35"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:2135:levity",
+   "artistId": "edc-orlando-2026:levity",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "21:35",
+   "end": "22:45"
+  },
+  {
+   "id": "edc-orlando-2026:d1:circuitgrounds:2245:wooli",
+   "artistId": "edc-orlando-2026:wooli",
+   "day": 1,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:1300:fury-with-mc-dino",
+   "artistId": "edc-orlando-2026:fury-with-mc-dino",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:1430:madvktm",
+   "artistId": "edc-orlando-2026:madvktm",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:1530:subsonic",
+   "artistId": "edc-orlando-2026:subsonic",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:1630:avello",
+   "artistId": "edc-orlando-2026:avello",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:1730:jkyl-and-hyde",
+   "artistId": "edc-orlando-2026:jkyl-and-hyde",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:1830:layz",
+   "artistId": "edc-orlando-2026:layz",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:1930:alleycvt",
+   "artistId": "edc-orlando-2026:alleycvt",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:2030:ray-volpe",
+   "artistId": "edc-orlando-2026:ray-volpe",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:2135:skull-machine-black-tiger-sex-machine-x-kai-wachi",
+   "artistId": "edc-orlando-2026:skull-machine-black-tiger-sex-machine-x-kai-wachi",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "21:35",
+   "end": "22:45"
+  },
+  {
+   "id": "edc-orlando-2026:d2:circuitgrounds:2245:alison-wonderland",
+   "artistId": "edc-orlando-2026:alison-wonderland",
+   "day": 2,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:1300:dj3piece",
+   "artistId": "edc-orlando-2026:dj3piece",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "13:00",
+   "end": "13:10"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:1310:bella-grazia",
+   "artistId": "edc-orlando-2026:bella-grazia",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "13:10",
+   "end": "14:25"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:1425:a-little-sound",
+   "artistId": "edc-orlando-2026:a-little-sound",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "14:25",
+   "end": "15:25"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:1525:kaivon",
+   "artistId": "edc-orlando-2026:kaivon",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "15:25",
+   "end": "16:25"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:1635:san-holo-wholesome-riddim-set",
+   "artistId": "edc-orlando-2026:san-holo-wholesome-riddim-set",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "16:35",
+   "end": "17:25"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:1725:of-the-trees-sunset-set",
+   "artistId": "edc-orlando-2026:of-the-trees-sunset-set",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "17:25",
+   "end": "18:40"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:1840:meduza",
+   "artistId": "edc-orlando-2026:meduza",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "18:40",
+   "end": "19:45"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:1945:maddix",
+   "artistId": "edc-orlando-2026:maddix",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:2045:deorro-b2b-dj-diesel",
+   "artistId": "edc-orlando-2026:deorro-b2b-dj-diesel",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "20:45",
+   "end": "21:50"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:2150:atliens",
+   "artistId": "edc-orlando-2026:atliens",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "21:50",
+   "end": "22:55"
+  },
+  {
+   "id": "edc-orlando-2026:d3:circuitgrounds:2255:holy-priest",
+   "artistId": "edc-orlando-2026:holy-priest",
+   "day": 3,
+   "stageId": "edc-orlando-2026:circuitgrounds",
+   "start": "22:55",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:neongarden:1300:matthias",
+   "artistId": "edc-orlando-2026:matthias",
+   "day": 1,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:neongarden:1500:inbal",
+   "artistId": "edc-orlando-2026:inbal",
+   "day": 1,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:neongarden:1630:azzecca",
+   "artistId": "edc-orlando-2026:azzecca",
+   "day": 1,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:neongarden:1800:obskur-sunset-set",
+   "artistId": "edc-orlando-2026:obskur-sunset-set",
+   "day": 1,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:neongarden:1930:omar",
+   "artistId": "edc-orlando-2026:omar",
+   "day": 1,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:neongarden:2100:brunello",
+   "artistId": "edc-orlando-2026:brunello",
+   "day": 1,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:neongarden:2230:josh-baker",
+   "artistId": "edc-orlando-2026:josh-baker",
+   "day": 1,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:neongarden:1300:mai-iachetti",
+   "artistId": "edc-orlando-2026:mai-iachetti",
+   "day": 2,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:neongarden:1430:kinahau",
+   "artistId": "edc-orlando-2026:kinahau",
+   "day": 2,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:neongarden:1600:miguelle-and-tons",
+   "artistId": "edc-orlando-2026:miguelle-and-tons",
+   "day": 2,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:neongarden:1730:luke-dean-b2b-george-smeddles-sunset-set",
+   "artistId": "edc-orlando-2026:luke-dean-b2b-george-smeddles-sunset-set",
+   "day": 2,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:neongarden:1900:rossi",
+   "artistId": "edc-orlando-2026:rossi",
+   "day": 2,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:neongarden:2030:dennis-cruz",
+   "artistId": "edc-orlando-2026:dennis-cruz",
+   "day": 2,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:neongarden:2200:franky-rizardo",
+   "artistId": "edc-orlando-2026:franky-rizardo",
+   "day": 2,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:neongarden:1300:ultrathem",
+   "artistId": "edc-orlando-2026:ultrathem",
+   "day": 3,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:neongarden:1500:shdw",
+   "artistId": "edc-orlando-2026:shdw",
+   "day": 3,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-orlando-2026:d3:neongarden:1630:adrian-mills",
+   "artistId": "edc-orlando-2026:adrian-mills",
+   "day": 3,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:neongarden:1800:marlon-hoffstadt-sunset-set",
+   "artistId": "edc-orlando-2026:marlon-hoffstadt-sunset-set",
+   "day": 3,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "edc-orlando-2026:d3:neongarden:1930:boys-noize-b2b-brutalismus-3000",
+   "artistId": "edc-orlando-2026:boys-noize-b2b-brutalismus-3000",
+   "day": 3,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:neongarden:2100:ki-ki",
+   "artistId": "edc-orlando-2026:ki-ki",
+   "day": 3,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-orlando-2026:d3:neongarden:2230:klangkuenstler",
+   "artistId": "edc-orlando-2026:klangkuenstler",
+   "day": 3,
+   "stageId": "edc-orlando-2026:neongarden",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:1300:raje",
+   "artistId": "edc-orlando-2026:raje",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "13:00",
+   "end": "14:15"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:1415:aat",
+   "artistId": "edc-orlando-2026:aat",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "14:15",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:1530:idemi",
+   "artistId": "edc-orlando-2026:idemi",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:1630:joshwa",
+   "artistId": "edc-orlando-2026:joshwa",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:1730:malugi-sunset-set",
+   "artistId": "edc-orlando-2026:malugi-sunset-set",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:1845:bullet-tooth-b2b-sidney-charles",
+   "artistId": "edc-orlando-2026:bullet-tooth-b2b-sidney-charles",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:2000:interplanetary-criminal",
+   "artistId": "edc-orlando-2026:interplanetary-criminal",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:2115:mph",
+   "artistId": "edc-orlando-2026:mph",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:stereobloom:2230:chris-lorenzo",
+   "artistId": "edc-orlando-2026:chris-lorenzo",
+   "day": 1,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:1300:alves",
+   "artistId": "edc-orlando-2026:alves",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:1430:gabss",
+   "artistId": "edc-orlando-2026:gabss",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:1530:greg-99",
+   "artistId": "edc-orlando-2026:greg-99",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:1630:fallon",
+   "artistId": "edc-orlando-2026:fallon",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:1730:devault-sunset-set",
+   "artistId": "edc-orlando-2026:devault-sunset-set",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:1845:discip",
+   "artistId": "edc-orlando-2026:discip",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:2000:roddy-lima",
+   "artistId": "edc-orlando-2026:roddy-lima",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:2115:ayybo",
+   "artistId": "edc-orlando-2026:ayybo",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:stereobloom:2230:chasewest",
+   "artistId": "edc-orlando-2026:chasewest",
+   "day": 2,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:1300:m81",
+   "artistId": "edc-orlando-2026:m81",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "13:00",
+   "end": "14:10"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:1410:c-ntra",
+   "artistId": "edc-orlando-2026:c-ntra",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "14:10",
+   "end": "15:10"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:1510:chef-boyarbeatz",
+   "artistId": "edc-orlando-2026:chef-boyarbeatz",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "15:10",
+   "end": "16:10"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:1610:phrva",
+   "artistId": "edc-orlando-2026:phrva",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:1710:sippy",
+   "artistId": "edc-orlando-2026:sippy",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:1815:know-good",
+   "artistId": "edc-orlando-2026:know-good",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "18:15",
+   "end": "19:20"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:1920:taiki-nulight",
+   "artistId": "edc-orlando-2026:taiki-nulight",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "19:20",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:2030:ravenscoon",
+   "artistId": "edc-orlando-2026:ravenscoon",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "20:30",
+   "end": "21:40"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:2140:boogie-t",
+   "artistId": "edc-orlando-2026:boogie-t",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "21:40",
+   "end": "22:50"
+  },
+  {
+   "id": "edc-orlando-2026:d3:stereobloom:2250:troyboi",
+   "artistId": "edc-orlando-2026:troyboi",
+   "day": 3,
+   "stageId": "edc-orlando-2026:stereobloom",
+   "start": "22:50",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:1300:2ar",
+   "artistId": "edc-orlando-2026:2ar",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:1400:seeing-double",
+   "artistId": "edc-orlando-2026:seeing-double",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:1500:night-tales",
+   "artistId": "edc-orlando-2026:night-tales",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:1630:me-n-u",
+   "artistId": "edc-orlando-2026:me-n-u",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:1745:aat",
+   "artistId": "edc-orlando-2026:aat",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:1900:eve-lauren",
+   "artistId": "edc-orlando-2026:eve-lauren",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:2015:crespo",
+   "artistId": "edc-orlando-2026:crespo",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:2130:kashovski",
+   "artistId": "edc-orlando-2026:kashovski",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "edc-orlando-2026:d1:casa-bacardi:2245:chantel-jeffries",
+   "artistId": "edc-orlando-2026:chantel-jeffries",
+   "day": 1,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:casa-bacardi:1300:jfuse",
+   "artistId": "edc-orlando-2026:jfuse",
+   "day": 2,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:casa-bacardi:1400:landis",
+   "artistId": "edc-orlando-2026:landis",
+   "day": 2,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:casa-bacardi:1500:raje",
+   "artistId": "edc-orlando-2026:raje",
+   "day": 2,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:casa-bacardi:1630:allnightkev",
+   "artistId": "edc-orlando-2026:allnightkev",
+   "day": 2,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:casa-bacardi:1800:gabss",
+   "artistId": "edc-orlando-2026:gabss",
+   "day": 2,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:casa-bacardi:1930:cc-love",
+   "artistId": "edc-orlando-2026:cc-love",
+   "day": 2,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-orlando-2026:d2:casa-bacardi:2100:juos",
+   "artistId": "edc-orlando-2026:juos",
+   "day": 2,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-orlando-2026:d2:casa-bacardi:2230:rommii",
+   "artistId": "edc-orlando-2026:rommii",
+   "day": 2,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:casa-bacardi:1300:bryan-softwell-b2b-chini",
+   "artistId": "edc-orlando-2026:bryan-softwell-b2b-chini",
+   "day": 3,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:casa-bacardi:1400:marian-br",
+   "artistId": "edc-orlando-2026:marian-br",
+   "day": 3,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:casa-bacardi:1500:brosa",
+   "artistId": "edc-orlando-2026:brosa",
+   "day": 3,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:casa-bacardi:1630:alves",
+   "artistId": "edc-orlando-2026:alves",
+   "day": 3,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:casa-bacardi:1800:joe-vanditti",
+   "artistId": "edc-orlando-2026:joe-vanditti",
+   "day": 3,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "edc-orlando-2026:d3:casa-bacardi:1930:andrea-quintero",
+   "artistId": "edc-orlando-2026:andrea-quintero",
+   "day": 3,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-orlando-2026:d3:casa-bacardi:2100:kofla",
+   "artistId": "edc-orlando-2026:kofla",
+   "day": 3,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-orlando-2026:d3:casa-bacardi:2230:william-kiss",
+   "artistId": "edc-orlando-2026:william-kiss",
+   "day": 3,
+   "stageId": "edc-orlando-2026:casa-bacardi",
+   "start": "22:30",
+   "end": "00:00"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "live_dataset",
+  "dataset": {
+   "registryId": "edc-orlando-2026",
+   "file": "data.jsx",
+   "sha256": "6d60f0e52c8a963f996b8f7bb501c64d05209197114157ddf09e73856e7a7ba2"
+  },
+  "sources": {
+   "scheduleSource": {
+    "url": "https://orlando.edc.com/lineup/set-times/day-1/",
+    "observedAt": "2026-11-04",
+    "official": true,
+    "dayUrls": {
+     "1": "https://orlando.edc.com/lineup/set-times/day-1/",
+     "2": "https://orlando.edc.com/lineup/set-times/day-2/",
+     "3": "https://orlando.edc.com/lineup/set-times/day-3/"
+    }
+   },
+   "lineupSource": {
+    "url": "https://orlando.edc.com/lineup/",
+    "observedAt": "2026-11-04",
+    "official": true
+   }
+  },
+  "sourceComments": [
+   "// Official day-by-day lineup (orlando.edc.com/lineup day filters, audited",
+   "// 2026-08-22; re-diffed 2026-09-13 against the page's day <li> elements:",
+   "// Fri 36 / Sat 36 / Sun 36 = 108 acts, name-for-name; re-diffed again",
+   "// 2026-11-04: Fri 43 / Sat 43 / Sun 45 + 2 same-day repeat sets = 133). id prefix:",
+   "// ecf Fri Nov 6 / ecs Sat Nov 7 / ecu Sun Nov 8. Genre tags agent-assigned",
+   "// for the press-release groupings, default \"Electronic\" otherwise.",
+   "  // source: https://orlando.edc.com/lineup/set-times/ · imported 2026-11-04 · 133 of 133 acts"
+  ],
+  "captures": [
+   {
+    "page": "dataset",
+    "file": "data.jsx",
+    "registryId": "edc-orlando-2026",
+    "sha256": "6d60f0e52c8a963f996b8f7bb501c64d05209197114157ddf09e73856e7a7ba2"
+   }
+  ]
+ }
+}
