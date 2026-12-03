@@ -1,0 +1,1647 @@
+{
+ "id": "edc-thailand-2025",
+ "festivalId": "edc-thailand",
+ "name": "EDC Thailand 2025",
+ "year": 2025,
+ "timezone": "Asia/Bangkok",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-01-17",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2025-01-18",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2025-01-19",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "edc-thailand-2025:kineticfield",
+   "name": "kineticFIELD"
+  },
+  {
+   "id": "edc-thailand-2025:stereobloom",
+   "name": "stereoBLOOM"
+  },
+  {
+   "id": "edc-thailand-2025:circuitgrounds",
+   "name": "circuitGROUNDS"
+  },
+  {
+   "id": "edc-thailand-2025:bionicjungle",
+   "name": "bionicJUNGLE"
+  },
+  {
+   "id": "edc-thailand-2025:boomboxartcar",
+   "name": "boomboxARTCAR"
+  }
+ ],
+ "artists": [
+  {
+   "id": "edc-thailand-2025:aly-hia",
+   "name": "Aly$hia",
+   "key": "aly-hia",
+   "performers": [
+    "aly-hia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:kikie",
+   "name": "Kikie",
+   "key": "kikie",
+   "performers": [
+    "kikie"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:botcash",
+   "name": "Botcash",
+   "key": "botcash",
+   "performers": [
+    "botcash"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:karty",
+   "name": "Karty",
+   "key": "karty",
+   "performers": [
+    "karty"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:kaaze",
+   "name": "Kaaze",
+   "key": "kaaze",
+   "performers": [
+    "kaaze"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:ayrton-l",
+   "name": "Ayrton L",
+   "key": "ayrton-l",
+   "performers": [
+    "ayrton-l"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:leafe",
+   "name": "Leafe",
+   "key": "leafe",
+   "performers": [
+    "leafe"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:angus",
+   "name": "Angus",
+   "key": "angus",
+   "performers": [
+    "angus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:mandy",
+   "name": "Mandy",
+   "key": "mandy",
+   "performers": [
+    "mandy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:wildstylez",
+   "name": "Wildstylez",
+   "key": "wildstylez",
+   "performers": [
+    "wildstylez"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:rooler",
+   "name": "Rooler",
+   "key": "rooler",
+   "performers": [
+    "rooler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:mish",
+   "name": "Mish",
+   "key": "mish",
+   "performers": [
+    "mish"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:max",
+   "name": "Max",
+   "key": "max",
+   "performers": [
+    "max"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:mode",
+   "name": "Mode",
+   "key": "mode",
+   "performers": [
+    "mode"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:saymyname",
+   "name": "SayMyName",
+   "key": "saymyname",
+   "performers": [
+    "saymyname"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:crankdat",
+   "name": "Crankdat",
+   "key": "crankdat",
+   "performers": [
+    "crankdat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:lucaz",
+   "name": "Lucaz",
+   "key": "lucaz",
+   "performers": [
+    "lucaz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:hedi-lawden",
+   "name": "Hedi Lawden",
+   "key": "hedi-lawden",
+   "performers": [
+    "hedi-lawden"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:cole-knight",
+   "name": "Cole Knight",
+   "key": "cole-knight",
+   "performers": [
+    "cole-knight"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:beltran",
+   "name": "Beltran",
+   "key": "beltran",
+   "performers": [
+    "beltran"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:solardo",
+   "name": "Solardo",
+   "key": "solardo",
+   "performers": [
+    "solardo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:luude",
+   "name": "Luude",
+   "key": "luude",
+   "performers": [
+    "luude"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:fish56octagon",
+   "name": "Fish56Octagon",
+   "key": "fish56octagon",
+   "performers": [
+    "fish56octagon"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:bohra",
+   "name": "Bohra",
+   "key": "bohra",
+   "performers": [
+    "bohra"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:tiffany",
+   "name": "Tiffany",
+   "key": "tiffany",
+   "performers": [
+    "tiffany"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:tom-william",
+   "name": "Tom William",
+   "key": "tom-william",
+   "performers": [
+    "tom-william"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:l33",
+   "name": "L33",
+   "key": "l33",
+   "performers": [
+    "l33"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:mia-q",
+   "name": "MIA Q",
+   "key": "mia-q",
+   "performers": [
+    "mia-q"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:ajohn",
+   "name": "Ajohn",
+   "key": "ajohn",
+   "performers": [
+    "ajohn"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:shawty-p",
+   "name": "Shawty P",
+   "key": "shawty-p",
+   "performers": [
+    "shawty-p"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:junior",
+   "name": "Junior",
+   "key": "junior",
+   "performers": [
+    "junior"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:pixzy",
+   "name": "Pixzy",
+   "key": "pixzy",
+   "performers": [
+    "pixzy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:meduza",
+   "name": "Meduza",
+   "key": "meduza",
+   "performers": [
+    "meduza"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:chris-lake-b2b-sammy-virji",
+   "name": "Chris Lake B2B Sammy Virji",
+   "key": "chris-lake-b2b-sammy-virji",
+   "performers": [
+    "chris-lake",
+    "sammy-virji"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:baggi",
+   "name": "Baggi",
+   "key": "baggi",
+   "performers": [
+    "baggi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:yuuki-yoshiyama",
+   "name": "Yuuki Yoshiyama",
+   "key": "yuuki-yoshiyama",
+   "performers": [
+    "yuuki-yoshiyama"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:ahadadream",
+   "name": "Ahadadream",
+   "key": "ahadadream",
+   "performers": [
+    "ahadadream"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:indo-warehouse-kahani-vs-kunal-merchant",
+   "name": "Indo Warehouse (Kahani vs Kunal Merchant)",
+   "key": "indo-warehouse-kahani-vs-kunal-merchant",
+   "performers": [
+    "indo-warehouse-kahani-vs-kunal-merchant"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:tokimonsta",
+   "name": "Tokimonsta",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:hugel",
+   "name": "Hugel",
+   "key": "hugel",
+   "performers": [
+    "hugel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:gordo",
+   "name": "Gordo",
+   "key": "gordo",
+   "performers": [
+    "gordo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:sidepiece",
+   "name": "Sidepiece",
+   "key": "sidepiece",
+   "performers": [
+    "sidepiece"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:dj-8asara",
+   "name": "DJ 8asara",
+   "key": "dj-8asara",
+   "performers": [
+    "dj-8asara"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:yukio",
+   "name": "Yukio",
+   "key": "yukio",
+   "performers": [
+    "yukio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:nifra",
+   "name": "Nifra",
+   "key": "nifra",
+   "performers": [
+    "nifra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:billy-gillies",
+   "name": "Billy Gillies",
+   "key": "billy-gillies",
+   "performers": [
+    "billy-gillies"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:giuseppe-ottaviani",
+   "name": "Giuseppe Ottaviani",
+   "key": "giuseppe-ottaviani",
+   "performers": [
+    "giuseppe-ottaviani"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:marlo",
+   "name": "Marlo",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:mr-sour",
+   "name": "Mr. Sour",
+   "key": "mr-sour",
+   "performers": [
+    "mr-sour"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:loods",
+   "name": "Loods",
+   "key": "loods",
+   "performers": [
+    "loods"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:malugi",
+   "name": "Malugi",
+   "key": "malugi",
+   "performers": [
+    "malugi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:dj-heartstring",
+   "name": "DJ Heartstring",
+   "key": "dj-heartstring",
+   "performers": [
+    "dj-heartstring"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:ak-sports",
+   "name": "AK Sports",
+   "key": "ak-sports",
+   "performers": [
+    "ak-sports"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:hiroko-yamamura",
+   "name": "Hiroko Yamamura",
+   "key": "hiroko-yamamura",
+   "performers": [
+    "hiroko-yamamura"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:amp-killa-amorn-mahima",
+   "name": "AMP Killa / Amorn Mahima",
+   "key": "amp-killa-amorn-mahima",
+   "performers": [
+    "amp-killa-amorn-mahima"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:james-jay",
+   "name": "James Jay",
+   "key": "james-jay",
+   "performers": [
+    "james-jay"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:renato-s",
+   "name": "Renato S",
+   "key": "renato-s",
+   "performers": [
+    "renato-s"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:honey-gee",
+   "name": "Honey Gee",
+   "key": "honey-gee",
+   "performers": [
+    "honey-gee"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:milky",
+   "name": "Milky",
+   "key": "milky",
+   "performers": [
+    "milky"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:lazyprince",
+   "name": "Lazyprince",
+   "key": "lazyprince",
+   "performers": [
+    "lazyprince"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:jim-b2b-k-d-b",
+   "name": "Jim B2B K.D.B",
+   "key": "jim-b2b-k-d-b",
+   "performers": [
+    "jim",
+    "k-d-b"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:kay",
+   "name": "Kay",
+   "key": "kay",
+   "performers": [
+    "kay"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:lynne",
+   "name": "Lynne",
+   "key": "lynne",
+   "performers": [
+    "lynne"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:joy-lila-b2b-riviere-and-mc-pradaa",
+   "name": "Joy Lila B2B Riviere & MC Pradaa",
+   "key": "joy-lila-b2b-riviere-and-mc-pradaa",
+   "performers": [
+    "joy-lila",
+    "riviere-and-mc-pradaa"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:22bullets-x-marvinz1r",
+   "name": "22Bullets x Marvinz1r",
+   "key": "22bullets-x-marvinz1r",
+   "performers": [
+    "22bullets-x-marvinz1r"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:kineticfield"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:smile",
+   "name": "Smile",
+   "key": "smile",
+   "performers": [
+    "smile"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:yaat-b2b-iltik",
+   "name": "Yaat B2B Iltik",
+   "key": "yaat-b2b-iltik",
+   "performers": [
+    "yaat",
+    "iltik"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:youna",
+   "name": "Youna",
+   "key": "youna",
+   "performers": [
+    "youna"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:tta",
+   "name": "ØTTA",
+   "key": "tta",
+   "performers": [
+    "tta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:nico-moreno",
+   "name": "Nico Moreno",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:alignment",
+   "name": "Alignment",
+   "key": "alignment",
+   "performers": [
+    "alignment"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:999999999",
+   "name": "999999999",
+   "key": "999999999",
+   "performers": [
+    "999999999"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:stereobloom"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:jai-jetpack",
+   "name": "Jai Jetpack",
+   "key": "jai-jetpack",
+   "performers": [
+    "jai-jetpack"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:corsak",
+   "name": "Corsak",
+   "key": "corsak",
+   "performers": [
+    "corsak"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:wukong",
+   "name": "Wukong",
+   "key": "wukong",
+   "performers": [
+    "wukong"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:armnhmr",
+   "name": "Armnhmr",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:dabin",
+   "name": "Dabin",
+   "key": "dabin",
+   "performers": [
+    "dabin"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:dimension",
+   "name": "Dimension",
+   "key": "dimension",
+   "performers": [
+    "dimension"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:circuitgrounds"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:eli-cicada",
+   "name": "Eli Cicada",
+   "key": "eli-cicada",
+   "performers": [
+    "eli-cicada"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:honeyluv",
+   "name": "HoneyLuv",
+   "key": "honeyluv",
+   "performers": [
+    "honeyluv"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:ameme",
+   "name": "AMÉMÉ",
+   "key": "ameme",
+   "performers": [
+    "ameme"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:mita-gami",
+   "name": "Mita Gami",
+   "key": "mita-gami",
+   "performers": [
+    "mita-gami"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:bionicjungle"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:lisitsyn",
+   "name": "Lisitsyn",
+   "key": "lisitsyn",
+   "performers": [
+    "lisitsyn"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:mordan",
+   "name": "Mordan",
+   "key": "mordan",
+   "performers": [
+    "mordan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:felipe-zona",
+   "name": "Felipe Zona",
+   "key": "felipe-zona",
+   "performers": [
+    "felipe-zona"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:ryu",
+   "name": "Ryu",
+   "key": "ryu",
+   "performers": [
+    "ryu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:amily",
+   "name": "Amily",
+   "key": "amily",
+   "performers": [
+    "amily"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  },
+  {
+   "id": "edc-thailand-2025:sunrise-x-grozzman",
+   "name": "Sunrise x Grozzman",
+   "key": "sunrise-x-grozzman",
+   "performers": [
+    "sunrise-x-grozzman"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "edc-thailand-2025:boomboxartcar"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "everythingbkk.com",
+   "url": "https://everythingbkk.com/event/edc-thailand-2025/",
+   "title": "EDC Thailand 2025 (Phuket, Thailand)",
+   "publisher": "EverythingBKK",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "e2504c33056c91e3f58cb440872e4de5a24dae8e79c56dafd8f49f442971cf6d",
+   "bytes": 5212
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://everythingbkk.com/event/edc-thailand-2025/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "e2504c33056c91e3f58cb440872e4de5a24dae8e79c56dafd8f49f442971cf6d"
+   }
+  ]
+ }
+}

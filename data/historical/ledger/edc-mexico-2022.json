@@ -1,0 +1,40 @@
+{
+  "id": "edc-mexico-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/edc-mexico-2022",
+    "title": "EDC Mexico 2022 Lineup - Feb 25 - 27, 2022",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "3dd5cb506a44de3dfc08f80f522918c2dda5e2c4fe2162c6b367d070dd3e6b51",
+    "bytes": 3087
+  },
+  "printed": {
+    "days": {
+      "1": "Feb 25, 2022",
+      "2": "Feb 26, 2022",
+      "3": "Feb 27, 2022"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-mexico",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-02-25..2022-02-27",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "A concert-listings page (no publication date) that prints the lineup by day; it lists the partners of back-to-back sets as separate names, its spellings are kept as printed, and its \"(Def Leppard Tribute)\" label on Adrenalize, a mislinked band page, is left off the name.",
+  "verified": {
+    "billings": 202,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
