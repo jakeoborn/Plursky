@@ -1,0 +1,956 @@
+{
+ "id": "summerfest-2015",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2015",
+ "year": 2015,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-06-24",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2015-06-25",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2015-06-26",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2015-06-27",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2015-06-28",
+   "label": "Sunday"
+  },
+  {
+   "day": 6,
+   "date": "2015-06-29",
+   "label": "Monday"
+  },
+  {
+   "day": 7,
+   "date": "2015-06-30",
+   "label": "Tuesday"
+  },
+  {
+   "day": 8,
+   "date": "2015-07-01",
+   "label": "Wednesday"
+  },
+  {
+   "day": 9,
+   "date": "2015-07-02",
+   "label": "Thursday"
+  },
+  {
+   "day": 10,
+   "date": "2015-07-03",
+   "label": "Friday"
+  },
+  {
+   "day": 11,
+   "date": "2015-07-04",
+   "label": "Saturday"
+  },
+  {
+   "day": 12,
+   "date": "2015-07-05",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "summerfest-2015:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:bastille",
+   "name": "Bastille",
+   "key": "bastille",
+   "performers": [
+    "bastille"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:sheryl-crow",
+   "name": "Sheryl Crow",
+   "key": "sheryl-crow",
+   "performers": [
+    "sheryl-crow"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:edward-sharpe-and-the-magnetic-zeros",
+   "name": "Edward Sharpe and the Magnetic Zeros",
+   "key": "edward-sharpe-and-the-magnetic-zeros",
+   "performers": [
+    "edward-sharpe-and-the-magnetic-zeros"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:lecrae",
+   "name": "LeCrae",
+   "key": "lecrae",
+   "performers": [
+    "lecrae"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:santigold",
+   "name": "Santigold",
+   "key": "santigold",
+   "performers": [
+    "santigold"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:jane-s-addiction",
+   "name": "Jane's Addiction",
+   "key": "jane-s-addiction",
+   "performers": [
+    "jane-s-addiction"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:aloe-blacc",
+   "name": "Aloe Blacc",
+   "key": "aloe-blacc",
+   "performers": [
+    "aloe-blacc"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:buddy-guy",
+   "name": "Buddy Guy",
+   "key": "buddy-guy",
+   "performers": [
+    "buddy-guy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-doobie-brothers",
+   "name": "The Doobie Brothers",
+   "key": "the-doobie-brothers",
+   "performers": [
+    "the-doobie-brothers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:sammy-hagar-and-the-circle",
+   "name": "Sammy Hagar and The Circle",
+   "key": "sammy-hagar-and-the-circle",
+   "performers": [
+    "sammy-hagar-and-the-circle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:halestorm",
+   "name": "Halestorm",
+   "key": "halestorm",
+   "performers": [
+    "halestorm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-kooks",
+   "name": "The Kooks",
+   "key": "the-kooks",
+   "performers": [
+    "the-kooks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:lindsey-stirling",
+   "name": "Lindsey Stirling",
+   "key": "lindsey-stirling",
+   "performers": [
+    "lindsey-stirling"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:timeflies",
+   "name": "Timeflies",
+   "key": "timeflies",
+   "performers": [
+    "timeflies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:blind-boys-of-alabama",
+   "name": "Blind Boys of Alabama",
+   "key": "blind-boys-of-alabama",
+   "performers": [
+    "blind-boys-of-alabama"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:awolnation",
+   "name": "AWOLNATION",
+   "key": "awolnation",
+   "performers": [
+    "awolnation"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:sublime-with-rome",
+   "name": "Sublime with Rome",
+   "key": "sublime-with-rome",
+   "performers": [
+    "sublime-with-rome"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:lupe-fiasco",
+   "name": "Lupe Fiasco",
+   "key": "lupe-fiasco",
+   "performers": [
+    "lupe-fiasco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:motion-city-soundtrack",
+   "name": "Motion City Soundtrack",
+   "key": "motion-city-soundtrack",
+   "performers": [
+    "motion-city-soundtrack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:walk-the-moon",
+   "name": "Walk the Moon",
+   "key": "walk-the-moon",
+   "performers": [
+    "walk-the-moon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-isley-brothers",
+   "name": "The Isley Brothers",
+   "key": "the-isley-brothers",
+   "performers": [
+    "the-isley-brothers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:dirty-heads",
+   "name": "Dirty Heads",
+   "key": "dirty-heads",
+   "performers": [
+    "dirty-heads"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:mavis-staples",
+   "name": "Mavis Staples",
+   "key": "mavis-staples",
+   "performers": [
+    "mavis-staples"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:billy-currington",
+   "name": "Billy Currington",
+   "key": "billy-currington",
+   "performers": [
+    "billy-currington"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:gogol-bordello",
+   "name": "Gogol Bordello",
+   "key": "gogol-bordello",
+   "performers": [
+    "gogol-bordello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:andrew-mcmahon-in-the-wilderness",
+   "name": "Andrew McMahon in the Wilderness",
+   "key": "andrew-mcmahon-in-the-wilderness",
+   "performers": [
+    "andrew-mcmahon-in-the-wilderness"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:brand-new",
+   "name": "Brand New",
+   "key": "brand-new",
+   "performers": [
+    "brand-new"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:magic",
+   "name": "Magic!",
+   "key": "magic",
+   "performers": [
+    "magic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:public-enemy",
+   "name": "Public Enemy",
+   "key": "public-enemy",
+   "performers": [
+    "public-enemy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:delta-spirit",
+   "name": "Delta Spirit",
+   "key": "delta-spirit",
+   "performers": [
+    "delta-spirit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:trampled-by-turtles",
+   "name": "Trampled by Turtles",
+   "key": "trampled-by-turtles",
+   "performers": [
+    "trampled-by-turtles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:gary-clark-jr",
+   "name": "Gary Clark, Jr.",
+   "key": "gary-clark-jr",
+   "performers": [
+    "gary-clark-jr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:kip-moore",
+   "name": "Kip Moore",
+   "key": "kip-moore",
+   "performers": [
+    "kip-moore"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:pat-benatar-and-neil-giraldo",
+   "name": "Pat Benatar and Neil Giraldo",
+   "key": "pat-benatar-and-neil-giraldo",
+   "performers": [
+    "pat-benatar-and-neil-giraldo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:vance-joy",
+   "name": "Vance Joy",
+   "key": "vance-joy",
+   "performers": [
+    "vance-joy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:coheed-and-cambria",
+   "name": "Coheed and Cambria",
+   "key": "coheed-and-cambria",
+   "performers": [
+    "coheed-and-cambria"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:chase-rice",
+   "name": "Chase Rice",
+   "key": "chase-rice",
+   "performers": [
+    "chase-rice"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:trombone-shorty-and-orleans-avenue",
+   "name": "Trombone Shorty & Orleans Avenue",
+   "key": "trombone-shorty-and-orleans-avenue",
+   "performers": [
+    "trombone-shorty-and-orleans-avenue"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:dj-paris-hilton",
+   "name": "DJ Paris Hilton",
+   "key": "dj-paris-hilton",
+   "performers": [
+    "dj-paris-hilton"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-faint",
+   "name": "The Faint",
+   "key": "the-faint",
+   "performers": [
+    "the-faint"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:martina-mcbride",
+   "name": "Martina McBride",
+   "key": "martina-mcbride",
+   "performers": [
+    "martina-mcbride"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-new-pornographers",
+   "name": "The New Pornographers",
+   "key": "the-new-pornographers",
+   "performers": [
+    "the-new-pornographers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:gaelic-storm",
+   "name": "Gaelic Storm",
+   "key": "gaelic-storm",
+   "performers": [
+    "gaelic-storm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:whitesnake",
+   "name": "Whitesnake",
+   "key": "whitesnake",
+   "performers": [
+    "whitesnake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:flogging-molly",
+   "name": "Flogging Molly",
+   "key": "flogging-molly",
+   "performers": [
+    "flogging-molly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:punch-brothers",
+   "name": "Punch Brothers",
+   "key": "punch-brothers",
+   "performers": [
+    "punch-brothers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:mat-kearney",
+   "name": "Mat Kearney",
+   "key": "mat-kearney",
+   "performers": [
+    "mat-kearney"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:phox",
+   "name": "PHOX",
+   "key": "phox",
+   "performers": [
+    "phox"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:blackberry-smoke",
+   "name": "Blackberry Smoke",
+   "key": "blackberry-smoke",
+   "performers": [
+    "blackberry-smoke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:sheila-e",
+   "name": "Sheila E.",
+   "key": "sheila-e",
+   "performers": [
+    "sheila-e"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:third-eye-blind",
+   "name": "Third Eye Blind",
+   "key": "third-eye-blind",
+   "performers": [
+    "third-eye-blind"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:andy-montanez",
+   "name": "Andy Montañez",
+   "key": "andy-montanez",
+   "performers": [
+    "andy-montanez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:weird-al-yankovic",
+   "name": "Weird Al Yankovic",
+   "key": "weird-al-yankovic",
+   "performers": [
+    "weird-al-yankovic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:new-politics",
+   "name": "New Politics",
+   "key": "new-politics",
+   "performers": [
+    "new-politics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:brett-eldredge",
+   "name": "Brett Eldredge",
+   "key": "brett-eldredge",
+   "performers": [
+    "brett-eldredge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:atlas-genius",
+   "name": "Atlas Genius",
+   "key": "atlas-genius",
+   "performers": [
+    "atlas-genius"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:dirty-dozen-brass-band",
+   "name": "Dirty Dozen Brass Band",
+   "key": "dirty-dozen-brass-band",
+   "performers": [
+    "dirty-dozen-brass-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:kansas",
+   "name": "Kansas",
+   "key": "kansas",
+   "performers": [
+    "kansas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:charles-bradley",
+   "name": "Charles Bradley",
+   "key": "charles-bradley",
+   "performers": [
+    "charles-bradley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:kellie-pickler",
+   "name": "Kellie Pickler",
+   "key": "kellie-pickler",
+   "performers": [
+    "kellie-pickler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:sylvan-esso",
+   "name": "Sylvan Esso",
+   "key": "sylvan-esso",
+   "performers": [
+    "sylvan-esso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:manchester-orchestra",
+   "name": "Manchester Orchestra",
+   "key": "manchester-orchestra",
+   "performers": [
+    "manchester-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:toad-the-wet-sprocket",
+   "name": "Toad the Wet Sprocket",
+   "key": "toad-the-wet-sprocket",
+   "performers": [
+    "toad-the-wet-sprocket"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:mates-of-state",
+   "name": "Mates of State",
+   "key": "mates-of-state",
+   "performers": [
+    "mates-of-state"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-romantics",
+   "name": "The Romantics",
+   "key": "the-romantics",
+   "performers": [
+    "the-romantics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:dark-star-orchestra",
+   "name": "Dark Star Orchestra",
+   "key": "dark-star-orchestra",
+   "performers": [
+    "dark-star-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:kenny-wayne-shepherd",
+   "name": "Kenny Wayne Shepherd",
+   "key": "kenny-wayne-shepherd",
+   "performers": [
+    "kenny-wayne-shepherd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:foghat",
+   "name": "Foghat",
+   "key": "foghat",
+   "performers": [
+    "foghat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:kristian-bush",
+   "name": "Kristian Bush",
+   "key": "kristian-bush",
+   "performers": [
+    "kristian-bush"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:meg-myers",
+   "name": "Meg Myers",
+   "key": "meg-myers",
+   "performers": [
+    "meg-myers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:leftover-salmon",
+   "name": "Leftover Salmon",
+   "key": "leftover-salmon",
+   "performers": [
+    "leftover-salmon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:keller-williams",
+   "name": "Keller Williams",
+   "key": "keller-williams",
+   "performers": [
+    "keller-williams"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:pepper",
+   "name": "Pepper",
+   "key": "pepper",
+   "performers": [
+    "pepper"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:tommy-castro",
+   "name": "Tommy Castro",
+   "key": "tommy-castro",
+   "performers": [
+    "tommy-castro"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:otis-clay",
+   "name": "Otis Clay",
+   "key": "otis-clay",
+   "performers": [
+    "otis-clay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:smash-mouth",
+   "name": "Smash Mouth",
+   "key": "smash-mouth",
+   "performers": [
+    "smash-mouth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-infamous-stringdusters",
+   "name": "The Infamous Stringdusters",
+   "key": "the-infamous-stringdusters",
+   "performers": [
+    "the-infamous-stringdusters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:j-roddy-walston-and-the-business",
+   "name": "J. Roddy Walston & The Business",
+   "key": "j-roddy-walston-and-the-business",
+   "performers": [
+    "j-roddy-walston-and-the-business"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:shakey-graves",
+   "name": "Shakey Graves",
+   "key": "shakey-graves",
+   "performers": [
+    "shakey-graves"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:sloan",
+   "name": "Sloan",
+   "key": "sloan",
+   "performers": [
+    "sloan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:the-mowgli-s",
+   "name": "The Mowgli's",
+   "key": "the-mowgli-s",
+   "performers": [
+    "the-mowgli-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:mother",
+   "name": "Mother",
+   "key": "mother",
+   "performers": [
+    "mother"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:sam-llanas",
+   "name": "Sam Llanas",
+   "key": "sam-llanas",
+   "performers": [
+    "sam-llanas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:seun-kuti-and-egypt-80",
+   "name": "Seun Kuti & Egypt 80",
+   "key": "seun-kuti-and-egypt-80",
+   "performers": [
+    "seun-kuti-and-egypt-80"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:tonic",
+   "name": "Tonic",
+   "key": "tonic",
+   "performers": [
+    "tonic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:big-smo",
+   "name": "Big Smo",
+   "key": "big-smo",
+   "performers": [
+    "big-smo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:field-report",
+   "name": "Field Report",
+   "key": "field-report",
+   "performers": [
+    "field-report"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:taylor-dayne",
+   "name": "Taylor Dayne",
+   "key": "taylor-dayne",
+   "performers": [
+    "taylor-dayne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:elvin-bishop",
+   "name": "Elvin Bishop",
+   "key": "elvin-bishop",
+   "performers": [
+    "elvin-bishop"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:misterwives",
+   "name": "MisterWives",
+   "key": "misterwives",
+   "performers": [
+    "misterwives"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:willy-porter",
+   "name": "Willy Porter",
+   "key": "willy-porter",
+   "performers": [
+    "willy-porter"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2015:saint-motel",
+   "name": "Saint Motel",
+   "key": "saint-motel",
+   "performers": [
+    "saint-motel"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "fox6now.com",
+   "url": "https://www.fox6now.com/news/get-your-music-on-summerfest-unveils-more-than-90-headlining-stage-acts-for-2015",
+   "title": "Get your music on! Summerfest unveils more than 90 headlining stage acts for 2015",
+   "publisher": "FOX6 Milwaukee",
+   "published": "2015-03-24",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "0bb3fdc0891f9ba293871511737d5adc0c239b4d6d6107e48cb9117f4472734b",
+   "bytes": 2780
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.fox6now.com/news/get-your-music-on-summerfest-unveils-more-than-90-headlining-stage-acts-for-2015",
+    "fetchedAt": "2026-12-03",
+    "sha256": "0bb3fdc0891f9ba293871511737d5adc0c239b4d6d6107e48cb9117f4472734b"
+   }
+  ]
+ }
+}

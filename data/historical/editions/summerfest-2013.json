@@ -1,0 +1,1334 @@
+{
+ "id": "summerfest-2013",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2013",
+ "year": 2013,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-06-26",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2013-06-27",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2013-06-28",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2013-06-29",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2013-06-30",
+   "label": "Sunday"
+  },
+  {
+   "day": 6,
+   "date": "2013-07-01",
+   "label": "Monday"
+  },
+  {
+   "day": 7,
+   "date": "2013-07-02",
+   "label": "Tuesday"
+  },
+  {
+   "day": 8,
+   "date": "2013-07-03",
+   "label": "Wednesday"
+  },
+  {
+   "day": 9,
+   "date": "2013-07-04",
+   "label": "Thursday"
+  },
+  {
+   "day": 10,
+   "date": "2013-07-05",
+   "label": "Friday"
+  },
+  {
+   "day": 11,
+   "date": "2013-07-06",
+   "label": "Saturday"
+  },
+  {
+   "day": 12,
+   "date": "2013-07-07",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "summerfest-2013:violent-femmes",
+   "name": "Violent Femmes",
+   "key": "violent-femmes",
+   "performers": [
+    "violent-femmes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-avett-brothers",
+   "name": "The Avett Brothers",
+   "key": "the-avett-brothers",
+   "performers": [
+    "the-avett-brothers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:fun",
+   "name": "FUN.",
+   "key": "fun",
+   "performers": [
+    "fun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:tom-petty-and-the-heartbreakers",
+   "name": "Tom Petty and the Heartbreakers",
+   "key": "tom-petty-and-the-heartbreakers",
+   "performers": [
+    "tom-petty-and-the-heartbreakers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:jason-aldean",
+   "name": "Jason Aldean",
+   "key": "jason-aldean",
+   "performers": [
+    "jason-aldean"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:jake-owen",
+   "name": "Jake Owen",
+   "key": "jake-owen",
+   "performers": [
+    "jake-owen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:thomas-rhett",
+   "name": "Thomas Rhett",
+   "key": "thomas-rhett",
+   "performers": [
+    "thomas-rhett"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:pitbull",
+   "name": "Pitbull",
+   "key": "pitbull",
+   "performers": [
+    "pitbull"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:new-kids-on-the-block",
+   "name": "New Kids on the Block",
+   "key": "new-kids-on-the-block",
+   "performers": [
+    "new-kids-on-the-block"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:98-degrees",
+   "name": "98 Degrees",
+   "key": "98-degrees",
+   "performers": [
+    "98-degrees"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:boyz-ii-men",
+   "name": "Boyz II Men",
+   "key": "boyz-ii-men",
+   "performers": [
+    "boyz-ii-men"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:luke-bryan",
+   "name": "Luke Bryan",
+   "key": "luke-bryan",
+   "performers": [
+    "luke-bryan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:thompson-square",
+   "name": "Thompson Square",
+   "key": "thompson-square",
+   "performers": [
+    "thompson-square"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:florida-georgia-line",
+   "name": "Florida Georgia Line",
+   "key": "florida-georgia-line",
+   "performers": [
+    "florida-georgia-line"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:rush",
+   "name": "Rush",
+   "key": "rush",
+   "performers": [
+    "rush"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:tim-mcgraw",
+   "name": "Tim McGraw",
+   "key": "tim-mcgraw",
+   "performers": [
+    "tim-mcgraw"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:brantley-gilbert",
+   "name": "Brantley Gilbert",
+   "key": "brantley-gilbert",
+   "performers": [
+    "brantley-gilbert"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:love-and-theft",
+   "name": "Love and Theft",
+   "key": "love-and-theft",
+   "performers": [
+    "love-and-theft"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:john-mayer",
+   "name": "John Mayer",
+   "key": "john-mayer",
+   "performers": [
+    "john-mayer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:phillip-phillips",
+   "name": "Phillip Phillips",
+   "key": "phillip-phillips",
+   "performers": [
+    "phillip-phillips"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-eagles",
+   "name": "The Eagles",
+   "key": "the-eagles",
+   "performers": [
+    "the-eagles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:foreigner",
+   "name": "Foreigner",
+   "key": "foreigner",
+   "performers": [
+    "foreigner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:bad-boy",
+   "name": "Bad Boy",
+   "key": "bad-boy",
+   "performers": [
+    "bad-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:billy-idol",
+   "name": "Billy Idol",
+   "key": "billy-idol",
+   "performers": [
+    "billy-idol"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:cherry-pie",
+   "name": "Cherry Pie",
+   "key": "cherry-pie",
+   "performers": [
+    "cherry-pie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:ll-cool-j",
+   "name": "LL Cool J",
+   "key": "ll-cool-j",
+   "performers": [
+    "ll-cool-j"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:dj-z-trip",
+   "name": "DJ Z-Trip",
+   "key": "dj-z-trip",
+   "performers": [
+    "dj-z-trip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:terry-simms",
+   "name": "Terry Simms",
+   "key": "terry-simms",
+   "performers": [
+    "terry-simms"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-zombies",
+   "name": "The Zombies",
+   "key": "the-zombies",
+   "performers": [
+    "the-zombies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:et-tu-bruce",
+   "name": "Et Tu Bruce",
+   "key": "et-tu-bruce",
+   "performers": [
+    "et-tu-bruce"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:dispatch",
+   "name": "Dispatch",
+   "key": "dispatch",
+   "performers": [
+    "dispatch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-ballroom-thieves",
+   "name": "The Ballroom Thieves",
+   "key": "the-ballroom-thieves",
+   "performers": [
+    "the-ballroom-thieves"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:alice-cooper",
+   "name": "Alice Cooper",
+   "key": "alice-cooper",
+   "performers": [
+    "alice-cooper"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:styx",
+   "name": "Styx",
+   "key": "styx",
+   "performers": [
+    "styx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:cody-simpson",
+   "name": "Cody Simpson",
+   "key": "cody-simpson",
+   "performers": [
+    "cody-simpson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:ryan-beatty",
+   "name": "Ryan Beatty",
+   "key": "ryan-beatty",
+   "performers": [
+    "ryan-beatty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-go-go-s",
+   "name": "The Go-Go's",
+   "key": "the-go-go-s",
+   "performers": [
+    "the-go-go-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:barenaked-ladies",
+   "name": "Barenaked Ladies",
+   "key": "barenaked-ladies",
+   "performers": [
+    "barenaked-ladies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:vicci-martinez",
+   "name": "Vicci Martinez",
+   "key": "vicci-martinez",
+   "performers": [
+    "vicci-martinez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:gavin-degraw",
+   "name": "Gavin DeGraw",
+   "key": "gavin-degraw",
+   "performers": [
+    "gavin-degraw"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:nikhil-korula-band",
+   "name": "Nikhil Korula Band",
+   "key": "nikhil-korula-band",
+   "performers": [
+    "nikhil-korula-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:jimmy-eat-world",
+   "name": "Jimmy Eat World",
+   "key": "jimmy-eat-world",
+   "performers": [
+    "jimmy-eat-world"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:super-happy-fun-club",
+   "name": "Super Happy Fun Club",
+   "key": "super-happy-fun-club",
+   "performers": [
+    "super-happy-fun-club"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:kip-moore",
+   "name": "Kip Moore",
+   "key": "kip-moore",
+   "performers": [
+    "kip-moore"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:reo-speedwagon",
+   "name": "REO Speedwagon",
+   "key": "reo-speedwagon",
+   "performers": [
+    "reo-speedwagon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:pat-benatar",
+   "name": "Pat Benatar",
+   "key": "pat-benatar",
+   "performers": [
+    "pat-benatar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:neil-giraldo",
+   "name": "Neil Giraldo",
+   "key": "neil-giraldo",
+   "performers": [
+    "neil-giraldo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:silversun-pickups",
+   "name": "Silversun Pickups",
+   "key": "silversun-pickups",
+   "performers": [
+    "silversun-pickups"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:brandi-carlile",
+   "name": "Brandi Carlile",
+   "key": "brandi-carlile",
+   "performers": [
+    "brandi-carlile"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:zz-ward",
+   "name": "ZZ Ward",
+   "key": "zz-ward",
+   "performers": [
+    "zz-ward"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:guster",
+   "name": "Guster",
+   "key": "guster",
+   "performers": [
+    "guster"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:o-a-r",
+   "name": "O.A.R.",
+   "key": "o-a-r",
+   "performers": [
+    "o-a-r"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:k-naan",
+   "name": "K'NAAN",
+   "key": "k-naan",
+   "performers": [
+    "k-naan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:trampled-by-turtles",
+   "name": "Trampled By Turtles",
+   "key": "trampled-by-turtles",
+   "performers": [
+    "trampled-by-turtles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:yeah-yeah-yeahs",
+   "name": "Yeah Yeah Yeahs",
+   "key": "yeah-yeah-yeahs",
+   "performers": [
+    "yeah-yeah-yeahs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:talib-kweli",
+   "name": "Talib Kweli",
+   "key": "talib-kweli",
+   "performers": [
+    "talib-kweli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:atmosphere",
+   "name": "Atmosphere",
+   "key": "atmosphere",
+   "performers": [
+    "atmosphere"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:yeasayer",
+   "name": "Yeasayer",
+   "key": "yeasayer",
+   "performers": [
+    "yeasayer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:social-distortion",
+   "name": "Social Distortion",
+   "key": "social-distortion",
+   "performers": [
+    "social-distortion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:youngblood-hawke",
+   "name": "Youngblood Hawke",
+   "key": "youngblood-hawke",
+   "performers": [
+    "youngblood-hawke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:timeflies",
+   "name": "Timeflies",
+   "key": "timeflies",
+   "performers": [
+    "timeflies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:mgmt",
+   "name": "MGMT",
+   "key": "mgmt",
+   "performers": [
+    "mgmt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:dark-star-orchestra",
+   "name": "Dark Star Orchestra",
+   "key": "dark-star-orchestra",
+   "performers": [
+    "dark-star-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:hollywood-undead",
+   "name": "Hollywood Undead",
+   "key": "hollywood-undead",
+   "performers": [
+    "hollywood-undead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:buddy-guy",
+   "name": "Buddy Guy",
+   "key": "buddy-guy",
+   "performers": [
+    "buddy-guy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:vena",
+   "name": "VENA",
+   "key": "vena",
+   "performers": [
+    "vena"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:tony-vega",
+   "name": "Tony Vega",
+   "key": "tony-vega",
+   "performers": [
+    "tony-vega"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:5-card-studs",
+   "name": "5 Card Studs",
+   "key": "5-card-studs",
+   "performers": [
+    "5-card-studs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:hot-sauce",
+   "name": "Hot Sauce",
+   "key": "hot-sauce",
+   "performers": [
+    "hot-sauce"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:boogie-men",
+   "name": "Boogie Men",
+   "key": "boogie-men",
+   "performers": [
+    "boogie-men"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-toys",
+   "name": "The Toys",
+   "key": "the-toys",
+   "performers": [
+    "the-toys"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:rhythm-kings",
+   "name": "Rhythm Kings",
+   "key": "rhythm-kings",
+   "performers": [
+    "rhythm-kings"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:eddie-butts",
+   "name": "Eddie Butts",
+   "key": "eddie-butts",
+   "performers": [
+    "eddie-butts"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:uprising",
+   "name": "Uprising",
+   "key": "uprising",
+   "performers": [
+    "uprising"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-barbeez",
+   "name": "The Barbeez",
+   "key": "the-barbeez",
+   "performers": [
+    "the-barbeez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:sweet-tarts",
+   "name": "Sweet Tarts",
+   "key": "sweet-tarts",
+   "performers": [
+    "sweet-tarts"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:love-monkeys",
+   "name": "Love Monkeys",
+   "key": "love-monkeys",
+   "performers": [
+    "love-monkeys"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:cold-sweat-and-the-brew-city-horns",
+   "name": "Cold Sweat & The Brew City Horns",
+   "key": "cold-sweat-and-the-brew-city-horns",
+   "performers": [
+    "cold-sweat-and-the-brew-city-horns"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-spinners",
+   "name": "The Spinners",
+   "key": "the-spinners",
+   "performers": [
+    "the-spinners"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:amadou-and-mariam",
+   "name": "Amadou and Mariam",
+   "key": "amadou-and-mariam",
+   "performers": [
+    "amadou-and-mariam"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:femi-kuti-and-the-positive-force",
+   "name": "Femi Kuti & The Positive Force",
+   "key": "femi-kuti-and-the-positive-force",
+   "performers": [
+    "femi-kuti-and-the-positive-force"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:morris-day-and-the-time",
+   "name": "Morris Day and the Time",
+   "key": "morris-day-and-the-time",
+   "performers": [
+    "morris-day-and-the-time"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:dr-john-and-the-nite-trippers",
+   "name": "Dr. John & The Nite Trippers",
+   "key": "dr-john-and-the-nite-trippers",
+   "performers": [
+    "dr-john-and-the-nite-trippers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:willy-porter-band",
+   "name": "Willy Porter Band",
+   "key": "willy-porter-band",
+   "performers": [
+    "willy-porter-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:omarion",
+   "name": "Omarion",
+   "key": "omarion",
+   "performers": [
+    "omarion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:greg-koch",
+   "name": "Greg Koch",
+   "key": "greg-koch",
+   "performers": [
+    "greg-koch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:big-sam-s-funky-nation",
+   "name": "Big Sam's Funky Nation",
+   "key": "big-sam-s-funky-nation",
+   "performers": [
+    "big-sam-s-funky-nation"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:pat-mccurdy",
+   "name": "Pat McCurdy",
+   "key": "pat-mccurdy",
+   "performers": [
+    "pat-mccurdy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:faux-fir",
+   "name": "Faux Fir",
+   "key": "faux-fir",
+   "performers": [
+    "faux-fir"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-melismatics",
+   "name": "The Melismatics",
+   "key": "the-melismatics",
+   "performers": [
+    "the-melismatics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:bright-kind",
+   "name": "Bright Kind",
+   "key": "bright-kind",
+   "performers": [
+    "bright-kind"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:i-m-not-a-pilot",
+   "name": "I'm Not A Pilot",
+   "key": "i-m-not-a-pilot",
+   "performers": [
+    "i-m-not-a-pilot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-ivorys",
+   "name": "The Ivorys",
+   "key": "the-ivorys",
+   "performers": [
+    "the-ivorys"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-invaders",
+   "name": "The Invaders",
+   "key": "the-invaders",
+   "performers": [
+    "the-invaders"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:midnight-reruns",
+   "name": "Midnight Reruns",
+   "key": "midnight-reruns",
+   "performers": [
+    "midnight-reruns"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:copper-box",
+   "name": "Copper Box",
+   "key": "copper-box",
+   "performers": [
+    "copper-box"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-delta-routine",
+   "name": "The Delta Routine",
+   "key": "the-delta-routine",
+   "performers": [
+    "the-delta-routine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-championship",
+   "name": "The Championship",
+   "key": "the-championship",
+   "performers": [
+    "the-championship"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:archie-powell-and-the-exports",
+   "name": "Archie Powell & The Exports",
+   "key": "archie-powell-and-the-exports",
+   "performers": [
+    "archie-powell-and-the-exports"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:robert-delong",
+   "name": "Robert Delong",
+   "key": "robert-delong",
+   "performers": [
+    "robert-delong"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:dropkick-murphys",
+   "name": "Dropkick Murphys",
+   "key": "dropkick-murphys",
+   "performers": [
+    "dropkick-murphys"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:cake",
+   "name": "Cake",
+   "key": "cake",
+   "performers": [
+    "cake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:imagine-dragons",
+   "name": "Imagine Dragons",
+   "key": "imagine-dragons",
+   "performers": [
+    "imagine-dragons"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-wailers",
+   "name": "The Wailers",
+   "key": "the-wailers",
+   "performers": [
+    "the-wailers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:empire-of-the-sun",
+   "name": "Empire of the Sun",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:leann-rimes",
+   "name": "Leann Rimes",
+   "key": "leann-rimes",
+   "performers": [
+    "leann-rimes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:skillet",
+   "name": "Skillet",
+   "key": "skillet",
+   "performers": [
+    "skillet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:nelly",
+   "name": "Nelly",
+   "key": "nelly",
+   "performers": [
+    "nelly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:311",
+   "name": "311",
+   "key": "311",
+   "performers": [
+    "311"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-mavericks",
+   "name": "The Mavericks",
+   "key": "the-mavericks",
+   "performers": [
+    "the-mavericks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:court-yard-hounds",
+   "name": "Court Yard Hounds",
+   "key": "court-yard-hounds",
+   "performers": [
+    "court-yard-hounds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:blues-traveler",
+   "name": "Blues Traveler",
+   "key": "blues-traveler",
+   "performers": [
+    "blues-traveler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:switchfoot",
+   "name": "Switchfoot",
+   "key": "switchfoot",
+   "performers": [
+    "switchfoot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:less-than-jake",
+   "name": "Less Than Jake",
+   "key": "less-than-jake",
+   "performers": [
+    "less-than-jake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:jana-kramer",
+   "name": "Jana Kramer",
+   "key": "jana-kramer",
+   "performers": [
+    "jana-kramer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:drowning-pool",
+   "name": "Drowning Pool",
+   "key": "drowning-pool",
+   "performers": [
+    "drowning-pool"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:andrew-mcmahon",
+   "name": "Andrew McMahon",
+   "key": "andrew-mcmahon",
+   "performers": [
+    "andrew-mcmahon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:rick-springfield",
+   "name": "Rick Springfield",
+   "key": "rick-springfield",
+   "performers": [
+    "rick-springfield"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:craig-morgan",
+   "name": "Craig Morgan",
+   "key": "craig-morgan",
+   "performers": [
+    "craig-morgan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:loverboy",
+   "name": "Loverboy",
+   "key": "loverboy",
+   "performers": [
+    "loverboy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:twenty-one-pilots",
+   "name": "twenty one pilots",
+   "key": "twenty-one-pilots",
+   "performers": [
+    "twenty-one-pilots"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:grouplove",
+   "name": "Grouplove",
+   "key": "grouplove",
+   "performers": [
+    "grouplove"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:capital-cities",
+   "name": "Capital Cities",
+   "key": "capital-cities",
+   "performers": [
+    "capital-cities"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:atlas-genius",
+   "name": "Atlas Genius",
+   "key": "atlas-genius",
+   "performers": [
+    "atlas-genius"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:matt-and-kim",
+   "name": "Matt & Kim",
+   "key": "matt-and-kim",
+   "performers": [
+    "matt-and-kim"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:cracker",
+   "name": "Cracker",
+   "key": "cracker",
+   "performers": [
+    "cracker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:awolnation",
+   "name": "AWOLNATION",
+   "key": "awolnation",
+   "performers": [
+    "awolnation"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:alex-clare",
+   "name": "Alex Clare",
+   "key": "alex-clare",
+   "performers": [
+    "alex-clare"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-features",
+   "name": "The Features",
+   "key": "the-features",
+   "performers": [
+    "the-features"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-neighbourhood",
+   "name": "The Neighbourhood",
+   "key": "the-neighbourhood",
+   "performers": [
+    "the-neighbourhood"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:the-airborne-toxic-event",
+   "name": "The Airborne Toxic Event",
+   "key": "the-airborne-toxic-event",
+   "performers": [
+    "the-airborne-toxic-event"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:neon-trees",
+   "name": "Neon Trees",
+   "key": "neon-trees",
+   "performers": [
+    "neon-trees"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2013:bad-religion",
+   "name": "Bad Religion",
+   "key": "bad-religion",
+   "performers": [
+    "bad-religion"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "wisn.com",
+   "url": "https://www.wisn.com/article/find-out-who-s-playing-at-summerfest-2013/6316158",
+   "title": "Find out who's playing at Summerfest 2013",
+   "publisher": "WISN",
+   "published": "2013-06-25",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "fdfdf6ea663e0d7fb61d62f249297178aedb2bf5436acdc374e8c3eb07f7c524",
+   "bytes": 6630
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.wisn.com/article/find-out-who-s-playing-at-summerfest-2013/6316158",
+    "fetchedAt": "2026-12-03",
+    "sha256": "fdfdf6ea663e0d7fb61d62f249297178aedb2bf5436acdc374e8c3eb07f7c524"
+   }
+  ]
+ }
+}

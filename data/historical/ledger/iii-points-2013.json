@@ -1,0 +1,37 @@
+{
+  "id": "iii-points-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/iii-points-festivals-full-music-lineup-6478880/",
+    "title": "III Points Festival's Full Music Lineup",
+    "publisher": "Miami New Times",
+    "published": "2013-08-27",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "a116fef2f70b71529028067f465caf9e6b50304a9157b5d4dcdba655513e4d28",
+    "bytes": 2101
+  },
+  "printed": {
+    "days": {}
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "iii-points",
+    "year": 2013,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2013-10-03..2013-10-05",
+    "evidence": "https://www.miaminewtimes.com/music/iii-points-festivals-full-music-lineup-6478880/",
+    "published": "2013-08-27"
+  },
+  "note": "The complete 50-act music roster announced on 27 August 2013, as Miami New Times printed it; later changes are not shown. Undated: the list gives no day for any act. \"(Live)\" and \"(DJ set)\" are dropped from act names. Body High, named among the first headliners in the article's text, is not on the printed roster and is left out. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 50,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
