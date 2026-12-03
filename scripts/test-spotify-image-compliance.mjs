@@ -74,6 +74,14 @@ for (const f of readdirSync('.').filter(f => f.endsWith('.jsx'))) {
   const itunesAny = app.filter(f => /itunes\.apple\.com/i.test(code[f]));
   check(itunesAny.length === 0, `the iTunes Search API is still called (song previews?) in ${itunesAny.join(', ')}`);
   check(/source: "spotify"/.test(code['spotify-api.jsx']), 'control: fetchPreviewUrl no longer records a Spotify source');
+  // Spotify is no longer offered as a connection: nothing outside the API
+  // file starts its sign-in, and no screen asks anyone to connect it. A
+  // listener who linked it before keeps a Disconnect.
+  const connectCalls = app.filter(f => f !== 'spotify-api.jsx' && /\bstartSpotifyAuth\s*\(/.test(code[f]));
+  check(connectCalls.length === 0, `Spotify sign-in is still started from ${connectCalls.join(', ')}`);
+  const connectCopy = app.filter(f => /["'`>][^"'`<]*\b(re)?connect spotify\b/i.test(code[f]));
+  check(connectCopy.length === 0, `a screen still asks to connect Spotify in ${connectCopy.join(', ')}`);
+  check(/function startSpotifyAuth\s*\(/.test(code['spotify-api.jsx']), 'control: startSpotifyAuth is not defined where this check looks');
 }
 
 const PORT = await reservePort();
@@ -530,6 +538,13 @@ try {
         else { localStorage.removeItem('spotify_token'); localStorage.removeItem('spotify_expires'); }
       }, connected);
       await page.goto(`http://127.0.0.1:${PORT}/index.html?artist=${encodeURIComponent(artist.id)}`, { waitUntil: 'domcontentloaded' });
+      if (!connected) {
+        // No connection is offered, so the row is not drawn at all. Wait for
+        // the artist's own screen (its name) before reading what is there.
+        await page.waitForFunction(n => document.body.innerText.toLowerCase().includes(n.toLowerCase()), artist.name, { timeout: 60000 });
+        await sleep(600);
+        return page.evaluate(() => ({ text: document.body.innerText, played: window.__played.slice(), row: !!document.querySelector('[aria-label="Play preview"], [data-preview-status]') }));
+      }
       await page.waitForFunction(() => !!document.querySelector('[aria-label="Play preview"]'), null, { timeout: 60000 });
       await page.click('[aria-label="Play preview"]');
       await sleep(600);
@@ -553,7 +568,7 @@ try {
     check(none.ratio >= 4.5, `[artist] the preview status line is unreadable on its card (contrast ${none.ratio.toFixed(2)}:1, need 4.5)`);
     check(none.played.length === 0, `[artist] audio played with no Spotify preview: ${none.played.join(', ')}`);
     const off = await state('preview', false);
-    check(/CONNECT SPOTIFY TO PREVIEW/.test(off.text) && off.played.length === 0, '[artist] with Spotify disconnected, the row should ask to connect and play nothing');
+    check(!off.row && !/CONNECT SPOTIFY/i.test(off.text) && off.played.length === 0, `[artist] with Spotify disconnected, the preview row must be absent, ask nobody to connect and play nothing (row ${off.row}, played ${off.played.length})`);
     const on = await state('preview', true);
     check(on.played.length === 1 && on.played[0] === SP, `[artist] control: the Spotify preview did not play (${on.played.join(', ')})`);
     check(/PLAYING · VIA SPOTIFY/.test(on.text), '[artist] control: the playing Spotify preview is not labelled VIA SPOTIFY');

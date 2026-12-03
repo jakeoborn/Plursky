@@ -4,10 +4,8 @@ function SpotifyScreen({
 }) {
   var connected = state.spotifyConnected;
   var [spotifyArtists, setSpotifyArtists] = React.useState(null);
-  var [tokenBad, setTokenBad] = React.useState(false);
   var [saveFlash, setSaveFlash] = React.useState(false);
   var [playlistCount, setPlaylistCount] = React.useState(null);
-  var [playlistScanFailed, setPlaylistScanFailed] = React.useState(false);
   var [showAllArtists, setShowAllArtists] = React.useState(false);
   var [scanProgress, setScanProgress] = React.useState("");
   var [amConnected, setAmConnected] = React.useState(() => !!localStorage.getItem("am_user_token"));
@@ -18,14 +16,12 @@ function SpotifyScreen({
     if (!connected) {
       setSpotifyArtists([]);
       setPlaylistCount(null);
-      setPlaylistScanFailed(false);
       setScanProgress("");
       return;
     }
     fetchSpotifyTopArtists(msg => setScanProgress(msg)).then(artists => {
       setScanProgress("");
       if (artists === null) {
-        setTokenBad(true);
         setState({
           ...state,
           spotifyConnected: false
@@ -33,7 +29,6 @@ function SpotifyScreen({
       } else {
         setSpotifyArtists(artists);
         setPlaylistCount(artists._playlistCount ?? null);
-        setPlaylistScanFailed(artists._playlistScanOk === false);
         try {
           var ids = matchLineupArtists(artists).map(a => a._realId || a.id);
           localStorage.setItem('spotify_matched_ids_v1', JSON.stringify(ids));
@@ -85,21 +80,6 @@ function SpotifyScreen({
   var discoveries = spotifyArtists?.length ? getDiscoveries(spotifyArtists, matched, state.saved, 8) : [];
   var fallback = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
   var recs = matched.length ? matched : fallback;
-  var noScopeRecord = (() => {
-    try {
-      return !localStorage.getItem("spotify_auth_scopes");
-    } catch {
-      return false;
-    }
-  })();
-  var missingFollowScope = (() => {
-    try {
-      var s = localStorage.getItem("spotify_auth_scopes") || "";
-      return s !== "" && !s.includes("user-follow-read");
-    } catch {
-      return false;
-    }
-  })();
   var handleSaveAll = () => {
     var newSaved = [...new Set([...state.saved, ...matched.map(a => a._realId || a.id)])];
     setState({
@@ -124,30 +104,7 @@ function SpotifyScreen({
     style: {
       padding: "10px 20px 94px"
     }
-  }, !connected && _isNativeApp() && React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "flex-start",
-      gap: 10,
-      padding: "10px 12px",
-      marginBottom: 14,
-      background: "rgba(var(--signal-rgb),0.10)",
-      border: "1px solid rgba(var(--signal-rgb),0.35)",
-      borderRadius: 12
-    }
-  }, React.createElement("span", {
-    "aria-hidden": true,
-    style: {
-      fontSize: 14,
-      flexShrink: 0
-    }
-  }, "ℹ️"), React.createElement("div", {
-    style: {
-      fontSize: 12,
-      color: "var(--ink)",
-      lineHeight: 1.45
-    }
-  }, "If Spotify sign-in stalls, open ", React.createElement("strong", null, "plursky.com"), " in mobile Safari — it works there reliably and your saved sets sync if you signed in with Apple on Me.")), React.createElement("div", {
+  }, (connected || savedInLineup(state.saved).length > 0 || (window._collectMomentSongs?.() || []).length > 0) && React.createElement("div", {
     style: {
       borderRadius: 20,
       padding: 20,
@@ -157,7 +114,7 @@ function SpotifyScreen({
       position: "relative",
       overflow: "hidden"
     }
-  }, React.createElement("svg", {
+  }, connected && React.createElement("svg", {
     width: "36",
     height: "36",
     viewBox: "0 0 24 24",
@@ -195,7 +152,7 @@ function SpotifyScreen({
       marginBottom: 8,
       maxWidth: "calc(100% - 48px)"
     }
-  }, connected ? "CONNECTED" : "CONNECT SPOTIFY"), React.createElement("div", {
+  }, connected ? "SPOTIFY CONNECTED" : "YOUR SOUNDTRACK"), React.createElement("div", {
     className: "serif",
     style: {
       fontSize: 24,
@@ -208,46 +165,19 @@ function SpotifyScreen({
     style: {
       fontStyle: "italic"
     }
-  }, "personalised")) : React.createElement(React.Fragment, null, "Build your ", React.createElement("span", {
+  }, "personalised")) : React.createElement(React.Fragment, null, "Your saved sets, as a ", React.createElement("span", {
     style: {
       fontStyle: "italic"
     }
-  }, "perfect"), " festival night")), React.createElement("div", {
+  }, "playlist"))), React.createElement("div", {
     style: {
       fontSize: 12,
       opacity: 0.75,
       lineHeight: 1.55,
-      marginBottom: connected && spotifyArtists !== null && (playlistScanFailed || noScopeRecord) ? 8 : 16,
+      marginBottom: 16,
       maxWidth: "88%"
     }
-  }, connected ? matched.length ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.` : spotifyArtists === null ? "Loading your taste…" : "No direct matches — showing genre-based picks below." : "Link Spotify to see your matches, genre breakdown, and play 30-sec previews on any artist."), connected && spotifyArtists !== null && (playlistScanFailed || noScopeRecord || missingFollowScope) && React.createElement("button", {
-    onClick: () => {
-      disconnectSpotify(setState, state);
-      startSpotifyAuth();
-    },
-    style: {
-      display: "block",
-      width: "100%",
-      textAlign: "left",
-      fontSize: 13,
-      lineHeight: 1.5,
-      marginBottom: 14,
-      background: "rgba(var(--signal-rgb),0.18)",
-      border: "1px solid rgba(var(--signal-rgb),0.4)",
-      borderRadius: 8,
-      padding: "8px 10px",
-      color: "var(--signal-ink)",
-      cursor: "pointer",
-      fontFamily: "inherit"
-    }
-  }, missingFollowScope ? "↻ Reconnect Spotify — your current session can't see followed artists. Layton Giordani, Sofi Tukker and others you follow won't be matched until you reconnect." : noScopeRecord && !playlistScanFailed ? "↻ Reconnect Spotify to unlock full playlist scanning — artists in private playlists may be missing." : "↻ Your playlists weren't scanned. Tap to reconnect Spotify with full access — this fixes missing artists like those in private playlists."), tokenBad && React.createElement("div", {
-    style: {
-      fontSize: 13,
-      color: "var(--alert)",
-      marginBottom: 10,
-      letterSpacing: 0.8
-    }
-  }, "Session expired — please reconnect."), React.createElement("div", {
+  }, connected ? matched.length ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.` : spotifyArtists === null ? "Loading your taste…" : "No direct matches — showing genre-based picks below." : "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."), React.createElement("div", {
     style: {
       display: "flex",
       gap: 8,
@@ -273,16 +203,12 @@ function SpotifyScreen({
   }), (window._collectMomentSongs?.() || []).length > 0 && React.createElement(AppleMusicPlaylistButton, {
     state: state,
     soundtrack: true
-  }), React.createElement("button", {
-    onClick: () => {
-      if (!connected) window.plurskyHaptic?.("MEDIUM");
-      connected ? disconnectSpotify(setState, state) : startSpotifyAuth();
-    },
+  }), connected && React.createElement("button", {
+    onClick: () => disconnectSpotify(setState, state),
     style: {
-      background: connected ? "rgba(var(--spotify-rgb),0.2)" : "var(--spotify)",
-      color: connected ? "var(--ink)" : "var(--on-spotify)",
-      border: connected ? "1px solid rgba(var(--spotify-rgb),0.5)" : "none",
-      order: connected ? 0 : -1,
+      background: "rgba(var(--spotify-rgb),0.2)",
+      color: "var(--ink)",
+      border: "1px solid rgba(var(--spotify-rgb),0.5)",
       borderRadius: 999,
       padding: "10px 16px",
       cursor: "pointer",
@@ -291,20 +217,9 @@ function SpotifyScreen({
       letterSpacing: 1.2,
       fontWeight: 500,
       transition: "all 0.3s var(--ease-spring)",
-      animation: connected && spotifyArtists === null ? "savePop 1.2s ease-in-out infinite" : undefined
+      animation: spotifyArtists === null ? "savePop 1.2s ease-in-out infinite" : undefined
     }
-  }, connected && spotifyArtists === null ? "Loading…" : connected ? "Connected" : "Connect Spotify")), APPLE_DEV_TOKEN && savedInLineup(state.saved).length > 0 && React.createElement("div", {
-    style: {
-      marginTop: 10,
-      font: "400 13px/1.45 var(--f-ui)",
-      color: "var(--ink-2)"
-    }
-  }, "Your saved sets build a playlist on ", React.createElement("span", {
-    style: {
-      color: "var(--ink)",
-      fontWeight: 700
-    }
-  }, "Apple Music"), ". Spotify brings your listening in; it doesn't build playlists.")), connected && React.createElement(FollowedNudge, {
+  }, spotifyArtists === null ? "Loading…" : "Disconnect Spotify"))), connected && React.createElement(FollowedNudge, {
     state: state,
     setState: setState
   }), APPLE_DEV_TOKEN && React.createElement("div", {
@@ -368,11 +283,11 @@ function SpotifyScreen({
     style: {
       fontStyle: "italic"
     }
-  }, "matches"), " found") : React.createElement(React.Fragment, null, "Don't use Spotify? ", React.createElement("span", {
+  }, "matches"), " found") : React.createElement(React.Fragment, null, "Match the lineup to ", React.createElement("span", {
     style: {
       fontStyle: "italic"
     }
-  }, "Link Apple Music"))), !amConnected && React.createElement(React.Fragment, null, React.createElement("div", {
+  }, "Apple Music"))), !amConnected && React.createElement(React.Fragment, null, React.createElement("div", {
     style: {
       fontSize: 12,
       color: "var(--text-2)",
@@ -12831,12 +12746,12 @@ function MeScreen({
     style: {
       color: "var(--ink)"
     }
-  }, state.spotifyConnected ? "Music · matched" : "Match the lineup to your Spotify"), React.createElement("div", {
+  }, state.spotifyConnected ? "Music · matched" : "Music"), React.createElement("div", {
     className: "duo-body-s duo-ink2",
     style: {
       marginTop: 2
     }
-  }, state.spotifyConnected ? "Top artists and discoveries" : "Tap to connect")), React.createElement("svg", {
+  }, state.spotifyConnected ? "Top artists and discoveries" : "Apple Music matches and playlists")), React.createElement("svg", {
     "aria-hidden": "true",
     width: "13",
     height: "13",
@@ -17596,7 +17511,14 @@ function RecapScreen({
         fontSize: 14,
         padding: "4px"
       }
-    }, "×")) : React.createElement(React.Fragment, null, React.createElement("input", {
+    }, "×")) : !localStorage.getItem("spotify_token") ? React.createElement("div", {
+      className: "mono",
+      style: {
+        fontSize: 9,
+        letterSpacing: 1.2,
+        color: "var(--text-3)"
+      }
+    }, "SONG SEARCH IS OFF FOR NOW") : React.createElement(React.Fragment, null, React.createElement("input", {
       type: "text",
       value: trackQuery,
       onChange: e => {
@@ -17682,14 +17604,7 @@ function RecapScreen({
         color: "var(--text-3)",
         marginTop: 4
       }
-    }, "Searching…"), !searching && trackQuery.length >= 2 && !localStorage.getItem("spotify_token") && React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        color: "var(--text-3)",
-        marginTop: 4
-      }
-    }, "CONNECT SPOTIFY TO SEARCH SONGS"))), React.createElement("button", {
+    }, "Searching…"))), React.createElement("button", {
       disabled: vidState === "rendering",
       onClick: async () => {
         if (previewAudio) {
