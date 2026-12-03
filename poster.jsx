@@ -99,9 +99,10 @@ function posterCountdownModel(entry, now) {
 // as one sentence to a screen reader; the numerals are hidden from it so a
 // digit-by-digit "1 2 7" never plays.
 const POSTER_CSS = `
-.pc{--pc-bx:72%;--pc-by:36%;position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;margin-top:14px;border-radius:18px;
+.pc{--pc-bx:72%;--pc-by:36%;position:relative;isolation:isolate;container-type:inline-size;margin-top:14px;border-radius:18px;
   color:#fff;background:linear-gradient(162deg,${POSTER_FIELD[0]} 0%,${POSTER_FIELD[1]} 46%,${POSTER_FIELD[2]} 100%);
   box-shadow:0 0 0 1px rgba(160,176,255,.22) inset,0 14px 40px -18px rgba(6,17,79,.8)}
+.pc-fx{position:absolute;inset:0;z-index:-1;overflow:hidden;border-radius:inherit;pointer-events:none}
 .pc-beams{position:absolute;inset:-40%;z-index:-2;pointer-events:none;transform-origin:var(--pc-bx) var(--pc-by);
   background:conic-gradient(from 196deg at var(--pc-bx) var(--pc-by),transparent 0deg,
     rgba(255,45,85,.44) 4deg,transparent 7deg,rgba(255,138,0,.40) 11deg,transparent 14deg,
@@ -115,29 +116,28 @@ const POSTER_CSS = `
   background:radial-gradient(circle at 42% 38%,#fff 0 18%,var(--pc-acc) 46%,rgba(255,255,255,0) 72%);
   box-shadow:0 0 0 10px rgba(255,255,255,.06),0 0 0 22px rgba(255,255,255,.035),0 0 60px 18px var(--pc-glow)}
 .pc-in{position:relative;padding:14px 16px 16px}
-.pc-grid{display:grid;grid-template-columns:1fr auto;border-top:1px solid rgba(255,255,255,.34);border-bottom:1px solid rgba(255,255,255,.34);
+.pc-grid{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:10px;border-top:1px solid rgba(255,255,255,.34);border-bottom:1px solid rgba(255,255,255,.34);
   font:500 10px/1.35 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
 .pc-grid>span{padding:6px 0}
-.pc-grid>span+span{padding-left:10px;border-left:1px solid rgba(255,255,255,.34);text-align:right}
+.pc-grid>span+span{margin-left:auto;padding-left:10px;border-left:1px solid rgba(255,255,255,.34);text-align:right}
 .pc-k{display:block;color:rgba(255,255,255,.72)}
-.pc-hero{display:flex;align-items:flex-end;gap:10px;margin-top:6px}
-.pc-big{font:400 112px/0.86 Anton,"Arial Narrow",sans-serif;font-size:clamp(88px,38cqi,176px);letter-spacing:-.01em;
+.pc-hero{display:flex;flex-wrap:wrap;align-items:flex-end;column-gap:10px;margin-top:6px}
+.pc-big{font:400 112px/1 Anton,"Arial Narrow",sans-serif;font-size:clamp(88px,38cqi,176px);line-height:1;margin-top:-.08em;letter-spacing:-.01em;
   text-shadow:0 2px 0 rgba(2,3,17,.35),0 0 28px rgba(140,160,255,.45)}
 .pc-unit{padding-bottom:8px;font:500 11px/1.3 "Martian Mono",ui-monospace,monospace;letter-spacing:.1em;color:rgba(255,255,255,.86)}
 .pc-name{margin:10px 0 0;font:700 24px/1.1 "Space Grotesk",system-ui,sans-serif;letter-spacing:-.01em;overflow-wrap:anywhere}
-.pc-dates{display:flex;align-items:flex-end;gap:10px;margin-top:8px}
-.pc-dn{font:400 52px/0.9 Anton,"Arial Narrow",sans-serif}
+.pc-dates{display:flex;flex-wrap:wrap;align-items:flex-end;column-gap:10px;row-gap:6px;margin-top:8px}
+.pc-dn{font:400 52px/1 Anton,"Arial Narrow",sans-serif}
 .pc-dm{display:block;font:500 10px/1.3 "Martian Mono",ui-monospace,monospace;letter-spacing:.1em;color:rgba(255,255,255,.78)}
 .pc-dash{width:22px;height:3px;margin-bottom:22px;background:linear-gradient(90deg,#fff,#8E97AE 60%,#E8EEFF)}
-.pc-cells{display:grid;grid-template-columns:repeat(var(--pc-n),1fr);margin-top:12px;border:1px solid rgba(255,255,255,.34);
+.pc-cells{display:flex;flex-wrap:wrap;margin-top:12px;border:1px solid rgba(255,255,255,.34);
   font:500 10px/1.3 "Martian Mono",ui-monospace,monospace;letter-spacing:.08em;background:rgba(2,3,17,.42)}
-.pc-cells>span{padding:6px 8px}
+.pc-cells>span{flex:1 1 0;min-width:max-content;padding:6px 8px}
 .pc-cells>span+span{border-left:1px solid rgba(255,255,255,.34)}
 .pc-cells b{display:block;font:400 24px/1.05 Anton,"Arial Narrow",sans-serif;letter-spacing:.02em}
 .pc-go{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;margin-top:14px;padding:10px 16px;
   border:none;border-radius:12px;background:#fff;color:#06114F;font:600 16px/1.25 "Space Grotesk",system-ui,sans-serif;text-align:left;cursor:pointer}
 .pc-go:focus-visible{outline:3px solid #FFD400;outline-offset:2px}
-.pc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .pc-anim{animation-play-state:paused}
 .pc[data-run="1"] .pc-anim{animation-play-state:running}
 .pc-beams.pc-anim{animation:pcSweep 14s ease-in-out infinite alternate paused}
@@ -201,7 +201,8 @@ function PosterCountdown({ target, onEnter }) {
     <section ref={ref} className="pc" data-run="0" data-landing-countdown={c.id} aria-label={`Countdown to ${c.name}`}
       style={{ "--pc-acc": acc, "--pc-glow": `${acc}66` }}>
       <style>{POSTER_CSS}</style>
-      <div className="pc-beams pc-anim" aria-hidden="true" />
+      <div className="pc-fx" aria-hidden="true">
+      <div className="pc-beams pc-anim" />
       <svg className="pc-arcs" viewBox="0 0 200 200" aria-hidden="true">
         <defs>
           <linearGradient id={`${arcId}c`} x1="0" y1="0" x2="1" y2="1">
@@ -212,8 +213,8 @@ function PosterCountdown({ target, onEnter }) {
         <circle cx="100" cy="100" r="62" fill="none" stroke={`url(#${arcId}c)`} strokeWidth="2.2" strokeDasharray="250 140" strokeLinecap="round" transform="rotate(118 100 100)" />
         <circle cx="100" cy="100" r="78" fill="none" stroke={`url(#${arcId}c)`} strokeWidth="1.2" strokeDasharray="150 340" strokeLinecap="round" transform="rotate(150 100 100)" opacity=".8" />
       </svg>
-      <div className="pc-orb pc-anim" aria-hidden="true" />
-      <p className="pc-sr">{m.caption}{m.dates ? `. ${c.dates || ""}` : ""}{m.place ? `, ${m.place}` : ""}.</p>
+      <div className="pc-orb pc-anim" />
+      </div>
 
       <div className="pc-in">
         <div className="pc-grid" aria-hidden="true">
@@ -221,7 +222,7 @@ function PosterCountdown({ target, onEnter }) {
           <span><span className="pc-k">Edition</span>{m.year || "—"}</span>
         </div>
 
-        <div className="pc-l" aria-hidden="true">
+        <div className="pc-l" role="img" aria-label={`${m.caption}${m.dates ? `. ${c.dates || ""}` : ""}${m.place ? `, ${m.place}` : ""}.`}>
           <div className="pc-hero">
             <span className="pc-big">{m.big}</span>
             <span className="pc-unit">{m.unit}</span>
@@ -235,7 +236,7 @@ function PosterCountdown({ target, onEnter }) {
               <span><span className="pc-dn">{_pad2(m.dates.from.d)}</span><span className="pc-dm">{POSTER_MONTHS[m.dates.from.m]}</span></span>
               {!oneDay && <span className="pc-dash" />}
               {!oneDay && <span><span className="pc-dn">{_pad2(m.dates.to.d)}</span><span className="pc-dm">{POSTER_MONTHS[m.dates.to.m]}</span></span>}
-              {m.place && <span className="pc-dm" style={{ marginLeft: "auto", paddingBottom: 2, textAlign: "right", maxWidth: "48%" }}>{m.place}</span>}
+              {m.place && <span className="pc-dm" style={{ marginLeft: "auto", paddingBottom: 2, textAlign: "right", flex: "0 1 auto", maxWidth: "100%" }}>{m.place}</span>}
             </div>
           )}
           <div className="pc-cells" aria-hidden="true" style={{ "--pc-n": m.cells.length }}>
