@@ -40,8 +40,9 @@ for (const known of ["plursky_moments_v1", "*_saved_v1", "spotify_refresh_token"
   check(scanned.has(known), `positive control: the scan finds ${known}`);
 check(unresolved.length === 0, `every localStorage read/write in the source resolves to a key (${unresolved.slice(0, 3).join(" | ")})`);
 
-// Never exported, whatever a rule says: credentials and other people.
-const NEVER = /token|refresh|pkce|verifier|salt|(^|_)code$|^msg_|^status_(?!me$)|blocked/;
+// Never exported, whatever a rule says: credentials, other people, and set
+// tracking's location evidence (test-set-tracking.mjs: only chrome.jsx reads it).
+const NEVER = /token|refresh|pkce|verifier|salt|(^|_)code$|^msg_|^status_(?!me$)|blocked|^plursky_set_(intervals|taps|manual)_|^plursky_stage_calib_/;
 
 function load(src) {
   const store = new Map();

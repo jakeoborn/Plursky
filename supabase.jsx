@@ -654,6 +654,7 @@ async function sbGetArtistSaveCounts(artistIds) {
 //   others   other people's messages, statuses and ids
 //   cache    downloaded or derived data the app can fetch again
 //   internal app bookkeeping: migrations, seen-flags, crash and debug notes
+//   device   set tracking's location evidence, which stays on this phone
 // A key that matches no rule is not exported (the Supabase sign-in session,
 // `sb-<ref>-auth-token`, is written by the client library and matches none).
 // scripts/test-account-export.mjs reads every key from the source and fails on
@@ -666,7 +667,6 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1",
     "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1",
     "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1",
-    "plursky_set_intervals_v1", "plursky_set_manual_v1", "plursky_set_taps_v1", "plursky_stage_calib_v1",
     "plursky_survey_v1", "wellness", "status_me",
     "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1",
     "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1",
@@ -685,6 +685,11 @@ const _STORAGE_KEY_CLASSES = {
     "am_user_token", "plursky_group_code", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state",
   ],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
+  // Set tracking's evidence stores (GPS runs, taps, corrections, stage anchors
+  // with lat/lng) never leave the phone; only chrome.jsx reads them. Globs, so
+  // this file never names their keys. The verdicts they produce are exported
+  // through plursky_attended_v2.
+  device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_stage_calib_*"],
   cache: [
     "artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1",
     "setlist_*_v3", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
