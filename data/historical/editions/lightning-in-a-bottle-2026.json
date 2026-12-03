@@ -1,0 +1,210 @@
+{
+ "id": "lightning-in-a-bottle-2026",
+ "festivalId": "lightning-in-a-bottle",
+ "name": "Lightning in a Bottle 2026",
+ "year": 2026,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-05-20",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2026-05-21",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2026-05-22",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2026-05-23",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2026-05-24",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lightning-in-a-bottle-2026:empire-of-the-sun",
+   "name": "Empire Of The Sun",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:mochakk",
+   "name": "Mochakk",
+   "key": "mochakk",
+   "performers": [
+    "mochakk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:barry-can-t-swim",
+   "name": "Barry Can’t Swim",
+   "key": "barry-can-t-swim",
+   "performers": [
+    "barry-can-t-swim"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:tinashe",
+   "name": "Tinashe",
+   "key": "tinashe",
+   "performers": [
+    "tinashe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:overmono",
+   "name": "Overmono",
+   "key": "overmono",
+   "performers": [
+    "overmono"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:dj-heartstring",
+   "name": "DJ HEARTSTRING",
+   "key": "dj-heartstring",
+   "performers": [
+    "dj-heartstring"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:nia-archives",
+   "name": "Nia Archives",
+   "key": "nia-archives",
+   "performers": [
+    "nia-archives"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:lee-burridge",
+   "name": "Lee Burridge",
+   "key": "lee-burridge",
+   "performers": [
+    "lee-burridge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:conducta",
+   "name": "Conducta",
+   "key": "conducta",
+   "performers": [
+    "conducta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2026:oppidan",
+   "name": "Oppidan",
+   "key": "oppidan",
+   "performers": [
+    "oppidan"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "electronicgroove.com",
+   "url": "https://electronicgroove.com/lightning-in-a-bottle-returns-to-buena-vista-lake-with-expanded-lineup/",
+   "title": "Lightning in a Bottle returns to Buena Vista Lake with expanded lineup",
+   "publisher": "Electronic Groove",
+   "published": "2026-05-13",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "11dbc296a846fd5624ab9a4ad6982db4820bb8cc7b793725186021296476f22b",
+   "bytes": 1662
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://electronicgroove.com/lightning-in-a-bottle-returns-to-buena-vista-lake-with-expanded-lineup/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "11dbc296a846fd5624ab9a4ad6982db4820bb8cc7b793725186021296476f22b"
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "medusa-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "abc.es",
+    "url": "https://www.abc.es/espana/comunidad-valenciana/medusa-festival-2026-cartel-artistas-horario-conciertos-20260813115018-nt.html",
+    "title": "Medusa Festival 2026: cartel, artistas, horario de los conciertos y cómo llegar a la playa de Cullera",
+    "publisher": "ABC",
+    "published": "2026-08-13",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "dd8fb98d3fa4d168341c3456ed5356b968b873100e91afc4e450a13b88d6d235",
+    "bytes": 3634
+  },
+  "printed": {
+    "days": {
+      "1": "Jueves 13 de agosto",
+      "2": "Viernes 14 de agosto",
+      "3": "Sábado 15 de agosto",
+      "4": "Domingo 16 de agosto"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "medusa",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-08-13..2026-08-16",
+    "evidence": "https://www.europapress.es/comunitat-valenciana/noticia-medusa-bate-record-cierra-185000-asistentes-fin-semana-desafio-meteorologico-20260817114508.html",
+    "published": "2026-08-17"
+  },
+  "note": "ABC's opening-day guide naming the main acts of each of the four days (about 45 of some 150 billed); the census notes Carl Cox's Saturday set was dropped after a flight problem, which this article, written before, still lists.",
+  "verified": {
+    "billings": 43,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

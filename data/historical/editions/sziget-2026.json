@@ -1,0 +1,713 @@
+{
+ "id": "sziget-2026",
+ "festivalId": "sziget",
+ "name": "Sziget 2026",
+ "year": 2026,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-08-11",
+   "label": "Tuesday"
+  },
+  {
+   "day": 2,
+   "date": "2026-08-12",
+   "label": "Wednesday"
+  },
+  {
+   "day": 3,
+   "date": "2026-08-13",
+   "label": "Thursday"
+  },
+  {
+   "day": 4,
+   "date": "2026-08-14",
+   "label": "Friday"
+  },
+  {
+   "day": 5,
+   "date": "2026-08-15",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "sziget-2026:revolut-stage",
+   "name": "Revolut Stage"
+  },
+  {
+   "id": "sziget-2026:bolt-night-stage",
+   "name": "BOLT Night Stage"
+  },
+  {
+   "id": "sziget-2026:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "sziget-2026:budapest-park-stage",
+   "name": "Budapest Park Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "sziget-2026:wolf-alice",
+   "name": "Wolf Alice",
+   "key": "wolf-alice",
+   "performers": [
+    "wolf-alice"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:zara-larsson",
+   "name": "Zara Larsson",
+   "key": "zara-larsson",
+   "performers": [
+    "zara-larsson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:sombr",
+   "name": "Sombr",
+   "key": "sombr",
+   "performers": [
+    "sombr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:underworld",
+   "name": "Underworld",
+   "key": "underworld",
+   "performers": [
+    "underworld"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2026:revolut-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:indira-paganotto",
+   "name": "Indira Paganotto",
+   "key": "indira-paganotto",
+   "performers": [
+    "indira-paganotto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:trym",
+   "name": "Trym",
+   "key": "trym",
+   "performers": [
+    "trym"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:carson-coma",
+   "name": "Carson Coma",
+   "key": "carson-coma",
+   "performers": [
+    "carson-coma"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:biffy-clyro",
+   "name": "Biffy Clyro",
+   "key": "biffy-clyro",
+   "performers": [
+    "biffy-clyro"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:twenty-one-pilots",
+   "name": "Twenty One Pilots",
+   "key": "twenty-one-pilots",
+   "performers": [
+    "twenty-one-pilots"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:natasha-bedingfield",
+   "name": "Natasha Bedingfield",
+   "key": "natasha-bedingfield",
+   "performers": [
+    "natasha-bedingfield"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2026:revolut-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:chet-faker",
+   "name": "Chet Faker",
+   "key": "chet-faker",
+   "performers": [
+    "chet-faker"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2026:revolut-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:ashnikko",
+   "name": "Ashnikko",
+   "key": "ashnikko",
+   "performers": [
+    "ashnikko"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2026:revolut-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:tankcsapda",
+   "name": "Tankcsapda",
+   "key": "tankcsapda",
+   "performers": [
+    "tankcsapda"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2026:budapest-park-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:kispal-es-a-borz",
+   "name": "Kispál és a Borz",
+   "key": "kispal-es-a-borz",
+   "performers": [
+    "kispal-es-a-borz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "sziget-2026:budapest-park-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:loyle-carner",
+   "name": "Loyle Carner",
+   "key": "loyle-carner",
+   "performers": [
+    "loyle-carner"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:lewis-capaldi",
+   "name": "Lewis Capaldi",
+   "key": "lewis-capaldi",
+   "performers": [
+    "lewis-capaldi"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:florence-the-machine",
+   "name": "Florence + The Machine",
+   "key": "florence-the-machine",
+   "performers": [
+    "florence-the-machine"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:parcels",
+   "name": "Parcels",
+   "key": "parcels",
+   "performers": [
+    "parcels"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "sziget-2026:revolut-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:joris-voorn",
+   "name": "Joris Voorn",
+   "key": "joris-voorn",
+   "performers": [
+    "joris-voorn"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:sigrid",
+   "name": "Sigrid",
+   "key": "sigrid",
+   "performers": [
+    "sigrid"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:skepta",
+   "name": "Skepta",
+   "key": "skepta",
+   "performers": [
+    "skepta"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:bring-me-the-horizon",
+   "name": "Bring Me The Horizon",
+   "key": "bring-me-the-horizon",
+   "performers": [
+    "bring-me-the-horizon"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:nia-archives",
+   "name": "Nia Archives",
+   "key": "nia-archives",
+   "performers": [
+    "nia-archives"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2026:revolut-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:anfisa-letyago",
+   "name": "Anfisa Letyago",
+   "key": "anfisa-letyago",
+   "performers": [
+    "anfisa-letyago"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:pogany-indulo",
+   "name": "Pogány Induló",
+   "key": "pogany-indulo",
+   "performers": [
+    "pogany-indulo"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:beton-hofi",
+   "name": "Beton.Hofi",
+   "key": "beton-hofi",
+   "performers": [
+    "beton-hofi"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:sisi",
+   "name": "Sisi",
+   "key": "sisi",
+   "performers": [
+    "sisi"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:bbno",
+   "name": "bbno$",
+   "key": "bbno",
+   "performers": [
+    "bbno"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:jorja-smith",
+   "name": "Jorja Smith",
+   "key": "jorja-smith",
+   "performers": [
+    "jorja-smith"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:soulwax",
+   "name": "Soulwax",
+   "key": "soulwax",
+   "performers": [
+    "soulwax"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:revolut-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:2manydjs",
+   "name": "2manydjs",
+   "key": "2manydjs",
+   "performers": [
+    "2manydjs"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:revolut-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:dimension",
+   "name": "Dimension",
+   "key": "dimension",
+   "performers": [
+    "dimension"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "sziget-2026:bolt-night-stage"
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:quimby",
+   "name": "Quimby",
+   "key": "quimby",
+   "performers": [
+    "quimby"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:analog-balaton",
+   "name": "Analog Balaton",
+   "key": "analog-balaton",
+   "performers": [
+    "analog-balaton"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "sziget-2026:muller-peter-sziami",
+   "name": "Müller Péter Sziámi",
+   "key": "muller-peter-sziami",
+   "performers": [
+    "muller-peter-sziami"
+   ],
+   "appearances": [
+    {
+     "day": 5
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "timeout.com",
+   "url": "https://www.timeout.com/budapest/things-to-do/all-you-need-to-know-for-sziget-2026",
+   "title": "All you need to know for Sziget 2026!",
+   "publisher": "Time Out Budapest",
+   "published": "2026-08-03",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "02261b566d1f0c0dee0bc7855cf4cb2304a964a9fc66603ab3c5d4bc0fe724de",
+   "bytes": 3356
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.timeout.com/budapest/things-to-do/all-you-need-to-know-for-sziget-2026",
+    "fetchedAt": "2026-12-03",
+    "sha256": "02261b566d1f0c0dee0bc7855cf4cb2304a964a9fc66603ab3c5d4bc0fe724de"
+   }
+  ]
+ }
+}

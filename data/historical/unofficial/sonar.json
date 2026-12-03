@@ -197,5 +197,27 @@
         "Saturday"
       ]
     ]
+  },
+  "sonar-2026": {
+    "festivalId": "sonar",
+    "name": "Sónar Barcelona 2026",
+    "year": 2026,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-06-18",
+        "Thursday"
+      ],
+      [
+        "2026-06-19",
+        "Friday"
+      ],
+      [
+        "2026-06-20",
+        "Saturday"
+      ]
+    ]
   }
 }

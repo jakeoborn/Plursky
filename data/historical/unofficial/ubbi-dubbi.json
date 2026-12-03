@@ -119,5 +119,34 @@
         "Sunday"
       ]
     ]
+  },
+  "ubbi-dubbi-2026": {
+    "festivalId": "ubbi-dubbi",
+    "name": "Ubbi Dubbi 2026",
+    "year": 2026,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-04-24",
+        "Friday"
+      ]
+    ],
+    "cancelledDays": [
+      {
+        "date": "2026-04-25",
+        "weekday": "Saturday",
+        "reason": "storms and funnel-cloud reports",
+        "quote": "reports of funnel clouds caused an early cancellation of the festival",
+        "source": {
+          "url": "https://www.dallasobserver.com/music/ubbi-dubbi-edm-fest-day-2-was-good-while-it-lasted-40667993/",
+          "title": "Ubbi Dubbi EDM Fest Day 2 Was Good While it Lasted",
+          "publisher": "Dallas Observer",
+          "published": "2026-04-27",
+          "fetchedAt": "2026-12-03"
+        }
+      }
+    ]
   }
 }

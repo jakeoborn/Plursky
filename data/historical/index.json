@@ -1271,6 +1271,42 @@
    }
   },
   {
+   "id": "bass-canyon-2026",
+   "festivalId": "bass-canyon",
+   "festivalName": "Bass Canyon",
+   "name": "Bass Canyon 2026",
+   "year": 2026,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "thefestivalbabes.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-08-14",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-08-15",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-08-16",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 10,
+    "sets": 0
+   }
+  },
+  {
    "id": "bass-canyon-2025",
    "festivalId": "bass-canyon",
    "festivalName": "Bass Canyon",
@@ -5353,6 +5389,42 @@
    }
   },
   {
+   "id": "das-energi-2026",
+   "festivalId": "das-energi",
+   "festivalName": "Das Energi",
+   "name": "Das Energi 2026",
+   "year": 2026,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "cityweekly.net",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-08-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-08-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-08-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 16,
+    "sets": 0
+   }
+  },
+  {
    "id": "das-energi-2025",
    "festivalId": "das-energi",
    "festivalName": "Das Energi",
@@ -5732,6 +5804,32 @@
    "counts": {
     "stages": 0,
     "artists": 3,
+    "sets": 0
+   }
+  },
+  {
+   "id": "day-zero-tulum-2026",
+   "festivalId": "day-zero-tulum",
+   "festivalName": "Day Zero Tulum",
+   "name": "Day Zero Tulum 2026",
+   "year": 2026,
+   "timezone": "America/Cancun",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "edmhousenetwork.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-01-10",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 7,
     "sets": 0
    }
   },
@@ -10193,6 +10291,52 @@
    }
   },
   {
+   "id": "groove-cruise-2026",
+   "festivalId": "groove-cruise",
+   "festivalName": "Groove Cruise Miami",
+   "name": "Groove Cruise Miami 2026",
+   "year": 2026,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "stagehoppers.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-01-22",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2026-01-23",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2026-01-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2026-01-25",
+     "label": "Sunday"
+    },
+    {
+     "day": 5,
+     "date": "2026-01-26",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 11,
+    "sets": 0
+   }
+  },
+  {
    "id": "groove-cruise-2025",
    "festivalId": "groove-cruise",
    "festivalName": "Groove Cruise Miami",
@@ -11226,6 +11370,42 @@
    }
   },
   {
+   "id": "kappa-futurfestival-2026",
+   "festivalId": "kappa-futurfestival",
+   "festivalName": "Kappa FuturFestival",
+   "name": "Kappa FuturFestival 2026",
+   "year": 2026,
+   "timezone": "Europe/Rome",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "torinotoday.it",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-03",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-05",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 101,
+    "sets": 0
+   }
+  },
+  {
    "id": "kappa-futurfestival-2025",
    "festivalId": "kappa-futurfestival",
    "festivalName": "Kappa FuturFestival",
@@ -11608,6 +11788,52 @@
     {
      "day": 2,
      "date": "2012-07-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 16,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lightning-in-a-bottle-2026",
+   "festivalId": "lightning-in-a-bottle",
+   "festivalName": "Lightning in a Bottle",
+   "name": "Lightning in a Bottle 2026",
+   "year": 2026,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "electronicgroove.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-05-20",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2026-05-21",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2026-05-22",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2026-05-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2026-05-24",
      "label": "Sunday"
     }
    ],
@@ -14738,6 +14964,47 @@
    }
   },
   {
+   "id": "medusa-2026",
+   "festivalId": "medusa",
+   "festivalName": "Medusa Festival",
+   "name": "Medusa Festival 2026",
+   "year": 2026,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "abc.es",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-08-13",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2026-08-14",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2026-08-15",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2026-08-16",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 43,
+    "sets": 0
+   }
+  },
+  {
    "id": "medusa-2025",
    "festivalId": "medusa",
    "festivalName": "Medusa Festival",
@@ -17764,6 +18031,42 @@
    }
   },
   {
+   "id": "primavera-sound-2026",
+   "festivalId": "primavera-sound",
+   "festivalName": "Primavera Sound",
+   "name": "Primavera Sound 2026",
+   "year": 2026,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "Pitchfork",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-06-04",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2026-06-05",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2026-06-06",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 213,
+    "sets": 0
+   }
+  },
+  {
    "id": "primavera-sound-2025",
    "festivalId": "primavera-sound",
    "festivalName": "Primavera Sound",
@@ -18274,6 +18577,47 @@
    "counts": {
     "stages": 0,
     "artists": 109,
+    "sets": 0
+   }
+  },
+  {
+   "id": "shambhala-2026",
+   "festivalId": "shambhala",
+   "festivalName": "Shambhala",
+   "name": "Shambhala 2026",
+   "year": 2026,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "EDM Maniac",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-26",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2026-07-27",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 87,
     "sets": 0
    }
   },
@@ -18812,6 +19156,42 @@
    }
   },
   {
+   "id": "sonar-2026",
+   "festivalId": "sonar",
+   "festivalName": "Sónar Barcelona",
+   "name": "Sónar Barcelona 2026",
+   "year": 2026,
+   "timezone": "Europe/Madrid",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "lahiguera.net",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-06-18",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2026-06-19",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2026-06-20",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 100,
+    "sets": 0
+   }
+  },
+  {
    "id": "sonar-2025",
    "festivalId": "sonar",
    "festivalName": "Sónar Barcelona",
@@ -19307,6 +19687,37 @@
    "counts": {
     "stages": 11,
     "artists": 127,
+    "sets": 0
+   }
+  },
+  {
+   "id": "suenos-2026",
+   "festivalId": "suenos",
+   "festivalName": "Sueños Music Festival",
+   "name": "Sueños Music Festival 2026",
+   "year": 2026,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "telemundochicago.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-05-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2026-05-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 48,
     "sets": 0
    }
   },
@@ -20345,6 +20756,52 @@
    "counts": {
     "stages": 0,
     "artists": 11,
+    "sets": 0
+   }
+  },
+  {
+   "id": "sziget-2026",
+   "festivalId": "sziget",
+   "festivalName": "Sziget",
+   "name": "Sziget 2026",
+   "year": 2026,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "timeout.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-08-11",
+     "label": "Tuesday"
+    },
+    {
+     "day": 2,
+     "date": "2026-08-12",
+     "label": "Wednesday"
+    },
+    {
+     "day": 3,
+     "date": "2026-08-13",
+     "label": "Thursday"
+    },
+    {
+     "day": 4,
+     "date": "2026-08-14",
+     "label": "Friday"
+    },
+    {
+     "day": 5,
+     "date": "2026-08-15",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 46,
     "sets": 0
    }
   },
@@ -22556,6 +23013,32 @@
    }
   },
   {
+   "id": "ubbi-dubbi-2026",
+   "festivalId": "ubbi-dubbi",
+   "festivalName": "Ubbi Dubbi",
+   "name": "Ubbi Dubbi 2026",
+   "year": 2026,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dallasobserver.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-04-24",
+     "label": "Friday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 22,
+    "sets": 0
+   }
+  },
+  {
    "id": "ubbi-dubbi-2025",
    "festivalId": "ubbi-dubbi",
    "festivalName": "Ubbi Dubbi",
@@ -23629,6 +24112,32 @@
    "counts": {
     "stages": 6,
     "artists": 80,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-south-africa-2026",
+   "festivalId": "ultra-south-africa",
+   "festivalName": "Ultra South Africa",
+   "name": "Ultra South Africa 2026",
+   "year": 2026,
+   "timezone": "Africa/Johannesburg",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "anythinggoes.co.za",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-04-25",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 42,
     "sets": 0
    }
   },

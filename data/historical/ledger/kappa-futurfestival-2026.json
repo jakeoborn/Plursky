@@ -1,0 +1,41 @@
+{
+  "id": "kappa-futurfestival-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "torinotoday.it",
+    "url": "https://www.torinotoday.it/eventi/guida-kappa-futurfestival-2026-parco-dora-mezzi-lineup-mangiare.html",
+    "title": "Via al Kappa FuturFestival 2026 fino al 5 luglio: da Skrillex a Charlotte De Witte, oltre 100 artisti per tre giorni di musica elettronica | La guida",
+    "publisher": "TorinoToday",
+    "published": "2026-07-03",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "1647cd4fcbc82e8aea61c2d1a26845f8b7ade71ceed3090ca934079f533a19df",
+    "bytes": 3365
+  },
+  "printed": {
+    "days": {
+      "1": "Venerdì 3 luglio",
+      "2": "Sabato 4 luglio",
+      "3": "Domenica 5 luglio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-07-03..2026-07-05",
+    "evidence": "https://askanews.it/2026/07/06/si-e-chiuso-con-successo-a-torino-il-kappa-futurfestival/",
+    "published": "2026-07-06"
+  },
+  "note": "TorinoToday's festival-day guide printing the complete lineup split by day, published on the opening day (3 July 2026); later changes are not shown. Text saved from the article's intro and lineup section.",
+  "verified": {
+    "billings": 101,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
