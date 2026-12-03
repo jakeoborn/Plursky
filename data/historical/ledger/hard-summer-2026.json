@@ -1,0 +1,45 @@
+{
+  "method": "live_dataset",
+  "registryId": "hard-summer-2026",
+  "file": "data/festivals/hard-summer-2026.js",
+  "rowsSha256": "e0c5a27bf0b60590d541630ea3fa74657da5c823fc0c4e73b1685ec1c978e4d1",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://hardsummer.com/lineup/set-times/day-1/",
+      "observedAt": "2026-09-06",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE set times: hardsummer.com/lineup/set-times/day-1/ and /day-2/,",
+    "//   read 2026-09-06. Every start/end below is the page's own",
+    "//   `data-timestamp-start` / `data-timestamp-end` attribute — machine",
+    "//   values, not OCR off a grid image, so there is no transcription risk.",
+    "//   ⚠ Those epochs encode LOCAL WALL-CLOCK AS UTC: Kali Uchis reads",
+    "//   1785617760 = 2026-08-01T20:56Z, and the page renders it \"08:56 PM\".",
+    "//   Read them with a UTC formatter and you get the local time directly.",
+    "//   Convert them to real PDT instants and every set shifts 7 hours.",
+    "// SOURCE stages: the same two pages — seven `set-list__stage` headings,",
+    "//   in the order HARD, HARDER, Green, Purple, Pink, Ice Cream Truck,",
+    "//   Beatbox Art Car. Same seven both days.",
+    "// SOURCE venue + hours + policy: hardsummer.com/info/, read 2026-09-06 —",
+    "//   \"Hollywood Park adjacent to SoFi Stadium\", \"1011 Stadium Dr, Inglewood,",
+    "//   CA 90305\", both days \"starts at 2PM · ends at 10PM\", \"You must be 18+",
+    "//   to enter and 21+ for alcohol/VIP\", NO re-entry, NO camping, cashless,",
+    "//   rain or shine.",
+    "// SOURCE venue polygon: OpenStreetMap way 34007147, via Overpass",
+    "//   2026-09-06. All 93 surveyed vertices verbatim.",
+    "// SOURCE sun times: api.sunrise-sunset.org at the OSM polygon centroid,",
+    "//   2026-09-06, converted to PDT."
+  ],
+  "stageOrder": [
+    "HARD",
+    "HARDER",
+    "Green",
+    "Purple",
+    "Pink",
+    "Ice Cream Truck",
+    "Beatbox Art Car"
+  ],
+  "dropped": []
+}

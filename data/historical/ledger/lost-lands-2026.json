@@ -1,0 +1,26 @@
+{
+  "method": "live_dataset",
+  "registryId": "lost-lands-2026",
+  "file": "data.jsx",
+  "rowsSha256": "5991f2b09a7dde4d07eefb80c4acbbb91f7a0585c9bd4e488db52ebdc968af42",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://github.com/johnta2000/johnta2000.github.io/blob/01315c1f03c0a01c9a8294132ac8cb6480a49ac3/convex/lostLandsSetTimes.ts",
+      "observedAt": "2026-09-10",
+      "official": false
+    }
+  },
+  "sourceComments": [
+    "  // source: https://github.com/johnta2000/johnta2000.github.io/blob/01315c1f03c0a01c9a8294132ac8cb6480a49ac3/convex/lostLandsSetTimes.ts · imported 2026-09-11 · 206 of 210 acts"
+  ],
+  "stageOrder": [
+    "Prehistoric Paradox",
+    "Wompy Woods",
+    "The Crater",
+    "Subsidia Stage",
+    "Forest Stage",
+    "Raptor Alley",
+    "The Grove"
+  ],
+  "dropped": []
+}

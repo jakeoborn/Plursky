@@ -1,0 +1,1996 @@
+{
+ "id": "escape-halloween-2026",
+ "festivalId": "escape-halloween",
+ "name": "Escape Halloween 2026",
+ "year": 2026,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 8,
+ "completeness": "complete_schedule",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-10-30",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-10-31",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "escape-halloween-2026:the-big-top",
+   "name": "The Big Top"
+  },
+  {
+   "id": "escape-halloween-2026:feeding-grounds",
+   "name": "Feeding Grounds"
+  },
+  {
+   "id": "escape-halloween-2026:the-warehouse",
+   "name": "The Warehouse"
+  },
+  {
+   "id": "escape-halloween-2026:sewer-district",
+   "name": "Sewer District"
+  },
+  {
+   "id": "escape-halloween-2026:the-cage",
+   "name": "The Cage"
+  },
+  {
+   "id": "escape-halloween-2026:danse-macabre",
+   "name": "Danse Macabre"
+  },
+  {
+   "id": "escape-halloween-2026:beatbox-art-car",
+   "name": "Beatbox Art Car"
+  }
+ ],
+ "artists": [
+  {
+   "id": "escape-halloween-2026:solitaire",
+   "name": "Solitaire",
+   "key": "solitaire",
+   "performers": [
+    "solitaire"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:cascada",
+   "name": "Cascada",
+   "key": "cascada",
+   "performers": [
+    "cascada"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:morten",
+   "name": "MORTEN",
+   "key": "morten",
+   "performers": [
+    "morten"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:kream",
+   "name": "KREAM",
+   "key": "kream",
+   "performers": [
+    "kream"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:cloonee",
+   "name": "Cloonee",
+   "key": "cloonee",
+   "performers": [
+    "cloonee"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:lumi",
+   "name": "LUMI",
+   "key": "lumi",
+   "performers": [
+    "lumi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:telykast",
+   "name": "TELYKAST",
+   "key": "telykast",
+   "performers": [
+    "telykast"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:joyryde-sunset-set",
+   "name": "JOYRYDE (Sunset Set)",
+   "key": "joyryde-sunset-set",
+   "performers": [
+    "joyryde-sunset-set"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:ian-asher",
+   "name": "Ian Asher",
+   "key": "ian-asher",
+   "performers": [
+    "ian-asher"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:pixie-dust",
+   "name": "Pixie Dust",
+   "key": "pixie-dust",
+   "performers": [
+    "pixie-dust"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:k-d-presents-kill-the-kid",
+   "name": "k?d presents: Kill The Kid",
+   "key": "k-d-presents-kill-the-kid",
+   "performers": [
+    "k-d-presents-kill-the-kid"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:mish",
+   "name": "Mish",
+   "key": "mish",
+   "performers": [
+    "mish"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:gammer",
+   "name": "Gammer",
+   "key": "gammer",
+   "performers": [
+    "gammer"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:frontliner-journey-set",
+   "name": "Frontliner (Journey Set)",
+   "key": "frontliner-journey-set",
+   "performers": [
+    "frontliner-journey-set"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:anime-no-boundaries",
+   "name": "AniMe - No Boundaries",
+   "key": "anime-no-boundaries",
+   "performers": [
+    "anime-no-boundaries"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:showtek-hardstyle-set",
+   "name": "Showtek (Hardstyle Set)",
+   "key": "showtek-hardstyle-set",
+   "performers": [
+    "showtek-hardstyle-set"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
+   "performers": [
+    "darren-styles"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:coone-b2b-dj-isaac",
+   "name": "Coone B2B DJ Isaac",
+   "key": "coone-b2b-dj-isaac",
+   "performers": [
+    "coone",
+    "dj-isaac"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:lady-faith-b2b-lny-tnz",
+   "name": "Lady Faith B2B LNY TNZ",
+   "key": "lady-faith-b2b-lny-tnz",
+   "performers": [
+    "lady-faith",
+    "lny-tnz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:cat-and-maomi",
+   "name": "Cat & Maomi",
+   "key": "cat-and-maomi",
+   "performers": [
+    "cat-and-maomi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:pedroz",
+   "name": "PEDROZ",
+   "key": "pedroz",
+   "performers": [
+    "pedroz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:rommii",
+   "name": "Rommii",
+   "key": "rommii",
+   "performers": [
+    "rommii"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:andruss-b2b-juos",
+   "name": "Andruss B2B Juos",
+   "key": "andruss-b2b-juos",
+   "performers": [
+    "andruss",
+    "juos"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:girl-math",
+   "name": "Girl Math",
+   "key": "girl-math",
+   "performers": [
+    "girl-math"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:san-pacho",
+   "name": "San Pacho",
+   "key": "san-pacho",
+   "performers": [
+    "san-pacho"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:omnom",
+   "name": "OMNOM",
+   "key": "omnom",
+   "performers": [
+    "omnom"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:morelia",
+   "name": "Morelia",
+   "key": "morelia",
+   "performers": [
+    "morelia"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:trancemaster-krause",
+   "name": "Trancemaster Krause",
+   "key": "trancemaster-krause",
+   "performers": [
+    "trancemaster-krause"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:kloud",
+   "name": "Kloud",
+   "key": "kloud",
+   "performers": [
+    "kloud"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:cera-khin",
+   "name": "Cera Khin",
+   "key": "cera-khin",
+   "performers": [
+    "cera-khin"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:azyr",
+   "name": "Azyr",
+   "key": "azyr",
+   "performers": [
+    "azyr"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:clara-cuve",
+   "name": "Clara Cuvé",
+   "key": "clara-cuve",
+   "performers": [
+    "clara-cuve"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:trym",
+   "name": "Trym",
+   "key": "trym",
+   "performers": [
+    "trym"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:chrysalis",
+   "name": "Chrysalis",
+   "key": "chrysalis",
+   "performers": [
+    "chrysalis"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:alex-chapman-b2b-zoe-gitter",
+   "name": "Alex Chapman B2B Zoe Gitter",
+   "key": "alex-chapman-b2b-zoe-gitter",
+   "performers": [
+    "alex-chapman",
+    "zoe-gitter"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:sedef-adasi",
+   "name": "Sedef Adasï",
+   "key": "sedef-adasi",
+   "performers": [
+    "sedef-adasi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:champion",
+   "name": "Champion",
+   "key": "champion",
+   "performers": [
+    "champion"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:avalon-emerson",
+   "name": "Avalon Emerson",
+   "key": "avalon-emerson",
+   "performers": [
+    "avalon-emerson"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:dj-heartstring",
+   "name": "DJ Heartstring",
+   "key": "dj-heartstring",
+   "performers": [
+    "dj-heartstring"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:malugi",
+   "name": "MALUGI",
+   "key": "malugi",
+   "performers": [
+    "malugi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:malugi-presents-matteo-and-friends-b2b",
+   "name": "MALUGI presents Matteo & Friends B2B",
+   "key": "malugi-presents-matteo-and-friends-b2b",
+   "performers": [
+    "malugi-presents-matteo-and-friends-b2b"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:all-the-reason",
+   "name": "All The Reason",
+   "key": "all-the-reason",
+   "performers": [
+    "all-the-reason"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:modal-nodes",
+   "name": "MODAL NODES",
+   "key": "modal-nodes",
+   "performers": [
+    "modal-nodes"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:hershe",
+   "name": "HerShe",
+   "key": "hershe",
+   "performers": [
+    "hershe"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:a-little-sound",
+   "name": "A Little Sound",
+   "key": "a-little-sound",
+   "performers": [
+    "a-little-sound"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:cyclops",
+   "name": "Cyclops",
+   "key": "cyclops",
+   "performers": [
+    "cyclops"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:getter",
+   "name": "Getter",
+   "key": "getter",
+   "performers": [
+    "getter"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:ydg",
+   "name": "YDG",
+   "key": "ydg",
+   "performers": [
+    "ydg"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:acyan",
+   "name": "Acyan",
+   "key": "acyan",
+   "performers": [
+    "acyan"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:ero808",
+   "name": "ero808",
+   "key": "ero808",
+   "performers": [
+    "ero808"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:jon-casey",
+   "name": "Jon Casey",
+   "key": "jon-casey",
+   "performers": [
+    "jon-casey"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:know-good",
+   "name": "Know Good",
+   "key": "know-good",
+   "performers": [
+    "know-good"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:bou",
+   "name": "Bou",
+   "key": "bou",
+   "performers": [
+    "bou"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:dr-fresch",
+   "name": "Dr. Fresch",
+   "key": "dr-fresch",
+   "performers": [
+    "dr-fresch"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:too-hort",
+   "name": "Too $hort",
+   "key": "too-hort",
+   "performers": [
+    "too-hort"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:ja-rule",
+   "name": "Ja Rule",
+   "key": "ja-rule",
+   "performers": [
+    "ja-rule"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:dabin",
+   "name": "Dabin",
+   "key": "dabin",
+   "performers": [
+    "dabin"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:kana-hishiya",
+   "name": "Kana Hishiya",
+   "key": "kana-hishiya",
+   "performers": [
+    "kana-hishiya"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:silvie-loto",
+   "name": "Silvie Loto",
+   "key": "silvie-loto",
+   "performers": [
+    "silvie-loto"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:adam-ten",
+   "name": "Adam Ten",
+   "key": "adam-ten",
+   "performers": [
+    "adam-ten"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:joseph-capriati-b2b-sosa",
+   "name": "Joseph Capriati B2B Sosa",
+   "key": "joseph-capriati-b2b-sosa",
+   "performers": [
+    "joseph-capriati",
+    "sosa"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:jamie-jones-b2b-franky-rizardo",
+   "name": "Jamie Jones B2B Franky Rizardo",
+   "key": "jamie-jones-b2b-franky-rizardo",
+   "performers": [
+    "jamie-jones",
+    "franky-rizardo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:jsmn",
+   "name": "JSMN",
+   "key": "jsmn",
+   "performers": [
+    "jsmn"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:yanamaste",
+   "name": "Yanamaste",
+   "key": "yanamaste",
+   "performers": [
+    "yanamaste"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:funk-assault",
+   "name": "Funk Assault",
+   "key": "funk-assault",
+   "performers": [
+    "funk-assault"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:indira-paganotto",
+   "name": "Indira Paganotto",
+   "key": "indira-paganotto",
+   "performers": [
+    "indira-paganotto"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:999999999",
+   "name": "999999999",
+   "key": "999999999",
+   "performers": [
+    "999999999"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:hiwater",
+   "name": "HIWATER",
+   "key": "hiwater",
+   "performers": [
+    "hiwater"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:kimmo",
+   "name": "Kimmo",
+   "key": "kimmo",
+   "performers": [
+    "kimmo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:monic",
+   "name": "Monic",
+   "key": "monic",
+   "performers": [
+    "monic"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:all-rise",
+   "name": "All Rise",
+   "key": "all-rise",
+   "performers": [
+    "all-rise"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:roroll-b2b-hua",
+   "name": "RoRoll B2B HUA",
+   "key": "roroll-b2b-hua",
+   "performers": [
+    "roroll",
+    "hua"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:seung",
+   "name": "SEUNG",
+   "key": "seung",
+   "performers": [
+    "seung"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:honeypacq",
+   "name": "HoneyPacq",
+   "key": "honeypacq",
+   "performers": [
+    "honeypacq"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:b2",
+   "name": "B2",
+   "key": "b2",
+   "performers": [
+    "b2"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:death-simulator",
+   "name": "Death Simulator",
+   "key": "death-simulator",
+   "performers": [
+    "death-simulator"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:comadoses",
+   "name": "Comadoses",
+   "key": "comadoses",
+   "performers": [
+    "comadoses"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:landopolo",
+   "name": "Landopolo",
+   "key": "landopolo",
+   "performers": [
+    "landopolo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:coe",
+   "name": "$coe",
+   "key": "coe",
+   "performers": [
+    "coe"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:desa-deca",
+   "name": "Desa Deca",
+   "key": "desa-deca",
+   "performers": [
+    "desa-deca"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:nina-j",
+   "name": "Nina J",
+   "key": "nina-j",
+   "performers": [
+    "nina-j"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:spency-be",
+   "name": "Spency Be",
+   "key": "spency-be",
+   "performers": [
+    "spency-be"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:mark-lizaola",
+   "name": "Mark Lizaola",
+   "key": "mark-lizaola",
+   "performers": [
+    "mark-lizaola"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:richard-vission",
+   "name": "Richard Vission",
+   "key": "richard-vission",
+   "performers": [
+    "richard-vission"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:shaking",
+   "name": "SHAKING",
+   "key": "shaking",
+   "performers": [
+    "shaking"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:marie-nyx",
+   "name": "Marie Nyx",
+   "key": "marie-nyx",
+   "performers": [
+    "marie-nyx"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:tykni",
+   "name": "TYKNI",
+   "key": "tykni",
+   "performers": [
+    "tykni"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:mr-fowler",
+   "name": "Mr. Fowler",
+   "key": "mr-fowler",
+   "performers": [
+    "mr-fowler"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:lady-sinclair",
+   "name": "Lady Sinclair",
+   "key": "lady-sinclair",
+   "performers": [
+    "lady-sinclair"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:benni-ola",
+   "name": "Benni Ola",
+   "key": "benni-ola",
+   "performers": [
+    "benni-ola"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:sabrosura-boyz",
+   "name": "Sabrosura Boyz",
+   "key": "sabrosura-boyz",
+   "performers": [
+    "sabrosura-boyz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:dr-greco",
+   "name": "Dr. Greco",
+   "key": "dr-greco",
+   "performers": [
+    "dr-greco"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:morelia-b2b-pixie-dust",
+   "name": "Morelia B2B Pixie Dust",
+   "key": "morelia-b2b-pixie-dust",
+   "performers": [
+    "morelia",
+    "pixie-dust"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:killmatter",
+   "name": "KILLMATTER",
+   "key": "killmatter",
+   "performers": [
+    "killmatter"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:craymak",
+   "name": "CRaymak",
+   "key": "craymak",
+   "performers": [
+    "craymak"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:sim-ivy",
+   "name": "Sim Ivy",
+   "key": "sim-ivy",
+   "performers": [
+    "sim-ivy"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:fvlako",
+   "name": "FVLAKO",
+   "key": "fvlako",
+   "performers": [
+    "fvlako"
+   ]
+  },
+  {
+   "id": "escape-halloween-2026:juos",
+   "name": "Juos",
+   "key": "juos",
+   "performers": [
+    "juos"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:1600:solitaire",
+   "artistId": "escape-halloween-2026:solitaire",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:1715:nervo",
+   "artistId": "escape-halloween-2026:nervo",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:1830:cascada",
+   "artistId": "escape-halloween-2026:cascada",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:1900:morten",
+   "artistId": "escape-halloween-2026:morten",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:2000:kream",
+   "artistId": "escape-halloween-2026:kream",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:2100:benny-benassi",
+   "artistId": "escape-halloween-2026:benny-benassi",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:2215:dimitri-vegas-and-like-mike",
+   "artistId": "escape-halloween-2026:dimitri-vegas-and-like-mike",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:2330:steve-aoki",
+   "artistId": "escape-halloween-2026:steve-aoki",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "23:30",
+   "end": "00:40"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-big-top:0045:cloonee",
+   "artistId": "escape-halloween-2026:cloonee",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:1600:lumi",
+   "artistId": "escape-halloween-2026:lumi",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:1700:telykast",
+   "artistId": "escape-halloween-2026:telykast",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:1800:joyryde-sunset-set",
+   "artistId": "escape-halloween-2026:joyryde-sunset-set",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:1900:ian-asher",
+   "artistId": "escape-halloween-2026:ian-asher",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:2000:maddix",
+   "artistId": "escape-halloween-2026:maddix",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:2100:alok",
+   "artistId": "escape-halloween-2026:alok",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "21:00",
+   "end": "22:10"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:2215:galantis",
+   "artistId": "escape-halloween-2026:galantis",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "22:15",
+   "end": "23:25"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:2325:disco-lines",
+   "artistId": "escape-halloween-2026:disco-lines",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "23:25",
+   "end": "00:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-big-top:0045:zedd",
+   "artistId": "escape-halloween-2026:zedd",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-big-top",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:1600:pixie-dust",
+   "artistId": "escape-halloween-2026:pixie-dust",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:1700:k-d-presents-kill-the-kid",
+   "artistId": "escape-halloween-2026:k-d-presents-kill-the-kid",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:1800:mish",
+   "artistId": "escape-halloween-2026:mish",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:1900:gammer",
+   "artistId": "escape-halloween-2026:gammer",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:2000:frontliner-journey-set",
+   "artistId": "escape-halloween-2026:frontliner-journey-set",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:2100:anime-no-boundaries",
+   "artistId": "escape-halloween-2026:anime-no-boundaries",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:2200:showtek-hardstyle-set",
+   "artistId": "escape-halloween-2026:showtek-hardstyle-set",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:2300:darren-styles",
+   "artistId": "escape-halloween-2026:darren-styles",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:0000:coone-b2b-dj-isaac",
+   "artistId": "escape-halloween-2026:coone-b2b-dj-isaac",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:feeding-grounds:0100:lady-faith-b2b-lny-tnz",
+   "artistId": "escape-halloween-2026:lady-faith-b2b-lny-tnz",
+   "day": 1,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:feeding-grounds:1600:cat-and-maomi",
+   "artistId": "escape-halloween-2026:cat-and-maomi",
+   "day": 2,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:feeding-grounds:1700:pedroz",
+   "artistId": "escape-halloween-2026:pedroz",
+   "day": 2,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:feeding-grounds:1800:rommii",
+   "artistId": "escape-halloween-2026:rommii",
+   "day": 2,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:feeding-grounds:1900:andruss-b2b-juos",
+   "artistId": "escape-halloween-2026:andruss-b2b-juos",
+   "day": 2,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "escape-halloween-2026:d2:feeding-grounds:2015:girl-math",
+   "artistId": "escape-halloween-2026:girl-math",
+   "day": 2,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:feeding-grounds:2130:ac-slater",
+   "artistId": "escape-halloween-2026:ac-slater",
+   "day": 2,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:feeding-grounds:2300:san-pacho",
+   "artistId": "escape-halloween-2026:san-pacho",
+   "day": 2,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:feeding-grounds:0030:omnom",
+   "artistId": "escape-halloween-2026:omnom",
+   "day": 2,
+   "stageId": "escape-halloween-2026:feeding-grounds",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-warehouse:1600:morelia",
+   "artistId": "escape-halloween-2026:morelia",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-warehouse:1700:trancemaster-krause",
+   "artistId": "escape-halloween-2026:trancemaster-krause",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "17:00",
+   "end": "18:25"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-warehouse:1825:kloud",
+   "artistId": "escape-halloween-2026:kloud",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "18:25",
+   "end": "19:50"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-warehouse:1950:cera-khin",
+   "artistId": "escape-halloween-2026:cera-khin",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "19:50",
+   "end": "21:15"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-warehouse:2115:azyr",
+   "artistId": "escape-halloween-2026:azyr",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "21:15",
+   "end": "22:40"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-warehouse:2240:clara-cuve",
+   "artistId": "escape-halloween-2026:clara-cuve",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "22:40",
+   "end": "00:10"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-warehouse:0010:trym",
+   "artistId": "escape-halloween-2026:trym",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "00:10",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-warehouse:1600:chrysalis",
+   "artistId": "escape-halloween-2026:chrysalis",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-warehouse:1715:alex-chapman-b2b-zoe-gitter",
+   "artistId": "escape-halloween-2026:alex-chapman-b2b-zoe-gitter",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "17:15",
+   "end": "18:45"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-warehouse:1845:sedef-adasi",
+   "artistId": "escape-halloween-2026:sedef-adasi",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-warehouse:2000:champion",
+   "artistId": "escape-halloween-2026:champion",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "20:00",
+   "end": "21:10"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-warehouse:2110:avalon-emerson",
+   "artistId": "escape-halloween-2026:avalon-emerson",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "21:10",
+   "end": "22:20"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-warehouse:2220:dj-heartstring",
+   "artistId": "escape-halloween-2026:dj-heartstring",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "22:20",
+   "end": "23:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-warehouse:2330:malugi",
+   "artistId": "escape-halloween-2026:malugi",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "23:30",
+   "end": "00:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-warehouse:0040:malugi-presents-matteo-and-friends-b2b",
+   "artistId": "escape-halloween-2026:malugi-presents-matteo-and-friends-b2b",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-warehouse",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:1600:all-the-reason",
+   "artistId": "escape-halloween-2026:all-the-reason",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:1645:modal-nodes",
+   "artistId": "escape-halloween-2026:modal-nodes",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:1745:hershe",
+   "artistId": "escape-halloween-2026:hershe",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:1845:a-little-sound",
+   "artistId": "escape-halloween-2026:a-little-sound",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:1945:cyclops",
+   "artistId": "escape-halloween-2026:cyclops",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:2045:getter",
+   "artistId": "escape-halloween-2026:getter",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:2145:ydg",
+   "artistId": "escape-halloween-2026:ydg",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:2250:level-up",
+   "artistId": "escape-halloween-2026:level-up",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:2355:kai-wachi",
+   "artistId": "escape-halloween-2026:kai-wachi",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "23:55",
+   "end": "00:55"
+  },
+  {
+   "id": "escape-halloween-2026:d1:sewer-district:0100:excision",
+   "artistId": "escape-halloween-2026:excision",
+   "day": 1,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:1600:acyan",
+   "artistId": "escape-halloween-2026:acyan",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "16:00",
+   "end": "16:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:1640:ero808",
+   "artistId": "escape-halloween-2026:ero808",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "16:40",
+   "end": "17:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:1740:jon-casey",
+   "artistId": "escape-halloween-2026:jon-casey",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:1840:know-good",
+   "artistId": "escape-halloween-2026:know-good",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:1940:bou",
+   "artistId": "escape-halloween-2026:bou",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:2040:dr-fresch",
+   "artistId": "escape-halloween-2026:dr-fresch",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:2140:adventure-club",
+   "artistId": "escape-halloween-2026:adventure-club",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:2245:liquid-stranger",
+   "artistId": "escape-halloween-2026:liquid-stranger",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:2345:too-hort",
+   "artistId": "escape-halloween-2026:too-hort",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "23:45",
+   "end": "00:15"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:0015:ja-rule",
+   "artistId": "escape-halloween-2026:ja-rule",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "00:15",
+   "end": "00:45"
+  },
+  {
+   "id": "escape-halloween-2026:d2:sewer-district:0050:dabin",
+   "artistId": "escape-halloween-2026:dabin",
+   "day": 2,
+   "stageId": "escape-halloween-2026:sewer-district",
+   "start": "00:50",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-cage:1600:kana-hishiya",
+   "artistId": "escape-halloween-2026:kana-hishiya",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-cage:1730:silvie-loto",
+   "artistId": "escape-halloween-2026:silvie-loto",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-cage:1900:dj-tennis",
+   "artistId": "escape-halloween-2026:dj-tennis",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-cage:2030:adam-ten",
+   "artistId": "escape-halloween-2026:adam-ten",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-cage:2200:joseph-capriati-b2b-sosa",
+   "artistId": "escape-halloween-2026:joseph-capriati-b2b-sosa",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:the-cage:0000:jamie-jones-b2b-franky-rizardo",
+   "artistId": "escape-halloween-2026:jamie-jones-b2b-franky-rizardo",
+   "day": 1,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-cage:1600:jsmn",
+   "artistId": "escape-halloween-2026:jsmn",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-cage:1715:yanamaste",
+   "artistId": "escape-halloween-2026:yanamaste",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-cage:1830:funk-assault",
+   "artistId": "escape-halloween-2026:funk-assault",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-cage:2000:richie-hawtin",
+   "artistId": "escape-halloween-2026:richie-hawtin",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-cage:2130:nina-kraviz",
+   "artistId": "escape-halloween-2026:nina-kraviz",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-cage:2300:indira-paganotto",
+   "artistId": "escape-halloween-2026:indira-paganotto",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:the-cage:0030:999999999",
+   "artistId": "escape-halloween-2026:999999999",
+   "day": 2,
+   "stageId": "escape-halloween-2026:the-cage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:1600:hiwater",
+   "artistId": "escape-halloween-2026:hiwater",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:1700:kimmo",
+   "artistId": "escape-halloween-2026:kimmo",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:1800:monic",
+   "artistId": "escape-halloween-2026:monic",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:1900:all-rise",
+   "artistId": "escape-halloween-2026:all-rise",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:2000:roroll-b2b-hua",
+   "artistId": "escape-halloween-2026:roroll-b2b-hua",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:2100:seung",
+   "artistId": "escape-halloween-2026:seung",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:2200:honeypacq",
+   "artistId": "escape-halloween-2026:honeypacq",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:2300:b2",
+   "artistId": "escape-halloween-2026:b2",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:0000:death-simulator",
+   "artistId": "escape-halloween-2026:death-simulator",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:danse-macabre:0100:comadoses",
+   "artistId": "escape-halloween-2026:comadoses",
+   "day": 1,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:1600:landopolo",
+   "artistId": "escape-halloween-2026:landopolo",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:1700:coe",
+   "artistId": "escape-halloween-2026:coe",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:1800:desa-deca",
+   "artistId": "escape-halloween-2026:desa-deca",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:1900:nina-j",
+   "artistId": "escape-halloween-2026:nina-j",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:2000:spency-be",
+   "artistId": "escape-halloween-2026:spency-be",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:2100:mark-lizaola",
+   "artistId": "escape-halloween-2026:mark-lizaola",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:2200:richard-vission",
+   "artistId": "escape-halloween-2026:richard-vission",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:2300:shaking",
+   "artistId": "escape-halloween-2026:shaking",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:0000:marie-nyx",
+   "artistId": "escape-halloween-2026:marie-nyx",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:danse-macabre:0100:tykni",
+   "artistId": "escape-halloween-2026:tykni",
+   "day": 2,
+   "stageId": "escape-halloween-2026:danse-macabre",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:beatbox-art-car:1600:mr-fowler",
+   "artistId": "escape-halloween-2026:mr-fowler",
+   "day": 1,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2026:d1:beatbox-art-car:1730:lady-sinclair",
+   "artistId": "escape-halloween-2026:lady-sinclair",
+   "day": 1,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:beatbox-art-car:1900:benni-ola",
+   "artistId": "escape-halloween-2026:benni-ola",
+   "day": 1,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2026:d1:beatbox-art-car:2030:sabrosura-boyz",
+   "artistId": "escape-halloween-2026:sabrosura-boyz",
+   "day": 1,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:beatbox-art-car:2200:dr-greco",
+   "artistId": "escape-halloween-2026:dr-greco",
+   "day": 1,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2026:d1:beatbox-art-car:0000:morelia-b2b-pixie-dust",
+   "artistId": "escape-halloween-2026:morelia-b2b-pixie-dust",
+   "day": 1,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:beatbox-art-car:1600:killmatter",
+   "artistId": "escape-halloween-2026:killmatter",
+   "day": 2,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:beatbox-art-car:1700:craymak",
+   "artistId": "escape-halloween-2026:craymak",
+   "day": 2,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:beatbox-art-car:1830:acyan",
+   "artistId": "escape-halloween-2026:acyan",
+   "day": 2,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:beatbox-art-car:2000:sim-ivy",
+   "artistId": "escape-halloween-2026:sim-ivy",
+   "day": 2,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:beatbox-art-car:2130:cat-and-maomi",
+   "artistId": "escape-halloween-2026:cat-and-maomi",
+   "day": 2,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2026:d2:beatbox-art-car:2300:fvlako",
+   "artistId": "escape-halloween-2026:fvlako",
+   "day": 2,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2026:d2:beatbox-art-car:0030:juos",
+   "artistId": "escape-halloween-2026:juos",
+   "day": 2,
+   "stageId": "escape-halloween-2026:beatbox-art-car",
+   "start": "00:30",
+   "end": "02:00"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "live_dataset",
+  "dataset": {
+   "registryId": "escape-halloween-2026",
+   "file": "data/festivals/escape-halloween-2026.js",
+   "sha256": "0e48a108a941408efffdfac74abb1c1427feb8b3a9b0183ba30001a483fe3022"
+  },
+  "sources": {
+   "scheduleSource": {
+    "url": "https://escapehalloween.com/lineup/set-times/day-1/",
+    "observedAt": "2026-10-26",
+    "official": true
+   },
+   "lineupSource": {
+    "url": "https://escapehalloween.com/lineup/",
+    "observedAt": "2026-10-26",
+    "official": true
+   }
+  },
+  "sourceComments": [
+   "// SOURCE set times: escapehalloween.com/lineup/set-times/day-1/ (Fri) and",
+   "//   /day-2/ (Sat), read 2026-10-26 with scripts/fetch-insomniac-settimes.mjs.",
+   "//   118 sets on 7 stages: Fri 58, Sat 60. Every stage closes 02:00 both",
+   "//   nights except Saturday's Warehouse, 01:40.",
+   "//   ✓ CROSS-CHECKED: the fetch matched, row for row, a second independent",
+   "//   read of the same two pages in a desktop browser on 2026-10-26.",
+   "//   Names are AS PRINTED, oddities included: \"k?d presents: Kill The Kid\",",
+   "//   \"Dr. Greco\", \"B2\" (a Danse Macabre act, also on the lineup page — not a",
+   "//   B2B fragment), \"MALUGI presents Matteo & Friends B2B\" (looks cut off on",
+   "//   the page; carried as printed).",
+   "// SOURCE lineup + day split: escapehalloween.com/lineup, re-read 2026-10-26.",
+   "//   115 acts (Fri 58, Sat 57; disjoint; union = the alphabetical list) and a",
+   "//   By Stage list on the same 7 stages. Every set-times act is on it except",
+   "//   two, where the set-times page wins:",
+   "//   · Fri Big Top 16:00–17:15 is \"Solitaire\"; the lineup page still says",
+   "//     \"Discovery Project\". Lane ruling: the official schedule wins.",
+   "//   · \"MALUGI presents Matteo & Friends B2B\" is on the schedule only.",
+   "//   Dropped since the 2026-09-07 read, because the official lineup no longer",
+   "//   lists them: Ice Cube, \"VNSSA B2B ????\", and the separate card names",
+   "//   RoRoll and HUA (now billed together as \"RoRoll B2B HUA\").",
+   "// SOURCE stages: escapehalloween.com/experience/stages — five stages, each",
+   "//   with official lore copy. Danse Macabre and the Beatbox Art Car are on the",
+   "//   2026 schedule but not that page; they carry no x/y (see STAGES).",
+   "//   See the ⚠ on Psycho Circus below.",
+   "// SOURCE hours + policy: /guide/hours-and-info and /guide/faq, read",
+   "//   2026-09-07 — \"Show Dates: October 30 + 31, 2026\", \"Festival Hours",
+   "//   4PM-2AM\", \"Afterparty 2AM-6AM\", \"You must be 18+ to enter and 21+ for",
+   "//   alcohol/VIP\", \"NO Re-entry/ins & outs per day\", and on cash: \"Yes, ATMs",
+   "//   will be available both inside and outside the venue grounds.\"",
+   "// SOURCE venue: OpenStreetMap way 563078901, via Nominatim 2026-09-07.",
+   "// SOURCE sun times: api.sunrise-sunset.org at the venue, converted to PDT."
+  ],
+  "captures": [
+   {
+    "page": "dataset",
+    "file": "data/festivals/escape-halloween-2026.js",
+    "registryId": "escape-halloween-2026",
+    "sha256": "0e48a108a941408efffdfac74abb1c1427feb8b3a9b0183ba30001a483fe3022"
+   }
+  ]
+ }
+}

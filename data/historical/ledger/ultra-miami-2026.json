@@ -1,0 +1,31 @@
+{
+  "method": "live_dataset",
+  "registryId": "ultra-miami-2026",
+  "file": "data/festivals/ultra-miami-2026.js",
+  "rowsSha256": "d012e30f9b0f89eafbfeccac3d28dc8b62f0483ffea69380acdf4f942805c77e",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://ultramusicfestival.com/lineup/set-times/",
+      "observedAt": "2026-08-28",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE lineup + set times: official set-times graphic, ultramusicfestival.com/lineup/set-times/",
+    "//   (ULTRA2026-SET-TIMES-website-1.png), accessed 2026-08-28.",
+    "// SOURCE hours: Fri 4pm-midnight, Sat noon-midnight, Sun noon-10pm (Miami New Times /",
+    "//   NBC 6 South Florida festival previews, Mar 2026) — matches the graphic, whose",
+    "//   earliest Friday slot is 16:00 and whose latest Sunday slot is 21:00.",
+    "// SOURCE venue centroid + Torch of Friendship + FPL Solar Amphitheater: OpenStreetMap."
+  ],
+  "stageOrder": [
+    "ULTRA Main Stage",
+    "Worldwide Stage",
+    "Megastructure",
+    "The Cove",
+    "Live Stage",
+    "UMF Radio Stage",
+    "Oasis"
+  ],
+  "dropped": []
+}

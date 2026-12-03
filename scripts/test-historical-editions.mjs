@@ -10,6 +10,9 @@
 //    are fixtures.
 // 4. Historical data stays out of the live app: no registry, precache or
 //    schedule reference, and no archived graphic anywhere in the repo.
+// 5. A 2026 edition read from the app's own finished dataset (live_dataset)
+//    re-derives exactly from that dataset today: same days, stages, artists,
+//    sets and times. Any drift, either side, fails.
 
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -62,6 +65,8 @@ import { UNTOLD_EDITIONS } from "./historical/extract-untold.mjs";
 import { parseBottleRockArtists, bottlerockRows, printedRuns as brPrintedRuns } from "./historical/bottlerock-artists.mjs";
 import { editionMismatch as brMismatch, sheetRows as brSheetRows, BOTTLEROCK_EDITIONS } from "./historical/extract-bottlerock.mjs";
 import { parseDefqonGrid, dayHeading as dgDayHeading } from "./historical/defqon-grid-lineup.mjs";
+import { METHOD as LIVE_METHOD, registry as liveRegistry, nightMin as liveNightMin } from "./historical/live-dataset.mjs";
+import { rederive, driftOf } from "./historical/extract-live-dataset.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -2006,6 +2011,15 @@ for (const id of Object.keys(editions)) {
   for (const r of droppedFor(id)) ok(printed.has(`${r.day}|${r.stage}|${r.start}|${r.billing}`) && r.reason, `${id}: recorded drop ${r.billing} is not a printed row, or has no reason`);
 }
 
+// The live dataset each live_dataset edition re-derives from, built once.
+const liveRebuilt = new Map();
+const liveRebuild = id => liveRebuilt.get(id) || (liveRebuilt.set(id, rederive(id)), liveRebuilt.get(id));
+const liveDerived = id => liveRebuild(id).derived;
+const LIVE_IDS = Object.keys(EDITIONS).filter(id => EDITIONS[id].method === LIVE_METHOD);
+// A live_dataset edition as checked in: its edition file, sheet, ledger and locked counts.
+const liveHeld = id => ({ edition: clone(editions[id]), sheet: readFileSync(H(`sheets/${id}.tsv`), "utf8"),
+  ledger: JSON.parse(readFileSync(H(`ledger/${id}.json`), "utf8")), expected: clone(expected[id]) });
+
 // ── dates come from the page, not from editions.mjs alone ──
 const MONTH = ["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST","SEPTEMBER","OCTOBER","NOVEMBER","DECEMBER"];
 // Numeric headers (Dreamstate's "FRI 11.17.23") read through the same
@@ -2281,6 +2295,13 @@ for (const [id, e] of Object.entries(editions)) {
         ok(s.kind === "page" ? datedLabel(s.printed, e.year) === d.date : graphicPrints(s.printed, d.date, e.year, e.days.map(x => x.date)),
           `${id} day ${d.day}: ${s.kind} ${s.captureTimestamp || s.sha256?.slice(0, 12)} prints "${s.printed}", not ${wd} ${MONTH[m - 1]} ${dd}`);
       }
+    } else if (led.method === LIVE_METHOD) {
+      // A live dataset edition's days are the live registry's dayDates, each
+      // later weekend shifted as the app shifts it; its label names the
+      // weekend when the festival ran over more than one.
+      const lv = liveDerived(id);
+      ok(lv.dates[d.day - 1]?.[0] === d.date && (lv.dayLabels?.[d.day - 1] || lv.dates[d.day - 1]?.[1]) === d.label && lv.dates.length === e.days.length,
+        `${id} day ${d.day}: ${d.date} (${d.label}) is not what the live dataset ${EDITIONS[id].dataset} dates (${lv.dates[d.day - 1]?.join(" ")})`);
     } else {
       // The reviewer copied each graphic's printed header into its note;
       // it must name this day's weekday and month (full or abbreviated).
@@ -2305,7 +2326,14 @@ for (const [id, e] of Object.entries(editions)) {
     const ed = JSON.parse(readFileSync(H(`editions/${id}.json`), "utf8"));
     ok(ed.completeness === "lineup_only" && ed.provenance?.unofficial === true && !!ed.provenance?.source?.url, `${id}: a 2026 unofficial lineup must be lineup-only and name its source`);
   }
-  for (const id of Object.keys(EDITIONS).filter(id => EDITIONS[id].year >= 2026 && !UNOFFICIAL_IDS.includes(id) && existsSync(H(`editions/${id}.json`)))) {
+  // A 2026 edition read from the app's own finished dataset has no archived
+  // lineup page to check against: it must instead re-derive exactly from that
+  // dataset (section 5 proves the check catches drift either side).
+  for (const id of LIVE_IDS.filter(id => existsSync(H(`editions/${id}.json`)))) {
+    const p = driftOf(id, liveHeld(id), liveRebuild(id));
+    ok(!p.length, `${id}: does not re-derive exactly from its live dataset:\n      ${p.join("\n      ")}`);
+  }
+  for (const id of Object.keys(EDITIONS).filter(id => EDITIONS[id].year >= 2026 && !UNOFFICIAL_IDS.includes(id) && EDITIONS[id].method !== LIVE_METHOD && existsSync(H(`editions/${id}.json`)))) {
     const lc = JSON.parse(readFileSync(H(`ledger/${id}.json`), "utf8")).lineupCheck;
     ok(lc && lc.billings > 0 && !lc.unmatched.length && !lc.staleOffGraphic?.length && lc.matched + lc.aliased.length + (lc.offGraphic?.length || 0) === lc.billings,
       `${id}: no clean lineup check in its ledger (${lc ? `${lc.unmatched.length} unmatched of ${lc.billings}` : "missing"}) — run check-insomniac-lineup.mjs`);
@@ -2566,7 +2594,119 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   if (uu) mustFail("an undated unofficial lineup gains a day", m => { m.artists[0].appearances = [{ day: 1 }]; }, uu, undefined, /undated lineup, but an artist carries a day/);
 }
 
+// ── 3d. live datasets: a finished 2026 festival's own schedule ──
+// A live_dataset edition copies the app's own sourced 2026 data. The gate
+// re-derives it from the live dataset (2b); here every way it could drift,
+// on the held side or the live side, must be caught, and the validator's
+// own rules each have a mutant.
+{
+  ok(LIVE_IDS.length > 0, "no live_dataset edition: the re-derivation checks would pass vacuously");
+  const today = new Date().toISOString().slice(0, 10);
+  for (const id of LIVE_IDS) {
+    const e = editions[id], meta = EDITIONS[id];
+    ok(!!e, `${id}: registered as a live dataset edition but not built`);
+    if (!e) continue;
+    ok(e.days.at(-1).date < today, `${id}: a live dataset edition is only for a festival that is over (its last day is ${e.days.at(-1).date})`);
+    ok(!!liveRegistry().DS[meta.dataset] && meta.dataset.endsWith(`-${e.year}`), `${id}: names no live ${e.year} dataset (${meta.dataset})`);
+    // Every set is a time the app showed; every act it showed with no time is
+    // listed as left out, never given one.
+    const lv = liveDerived(id);
+    ok(e.sets.every(s => liveNightMin(s.start) != null) && (e.provenance.unconfirmed || []).length === lv.unconfirmed.length,
+      `${id}: a set without a time, or an act left out unlisted`);
+  }
+  const acl = editions["acl-2026"], sf = editions["summerfest-2026"];
+  ok(!!acl && !!sf, "acl-2026 and summerfest-2026 are the live dataset fixtures (two weekends; acts with no confirmed time)");
+  if (acl && sf) {
+    // The held side: the edition file, its sheet, ledger and counts.
+    const heldCaught = (label, id, change) => { mutations++; const h = liveHeld(id); change(h); ok(driftOf(id, h, liveRebuild(id)).length > 0, `mutation not caught: ${label}`); };
+    heldCaught("a set's start moved in the edition", "acl-2026", h => { h.edition.sets[0].start = "11:11"; });
+    heldCaught("a set's end moved in the edition", "acl-2026", h => { h.edition.sets[0].end = "23:59"; });
+    heldCaught("a stage renamed in the edition", "acl-2026", h => { h.edition.stages[0].name += " Stage"; });
+    heldCaught("a set dropped from the edition", "acl-2026", h => { h.edition.sets.pop(); });
+    heldCaught("a set added to the edition", "acl-2026", h => { h.edition.sets.push({ ...h.edition.sets[0], id: h.edition.sets[0].id + "x", start: "12:00" }); });
+    heldCaught("an artist renamed in the edition", "acl-2026", h => { h.edition.artists[0].name += "!"; });
+    heldCaught("a set moved to the other weekend", "acl-2026", h => { const s = h.edition.sets.find(x => x.day === 1); s.day = 4; });
+    heldCaught("a weekend's date moved", "acl-2026", h => { h.edition.days[3].date = "2026-10-16"; });
+    heldCaught("a row dropped from the sheet", "acl-2026", h => { h.sheet = h.sheet.replace(/\n[^\n]*\n$/, "\n"); });
+    heldCaught("a time changed in the sheet", "acl-2026", h => { h.sheet = h.sheet.replace(/\t13:00\t/, "\t13:05\t"); });
+    heldCaught("a source note reworded in the ledger", "acl-2026", h => { h.ledger.sourceComments[0] += " (edited)"; });
+    heldCaught("the derived rows' hash changed", "acl-2026", h => { h.edition.provenance.dataset.sha256 = "0".repeat(64); });
+    heldCaught("a locked count changed", "acl-2026", h => { h.expected.setsPerDay[0]++; });
+    heldCaught("an act with no confirmed time no longer listed", "summerfest-2026", h => { h.edition.provenance.unconfirmed.pop(); });
+    heldCaught("an act with no confirmed time given one", "summerfest-2026", h => { h.edition.sets.push({ ...h.edition.sets[0], id: h.edition.sets[0].id + "u", start: "12:00", end: "15:50" }); h.edition.provenance.unconfirmed.shift(); });
+    // The live side: the dataset changes after the edition was written.
+    const R0 = liveRegistry();
+    const altered = (rid, change) => {
+      const i = R0.REG.findIndex(f => f.config?.id === rid), ds = clone(R0.DS[rid]), reg = clone(R0.REG[i]), REG = R0.REG.slice();
+      change(ds, reg); REG[i] = reg;
+      return { ...R0, REG, DS: { ...R0.DS, [rid]: ds } };
+    };
+    const liveCaught = (label, id, opts) => {
+      mutations++;
+      let p; try { p = driftOf(id, liveHeld(id), rederive(id, opts)); } catch (err) { p = [String(err.message)]; }
+      ok(p.length > 0, `mutation not caught: ${label}`);
+    };
+    const aclStart = ds => ds.artists.find(a => a.start === "13:00");
+    liveCaught("a live act's start moves", "acl-2026", { R: altered("acl-2026", ds => { aclStart(ds).start = "13:10"; }) });
+    liveCaught("a live act's end moves", "acl-2026", { R: altered("acl-2026", ds => { aclStart(ds).end = "14:00"; }) });
+    liveCaught("a live act is removed", "acl-2026", { R: altered("acl-2026", ds => { ds.artists.pop(); }) });
+    liveCaught("a live act is added", "acl-2026", { R: altered("acl-2026", ds => { ds.artists.push({ ...ds.artists[0], id: "zz", name: "New Act" }); }) });
+    liveCaught("a live act is renamed", "acl-2026", { R: altered("acl-2026", ds => { ds.artists[0].name += " Band"; }) });
+    liveCaught("a live act moves to the other weekend", "acl-2026", { R: altered("acl-2026", ds => { ds.artists.find(a => a.weekend === "W1").weekend = "W2"; }) });
+    liveCaught("a live stage is renamed", "acl-2026", { R: altered("acl-2026", ds => { ds.stages[0].name = "Main"; }) });
+    liveCaught("the second weekend moves", "acl-2026", { R: altered("acl-2026", (ds, reg) => { reg.config.weekendStartMs.W2 += 7 * 864e5; }) });
+    liveCaught("a live act's time is marked unresolved", "acl-2026", { R: altered("acl-2026", ds => { aclStart(ds).timeEvidence = { status: "unresolved" }; }) });
+    liveCaught("an unresolved live act gets its time confirmed", "summerfest-2026", { R: altered("summerfest-2026", ds => { const a = ds.artists.find(x => !x.start); a.start = "12:00"; a.end = "15:50"; delete a.timeEvidence; }) });
+    liveCaught("the live schedule is no longer final", "acl-2026", { R: altered("acl-2026", (ds, reg) => { reg.scheduleTBA = true; }) });
+    const jsx = readFileSync(join(ROOT, "data.jsx"), "utf8");
+    ok(jsx.includes("// Transcribed from the official posters"), "control: acl-2026's source note is where the mutation below edits it");
+    liveCaught("the dataset's source note is reworded", "acl-2026", { text: jsx.replace("// Transcribed from the official posters", "// Copied from the official posters") });
+    const sfFile = readFileSync(join(ROOT, "data/festivals/summerfest-2026.js"), "utf8"), sfNote = sfFile.split("\n").find(l => /^\/\/\s*SOURCE\b/.test(l));
+    ok(!!sfNote, "control: summerfest-2026.js has a SOURCE note");
+    if (sfNote) liveCaught("a festival module's SOURCE note is reworded", "summerfest-2026", { text: sfFile.replace(sfNote, sfNote + " (edited)") });
+    // Control: the unaltered dataset, through the same path, re-derives exactly.
+    ok(!driftOf("acl-2026", liveHeld("acl-2026"), rederive("acl-2026", { R: altered("acl-2026", () => {}) })).length, "control: an unaltered copy of the live dataset drifts");
+    // The validator's own rules.
+    mustFail("a live edition derived from another dataset", m => { m.provenance.dataset.registryId = "acl-2025"; m.provenance.captures[0].registryId = "acl-2025"; }, acl, undefined, /derived from acl-2025/);
+    mustFail("a live edition's dataset file outside the app's data", m => { m.provenance.dataset.file = "data/historical/sheets/acl-2026.tsv"; m.provenance.captures[0].file = m.provenance.dataset.file; }, acl, undefined, /neither data\.jsx/);
+    mustFail("a live edition's capture is not its dataset", m => { m.provenance.captures[0].sha256 = "f".repeat(64); }, acl, undefined, /capture is not its dataset/);
+    mustFail("a live edition with no hash of its rows", m => { m.provenance.dataset.sha256 = ""; m.provenance.captures[0].sha256 = ""; }, acl, undefined, /no hash of the derived rows/);
+    mustFail("a live edition on another night rule", m => { m.rolloverHour = 6; }, acl, undefined, /night rule/);
+    mustFail("a live edition claims an official capture", m => { m.provenance.official = "https://www.aclfestival.com/"; }, acl, undefined, /claims an official capture/);
+    mustFail("a live edition loses its source notes", m => { delete m.provenance.sourceComments; }, acl, undefined, /sources and source comments/);
+    mustFail("a live edition's source note is not a comment", m => { m.provenance.sourceComments[0] = "Transcribed by hand"; }, acl, undefined, /sources and source comments/);
+    mustFail("a live edition names no source at all", m => { m.provenance.sources = {}; m.provenance.sourceComments = []; }, acl, undefined, /names no source/);
+    mustFail("a live edition carries a note", m => { m.notes = [{ asOf: "2026-12-01", text: "x" }]; }, acl, undefined, /carries no notes/);
+    mustFail("a live edition made lineup_only", m => { m.completeness = "lineup_only"; }, acl, undefined, /lineup_only must carry no sets/);
+    mustFail("a live edition registered as another method", m => { m.provenance.extractionMethod = "structured_html"; }, acl, undefined, /registered as live_dataset/);
+    mustFail("an act left out with no reason", m => { m.provenance.unconfirmed[0].why = ""; }, sf, undefined, /left out for want of a time/);
+    const metaOf = id => EDITIONS[id], withMeta = (id, change, run) => { const m = metaOf(id), keep = clone(m); change(m); try { run(); } finally { Object.keys(m).forEach(k => delete m[k]); Object.assign(m, keep); } };
+    withMeta("acl-2026", m => { m.dataset = "acl-2025"; }, () => mustFail("a live edition registered on a past year's dataset", () => {}, acl, undefined, /registers no live dataset of 2026/));
+    const a25 = editions["acl-2025"];
+    if (a25) withMeta("acl-2025", m => { m.dataset = "acl-2026"; }, () => mustFail("a dataset named on an edition of another method", () => {}, a25, undefined, /names a live dataset but is registered as/));
+  }
+  // The app: a live festival never lists its own 2026 edition as a past one,
+  // and the next year's festival finds it first.
+  const vm = await import("node:vm");
+  const c = { React: {}, console }; vm.createContext(c);
+  vm.runInContext(readFileSync(join(ROOT, "build/historical.js"), "utf8") + "\n;globalThis.__f = { pastEditionsOf };", c);
+  const index = JSON.parse(readFileSync(H("index.json"), "utf8"));
+  for (const id of LIVE_IDS) {
+    const meta = EDITIONS[id];
+    ok(!c.__f.pastEditionsOf(index, meta.dataset).some(x => x.id === id), `${id}: the live festival ${meta.dataset} lists its own 2026 edition as a past edition`);
+    ok(c.__f.pastEditionsOf(index, `${meta.festivalId}-2027`)[0]?.id === id, `${id}: is not the latest past edition a ${meta.festivalId} 2027 festival would list`);
+  }
+  ok(c.__f.pastEditionsOf({ editions: [{ id: "x-2026", festivalId: "x", year: 2026 }, { id: "x-2025", festivalId: "x", year: 2025 }] }, "x-2026").map(x => x.id).join() === "x-2025",
+    "control: the app's past list for a live festival holds earlier years only");
+}
+
 // ── 4. isolation from the live app ──
+// A live file names a historical edition when it quotes its id. The one
+// exception is a live_dataset edition registered under the live festival's
+// own registry id (acl-2026 ← acl-2026): that string is the live festival,
+// which the edition was derived from, not a reference to the library.
+const namesEdition = (src, id) => (src.includes(`"${id}"`) || src.includes(`'${id}'`))
+  && !(EDITIONS[id]?.method === LIVE_METHOD && EDITIONS[id].dataset === id && !!liveRegistry().DS[id]);
 {
   const live = ["data.jsx", "sw.js", "index.html", "app.jsx", ...readdirSync(join(ROOT, "data/festivals")).map(f => `data/festivals/${f}`)];
   for (const f of live) {
@@ -2574,7 +2714,18 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     // only code can wire an edition into the app.
     const src = readFileSync(join(ROOT, f), "utf8").split("\n").filter(l => !/^\s*(\/\/|\*|\/\*|<!--)/.test(l)).join("\n");
     ok(!/data\/historical|historicalEditions|web\.archive\.org/.test(src), `${f} references historical data or Wayback — historical editions must not reach the live schedule, registry or precache`);
-    for (const id of Object.keys(EDITIONS)) ok(!src.includes(`"${id}"`) && !src.includes(`'${id}'`), `${f} names historical edition ${id}`);
+    for (const id of Object.keys(EDITIONS)) ok(!namesEdition(src, id), `${f} names historical edition ${id}`);
+  }
+  // Control: the exemption is the live festival's own id alone. Every other
+  // edition id, live_dataset ones included, is still caught.
+  mutations++; ok(namesEdition('x = "hard-summer-2025";', "hard-summer-2025"), "mutation not caught: a live file names a past edition");
+  mutations++; ok(namesEdition('x = "edc-las-vegas-2026";', "edc-las-vegas-2026"), "mutation not caught: a live file names a live_dataset edition by its library id");
+  ok(!namesEdition('x = "acl-2026";', "acl-2026"), "control: the live festival acl-2026 may name itself");
+  {
+    const meta = EDITIONS["acl-2026"], keep = meta?.dataset;
+    if (meta) { meta.dataset = "acl-2027"; mutations++; ok(namesEdition('x = "acl-2026";', "acl-2026"), "mutation not caught: an edition exempted though it is not derived from that live festival"); meta.dataset = keep; }
+    const m2 = EDITIONS["acl-2025"];
+    if (m2) { m2.dataset = "acl-2025"; mutations++; ok(namesEdition('x = "acl-2025";', "acl-2025"), "mutation not caught: a dataset named on an edition of another method"); delete m2.dataset; }
   }
   // historical.jsx is the one door: no other app source may fetch the library,
   // the precache must not carry it, and the screen may not reach the live

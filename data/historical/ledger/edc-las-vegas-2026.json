@@ -1,0 +1,26 @@
+{
+  "method": "live_dataset",
+  "registryId": "edc-lv-2026",
+  "file": "data.jsx",
+  "rowsSha256": "2cf211a9100f722fe21661b74ae3a34751bb7dcc4526348382acd07809fbe7b2",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://festivaldust.com/",
+      "observedAt": "2026-05",
+      "official": false
+    }
+  },
+  "sourceComments": [],
+  "stageOrder": [
+    "Kinetic Field",
+    "Quantum Valley",
+    "Bionic Jungle",
+    "Stereo Bloom",
+    "Cosmic Meadow",
+    "Neon Garden",
+    "Wasteland",
+    "Basspod",
+    "Circuit Grounds"
+  ],
+  "dropped": []
+}

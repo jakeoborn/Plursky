@@ -19,6 +19,7 @@ import { fileURLToPath } from "node:url";
 import { EDITIONS, dropReason, lineupDropReason } from "./editions.mjs";
 import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, sourceShort } from "./unofficial.mjs";
+import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -72,7 +73,16 @@ export function buildEdition(id, rows, ledger) {
   }
   const days = ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday,
     ...((ed.untimedDays || []).includes(i + 1) && { untimed: true }) }));
-  const provenance = {
+  // A live_dataset edition (live-dataset.mjs) names the live dataset it was
+  // derived from, the hash of the derived rows, the dataset's own sources
+  // and source notes verbatim, and every act left out for want of a time.
+  const provenance = ed.method === LIVE_METHOD ? {
+    extractionMethod: ed.method,
+    dataset: { registryId: ledger.registryId, file: ledger.file, sha256: ledger.rowsSha256 },
+    sources: ledger.sources, sourceComments: ledger.sourceComments,
+    captures: [{ page: "dataset", file: ledger.file, registryId: ledger.registryId, sha256: ledger.rowsSha256 }],
+    ...(ledger.unconfirmed && { unconfirmed: ledger.unconfirmed.map(u => ({ day: u.day, stage: u.stage, billing: u.artist, why: u.why })) }),
+  } : {
     extractionMethod: ed.method,
     official: ledger.official,
     captures: ed.method === "official_sources"

@@ -1,0 +1,40 @@
+{
+  "method": "live_dataset",
+  "registryId": "arc-2026",
+  "file": "data/festivals/arc-2026.js",
+  "rowsSha256": "79582144fb1a558a015a366dad3924a0f49dc435efcc42273932e96443e756c7",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://arcmusicfestival.com/set-times",
+      "observedAt": "2026-09-06",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE set times: arcmusicfestival.com/set-times — the four official grid",
+    "//   images ARC2026_SetTimes_IG_02-2, _03-4, _04-4 and _05-2 (1200x1500),",
+    "//   read 2026-09-06. Every start/end below is off those grids. All four",
+    "//   stages run 2:00 PM – 10:00 PM every day.",
+    "// SOURCE stages: the same four column headers, cross-checked against the",
+    "//   site's own `stage` taxonomy (wp-sitemap-taxonomies-stage-1.xml).",
+    "//   ⚠ The taxonomy lists FIVE terms — the-grid, expansions, area-909 and",
+    "//   elrow. elrow is NOT a 2026 festival stage: it is the recurring elrow",
+    "//   takeover brand (see /2025/04/elrow-theme-announced/) and appears on no",
+    "//   2026 grid. The Midway, which DOES appear on all four grids, has no",
+    "//   taxonomy term at all. Trust the grids, not the taxonomy.",
+    "// SOURCE hours + policy: arcmusicfestival.com/faqs, read 2026-09-06 —",
+    "//   \"What are the hours of the festival? 2pm – 10pm\", \"ARC is 18+\",",
+    "//   \"No. Tickets are only valid for one entry to the festival per day.",
+    "//   No re-entry.\", \"This is a cash-free event!\".",
+    "// SOURCE venue: OpenStreetMap relation 20437366 (Union Park, Near West",
+    "//   Side, Chicago), via Nominatim 2026-09-06.",
+    "// SOURCE sun times: api.sunrise-sunset.org at the venue, converted to CDT."
+  ],
+  "stageOrder": [
+    "The Grid",
+    "Expansions",
+    "area909",
+    "The Midway"
+  ],
+  "dropped": []
+}
