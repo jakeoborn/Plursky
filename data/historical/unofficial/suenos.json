@@ -70,5 +70,23 @@
         "Sunday"
       ]
     ]
+  },
+  "suenos-2026": {
+    "festivalId": "suenos",
+    "name": "Sueños Music Festival 2026",
+    "year": 2026,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-05-23",
+        "Saturday"
+      ],
+      [
+        "2026-05-24",
+        "Sunday"
+      ]
+    ]
   }
 }

@@ -232,5 +232,27 @@
         "Sunday"
       ]
     ]
+  },
+  "kappa-futurfestival-2026": {
+    "festivalId": "kappa-futurfestival",
+    "name": "Kappa FuturFestival 2026",
+    "year": 2026,
+    "timezone": "Europe/Rome",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-07-03",
+        "Friday"
+      ],
+      [
+        "2026-07-04",
+        "Saturday"
+      ],
+      [
+        "2026-07-05",
+        "Sunday"
+      ]
+    ]
   }
 }

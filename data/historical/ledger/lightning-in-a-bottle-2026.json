@@ -1,0 +1,37 @@
+{
+  "id": "lightning-in-a-bottle-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "electronicgroove.com",
+    "url": "https://electronicgroove.com/lightning-in-a-bottle-returns-to-buena-vista-lake-with-expanded-lineup/",
+    "title": "Lightning in a Bottle returns to Buena Vista Lake with expanded lineup",
+    "publisher": "Electronic Groove",
+    "published": "2026-05-13",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "11dbc296a846fd5624ab9a4ad6982db4820bb8cc7b793725186021296476f22b",
+    "bytes": 1662
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-05-20..2026-05-24",
+    "evidence": "https://en.wikipedia.org/wiki/Lightning_in_a_Bottle",
+    "published": "2026-11-12T22:29:09Z rev 1385346618"
+  },
+  "note": "Electronic Groove's report on the full lineup, published a week before the festival, names only its headliners and a selection of other acts, without days or stages; the rest of the lineup is not shown.",
+  "verified": {
+    "billings": 16,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

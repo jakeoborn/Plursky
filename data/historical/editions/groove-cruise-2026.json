@@ -1,0 +1,165 @@
+{
+ "id": "groove-cruise-2026",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2026",
+ "year": 2026,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-01-22",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2026-01-23",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2026-01-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2026-01-25",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2026-01-26",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2026:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:jackie-hollander",
+   "name": "Jackie Hollander",
+   "key": "jackie-hollander",
+   "performers": [
+    "jackie-hollander"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:cloonee",
+   "name": "Cloonee",
+   "key": "cloonee",
+   "performers": [
+    "cloonee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:ranger-trucco",
+   "name": "Ranger Trucco",
+   "key": "ranger-trucco",
+   "performers": [
+    "ranger-trucco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:max-styler",
+   "name": "Max Styler",
+   "key": "max-styler",
+   "performers": [
+    "max-styler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:gene-farris",
+   "name": "Gene Farris",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:cassian",
+   "name": "Cassian",
+   "key": "cassian",
+   "performers": [
+    "cassian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:layton-giordani",
+   "name": "Layton Giordani",
+   "key": "layton-giordani",
+   "performers": [
+    "layton-giordani"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2026:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
+   "performers": [
+    "joshwa"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "stagehoppers.com",
+   "url": "https://stagehoppers.com/96-hours-at-sea-on-groove-cruise-2026/",
+   "title": "96 Hours at Sea on Groove Cruise 2026",
+   "publisher": "Stage Hoppers",
+   "published": "2026-01-30",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "ba2ba96e4c0b73546ebff7d1b1496151efa5690450ad0cbb65e9e1a1b2885423",
+   "bytes": 2435
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://stagehoppers.com/96-hours-at-sea-on-groove-cruise-2026/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "ba2ba96e4c0b73546ebff7d1b1496151efa5690450ad0cbb65e9e1a1b2885423"
+   }
+  ]
+ }
+}

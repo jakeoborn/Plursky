@@ -194,5 +194,27 @@
         "Saturday"
       ]
     ]
+  },
+  "primavera-sound-2026": {
+    "festivalId": "primavera-sound",
+    "name": "Primavera Sound 2026",
+    "year": 2026,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-06-04",
+        "Thursday"
+      ],
+      [
+        "2026-06-05",
+        "Friday"
+      ],
+      [
+        "2026-06-06",
+        "Saturday"
+      ]
+    ]
   }
 }

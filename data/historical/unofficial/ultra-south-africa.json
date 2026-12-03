@@ -144,5 +144,19 @@
         "Saturday"
       ]
     ]
+  },
+  "ultra-south-africa-2026": {
+    "festivalId": "ultra-south-africa",
+    "name": "Ultra South Africa 2026",
+    "year": 2026,
+    "timezone": "Africa/Johannesburg",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-04-25",
+        "Saturday"
+      ]
+    ]
   }
 }

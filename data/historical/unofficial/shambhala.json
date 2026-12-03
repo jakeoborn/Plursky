@@ -158,5 +158,32 @@
         "Monday"
       ]
     ]
+  },
+  "shambhala-2026": {
+    "festivalId": "shambhala",
+    "name": "Shambhala 2026",
+    "year": 2026,
+    "timezone": "America/Vancouver",
+    "rolloverHour": 10,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2026-07-24",
+        "Friday"
+      ],
+      [
+        "2026-07-25",
+        "Saturday"
+      ],
+      [
+        "2026-07-26",
+        "Sunday"
+      ],
+      [
+        "2026-07-27",
+        "Monday"
+      ]
+    ]
   }
 }

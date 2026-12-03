@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "stagehoppers.com",
+    "url": "https://stagehoppers.com/96-hours-at-sea-on-groove-cruise-2026/",
+    "title": "96 Hours at Sea on Groove Cruise 2026",
+    "publisher": "Stage Hoppers",
+    "published": "2026-01-30",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "ba2ba96e4c0b73546ebff7d1b1496151efa5690450ad0cbb65e9e1a1b2885423",
+    "bytes": 2435
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-01-22..2026-01-26",
+    "evidence": "https://stagehoppers.com/96-hours-at-sea-on-groove-cruise-2026/",
+    "published": "2026-01-30"
+  },
+  "note": "Stage Hoppers' recap, published four days after the cruise returned, names the sets it describes without days or stages, including John Summit's headline set at the Nassau port stop; the half of Gorgon City in the Cloonee b4b is not named, so is not listed. The rest of the lineup is not shown.",
+  "verified": {
+    "billings": 11,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

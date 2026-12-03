@@ -1,0 +1,155 @@
+{
+ "id": "day-zero-tulum-2026",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2026",
+ "year": 2026,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-01-10",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "day-zero-tulum-2026:club-stage",
+   "name": "Club Stage"
+  },
+  {
+   "id": "day-zero-tulum-2026:el-teatro",
+   "name": "El Teatro"
+  },
+  {
+   "id": "day-zero-tulum-2026:main-stage",
+   "name": "Main Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2026:jamiie",
+   "name": "JAMIIE",
+   "key": "jamiie",
+   "performers": [
+    "jamiie"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2026:club-stage"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:mahmut-orhan",
+   "name": "Mahmut Orhan",
+   "key": "mahmut-orhan",
+   "performers": [
+    "mahmut-orhan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2026:club-stage"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:luch",
+   "name": "Luch",
+   "key": "luch",
+   "performers": [
+    "luch"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2026:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:indo-warehouse",
+   "name": "Indo Warehouse",
+   "key": "indo-warehouse",
+   "performers": [
+    "indo-warehouse"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:mau-p-b2b-seth-troxler",
+   "name": "Mau P B2B Seth Troxler",
+   "key": "mau-p-b2b-seth-troxler",
+   "performers": [
+    "mau-p",
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmhousenetwork.com",
+   "url": "https://edmhousenetwork.com/day-zero-tulum-2026-damian-lazarus-and-marco-carola-deliver-historic-jungle-ritual/",
+   "title": "Day Zero Tulum 2026: Damian Lazarus and Marco Carola Deliver Historic Jungle Ritual",
+   "publisher": "EDM House Network",
+   "published": "2026-01-20",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "e6817be655cd3b126617aa6b3e476fbe147c5cb25c8dbcbd6ff50f5cdd356751",
+   "bytes": 4005
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmhousenetwork.com/day-zero-tulum-2026-damian-lazarus-and-marco-carola-deliver-historic-jungle-ritual/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "e6817be655cd3b126617aa6b3e476fbe147c5cb25c8dbcbd6ff50f5cdd356751"
+   }
+  ]
+ }
+}
