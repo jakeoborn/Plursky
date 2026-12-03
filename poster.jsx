@@ -99,17 +99,17 @@ function posterCountdownModel(entry, now) {
 // as one sentence to a screen reader; the numerals are hidden from it so a
 // digit-by-digit "1 2 7" never plays.
 const POSTER_CSS = `
-.pc{position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;margin-top:14px;border-radius:18px;
+.pc{--pc-bx:72%;--pc-by:36%;position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;margin-top:14px;border-radius:18px;
   color:#fff;background:linear-gradient(162deg,${POSTER_FIELD[0]} 0%,${POSTER_FIELD[1]} 46%,${POSTER_FIELD[2]} 100%);
   box-shadow:0 0 0 1px rgba(160,176,255,.22) inset,0 14px 40px -18px rgba(6,17,79,.8)}
-.pc-beams{position:absolute;inset:-40%;z-index:-2;pointer-events:none;transform-origin:72% 36%;
-  background:conic-gradient(from 196deg at 72% 36%,transparent 0deg,
+.pc-beams{position:absolute;inset:-40%;z-index:-2;pointer-events:none;transform-origin:var(--pc-bx) var(--pc-by);
+  background:conic-gradient(from 196deg at var(--pc-bx) var(--pc-by),transparent 0deg,
     rgba(255,45,85,.44) 4deg,transparent 7deg,rgba(255,138,0,.40) 11deg,transparent 14deg,
     rgba(255,212,0,.34) 18deg,transparent 21deg,rgba(61,220,132,.32) 25deg,transparent 28deg,
     rgba(0,200,255,.40) 32deg,transparent 35deg,rgba(91,108,255,.42) 39deg,transparent 42deg,
     rgba(198,75,255,.40) 46deg,transparent 50deg,transparent 360deg);
-  -webkit-mask-image:radial-gradient(closest-side at 72% 36%,#000 10%,rgba(0,0,0,.55) 60%,transparent 100%);
-          mask-image:radial-gradient(closest-side at 72% 36%,#000 10%,rgba(0,0,0,.55) 60%,transparent 100%)}
+  -webkit-mask-image:radial-gradient(closest-side at var(--pc-bx) var(--pc-by),#000 10%,rgba(0,0,0,.55) 60%,transparent 100%);
+          mask-image:radial-gradient(closest-side at var(--pc-bx) var(--pc-by),#000 10%,rgba(0,0,0,.55) 60%,transparent 100%)}
 .pc-arcs{position:absolute;right:-30%;top:-18%;width:100%;max-width:420px;aspect-ratio:1;z-index:-1;pointer-events:none}
 .pc-orb{position:absolute;right:10%;top:24%;width:64px;height:64px;margin:-32px -32px 0 0;border-radius:50%;z-index:-1;pointer-events:none;
   background:radial-gradient(circle at 42% 38%,#fff 0 18%,var(--pc-acc) 46%,rgba(255,255,255,0) 72%);
@@ -152,6 +152,9 @@ const POSTER_CSS = `
   .pc-l{grid-column:1}.pc-r{grid-column:2;align-self:end}
   .pc-name{font-size:30px}
   .pc-big{font-size:clamp(120px,26cqi,200px)}
+  .pc-orb{right:50%;top:38%}
+  .pc-arcs{right:24%;top:-30%}
+  .pc-beams{--pc-bx:50%;--pc-by:43%}
 }`;
 
 function PosterCountdown({ target, onEnter }) {
