@@ -25,7 +25,7 @@
   var w = window;
   if (w.plurskyTrack) return;
 
-  var TOKEN = "phc_tJxigk5arHy7sx8f3V4TeEvX4f99AED6m3UH76SaPZ79";
+  var TOKEN = "phc_osU6PfNRt88oFhZokz9TSK6AN97x2roaAMRcPJtvywBy";
   var API_HOST = "https://us.i.posthog.com";
   var SDK = "https://cdn.jsdelivr.net/npm/posthog-js@1.451.2/dist/array.no-external.js";
   var SDK_SRI = "sha384-tuemWW2FyWa+k++axbD1NvacH+4isvEhTyrjpyYyD1A6RV1tRnWL0pqg1vM8aSKy";
