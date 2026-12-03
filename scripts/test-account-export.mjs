@@ -11,7 +11,9 @@
 //      Any key named like a token, verifier, salt or code, or holding other
 //      people's data, is never exported. data:/blob: URLs are replaced, and a
 //      credential-named field (token, secret, api key, session, authorization,
-//      cookie, code) nested in an exported value is dropped.
+//      cookie, code) nested in an exported value is dropped. Moments go
+//      through cloud sync's _slimMomentsForSync: no capture location, heading
+//      or device file path.
 //   3. Mutations on the policy slice must each fail a check.
 //   4. App (headless Chrome, Supabase blocked, signed out): the Cloud account
 //      card shows EXPORT MY DATA, and tapping it saves a JSON file holding the
@@ -27,10 +29,13 @@ import { scanStorageKeys } from "./lib/storage-keys.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SUPA = readFileSync(join(ROOT, "supabase.jsx"), "utf8");
 const slice = (src, from, to) => { const i = src.indexOf(from), j = src.indexOf(to, i); return i >= 0 && j > i ? src.slice(i, j) : ""; };
-const POLICY = slice(SUPA, "const _STORAGE_KEY_CLASSES = {", "async function sbExportUserData");
+// The export reuses cloud sync's moment slimming, so the policy slice carries it.
+const SLIM = slice(SUPA, "const _MOMENT_LOCAL_FIELDS", "// Ceiling on the moments blob");
+const POLICY = SLIM + "\n" + slice(SUPA, "const _STORAGE_KEY_CLASSES = {", "async function sbExportUserData");
 
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
+check(/function _slimMomentsForSync/.test(SLIM) && /parsedGps/.test(SLIM), "positive control: the slice carries the moment slimming");
 
 // A concrete key for a scanned glob: "*" becomes an id-like run.
 const sample = g => g.replace(/\*/g, "fest-1");
@@ -91,7 +96,11 @@ function run(src, log) {
     "msg_fest-1_attend_v1": "MARK-overlap",
   };
   for (const [k, v] of [...planted, ...Object.entries(extra)]) store.set(k, v);
-  store.set("plursky_moments_v1", JSON.stringify({ m1: { photoId: "p1", thumb: "data:image/jpeg;base64,AAAA", nested: [{ u: "blob:x" }] } }));
+  // The stored shape: { [night]: [moment] }. Capture location, heading and the
+  // device file path ride a real import (photo-tag.jsx) and must not leave.
+  store.set("plursky_moments_v1", JSON.stringify({ fri: [{ photoId: "p1", thumb: "data:image/jpeg;base64,AAAA", nested: [{ u: "blob:x" }],
+    parsedGps: { lat: 36.2719, lng: -115.0106 }, gpsAccM: 4.7, heading: 211.5, headingRef: "T", nativePath: "file:///var/mobile/MARKPATH.heic",
+    artistId: "a-1", location: { label: "near Kinetic", m: 40 } }] }));
   store.set("battery_saver_mode", "on");
   // A value the class lets through can still nest a credential field.
   store.set("plursky_meetups_v1", JSON.stringify([{ id: "mt1", stage: "kinetic", crew_code: "MARK-nested-code", code: "MARK-nested-code2", auth: { refresh_token: "MARK-nested-token" },
@@ -109,7 +118,10 @@ function run(src, log) {
   // Named here, not by the slice's own classes, so a slice that starts
   // exporting unknown keys cannot vouch for itself.
   for (const k of Object.keys(extra)) c(!inFile.has(k) && !json.includes(String(extra[k]).match(/MARK-[\w-]+/)[0]), `${k} never reaches the file`);
-  c(pay.data?.plursky_moments_v1?.m1?.photoId === "p1", "moments keep their photo ids");
+  const m0 = pay.data?.plursky_moments_v1?.fri?.[0] || {};
+  c(m0.photoId === "p1" && m0.artistId === "a-1" && m0.location?.label === "near Kinetic", "moments keep their photo ids, artist and place label");
+  c(!("parsedGps" in m0) && !("gpsAccM" in m0) && !("heading" in m0) && !("headingRef" in m0) && !/36\.2719|-115\.0106|211\.5|MARKPATH/.test(json),
+    "a moment's capture location, heading and file path stay out of the file");
   c(!/data:image|blob:/.test(json), "data: and blob: URLs are replaced");
   c(!/MARK-nested/.test(json) && pay.data?.plursky_meetups_v1?.[0]?.stage === "kinetic", "a credential field nested in an exported value is dropped, the rest stays");
   c(pay.settings?.battery_saver_mode === "on" && pay.data?.status_me && !pay.settings?.status_me, "settings and data land in their own sections");
@@ -130,6 +142,7 @@ const MUT = [
   ["nested credential fields are kept", `if (!_EXPORT_DROP_FIELD.test(k)) o[k]`, `o[k]`],
   ["a key loses its rule", `"wellness", `, ``],
   ["settings export without their section", `(cls === "setting" ? settings : data)[k]`, `data[k]`],
+  ["moments export with their capture location", `if (k === "plursky_moments_v1" && v`, `if (false && v`],
   ["the account carries its whole user record", `{ id: cloudUser.id || null, email: cloudUser.email || null }`, `cloudUser`],
 ];
 let caught = 0;
@@ -164,7 +177,7 @@ try {
     localStorage.setItem("onboarded", "v1"); localStorage.setItem("active_festival_id", fid);
     localStorage.setItem("active_festival_explicit", "1"); localStorage.setItem("cloud_nudge_seen", "1");
     localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(["planted-act"]));
-    localStorage.setItem("plursky_moments_v1", JSON.stringify({ m1: { photoId: "planted-photo" } }));
+    localStorage.setItem("plursky_moments_v1", JSON.stringify({ fri: [{ photoId: "planted-photo", parsedGps: { lat: 36.2719, lng: -115.0106 }, heading: 211.5 }] }));
     localStorage.setItem("spotify_refresh_token", "PLANTED-SECRET");
     localStorage.setItem("battery_saver_mode", "off");
   }, FID);
@@ -191,7 +204,8 @@ try {
       const text = readFileSync(await dl.path(), "utf8");
       let f = null; try { f = JSON.parse(text); } catch {}
       aCheck(f?.format === "plursky-export", "the file parses as a Plursky export");
-      aCheck(JSON.stringify(f?.data?.[`${FID}_saved_v1`]) === '["planted-act"]' && f?.data?.plursky_moments_v1?.m1?.photoId === "planted-photo", "it holds the saved sets and moments on this phone");
+      aCheck(JSON.stringify(f?.data?.[`${FID}_saved_v1`]) === '["planted-act"]' && f?.data?.plursky_moments_v1?.fri?.[0]?.photoId === "planted-photo", "it holds the saved sets and moments on this phone");
+      aCheck(!!f && !/parsedGps|36\.2719|211\.5/.test(JSON.stringify(f)), "a moment's capture location and heading are not in the saved file");
       aCheck(f?.settings?.battery_saver_mode === "off", "it holds the settings");
       aCheck(!text.includes("PLANTED-SECRET") && !/auth-token/.test(text), "no token reaches the file");
     }

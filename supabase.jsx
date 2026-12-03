@@ -741,6 +741,9 @@ function _accountExportPayload(cloudUser) {
     let raw = null; try { raw = localStorage.getItem(k); } catch {}
     if (raw == null) continue;
     let v = raw; try { v = JSON.parse(raw); } catch {}
+    // Moments leave the phone the way a cloud backup does (_slimMomentsForSync):
+    // without the photo's capture location, compass heading or device file path.
+    if (k === "plursky_moments_v1" && v && typeof v === "object" && !Array.isArray(v)) v = { ...v, ..._slimMomentsForSync(v) };
     (cls === "setting" ? settings : data)[k] = _exportScrub(v);
   }
   return {
@@ -751,7 +754,7 @@ function _accountExportPayload(cloudUser) {
     account: cloudUser ? { id: cloudUser.id || null, email: cloudUser.email || null } : null,
     data,
     settings,
-    notIncluded: "Photo and video files stay on this phone (moments keep their photo ids). Sign-in tokens, crew codes, other people's messages and ids, and downloaded data the app can fetch again are never exported.",
+    notIncluded: "Photo and video files, and where and in which direction each was taken, stay on this phone (moments keep their photo ids). Sign-in tokens, crew codes, other people's messages and ids, and downloaded data the app can fetch again are never exported.",
   };
 }
 async function sbExportUserData() {
