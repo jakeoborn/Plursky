@@ -1,0 +1,41 @@
+{
+  "id": "bottlerock-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "pressdemocrat.com",
+    "url": "https://www.pressdemocrat.com/2026/01/15/bottlerock-music-fest-announces-daily-lineup-single-ticket-sales/",
+    "title": "BottleRock Napa Valley announces daily lineup, single ticket sales",
+    "publisher": "The Press Democrat",
+    "published": "2026-01-15",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "abd136b6b7da71a0ad9ecac84225684bc367e05f6fbb2a15e25a4ac1a8bbc623",
+    "bytes": 3188
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, May 22",
+      "2": "Saturday, May 23",
+      "3": "Sunday, May 24"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bottlerock",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-05-22..2026-05-24",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-04T05:11:56Z rev 1383690942"
+  },
+  "note": "A Santa Rosa newspaper printing the daily lineup as announced on 15 January 2026, without stages; later changes are not shown, the three Silent Disco DJ billings are left out, and the culinary stage is not included.",
+  "verified": {
+    "billings": 78,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

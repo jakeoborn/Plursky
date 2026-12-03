@@ -1,0 +1,41 @@
+{
+  "id": "electric-love-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dance-charts.de",
+    "url": "https://www.dance-charts.de/2026070917506/electric-love-festival-2026-startet-das-sind-die-headliner-am-salzburgring",
+    "title": "Electric Love Festival 2026 startet: Das sind die Headliner am Salzburgring",
+    "publisher": "Dance-Charts",
+    "published": "2026-07-09",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "896ad3be58df555bd29db24ed53e4304d88de36cf333ae0510feab11be6c71a6",
+    "bytes": 3669
+  },
+  "printed": {
+    "days": {
+      "1": "Donnerstag, 9. Juli",
+      "2": "Freitag, 10. Juli",
+      "3": "Samstag, 11. Juli"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-07-09..2026-07-11",
+    "evidence": "https://salzburg.orf.at/stories/3362268/",
+    "published": "2026-07-12"
+  },
+  "note": "A German dance-music news site's opening-day preview naming only each day's headliners (more than 200 acts played); the other acts it names without a day, and the Wednesday warm-up party, are left out.",
+  "verified": {
+    "billings": 10,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,225 @@
+{
+ "id": "tomorrowland-winter-2026",
+ "festivalId": "tomorrowland-winter",
+ "name": "Tomorrowland Winter 2026",
+ "year": 2026,
+ "timezone": "Europe/Paris",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-03-21",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2026-03-22",
+   "label": "Sunday"
+  },
+  {
+   "day": 3,
+   "date": "2026-03-23",
+   "label": "Monday"
+  },
+  {
+   "day": 4,
+   "date": "2026-03-24",
+   "label": "Tuesday"
+  },
+  {
+   "day": 5,
+   "date": "2026-03-25",
+   "label": "Wednesday"
+  },
+  {
+   "day": 6,
+   "date": "2026-03-26",
+   "label": "Thursday"
+  },
+  {
+   "day": 7,
+   "date": "2026-03-27",
+   "label": "Friday"
+  },
+  {
+   "day": 8,
+   "date": "2026-03-28",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "tomorrowland-winter-2026:charlotte-de-witte",
+   "name": "Charlotte de Witte",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:dimitri-vegas",
+   "name": "Dimitri Vegas",
+   "key": "dimitri-vegas",
+   "performers": [
+    "dimitri-vegas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:agents-of-time",
+   "name": "Agents Of Time",
+   "key": "agents-of-time",
+   "performers": [
+    "agents-of-time"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:mind-against",
+   "name": "Mind Against",
+   "key": "mind-against",
+   "performers": [
+    "mind-against"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:morten",
+   "name": "MORTEN",
+   "key": "morten",
+   "performers": [
+    "morten"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:nervo",
+   "name": "NERVO",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:roni",
+   "name": "RONI",
+   "key": "roni",
+   "performers": [
+    "roni"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:agoria",
+   "name": "Agoria",
+   "key": "agoria",
+   "performers": [
+    "agoria"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:oden-and-fatzo",
+   "name": "Oden & Fatzo",
+   "key": "oden-and-fatzo",
+   "performers": [
+    "oden-and-fatzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "tomorrowland-winter-2026:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "djmag.com",
+   "url": "https://djmag.com/news/tomorrowland-winter-2026-full-line-announced",
+   "title": "Tomorrowland Winter 2026 full line-up announced",
+   "publisher": "DJ Mag",
+   "published": "2025-11-14",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "9d30e15001e805fc5dc54376aafc024605ed93aa189a5515a129f3b121389110",
+   "bytes": 1077
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://djmag.com/news/tomorrowland-winter-2026-full-line-announced",
+    "fetchedAt": "2026-12-03",
+    "sha256": "9d30e15001e805fc5dc54376aafc024605ed93aa189a5515a129f3b121389110"
+   }
+  ]
+ }
+}
