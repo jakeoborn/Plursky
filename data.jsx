@@ -764,6 +764,40 @@ const FESTIVALS_REGISTRY = [
     region:    "North America",
   },
   {
+    // ── Ultra Miami 2027 — Bayfront Park, Miami FL ──
+    // Added 2026-12-03 as a gated preview. SOURCE ultramusicfestival.com,
+    // read 2026-12-03: the homepage hero prints "March 26.27.28 · Miami,
+    // Bayfront Park" and the Ultra Worldwide list "ULTRA Miami · Mar 26 • 27
+    // • 28, 2027 · Miami, FL"; the tickets page's description says "a 3 day
+    // music festival taking place in Downtown Miami on Mar. 26, 27, 28,
+    // 2027". GA and VIP passes are sold through
+    // ultramusicfestival.frontgatetickets.com (links on the tickets page).
+    // The site's lineup page shows a Phase 1 lineup (27 billings, no days,
+    // stages or set times). It is NOT loaded here: loading it means a
+    // festival module (data/festivals/ultra-miami-2027.js) with the billing
+    // rules the other lineup-only modules follow, which is its own task.
+    // The 2026 lineup (data/festivals/ultra-miami-2026.js) is never reused
+    // under this entry.
+    config: {
+      id:        "ultra-miami-2027",
+      officialEvent: { website: "https://ultramusicfestival.com/", tickets: "https://ultramusicfestival.com/tickets/miami/", observedAt: "2026-12-03" },
+      name:      "Ultra Miami 2027",
+      shortName: "Ultra Miami",
+      brand:     "Ultra",
+      tagline:   "Three days on Biscayne Bay",
+      location:  "Bayfront Park · Miami, FL",
+      locationShort: "Bayfront Park",
+      dates:     "Mar 26–28, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://ultramusicfestival.com/", observedAt: "2026-12-03" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#2CD0D6",
+    emoji:     "🌊",
+    region:    "North America",
+  },
+  {
     // ── EDC Las Vegas 2027 — Las Vegas Motor Speedway, Las Vegas NV ──
     // Added 2026-11-16 as a gated preview (Jake's field-test target).
     // SOURCE lasvegas.edc.com, read 2026-11-16: two weekends, "Dusk" May
