@@ -1612,7 +1612,7 @@ function HomeScreen({ state, setState }) {
   const notice = offline ? (
     <FieldNotice eyebrow="Offline mode" text="Lineup and map stay available on this phone." />
   ) : showSetup ? (
-    <FieldNotice text="Personalize Plursky — name, Spotify, reminders."
+    <FieldNotice text="Personalize Plursky — name and reminders."
       action="Set up" onAction={() => window.plurskyOpenPersonalize?.()}
       onDismiss={() => {
         try { localStorage.setItem("setup_banner_dismissed", "1"); } catch {}
