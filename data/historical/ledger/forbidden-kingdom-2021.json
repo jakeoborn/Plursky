@@ -1,0 +1,37 @@
+{
+  "id": "forbidden-kingdom-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2021/05/20/forbidden-kingdom-2021-phase-2-lineup/",
+    "title": "Forbidden Kingdom 2021 Unleashes More Heat on Phase 2 Lineup",
+    "publisher": "EDM Identity",
+    "published": "2021-05-20",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7f6e5305c92e1d2f4afec2500d1fec562fd58a7a3f81ffbec7e4330359555763",
+    "bytes": 3096
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "forbidden-kingdom",
+    "year": 2021,
+    "lifecycle": "occurred",
+    "dates": "2021-06-11..2021-06-12",
+    "evidence": "https://www.edmtunes.com/2021/06/21/forbidden-kingdom-review/",
+    "published": "2021-06-21"
+  },
+  "note": "EDM Identity's cumulative lineup by artist as of the phase two announcement on 20 May 2021; it prints no days, and later changes are not shown.",
+  "verified": {
+    "billings": 67,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

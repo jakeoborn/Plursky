@@ -1,0 +1,666 @@
+{
+ "id": "forbidden-kingdom-2021",
+ "festivalId": "forbidden-kingdom",
+ "name": "Forbidden Kingdom 2021",
+ "year": 2021,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-06-11",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2021-06-12",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "forbidden-kingdom-2021:2ar",
+   "name": "2AR",
+   "key": "2ar",
+   "performers": [
+    "2ar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:ace-aura",
+   "name": "Ace Aura",
+   "key": "ace-aura",
+   "performers": [
+    "ace-aura"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:arius",
+   "name": "Arius",
+   "key": "arius",
+   "performers": [
+    "arius"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:audigy",
+   "name": "Audigy",
+   "key": "audigy",
+   "performers": [
+    "audigy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:bandlez",
+   "name": "Bandlez",
+   "key": "bandlez",
+   "performers": [
+    "bandlez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:benda",
+   "name": "Benda",
+   "key": "benda",
+   "performers": [
+    "benda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:blackgummy",
+   "name": "BlackGummy",
+   "key": "blackgummy",
+   "performers": [
+    "blackgummy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:blunts-and-blondes",
+   "name": "Blunts & Blondes",
+   "key": "blunts-and-blondes",
+   "performers": [
+    "blunts-and-blondes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:boogie-t-b2b-dirt-monkey",
+   "name": "Boogie T b2b Dirt Monkey",
+   "key": "boogie-t-b2b-dirt-monkey",
+   "performers": [
+    "boogie-t",
+    "dirt-monkey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:brondo",
+   "name": "Brondo",
+   "key": "brondo",
+   "performers": [
+    "brondo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:buku",
+   "name": "BUKU",
+   "key": "buku",
+   "performers": [
+    "buku"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:canabliss",
+   "name": "Canabliss",
+   "key": "canabliss",
+   "performers": [
+    "canabliss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:codd-dubz",
+   "name": "Codd Dubz",
+   "key": "codd-dubz",
+   "performers": [
+    "codd-dubz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:crimes",
+   "name": "CRIMES!",
+   "key": "crimes",
+   "performers": [
+    "crimes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:d3v",
+   "name": "D3V",
+   "key": "d3v",
+   "performers": [
+    "d3v"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:dion-timmer-b2b-kompany",
+   "name": "Dion Timmer b2b Kompany",
+   "key": "dion-timmer-b2b-kompany",
+   "performers": [
+    "dion-timmer",
+    "kompany"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:dirty-audio",
+   "name": "Dirty Audio",
+   "key": "dirty-audio",
+   "performers": [
+    "dirty-audio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:dmvu-b2b-sfam",
+   "name": "DMVU b2b SFam",
+   "key": "dmvu-b2b-sfam",
+   "performers": [
+    "dmvu",
+    "sfam"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:doctor-p-b2b-funtcase",
+   "name": "Doctor P b2b FuntCase",
+   "key": "doctor-p-b2b-funtcase",
+   "performers": [
+    "doctor-p",
+    "funtcase"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:downlink-dnb-set",
+   "name": "Downlink (DnB Set)",
+   "key": "downlink-dnb-set",
+   "performers": [
+    "downlink-dnb-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:dream-takers",
+   "name": "Dream Takers",
+   "key": "dream-takers",
+   "performers": [
+    "dream-takers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:figure",
+   "name": "FIGURE",
+   "key": "figure",
+   "performers": [
+    "figure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:fury-and-mc-dino",
+   "name": "Fury and MC Dino",
+   "key": "fury-and-mc-dino",
+   "performers": [
+    "fury-and-mc-dino"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:goon-b2b-bonkers",
+   "name": "Goon b2b Bonkers",
+   "key": "goon-b2b-bonkers",
+   "performers": [
+    "goon",
+    "bonkers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:guppi",
+   "name": "Guppi",
+   "key": "guppi",
+   "performers": [
+    "guppi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:hairitage",
+   "name": "Hairitage",
+   "key": "hairitage",
+   "performers": [
+    "hairitage"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:he-h-b2b-bommer",
+   "name": "HE$H b2b Bommer",
+   "key": "he-h-b2b-bommer",
+   "performers": [
+    "he-h",
+    "bommer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:hi-i-m-ghost",
+   "name": "Hi I’m Ghost",
+   "key": "hi-i-m-ghost",
+   "performers": [
+    "hi-i-m-ghost"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:jantsen",
+   "name": "Jantsen",
+   "key": "jantsen",
+   "performers": [
+    "jantsen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:jinx",
+   "name": "Jinx",
+   "key": "jinx",
+   "performers": [
+    "jinx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:jvst-say-yes",
+   "name": "Jvst Say Yes",
+   "key": "jvst-say-yes",
+   "performers": [
+    "jvst-say-yes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:lady-faith",
+   "name": "Lady Faith",
+   "key": "lady-faith",
+   "performers": [
+    "lady-faith"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:lil-texas",
+   "name": "Lil Texas",
+   "key": "lil-texas",
+   "performers": [
+    "lil-texas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:liquid-stranger-sunset-set",
+   "name": "Liquid Stranger (Sunset Set)",
+   "key": "liquid-stranger-sunset-set",
+   "performers": [
+    "liquid-stranger-sunset-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:luzcid",
+   "name": "Luzcid",
+   "key": "luzcid",
+   "performers": [
+    "luzcid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:marauda",
+   "name": "Marauda",
+   "key": "marauda",
+   "performers": [
+    "marauda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:midnight-tyrannosaurus-b2b-downlink",
+   "name": "Midnight Tyrannosaurus b2b Downlink",
+   "key": "midnight-tyrannosaurus-b2b-downlink",
+   "performers": [
+    "midnight-tyrannosaurus",
+    "downlink"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:modestep-b2b-dirtyphonics",
+   "name": "Modestep b2b Dirtyphonics",
+   "key": "modestep-b2b-dirtyphonics",
+   "performers": [
+    "modestep",
+    "dirtyphonics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:monxx",
+   "name": "Monxx",
+   "key": "monxx",
+   "performers": [
+    "monxx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:mother-lotus",
+   "name": "Mother Lotus",
+   "key": "mother-lotus",
+   "performers": [
+    "mother-lotus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:mystic-grizzly",
+   "name": "Mystic Grizzly",
+   "key": "mystic-grizzly",
+   "performers": [
+    "mystic-grizzly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:nero-dj-set",
+   "name": "NERO (DJ Set)",
+   "key": "nero-dj-set",
+   "performers": [
+    "nero-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:og-nixin",
+   "name": "OG Nixin",
+   "key": "og-nixin",
+   "performers": [
+    "og-nixin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:peekaboo",
+   "name": "Peekaboo",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:pierce-b2b-volt",
+   "name": "Pierce b2b Volt",
+   "key": "pierce-b2b-volt",
+   "performers": [
+    "pierce",
+    "volt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:protohype",
+   "name": "Protohype",
+   "key": "protohype",
+   "performers": [
+    "protohype"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:redrum",
+   "name": "Redrum",
+   "key": "redrum",
+   "performers": [
+    "redrum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:shlump",
+   "name": "Shlump",
+   "key": "shlump",
+   "performers": [
+    "shlump"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:slander-b2b-subtronics",
+   "name": "Slander b2b Subtronics",
+   "key": "slander-b2b-subtronics",
+   "performers": [
+    "slander",
+    "subtronics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:spvd",
+   "name": "SPVD",
+   "key": "spvd",
+   "performers": [
+    "spvd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:steller",
+   "name": "Steller",
+   "key": "steller",
+   "performers": [
+    "steller"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:subdocta-b2b-sully",
+   "name": "SubDocta b2b Sully",
+   "key": "subdocta-b2b-sully",
+   "performers": [
+    "subdocta",
+    "sully"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:sully",
+   "name": "Sully",
+   "key": "sully",
+   "performers": [
+    "sully"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:svdden-death-presents-voyd",
+   "name": "SVDDEN DEATH Presents VOYD",
+   "key": "svdden-death-presents-voyd",
+   "performers": [
+    "svdden-death-presents-voyd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:sweettooth",
+   "name": "SweetTooth",
+   "key": "sweettooth",
+   "performers": [
+    "sweettooth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:versa",
+   "name": "Versa",
+   "key": "versa",
+   "performers": [
+    "versa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:virtual-riot-b2b-barely-alive",
+   "name": "Virtual Riot b2b Barely Alive",
+   "key": "virtual-riot-b2b-barely-alive",
+   "performers": [
+    "virtual-riot",
+    "barely-alive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:ydg",
+   "name": "YDG",
+   "key": "ydg",
+   "performers": [
+    "ydg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2021:zia",
+   "name": "Zia",
+   "key": "zia",
+   "performers": [
+    "zia"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2021/05/20/forbidden-kingdom-2021-phase-2-lineup/",
+   "title": "Forbidden Kingdom 2021 Unleashes More Heat on Phase 2 Lineup",
+   "publisher": "EDM Identity",
+   "published": "2021-05-20",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "7f6e5305c92e1d2f4afec2500d1fec562fd58a7a3f81ffbec7e4330359555763",
+   "bytes": 3096
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2021/05/20/forbidden-kingdom-2021-phase-2-lineup/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "7f6e5305c92e1d2f4afec2500d1fec562fd58a7a3f81ffbec7e4330359555763"
+   }
+  ]
+ }
+}

@@ -1,0 +1,635 @@
+{
+ "id": "forbidden-kingdom-2026",
+ "festivalId": "forbidden-kingdom",
+ "name": "Forbidden Kingdom 2026",
+ "year": 2026,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-04-25",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2026-04-26",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "forbidden-kingdom-2026:t-pain-dj-set",
+   "name": "T-Pain (DJ set)",
+   "key": "t-pain-dj-set",
+   "performers": [
+    "t-pain-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:mary-droppinz",
+   "name": "Mary Droppinz",
+   "key": "mary-droppinz",
+   "performers": [
+    "mary-droppinz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:whethan",
+   "name": "Whethan",
+   "key": "whethan",
+   "performers": [
+    "whethan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:virtual-riot",
+   "name": "Virtual Riot",
+   "key": "virtual-riot",
+   "performers": [
+    "virtual-riot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:grabbitz",
+   "name": "Grabbitz",
+   "key": "grabbitz",
+   "performers": [
+    "grabbitz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:kompany",
+   "name": "Kompany",
+   "key": "kompany",
+   "performers": [
+    "kompany"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:phaseone",
+   "name": "PhaseOne",
+   "key": "phaseone",
+   "performers": [
+    "phaseone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:shanghai-doom",
+   "name": "Shanghai Doom",
+   "key": "shanghai-doom",
+   "performers": [
+    "shanghai-doom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:hedex",
+   "name": "Hedex",
+   "key": "hedex",
+   "performers": [
+    "hedex"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:ivy-lab",
+   "name": "Ivy Lab",
+   "key": "ivy-lab",
+   "performers": [
+    "ivy-lab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:lil-texas",
+   "name": "Lil Texas",
+   "key": "lil-texas",
+   "performers": [
+    "lil-texas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:reaper",
+   "name": "Reaper",
+   "key": "reaper",
+   "performers": [
+    "reaper"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:deathpact",
+   "name": "DEATHPACT",
+   "key": "deathpact",
+   "performers": [
+    "deathpact"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:liquid-stranger-b2b-mersiv",
+   "name": "Liquid Stranger B2B Mersiv",
+   "key": "liquid-stranger-b2b-mersiv",
+   "performers": [
+    "liquid-stranger",
+    "mersiv"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:getter-b2b-space-laces",
+   "name": "Getter B2B Space Laces",
+   "key": "getter-b2b-space-laces",
+   "performers": [
+    "getter",
+    "space-laces"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:automhate-b2b-mad-dubz",
+   "name": "Automhate B2B Mad Dubz",
+   "key": "automhate-b2b-mad-dubz",
+   "performers": [
+    "automhate",
+    "mad-dubz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:he-h-b2b-codd-dubz",
+   "name": "He$h B2B Codd Dubz",
+   "key": "he-h-b2b-codd-dubz",
+   "performers": [
+    "he-h",
+    "codd-dubz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:bommer-b2b-yunit",
+   "name": "Bommer B2B Yunit",
+   "key": "bommer-b2b-yunit",
+   "performers": [
+    "bommer",
+    "yunit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:nimda-b2b-prosecute",
+   "name": "Nimda B2B Prosecute",
+   "key": "nimda-b2b-prosecute",
+   "performers": [
+    "nimda",
+    "prosecute"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:d-mina-b2b-yosuf",
+   "name": "Dømina B2B Yosuf",
+   "key": "d-mina-b2b-yosuf",
+   "performers": [
+    "d-mina",
+    "yosuf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:jon-casey-b2b-viperactive",
+   "name": "Jon Casey B2B Viperactive",
+   "key": "jon-casey-b2b-viperactive",
+   "performers": [
+    "jon-casey",
+    "viperactive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:a-hundred-drums",
+   "name": "A Hundred Drums",
+   "key": "a-hundred-drums",
+   "performers": [
+    "a-hundred-drums"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:andromedik",
+   "name": "Andromedik",
+   "key": "andromedik",
+   "performers": [
+    "andromedik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:austeria",
+   "name": "Austeria",
+   "key": "austeria",
+   "performers": [
+    "austeria"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:avello",
+   "name": "Avello",
+   "key": "avello",
+   "performers": [
+    "avello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:basstripper",
+   "name": "Basstripper",
+   "key": "basstripper",
+   "performers": [
+    "basstripper"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:bella-renee",
+   "name": "Bella Renee",
+   "key": "bella-renee",
+   "performers": [
+    "bella-renee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:costa",
+   "name": "Costa",
+   "key": "costa",
+   "performers": [
+    "costa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:crumb-pit",
+   "name": "Crumb Pit",
+   "key": "crumb-pit",
+   "performers": [
+    "crumb-pit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:cyclops",
+   "name": "Cyclops",
+   "key": "cyclops",
+   "performers": [
+    "cyclops"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:dream-takers",
+   "name": "Dream Takers",
+   "key": "dream-takers",
+   "performers": [
+    "dream-takers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:drinkurwater",
+   "name": "Drinkurwater",
+   "key": "drinkurwater",
+   "performers": [
+    "drinkurwater"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:emo-nite-presents-grave-rave",
+   "name": "Emo Nite Presents Grave Rave",
+   "key": "emo-nite-presents-grave-rave",
+   "performers": [
+    "emo-nite-presents-grave-rave"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:evalution",
+   "name": "Evalution",
+   "key": "evalution",
+   "performers": [
+    "evalution"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:gardella",
+   "name": "Gardella",
+   "key": "gardella",
+   "performers": [
+    "gardella"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:ghendar",
+   "name": "Ghendar",
+   "key": "ghendar",
+   "performers": [
+    "ghendar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:hexxa",
+   "name": "Hexxa",
+   "key": "hexxa",
+   "performers": [
+    "hexxa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:hvdes",
+   "name": "HVDES",
+   "key": "hvdes",
+   "performers": [
+    "hvdes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:ivy",
+   "name": "[IVY]",
+   "key": "ivy",
+   "performers": [
+    "ivy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:jkyl-and-hyde",
+   "name": "JKYL & Hyde",
+   "key": "jkyl-and-hyde",
+   "performers": [
+    "jkyl-and-hyde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:kade-findley",
+   "name": "Kade Findley",
+   "key": "kade-findley",
+   "performers": [
+    "kade-findley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:machaki",
+   "name": "Machaki",
+   "key": "machaki",
+   "performers": [
+    "machaki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:natty-lou",
+   "name": "Natty Lou",
+   "key": "natty-lou",
+   "performers": [
+    "natty-lou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:papajay",
+   "name": "Papajay",
+   "key": "papajay",
+   "performers": [
+    "papajay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:phrva",
+   "name": "PHRVA",
+   "key": "phrva",
+   "performers": [
+    "phrva"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:sfam",
+   "name": "SFAM",
+   "key": "sfam",
+   "performers": [
+    "sfam"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:shizz-lo",
+   "name": "Shizz Lo",
+   "key": "shizz-lo",
+   "performers": [
+    "shizz-lo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:slang-dogs",
+   "name": "Slang Dogs",
+   "key": "slang-dogs",
+   "performers": [
+    "slang-dogs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:sloth",
+   "name": "Sloth",
+   "key": "sloth",
+   "performers": [
+    "sloth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:spoone",
+   "name": "Spoone",
+   "key": "spoone",
+   "performers": [
+    "spoone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:star-monster",
+   "name": "Star Monster",
+   "key": "star-monster",
+   "performers": [
+    "star-monster"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:subsonic",
+   "name": "Subsonic",
+   "key": "subsonic",
+   "performers": [
+    "subsonic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:the-masquerade",
+   "name": "The Masquerade",
+   "key": "the-masquerade",
+   "performers": [
+    "the-masquerade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:the-resistance",
+   "name": "The Resistance",
+   "key": "the-resistance",
+   "performers": [
+    "the-resistance"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:twopercent",
+   "name": "Twopercent",
+   "key": "twopercent",
+   "performers": [
+    "twopercent"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:veil",
+   "name": "Veil",
+   "key": "veil",
+   "performers": [
+    "veil"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:vibrant-illusion",
+   "name": "Vibrant Illusion",
+   "key": "vibrant-illusion",
+   "performers": [
+    "vibrant-illusion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:oxtix",
+   "name": "OXTIX",
+   "key": "oxtix",
+   "performers": [
+    "oxtix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "forbidden-kingdom-2026:ydg",
+   "name": "YDG",
+   "key": "ydg",
+   "performers": [
+    "ydg"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "orlandoshine.com",
+   "url": "https://orlandoshine.com/forbidden-kingdom-dropped-the-full-lineup-for-its-april-25-26-fest-at-central-florida-fairgrounds/",
+   "title": "Forbidden Kingdom dropped the full lineup for its April 25-26 fest at Central Florida Fairgrounds",
+   "publisher": "Orlando Shine",
+   "published": "2026-04-16",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "da1e46f35dba7cdcf3ab72c3412694fa33c1e585fc84b93e5f4793b3e2449015",
+   "bytes": 1990
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://orlandoshine.com/forbidden-kingdom-dropped-the-full-lineup-for-its-april-25-26-fest-at-central-florida-fairgrounds/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "da1e46f35dba7cdcf3ab72c3412694fa33c1e585fc84b93e5f4793b3e2449015"
+   }
+  ]
+ }
+}

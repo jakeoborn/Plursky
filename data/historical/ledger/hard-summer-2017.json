@@ -1,0 +1,40 @@
+{
+  "id": "hard-summer-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2017/04/25/hard-summer-2017-lineup/",
+    "title": "HARD Summer 2017 || Lineup Announcement!",
+    "publisher": "EDM Identity",
+    "published": "2017-04-25",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d8bf40f20e752e90c66d95a466870e7710ac3dd345300f60418bd328a6c96241",
+    "bytes": 3396
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, August 5",
+      "2": "Sunday, August 6th"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "hard-summer",
+    "year": 2017,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2017-08-05..2017-08-06",
+    "evidence": "https://www.billboard.com/music/music-news/hard-summer-2017-new-venue-7858152/",
+    "published": "2017-07-10"
+  },
+  "note": "EDM Identity's daily lineup as announced on 25 April 2017 (the page was later updated to name the Glen Helen venue); later changes are not shown.",
+  "verified": {
+    "billings": 109,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

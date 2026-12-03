@@ -1,0 +1,39 @@
+{
+  "id": "countdown-nye-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/countdown-nye-2021",
+    "title": "Countdown NYE 2021 Lineup - Dec 31, 2021 - Jan 1, 2022",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e6808d949ca77a76439d77ec886df8dd76059275d88cbe790c0c993cd8287bfc",
+    "bytes": 1594
+  },
+  "printed": {
+    "days": {
+      "1": "Dec 31, 2021",
+      "2": "Jan 1, 2022"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "countdown-nye",
+    "year": 2021,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2021-12-31..2022-01-01",
+    "evidence": "https://web.archive.org/web/20211206075520/https://countdownnye.com/lineup/",
+    "published": "2021-12-06"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "verified": {
+    "billings": 78,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

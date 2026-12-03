@@ -1,0 +1,40 @@
+{
+  "id": "forbidden-kingdom-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "exronmusic.com",
+    "url": "https://exronmusic.com/2019/02/21/forbidden-kingdom-brought-the-heat-to-south-florida/",
+    "title": "Forbidden Kingdom Brought The Heat To South Florida",
+    "publisher": "Exron",
+    "published": "2019-02-21",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "a6d5629b64faab6c6b769610e82c1bb51ef93ccfceb4510815819c89d168637c",
+    "bytes": 2667
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday",
+      "2": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "forbidden-kingdom",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-02-16..2019-02-17",
+    "evidence": "https://www.thenocturnaltimes.com/bass-filled-fun-for-first-time-festival-forbidden-kingdom/",
+    "published": "2019-02-23"
+  },
+  "note": "Exron's review of the first edition, published after the festival, which names every main-stage act in running order for Saturday and Sunday; the local acts it names at the lakeside silent disco are left out.",
+  "verified": {
+    "billings": 20,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
