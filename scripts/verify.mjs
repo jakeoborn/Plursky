@@ -4454,6 +4454,16 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
     fail(`set evidence failed${detail ? `: ${detail}` : ""}`);
   }
 
+  console.log("▸ Set receipt gate: start to finish / arrived N min in, no clock or place; runs become receipts 30 days after a festival ends");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-set-receipt.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`set receipt failed${detail ? `: ${detail}` : ""}`);
+  }
+
   console.log("▸ Your weekend gate: caught sets only, marks clipped to the set, the 08:00 night rule, behind a flag, never Missed");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-your-weekend.mjs"],
