@@ -730,6 +730,91 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "ultra-miami-2027",
+    officialEvent: {
+      website: "https://ultramusicfestival.com/",
+      tickets: "https://ultramusicfestival.com/tickets/miami/",
+      observedAt: "2026-12-03"
+    },
+    name: "Ultra Miami 2027",
+    shortName: "Ultra Miami",
+    brand: "Ultra",
+    tagline: "Three days on Biscayne Bay",
+    location: "Bayfront Park · Miami, FL",
+    locationShort: "Bayfront Park",
+    dates: "Mar 26–28, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://ultramusicfestival.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#2CD0D6",
+  emoji: "🌊",
+  region: "North America"
+}, {
+  config: {
+    id: "outside-lands-2027",
+    officialEvent: {
+      website: "https://sfoutsidelands.com/",
+      observedAt: "2026-12-03"
+    },
+    name: "Outside Lands 2027",
+    shortName: "Outside Lands",
+    brand: "Outside Lands",
+    tagline: "Three days of fog in Golden Gate Park",
+    location: "Golden Gate Park · San Francisco, CA",
+    locationShort: "Golden Gate Park",
+    dates: "Aug 6–8, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://sfoutsidelands.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#22c55e",
+  emoji: "🌁",
+  region: "North America"
+}, {
+  config: {
+    id: "edc-orlando-2027",
+    officialEvent: {
+      website: "https://orlando.edc.com/",
+      observedAt: "2026-12-03"
+    },
+    name: "EDC Orlando 2027",
+    shortName: "EDC Orlando",
+    brand: "EDC",
+    tagline: "Three nights under the kinetic Florida sky",
+    location: "Tinker Field · Orlando",
+    locationShort: "Tinker Field",
+    dates: "Nov 5–7, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://orlando.edc.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#22c55e",
+  emoji: "🌴",
+  region: "North America"
+}, {
+  config: {
     id: "edc-lv-2027",
     officialEvent: {
       website: "https://lasvegas.edc.com/",
