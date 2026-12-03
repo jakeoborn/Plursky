@@ -1,0 +1,2827 @@
+{
+ "id": "lollapalooza-2026",
+ "festivalId": "lollapalooza",
+ "name": "Lollapalooza 2026",
+ "year": 2026,
+ "timezone": "America/Chicago",
+ "rolloverHour": 8,
+ "completeness": "complete_schedule",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-07-30",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2026-07-31",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2026-08-01",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2026-08-02",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-2026:t-mobile-stage",
+   "name": "T-Mobile Stage"
+  },
+  {
+   "id": "lollapalooza-2026:bud-light-stage",
+   "name": "Bud Light Stage"
+  },
+  {
+   "id": "lollapalooza-2026:perry-s-stage",
+   "name": "Perry's Stage"
+  },
+  {
+   "id": "lollapalooza-2026:tito-s-stage",
+   "name": "Tito's Stage"
+  },
+  {
+   "id": "lollapalooza-2026:allianz-stage",
+   "name": "Allianz Stage"
+  },
+  {
+   "id": "lollapalooza-2026:airbnb-stage",
+   "name": "Airbnb Stage"
+  },
+  {
+   "id": "lollapalooza-2026:bmi-stage",
+   "name": "BMI Stage"
+  },
+  {
+   "id": "lollapalooza-2026:kidzapalooza",
+   "name": "Kidzapalooza"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-2026:asha-banks",
+   "name": "Asha Banks",
+   "key": "asha-banks",
+   "performers": [
+    "asha-banks"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:haute-and-freddy",
+   "name": "Haute & Freddy",
+   "key": "haute-and-freddy",
+   "performers": [
+    "haute-and-freddy"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:5-seconds-of-summer",
+   "name": "5 Seconds of Summer",
+   "key": "5-seconds-of-summer",
+   "performers": [
+    "5-seconds-of-summer"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:sombr",
+   "name": "sombr",
+   "key": "sombr",
+   "performers": [
+    "sombr"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:lorde",
+   "name": "Lorde",
+   "key": "lorde",
+   "performers": [
+    "lorde"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:partyof2",
+   "name": "partyof2",
+   "key": "partyof2",
+   "performers": [
+    "partyof2"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:i-dle",
+   "name": "i-dle",
+   "key": "i-dle",
+   "performers": [
+    "i-dle"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:zara-larsson",
+   "name": "Zara Larsson",
+   "key": "zara-larsson",
+   "performers": [
+    "zara-larsson"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:charli-xcx",
+   "name": "Charli xcx",
+   "key": "charli-xcx",
+   "performers": [
+    "charli-xcx"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:cortis",
+   "name": "CORTIS",
+   "key": "cortis",
+   "performers": [
+    "cortis"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:leon-thomas",
+   "name": "Leon Thomas",
+   "key": "leon-thomas",
+   "performers": [
+    "leon-thomas"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:the-neighbourhood",
+   "name": "The Neighbourhood",
+   "key": "the-neighbourhood",
+   "performers": [
+    "the-neighbourhood"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:olivia-dean",
+   "name": "Olivia Dean",
+   "key": "olivia-dean",
+   "performers": [
+    "olivia-dean"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:new-constellations",
+   "name": "New Constellations",
+   "key": "new-constellations",
+   "performers": [
+    "new-constellations"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:adela",
+   "name": "Adéla",
+   "key": "adela",
+   "performers": [
+    "adela"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:muna",
+   "name": "MUNA",
+   "key": "muna",
+   "performers": [
+    "muna"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:beabadoobee",
+   "name": "beabadoobee",
+   "key": "beabadoobee",
+   "performers": [
+    "beabadoobee"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:tate-mcrae",
+   "name": "Tate McRae",
+   "key": "tate-mcrae",
+   "performers": [
+    "tate-mcrae"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:bixby",
+   "name": "Bixby",
+   "key": "bixby",
+   "performers": [
+    "bixby"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:between-friends",
+   "name": "Between Friends",
+   "key": "between-friends",
+   "performers": [
+    "between-friends"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:blood-orange",
+   "name": "Blood Orange",
+   "key": "blood-orange",
+   "performers": [
+    "blood-orange"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:empire-of-the-sun",
+   "name": "Empire of the Sun",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:high-vis",
+   "name": "High Vis",
+   "key": "high-vis",
+   "performers": [
+    "high-vis"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:slayyyter",
+   "name": "Slayyyter",
+   "key": "slayyyter",
+   "performers": [
+    "slayyyter"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:the-story-so-far",
+   "name": "The Story So Far",
+   "key": "the-story-so-far",
+   "performers": [
+    "the-story-so-far"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:yungblud",
+   "name": "Yungblud",
+   "key": "yungblud",
+   "performers": [
+    "yungblud"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:the-smashing-pumpkins",
+   "name": "The Smashing Pumpkins",
+   "key": "the-smashing-pumpkins",
+   "performers": [
+    "the-smashing-pumpkins"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:wolf-alice",
+   "name": "Wolf Alice",
+   "key": "wolf-alice",
+   "performers": [
+    "wolf-alice"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:clipse",
+   "name": "Clipse",
+   "key": "clipse",
+   "performers": [
+    "clipse"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ethel-cain",
+   "name": "Ethel Cain",
+   "key": "ethel-cain",
+   "performers": [
+    "ethel-cain"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:jennie",
+   "name": "Jennie",
+   "key": "jennie",
+   "performers": [
+    "jennie"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:whatmore",
+   "name": "Whatmore",
+   "key": "whatmore",
+   "performers": [
+    "whatmore"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:waylon-wyatt",
+   "name": "Waylon Wyatt",
+   "key": "waylon-wyatt",
+   "performers": [
+    "waylon-wyatt"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:yoasobi",
+   "name": "YOASOBI",
+   "key": "yoasobi",
+   "performers": [
+    "yoasobi"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:turnstile",
+   "name": "Turnstile",
+   "key": "turnstile",
+   "performers": [
+    "turnstile"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:the-xx",
+   "name": "The xx",
+   "key": "the-xx",
+   "performers": [
+    "the-xx"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:klo",
+   "name": "KLO",
+   "key": "klo",
+   "performers": [
+    "klo"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:know-good",
+   "name": "Know Good",
+   "key": "know-good",
+   "performers": [
+    "know-good"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:devault",
+   "name": "Devault",
+   "key": "devault",
+   "performers": [
+    "devault"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:mph",
+   "name": "MPH",
+   "key": "mph",
+   "performers": [
+    "mph"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:kettama",
+   "name": "Kettama",
+   "key": "kettama",
+   "performers": [
+    "kettama"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:worship",
+   "name": "Worship",
+   "key": "worship",
+   "performers": [
+    "worship"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:bradeazy",
+   "name": "Bradeazy",
+   "key": "bradeazy",
+   "performers": [
+    "bradeazy"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:avello",
+   "name": "Avello",
+   "key": "avello",
+   "performers": [
+    "avello"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:lyny",
+   "name": "LYNY",
+   "key": "lyny",
+   "performers": [
+    "lyny"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:r-z",
+   "name": "RØZ",
+   "key": "r-z",
+   "performers": [
+    "r-z"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:notion",
+   "name": "Notion",
+   "key": "notion",
+   "performers": [
+    "notion"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:sidepiece",
+   "name": "Sidepiece",
+   "key": "sidepiece",
+   "performers": [
+    "sidepiece"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:mustard",
+   "name": "Mustard",
+   "key": "mustard",
+   "performers": [
+    "mustard"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:omnom",
+   "name": "Omnom",
+   "key": "omnom",
+   "performers": [
+    "omnom"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ayybo",
+   "name": "ayybo",
+   "key": "ayybo",
+   "performers": [
+    "ayybo"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:whethan",
+   "name": "Whethan",
+   "key": "whethan",
+   "performers": [
+    "whethan"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:max-styler",
+   "name": "Max Styler",
+   "key": "max-styler",
+   "performers": [
+    "max-styler"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:zack-martino",
+   "name": "Zack Martino",
+   "key": "zack-martino",
+   "performers": [
+    "zack-martino"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:jackie-hollander",
+   "name": "Jackie Hollander",
+   "key": "jackie-hollander",
+   "performers": [
+    "jackie-hollander"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:westend",
+   "name": "Westend",
+   "key": "westend",
+   "performers": [
+    "westend"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:riordan",
+   "name": "Riordan",
+   "key": "riordan",
+   "performers": [
+    "riordan"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:faouzia",
+   "name": "Faouzia",
+   "key": "faouzia",
+   "performers": [
+    "faouzia"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:kingfishr",
+   "name": "Kingfishr",
+   "key": "kingfishr",
+   "performers": [
+    "kingfishr"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:paris-paloma",
+   "name": "Paris Paloma",
+   "key": "paris-paloma",
+   "performers": [
+    "paris-paloma"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:little-simz",
+   "name": "Little Simz",
+   "key": "little-simz",
+   "performers": [
+    "little-simz"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:chicago-made",
+   "name": "Chicago Made",
+   "key": "chicago-made",
+   "performers": [
+    "chicago-made"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:julia-wolf",
+   "name": "Julia Wolf",
+   "key": "julia-wolf",
+   "performers": [
+    "julia-wolf"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:mother-mother",
+   "name": "Mother Mother",
+   "key": "mother-mother",
+   "performers": [
+    "mother-mother"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:loathe",
+   "name": "Loathe",
+   "key": "loathe",
+   "performers": [
+    "loathe"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:nettspend",
+   "name": "Nettspend",
+   "key": "nettspend",
+   "performers": [
+    "nettspend"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:goldie-boutilier",
+   "name": "Goldie Boutilier",
+   "key": "goldie-boutilier",
+   "performers": [
+    "goldie-boutilier"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:momma",
+   "name": "Momma",
+   "key": "momma",
+   "performers": [
+    "momma"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:frost-children",
+   "name": "Frost Children",
+   "key": "frost-children",
+   "performers": [
+    "frost-children"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:bbno",
+   "name": "bbno$",
+   "key": "bbno",
+   "performers": [
+    "bbno"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:easy-honey",
+   "name": "Easy Honey",
+   "key": "easy-honey",
+   "performers": [
+    "easy-honey"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:cruz-beckham-and-the-breakers",
+   "name": "Cruz Beckham and The Breakers",
+   "key": "cruz-beckham-and-the-breakers",
+   "performers": [
+    "cruz-beckham-and-the-breakers"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:wunderhorse",
+   "name": "Wunderhorse",
+   "key": "wunderhorse",
+   "performers": [
+    "wunderhorse"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:hot-mulligan",
+   "name": "Hot Mulligan",
+   "key": "hot-mulligan",
+   "performers": [
+    "hot-mulligan"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:vandelux",
+   "name": "Vandelux",
+   "key": "vandelux",
+   "performers": [
+    "vandelux"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:pearly-drops",
+   "name": "Pearly Drops",
+   "key": "pearly-drops",
+   "performers": [
+    "pearly-drops"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:bad-nerves",
+   "name": "Bad Nerves",
+   "key": "bad-nerves",
+   "performers": [
+    "bad-nerves"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:sb19",
+   "name": "SB19",
+   "key": "sb19",
+   "performers": [
+    "sb19"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:audrey-hobert",
+   "name": "Audrey Hobert",
+   "key": "audrey-hobert",
+   "performers": [
+    "audrey-hobert"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:wet-leg",
+   "name": "Wet Leg",
+   "key": "wet-leg",
+   "performers": [
+    "wet-leg"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:the-army-the-navy",
+   "name": "The Army, The Navy",
+   "key": "the-army-the-navy",
+   "performers": [
+    "the-army-the-navy"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:claire-rosinkranz",
+   "name": "Claire Rosinkranz",
+   "key": "claire-rosinkranz",
+   "performers": [
+    "claire-rosinkranz"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:skye-newman",
+   "name": "Skye Newman",
+   "key": "skye-newman",
+   "performers": [
+    "skye-newman"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:suki-waterhouse",
+   "name": "Suki Waterhouse",
+   "key": "suki-waterhouse",
+   "performers": [
+    "suki-waterhouse"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:not-for-radio",
+   "name": "Not For Radio",
+   "key": "not-for-radio",
+   "performers": [
+    "not-for-radio"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:khamari",
+   "name": "Khamari",
+   "key": "khamari",
+   "performers": [
+    "khamari"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:spacey-jane",
+   "name": "Spacey Jane",
+   "key": "spacey-jane",
+   "performers": [
+    "spacey-jane"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:geese",
+   "name": "Geese",
+   "key": "geese",
+   "performers": [
+    "geese"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:squirrel-flower",
+   "name": "Squirrel Flower",
+   "key": "squirrel-flower",
+   "performers": [
+    "squirrel-flower"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:destin-conrad",
+   "name": "Destin Conrad",
+   "key": "destin-conrad",
+   "performers": [
+    "destin-conrad"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:amber-mark",
+   "name": "Amber Mark",
+   "key": "amber-mark",
+   "performers": [
+    "amber-mark"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:jade",
+   "name": "JADE",
+   "key": "jade",
+   "performers": [
+    "jade"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:aespa",
+   "name": "aespa",
+   "key": "aespa",
+   "performers": [
+    "aespa"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:kim-theory",
+   "name": "Kim Theory",
+   "key": "kim-theory",
+   "performers": [
+    "kim-theory"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:penelope-road",
+   "name": "Penelope Road",
+   "key": "penelope-road",
+   "performers": [
+    "penelope-road"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:marlon-funaki",
+   "name": "Marlon Funaki",
+   "key": "marlon-funaki",
+   "performers": [
+    "marlon-funaki"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ecca-vandal",
+   "name": "Ecca Vandal",
+   "key": "ecca-vandal",
+   "performers": [
+    "ecca-vandal"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ninajirachi",
+   "name": "Ninajirachi",
+   "key": "ninajirachi",
+   "performers": [
+    "ninajirachi"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:amble",
+   "name": "Amble",
+   "key": "amble",
+   "performers": [
+    "amble"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:cmat",
+   "name": "CMAT",
+   "key": "cmat",
+   "performers": [
+    "cmat"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:snow-strippers",
+   "name": "Snow Strippers",
+   "key": "snow-strippers",
+   "performers": [
+    "snow-strippers"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:viagra-boys",
+   "name": "Viagra Boys",
+   "key": "viagra-boys",
+   "performers": [
+    "viagra-boys"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:beno",
+   "name": "Beno",
+   "key": "beno",
+   "performers": [
+    "beno"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:day-we-ran",
+   "name": "Day We Ran",
+   "key": "day-we-ran",
+   "performers": [
+    "day-we-ran"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:love-spells",
+   "name": "Love Spells",
+   "key": "love-spells",
+   "performers": [
+    "love-spells"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:54-ultra",
+   "name": "54 Ultra",
+   "key": "54-ultra",
+   "performers": [
+    "54-ultra"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:finn-wolfhard",
+   "name": "Finn Wolfhard",
+   "key": "finn-wolfhard",
+   "performers": [
+    "finn-wolfhard"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:balu-brigada",
+   "name": "Balu Brigada",
+   "key": "balu-brigada",
+   "performers": [
+    "balu-brigada"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:oklou",
+   "name": "Oklou",
+   "key": "oklou",
+   "performers": [
+    "oklou"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:horsegiirl",
+   "name": "Horsegiirl",
+   "key": "horsegiirl",
+   "performers": [
+    "horsegiirl"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:freddie-gibbs",
+   "name": "Freddie Gibbs",
+   "key": "freddie-gibbs",
+   "performers": [
+    "freddie-gibbs"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:die-spitz",
+   "name": "Die Spitz",
+   "key": "die-spitz",
+   "performers": [
+    "die-spitz"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:quadeca",
+   "name": "Quadeca",
+   "key": "quadeca",
+   "performers": [
+    "quadeca"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:sienna-spiro",
+   "name": "Sienna Spiro",
+   "key": "sienna-spiro",
+   "performers": [
+    "sienna-spiro"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:kwn",
+   "name": "kwn",
+   "key": "kwn",
+   "performers": [
+    "kwn"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:cameron-whitcomb",
+   "name": "Cameron Whitcomb",
+   "key": "cameron-whitcomb",
+   "performers": [
+    "cameron-whitcomb"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:dj-trixie-mattel",
+   "name": "DJ Trixie Mattel",
+   "key": "dj-trixie-mattel",
+   "performers": [
+    "dj-trixie-mattel"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:sunshine-benzi",
+   "name": "Sunshine Benzi",
+   "key": "sunshine-benzi",
+   "performers": [
+    "sunshine-benzi"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:the-bends",
+   "name": "The Bends",
+   "key": "the-bends",
+   "performers": [
+    "the-bends"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:after",
+   "name": "After",
+   "key": "after",
+   "performers": [
+    "after"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:water-from-your-eyes",
+   "name": "Water From Your Eyes",
+   "key": "water-from-your-eyes",
+   "performers": [
+    "water-from-your-eyes"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:inji",
+   "name": "INJI",
+   "key": "inji",
+   "performers": [
+    "inji"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:los-retros",
+   "name": "Los Retros",
+   "key": "los-retros",
+   "performers": [
+    "los-retros"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:monaleo",
+   "name": "Monaleo",
+   "key": "monaleo",
+   "performers": [
+    "monaleo"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:stella-lefty",
+   "name": "Stella Lefty",
+   "key": "stella-lefty",
+   "performers": [
+    "stella-lefty"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ado",
+   "name": "Ado",
+   "key": "ado",
+   "performers": [
+    "ado"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:the-braymores",
+   "name": "The Braymores",
+   "key": "the-braymores",
+   "performers": [
+    "the-braymores"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:simon-grossmann",
+   "name": "Simon Grossmann",
+   "key": "simon-grossmann",
+   "performers": [
+    "simon-grossmann"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:elizabeth-nichols",
+   "name": "Elizabeth Nichols",
+   "key": "elizabeth-nichols",
+   "performers": [
+    "elizabeth-nichols"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:bella-kay",
+   "name": "Bella Kay",
+   "key": "bella-kay",
+   "performers": [
+    "bella-kay"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:chalk",
+   "name": "Chalk",
+   "key": "chalk",
+   "performers": [
+    "chalk"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:evening-elephants",
+   "name": "Evening Elephants",
+   "key": "evening-elephants",
+   "performers": [
+    "evening-elephants"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:valencia-grace",
+   "name": "Valencia Grace",
+   "key": "valencia-grace",
+   "performers": [
+    "valencia-grace"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ella-boh",
+   "name": "Ella Boh",
+   "key": "ella-boh",
+   "performers": [
+    "ella-boh"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:emi-grace",
+   "name": "Emi Grace",
+   "key": "emi-grace",
+   "performers": [
+    "emi-grace"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ivri",
+   "name": "Ivri",
+   "key": "ivri",
+   "performers": [
+    "ivri"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ella-red",
+   "name": "Ella Red",
+   "key": "ella-red",
+   "performers": [
+    "ella-red"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:whitney-whitney",
+   "name": "Whitney Whitney",
+   "key": "whitney-whitney",
+   "performers": [
+    "whitney-whitney"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ink",
+   "name": "INK",
+   "key": "ink",
+   "performers": [
+    "ink"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:calder-allen",
+   "name": "Calder Allen",
+   "key": "calder-allen",
+   "performers": [
+    "calder-allen"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:jae-stephens",
+   "name": "Jae Stephens",
+   "key": "jae-stephens",
+   "performers": [
+    "jae-stephens"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:ryman",
+   "name": "Ryman",
+   "key": "ryman",
+   "performers": [
+    "ryman"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:snacktime",
+   "name": "Snacktime",
+   "key": "snacktime",
+   "performers": [
+    "snacktime"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:surfing-for-daisy",
+   "name": "Surfing For Daisy",
+   "key": "surfing-for-daisy",
+   "performers": [
+    "surfing-for-daisy"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:case-oats",
+   "name": "Case Oats",
+   "key": "case-oats",
+   "performers": [
+    "case-oats"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:justine-skye",
+   "name": "Justine Skye",
+   "key": "justine-skye",
+   "performers": [
+    "justine-skye"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:porch-light",
+   "name": "Porch Light",
+   "key": "porch-light",
+   "performers": [
+    "porch-light"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:will-swinton",
+   "name": "Will Swinton",
+   "key": "will-swinton",
+   "performers": [
+    "will-swinton"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:mister-g",
+   "name": "Mister G",
+   "key": "mister-g",
+   "performers": [
+    "mister-g"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:school-of-rock",
+   "name": "School of Rock",
+   "key": "school-of-rock",
+   "performers": [
+    "school-of-rock"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:miss-tutti-and-the-fruity-band",
+   "name": "Miss Tutti & The Fruity Band",
+   "key": "miss-tutti-and-the-fruity-band",
+   "performers": [
+    "miss-tutti-and-the-fruity-band"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:jazzy-ash",
+   "name": "Jazzy Ash",
+   "key": "jazzy-ash",
+   "performers": [
+    "jazzy-ash"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:special-guest-the-happiness-club",
+   "name": "Special Guest: The Happiness Club",
+   "key": "special-guest-the-happiness-club",
+   "performers": [
+    "special-guest-the-happiness-club"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:q-brothers",
+   "name": "Q Brothers",
+   "key": "q-brothers",
+   "performers": [
+    "q-brothers"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:flor-bromley",
+   "name": "Flor Bromley",
+   "key": "flor-bromley",
+   "performers": [
+    "flor-bromley"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:lucky-diaz",
+   "name": "Lucky Diaz",
+   "key": "lucky-diaz",
+   "performers": [
+    "lucky-diaz"
+   ]
+  },
+  {
+   "id": "lollapalooza-2026:mega-ran",
+   "name": "Mega Ran",
+   "key": "mega-ran",
+   "performers": [
+    "mega-ran"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "lollapalooza-2026:d1:t-mobile-stage:1245:asha-banks",
+   "artistId": "lollapalooza-2026:asha-banks",
+   "day": 1,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:t-mobile-stage:1430:haute-and-freddy",
+   "artistId": "lollapalooza-2026:haute-and-freddy",
+   "day": 1,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:t-mobile-stage:1630:5-seconds-of-summer",
+   "artistId": "lollapalooza-2026:5-seconds-of-summer",
+   "day": 1,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:t-mobile-stage:1830:sombr",
+   "artistId": "lollapalooza-2026:sombr",
+   "day": 1,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:t-mobile-stage:2030:lorde",
+   "artistId": "lollapalooza-2026:lorde",
+   "day": 1,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d2:t-mobile-stage:1255:partyof2",
+   "artistId": "lollapalooza-2026:partyof2",
+   "day": 2,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "12:55",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-2026:d2:t-mobile-stage:1440:i-dle",
+   "artistId": "lollapalooza-2026:i-dle",
+   "day": 2,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "14:40",
+   "end": "15:40"
+  },
+  {
+   "id": "lollapalooza-2026:d2:t-mobile-stage:1820:zara-larsson",
+   "artistId": "lollapalooza-2026:zara-larsson",
+   "day": 2,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-2026:d2:t-mobile-stage:2040:charli-xcx",
+   "artistId": "lollapalooza-2026:charli-xcx",
+   "day": 2,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "20:40",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:t-mobile-stage:1540:cortis",
+   "artistId": "lollapalooza-2026:cortis",
+   "day": 3,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "15:40",
+   "end": "16:20"
+  },
+  {
+   "id": "lollapalooza-2026:d3:t-mobile-stage:1700:leon-thomas",
+   "artistId": "lollapalooza-2026:leon-thomas",
+   "day": 3,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-2026:d3:t-mobile-stage:1830:the-neighbourhood",
+   "artistId": "lollapalooza-2026:the-neighbourhood",
+   "day": 3,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:t-mobile-stage:2030:olivia-dean",
+   "artistId": "lollapalooza-2026:olivia-dean",
+   "day": 3,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:t-mobile-stage:1315:new-constellations",
+   "artistId": "lollapalooza-2026:new-constellations",
+   "day": 4,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:t-mobile-stage:1500:adela",
+   "artistId": "lollapalooza-2026:adela",
+   "day": 4,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:t-mobile-stage:1645:muna",
+   "artistId": "lollapalooza-2026:muna",
+   "day": 4,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:t-mobile-stage:1845:beabadoobee",
+   "artistId": "lollapalooza-2026:beabadoobee",
+   "day": 4,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:t-mobile-stage:2045:tate-mcrae",
+   "artistId": "lollapalooza-2026:tate-mcrae",
+   "day": 4,
+   "stageId": "lollapalooza-2026:t-mobile-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bud-light-stage:1300:bixby",
+   "artistId": "lollapalooza-2026:bixby",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bud-light-stage:1445:between-friends",
+   "artistId": "lollapalooza-2026:between-friends",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bud-light-stage:1645:blood-orange",
+   "artistId": "lollapalooza-2026:blood-orange",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bud-light-stage:1830:empire-of-the-sun",
+   "artistId": "lollapalooza-2026:empire-of-the-sun",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bud-light-stage:2030:john-summit",
+   "artistId": "lollapalooza-2026:john-summit",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bud-light-stage:1315:high-vis",
+   "artistId": "lollapalooza-2026:high-vis",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bud-light-stage:1445:slayyyter",
+   "artistId": "lollapalooza-2026:slayyyter",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bud-light-stage:1630:the-story-so-far",
+   "artistId": "lollapalooza-2026:the-story-so-far",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bud-light-stage:1830:yungblud",
+   "artistId": "lollapalooza-2026:yungblud",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bud-light-stage:2030:the-smashing-pumpkins",
+   "artistId": "lollapalooza-2026:the-smashing-pumpkins",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:bud-light-stage:1600:wolf-alice",
+   "artistId": "lollapalooza-2026:wolf-alice",
+   "day": 3,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:bud-light-stage:1715:clipse",
+   "artistId": "lollapalooza-2026:clipse",
+   "day": 3,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-2026:d3:bud-light-stage:1900:ethel-cain",
+   "artistId": "lollapalooza-2026:ethel-cain",
+   "day": 3,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:bud-light-stage:2055:jennie",
+   "artistId": "lollapalooza-2026:jennie",
+   "day": 3,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "20:55",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bud-light-stage:1330:whatmore",
+   "artistId": "lollapalooza-2026:whatmore",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bud-light-stage:1500:waylon-wyatt",
+   "artistId": "lollapalooza-2026:waylon-wyatt",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bud-light-stage:1700:yoasobi",
+   "artistId": "lollapalooza-2026:yoasobi",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bud-light-stage:1900:turnstile",
+   "artistId": "lollapalooza-2026:turnstile",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bud-light-stage:2045:the-xx",
+   "artistId": "lollapalooza-2026:the-xx",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bud-light-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:perry-s-stage:1200:klo",
+   "artistId": "lollapalooza-2026:klo",
+   "day": 1,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:perry-s-stage:1245:know-good",
+   "artistId": "lollapalooza-2026:know-good",
+   "day": 1,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:perry-s-stage:1345:devault",
+   "artistId": "lollapalooza-2026:devault",
+   "day": 1,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:perry-s-stage:1500:mph",
+   "artistId": "lollapalooza-2026:mph",
+   "day": 1,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:perry-s-stage:1615:boys-noize",
+   "artistId": "lollapalooza-2026:boys-noize",
+   "day": 1,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-2026:d1:perry-s-stage:1745:boris-brejcha",
+   "artistId": "lollapalooza-2026:boris-brejcha",
+   "day": 1,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:perry-s-stage:1900:kettama",
+   "artistId": "lollapalooza-2026:kettama",
+   "day": 1,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:perry-s-stage:2030:worship",
+   "artistId": "lollapalooza-2026:worship",
+   "day": 1,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-2026:d2:perry-s-stage:1200:bradeazy",
+   "artistId": "lollapalooza-2026:bradeazy",
+   "day": 2,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:perry-s-stage:1245:avello",
+   "artistId": "lollapalooza-2026:avello",
+   "day": 2,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:perry-s-stage:1345:lyny",
+   "artistId": "lollapalooza-2026:lyny",
+   "day": 2,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-2026:d2:perry-s-stage:1500:r-z",
+   "artistId": "lollapalooza-2026:r-z",
+   "day": 2,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d2:perry-s-stage:1615:notion",
+   "artistId": "lollapalooza-2026:notion",
+   "day": 2,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-2026:d2:perry-s-stage:1740:sidepiece",
+   "artistId": "lollapalooza-2026:sidepiece",
+   "day": 2,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "lollapalooza-2026:d2:perry-s-stage:1850:mustard",
+   "artistId": "lollapalooza-2026:mustard",
+   "day": 2,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "lollapalooza-2026:d2:perry-s-stage:2020:major-lazer",
+   "artistId": "lollapalooza-2026:major-lazer",
+   "day": 2,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "20:20",
+   "end": "21:55"
+  },
+  {
+   "id": "lollapalooza-2026:d3:perry-s-stage:1530:omnom",
+   "artistId": "lollapalooza-2026:omnom",
+   "day": 3,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:perry-s-stage:1610:ayybo",
+   "artistId": "lollapalooza-2026:ayybo",
+   "day": 3,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "16:10",
+   "end": "16:50"
+  },
+  {
+   "id": "lollapalooza-2026:d3:perry-s-stage:1700:whethan",
+   "artistId": "lollapalooza-2026:whethan",
+   "day": 3,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-2026:d3:perry-s-stage:1755:max-styler",
+   "artistId": "lollapalooza-2026:max-styler",
+   "day": 3,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "17:55",
+   "end": "18:50"
+  },
+  {
+   "id": "lollapalooza-2026:d3:perry-s-stage:1905:alison-wonderland",
+   "artistId": "lollapalooza-2026:alison-wonderland",
+   "day": 3,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "19:05",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:perry-s-stage:2030:disco-lines",
+   "artistId": "lollapalooza-2026:disco-lines",
+   "day": 3,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:perry-s-stage:1200:zack-martino",
+   "artistId": "lollapalooza-2026:zack-martino",
+   "day": 4,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:perry-s-stage:1245:jackie-hollander",
+   "artistId": "lollapalooza-2026:jackie-hollander",
+   "day": 4,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:perry-s-stage:1345:westend",
+   "artistId": "lollapalooza-2026:westend",
+   "day": 4,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:perry-s-stage:1500:riordan",
+   "artistId": "lollapalooza-2026:riordan",
+   "day": 4,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:perry-s-stage:1615:dombresky",
+   "artistId": "lollapalooza-2026:dombresky",
+   "day": 4,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-2026:d4:perry-s-stage:1735:duke-dumont",
+   "artistId": "lollapalooza-2026:duke-dumont",
+   "day": 4,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "17:35",
+   "end": "18:35"
+  },
+  {
+   "id": "lollapalooza-2026:d4:perry-s-stage:1850:eli-brown",
+   "artistId": "lollapalooza-2026:eli-brown",
+   "day": 4,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "lollapalooza-2026:d4:perry-s-stage:2030:the-chainsmokers",
+   "artistId": "lollapalooza-2026:the-chainsmokers",
+   "day": 4,
+   "stageId": "lollapalooza-2026:perry-s-stage",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:tito-s-stage:1215:faouzia",
+   "artistId": "lollapalooza-2026:faouzia",
+   "day": 1,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:tito-s-stage:1345:kingfishr",
+   "artistId": "lollapalooza-2026:kingfishr",
+   "day": 1,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:tito-s-stage:1545:paris-paloma",
+   "artistId": "lollapalooza-2026:paris-paloma",
+   "day": 1,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:tito-s-stage:1745:little-simz",
+   "artistId": "lollapalooza-2026:little-simz",
+   "day": 1,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:tito-s-stage:1930:devault",
+   "artistId": "lollapalooza-2026:devault",
+   "day": 1,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:tito-s-stage:1230:chicago-made",
+   "artistId": "lollapalooza-2026:chicago-made",
+   "day": 2,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-2026:d2:tito-s-stage:1400:julia-wolf",
+   "artistId": "lollapalooza-2026:julia-wolf",
+   "day": 2,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-2026:d2:tito-s-stage:1530:mother-mother",
+   "artistId": "lollapalooza-2026:mother-mother",
+   "day": 2,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:tito-s-stage:1730:loathe",
+   "artistId": "lollapalooza-2026:loathe",
+   "day": 2,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:tito-s-stage:1930:nettspend",
+   "artistId": "lollapalooza-2026:nettspend",
+   "day": 2,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:tito-s-stage:1530:goldie-boutilier",
+   "artistId": "lollapalooza-2026:goldie-boutilier",
+   "day": 3,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:tito-s-stage:1630:momma",
+   "artistId": "lollapalooza-2026:momma",
+   "day": 3,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-2026:d3:tito-s-stage:1815:frost-children",
+   "artistId": "lollapalooza-2026:frost-children",
+   "day": 3,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:tito-s-stage:2000:bbno",
+   "artistId": "lollapalooza-2026:bbno",
+   "day": 3,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "20:00",
+   "end": "20:55"
+  },
+  {
+   "id": "lollapalooza-2026:d4:tito-s-stage:1245:easy-honey",
+   "artistId": "lollapalooza-2026:easy-honey",
+   "day": 4,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:tito-s-stage:1415:cruz-beckham-and-the-breakers",
+   "artistId": "lollapalooza-2026:cruz-beckham-and-the-breakers",
+   "day": 4,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:tito-s-stage:1600:wunderhorse",
+   "artistId": "lollapalooza-2026:wunderhorse",
+   "day": 4,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:tito-s-stage:1800:hot-mulligan",
+   "artistId": "lollapalooza-2026:hot-mulligan",
+   "day": 4,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:tito-s-stage:2000:vandelux",
+   "artistId": "lollapalooza-2026:vandelux",
+   "day": 4,
+   "stageId": "lollapalooza-2026:tito-s-stage",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:allianz-stage:1200:pearly-drops",
+   "artistId": "lollapalooza-2026:pearly-drops",
+   "day": 1,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:allianz-stage:1330:bad-nerves",
+   "artistId": "lollapalooza-2026:bad-nerves",
+   "day": 1,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:allianz-stage:1530:sb19",
+   "artistId": "lollapalooza-2026:sb19",
+   "day": 1,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:allianz-stage:1730:audrey-hobert",
+   "artistId": "lollapalooza-2026:audrey-hobert",
+   "day": 1,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:allianz-stage:1930:wet-leg",
+   "artistId": "lollapalooza-2026:wet-leg",
+   "day": 1,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:allianz-stage:1210:the-army-the-navy",
+   "artistId": "lollapalooza-2026:the-army-the-navy",
+   "day": 2,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "12:10",
+   "end": "12:55"
+  },
+  {
+   "id": "lollapalooza-2026:d2:allianz-stage:1340:claire-rosinkranz",
+   "artistId": "lollapalooza-2026:claire-rosinkranz",
+   "day": 2,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "13:40",
+   "end": "14:40"
+  },
+  {
+   "id": "lollapalooza-2026:d2:allianz-stage:1540:skye-newman",
+   "artistId": "lollapalooza-2026:skye-newman",
+   "day": 2,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "15:40",
+   "end": "16:40"
+  },
+  {
+   "id": "lollapalooza-2026:d2:allianz-stage:1720:suki-waterhouse",
+   "artistId": "lollapalooza-2026:suki-waterhouse",
+   "day": 2,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "lollapalooza-2026:d2:allianz-stage:1930:not-for-radio",
+   "artistId": "lollapalooza-2026:not-for-radio",
+   "day": 2,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:allianz-stage:1620:khamari",
+   "artistId": "lollapalooza-2026:khamari",
+   "day": 3,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "16:20",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:allianz-stage:1745:spacey-jane",
+   "artistId": "lollapalooza-2026:spacey-jane",
+   "day": 3,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:allianz-stage:1930:geese",
+   "artistId": "lollapalooza-2026:geese",
+   "day": 3,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:allianz-stage:1230:squirrel-flower",
+   "artistId": "lollapalooza-2026:squirrel-flower",
+   "day": 4,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-2026:d4:allianz-stage:1400:destin-conrad",
+   "artistId": "lollapalooza-2026:destin-conrad",
+   "day": 4,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:allianz-stage:1545:amber-mark",
+   "artistId": "lollapalooza-2026:amber-mark",
+   "day": 4,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:allianz-stage:1745:jade",
+   "artistId": "lollapalooza-2026:jade",
+   "day": 4,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:allianz-stage:1945:aespa",
+   "artistId": "lollapalooza-2026:aespa",
+   "day": 4,
+   "stageId": "lollapalooza-2026:allianz-stage",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:1200:kim-theory",
+   "artistId": "lollapalooza-2026:kim-theory",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:1250:penelope-road",
+   "artistId": "lollapalooza-2026:penelope-road",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "12:50",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:1350:marlon-funaki",
+   "artistId": "lollapalooza-2026:marlon-funaki",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "13:50",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:1450:ecca-vandal",
+   "artistId": "lollapalooza-2026:ecca-vandal",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "14:50",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:1600:ninajirachi",
+   "artistId": "lollapalooza-2026:ninajirachi",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:1715:amble",
+   "artistId": "lollapalooza-2026:amble",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:1830:cmat",
+   "artistId": "lollapalooza-2026:cmat",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:1945:snow-strippers",
+   "artistId": "lollapalooza-2026:snow-strippers",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:airbnb-stage:2100:viagra-boys",
+   "artistId": "lollapalooza-2026:viagra-boys",
+   "day": 1,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:1200:beno",
+   "artistId": "lollapalooza-2026:beno",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:1250:day-we-ran",
+   "artistId": "lollapalooza-2026:day-we-ran",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "12:50",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:1350:love-spells",
+   "artistId": "lollapalooza-2026:love-spells",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "13:50",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:1450:54-ultra",
+   "artistId": "lollapalooza-2026:54-ultra",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "14:50",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:1600:finn-wolfhard",
+   "artistId": "lollapalooza-2026:finn-wolfhard",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:1730:balu-brigada",
+   "artistId": "lollapalooza-2026:balu-brigada",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:1845:oklou",
+   "artistId": "lollapalooza-2026:oklou",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:1955:horsegiirl",
+   "artistId": "lollapalooza-2026:horsegiirl",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "19:55",
+   "end": "20:40"
+  },
+  {
+   "id": "lollapalooza-2026:d2:airbnb-stage:2115:freddie-gibbs",
+   "artistId": "lollapalooza-2026:freddie-gibbs",
+   "day": 2,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:airbnb-stage:1530:die-spitz",
+   "artistId": "lollapalooza-2026:die-spitz",
+   "day": 3,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:airbnb-stage:1630:quadeca",
+   "artistId": "lollapalooza-2026:quadeca",
+   "day": 3,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2026:d3:airbnb-stage:1730:sienna-spiro",
+   "artistId": "lollapalooza-2026:sienna-spiro",
+   "day": 3,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-2026:d3:airbnb-stage:1845:kwn",
+   "artistId": "lollapalooza-2026:kwn",
+   "day": 3,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:airbnb-stage:2000:cameron-whitcomb",
+   "artistId": "lollapalooza-2026:cameron-whitcomb",
+   "day": 3,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-2026:d3:airbnb-stage:2115:dj-trixie-mattel",
+   "artistId": "lollapalooza-2026:dj-trixie-mattel",
+   "day": 3,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:1200:sunshine-benzi",
+   "artistId": "lollapalooza-2026:sunshine-benzi",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:1250:the-bends",
+   "artistId": "lollapalooza-2026:the-bends",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "12:50",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:1350:after",
+   "artistId": "lollapalooza-2026:after",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "13:50",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:1450:water-from-your-eyes",
+   "artistId": "lollapalooza-2026:water-from-your-eyes",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "14:50",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:1600:inji",
+   "artistId": "lollapalooza-2026:inji",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:1715:los-retros",
+   "artistId": "lollapalooza-2026:los-retros",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:1830:monaleo",
+   "artistId": "lollapalooza-2026:monaleo",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:1945:stella-lefty",
+   "artistId": "lollapalooza-2026:stella-lefty",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:airbnb-stage:2115:ado",
+   "artistId": "lollapalooza-2026:ado",
+   "day": 4,
+   "stageId": "lollapalooza-2026:airbnb-stage",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bmi-stage:1300:the-braymores",
+   "artistId": "lollapalooza-2026:the-braymores",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bmi-stage:1410:simon-grossmann",
+   "artistId": "lollapalooza-2026:simon-grossmann",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "14:10",
+   "end": "14:50"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bmi-stage:1520:elizabeth-nichols",
+   "artistId": "lollapalooza-2026:elizabeth-nichols",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "15:20",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bmi-stage:1630:bella-kay",
+   "artistId": "lollapalooza-2026:bella-kay",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bmi-stage:1740:chalk",
+   "artistId": "lollapalooza-2026:chalk",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "17:40",
+   "end": "18:20"
+  },
+  {
+   "id": "lollapalooza-2026:d1:bmi-stage:1850:evening-elephants",
+   "artistId": "lollapalooza-2026:evening-elephants",
+   "day": 1,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "18:50",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bmi-stage:1300:valencia-grace",
+   "artistId": "lollapalooza-2026:valencia-grace",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bmi-stage:1410:ella-boh",
+   "artistId": "lollapalooza-2026:ella-boh",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "14:10",
+   "end": "14:50"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bmi-stage:1520:emi-grace",
+   "artistId": "lollapalooza-2026:emi-grace",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "15:20",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bmi-stage:1630:ivri",
+   "artistId": "lollapalooza-2026:ivri",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bmi-stage:1740:ella-red",
+   "artistId": "lollapalooza-2026:ella-red",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "17:40",
+   "end": "18:20"
+  },
+  {
+   "id": "lollapalooza-2026:d2:bmi-stage:1850:whitney-whitney",
+   "artistId": "lollapalooza-2026:whitney-whitney",
+   "day": 2,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "18:50",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:bmi-stage:1550:ink",
+   "artistId": "lollapalooza-2026:ink",
+   "day": 3,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "15:50",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:bmi-stage:1700:calder-allen",
+   "artistId": "lollapalooza-2026:calder-allen",
+   "day": 3,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "17:00",
+   "end": "17:40"
+  },
+  {
+   "id": "lollapalooza-2026:d3:bmi-stage:1810:jae-stephens",
+   "artistId": "lollapalooza-2026:jae-stephens",
+   "day": 3,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "18:10",
+   "end": "18:50"
+  },
+  {
+   "id": "lollapalooza-2026:d3:bmi-stage:1920:ryman",
+   "artistId": "lollapalooza-2026:ryman",
+   "day": 3,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "19:20",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bmi-stage:1300:snacktime",
+   "artistId": "lollapalooza-2026:snacktime",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bmi-stage:1410:surfing-for-daisy",
+   "artistId": "lollapalooza-2026:surfing-for-daisy",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "14:10",
+   "end": "14:50"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bmi-stage:1520:case-oats",
+   "artistId": "lollapalooza-2026:case-oats",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "15:20",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bmi-stage:1630:justine-skye",
+   "artistId": "lollapalooza-2026:justine-skye",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bmi-stage:1740:porch-light",
+   "artistId": "lollapalooza-2026:porch-light",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "17:40",
+   "end": "18:20"
+  },
+  {
+   "id": "lollapalooza-2026:d4:bmi-stage:1850:will-swinton",
+   "artistId": "lollapalooza-2026:will-swinton",
+   "day": 4,
+   "stageId": "lollapalooza-2026:bmi-stage",
+   "start": "18:50",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:kidzapalooza:1200:mister-g",
+   "artistId": "lollapalooza-2026:mister-g",
+   "day": 1,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:kidzapalooza:1330:school-of-rock",
+   "artistId": "lollapalooza-2026:school-of-rock",
+   "day": 1,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2026:d1:kidzapalooza:1500:miss-tutti-and-the-fruity-band",
+   "artistId": "lollapalooza-2026:miss-tutti-and-the-fruity-band",
+   "day": 1,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2026:d1:kidzapalooza:1715:jazzy-ash",
+   "artistId": "lollapalooza-2026:jazzy-ash",
+   "day": 1,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "17:15",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-2026:d2:kidzapalooza:1200:miss-tutti-and-the-fruity-band",
+   "artistId": "lollapalooza-2026:miss-tutti-and-the-fruity-band",
+   "day": 2,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:kidzapalooza:1330:mister-g",
+   "artistId": "lollapalooza-2026:mister-g",
+   "day": 2,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2026:d2:kidzapalooza:1500:jazzy-ash",
+   "artistId": "lollapalooza-2026:jazzy-ash",
+   "day": 2,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2026:d2:kidzapalooza:1715:school-of-rock",
+   "artistId": "lollapalooza-2026:school-of-rock",
+   "day": 2,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "17:15",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-2026:d3:kidzapalooza:1600:special-guest-the-happiness-club",
+   "artistId": "lollapalooza-2026:special-guest-the-happiness-club",
+   "day": 3,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2026:d3:kidzapalooza:1715:q-brothers",
+   "artistId": "lollapalooza-2026:q-brothers",
+   "day": 3,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "17:15",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-2026:d4:kidzapalooza:1200:flor-bromley",
+   "artistId": "lollapalooza-2026:flor-bromley",
+   "day": 4,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:kidzapalooza:1330:lucky-diaz",
+   "artistId": "lollapalooza-2026:lucky-diaz",
+   "day": 4,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2026:d4:kidzapalooza:1500:q-brothers",
+   "artistId": "lollapalooza-2026:q-brothers",
+   "day": 4,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:kidzapalooza:1600:special-guest-the-happiness-club",
+   "artistId": "lollapalooza-2026:special-guest-the-happiness-club",
+   "day": 4,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2026:d4:kidzapalooza:1715:mega-ran",
+   "artistId": "lollapalooza-2026:mega-ran",
+   "day": 4,
+   "stageId": "lollapalooza-2026:kidzapalooza",
+   "start": "17:15",
+   "end": "17:45"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "live_dataset",
+  "dataset": {
+   "registryId": "lollapalooza-2026",
+   "file": "data/festivals/lollapalooza-2026.js",
+   "sha256": "de1da92c8583ce601622804d71e2007aa628de3d485138b69b02c2ffd2367b09"
+  },
+  "sources": {
+   "scheduleSource": {
+    "url": "https://lollapalooza.com/schedule",
+    "observedAt": "2026-08-28",
+    "official": true
+   }
+  },
+  "sourceComments": [
+   "// SOURCE lineup + set times: official daily schedule graphics, lollapalooza.com/schedule",
+   "//   (LOL26_BTSchedule-7.29a Thursday / LOL26_Schedule-7.31-F / LOL26_Schedule-08.01-C-WEB /",
+   "//   SUN SCHED), accessed 2026-08-28.",
+   "// SOURCE stage positions: OpenStreetMap — Butler Field, Lower/Upper Hutchinson Field and",
+   "//   Buckingham Fountain are measured features; the five smaller stages are placed by hand."
+  ],
+  "captures": [
+   {
+    "page": "dataset",
+    "file": "data/festivals/lollapalooza-2026.js",
+    "registryId": "lollapalooza-2026",
+    "sha256": "de1da92c8583ce601622804d71e2007aa628de3d485138b69b02c2ffd2367b09"
+   }
+  ]
+ }
+}

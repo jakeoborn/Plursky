@@ -51,7 +51,11 @@ export function sourceDate(edition) {
   const pv = edition?.provenance || {};
   const ts = (pv.captures || []).map(c => c.captureTimestamp || c.pageCapture || c.imageCapture || (c.published || c.fetchedAt)?.replace(/-/g, ''))
     .filter(t => /^\d{8}/.test(t || '')).sort().pop();
-  if (!ts) return null;
+  if (!ts) {
+    // A 2026 edition kept from the app's live schedule: when that was read.
+    const at = pv.extractionMethod === 'live_dataset' ? pv.sources?.scheduleSource?.observedAt || '' : '';
+    return /^\d{4}-\d{2}-\d{2}$/.test(at) ? { date: at, label: 'Schedule source read' } : null;
+  }
   const latest = pv.extractionMethod === 'official_sources';
   // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
   return { date: `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`,
@@ -81,6 +85,9 @@ export function pastEditionsFor(id, root = ROOT) {
         ...(e.missingStages && { missingStages: e.missingStages }),
         // An unofficial lineup names its source; only such an edition adds the key.
         ...(e.unofficialSource && { unofficial: e.unofficialSource.name }),
+        // A 2026 edition kept from the app's own live schedule; only such an
+        // edition adds the key.
+        ...(e.liveSource && { liveSource: e.liveSource }),
         // Days the census dates but the source listed no acts for (the ledger's
         // emptyDays). Printing the listed days alone would pass a part of the
         // run off as all of it. Only such an edition adds the key.
@@ -124,6 +131,34 @@ export function calendarYearsFor(id, root = ROOT) {
 // editions and the calendar's dates-only years, newest first.
 export function pastYearsFor(id, root = ROOT) {
   return [...pastEditionsFor(id, root), ...calendarYearsFor(id, root)].sort((a, b) => b.year - a.year);
+}
+
+// ── Index state ──────────────────────────────────────────────────────
+// ONE rule decides whether a festival page asks search engines to index it,
+// and the page's robots meta, sitemap.xml, llms.txt and the page test all
+// read it, so they can never disagree.
+//
+// A page is indexable when it answers what a searcher came for:
+//   1. it carries a lineup (any named act), or
+//   2. it is a gated (not-yet-open) edition whose dates the festival's OWN
+//      site published (officialEvent.website plus a dated observedAt read,
+//      and a `dates` string with a real start day, so "Dates TBA" never
+//      qualifies) AND the page leads with a past edition that has a lineup
+//      (the "Look back" section). "<festival> 2027 dates" is a real query,
+//      and such a page answers it from the official source with substance
+//      beside it: last year's lineup and set times, earlier editions, travel.
+// A page with neither (dates and venue only, nothing else of its own) stays
+// noindex and out of the sitemap until its lineup lands: thin pages cost a
+// small site more than they earn.
+export function pageIndexable(entry, ds, root = ROOT) {
+  const cfg = entry && entry.config;
+  if (!cfg) return false;
+  if ((ds?.artists || []).some(a => a && a.name)) return true;
+  if (entry.available) return false;
+  const site = cfg.officialEvent;
+  if (!(site && /^https:\/\//.test(String(site.website || '')) && /^\d{4}-\d{2}-\d{2}$/.test(String(site.observedAt || '')))) return false;
+  if (!editionStart(cfg.dates)) return false;
+  return pastYearsFor(cfg.id, root).some(e => !e.datesOnly);
 }
 
 const AMENITY_LABELS = {

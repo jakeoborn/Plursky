@@ -19,6 +19,7 @@ import { fileURLToPath } from "node:url";
 import { EDITIONS, dropReason, lineupDropReason } from "./editions.mjs";
 import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, sourceShort } from "./unofficial.mjs";
+import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -72,7 +73,16 @@ export function buildEdition(id, rows, ledger) {
   }
   const days = ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday,
     ...((ed.untimedDays || []).includes(i + 1) && { untimed: true }) }));
-  const provenance = {
+  // A live_dataset edition (live-dataset.mjs) names the live dataset it was
+  // derived from, the hash of the derived rows, the dataset's own sources
+  // and source notes verbatim, and every act left out for want of a time.
+  const provenance = ed.method === LIVE_METHOD ? {
+    extractionMethod: ed.method,
+    dataset: { registryId: ledger.registryId, file: ledger.file, sha256: ledger.rowsSha256 },
+    sources: ledger.sources, sourceComments: ledger.sourceComments,
+    captures: [{ page: "dataset", file: ledger.file, registryId: ledger.registryId, sha256: ledger.rowsSha256 }],
+    ...(ledger.unconfirmed && { unconfirmed: ledger.unconfirmed.map(u => ({ day: u.day, stage: u.stage, billing: u.artist, why: u.why })) }),
+  } : {
     extractionMethod: ed.method,
     official: ledger.official,
     captures: ed.method === "official_sources"
@@ -164,6 +174,15 @@ export const droppedLineupRows = rows => rows.flatMap(r => {
 // treats it as a festival that happened.
 export const listedEdition = e => e.status !== "canceled";
 
+// The site a live_dataset edition's schedule was read from ("aclfestival.com"),
+// and whether it was the festival's own.
+export function liveSourceOf(pv) {
+  const s = pv?.sources?.scheduleSource || {};
+  let site = "";
+  try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
+  return { official: s.official === true, site };
+}
+
 export function editionIndex(editions) {
   return {
     editions: editions.filter(listedEdition).map(e => ({
@@ -172,6 +191,9 @@ export function editionIndex(editions) {
       ...(e.coverage && { missingStages: e.coverage.missing.map(m => ({ stage: m.stage, when: m.when })) }),
       // An unofficial lineup names its source in the list, not only inside.
       ...(e.provenance?.unofficial && { unofficialSource: { kind: e.provenance.source.kind, name: sourceShort(e.provenance.source), scope: e.provenance.source.scope } }),
+      // A 2026 edition kept from the app's own live schedule says so in the
+      // list, and whether that schedule came from the festival's own pages.
+      ...(e.provenance?.extractionMethod === "live_dataset" && { liveSource: liveSourceOf(e.provenance) }),
       days: e.days.map(d => ({ day: d.day, date: d.date, label: d.label })),
       counts: { stages: e.stages.length, artists: e.artists.length, sets: e.sets.length },
     })).sort((a, b) => a.festivalName.localeCompare(b.festivalName) || b.year - a.year),

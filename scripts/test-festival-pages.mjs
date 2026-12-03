@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { loadBrowser } from './lib/load-browser.mjs';
 import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
-import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours } from './lib/festival-page-data.mjs';
+import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const F_DIR = join(ROOT, 'f');
@@ -125,7 +125,12 @@ function checkPage(entry, html, { verified }) {
 
   // Index state.
   const noindex = /<meta name="robots" content="noindex">/.test(html);
-  if (noindex !== (names.length === 0)) out.push(`noindex=${noindex} but the lineup has ${names.length} names`);
+  const shouldIndex = pageIndexable(entry, DS[id], ROOT);
+  if (noindex === shouldIndex) out.push(`noindex=${noindex} but pageIndexable says ${shouldIndex} (lineup ${names.length} names)`);
+  // A page with a lineup is always indexable; an indexable page without one
+  // must lead with a past edition and print its official dates.
+  if (names.length && noindex) out.push('has a lineup but is noindex');
+  if (!names.length && !noindex && !/id="lookback-h"/.test(html)) out.push('indexable without a lineup or a Look back section');
 
   // Map section iff a plate or an official map page.
   const plate = plateFor(cfg, ROOT);
@@ -139,7 +144,10 @@ function checkPage(entry, html, { verified }) {
   // "Earlier editions"; an open one lists every edition under "Past editions".
   // Each edition reads its own artist and set counts, and a lineup_only
   // edition says "set times not verified", never "0 sets": none were archived.
-  const past = HIST.filter(e => e.festivalId === id.replace(/-\d{4}$/, ''));
+  // Only EARLIER years: a finished festival's own year can be in the library
+  // too (a 2026 edition kept from its live schedule), and is never its own
+  // past edition.
+  const past = HIST.filter(e => e.festivalId === id.replace(/-\d{4}$/, '') && e.year < +id.slice(-4));
   const lookText = visibleText(section(html, 'lookback-h') || '');
   const pastLines = (section(html, 'past-h') || '').split('</li>').map(visibleText);
   const pastText = [lookText, ...pastLines].join(' ');

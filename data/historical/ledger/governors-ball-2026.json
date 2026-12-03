@@ -1,0 +1,27 @@
+{
+  "method": "live_dataset",
+  "registryId": "governors-ball-2026",
+  "file": "data/festivals/governors-ball-2026.js",
+  "rowsSha256": "fff5cb02f78e2ce2ef430e35424c5cd53c37ef9001a2f0891a5ed4e18f8b01ee",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://governorsballmusicfestival.com/schedule",
+      "observedAt": "2026-08-28",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE lineup + set times: official daily schedule graphics,",
+    "//   governorsballmusicfestival.com/schedule (GB26-Schedule-Friday / -Sat-06.06-V2 /",
+    "//   -Sun-06.06A-WEB), accessed 2026-08-28.",
+    "// SOURCE hours: gates 11:30am, close 10pm — support.govball.com \"What are the dates &",
+    "//   hours of Gov Ball?\".",
+    "// SOURCE Unisphere position: OpenStreetMap."
+  ],
+  "stageOrder": [
+    "GovBallNYC",
+    "Snapchat Stage",
+    "The Grove"
+  ],
+  "dropped": []
+}

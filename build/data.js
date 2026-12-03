@@ -730,6 +730,91 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "ultra-miami-2027",
+    officialEvent: {
+      website: "https://ultramusicfestival.com/",
+      tickets: "https://ultramusicfestival.com/tickets/miami/",
+      observedAt: "2026-12-03"
+    },
+    name: "Ultra Miami 2027",
+    shortName: "Ultra Miami",
+    brand: "Ultra",
+    tagline: "Three days on Biscayne Bay",
+    location: "Bayfront Park · Miami, FL",
+    locationShort: "Bayfront Park",
+    dates: "Mar 26–28, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://ultramusicfestival.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#2CD0D6",
+  emoji: "🌊",
+  region: "North America"
+}, {
+  config: {
+    id: "outside-lands-2027",
+    officialEvent: {
+      website: "https://sfoutsidelands.com/",
+      observedAt: "2026-12-03"
+    },
+    name: "Outside Lands 2027",
+    shortName: "Outside Lands",
+    brand: "Outside Lands",
+    tagline: "Three days of fog in Golden Gate Park",
+    location: "Golden Gate Park · San Francisco, CA",
+    locationShort: "Golden Gate Park",
+    dates: "Aug 6–8, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://sfoutsidelands.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#22c55e",
+  emoji: "🌁",
+  region: "North America"
+}, {
+  config: {
+    id: "edc-orlando-2027",
+    officialEvent: {
+      website: "https://orlando.edc.com/",
+      observedAt: "2026-12-03"
+    },
+    name: "EDC Orlando 2027",
+    shortName: "EDC Orlando",
+    brand: "EDC",
+    tagline: "Three nights under the kinetic Florida sky",
+    location: "Tinker Field · Orlando",
+    locationShort: "Tinker Field",
+    dates: "Nov 5–7, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://orlando.edc.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#22c55e",
+  emoji: "🌴",
+  region: "North America"
+}, {
+  config: {
     id: "edc-lv-2027",
     officialEvent: {
       website: "https://lasvegas.edc.com/",
@@ -3281,8 +3366,18 @@ function attendanceVerdict(a, intervals, cfg, opts = {}) {
   if (timeClass === "third_party") return reached || gps.length < inside.length ? res("unknown", true, minutes, setMin, span(inside)) : res("brief", false, minutes, setMin, span(inside));
   var first = gps.length ? Math.min(...gps.map(r => r.from)) : Infinity;
   var last = gps.length ? Math.max(...gps.map(r => r.to)) : -Infinity;
-  if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return res("full", true, minutes, setMin, span(inside));
-  if (reached) return res("partial", true, minutes, setMin, span(inside));
+  var edges = {
+    arrivedMin: Math.max(0, Math.round((first - w.startMs) / 60000)),
+    leftEarlyMin: Math.max(0, Math.round((w.endMs - last) / 60000))
+  };
+  if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return {
+    ...res("full", true, minutes, setMin, span(inside)),
+    ...edges
+  };
+  if (reached) return {
+    ...res("partial", true, minutes, setMin, span(inside)),
+    ...edges
+  };
   if (gps.length < inside.length) return res("unknown", true, minutes, setMin, span(inside));
   return res("brief", false, minutes, setMin, span(inside));
 }
@@ -3292,6 +3387,18 @@ function attendanceVerdictLabel(v) {
   var r5 = n => Math.max(5, Math.round(n / 5) * 5);
   if (v.verdict === "partial") return v.minutes != null && v.setMin ? `≈ ${r5(v.minutes)} of ${r5(v.setMin)} min` : "Part of the set";
   if (v.verdict === "unknown" && v.caught && v.minutes) return `≈ ${r5(v.minutes)} min`;
+  return "";
+}
+function attendanceReceipt(v) {
+  if (!v || v.arrivedMin == null || v.leftEarlyMin == null) return "";
+  if (v.verdict === "full") return "start to finish";
+  if (v.verdict !== "partial") return "";
+  var r5 = n => Math.round(n / 5) * 5;
+  var a = r5(v.arrivedMin),
+    l = r5(v.leftEarlyMin);
+  if (a > 0 && l > 0) return `arrived ${a} min in, left ${l} min early`;
+  if (a > 0) return `arrived ${a} min in, stayed to the end`;
+  if (l > 0) return `there from the start, left ${l} min early`;
   return "";
 }
 function setTrackAppend(entry, fix, gapMs = ATTEND_GAP_MS) {

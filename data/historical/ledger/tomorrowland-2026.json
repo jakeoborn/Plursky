@@ -1,0 +1,65 @@
+{
+  "id": "tomorrowland-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dodmagazine.es",
+    "url": "https://www.dodmagazine.es/carteltomorrowland-2026/",
+    "title": "Tomorrowland 2026 desvela su impresionante cartel al completo",
+    "publisher": "DOD Magazine",
+    "published": "2026-01-22",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "abcd74567ff2c256a06541ab3e1a30a7b0107aec1d970822ea6da5cda94041a8",
+    "bytes": 14827
+  },
+  "printed": {
+    "days": {
+      "1": "17 de julio",
+      "2": "18 de julio",
+      "3": "19 de julio",
+      "4": "24 de julio",
+      "5": "25 de julio",
+      "6": "26 de julio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland",
+    "year": 2026,
+    "lifecycle": "scheduled_unverified",
+    "dates": "W1 2026-07-17..2026-07-19; W2 2026-07-24..2026-07-26",
+    "evidence": "https://en.wikipedia.org/wiki/Tomorrowland_(festival)",
+    "published": "2026-11-04T04:51:44Z rev 1383688823"
+  },
+  "note": "DOD Magazine's article on the first lineup announcement (22 January 2026), printed by weekend, day and stage with many stages still marked \"More to be announced\"; the second wave of artists added later and later timetable changes are not shown, so the edition is partial. A few lists the article prints without a stage heading are kept without a stage, and invisible joiner characters in one printed name were dropped.",
+  "spellings": {
+    "DJ FURAX": "DJ Furax",
+    "Agents of Time": "Agents Of Time",
+    "Armin Van Buuren": "Armin van Buuren"
+  },
+  "verified": {
+    "billings": 597,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage",
+    "Freedom by Bud",
+    "The Rose Garden",
+    "Elixir",
+    "Cage",
+    "The Rave Cave",
+    "Planaxis",
+    "Melodia by Corona",
+    "Atmosphere",
+    "Core",
+    "Crystal Garden",
+    "The Library",
+    "Rise",
+    "Moose Bar",
+    "House of Fortune by JBL"
+  ],
+  "dropped": []
+}

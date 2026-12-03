@@ -1534,17 +1534,19 @@ function getSetTrackIntervals(festivalId) {
   const e = _readSetTrackStore()[festivalId];
   return (e && e.runs) || {};
 }
-// Clear removes this festival's runs and "Still here" taps. Corrections the
+// Clear removes this festival's runs, "Still here" taps and kept receipts. Corrections the
 // user typed stay: they are answers, not location.
 function clearSetTrack(festivalId) {
   const all = _readSetTrackStore();
   const taps = _readJsonStore(SET_TAP_STORE_KEY);
-  const had = festivalId in all, hadTaps = festivalId in taps;
-  if (!had && !hadTaps) return false;
-  delete all[festivalId]; delete taps[festivalId];
+  const kept = _readJsonStore(SET_SUMMARY_STORE_KEY);
+  const had = festivalId in all, hadTaps = festivalId in taps, hadKept = festivalId in kept;
+  if (!had && !hadTaps && !hadKept) return false;
+  delete all[festivalId]; delete taps[festivalId]; delete kept[festivalId];
   _setTrackNativeClear();
   try { localStorage.setItem(SET_TRACK_STORE_KEY, JSON.stringify(all)); } catch {}
   try { localStorage.setItem(SET_TAP_STORE_KEY, JSON.stringify(taps)); } catch {}
+  try { localStorage.setItem(SET_SUMMARY_STORE_KEY, JSON.stringify(kept)); } catch {}
   try { window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT)); } catch {}
   return true;
 }
@@ -1553,11 +1555,13 @@ function clearSetTrack(festivalId) {
 function clearAllSetTrack() {
   try { localStorage.removeItem(SET_TRACK_STORE_KEY); } catch {}
   try { localStorage.removeItem(SET_TAP_STORE_KEY); } catch {}
+  try { localStorage.removeItem(SET_SUMMARY_STORE_KEY); } catch {}
   _setTrackNativeClear();
   try { window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT)); } catch {}
 }
 function _setTrackHasAny() {
-  return Object.keys(_readSetTrackStore()).length > 0 || Object.keys(_readJsonStore(SET_TAP_STORE_KEY)).length > 0;
+  return Object.keys(_readSetTrackStore()).length > 0 || Object.keys(_readJsonStore(SET_TAP_STORE_KEY)).length > 0
+    || Object.keys(_readJsonStore(SET_SUMMARY_STORE_KEY)).length > 0;
 }
 
 // ── The iPhone's screen-locked session (SPEC-192 option B) ──
@@ -1830,6 +1834,56 @@ function clearStageCalibration(festivalId) {
   return true;
 }
 
+// ── Retention: 30 days after a festival ends, its runs become receipts ──
+// A run is a stage and a time; kept for good it is a diary of where you
+// stood. 30 days after the festival's last day, every set the evidence placed
+// you at is written down as its verdict and minutes only (no time of day, no
+// stage, no coordinate). Then that festival's runs, "Still here" taps and
+// stage calibration are deleted. Corrections stay: they are answers, not
+// location. A festival whose lineup is not loaded is skipped, so nothing is
+// deleted before its receipts are written.
+const SET_SUMMARY_STORE_KEY = "plursky_set_summary_v1";   // { [festivalId]: { [artistId]: { verdict, caught, minutes, setMin, timeClass, arrivedMin, leftEarlyMin } } }
+const SET_RETAIN_MS = 30 * 86400000;
+const _SET_SUMMARY_FIELDS = ["verdict", "caught", "minutes", "setMin", "timeClass", "arrivedMin", "leftEarlyMin"];
+function getSetSummary(festivalId) {
+  const s = _readJsonStore(SET_SUMMARY_STORE_KEY)[festivalId];
+  return s && typeof s === "object" && !Array.isArray(s) ? s : null;
+}
+// Returns the festival ids it collapsed. Pure apart from the stores.
+function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
+  const runs = _readSetTrackStore(), taps = _readJsonStore(SET_TAP_STORE_KEY), calib = _readJsonStore(SET_CALIB_STORE_KEY);
+  const done = [];
+  for (const fid of new Set([...Object.keys(runs), ...Object.keys(taps), ...Object.keys(calib)])) {
+    const ds = sets[fid], cfg = ds && ds.config;
+    const w = cfg && typeof _festivalWindow === "function" ? _festivalWindow(cfg) : null;
+    if (!w || !(nowMs > w.endMs + SET_RETAIN_MS) || !Array.isArray(ds.artists)) continue;
+    const c = cfg.id ? cfg : { ...cfg, id: fid };
+    const iv = setTrackEvidence(c);
+    const all = _readJsonStore(SET_SUMMARY_STORE_KEY);
+    const out = { ...(getSetSummary(fid) || {}) };
+    for (const a of ds.artists) {
+      if (!a || !a.id) continue;
+      const v = attendanceVerdict(a, iv, c);
+      if (v.verdict === "none") continue;
+      const row = {};
+      for (const k of _SET_SUMMARY_FIELDS) if (v[k] !== undefined) row[k] = v[k];
+      out[a.id] = row;
+    }
+    if (Object.keys(out).length) {
+      all[fid] = out;
+      try { localStorage.setItem(SET_SUMMARY_STORE_KEY, JSON.stringify(all)); } catch { continue; }
+    }
+    delete runs[fid]; delete taps[fid]; delete calib[fid];
+    done.push(fid);
+  }
+  if (!done.length) return done;
+  try { localStorage.setItem(SET_TRACK_STORE_KEY, JSON.stringify(runs)); } catch {}
+  try { localStorage.setItem(SET_TAP_STORE_KEY, JSON.stringify(taps)); } catch {}
+  try { localStorage.setItem(SET_CALIB_STORE_KEY, JSON.stringify(calib)); } catch {}
+  try { window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT)); } catch {}
+  return done;
+}
+
 // The one read of a tracked set (spec PR 4): attendanceVerdict over the
 // stored runs, taps and moments, with its label ("Full set" / "≈ 30 of 60
 // min"). Null when nothing puts you at this set's stage, or when you said you
@@ -1839,12 +1893,18 @@ function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   if (!a || !cfg || !cfg.id) return null;
   const manual = getSetManual(cfg.id, a.id);
   if (manual === "absent") return null;
+  // A festival past its retention keeps the receipt, not the runs.
+  const kept = !manual && getSetSummary(cfg.id);
+  if (kept && kept[a.id]) {
+    const k = kept[a.id];
+    return { ...k, span: null, manual: null, kept: true, label: attendanceVerdictLabel(k), receipt: attendanceReceipt(k) };
+  }
   const iv = setTrackEvidence(cfg);
   if (!manual && (!iv[a.stage] || !iv[a.stage].length)) return null;
   const v = attendanceVerdict(a, iv, cfg, manual ? { manual } : {});
   if (v.verdict === "none") return null;
   const label = attendanceVerdictLabel(v);
-  return { ...v, manual, label: manual && label ? `${label} · your edit` : label };
+  return { ...v, manual, label: manual && label ? `${label} · your edit` : label, receipt: attendanceReceipt(v) };
 }
 // Full and part sets set tracking timed across a lineup (the recap line).
 function setTrackSummary(artists, cfg = window.FESTIVAL_CONFIG) {
@@ -1864,6 +1924,8 @@ function SetTrackingWatcher() {
   const [, bump] = React.useReducer(x => x + 1, 0);
   const native = !!_setTrackNative();
   const { active: bsActive } = useBatterySaver();
+  // Once per launch: festivals 30 days past their end keep receipts, not runs.
+  React.useEffect(() => { try { setTrackRetain(); } catch {} }, []);
   React.useEffect(() => {
     const on = () => bump();
     window.addEventListener(SET_TRACK_EVENT, on);
@@ -3137,6 +3199,7 @@ function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
   const ds = (_attendedDataSets()[cfg.id]) || {};
   const artists = ds.artists || (window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id === cfg.id ? window.ARTISTS : []) || [];
   const iv = setTrackEvidence(cfg);
+  const kept = getSetSummary(cfg.id) || {};
   const attended = new Set(Object.values(getAllAttended(cfg.id)).flat());
   const saved = new Set(_savedSetIds(cfg.id));
   const now = Date.now();
@@ -3148,7 +3211,7 @@ function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
     // just means "not yet".
     const w = saved.has(a.id) && attendTimeClass(a) !== "blank" ? attendSetWindowMs(a, cfg, []) : null;
     const savedOver = !!w && w.endMs < now;
-    if (!manual && !ev.length && !attended.has(a.id) && !savedOver) continue;
+    if (!manual && !ev.length && !kept[a.id] && !attended.has(a.id) && !savedOver) continue;
     rows.push({ a, manual, ev, verdict: setTrackVerdict(a, cfg) });
   }
   const key = r => (r.ev[0] && r.ev[0].from) || 0;
@@ -3302,7 +3365,7 @@ function SetCorrectionPanel({ a, cfg }) {
   const v = setTrackVerdict(a, cfg);
   const ev = attendEvidenceList(a, setTrackEvidence(cfg), cfg);
   const said = manual === "absent" ? "You said you weren't there"
-    : v && v.label ? v.label
+    : v && v.label ? (v.receipt ? `${v.label} · ${v.receipt}` : v.label)
     : ev.length ? "You were there, length unknown" : "No record";
   const opt = (value, text) => {
     const on = manual === value;
@@ -3436,7 +3499,7 @@ function SetAttendanceRow({ a }) {
     <div data-set-attendance style={{ marginTop: 10 }}>
       {(v && v.label || manual === "absent") && (
         <div data-set-attendance-label className="duo-data-s" style={{ marginBottom: 6 }}>
-          {manual === "absent" ? "Not there · your edit" : v.label}
+          {manual === "absent" ? "Not there · your edit" : v.receipt ? `${v.label} · ${v.receipt}` : v.label}
         </div>
       )}
       <div style={{ display: "flex", columnGap: 8, flexWrap: "wrap" }}>

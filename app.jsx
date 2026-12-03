@@ -510,10 +510,6 @@ function PersonalizeSheet({ state, onClose }) {
         color: "var(--ink)", padding: "0 16px", fontSize: 16, outline: "none", fontFamily: "inherit",
       }} />
       {rule}
-      <div style={title}>Spotify</div>
-      <p style={why}>Marks the artists you already love across the lineup.</p>
-      {state.spotifyConnected ? done("Connected") : <FieldButton kind="secondary" onClick={() => startSpotifyAuth()}>Connect Spotify</FieldButton>}
-      {rule}
       <div style={title}>Set reminders</div>
       <p style={why}>{notifSupported ? "A heads-up 15 minutes before each saved set starts." : "This browser can’t send notifications. You can still set alarms from the Lineup."}</p>
       {notifSupported && (notifPerm === "granted" ? done("On") : <FieldButton kind="secondary" onClick={() => enableNotifs()}>Turn on reminders</FieldButton>)}

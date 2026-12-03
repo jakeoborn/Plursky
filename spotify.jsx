@@ -5,10 +5,8 @@
 function SpotifyScreen({ state, setState }) {
   const connected = state.spotifyConnected;
   const [spotifyArtists,  setSpotifyArtists]  = React.useState(null);
-  const [tokenBad,        setTokenBad]        = React.useState(false);
   const [saveFlash,         setSaveFlash]         = React.useState(false);
   const [playlistCount,     setPlaylistCount]     = React.useState(null);
-  const [playlistScanFailed, setPlaylistScanFailed] = React.useState(false);
   const [showAllArtists,  setShowAllArtists]  = React.useState(false);
   const [scanProgress,    setScanProgress]    = React.useState("");
 
@@ -19,14 +17,13 @@ function SpotifyScreen({ state, setState }) {
   const [amError,     setAmError]     = React.useState("");
 
   React.useEffect(() => {
-    if (!connected) { setSpotifyArtists([]); setPlaylistCount(null); setPlaylistScanFailed(false); setScanProgress(""); return; }
+    if (!connected) { setSpotifyArtists([]); setPlaylistCount(null); setScanProgress(""); return; }
     fetchSpotifyTopArtists((msg) => setScanProgress(msg)).then(artists => {
       setScanProgress("");
-      if (artists === null) { setTokenBad(true); setState({ ...state, spotifyConnected: false }); }
+      if (artists === null) { setState({ ...state, spotifyConnected: false }); }
       else {
         setSpotifyArtists(artists);
         setPlaylistCount(artists._playlistCount ?? null);
-        setPlaylistScanFailed(artists._playlistScanOk === false);
         try {
           const ids = matchLineupArtists(artists).map(a => a._realId || a.id);
           localStorage.setItem('spotify_matched_ids_v1', JSON.stringify(ids));
@@ -81,16 +78,6 @@ function SpotifyScreen({ state, setState }) {
   const fallback    = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
   const recs        = matched.length ? matched : fallback;
 
-  // Check if this connection was made after scope-recording was introduced (v54).
-  // Old connections have no record → private playlists may have been silently skipped.
-  const noScopeRecord = (() => { try { return !localStorage.getItem("spotify_auth_scopes"); } catch { return false; } })();
-  // Tokens granted before user-follow-read was added to SPOTIFY_SCOPES can't fetch
-  // followed artists — Layton Giordani / Sofi Tukker etc. get missed if user only follows them.
-  const missingFollowScope = (() => {
-    try { const s = localStorage.getItem("spotify_auth_scopes") || ""; return s !== "" && !s.includes("user-follow-read"); }
-    catch { return false; }
-  })();
-
   const handleSaveAll = () => {
     const newSaved = [...new Set([...state.saved, ...matched.map(a => a._realId || a.id)])];
     setState({ ...state, saved: newSaved });
@@ -106,80 +93,39 @@ function SpotifyScreen({ state, setState }) {
 
       <ScrollBody data-duo-music style={{ padding: "10px 20px 94px" }}>
 
-        {/* Native-iOS Spotify fallback hint (v132). On the App Store binary
-            before the @capacitor/browser OAuth path landed, Spotify connect
-            failed silently because the redirect went to a different origin.
-            Even with the fix in place, surfacing a "Safari also works" hint
-            gives users a path forward if the in-app SafariViewController
-            misbehaves. */}
-        {!connected && _isNativeApp() && (
-          <div style={{
-            display: "flex", alignItems: "flex-start", gap: 10,
-            padding: "10px 12px", marginBottom: 14,
-            background: "rgba(var(--signal-rgb),0.10)",
-            border: "1px solid rgba(var(--signal-rgb),0.35)",
-            borderRadius: 12,
-          }}>
-            <span aria-hidden style={{ fontSize: 14, flexShrink: 0 }}>ℹ️</span>
-            <div style={{ fontSize: 12, color: "var(--ink)", lineHeight: 1.45 }}>
-              If Spotify sign-in stalls, open <strong>plursky.com</strong> in mobile Safari — it works there reliably and your saved sets sync if you signed in with Apple on Me.
-            </div>
-          </div>
-        )}
-
-        {/* ── Connect card ───────────────────────────────── */}
-        <div style={{
+        {/* ── Soundtrack card ─────────────────────────────── */}
+        {/* Spotify is no longer offered as a connection. A listener who
+            linked it before keeps their matches and can disconnect here;
+            everyone else sees this card only when there is a playlist to
+            build from saved sets or from songs found in their moments. */}
+        {(connected || savedInLineup(state.saved).length > 0 || (window._collectMomentSongs?.() || []).length > 0) && <div style={{
           borderRadius: 20, padding: 20,
           background: "var(--paper-2)",
           color: "var(--ink)", marginBottom: 20,
           position: "relative", overflow: "hidden",
         }}>
-          <svg width="36" height="36" viewBox="0 0 24 24" style={{ position: "absolute", top: 16, right: 16 }}>
+          {connected && <svg width="36" height="36" viewBox="0 0 24 24" style={{ position: "absolute", top: 16, right: 16 }}>
             <circle cx="12" cy="12" r="11" fill="var(--spotify)"/>
             <path d="M6 10 Q12 8 18 11" stroke="var(--paper)" strokeWidth="1.6" strokeLinecap="round" fill="none"/>
             <path d="M7 13 Q12 11.5 17 14" stroke="var(--paper)" strokeWidth="1.4" strokeLinecap="round" fill="none"/>
             <path d="M8 15.8 Q12 14.5 16 16.5" stroke="var(--paper)" strokeWidth="1.2" strokeLinecap="round" fill="none"/>
-          </svg>
+          </svg>}
 
           <div className="duo-label duo-ink2" style={{ marginBottom: 8, maxWidth: "calc(100% - 48px)" }}>
-            {connected ? "CONNECTED" : "CONNECT SPOTIFY"}
+            {connected ? "SPOTIFY CONNECTED" : "YOUR SOUNDTRACK"}
           </div>
           <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, marginBottom: 10, maxWidth: "78%" }}>
             {connected
               ? <>Your lineup is <span style={{ fontStyle: "italic" }}>personalised</span></>
-              : <>Build your <span style={{ fontStyle: "italic" }}>perfect</span> festival night</>}
+              : <>Your saved sets, as a <span style={{ fontStyle: "italic" }}>playlist</span></>}
           </div>
-          <div style={{ fontSize: 12, opacity: 0.75, lineHeight: 1.55, marginBottom: connected && spotifyArtists !== null && (playlistScanFailed || noScopeRecord) ? 8 : 16, maxWidth: "88%" }}>
+          <div style={{ fontSize: 12, opacity: 0.75, lineHeight: 1.55, marginBottom: 16, maxWidth: "88%" }}>
             {connected
               ? matched.length
                 ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.`
                 : spotifyArtists === null ? "Loading your taste…" : "No direct matches — showing genre-based picks below."
-              : "Link Spotify to see your matches, genre breakdown, and play 30-sec previews on any artist."}
+              : "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."}
           </div>
-
-          {connected && spotifyArtists !== null && (playlistScanFailed || noScopeRecord || missingFollowScope) && (
-            <button
-              onClick={() => { disconnectSpotify(setState, state); startSpotifyAuth(); }}
-              style={{
-                display: "block", width: "100%", textAlign: "left",
-                fontSize: 13, lineHeight: 1.5, marginBottom: 14,
-                background: "rgba(var(--signal-rgb),0.18)", border: "1px solid rgba(var(--signal-rgb),0.4)",
-                borderRadius: 8, padding: "8px 10px", color: "var(--signal-ink)",
-                cursor: "pointer", fontFamily: "inherit",
-              }}>
-              {missingFollowScope
-                ? "↻ Reconnect Spotify — your current session can't see followed artists. Layton Giordani, Sofi Tukker and others you follow won't be matched until you reconnect."
-                : noScopeRecord && !playlistScanFailed
-                  ? "↻ Reconnect Spotify to unlock full playlist scanning — artists in private playlists may be missing."
-                  : "↻ Your playlists weren't scanned. Tap to reconnect Spotify with full access — this fixes missing artists like those in private playlists."}
-            </button>
-          )}
-
-          {tokenBad && (
-            <div style={{ fontSize: 13, color: "var(--alert)", marginBottom: 10, letterSpacing: 0.8 }}>
-              Session expired — please reconnect.
-            </div>
-          )}
 
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
             {connected && matched.length > 0 && (
@@ -200,29 +146,21 @@ function SpotifyScreen({ state, setState }) {
             {(window._collectMomentSongs?.() || []).length > 0 && (
               <AppleMusicPlaylistButton state={state} soundtrack />
             )}
-            <button
-              onClick={() => { if (!connected) window.plurskyHaptic?.("MEDIUM"); connected ? disconnectSpotify(setState, state) : startSpotifyAuth(); }}
+            {connected && <button
+              onClick={() => disconnectSpotify(setState, state)}
               style={{
-                background: connected ? "rgba(var(--spotify-rgb),0.2)" : "var(--spotify)",
-                color: connected ? "var(--ink)" : "var(--on-spotify)",
-                border: connected ? "1px solid rgba(var(--spotify-rgb),0.5)" : "none",
-                order: connected ? 0 : -1,
+                background: "rgba(var(--spotify-rgb),0.2)",
+                color: "var(--ink)",
+                border: "1px solid rgba(var(--spotify-rgb),0.5)",
                 borderRadius: 999, padding: "10px 16px", cursor: "pointer",
                 fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 500,
                 transition: "all 0.3s var(--ease-spring)",
-                animation: connected && spotifyArtists === null ? "savePop 1.2s ease-in-out infinite" : undefined,
+                animation: spotifyArtists === null ? "savePop 1.2s ease-in-out infinite" : undefined,
               }}>
-              {connected && spotifyArtists === null ? "Loading…" : connected ? "Connected" : "Connect Spotify"}
-            </button>
+              {spotifyArtists === null ? "Loading…" : "Disconnect Spotify"}
+            </button>}
           </div>
-          {/* Your saved sets are the source; Apple Music is where a playlist
-              gets built. Spotify is read-only: it brings your listening in. */}
-          {APPLE_DEV_TOKEN && savedInLineup(state.saved).length > 0 && (
-            <div style={{ marginTop: 10, font: "400 13px/1.45 var(--f-ui)", color: "var(--ink-2)" }}>
-              Your saved sets build a playlist on <span style={{ color: "var(--ink)", fontWeight: 700 }}>Apple Music</span>. Spotify brings your listening in; it doesn't build playlists.
-            </div>
-          )}
-        </div>
+        </div>}
 
         {/* ── Followed artists nudge ────────────────────── */}
         {connected && <FollowedNudge state={state} setState={setState} />}
@@ -252,7 +190,7 @@ function SpotifyScreen({ state, setState }) {
           <div className="serif" style={{ fontSize: 22, lineHeight: 1.05, letterSpacing: -0.3, marginBottom: 8, maxWidth: "78%" }}>
             {amConnected
               ? <>{amMatched.length} festival <span style={{ fontStyle: "italic" }}>matches</span> found</>
-              : <>Don't use Spotify? <span style={{ fontStyle: "italic" }}>Link Apple Music</span></>}
+              : <>Match the lineup to <span style={{ fontStyle: "italic" }}>Apple Music</span></>}
           </div>
 
           {!amConnected && (
@@ -8630,10 +8568,10 @@ function MeScreen({ state, setState }) {
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div className="duo-headline" style={{ color: "var(--ink)" }}>
-                    {state.spotifyConnected ? "Music · matched" : "Match the lineup to your Spotify"}
+                    {state.spotifyConnected ? "Music · matched" : "Music"}
                   </div>
                   <div className="duo-body-s duo-ink2" style={{ marginTop: 2 }}>
-                    {state.spotifyConnected ? "Top artists and discoveries" : "Tap to connect"}
+                    {state.spotifyConnected ? "Top artists and discoveries" : "Apple Music matches and playlists"}
                   </div>
                 </div>
                 <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
@@ -12036,6 +11974,10 @@ function RecapScreen({ state, setState }) {
                       background: "none", border: "none", color: "var(--text-3)", cursor: "pointer", fontSize: 14, padding: "4px",
                     }}>×</button>
                   </div>
+                ) : !localStorage.getItem("spotify_token") ? (
+                  // Song search runs on Spotify, which is no longer offered
+                  // as a connection; say so rather than show a dead box.
+                  <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)" }}>SONG SEARCH IS OFF FOR NOW</div>
                 ) : (
                   <>
                     <input
@@ -12067,7 +12009,6 @@ function RecapScreen({ state, setState }) {
                       </div>
                     )}
                     {searching && <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 4 }}>Searching…</div>}
-                    {!searching && trackQuery.length >= 2 && !localStorage.getItem("spotify_token") && <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 4 }}>CONNECT SPOTIFY TO SEARCH SONGS</div>}
                   </>
                 )}
               </div>

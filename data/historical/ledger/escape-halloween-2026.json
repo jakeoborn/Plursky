@@ -1,0 +1,61 @@
+{
+  "method": "live_dataset",
+  "registryId": "escape-halloween-2026",
+  "file": "data/festivals/escape-halloween-2026.js",
+  "rowsSha256": "0e48a108a941408efffdfac74abb1c1427feb8b3a9b0183ba30001a483fe3022",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://escapehalloween.com/lineup/set-times/day-1/",
+      "observedAt": "2026-10-26",
+      "official": true
+    },
+    "lineupSource": {
+      "url": "https://escapehalloween.com/lineup/",
+      "observedAt": "2026-10-26",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE set times: escapehalloween.com/lineup/set-times/day-1/ (Fri) and",
+    "//   /day-2/ (Sat), read 2026-10-26 with scripts/fetch-insomniac-settimes.mjs.",
+    "//   118 sets on 7 stages: Fri 58, Sat 60. Every stage closes 02:00 both",
+    "//   nights except Saturday's Warehouse, 01:40.",
+    "//   ✓ CROSS-CHECKED: the fetch matched, row for row, a second independent",
+    "//   read of the same two pages in a desktop browser on 2026-10-26.",
+    "//   Names are AS PRINTED, oddities included: \"k?d presents: Kill The Kid\",",
+    "//   \"Dr. Greco\", \"B2\" (a Danse Macabre act, also on the lineup page — not a",
+    "//   B2B fragment), \"MALUGI presents Matteo & Friends B2B\" (looks cut off on",
+    "//   the page; carried as printed).",
+    "// SOURCE lineup + day split: escapehalloween.com/lineup, re-read 2026-10-26.",
+    "//   115 acts (Fri 58, Sat 57; disjoint; union = the alphabetical list) and a",
+    "//   By Stage list on the same 7 stages. Every set-times act is on it except",
+    "//   two, where the set-times page wins:",
+    "//   · Fri Big Top 16:00–17:15 is \"Solitaire\"; the lineup page still says",
+    "//     \"Discovery Project\". Lane ruling: the official schedule wins.",
+    "//   · \"MALUGI presents Matteo & Friends B2B\" is on the schedule only.",
+    "//   Dropped since the 2026-09-07 read, because the official lineup no longer",
+    "//   lists them: Ice Cube, \"VNSSA B2B ????\", and the separate card names",
+    "//   RoRoll and HUA (now billed together as \"RoRoll B2B HUA\").",
+    "// SOURCE stages: escapehalloween.com/experience/stages — five stages, each",
+    "//   with official lore copy. Danse Macabre and the Beatbox Art Car are on the",
+    "//   2026 schedule but not that page; they carry no x/y (see STAGES).",
+    "//   See the ⚠ on Psycho Circus below.",
+    "// SOURCE hours + policy: /guide/hours-and-info and /guide/faq, read",
+    "//   2026-09-07 — \"Show Dates: October 30 + 31, 2026\", \"Festival Hours",
+    "//   4PM-2AM\", \"Afterparty 2AM-6AM\", \"You must be 18+ to enter and 21+ for",
+    "//   alcohol/VIP\", \"NO Re-entry/ins & outs per day\", and on cash: \"Yes, ATMs",
+    "//   will be available both inside and outside the venue grounds.\"",
+    "// SOURCE venue: OpenStreetMap way 563078901, via Nominatim 2026-09-07.",
+    "// SOURCE sun times: api.sunrise-sunset.org at the venue, converted to PDT."
+  ],
+  "stageOrder": [
+    "The Big Top",
+    "Feeding Grounds",
+    "The Warehouse",
+    "Sewer District",
+    "The Cage",
+    "Danse Macabre",
+    "Beatbox Art Car"
+  ],
+  "dropped": []
+}
