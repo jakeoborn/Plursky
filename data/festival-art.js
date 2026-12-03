@@ -505,10 +505,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "beyond-wonderland-midwest-2027": {
     tile: "festival-art/tiles/beyond-wonderland-midwest-2027.webp", card: "festival-art/beyond-wonderland-midwest-2027.webp", width: 168, height: 168,
-    kind: "key-art", sourcePage: "https://midwest.beyondwonderland.com/",
-    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/148/2026/11/10100743/bwmw_2027_mk_misc_email_elements_usable_bg_1920x1920_r01.jpg",
-    credit: "Beyond Wonderland Midwest 2027 key-art background (no text)", retrieved: "2026-12-01",
-    license: "Official festival site; reuse terms not granted by the organiser. Jake approved reusing it as interim card art 2026-12-01 (Plur thread, 1:42 pm CT). The Midwest site serves no festival photo.",
+    kind: "photo", sourcePage: "https://www.insomniac.com/photos/beyond-wonderland-chicago-2026/",
+    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/2026/06/24213941/BWCHI2026_0606_210908-04348_DIV_720h.jpg",
+    credit: "Insomniac photo gallery, Beyond Wonderland Chicago 2026: Mad Hatter's Castle stage and crowd at night, BWCHI2026_0606_210908-04348_DIV", retrieved: "2026-12-02",
+    license: "Organiser's official photo gallery (\u00a92026 Insomniac), credited. Approved 2026-12-02 for use as interim card art, replacing the 2027 key-art background; this photo only.",
   },
   "lost-in-dreams-2027": {
     tile: "festival-art/tiles/lost-in-dreams-2027.webp", card: "festival-art/lost-in-dreams-2027.webp", width: 168, height: 168,

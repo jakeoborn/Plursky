@@ -80,7 +80,7 @@ Jake approved reusing art for the 10 festivals that still showed letter tiles (P
 | `bass-canyon-2027.webp` | https://www.basscanyon.com/ | Night aerial of The Gorge; both corner logos cropped out. |
 | `medusa-2027.webp` | https://www.medusasunbeach.com/ | 2027 site hero, a festival-goer in silhouette. Neither the site nor /prensa serves a crowd or stage photo. |
 | `project-glow-2027.webp` | https://projectglowfest.com/ | Main stage and fireworks (credit JKS). |
-| `beyond-wonderland-midwest-2027.webp` | https://midwest.beyondwonderland.com/ | 2027 key-art background, no text; the site serves no photo. |
+| `beyond-wonderland-midwest-2027.webp` | https://www.insomniac.com/photos/beyond-wonderland-chicago-2026/ | 2026-12-02: replaced the key-art background with the organiser's own gallery photo of the 2026 edition: Mad Hatter's Castle stage, crowd and ferris wheel at night (`BWCHI2026_0606_210908-04348_DIV`). The festival site itself still serves no photo. |
 | `lost-in-dreams-2027.webp` | https://www.lostindreamsfestival.com/ | Fireworks over the crowd (credit KNK). |
 | `wasteland-2027.webp` | https://www.wastelandfest.com/ | Lasers over the crowd (credit JAE). |
 
@@ -92,3 +92,13 @@ Jake approved the same interim treatment for the three 2027 previews #650 left o
 | `veld-2027.webp` | https://veldmusicfestival.com/ | Right panel of the site's totems feature image: fans with a sign in front of the main stage. |
 | `ilesoniq-2027.webp` | https://ilesoniq.com/en | Home-page hero background, glowing mushroom key art with no text. Neither the site nor the festival's recent Instagram posts carry a usable festival photo. |
 | `wobbleland-2027.webp` | https://www.instagram.com/p/DdFK1XNyZOc/ | Cover frame of the festival's own post: stage, lasers and crowd. The post credits @Ojas.devanathan, @theafterhoursdigital and @changchangchaaaang. The site has only key art and a dated share card. |
+
+## Key-art festivals searched for a photo (2026-12-02)
+Four festivals whose card is key art were searched again for an official festival photo (festival site, organiser gallery, official aftermovie frames). None qualified, so each keeps its current art.
+
+| Festival | Finding |
+|---|---|
+| Decadence Colorado | The official photo gallery is watermarked and does not say which city each photo shows. |
+| Das Energi | No festival photo on the site; the official aftermovie is a 640px letterboxed upload. |
+| iLESONIQ | No festival photo on the site; the aftermovie's cover frame is an artist close-up, not the festival. |
+| Ubbi Dubbi | No festival photo on the site. |
