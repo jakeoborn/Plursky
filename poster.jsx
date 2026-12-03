@@ -152,9 +152,9 @@ const POSTER_CSS = `
   .pc-l{grid-column:1}.pc-r{grid-column:2;align-self:end}
   .pc-name{font-size:30px}
   .pc-big{font-size:clamp(120px,26cqi,200px)}
-  .pc-orb{right:50%;top:38%}
+  .pc-orb{right:55%;top:38%}
   .pc-arcs{right:24%;top:-30%}
-  .pc-beams{--pc-bx:50%;--pc-by:43%}
+  .pc-beams{--pc-bx:47%;--pc-by:43%}
 }`;
 
 function PosterCountdown({ target, onEnter }) {
@@ -414,8 +414,6 @@ function _renderSetTimesCard({ sets, dayN, cfg, days, stages }) {
 
   // The rows, on a ruled dark panel so the beams never sit under small type.
   const top = numBase + 100, bottom = H - 170;
-  ctx.fillStyle = "rgba(2,3,17,0.74)"; ctx.fillRect(X - 24, top, W - (X - 24) * 2, bottom - top);
-  ctx.strokeStyle = RULE; ctx.lineWidth = 2; ctx.strokeRect(X - 24, top, W - (X - 24) * 2, bottom - top);
   const ROW = 112, HEAD = 70;
   const items = [];
   let lastDay = null;
@@ -436,6 +434,11 @@ function _renderSetTimesCard({ sets, dayN, cfg, days, stages }) {
     }
     while (cut > 0 && items[cut - 1].head != null) cut--;
   }
+  // The panel hugs the rows, so a short plan leaves the light on show below it.
+  const shown = items.slice(0, cut).reduce((t, x) => t + hOf(x), 0) + (cut < items.length ? ROW : 0);
+  const pBottom = Math.min(bottom, top + 24 + shown + 12);
+  ctx.fillStyle = "rgba(2,3,17,0.74)"; ctx.fillRect(X - 24, top, W - (X - 24) * 2, pBottom - top);
+  ctx.strokeStyle = RULE; ctx.lineWidth = 2; ctx.strokeRect(X - 24, top, W - (X - 24) * 2, pBottom - top);
   let y = top + 24;
   for (const it of items.slice(0, cut)) {
     if (it.head != null) {
