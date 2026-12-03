@@ -57,7 +57,16 @@ function posterCountdownModel(entry, now) {
   if (!c) return null;
   const phase = typeof _festivalPhase === "function" ? _festivalPhase(entry, now) : "upcoming";
   const run = _posterRun(c, now);
-  const dates = run ? { from: _posterDayDate(run[0]), to: _posterDayDate(run[run.length - 1]) } : null;
+  let dates = run ? { from: _posterDayDate(run[0]), to: _posterDayDate(run[run.length - 1]) } : null;
+  // Some festivals list one placeholder day while the lineup is pending (DWP
+  // carries "Dec 11–13" on day 1 alone). Their printed dates finish the span.
+  const ev = (!run || run.length === 1) && typeof _festivalEventDates === "function" ? _festivalEventDates(c) : null;
+  if (ev) {
+    const p = (s) => ({ y: +s.slice(0, 4), m: +s.slice(5, 7) - 1, d: +s.slice(8, 10) });
+    const from = p(ev.start), to = p(ev.end);
+    if (!dates) dates = { from, to };
+    else if (from.y === dates.from.y && from.m === dates.from.m && from.d === dates.from.d) dates.to = to;
+  }
   const startMs = run ? Math.max(run[0], c.startMs || 0) : c.startMs;
   const out = { phase, dates, name: c.name, place: c.locationShort || c.location || "", year: c.year || (dates && dates.from.y) || null };
   if (phase === "live") {

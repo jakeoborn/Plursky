@@ -31,6 +31,20 @@ function posterCountdownModel(entry, now) {
     from: _posterDayDate(run[0]),
     to: _posterDayDate(run[run.length - 1])
   } : null;
+  var ev = (!run || run.length === 1) && typeof _festivalEventDates === "function" ? _festivalEventDates(c) : null;
+  if (ev) {
+    var p = s => ({
+      y: +s.slice(0, 4),
+      m: +s.slice(5, 7) - 1,
+      d: +s.slice(8, 10)
+    });
+    var from = p(ev.start),
+      to = p(ev.end);
+    if (!dates) dates = {
+      from,
+      to
+    };else if (from.y === dates.from.y && from.m === dates.from.m && from.d === dates.from.d) dates.to = to;
+  }
   var startMs = run ? Math.max(run[0], c.startMs || 0) : c.startMs;
   var out = {
     phase,
