@@ -1128,6 +1128,8 @@
       window.__USE_NATIVE_PICKER__ = true;
     }
   </script>
+  <!-- Web analytics: anonymous page views and four events; a no-op in the iOS app. See analytics.js and privacy.html. -->
+  <script src="analytics.js?v=v0000000000"></script>
   <script src="build/ios-frame.js?v=v0000000000"></script>
   <!-- Multi-festival wave 1. Plain .js (no JSX), so they load as normal scripts
        and are parsed before Babel even starts on the chain below. Each is an

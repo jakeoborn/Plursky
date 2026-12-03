@@ -1210,6 +1210,7 @@ ${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}${lastmod
   </footer>
 </div>
 </main>
+<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;

@@ -2138,6 +2138,10 @@ function getActiveFestivalId() {
 }
 function setActiveFestivalAndReload(id, opts) {
   opts = opts || {};
+  window.__plkSwitching = true;
+  try {
+    sessionStorage.setItem("plk_festival_switch", id);
+  } catch {}
   if (opts.push !== false) {
     try {
       var q = new URLSearchParams();

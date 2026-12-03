@@ -9779,6 +9779,11 @@ function MemoriesScreen({
   var handleBatchPick = async e => {
     var files = Array.from(e.target.files || []);
     e.target.value = "";
+    if (files.length) window.plurskyTrack?.("photo_scan_started", {
+      festival_id: window.FESTIVAL_CONFIG?.id || null,
+      files: files.length,
+      mode: "pick"
+    });
     return processImportedFiles(files);
   };
   var _fileFingerprint = async file => {

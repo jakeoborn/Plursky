@@ -1896,6 +1896,27 @@ function App() {
       clearTimeout(t);
     };
   }, [state.saved.join(",")]);
+  React.useEffect(() => {
+    if (state.tab === "landing") return;
+    var id = window.FESTIVAL_CONFIG?.id || null;
+    if (!id || window.__plkFestivalOpenedSent) return;
+    window.__plkFestivalOpenedSent = true;
+    var source = "app_open";
+    try {
+      if (sessionStorage.getItem("plk_festival_switch") === id) source = "switch";else if (new URLSearchParams(window.location.search).has("f")) source = "link";
+      sessionStorage.removeItem("plk_festival_switch");
+    } catch {}
+    window.plurskyTrack?.("festival_opened", {
+      festival_id: id,
+      source
+    });
+  }, [state.tab]);
+  React.useEffect(() => {
+    if (state.tab !== "lineup" || state.artist) return;
+    window.plurskyTrack?.("lineup_viewed", {
+      festival_id: window.FESTIVAL_CONFIG?.id || null
+    });
+  }, [state.tab, state.artist]);
   var body;
   if (state.tab === "landing") body = React.createElement(GeneralLandingScreen, {
     state: state,
