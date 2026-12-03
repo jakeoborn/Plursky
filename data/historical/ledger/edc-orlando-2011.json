@@ -1,0 +1,40 @@
+{
+  "id": "edc-orlando-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "savepleasureisland.blogspot.com",
+    "url": "https://savepleasureisland.blogspot.com/2011/04/electric-daisy-carnival-takes-first.html",
+    "title": "Electric Daisy Carnival Takes First Price Increase",
+    "publisher": "Save Pleasure Island (Orlando blog)",
+    "published": "2011-04-25",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "9d6a6095fa37609ba794b13ce351e0dee4e73a09b6487843aca48cc7d97281aa",
+    "bytes": 1465
+  },
+  "printed": {
+    "days": {
+      "1": "FRIDAY, MAY 27TH",
+      "2": "SATURDAY, MAY 28TH"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-orlando",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-05-27..2011-05-28",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "An Orlando local blog's day-by-day list of the acts confirmed by 25 April 2011, a month before the first Orlando edition; it is a partial lineup (the full bill and later additions are not shown) and keeps the blog's spellings (e.g. Castle, Markus Schultz, Claude van Stroke).",
+  "verified": {
+    "billings": 26,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

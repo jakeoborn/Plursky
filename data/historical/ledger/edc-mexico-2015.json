@@ -1,0 +1,37 @@
+{
+  "id": "edc-mexico-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "milenio.com",
+    "url": "https://www.milenio.com/espectaculos/tiesto-david-guetta-cabeza-edc-mexico-2015",
+    "title": "Tiësto y David Guetta a la cabeza del EDC México 2015",
+    "publisher": "Milenio",
+    "published": "2014-12-09",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "27765ab32f905763e801380b0cba9a929b2ff1ca8f5c544d44aac7ef85832a3f",
+    "bytes": 1865
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-mexico",
+    "year": 2015,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2015-02-28..2015-03-01",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "The full lineup as announced in December 2014, printed without days; later changes are not shown, spellings are kept as printed, and the stage billing Bassrush Experience is left out.",
+  "verified": {
+    "billings": 68,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

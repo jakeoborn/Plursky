@@ -8446,6 +8446,42 @@
    }
   },
   {
+   "id": "edc-las-vegas-2018",
+   "festivalId": "edc-lv",
+   "festivalName": "EDC Las Vegas",
+   "name": "EDC Las Vegas 2018",
+   "year": 2018,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "orangecountyedm.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-05-18",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-05-19",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-05-20",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 228,
+    "sets": 0
+   }
+  },
+  {
    "id": "edc-las-vegas-2017",
    "festivalId": "edc-lv",
    "festivalName": "EDC Las Vegas",
@@ -8505,6 +8541,78 @@
     "stages": 12,
     "artists": 279,
     "sets": 306
+   }
+  },
+  {
+   "id": "edc-las-vegas-2015",
+   "festivalId": "edc-lv",
+   "festivalName": "EDC Las Vegas",
+   "name": "EDC Las Vegas 2015",
+   "year": 2015,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "neon.reviewjournal.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-06-19",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-06-20",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-06-21",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 202,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-las-vegas-2014",
+   "festivalId": "edc-lv",
+   "festivalName": "EDC Las Vegas",
+   "name": "EDC Las Vegas 2014",
+   "year": 2014,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "electronic.vegas",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-06-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2014-06-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2014-06-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 179,
+    "sets": 0
    }
   },
   {
@@ -8570,6 +8678,186 @@
    }
   },
   {
+   "id": "edc-las-vegas-2011",
+   "festivalId": "edc-lv",
+   "festivalName": "EDC Las Vegas",
+   "name": "EDC Las Vegas 2011",
+   "year": 2011,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "music.mxdwn.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-06-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2011-06-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2011-06-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 120,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2025",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2025",
+   "year": 2025,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-02-21",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-02-22",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-02-23",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 201,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2024",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2024",
+   "year": 2024,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mexico.as.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2024-02-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2024-02-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2024-02-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 188,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2023",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2023",
+   "year": 2023,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "infobae.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2023-02-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2023-02-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2023-02-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 166,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2022",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2022",
+   "year": 2022,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-02-25",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-02-26",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2022-02-27",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 202,
+    "sets": 0
+   }
+  },
+  {
    "id": "edc-mexico-2020",
    "festivalId": "edc-mexico",
    "festivalName": "EDC Mexico",
@@ -8598,6 +8886,192 @@
     "stages": 9,
     "artists": 250,
     "sets": 250
+   }
+  },
+  {
+   "id": "edc-mexico-2019",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2019",
+   "year": 2019,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mehaceruido.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-02-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2019-02-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 139,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2018",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2018",
+   "year": 2018,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mehaceruido.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-02-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2018-02-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 115,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2017",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2017",
+   "year": 2017,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mehaceruido.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-02-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-02-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 97,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2016",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2016",
+   "year": 2016,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mehaceruido.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-02-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2016-02-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 85,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2015",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2015",
+   "year": 2015,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milenio.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-02-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2015-03-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 68,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2014",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2014",
+   "year": 2014,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mehaceruido.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-03-15",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2014-03-16",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 48,
+    "sets": 0
    }
   },
   {
@@ -8887,6 +9361,166 @@
    "counts": {
     "stages": 0,
     "artists": 60,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-orlando-2014",
+   "festivalId": "edc-orlando",
+   "festivalName": "EDC Orlando",
+   "name": "EDC Orlando 2014",
+   "year": 2014,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "bythewavs.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-11-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2014-11-08",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 61,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-orlando-2013",
+   "festivalId": "edc-orlando",
+   "festivalName": "EDC Orlando",
+   "name": "EDC Orlando 2013",
+   "year": 2013,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "finance.yahoo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-11-08",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2013-11-09",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 49,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-orlando-2012",
+   "festivalId": "edc-orlando",
+   "festivalName": "EDC Orlando",
+   "name": "EDC Orlando 2012",
+   "year": 2012,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "savepleasureisland.blogspot.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-11-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2012-11-10",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 49,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-orlando-2011",
+   "festivalId": "edc-orlando",
+   "festivalName": "EDC Orlando",
+   "name": "EDC Orlando 2011",
+   "year": 2011,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "savepleasureisland.blogspot.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2011-05-27",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2011-05-28",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 26,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-thailand-2025",
+   "festivalId": "edc-thailand",
+   "festivalName": "EDC Thailand",
+   "name": "EDC Thailand 2025",
+   "year": 2025,
+   "timezone": "Asia/Bangkok",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "everythingbkk.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2025-01-17",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2025-01-18",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2025-01-19",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 112,
     "sets": 0
    }
   },

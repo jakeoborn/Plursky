@@ -1,0 +1,46 @@
+{
+  "id": "edc-mexico-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mehaceruido.com",
+    "url": "https://www.mehaceruido.com/2016/02/cartel-edc-mexico-2016/",
+    "title": "Horarios del EDC México 2016",
+    "publisher": "Me hace ruido",
+    "published": "2016-02-24",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ef8c5f8ad309b3ffc1033d8ea7f84c8ce873e6b5c487cf42051ec372ba5286b6",
+    "bytes": 2515
+  },
+  "printed": {
+    "days": {
+      "1": "Sábado 27 de febrero",
+      "2": "Domingo 28 de febrero"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-mexico",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-02-27..2016-02-28",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "The two-day stage schedule as printed three days before the festival; only acts, days and stages are kept, not the start times, the Basscon and Dreamstate hosting tags and the Saturday spelling \"Arctcar\" are folded into the stage names Circuit Grounds and Boombox Artcar, and \"Axwell Λ Ingrosso\" is left out because it is printed with a non-Latin letter.",
+  "verified": {
+    "billings": 85,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Kinetic Field",
+    "Dos Equis Stage",
+    "Neon Garden",
+    "Circuit Grounds",
+    "Boombox Artcar"
+  ],
+  "dropped": []
+}

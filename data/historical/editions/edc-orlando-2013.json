@@ -1,0 +1,492 @@
+{
+ "id": "edc-orlando-2013",
+ "festivalId": "edc-orlando",
+ "name": "EDC Orlando 2013",
+ "year": 2013,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-11-08",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2013-11-09",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "edc-orlando-2013:uz",
+   "name": "UZ",
+   "key": "uz",
+   "performers": [
+    "uz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:12-th-planet",
+   "name": "12 th Planet",
+   "key": "12-th-planet",
+   "performers": [
+    "12-th-planet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:3lau",
+   "name": "3LAU",
+   "key": "3lau",
+   "performers": [
+    "3lau"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:brillz",
+   "name": "Brillz",
+   "key": "brillz",
+   "performers": [
+    "brillz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:candyland",
+   "name": "Candyland",
+   "key": "candyland",
+   "performers": [
+    "candyland"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:cassy",
+   "name": "Cassy",
+   "key": "cassy",
+   "performers": [
+    "cassy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
+   "performers": [
+    "cedric-gervais"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:david-steven",
+   "name": "David Steven",
+   "key": "david-steven",
+   "performers": [
+    "david-steven"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:deniz-koyu",
+   "name": "Deniz Koyu",
+   "key": "deniz-koyu",
+   "performers": [
+    "deniz-koyu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:dlr",
+   "name": "DLR",
+   "key": "dlr",
+   "performers": [
+    "dlr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:francesca-lombardo",
+   "name": "Francesca Lombardo",
+   "key": "francesca-lombardo",
+   "performers": [
+    "francesca-lombardo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:gaiser-live",
+   "name": "Gaiser Live",
+   "key": "gaiser-live",
+   "performers": [
+    "gaiser-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:henry-krinkle",
+   "name": "Henry Krinkle",
+   "key": "henry-krinkle",
+   "performers": [
+    "henry-krinkle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:kill-the-noise",
+   "name": "Kill the Noise",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:luminox",
+   "name": "Luminox",
+   "key": "luminox",
+   "performers": [
+    "luminox"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:martin-solveig",
+   "name": "Martin Solveig",
+   "key": "martin-solveig",
+   "performers": [
+    "martin-solveig"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:mimosa",
+   "name": "Mimosa",
+   "key": "mimosa",
+   "performers": [
+    "mimosa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:moska",
+   "name": "Moska",
+   "key": "moska",
+   "performers": [
+    "moska"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:nadastrom",
+   "name": "Nadastrom",
+   "key": "nadastrom",
+   "performers": [
+    "nadastrom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:new-world-punx",
+   "name": "New World Punx",
+   "key": "new-world-punx",
+   "performers": [
+    "new-world-punx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
+   "performers": [
+    "paco-osuna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:psognar",
+   "name": "PsoGnar",
+   "key": "psognar",
+   "performers": [
+    "psognar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:salva",
+   "name": "Salva",
+   "key": "salva",
+   "performers": [
+    "salva"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:sean-drake",
+   "name": "Sean Drake",
+   "key": "sean-drake",
+   "performers": [
+    "sean-drake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:the-m-machine-dj-set",
+   "name": "The M Machine DJ Set",
+   "key": "the-m-machine-dj-set",
+   "performers": [
+    "the-m-machine-dj-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:umek",
+   "name": "UMEK",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2013:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "finance.yahoo.com",
+   "url": "https://finance.yahoo.com/news/insomniac-announces-exciting-production-details-184326432.html",
+   "title": "Insomniac Announces Exciting Production Details & Talent Roster for the 3rd Annual Electric Daisy Carnival, Orlando",
+   "publisher": "Marketwired (via Yahoo Finance)",
+   "published": "2013-10-18",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "79cdc860e201aa135d3a3e9bf08fff019f4841e6d98178ee7757de0c2925e19a",
+   "bytes": 3146
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://finance.yahoo.com/news/insomniac-announces-exciting-production-details-184326432.html",
+    "fetchedAt": "2026-12-03",
+    "sha256": "79cdc860e201aa135d3a3e9bf08fff019f4841e6d98178ee7757de0c2925e19a"
+   }
+  ]
+ }
+}
