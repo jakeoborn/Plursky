@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-brasil-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "gshow.globo.com",
+    "url": "https://gshow.globo.com/festivais/lollapalooza/2026/noticia/lollapalooza-2026-veja-o-line-up-completo-e-os-horarios-de-todos-os-shows-por-dia.ghtml",
+    "title": "Lollapalooza 2026: veja o line-up completo e os horários de todos os shows por dia",
+    "publisher": "Gshow",
+    "published": "2026-03-05",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0258c9f3790da424aec6984c1990154fda0081055c87fbba34390902f2054a46",
+    "bytes": 4637
+  },
+  "printed": {
+    "days": {
+      "1": "Sexta-feira, 20 de março",
+      "2": "Sábado, 21 de março",
+      "3": "Domingo, 22 de março"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-03-20..2026-03-22",
+    "evidence": "https://g1.globo.com/pop-arte/musica/noticia/2026/03/23/o-que-deu-certo-e-o-que-deu-errado-no-lolla-festival-teve-lama-agua-de-graca-e-saida-confusa.ghtml",
+    "published": "2026-03-23"
+  },
+  "note": "Globo's entertainment site printing the full lineup by day and stage as published on 5 March 2026, two weeks before the festival; later changes are not shown, and the opening Samsung Galaxy slot on Friday, printed only as 89 FM (an act picked by the radio station), is left out.",
+  "verified": {
+    "billings": 71,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Palco Budweiser",
+    "Palco Samsung Galaxy",
+    "Palco Flying Fish",
+    "Palco Perry’s by Fiat"
+  ],
+  "dropped": []
+}

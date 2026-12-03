@@ -1,0 +1,40 @@
+{
+  "id": "lollapalooza-india-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "firstpost.com",
+    "url": "https://www.firstpost.com/entertainment/lollapalooza-india-2026-dates-artists-venue-tickets-travel-info-and-all-details-13970504.html",
+    "title": "Lollapalooza India 2026: Dates, artists, venue, tickets, travel info and all details",
+    "publisher": "Firstpost",
+    "published": "2026-01-20",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d74c88272d335bb129083cc6fe8285fc582aeffe972d4f26641c664f37ecd470",
+    "bytes": 2214
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1 lineup:",
+      "2": "Day 2 lineup:"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-india",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-01-24..2026-01-25",
+    "evidence": "https://www.reflectionsofdarkness.com/festivals/24236-live-review-lollapalooza-india-mumbai-2026",
+    "published": "2026-01-29"
+  },
+  "note": "Firstpost's festival guide printing the day-wise lineup four days before the festival, without stages; later changes are not shown, and the act it prints split as Sunflower, Tape Machine (elsewhere billed as one act) is left out rather than listed as two.",
+  "verified": {
+    "billings": 40,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

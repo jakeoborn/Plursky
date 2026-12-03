@@ -308,5 +308,27 @@
         "Monday"
       ]
     ]
+  },
+  "movement-2026": {
+    "festivalId": "movement",
+    "name": "Movement 2026",
+    "year": 2026,
+    "timezone": "America/Detroit",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-05-23",
+        "Saturday"
+      ],
+      [
+        "2026-05-24",
+        "Sunday"
+      ],
+      [
+        "2026-05-25",
+        "Monday"
+      ]
+    ]
   }
 }

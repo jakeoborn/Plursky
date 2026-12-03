@@ -1,0 +1,37 @@
+{
+  "id": "tomorrowland-winter-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "djmag.com",
+    "url": "https://djmag.com/news/tomorrowland-winter-2026-full-line-announced",
+    "title": "Tomorrowland Winter 2026 full line-up announced",
+    "publisher": "DJ Mag",
+    "published": "2025-11-14",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "9d30e15001e805fc5dc54376aafc024605ed93aa189a5515a129f3b121389110",
+    "bytes": 1077
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland-winter",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-03-21..2026-03-28",
+    "evidence": "https://press.winter.tomorrowland.com/this-was-tomorrowland-winter-2026",
+    "published": "2026-03-29"
+  },
+  "note": "DJ Mag's news of the full-lineup announcement, which names only the headliners and a few other acts in its text (the full lineup is an embedded graphic, not included) and prints no days or stages; more than a hundred artists played over the week.",
+  "verified": {
+    "billings": 16,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -821,6 +821,42 @@
    }
   },
   {
+   "id": "awakenings-2026",
+   "festivalId": "awakenings",
+   "festivalName": "Awakenings Festival",
+   "name": "Awakenings Festival 2026",
+   "year": 2026,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "festivalinfo.nl",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 130,
+    "sets": 0
+   }
+  },
+  {
    "id": "awakenings-2025",
    "festivalId": "awakenings",
    "festivalName": "Awakenings Festival",
@@ -2707,6 +2743,42 @@
    }
   },
   {
+   "id": "bottlerock-2026",
+   "festivalId": "bottlerock",
+   "festivalName": "BottleRock Napa Valley",
+   "name": "BottleRock Napa Valley 2026",
+   "year": 2026,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "pressdemocrat.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-05-22",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-05-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-05-24",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 78,
+    "sets": 0
+   }
+  },
+  {
    "id": "bottlerock-2025",
    "festivalId": "bottlerock",
    "festivalName": "BottleRock Napa Valley",
@@ -3125,6 +3197,37 @@
    "counts": {
     "stages": 0,
     "artists": 61,
+    "sets": 0
+   }
+  },
+  {
+   "id": "bumbershoot-2026",
+   "festivalId": "bumbershoot",
+   "festivalName": "Bumbershoot",
+   "name": "Bumbershoot 2026",
+   "year": 2026,
+   "timezone": "America/Los_Angeles",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "kiro7.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-09-05",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2026-09-06",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 38,
     "sets": 0
    }
   },
@@ -6658,6 +6761,32 @@
    }
   },
   {
+   "id": "defqon1-2026",
+   "festivalId": "defqon1",
+   "festivalName": "Defqon.1",
+   "name": "Defqon.1 2026",
+   "year": 2026,
+   "timezone": "Europe/Amsterdam",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "hardstyle.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-06-25",
+     "label": "Thursday"
+    }
+   ],
+   "counts": {
+    "stages": 3,
+    "artists": 17,
+    "sets": 0
+   }
+  },
+  {
    "id": "defqon1-2025",
    "festivalId": "defqon1",
    "festivalName": "Defqon.1",
@@ -8364,6 +8493,47 @@
    }
   },
   {
+   "id": "electric-forest-2026",
+   "festivalId": "electric-forest",
+   "festivalName": "Electric Forest",
+   "name": "Electric Forest 2026",
+   "year": 2026,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mlive.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-06-25",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2026-06-26",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2026-06-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2026-06-28",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 118,
+    "sets": 0
+   }
+  },
+  {
    "id": "electric-forest-2025",
    "festivalId": "electric-forest",
    "festivalName": "Electric Forest",
@@ -8903,6 +9073,42 @@
    "counts": {
     "stages": 0,
     "artists": 71,
+    "sets": 0
+   }
+  },
+  {
+   "id": "electric-love-2026",
+   "festivalId": "electric-love",
+   "festivalName": "Electric Love",
+   "name": "Electric Love 2026",
+   "year": 2026,
+   "timezone": "Europe/Vienna",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-09",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-10",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-11",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 10,
     "sets": 0
    }
   },
@@ -13036,6 +13242,42 @@
    }
   },
   {
+   "id": "lollapalooza-argentina-2026",
+   "festivalId": "lollapalooza-argentina",
+   "festivalName": "Lollapalooza Argentina",
+   "name": "Lollapalooza Argentina 2026",
+   "year": 2026,
+   "timezone": "America/Argentina/Buenos_Aires",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "infobae.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-03-13",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-03-14",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-03-15",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 72,
+    "sets": 0
+   }
+  },
+  {
    "id": "lollapalooza-argentina-2025",
    "festivalId": "lollapalooza-argentina",
    "festivalName": "Lollapalooza Argentina",
@@ -13357,6 +13599,42 @@
    "counts": {
     "stages": 4,
     "artists": 50,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-brasil-2026",
+   "festivalId": "lollapalooza-brasil",
+   "festivalName": "Lollapalooza Brasil",
+   "name": "Lollapalooza Brasil 2026",
+   "year": 2026,
+   "timezone": "America/Sao_Paulo",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "gshow.globo.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-03-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-03-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-03-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 71,
     "sets": 0
    }
   },
@@ -13734,6 +14012,42 @@
    "counts": {
     "stages": 4,
     "artists": 43,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-chile-2026",
+   "festivalId": "lollapalooza-chile",
+   "festivalName": "Lollapalooza Chile",
+   "name": "Lollapalooza Chile 2026",
+   "year": 2026,
+   "timezone": "America/Santiago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "t13.cl",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-03-13",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-03-14",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-03-15",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 89,
     "sets": 0
    }
   },
@@ -14152,6 +14466,37 @@
    "counts": {
     "stages": 4,
     "artists": 51,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lollapalooza-india-2026",
+   "festivalId": "lollapalooza-india",
+   "festivalName": "Lollapalooza India",
+   "name": "Lollapalooza India 2026",
+   "year": 2026,
+   "timezone": "Asia/Kolkata",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "firstpost.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-01-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2026-01-25",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 40,
     "sets": 0
    }
   },
@@ -14729,6 +15074,42 @@
    "counts": {
     "stages": 4,
     "artists": 41,
+    "sets": 0
+   }
+  },
+  {
+   "id": "movement-2026",
+   "festivalId": "movement",
+   "festivalName": "Movement",
+   "name": "Movement 2026",
+   "year": 2026,
+   "timezone": "America/Detroit",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "5mag.net",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-05-23",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2026-05-24",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2026-05-25",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 116,
     "sets": 0
    }
   },
@@ -15551,6 +15932,87 @@
     "stages": 5,
     "artists": 62,
     "sets": 62
+   }
+  },
+  {
+   "id": "ozora-2026",
+   "festivalId": "ozora",
+   "festivalName": "O.Z.O.R.A. Festival",
+   "name": "O.Z.O.R.A. Festival 2026",
+   "year": 2026,
+   "timezone": "Europe/Budapest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "telekomspots.hu",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-26",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2026-07-27",
+     "label": "Monday"
+    },
+    {
+     "day": 5,
+     "date": "2026-07-28",
+     "label": "Tuesday"
+    },
+    {
+     "day": 6,
+     "date": "2026-07-29",
+     "label": "Wednesday"
+    },
+    {
+     "day": 7,
+     "date": "2026-07-30",
+     "label": "Thursday"
+    },
+    {
+     "day": 8,
+     "date": "2026-07-31",
+     "label": "Friday"
+    },
+    {
+     "day": 9,
+     "date": "2026-08-01",
+     "label": "Saturday"
+    },
+    {
+     "day": 10,
+     "date": "2026-08-02",
+     "label": "Sunday"
+    },
+    {
+     "day": 11,
+     "date": "2026-08-03",
+     "label": "Monday"
+    },
+    {
+     "day": 12,
+     "date": "2026-08-04",
+     "label": "Tuesday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 69,
+    "sets": 0
    }
   },
   {
@@ -16825,6 +17287,42 @@
     "stages": 5,
     "artists": 55,
     "sets": 55
+   }
+  },
+  {
+   "id": "parookaville-2026",
+   "festivalId": "parookaville",
+   "festivalName": "Parookaville",
+   "name": "Parookaville 2026",
+   "year": 2026,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dance-charts.de",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-17",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-18",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-19",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 222,
+    "sets": 0
    }
   },
   {
@@ -20607,6 +21105,32 @@
    }
   },
   {
+   "id": "time-warp-2026",
+   "festivalId": "time-warp",
+   "festivalName": "Time Warp Germany",
+   "name": "Time Warp Germany 2026",
+   "year": 2026,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "mannheim24.de",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-03-21",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 37,
+    "sets": 0
+   }
+  },
+  {
    "id": "time-warp-2025",
    "festivalId": "time-warp",
    "festivalName": "Time Warp Germany",
@@ -21691,6 +22215,67 @@
    }
   },
   {
+   "id": "tomorrowland-winter-2026",
+   "festivalId": "tomorrowland-winter",
+   "festivalName": "Tomorrowland Winter",
+   "name": "Tomorrowland Winter 2026",
+   "year": 2026,
+   "timezone": "Europe/Paris",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "DJ Mag",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-03-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2026-03-22",
+     "label": "Sunday"
+    },
+    {
+     "day": 3,
+     "date": "2026-03-23",
+     "label": "Monday"
+    },
+    {
+     "day": 4,
+     "date": "2026-03-24",
+     "label": "Tuesday"
+    },
+    {
+     "day": 5,
+     "date": "2026-03-25",
+     "label": "Wednesday"
+    },
+    {
+     "day": 6,
+     "date": "2026-03-26",
+     "label": "Thursday"
+    },
+    {
+     "day": 7,
+     "date": "2026-03-27",
+     "label": "Friday"
+    },
+    {
+     "day": 8,
+     "date": "2026-03-28",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 16,
+    "sets": 0
+   }
+  },
+  {
    "id": "tomorrowland-winter-2025",
    "festivalId": "tomorrowland-winter",
    "festivalName": "Tomorrowland Winter",
@@ -22148,6 +22733,42 @@
    "counts": {
     "stages": 0,
     "artists": 56,
+    "sets": 0
+   }
+  },
+  {
+   "id": "ultra-europe-2026",
+   "festivalId": "ultra-europe",
+   "festivalName": "Ultra Europe",
+   "name": "Ultra Europe 2026",
+   "year": 2026,
+   "timezone": "Europe/Zagreb",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "croatiaunscripted.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 4,
+    "artists": 85,
     "sets": 0
    }
   },
@@ -23277,6 +23898,47 @@
    }
   },
   {
+   "id": "untold-2026",
+   "festivalId": "untold",
+   "festivalName": "Untold",
+   "name": "Untold 2026",
+   "year": 2026,
+   "timezone": "Europe/Bucharest",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "infomusic.ro",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-08-06",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2026-08-07",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2026-08-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2026-08-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 246,
+    "sets": 0
+   }
+  },
+  {
    "id": "untold-2025",
    "festivalId": "untold",
    "festivalName": "Untold",
@@ -23673,6 +24335,42 @@
    "counts": {
     "stages": 3,
     "artists": 64,
+    "sets": 0
+   }
+  },
+  {
+   "id": "world-club-dome-2026",
+   "festivalId": "world-club-dome",
+   "festivalName": "World Club Dome",
+   "name": "World Club Dome 2026",
+   "year": 2026,
+   "timezone": "Europe/Berlin",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tonspion.de",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-06-05",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-06-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-06-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 177,
     "sets": 0
    }
   },

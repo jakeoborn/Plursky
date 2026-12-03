@@ -26,5 +26,19 @@
         "Saturday"
       ]
     ]
+  },
+  "time-warp-2026": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2026",
+    "year": 2026,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-03-21",
+        "Saturday"
+      ]
+    ]
   }
 }

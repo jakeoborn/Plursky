@@ -1,0 +1,46 @@
+{
+  "id": "ultra-europe-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "croatiaunscripted.com",
+    "url": "https://croatiaunscripted.com/ultra-europe-2026-lineup/",
+    "title": "Ultra Europe 2026 Lineup: Running Order, Set Times and Timetable",
+    "publisher": "Croatia Unscripted",
+    "published": "2026-07-05",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "687cedd62ce48c610018dc508d682ff1d587f9459b72edc01766e6ecf0f96095",
+    "bytes": 5741
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, July 10",
+      "2": "Saturday, July 11",
+      "3": "Sunday, July 12"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-europe",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-07-10..2026-07-12",
+    "evidence": "https://croatiaunscripted.com/ultra-europe-2026-split-festival-report/",
+    "published": "2026-07-13"
+  },
+  "note": "A Croatian travel and news site's listing of the running order as released on 5 July 2026, by stage and day; later changes are not shown.",
+  "verified": {
+    "billings": 85,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Resistance",
+    "UMF Radio",
+    "Oasis"
+  ],
+  "dropped": []
+}
