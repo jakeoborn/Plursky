@@ -4494,6 +4494,16 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
     const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
     fail(`signal-aware failed${detail ? ` — ${detail}` : ""}`);
   }
+
+  console.log("▸ Account export gate — every stored key sorted, only mine + settings leave, no token or other people, mutations, signed-out download");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-account-export.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    fail(`account export failed${detail ? ` — ${detail}` : ""}`);
+  }
 }
 
 // ── 1z-c3c. Set-clash solver (15-feature program #1) ─────────────────────
