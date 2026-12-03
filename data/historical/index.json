@@ -1636,6 +1636,42 @@
    }
   },
   {
+   "id": "bass-coast-2026",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2026",
+   "year": 2026,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-10",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-11",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-12",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 136,
+    "sets": 0
+   }
+  },
+  {
    "id": "bass-coast-2025",
    "festivalId": "bass-coast",
    "festivalName": "Bass Coast",
@@ -5118,6 +5154,47 @@
    "counts": {
     "stages": 0,
     "artists": 6,
+    "sets": 0
+   }
+  },
+  {
+   "id": "creamfields-2026",
+   "festivalId": "creamfields",
+   "festivalName": "Creamfields",
+   "name": "Creamfields 2026",
+   "year": 2026,
+   "timezone": "Europe/London",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-08-27",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2026-08-28",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2026-08-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2026-08-30",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 242,
     "sets": 0
    }
   },
@@ -9242,6 +9319,42 @@
    "counts": {
     "stages": 0,
     "artists": 120,
+    "sets": 0
+   }
+  },
+  {
+   "id": "edc-mexico-2026",
+   "festivalId": "edc-mexico",
+   "festivalName": "EDC Mexico",
+   "name": "EDC Mexico 2026",
+   "year": 2026,
+   "timezone": "America/Mexico_City",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "marca.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-02-20",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-02-21",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-02-22",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 167,
     "sets": 0
    }
   },
@@ -25336,6 +25449,57 @@
    "counts": {
     "stages": 6,
     "artists": 38,
+    "sets": 0
+   }
+  },
+  {
+   "id": "tomorrowland-2026",
+   "festivalId": "tomorrowland",
+   "festivalName": "Tomorrowland",
+   "name": "Tomorrowland 2026",
+   "year": 2026,
+   "timezone": "Europe/Brussels",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "dodmagazine.es",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-07-17",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-07-18",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-07-19",
+     "label": "Weekend 1 · Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2026-07-24",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 5,
+     "date": "2026-07-25",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 6,
+     "date": "2026-07-26",
+     "label": "Weekend 2 · Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 15,
+    "artists": 597,
     "sets": 0
    }
   },

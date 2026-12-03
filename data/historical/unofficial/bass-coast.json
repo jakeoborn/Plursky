@@ -356,5 +356,27 @@
         "Monday"
       ]
     ]
+  },
+  "bass-coast-2026": {
+    "festivalId": "bass-coast",
+    "name": "Bass Coast 2026",
+    "year": 2026,
+    "timezone": "America/Vancouver",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-07-10",
+        "Friday"
+      ],
+      [
+        "2026-07-11",
+        "Saturday"
+      ],
+      [
+        "2026-07-12",
+        "Sunday"
+      ]
+    ]
   }
 }

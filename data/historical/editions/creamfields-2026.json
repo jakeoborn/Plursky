@@ -1,0 +1,3247 @@
+{
+ "id": "creamfields-2026",
+ "festivalId": "creamfields",
+ "name": "Creamfields 2026",
+ "year": 2026,
+ "timezone": "Europe/London",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-08-27",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2026-08-28",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2026-08-29",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2026-08-30",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "creamfields-2026:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:vikkstar",
+   "name": "Vikkstar",
+   "key": "vikkstar",
+   "performers": [
+    "vikkstar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:pretty-pink",
+   "name": "Pretty Pink",
+   "key": "pretty-pink",
+   "performers": [
+    "pretty-pink"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:morgan-kasiera",
+   "name": "Morgan Kasiera",
+   "key": "morgan-kasiera",
+   "performers": [
+    "morgan-kasiera"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kola",
+   "name": "KOLA",
+   "key": "kola",
+   "performers": [
+    "kola"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:richard-durand",
+   "name": "Richard Durand",
+   "key": "richard-durand",
+   "performers": [
+    "richard-durand"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:shugz",
+   "name": "Shugz",
+   "key": "shugz",
+   "performers": [
+    "shugz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:tenishia",
+   "name": "Tenishia",
+   "key": "tenishia",
+   "performers": [
+    "tenishia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:maria-healy",
+   "name": "Maria Healy",
+   "key": "maria-healy",
+   "performers": [
+    "maria-healy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:tyler-jack",
+   "name": "Tyler Jack",
+   "key": "tyler-jack",
+   "performers": [
+    "tyler-jack"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:jordan-tilstone",
+   "name": "Jordan Tilstone",
+   "key": "jordan-tilstone",
+   "performers": [
+    "jordan-tilstone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ferreck-dawn",
+   "name": "Ferreck Dawn",
+   "key": "ferreck-dawn",
+   "performers": [
+    "ferreck-dawn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:alex-mills",
+   "name": "Alex Mills",
+   "key": "alex-mills",
+   "performers": [
+    "alex-mills"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:matt-sassari",
+   "name": "Matt Sassari",
+   "key": "matt-sassari",
+   "performers": [
+    "matt-sassari"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:nancie",
+   "name": "Nancie",
+   "key": "nancie",
+   "performers": [
+    "nancie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kitty-hall",
+   "name": "Kitty Hall",
+   "key": "kitty-hall",
+   "performers": [
+    "kitty-hall"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:joe-lee",
+   "name": "Joe Lee",
+   "key": "joe-lee",
+   "performers": [
+    "joe-lee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:junkie-kid",
+   "name": "Junkie Kid",
+   "key": "junkie-kid",
+   "performers": [
+    "junkie-kid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:jason-cluff",
+   "name": "Jason Cluff",
+   "key": "jason-cluff",
+   "performers": [
+    "jason-cluff"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mxgn",
+   "name": "MXGN",
+   "key": "mxgn",
+   "performers": [
+    "mxgn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:d-mina",
+   "name": "DØMINA",
+   "key": "d-mina",
+   "performers": [
+    "d-mina"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:toni",
+   "name": "TONI",
+   "key": "toni",
+   "performers": [
+    "toni"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:regan",
+   "name": "Regan",
+   "key": "regan",
+   "performers": [
+    "regan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:disclosure",
+   "name": "Disclosure",
+   "key": "disclosure",
+   "performers": [
+    "disclosure"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kettama",
+   "name": "KETTAMA",
+   "key": "kettama",
+   "performers": [
+    "kettama"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:max-dean",
+   "name": "Max Dean",
+   "key": "max-dean",
+   "performers": [
+    "max-dean"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:luke-dean",
+   "name": "Luke Dean",
+   "key": "luke-dean",
+   "performers": [
+    "luke-dean"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:locky",
+   "name": "Locky",
+   "key": "locky",
+   "performers": [
+    "locky"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:tommy-phillips",
+   "name": "Tommy Phillips",
+   "key": "tommy-phillips",
+   "performers": [
+    "tommy-phillips"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:joss-dean",
+   "name": "Joss Dean",
+   "key": "joss-dean",
+   "performers": [
+    "joss-dean"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:cam-stockman",
+   "name": "Cam Stockman",
+   "key": "cam-stockman",
+   "performers": [
+    "cam-stockman"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:chris-stussy",
+   "name": "Chris Stussy",
+   "key": "chris-stussy",
+   "performers": [
+    "chris-stussy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:chloe-caillet",
+   "name": "Chloé Caillet",
+   "key": "chloe-caillet",
+   "performers": [
+    "chloe-caillet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:niva",
+   "name": "Niva",
+   "key": "niva",
+   "performers": [
+    "niva"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:fisher",
+   "name": "FISHER",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:rossi",
+   "name": "Rossi.",
+   "key": "rossi",
+   "performers": [
+    "rossi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:syreeta",
+   "name": "Syreeta",
+   "key": "syreeta",
+   "performers": [
+    "syreeta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:gareth-wyn",
+   "name": "Gareth Wyn",
+   "key": "gareth-wyn",
+   "performers": [
+    "gareth-wyn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:franky-wah",
+   "name": "Franky Wah",
+   "key": "franky-wah",
+   "performers": [
+    "franky-wah"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ben-sterling",
+   "name": "Ben Sterling",
+   "key": "ben-sterling",
+   "performers": [
+    "ben-sterling"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:chelina-manuhutu",
+   "name": "Chelina Manuhutu",
+   "key": "chelina-manuhutu",
+   "performers": [
+    "chelina-manuhutu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:james-organ",
+   "name": "James Organ",
+   "key": "james-organ",
+   "performers": [
+    "james-organ"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:murfi",
+   "name": "Murfi",
+   "key": "murfi",
+   "performers": [
+    "murfi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:adrian-mills",
+   "name": "Adrian Mills",
+   "key": "adrian-mills",
+   "performers": [
+    "adrian-mills"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:alex-farell",
+   "name": "Alex Farell",
+   "key": "alex-farell",
+   "performers": [
+    "alex-farell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:sikoti",
+   "name": "SIKOTI",
+   "key": "sikoti",
+   "performers": [
+    "sikoti"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:azyr",
+   "name": "AZYR",
+   "key": "azyr",
+   "performers": [
+    "azyr"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:blk",
+   "name": "blk.",
+   "key": "blk",
+   "performers": [
+    "blk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:restricted",
+   "name": "Restricted",
+   "key": "restricted",
+   "performers": [
+    "restricted"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:cloudy",
+   "name": "Cloudy",
+   "key": "cloudy",
+   "performers": [
+    "cloudy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:novah",
+   "name": "NOVAH",
+   "key": "novah",
+   "performers": [
+    "novah"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:holy-priest",
+   "name": "Holy Priest",
+   "key": "holy-priest",
+   "performers": [
+    "holy-priest"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:leaha",
+   "name": "Leaha",
+   "key": "leaha",
+   "performers": [
+    "leaha"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:winson",
+   "name": "Winson",
+   "key": "winson",
+   "performers": [
+    "winson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ben-nicky",
+   "name": "Ben Nicky",
+   "key": "ben-nicky",
+   "performers": [
+    "ben-nicky"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
+   "performers": [
+    "darren-styles"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:space-92",
+   "name": "Space 92",
+   "key": "space-92",
+   "performers": [
+    "space-92"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:david-rust",
+   "name": "David Rust",
+   "key": "david-rust",
+   "performers": [
+    "david-rust"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mark-roma",
+   "name": "Mark Roma",
+   "key": "mark-roma",
+   "performers": [
+    "mark-roma"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:brad-pickle",
+   "name": "Brad Pickle",
+   "key": "brad-pickle",
+   "performers": [
+    "brad-pickle"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:4am-kru",
+   "name": "4am Kru",
+   "key": "4am-kru",
+   "performers": [
+    "4am-kru"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:sarah-story",
+   "name": "Sarah Story",
+   "key": "sarah-story",
+   "performers": [
+    "sarah-story"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:in-parallel",
+   "name": "IN PARALLEL",
+   "key": "in-parallel",
+   "performers": [
+    "in-parallel"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:nikki-chong",
+   "name": "Nikki Chong",
+   "key": "nikki-chong",
+   "performers": [
+    "nikki-chong"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:paul-oakenfold",
+   "name": "Paul Oakenfold",
+   "key": "paul-oakenfold",
+   "performers": [
+    "paul-oakenfold"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:giuseppe-ottaviani",
+   "name": "Giuseppe Ottaviani",
+   "key": "giuseppe-ottaviani",
+   "performers": [
+    "giuseppe-ottaviani"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:symmetrik",
+   "name": "Symmetrik",
+   "key": "symmetrik",
+   "performers": [
+    "symmetrik"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ciaran-mcauley",
+   "name": "Ciaran McAuley",
+   "key": "ciaran-mcauley",
+   "performers": [
+    "ciaran-mcauley"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:chris-metcalfe",
+   "name": "Chris Metcalfe",
+   "key": "chris-metcalfe",
+   "performers": [
+    "chris-metcalfe"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mddltn",
+   "name": "MDDLTN",
+   "key": "mddltn",
+   "performers": [
+    "mddltn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:jamie-cooper",
+   "name": "Jamie Cooper",
+   "key": "jamie-cooper",
+   "performers": [
+    "jamie-cooper"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:rob-crouch",
+   "name": "Rob Crouch",
+   "key": "rob-crouch",
+   "performers": [
+    "rob-crouch"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mr-jay",
+   "name": "Mr. Jay",
+   "key": "mr-jay",
+   "performers": [
+    "mr-jay"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:poppy-geary",
+   "name": "Poppy Geary",
+   "key": "poppy-geary",
+   "performers": [
+    "poppy-geary"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:amba",
+   "name": "Amba",
+   "key": "amba",
+   "performers": [
+    "amba"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:pete-james",
+   "name": "Pete James",
+   "key": "pete-james",
+   "performers": [
+    "pete-james"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:jack-bullock",
+   "name": "Jack Bullock",
+   "key": "jack-bullock",
+   "performers": [
+    "jack-bullock"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:shy-fx",
+   "name": "Shy FX",
+   "key": "shy-fx",
+   "performers": [
+    "shy-fx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mc-rage",
+   "name": "MC Rage",
+   "key": "mc-rage",
+   "performers": [
+    "mc-rage"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kami-foxx",
+   "name": "Kami Foxx",
+   "key": "kami-foxx",
+   "performers": [
+    "kami-foxx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:daxonsax",
+   "name": "Daxonsax",
+   "key": "daxonsax",
+   "performers": [
+    "daxonsax"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:underworld",
+   "name": "Underworld",
+   "key": "underworld",
+   "performers": [
+    "underworld"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:josh-baker",
+   "name": "Josh Baker",
+   "key": "josh-baker",
+   "performers": [
+    "josh-baker"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:jazzy",
+   "name": "Jazzy",
+   "key": "jazzy",
+   "performers": [
+    "jazzy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:tyson-o-brien",
+   "name": "Tyson O'Brien",
+   "key": "tyson-o-brien",
+   "performers": [
+    "tyson-o-brien"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kaci-lea-lynch",
+   "name": "Kaci-lea Lynch",
+   "key": "kaci-lea-lynch",
+   "performers": [
+    "kaci-lea-lynch"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:halo",
+   "name": "HALŌ",
+   "key": "halo",
+   "performers": [
+    "halo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:the-third-party",
+   "name": "The Third Party",
+   "key": "the-third-party",
+   "performers": [
+    "the-third-party"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:matisse-and-sadko",
+   "name": "Matisse & Sadko",
+   "key": "matisse-and-sadko",
+   "performers": [
+    "matisse-and-sadko"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:dubvision",
+   "name": "DubVision",
+   "key": "dubvision",
+   "performers": [
+    "dubvision"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ben-hemsley",
+   "name": "Ben Hemsley",
+   "key": "ben-hemsley",
+   "performers": [
+    "ben-hemsley"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:dimitri-vegas",
+   "name": "Dimitri Vegas",
+   "key": "dimitri-vegas",
+   "performers": [
+    "dimitri-vegas"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:l-p-rhythm",
+   "name": "L.P. Rhythm",
+   "key": "l-p-rhythm",
+   "performers": [
+    "l-p-rhythm"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:samantha-neal",
+   "name": "Samantha Neal",
+   "key": "samantha-neal",
+   "performers": [
+    "samantha-neal"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:camelphat",
+   "name": "CamelPhat",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:lau",
+   "name": "Lau",
+   "key": "lau",
+   "performers": [
+    "lau"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:pete-tong",
+   "name": "Pete Tong",
+   "key": "pete-tong",
+   "performers": [
+    "pete-tong"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:bella-claxton",
+   "name": "Bella Claxton",
+   "key": "bella-claxton",
+   "performers": [
+    "bella-claxton"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:toriah",
+   "name": "Toriah",
+   "key": "toriah",
+   "performers": [
+    "toriah"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:helena-lauwaert",
+   "name": "Helena Lauwaert",
+   "key": "helena-lauwaert",
+   "performers": [
+    "helena-lauwaert"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:benwal",
+   "name": "Benwal",
+   "key": "benwal",
+   "performers": [
+    "benwal"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kyle-starkey",
+   "name": "Kyle Starkey",
+   "key": "kyle-starkey",
+   "performers": [
+    "kyle-starkey"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:dj-cringey",
+   "name": "DJ Cringey",
+   "key": "dj-cringey",
+   "performers": [
+    "dj-cringey"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:toximami",
+   "name": "TOXIMAMI",
+   "key": "toximami",
+   "performers": [
+    "toximami"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:faster-horses",
+   "name": "Faster Horses",
+   "key": "faster-horses",
+   "performers": [
+    "faster-horses"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:vieze-asbak",
+   "name": "Vieze Asbak",
+   "key": "vieze-asbak",
+   "performers": [
+    "vieze-asbak"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kruelty",
+   "name": "Kruelty",
+   "key": "kruelty",
+   "performers": [
+    "kruelty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:paige-tomlinson",
+   "name": "Paige Tomlinson",
+   "key": "paige-tomlinson",
+   "performers": [
+    "paige-tomlinson"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:juicy-romance",
+   "name": "Juicy Romance",
+   "key": "juicy-romance",
+   "performers": [
+    "juicy-romance"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:partiboi69",
+   "name": "Partiboi69",
+   "key": "partiboi69",
+   "performers": [
+    "partiboi69"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:x-club",
+   "name": "X CLUB.",
+   "key": "x-club",
+   "performers": [
+    "x-club"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:vtss",
+   "name": "VTSS",
+   "key": "vtss",
+   "performers": [
+    "vtss"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:patrick-topping",
+   "name": "Patrick Topping",
+   "key": "patrick-topping",
+   "performers": [
+    "patrick-topping"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:east-end-dubs",
+   "name": "East End Dubs",
+   "key": "east-end-dubs",
+   "performers": [
+    "east-end-dubs"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:rick",
+   "name": "Rick",
+   "key": "rick",
+   "performers": [
+    "rick"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
+   "performers": [
+    "joshwa"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:manda-moor",
+   "name": "Manda Moor",
+   "key": "manda-moor",
+   "performers": [
+    "manda-moor"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:lucia-cors",
+   "name": "Lucia Cors",
+   "key": "lucia-cors",
+   "performers": [
+    "lucia-cors"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:tonn-piper",
+   "name": "Tonn Piper",
+   "key": "tonn-piper",
+   "performers": [
+    "tonn-piper"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:hedex",
+   "name": "Hedex",
+   "key": "hedex",
+   "performers": [
+    "hedex"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:eksman",
+   "name": "Eksman",
+   "key": "eksman",
+   "performers": [
+    "eksman"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:hybrid-minds",
+   "name": "Hybrid Minds",
+   "key": "hybrid-minds",
+   "performers": [
+    "hybrid-minds"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:tempza",
+   "name": "Tempza",
+   "key": "tempza",
+   "performers": [
+    "tempza"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:basslayerz",
+   "name": "Basslayerz",
+   "key": "basslayerz",
+   "performers": [
+    "basslayerz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:culture-shock",
+   "name": "Culture Shock",
+   "key": "culture-shock",
+   "performers": [
+    "culture-shock"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ivy",
+   "name": "[IVY]",
+   "key": "ivy",
+   "performers": [
+    "ivy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mandidextrous",
+   "name": "Mandidextrous",
+   "key": "mandidextrous",
+   "performers": [
+    "mandidextrous"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kanine",
+   "name": "Kanine",
+   "key": "kanine",
+   "performers": [
+    "kanine"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:koven",
+   "name": "Koven",
+   "key": "koven",
+   "performers": [
+    "koven"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:madelaine-jemaine",
+   "name": "Madelaine Jemaine",
+   "key": "madelaine-jemaine",
+   "performers": [
+    "madelaine-jemaine"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mozey",
+   "name": "Mozey",
+   "key": "mozey",
+   "performers": [
+    "mozey"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:north-base",
+   "name": "North Base",
+   "key": "north-base",
+   "performers": [
+    "north-base"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:rova",
+   "name": "Rova",
+   "key": "rova",
+   "performers": [
+    "rova"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:sigma",
+   "name": "Sigma",
+   "key": "sigma",
+   "performers": [
+    "sigma"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:sidney-charles",
+   "name": "Sidney Charles",
+   "key": "sidney-charles",
+   "performers": [
+    "sidney-charles"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:omar",
+   "name": "Omar+",
+   "key": "omar",
+   "performers": [
+    "omar"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:dxnby",
+   "name": "DXNBY",
+   "key": "dxnby",
+   "performers": [
+    "dxnby"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:riordan",
+   "name": "Riordan",
+   "key": "riordan",
+   "performers": [
+    "riordan"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ellia-jaya",
+   "name": "Ellia Jaya",
+   "key": "ellia-jaya",
+   "performers": [
+    "ellia-jaya"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:james-poole",
+   "name": "James Poole",
+   "key": "james-poole",
+   "performers": [
+    "james-poole"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:local-dub",
+   "name": "Local Dub",
+   "key": "local-dub",
+   "performers": [
+    "local-dub"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:billy-gillies",
+   "name": "Billy Gillies",
+   "key": "billy-gillies",
+   "performers": [
+    "billy-gillies"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:bryan-kearney",
+   "name": "Bryan Kearney",
+   "key": "bryan-kearney",
+   "performers": [
+    "bryan-kearney"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mauro-picotto",
+   "name": "Mauro Picotto",
+   "key": "mauro-picotto",
+   "performers": [
+    "mauro-picotto"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:nifra",
+   "name": "Nifra",
+   "key": "nifra",
+   "performers": [
+    "nifra"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:daxson",
+   "name": "Daxson",
+   "key": "daxson",
+   "performers": [
+    "daxson"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:liam-wilson",
+   "name": "Liam Wilson",
+   "key": "liam-wilson",
+   "performers": [
+    "liam-wilson"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:gia",
+   "name": "GIA",
+   "key": "gia",
+   "performers": [
+    "gia"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:anselli",
+   "name": "Anselli",
+   "key": "anselli",
+   "performers": [
+    "anselli"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:warface",
+   "name": "Warface",
+   "key": "warface",
+   "performers": [
+    "warface"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mish",
+   "name": "Mish",
+   "key": "mish",
+   "performers": [
+    "mish"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:schak",
+   "name": "Schak",
+   "key": "schak",
+   "performers": [
+    "schak"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:alex-kidd",
+   "name": "Alex Kidd",
+   "key": "alex-kidd",
+   "performers": [
+    "alex-kidd"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:klubfiller",
+   "name": "Klubfiller",
+   "key": "klubfiller",
+   "performers": [
+    "klubfiller"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mc-storm",
+   "name": "MC Storm",
+   "key": "mc-storm",
+   "performers": [
+    "mc-storm"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:lee-ward",
+   "name": "Lee Ward",
+   "key": "lee-ward",
+   "performers": [
+    "lee-ward"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mln",
+   "name": "MLN",
+   "key": "mln",
+   "performers": [
+    "mln"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:stavross",
+   "name": "Stavross",
+   "key": "stavross",
+   "performers": [
+    "stavross"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:swedish-house-mafia",
+   "name": "Swedish House Mafia",
+   "key": "swedish-house-mafia",
+   "performers": [
+    "swedish-house-mafia"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:sonny-fodera",
+   "name": "Sonny Fodera",
+   "key": "sonny-fodera",
+   "performers": [
+    "sonny-fodera"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ewan-mcvicar",
+   "name": "Ewan McVicar",
+   "key": "ewan-mcvicar",
+   "performers": [
+    "ewan-mcvicar"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:faithless",
+   "name": "Faithless",
+   "key": "faithless",
+   "performers": [
+    "faithless"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:armand-van-helden",
+   "name": "Armand Van Helden",
+   "key": "armand-van-helden",
+   "performers": [
+    "armand-van-helden"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:becky-hill",
+   "name": "Becky Hill",
+   "key": "becky-hill",
+   "performers": [
+    "becky-hill"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:arielle-free",
+   "name": "Arielle Free",
+   "key": "arielle-free",
+   "performers": [
+    "arielle-free"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:amelia-preston",
+   "name": "Amelia Preston",
+   "key": "amelia-preston",
+   "performers": [
+    "amelia-preston"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:anna-eager",
+   "name": "Anna Eager",
+   "key": "anna-eager",
+   "performers": [
+    "anna-eager"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:d-o-d",
+   "name": "D.O.D",
+   "key": "d-o-d",
+   "performers": [
+    "d-o-d"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:danny-howard",
+   "name": "Danny Howard",
+   "key": "danny-howard",
+   "performers": [
+    "danny-howard"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ruby-richards",
+   "name": "Ruby Richards",
+   "key": "ruby-richards",
+   "performers": [
+    "ruby-richards"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:reinier-zonneveld",
+   "name": "Reinier Zonneveld",
+   "key": "reinier-zonneveld",
+   "performers": [
+    "reinier-zonneveld"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:morgan-seatree",
+   "name": "Morgan Seatree",
+   "key": "morgan-seatree",
+   "performers": [
+    "morgan-seatree"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:gaskin",
+   "name": "Gaskin",
+   "key": "gaskin",
+   "performers": [
+    "gaskin"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:marsolo",
+   "name": "Marsolo",
+   "key": "marsolo",
+   "performers": [
+    "marsolo"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:beccs-vernon",
+   "name": "Beccs Vernon",
+   "key": "beccs-vernon",
+   "performers": [
+    "beccs-vernon"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:prospa",
+   "name": "Prospa",
+   "key": "prospa",
+   "performers": [
+    "prospa"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:silva-bumpa",
+   "name": "Silva Bumpa",
+   "key": "silva-bumpa",
+   "performers": [
+    "silva-bumpa"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:luuk-van-dijk",
+   "name": "Luuk Van Dijk",
+   "key": "luuk-van-dijk",
+   "performers": [
+    "luuk-van-dijk"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:julian-fijma",
+   "name": "Julian Fijma",
+   "key": "julian-fijma",
+   "performers": [
+    "julian-fijma"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:teedee",
+   "name": "TeeDee",
+   "key": "teedee",
+   "performers": [
+    "teedee"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:rooleh",
+   "name": "Rooléh",
+   "key": "rooleh",
+   "performers": [
+    "rooleh"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:cait",
+   "name": "Cait",
+   "key": "cait",
+   "performers": [
+    "cait"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:angerfist",
+   "name": "Angerfist",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:hardkar",
+   "name": "Hardkar",
+   "key": "hardkar",
+   "performers": [
+    "hardkar"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:elmefti",
+   "name": "elMefti",
+   "key": "elmefti",
+   "performers": [
+    "elmefti"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:jowi",
+   "name": "Jowi",
+   "key": "jowi",
+   "performers": [
+    "jowi"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:toxic-machinery",
+   "name": "Toxic Machinery",
+   "key": "toxic-machinery",
+   "performers": [
+    "toxic-machinery"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kander",
+   "name": "Kander",
+   "key": "kander",
+   "performers": [
+    "kander"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:eliiza",
+   "name": "Eliiza",
+   "key": "eliiza",
+   "performers": [
+    "eliiza"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:nikolina",
+   "name": "Nikolina",
+   "key": "nikolina",
+   "performers": [
+    "nikolina"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:serafina",
+   "name": "Serafina",
+   "key": "serafina",
+   "performers": [
+    "serafina"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:fumi",
+   "name": "FUMI",
+   "key": "fumi",
+   "performers": [
+    "fumi"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:slvl",
+   "name": "SLVL",
+   "key": "slvl",
+   "performers": [
+    "slvl"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ush",
+   "name": "USH",
+   "key": "ush",
+   "performers": [
+    "ush"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:klofama",
+   "name": "KLOFAMA",
+   "key": "klofama",
+   "performers": [
+    "klofama"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:onlynumbers",
+   "name": "Onlynumbers",
+   "key": "onlynumbers",
+   "performers": [
+    "onlynumbers"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:diffrent",
+   "name": "Diffrent",
+   "key": "diffrent",
+   "performers": [
+    "diffrent"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:oppidan",
+   "name": "Oppidan",
+   "key": "oppidan",
+   "performers": [
+    "oppidan"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:joe-rolet",
+   "name": "Joe Rolét",
+   "key": "joe-rolet",
+   "performers": [
+    "joe-rolet"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:saidah",
+   "name": "Saidah",
+   "key": "saidah",
+   "performers": [
+    "saidah"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kolter",
+   "name": "Kolter",
+   "key": "kolter",
+   "performers": [
+    "kolter"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:jamback",
+   "name": "Jamback",
+   "key": "jamback",
+   "performers": [
+    "jamback"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:locklead",
+   "name": "Locklead",
+   "key": "locklead",
+   "performers": [
+    "locklead"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:prunk",
+   "name": "Prunk",
+   "key": "prunk",
+   "performers": [
+    "prunk"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:olive-f",
+   "name": "Olive F",
+   "key": "olive-f",
+   "performers": [
+    "olive-f"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:job-de-jong",
+   "name": "Job De Jong",
+   "key": "job-de-jong",
+   "performers": [
+    "job-de-jong"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:jwave",
+   "name": "jWave",
+   "key": "jwave",
+   "performers": [
+    "jwave"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:riley",
+   "name": "Riley",
+   "key": "riley",
+   "performers": [
+    "riley"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:nautica",
+   "name": "Nautica",
+   "key": "nautica",
+   "performers": [
+    "nautica"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:mwangi",
+   "name": "Mwangi",
+   "key": "mwangi",
+   "performers": [
+    "mwangi"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:the-rocketman",
+   "name": "The Rocketman",
+   "key": "the-rocketman",
+   "performers": [
+    "the-rocketman"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:kimmic",
+   "name": "KIMMIC",
+   "key": "kimmic",
+   "performers": [
+    "kimmic"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:don",
+   "name": "DON",
+   "key": "don",
+   "performers": [
+    "don"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:sickmode",
+   "name": "Sickmode",
+   "key": "sickmode",
+   "performers": [
+    "sickmode"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:amy-wiles",
+   "name": "Amy Wiles",
+   "key": "amy-wiles",
+   "performers": [
+    "amy-wiles"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:andy-whitby",
+   "name": "Andy Whitby",
+   "key": "andy-whitby",
+   "performers": [
+    "andy-whitby"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:ammara",
+   "name": "Ammara",
+   "key": "ammara",
+   "performers": [
+    "ammara"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:cousin-curtiss",
+   "name": "Cousin Curtiss",
+   "key": "cousin-curtiss",
+   "performers": [
+    "cousin-curtiss"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "creamfields-2026:tango",
+   "name": "Tango",
+   "key": "tango",
+   "performers": [
+    "tango"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/creamfields-2026",
+   "title": "Creamfields 2026 Lineup - Aug 27 - 30, 2026",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "c1ecaeb0c161ed483a06e91ce0079cf8ba70780fb1b38d7421f565e76db0e432",
+   "bytes": 4016
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/creamfields-2026",
+    "fetchedAt": "2026-12-03",
+    "sha256": "c1ecaeb0c161ed483a06e91ce0079cf8ba70780fb1b38d7421f565e76db0e432"
+   }
+  ]
+ }
+}
