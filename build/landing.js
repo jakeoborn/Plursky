@@ -206,6 +206,23 @@ function _landingPrimary(ordered, savedIds, now, plus) {
   var phase = f => typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming";
   return saved.find(f => phase(f) === "live") || saved.find(f => phase(f) === "upcoming") || (ordered || []).find(f => phase(f) === "live" && ok(f)) || saved[0] || null;
 }
+function _landingCountdownTarget(ordered, savedIds, now, plus) {
+  var ids = savedIds || [];
+  var phase = f => typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming";
+  var list = (ordered || []).filter(f => f && f.config && typeof f.config.startMs === "number" && typeof f.config.endMs === "number" && landingCanEnter(f, now, plus));
+  var soonest = arr => arr.filter(f => phase(f) === "upcoming").sort((a, b) => a.config.startMs - b.config.startMs)[0];
+  var mine = list.filter(f => ids.includes(f.config.id));
+  var pick = mine.find(f => phase(f) === "live") || soonest(mine);
+  if (pick) return {
+    entry: pick,
+    kind: "saved"
+  };
+  var any = list.find(f => phase(f) === "live") || soonest(list);
+  return any ? {
+    entry: any,
+    kind: "next"
+  } : null;
+}
 function _LandingFestivalCard({
   entry,
   saved,
@@ -708,6 +725,8 @@ function GeneralLandingScreen({
     onUpsell: () => setPlusOpen(true)
   });
   var primary = _landingPrimary(ordered, savedIds, now, plus);
+  var countdown = typeof PosterCountdown === "function" ? _landingCountdownTarget(ordered, savedIds, now, plus) : null;
+  var showPrimary = primary && !(countdown && countdown.entry === primary);
   if (plusOpen && typeof PlusSheet === "function") {
     return React.createElement(PlusSheet, {
       feature: "early festival access",
@@ -734,7 +753,10 @@ function GeneralLandingScreen({
       lineHeight: 1.4,
       color: "var(--text-2)"
     }
-  }, "Pick a festival to plan it, live it, and keep it.")), React.createElement(GetTheAppCard, null), primary && React.createElement("button", {
+  }, "Pick a festival to plan it, live it, and keep it.")), React.createElement(GetTheAppCard, null), countdown && React.createElement(PosterCountdown, {
+    target: countdown,
+    onEnter: enterFestival
+  }), showPrimary && React.createElement("button", {
     onClick: () => enterFestival(primary.config.id),
     style: {
       width: "100%",
