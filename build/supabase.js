@@ -490,7 +490,7 @@ function _storageKeyClass(k) {
   var hits = _storageKeyRules.filter(r => !r.exact && r.re.test(k));
   return (hits.find(r => !_EXPORTED_CLASSES.includes(r.cls)) || hits[0])?.cls || null;
 }
-var _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|(^|_)code$/i;
+var _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|api[_-]?key|session|authorization|cookie|(^|_)code$/i;
 function _exportScrub(v) {
   if (typeof v === "string") return /^(data|blob):/i.test(v) ? "[stays on this device]" : v;
   if (Array.isArray(v)) return v.map(_exportScrub);

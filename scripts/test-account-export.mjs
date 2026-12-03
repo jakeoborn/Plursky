@@ -10,7 +10,8 @@
 //      marker planted in every other key's value appears nowhere in the file.
 //      Any key named like a token, verifier, salt or code, or holding other
 //      people's data, is never exported. data:/blob: URLs are replaced, and a
-//      credential-named field nested in an exported value is dropped.
+//      credential-named field (token, secret, api key, session, authorization,
+//      cookie, code) nested in an exported value is dropped.
 //   3. Mutations on the policy slice must each fail a check.
 //   4. App (headless Chrome, Supabase blocked, signed out): the Cloud account
 //      card shows EXPORT MY DATA, and tapping it saves a JSON file holding the
@@ -93,7 +94,8 @@ function run(src, log) {
   store.set("plursky_moments_v1", JSON.stringify({ m1: { photoId: "p1", thumb: "data:image/jpeg;base64,AAAA", nested: [{ u: "blob:x" }] } }));
   store.set("battery_saver_mode", "on");
   // A value the class lets through can still nest a credential field.
-  store.set("plursky_meetups_v1", JSON.stringify([{ id: "mt1", stage: "kinetic", crew_code: "MARK-nested-code", code: "MARK-nested-code2", auth: { refresh_token: "MARK-nested-token" } }]));
+  store.set("plursky_meetups_v1", JSON.stringify([{ id: "mt1", stage: "kinetic", crew_code: "MARK-nested-code", code: "MARK-nested-code2", auth: { refresh_token: "MARK-nested-token" },
+    api_key: "MARK-nested-apikey", apiKey: "MARK-nested-apikey2", session: { user: "MARK-nested-session" }, Authorization: "Bearer MARK-nested-authz", cookie: "MARK-nested-cookie", set_cookie: "MARK-nested-cookie2" }]));
   const pay = ctx.__pay({ id: "u-1", email: "a@b.c", app_metadata: { provider: "apple" } });
   const json = JSON.stringify(pay);
   const inFile = new Set([...Object.keys(pay.data || {}), ...Object.keys(pay.settings || {})]);

@@ -722,7 +722,7 @@ function _storageKeyClass(k) {
 // A field named like a credential (a crew join code, a token) is dropped
 // wherever it sits, so a value the key's class lets through still cannot
 // carry one.
-const _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|(^|_)code$/i;
+const _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|api[_-]?key|session|authorization|cookie|(^|_)code$/i;
 function _exportScrub(v) {
   if (typeof v === "string") return /^(data|blob):/i.test(v) ? "[stays on this device]" : v;
   if (Array.isArray(v)) return v.map(_exportScrub);
