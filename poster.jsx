@@ -346,8 +346,9 @@ function _renderSetTimesCard({ sets, dayN, cfg, days, stages }) {
   const chrome = ctx.createLinearGradient(ox - 420, oy - 420, ox + 420, oy + 420);
   chrome.addColorStop(0, "#FFFFFF"); chrome.addColorStop(0.35, "#8E97AE"); chrome.addColorStop(0.6, "#1C2233"); chrome.addColorStop(1, "#E8EEFF");
   ctx.strokeStyle = chrome; ctx.lineCap = "round";
-  ctx.lineWidth = 7; ctx.beginPath(); ctx.arc(ox, oy, 360, Math.PI * 0.62, Math.PI * 1.52); ctx.stroke();
-  ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(ox, oy, 430, Math.PI * 0.72, Math.PI * 1.25); ctx.stroke();
+  // Both sweep below and right of the orb, clear of the top grid, the name and the month.
+  ctx.lineWidth = 7; ctx.beginPath(); ctx.arc(ox, oy, 260, Math.PI * 0.08, Math.PI * 0.62); ctx.stroke();
+  ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(ox, oy, 330, Math.PI * 0.12, Math.PI * 0.5); ctx.stroke();
 
   // Top grid: four ruled cells of real data.
   const dayMeta = dayN != null ? (days || []).find(d => d.n === dayN) : null;

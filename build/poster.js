@@ -438,11 +438,11 @@ function _renderSetTimesCard({
   ctx.lineCap = "round";
   ctx.lineWidth = 7;
   ctx.beginPath();
-  ctx.arc(ox, oy, 360, Math.PI * 0.62, Math.PI * 1.52);
+  ctx.arc(ox, oy, 260, Math.PI * 0.08, Math.PI * 0.62);
   ctx.stroke();
   ctx.lineWidth = 3;
   ctx.beginPath();
-  ctx.arc(ox, oy, 430, Math.PI * 0.72, Math.PI * 1.25);
+  ctx.arc(ox, oy, 330, Math.PI * 0.12, Math.PI * 0.5);
   ctx.stroke();
   var dayMeta = dayN != null ? (days || []).find(d => d.n === dayN) : null;
   ctx.textBaseline = "alphabetic";
