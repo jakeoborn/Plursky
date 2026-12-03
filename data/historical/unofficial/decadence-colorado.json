@@ -100,6 +100,24 @@
       ]
     ]
   },
+  "decadence-colorado-2017": {
+    "festivalId": "decadence-colorado",
+    "name": "Decadence Colorado 2017",
+    "year": 2017,
+    "timezone": "America/Denver",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2017-12-30",
+        "Saturday"
+      ],
+      [
+        "2017-12-31",
+        "Sunday"
+      ]
+    ]
+  },
   "decadence-colorado-2018": {
     "festivalId": "decadence-colorado",
     "name": "Decadence Colorado 2018",

@@ -1,0 +1,41 @@
+{
+  "id": "parookaville-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dance-charts.de",
+    "url": "https://www.dance-charts.de/2026063017458/parookaville-2026-komplettes-line-up-in-der-uebersicht",
+    "title": "Parookaville 2026 - komplettes Line-Up in der Übersicht",
+    "publisher": "Dance-Charts",
+    "published": "2026-06-30",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "002cf9fa6f66c4f54b6f982a21965d69d48a0d215bd3e511c49fa419a9f89931",
+    "bytes": 6581
+  },
+  "printed": {
+    "days": {
+      "1": "Das Line-Up am Freitag (17. Juli)",
+      "2": "Das Line-Up am Samstag (18. Juli)",
+      "3": "Das Line-Up am Sonntag (19. Juli)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "parookaville",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-07-17..2026-07-19",
+    "evidence": "https://www.dance-charts.de/2026072017557/parookaville-2026-endet-ausverkauft-225-000-citizens-und-die-ersten-headliner-fuer-2027",
+    "published": "2026-07-20"
+  },
+  "note": "A German dance-music news site listing the complete lineup by day, without stages, as published on 30 June 2026; later changes are not shown, and the Saturday Face2Face pairings are printed as separate names.",
+  "verified": {
+    "billings": 222,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

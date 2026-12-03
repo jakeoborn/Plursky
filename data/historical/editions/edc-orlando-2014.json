@@ -1,0 +1,600 @@
+{
+ "id": "edc-orlando-2014",
+ "festivalId": "edc-orlando",
+ "name": "EDC Orlando 2014",
+ "year": 2014,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-11-07",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2014-11-08",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "edc-orlando-2014:3lau",
+   "name": "3LAU",
+   "key": "3lau",
+   "performers": [
+    "3lau"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:alesia",
+   "name": "Alesia",
+   "key": "alesia",
+   "performers": [
+    "alesia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:amine-edge-and-dance",
+   "name": "Amine Edge & Dance",
+   "key": "amine-edge-and-dance",
+   "performers": [
+    "amine-edge-and-dance"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:antiserum-vs-mayhem",
+   "name": "Antiserum vs. Mayhem",
+   "key": "antiserum-vs-mayhem",
+   "performers": [
+    "antiserum-vs-mayhem"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:artic-moon",
+   "name": "Artic Moon",
+   "key": "artic-moon",
+   "performers": [
+    "artic-moon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:baumer",
+   "name": "Baumer",
+   "key": "baumer",
+   "performers": [
+    "baumer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:brillz",
+   "name": "Brillz",
+   "key": "brillz",
+   "performers": [
+    "brillz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
+   "performers": [
+    "cedric-gervais"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:david-steven",
+   "name": "David Steven",
+   "key": "david-steven",
+   "performers": [
+    "david-steven"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:dirtyphonics",
+   "name": "Dirtyphonics",
+   "key": "dirtyphonics",
+   "performers": [
+    "dirtyphonics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:emma-hewitt",
+   "name": "Emma Hewitt",
+   "key": "emma-hewitt",
+   "performers": [
+    "emma-hewitt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:flinch",
+   "name": "Flinch",
+   "key": "flinch",
+   "performers": [
+    "flinch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:fury",
+   "name": "Fury",
+   "key": "fury",
+   "performers": [
+    "fury"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:harvard-bass",
+   "name": "Harvard Bass",
+   "key": "harvard-bass",
+   "performers": [
+    "harvard-bass"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:headhunterz",
+   "name": "HeadHunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:henry-fong",
+   "name": "Henry Fong",
+   "key": "henry-fong",
+   "performers": [
+    "henry-fong"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:hunter-game",
+   "name": "Hunter/Game",
+   "key": "hunter-game",
+   "performers": [
+    "hunter-game"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:indecent-noise",
+   "name": "Indecent Noise",
+   "key": "indecent-noise",
+   "performers": [
+    "indecent-noise"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:knife-party",
+   "name": "Knife Party",
+   "key": "knife-party",
+   "performers": [
+    "knife-party"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:manufactured-superstars",
+   "name": "Manufactured Superstars",
+   "key": "manufactured-superstars",
+   "performers": [
+    "manufactured-superstars"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:max-vangeli",
+   "name": "Max Vangeli",
+   "key": "max-vangeli",
+   "performers": [
+    "max-vangeli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:moti",
+   "name": "Moti",
+   "key": "moti",
+   "performers": [
+    "moti"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:must-die",
+   "name": "Must Die!",
+   "key": "must-die",
+   "performers": [
+    "must-die"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:myon-and-shane-54",
+   "name": "Myon & Shane 54",
+   "key": "myon-and-shane-54",
+   "performers": [
+    "myon-and-shane-54"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:noisa",
+   "name": "Noisa",
+   "key": "noisa",
+   "performers": [
+    "noisa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:ookay",
+   "name": "Ookay",
+   "key": "ookay",
+   "performers": [
+    "ookay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:kennedy-jones",
+   "name": "Kennedy Jones",
+   "key": "kennedy-jones",
+   "performers": [
+    "kennedy-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:orjan-nilsen",
+   "name": "Orjan Nilsen",
+   "key": "orjan-nilsen",
+   "performers": [
+    "orjan-nilsen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:paper-diamond",
+   "name": "Paper Diamond",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:planet-of-the-drums",
+   "name": "Planet of the Drums",
+   "key": "planet-of-the-drums",
+   "performers": [
+    "planet-of-the-drums"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:protohype",
+   "name": "Protohype",
+   "key": "protohype",
+   "performers": [
+    "protohype"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:ram",
+   "name": "RAM",
+   "key": "ram",
+   "performers": [
+    "ram"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:rebecca-and-fiona",
+   "name": "Rebecca & Fiona",
+   "key": "rebecca-and-fiona",
+   "performers": [
+    "rebecca-and-fiona"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:richy",
+   "name": "Richy",
+   "key": "richy",
+   "performers": [
+    "richy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:route-94",
+   "name": "Route 94",
+   "key": "route-94",
+   "performers": [
+    "route-94"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:sander-van-doorn",
+   "name": "Sander van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:the-bloody-beetroots",
+   "name": "The Bloody Beetroots",
+   "key": "the-bloody-beetroots",
+   "performers": [
+    "the-bloody-beetroots"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
+   "performers": [
+    "sunnery-james-and-ryan-marciano"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:umek",
+   "name": "UMEK",
+   "key": "umek",
+   "performers": [
+    "umek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:ummet-ozcan",
+   "name": "Ummet Ozcan",
+   "key": "ummet-ozcan",
+   "performers": [
+    "ummet-ozcan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:vice",
+   "name": "Vice",
+   "key": "vice",
+   "performers": [
+    "vice"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-orlando-2014:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "bythewavs.com",
+   "url": "https://bythewavs.com/edc-orlando-2014-lineup-announced/",
+   "title": "EDC Orlando 2014 Lineup Announced",
+   "publisher": "By The Wavs",
+   "published": "2014-09-15",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "d22e4bbfe6cb1330216a7de913a1a8db9e2c6cb33c25502bc81fc499613b8114",
+   "bytes": 1644
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://bythewavs.com/edc-orlando-2014-lineup-announced/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "d22e4bbfe6cb1330216a7de913a1a8db9e2c6cb33c25502bc81fc499613b8114"
+   }
+  ]
+ }
+}

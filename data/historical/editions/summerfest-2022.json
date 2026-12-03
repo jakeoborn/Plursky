@@ -1,0 +1,1284 @@
+{
+ "id": "summerfest-2022",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2022",
+ "year": 2022,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2022-06-23",
+   "label": "Weekend 1 · Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2022-06-24",
+   "label": "Weekend 1 · Friday"
+  },
+  {
+   "day": 3,
+   "date": "2022-06-25",
+   "label": "Weekend 1 · Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2022-06-30",
+   "label": "Weekend 2 · Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2022-07-01",
+   "label": "Weekend 2 · Friday"
+  },
+  {
+   "day": 6,
+   "date": "2022-07-02",
+   "label": "Weekend 2 · Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2022-07-07",
+   "label": "Weekend 3 · Thursday"
+  },
+  {
+   "day": 8,
+   "date": "2022-07-08",
+   "label": "Weekend 3 · Friday"
+  },
+  {
+   "day": 9,
+   "date": "2022-07-09",
+   "label": "Weekend 3 · Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "summerfest-2022:american-family-insurance-amphitheater",
+   "name": "American Family Insurance Amphitheater"
+  },
+  {
+   "id": "summerfest-2022:bmo-harris-pavilion",
+   "name": "BMO Harris Pavilion"
+  },
+  {
+   "id": "summerfest-2022:miller-lite-oasis",
+   "name": "Miller Lite Oasis"
+  },
+  {
+   "id": "summerfest-2022:generac-power-stage",
+   "name": "Generac Power Stage"
+  },
+  {
+   "id": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "name": "Briggs & Stratton Big Backyard"
+  },
+  {
+   "id": "summerfest-2022:uscellular-connection-stage",
+   "name": "UScellular Connection Stage"
+  },
+  {
+   "id": "summerfest-2022:uline-warehouse",
+   "name": "Uline Warehouse"
+  },
+  {
+   "id": "summerfest-2022:johnson-controls-world-sound-stage",
+   "name": "Johnson Controls World Sound Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "summerfest-2022:jason-aldean",
+   "name": "Jason Aldean",
+   "key": "jason-aldean",
+   "performers": [
+    "jason-aldean"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:gabby-barrett",
+   "name": "Gabby Barrett",
+   "key": "gabby-barrett",
+   "performers": [
+    "gabby-barrett"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:john-morgan",
+   "name": "John Morgan",
+   "key": "john-morgan",
+   "performers": [
+    "john-morgan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:jason-isbell-and-the-400-unit",
+   "name": "Jason Isbell And The 400 Unit",
+   "key": "jason-isbell-and-the-400-unit",
+   "performers": [
+    "jason-isbell-and-the-400-unit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:anthrax",
+   "name": "Anthrax",
+   "key": "anthrax",
+   "performers": [
+    "anthrax"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:big-boi",
+   "name": "Big Boi",
+   "key": "big-boi",
+   "performers": [
+    "big-boi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:barenaked-ladies",
+   "name": "Barenaked Ladies",
+   "key": "barenaked-ladies",
+   "performers": [
+    "barenaked-ladies"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:modest-mouse",
+   "name": "Modest Mouse",
+   "key": "modest-mouse",
+   "performers": [
+    "modest-mouse"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:dirty-dozen-brass-band",
+   "name": "Dirty Dozen Brass Band",
+   "key": "dirty-dozen-brass-band",
+   "performers": [
+    "dirty-dozen-brass-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:steve-miller-band",
+   "name": "Steve Miller Band",
+   "key": "steve-miller-band",
+   "performers": [
+    "steve-miller-band"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:violent-femmes",
+   "name": "Violent Femmes",
+   "key": "violent-femmes",
+   "performers": [
+    "violent-femmes"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:andrew-mcmahon-in-the-wilderness",
+   "name": "Andrew McMahon In The Wilderness",
+   "key": "andrew-mcmahon-in-the-wilderness",
+   "performers": [
+    "andrew-mcmahon-in-the-wilderness"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:dustin-lynch",
+   "name": "Dustin Lynch",
+   "key": "dustin-lynch",
+   "performers": [
+    "dustin-lynch"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:skid-row",
+   "name": "Skid Row",
+   "key": "skid-row",
+   "performers": [
+    "skid-row"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:vertical-horizon",
+   "name": "Vertical Horizon",
+   "key": "vertical-horizon",
+   "performers": [
+    "vertical-horizon"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:lil-wayne",
+   "name": "Lil Wayne",
+   "key": "lil-wayne",
+   "performers": [
+    "lil-wayne"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:wiz-khalifa",
+   "name": "Wiz Khalifa",
+   "key": "wiz-khalifa",
+   "performers": [
+    "wiz-khalifa"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:wu-tang-clan",
+   "name": "Wu-Tang Clan",
+   "key": "wu-tang-clan",
+   "performers": [
+    "wu-tang-clan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:zach-bryan",
+   "name": "Zach Bryan",
+   "key": "zach-bryan",
+   "performers": [
+    "zach-bryan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:atmosphere",
+   "name": "Atmosphere",
+   "key": "atmosphere",
+   "performers": [
+    "atmosphere"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:southside-johnny-and-the-asbury-jukes",
+   "name": "Southside Johnny & The Asbury Jukes",
+   "key": "southside-johnny-and-the-asbury-jukes",
+   "performers": [
+    "southside-johnny-and-the-asbury-jukes"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:great-white",
+   "name": "Great White",
+   "key": "great-white",
+   "performers": [
+    "great-white"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-band-camino",
+   "name": "The Band Camino",
+   "key": "the-band-camino",
+   "performers": [
+    "the-band-camino"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-record-company",
+   "name": "The Record Company",
+   "key": "the-record-company",
+   "performers": [
+    "the-record-company"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:disturbed",
+   "name": "Disturbed",
+   "key": "disturbed",
+   "performers": [
+    "disturbed"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:lamb-of-god",
+   "name": "Lamb Of God",
+   "key": "lamb-of-god",
+   "performers": [
+    "lamb-of-god"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:chevelle",
+   "name": "Chevelle",
+   "key": "chevelle",
+   "performers": [
+    "chevelle"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:new-medicine",
+   "name": "New Medicine",
+   "key": "new-medicine",
+   "performers": [
+    "new-medicine"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:anthony-hamilton",
+   "name": "Anthony Hamilton",
+   "key": "anthony-hamilton",
+   "performers": [
+    "anthony-hamilton"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-revivalists",
+   "name": "The Revivalists",
+   "key": "the-revivalists",
+   "performers": [
+    "the-revivalists"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:gayle",
+   "name": "Gayle",
+   "key": "gayle",
+   "performers": [
+    "gayle"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:indigo-girls",
+   "name": "Indigo Girls",
+   "key": "indigo-girls",
+   "performers": [
+    "indigo-girls"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:michael-ray",
+   "name": "Michael Ray",
+   "key": "michael-ray",
+   "performers": [
+    "michael-ray"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:todd-rundgren",
+   "name": "Todd Rundgren",
+   "key": "todd-rundgren",
+   "performers": [
+    "todd-rundgren"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-wailers",
+   "name": "The Wailers",
+   "key": "the-wailers",
+   "performers": [
+    "the-wailers"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:machine-gun-kelly",
+   "name": "Machine Gun Kelly",
+   "key": "machine-gun-kelly",
+   "performers": [
+    "machine-gun-kelly"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:avril-lavigne",
+   "name": "Avril Lavigne",
+   "key": "avril-lavigne",
+   "performers": [
+    "avril-lavigne"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:iann-dior",
+   "name": "Iann Dior",
+   "key": "iann-dior",
+   "performers": [
+    "iann-dior"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:stone-temple-pilots",
+   "name": "Stone Temple Pilots",
+   "key": "stone-temple-pilots",
+   "performers": [
+    "stone-temple-pilots"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:timeflies",
+   "name": "Timeflies",
+   "key": "timeflies",
+   "performers": [
+    "timeflies"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:howard-jones",
+   "name": "Howard Jones",
+   "key": "howard-jones",
+   "performers": [
+    "howard-jones"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:alessia-cara",
+   "name": "Alessia Cara",
+   "key": "alessia-cara",
+   "performers": [
+    "alessia-cara"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:2-chainz",
+   "name": "2 Chainz",
+   "key": "2-chainz",
+   "performers": [
+    "2-chainz"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:jessie-james-decker",
+   "name": "Jessie James Decker",
+   "key": "jessie-james-decker",
+   "performers": [
+    "jessie-james-decker"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-new-pornographers",
+   "name": "The New Pornographers",
+   "key": "the-new-pornographers",
+   "performers": [
+    "the-new-pornographers"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:halsey",
+   "name": "Halsey",
+   "key": "halsey",
+   "performers": [
+    "halsey"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-marias",
+   "name": "The Marías",
+   "key": "the-marias",
+   "performers": [
+    "the-marias"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:abby-roberts",
+   "name": "Abby Roberts",
+   "key": "abby-roberts",
+   "performers": [
+    "abby-roberts"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:kc-and-the-sunshine-band",
+   "name": "KC & The Sunshine Band",
+   "key": "kc-and-the-sunshine-band",
+   "performers": [
+    "kc-and-the-sunshine-band"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:lupe-fiasco",
+   "name": "Lupe Fiasco",
+   "key": "lupe-fiasco",
+   "performers": [
+    "lupe-fiasco"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:taking-back-sunday",
+   "name": "Taking Back Sunday",
+   "key": "taking-back-sunday",
+   "performers": [
+    "taking-back-sunday"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:mt-joy",
+   "name": "Mt. Joy",
+   "key": "mt-joy",
+   "performers": [
+    "mt-joy"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:third-eye-blind",
+   "name": "Third Eye Blind",
+   "key": "third-eye-blind",
+   "performers": [
+    "third-eye-blind"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-commodores",
+   "name": "The Commodores",
+   "key": "the-commodores",
+   "performers": [
+    "the-commodores"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:bodeans",
+   "name": "BoDeans",
+   "key": "bodeans",
+   "performers": [
+    "bodeans"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:rod-stewart",
+   "name": "Rod Stewart",
+   "key": "rod-stewart",
+   "performers": [
+    "rod-stewart"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:cheap-trick",
+   "name": "Cheap Trick",
+   "key": "cheap-trick",
+   "performers": [
+    "cheap-trick"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:john-fogerty",
+   "name": "John Fogerty",
+   "key": "john-fogerty",
+   "performers": [
+    "john-fogerty"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:portugal-the-man",
+   "name": "Portugal. The Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:halestorm",
+   "name": "Halestorm",
+   "key": "halestorm",
+   "performers": [
+    "halestorm"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:michael-franti-and-spearhead",
+   "name": "Michael Franti & Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:russell-dickerson",
+   "name": "Russell Dickerson",
+   "key": "russell-dickerson",
+   "performers": [
+    "russell-dickerson"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:boyz-ii-men",
+   "name": "Boyz II Men",
+   "key": "boyz-ii-men",
+   "performers": [
+    "boyz-ii-men"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:backstreet-boys",
+   "name": "Backstreet Boys",
+   "key": "backstreet-boys",
+   "performers": [
+    "backstreet-boys"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:charli-xcx",
+   "name": "Charli XCX",
+   "key": "charli-xcx",
+   "performers": [
+    "charli-xcx"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:cordae",
+   "name": "Cordae",
+   "key": "cordae",
+   "performers": [
+    "cordae"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-black-crowes",
+   "name": "The Black Crowes",
+   "key": "the-black-crowes",
+   "performers": [
+    "the-black-crowes"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:gilberto-santa-rosa",
+   "name": "Gilberto Santa Rosa",
+   "key": "gilberto-santa-rosa",
+   "performers": [
+    "gilberto-santa-rosa"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:abc",
+   "name": "ABC",
+   "key": "abc",
+   "performers": [
+    "abc"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:skillet",
+   "name": "Skillet",
+   "key": "skillet",
+   "performers": [
+    "skillet"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:ambar-lucid",
+   "name": "Ambar Lucid",
+   "key": "ambar-lucid",
+   "performers": [
+    "ambar-lucid"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:thomas-rhett",
+   "name": "Thomas Rhett",
+   "key": "thomas-rhett",
+   "performers": [
+    "thomas-rhett"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:ryan-hurd",
+   "name": "Ryan Hurd",
+   "key": "ryan-hurd",
+   "performers": [
+    "ryan-hurd"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:rhett-akins",
+   "name": "Rhett Akins",
+   "key": "rhett-akins",
+   "performers": [
+    "rhett-akins"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:french-montana",
+   "name": "French Montana",
+   "key": "french-montana",
+   "performers": [
+    "french-montana"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:bmo-harris-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:piqued-jacks",
+   "name": "Piqued Jacks",
+   "key": "piqued-jacks",
+   "performers": [
+    "piqued-jacks"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:miller-lite-oasis"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:death-cab-for-cutie",
+   "name": "Death Cab For Cutie",
+   "key": "death-cab-for-cutie",
+   "performers": [
+    "death-cab-for-cutie"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:for-king-and-country",
+   "name": "For King & Country",
+   "key": "for-king-and-country",
+   "performers": [
+    "for-king-and-country"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-cult",
+   "name": "The Cult",
+   "key": "the-cult",
+   "performers": [
+    "the-cult"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:rick-springfield",
+   "name": "Rick Springfield",
+   "key": "rick-springfield",
+   "performers": [
+    "rick-springfield"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:uline-warehouse"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:guster",
+   "name": "Guster",
+   "key": "guster",
+   "performers": [
+    "guster"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "milwaukeerecord.com",
+   "url": "https://milwaukeerecord.com/music/hey-here-are-more-than-100-headliners-for-summerfest-2022/",
+   "title": "Here’s the full Summerfest 2022 schedule, with dates, times, and stages",
+   "publisher": "Milwaukee Record",
+   "published": "2022-03-29",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "6bb68c3789e2099a1b0e7be680a93086b338f02b03c009c05f5fe0ac4a978290",
+   "bytes": 13596
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://milwaukeerecord.com/music/hey-here-are-more-than-100-headliners-for-summerfest-2022/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "6bb68c3789e2099a1b0e7be680a93086b338f02b03c009c05f5fe0ac4a978290"
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "awakenings-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "festivalinfo.nl",
+    "url": "https://www.festivalinfo.nl/news/58132/Awakenings-kondigt-volledige-lineup-aan-met-o-a-I-Hate-Models-Dax-J-en-Nico-Moreno/",
+    "title": "Awakenings kondigt volledige lineup aan met o.a I Hate Models, Dax J en Nico Moreno",
+    "publisher": "Festivalinfo",
+    "published": "2026-01-27",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "8178f84fc3e4211b1b4305b7455e4ec61edb5a7a06f8b0b1243b4ca9a7afdd53",
+    "bytes": 3066
+  },
+  "printed": {
+    "days": {
+      "1": "Vrijdag",
+      "2": "Zaterdag",
+      "3": "Zondag"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "awakenings",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-07-10..2026-07-12",
+    "evidence": "https://www.ad.nl/show/awakenings-beleeft-grootste-editie-ooit-met-119-000-bezoekers~aaa419f42/",
+    "published": "2026-07-13"
+  },
+  "note": "A Dutch festival-site news item listing the lineup by day as announced on 27 January 2026; it prints back-to-back pairs as separate names, leaves out some acts that later appeared on the festival's timetable (for example most of Friday's Area C), and its separately printed camping night program is not included.",
+  "verified": {
+    "billings": 130,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

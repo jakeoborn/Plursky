@@ -1,0 +1,188 @@
+{
+ "id": "bass-canyon-2026",
+ "festivalId": "bass-canyon",
+ "name": "Bass Canyon 2026",
+ "year": 2026,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-08-14",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-08-15",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-08-16",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-canyon-2026:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:alleycvt",
+   "name": "ALLEYCVT",
+   "key": "alleycvt",
+   "performers": [
+    "alleycvt"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:ray-volpe",
+   "name": "Ray Volpe",
+   "key": "ray-volpe",
+   "performers": [
+    "ray-volpe"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:wankdat-crankdat-b2b-wooli",
+   "name": "WANKDAT (Crankdat b2b Wooli)",
+   "key": "wankdat-crankdat-b2b-wooli",
+   "performers": [
+    "wankdat-crankdat",
+    "wooli"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:illenium-b2b-dabin",
+   "name": "ILLENIUM b2b Dabin",
+   "key": "illenium-b2b-dabin",
+   "performers": [
+    "illenium",
+    "dabin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:inzo",
+   "name": "INZO",
+   "key": "inzo",
+   "performers": [
+    "inzo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:svdden-death-presents-voyd",
+   "name": "SVDDEN DEATH presents VOYD",
+   "key": "svdden-death-presents-voyd",
+   "performers": [
+    "svdden-death-presents-voyd"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2026:excision-b2b-slander",
+   "name": "Excision b2b SLANDER",
+   "key": "excision-b2b-slander",
+   "performers": [
+    "excision",
+    "slander"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "thefestivalbabes.com",
+   "url": "https://thefestivalbabes.com/bass-canyon-2026-three-days-of-bass-community-gorge-magic/",
+   "title": "Bass Canyon 2026: Three Days of Bass, Community & Gorge Magic",
+   "publisher": "The Festival Babes",
+   "published": "2026-08-21",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "187119fe9f5a3cf97a932b34a9d64212f670ddb214283e63c2e4ea6fe0cb9b1d",
+   "bytes": 1248
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://thefestivalbabes.com/bass-canyon-2026-three-days-of-bass-community-gorge-magic/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "187119fe9f5a3cf97a932b34a9d64212f670ddb214283e63c2e4ea6fe0cb9b1d"
+   }
+  ]
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "id": "iii-points-2013",
+ "festivalId": "iii-points",
+ "name": "III Points 2013",
+ "year": 2013,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-10-03",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2013-10-04",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2013-10-05",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "iii-points-2013:james-murphy",
+   "name": "James Murphy",
+   "key": "james-murphy",
+   "performers": [
+    "james-murphy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:jamie-xx",
+   "name": "Jamie XX",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:dj-shadow",
+   "name": "DJ Shadow",
+   "key": "dj-shadow",
+   "performers": [
+    "dj-shadow"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:xxyyxx",
+   "name": "XXYYXX",
+   "key": "xxyyxx",
+   "performers": [
+    "xxyyxx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:miami-horror",
+   "name": "Miami Horror",
+   "key": "miami-horror",
+   "performers": [
+    "miami-horror"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:hercules-and-love-affair",
+   "name": "Hercules and Love Affair",
+   "key": "hercules-and-love-affair",
+   "performers": [
+    "hercules-and-love-affair"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:brodinski",
+   "name": "Brodinski",
+   "key": "brodinski",
+   "performers": [
+    "brodinski"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:the-juan-maclean",
+   "name": "The Juan MacLean",
+   "key": "the-juan-maclean",
+   "performers": [
+    "the-juan-maclean"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:jacques-greene",
+   "name": "Jacques Greene",
+   "key": "jacques-greene",
+   "performers": [
+    "jacques-greene"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:koreless",
+   "name": "Koreless",
+   "key": "koreless",
+   "performers": [
+    "koreless"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:juan-atkins",
+   "name": "Juan Atkins",
+   "key": "juan-atkins",
+   "performers": [
+    "juan-atkins"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:t-williams",
+   "name": "T. Williams",
+   "key": "t-williams",
+   "performers": [
+    "t-williams"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:mosca",
+   "name": "Mosca",
+   "key": "mosca",
+   "performers": [
+    "mosca"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:austin-paul",
+   "name": "Austin Paul",
+   "key": "austin-paul",
+   "performers": [
+    "austin-paul"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:jerome-lol",
+   "name": "Jerome LOL",
+   "key": "jerome-lol",
+   "performers": [
+    "jerome-lol"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:louisahhh",
+   "name": "Louisahhh!",
+   "key": "louisahhh",
+   "performers": [
+    "louisahhh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:the-deep",
+   "name": "The Deep",
+   "key": "the-deep",
+   "performers": [
+    "the-deep"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:samo-sound-boy",
+   "name": "Samo Sound Boy",
+   "key": "samo-sound-boy",
+   "performers": [
+    "samo-sound-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:j-viewz",
+   "name": "J. Viewz",
+   "key": "j-viewz",
+   "performers": [
+    "j-viewz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:slap-and-tickle",
+   "name": "Slap & Tickle",
+   "key": "slap-and-tickle",
+   "performers": [
+    "slap-and-tickle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:lazaro-casanova",
+   "name": "Lazaro Casanova",
+   "key": "lazaro-casanova",
+   "performers": [
+    "lazaro-casanova"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:krisp",
+   "name": "Krisp",
+   "key": "krisp",
+   "performers": [
+    "krisp"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:goodroid",
+   "name": "Goodroid",
+   "key": "goodroid",
+   "performers": [
+    "goodroid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:dude-skywalker",
+   "name": "Dude Skywalker",
+   "key": "dude-skywalker",
+   "performers": [
+    "dude-skywalker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:spies-on-bikes",
+   "name": "Spies on Bikes",
+   "key": "spies-on-bikes",
+   "performers": [
+    "spies-on-bikes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:ess-and-emm",
+   "name": "Ess & Emm",
+   "key": "ess-and-emm",
+   "performers": [
+    "ess-and-emm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:jbz",
+   "name": "JBZ",
+   "key": "jbz",
+   "performers": [
+    "jbz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:millionyoung",
+   "name": "Millionyoung",
+   "key": "millionyoung",
+   "performers": [
+    "millionyoung"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:dza",
+   "name": "DZA",
+   "key": "dza",
+   "performers": [
+    "dza"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:pirate-stereo",
+   "name": "Pirate Stereo",
+   "key": "pirate-stereo",
+   "performers": [
+    "pirate-stereo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:dead-good-young",
+   "name": "Dead Good Young",
+   "key": "dead-good-young",
+   "performers": [
+    "dead-good-young"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:fortune-howl",
+   "name": "Fortune Howl",
+   "key": "fortune-howl",
+   "performers": [
+    "fortune-howl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:will-buck",
+   "name": "Will Buck",
+   "key": "will-buck",
+   "performers": [
+    "will-buck"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:derek-walin",
+   "name": "Derek Walin",
+   "key": "derek-walin",
+   "performers": [
+    "derek-walin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:dj-ynot",
+   "name": "DJ Ynot",
+   "key": "dj-ynot",
+   "performers": [
+    "dj-ynot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:benton",
+   "name": "Benton",
+   "key": "benton",
+   "performers": [
+    "benton"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:niko-javan",
+   "name": "Niko Javan",
+   "key": "niko-javan",
+   "performers": [
+    "niko-javan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:mikey-ramirez",
+   "name": "Mikey Ramirez",
+   "key": "mikey-ramirez",
+   "performers": [
+    "mikey-ramirez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:mike-deuce",
+   "name": "Mike Deuce",
+   "key": "mike-deuce",
+   "performers": [
+    "mike-deuce"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:nacho",
+   "name": "Nacho",
+   "key": "nacho",
+   "performers": [
+    "nacho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:deaf-poets",
+   "name": "Deaf Poets",
+   "key": "deaf-poets",
+   "performers": [
+    "deaf-poets"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:nuri",
+   "name": "Nuri",
+   "key": "nuri",
+   "performers": [
+    "nuri"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:the-tremends",
+   "name": "The Tremends",
+   "key": "the-tremends",
+   "performers": [
+    "the-tremends"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:chalk",
+   "name": "Chalk",
+   "key": "chalk",
+   "performers": [
+    "chalk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:shangri-la",
+   "name": "Shangri-La",
+   "key": "shangri-la",
+   "performers": [
+    "shangri-la"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:crespo",
+   "name": "Crespo",
+   "key": "crespo",
+   "performers": [
+    "crespo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:hunter-of-the-alps",
+   "name": "Hunter of the Alps",
+   "key": "hunter-of-the-alps",
+   "performers": [
+    "hunter-of-the-alps"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:po-htronaut",
+   "name": "Po$htronaut",
+   "key": "po-htronaut",
+   "performers": [
+    "po-htronaut"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:chevere",
+   "name": "Chevere",
+   "key": "chevere",
+   "performers": [
+    "chevere"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "iii-points-2013:jean-jacket",
+   "name": "Jean Jacket",
+   "key": "jean-jacket",
+   "performers": [
+    "jean-jacket"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "miaminewtimes.com",
+   "url": "https://www.miaminewtimes.com/music/iii-points-festivals-full-music-lineup-6478880/",
+   "title": "III Points Festival's Full Music Lineup",
+   "publisher": "Miami New Times",
+   "published": "2013-08-27",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "a116fef2f70b71529028067f465caf9e6b50304a9157b5d4dcdba655513e4d28",
+   "bytes": 2101
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.miaminewtimes.com/music/iii-points-festivals-full-music-lineup-6478880/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "a116fef2f70b71529028067f465caf9e6b50304a9157b5d4dcdba655513e4d28"
+   }
+  ]
+ }
+}

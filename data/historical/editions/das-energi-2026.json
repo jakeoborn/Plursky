@@ -1,0 +1,265 @@
+{
+ "id": "das-energi-2026",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2026",
+ "year": 2026,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-08-07",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-08-08",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-08-09",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "das-energi-2026:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:cloonee",
+   "name": "Cloonee",
+   "key": "cloonee",
+   "performers": [
+    "cloonee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:hayden-james",
+   "name": "Hayden James",
+   "key": "hayden-james",
+   "performers": [
+    "hayden-james"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:layton-giordani",
+   "name": "Layton Giordani",
+   "key": "layton-giordani",
+   "performers": [
+    "layton-giordani"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:broken-hill",
+   "name": "Broken Hill",
+   "key": "broken-hill",
+   "performers": [
+    "broken-hill"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:myla-b2b-binaryh",
+   "name": "Myla B2B Binaryh",
+   "key": "myla-b2b-binaryh",
+   "performers": [
+    "myla",
+    "binaryh"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:roroll",
+   "name": "RoRoll",
+   "key": "roroll",
+   "performers": [
+    "roroll"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:side-quest-queens",
+   "name": "Side Quest Queens",
+   "key": "side-quest-queens",
+   "performers": [
+    "side-quest-queens"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:effin",
+   "name": "Effin",
+   "key": "effin",
+   "performers": [
+    "effin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:friction",
+   "name": "Friction",
+   "key": "friction",
+   "performers": [
+    "friction"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:hybrid-minds",
+   "name": "Hybrid Minds",
+   "key": "hybrid-minds",
+   "performers": [
+    "hybrid-minds"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:ian-asher",
+   "name": "Ian Asher",
+   "key": "ian-asher",
+   "performers": [
+    "ian-asher"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:crankdat-b2b-levity",
+   "name": "Crankdat B2B Levity",
+   "key": "crankdat-b2b-levity",
+   "performers": [
+    "crankdat",
+    "levity"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2026:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "cityweekly.net",
+   "url": "https://www.cityweekly.net/music/salt-lake-city-weeklys-live-music-picks-for-august-6-to-august-12-fc6506ae",
+   "title": "Salt Lake City Weekly's live music picks for August 6 to August 12",
+   "publisher": "Salt Lake City Weekly",
+   "published": "2026-08-05",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b89930a34304f173027740590328b89a795c9a148c8025306eb3f4e33b276d75",
+   "bytes": 1660
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.cityweekly.net/music/salt-lake-city-weeklys-live-music-picks-for-august-6-to-august-12-fc6506ae",
+    "fetchedAt": "2026-12-03",
+    "sha256": "b89930a34304f173027740590328b89a795c9a148c8025306eb3f4e33b276d75"
+   }
+  ]
+ }
+}

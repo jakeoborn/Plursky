@@ -1,0 +1,426 @@
+{
+ "id": "hard-summer-2011",
+ "festivalId": "hard-summer",
+ "name": "HARD Summer 2011",
+ "year": 2011,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2011-08-06",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "hard-summer-2011:hard-stage",
+   "name": "Hard Stage"
+  },
+  {
+   "id": "hard-summer-2011:harder-stage",
+   "name": "Harder Stage"
+  },
+  {
+   "id": "hard-summer-2011:summer-stage",
+   "name": "Summer Stage"
+  },
+  {
+   "id": "hard-summer-2011:dfa-tent",
+   "name": "DFA Tent"
+  }
+ ],
+ "artists": [
+  {
+   "id": "hard-summer-2011:duck-sauce",
+   "name": "Duck Sauce",
+   "key": "duck-sauce",
+   "performers": [
+    "duck-sauce"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:hard-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:hard-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:chromeo",
+   "name": "Chromeo",
+   "key": "chromeo",
+   "performers": [
+    "chromeo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:hard-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:ratatat",
+   "name": "Ratatat",
+   "key": "ratatat",
+   "performers": [
+    "ratatat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:hard-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:ofwgkta",
+   "name": "OFWGKTA",
+   "key": "ofwgkta",
+   "performers": [
+    "ofwgkta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:hard-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:gaslamp-killer",
+   "name": "Gaslamp Killer",
+   "key": "gaslamp-killer",
+   "performers": [
+    "gaslamp-killer"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:hard-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:hard-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:harder-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:nero",
+   "name": "Nero",
+   "key": "nero",
+   "performers": [
+    "nero"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:harder-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:caspa",
+   "name": "Caspa",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:harder-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:noisia",
+   "name": "Noisia",
+   "key": "noisia",
+   "performers": [
+    "noisia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:harder-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:emalkay",
+   "name": "Emalkay",
+   "key": "emalkay",
+   "performers": [
+    "emalkay"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:harder-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:nadastrom",
+   "name": "Nadastrom",
+   "key": "nadastrom",
+   "performers": [
+    "nadastrom"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:harder-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:harder-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:digitalism-live",
+   "name": "Digitalism LIVE",
+   "key": "digitalism-live",
+   "performers": [
+    "digitalism-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:summer-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:jack-beats",
+   "name": "Jack Beats",
+   "key": "jack-beats",
+   "performers": [
+    "jack-beats"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:summer-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:carte-blanche-live-dj-mehdi-riton",
+   "name": "Carte Blanche LIVE [DJ MEHDI + RITON]",
+   "key": "carte-blanche-live-dj-mehdi-riton",
+   "performers": [
+    "carte-blanche-live-dj-mehdi-riton"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:summer-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:busy-pictionary",
+   "name": "Busy Pictionary",
+   "key": "busy-pictionary",
+   "performers": [
+    "busy-pictionary"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:summer-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:karlsson-and-winnberg-of-miike-snow",
+   "name": "Karlsson & Winnberg of Miike Snow",
+   "key": "karlsson-and-winnberg-of-miike-snow",
+   "performers": [
+    "karlsson-and-winnberg-of-miike-snow"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:summer-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:gesaffelstein",
+   "name": "Gesaffelstein",
+   "key": "gesaffelstein",
+   "performers": [
+    "gesaffelstein"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:summer-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:acid-jacks",
+   "name": "Acid Jacks",
+   "key": "acid-jacks",
+   "performers": [
+    "acid-jacks"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:summer-stage"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:james-murphy-pat-mahoney-special-disco-version",
+   "name": "James Murphy Pat Mahoney Special Disco Version",
+   "key": "james-murphy-pat-mahoney-special-disco-version",
+   "performers": [
+    "james-murphy-pat-mahoney-special-disco-version"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:dfa-tent"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:holy-ghost",
+   "name": "Holy Ghost!",
+   "key": "holy-ghost",
+   "performers": [
+    "holy-ghost"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:dfa-tent"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:shit-robot",
+   "name": "Shit Robot",
+   "key": "shit-robot",
+   "performers": [
+    "shit-robot"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:dfa-tent"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:still-going",
+   "name": "Still Going",
+   "key": "still-going",
+   "performers": [
+    "still-going"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:dfa-tent"
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2011:juan-maclean-dj-set",
+   "name": "Juan Maclean (DJ set)",
+   "key": "juan-maclean-dj-set",
+   "performers": [
+    "juan-maclean-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "hard-summer-2011:dfa-tent"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "music.mxdwn.com",
+   "url": "https://music.mxdwn.com/2011/04/20/news/hard-summer-music-fest-announces-lineup/",
+   "title": "HARD Summer Music Fest Announces Lineup",
+   "publisher": "mxdwn Music",
+   "published": "2011-04-20",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "c5fe9315d3178c5e8384889c5fa535479cdf3f0bb09eb707d12b63f3f16fb206",
+   "bytes": 1124
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://music.mxdwn.com/2011/04/20/news/hard-summer-music-fest-announces-lineup/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "c5fe9315d3178c5e8384889c5fa535479cdf3f0bb09eb707d12b63f3f16fb206"
+   }
+  ]
+ }
+}

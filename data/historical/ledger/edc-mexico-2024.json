@@ -1,0 +1,41 @@
+{
+  "id": "edc-mexico-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mexico.as.com",
+    "url": "https://mexico.as.com/tikitakas/edc-mexico-2024-cartel-por-dias-aforos-y-como-comprar-boletos-n/",
+    "title": "EDC México 2024: cartel por días, aforos y cómo comprar boletos",
+    "publisher": "AS México",
+    "published": "2024-02-21",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "29373fc991ea3a5bbb4e6cfff8f250ce1a425cc4d4aea2c2cf86739c1df8543b",
+    "bytes": 3400
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes",
+      "2": "Sábado",
+      "3": "Domingo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-mexico",
+    "year": 2024,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2024-02-23..2024-02-25",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "The day-by-day lineup as printed two days before the festival; spellings are kept as printed (e.g. Yellow Clad, Da Tweejaz), Showtek is listed on Friday and Sunday as printed, and the cut-off entry \"Durango...\" is left out because its full name is not printed.",
+  "verified": {
+    "billings": 188,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

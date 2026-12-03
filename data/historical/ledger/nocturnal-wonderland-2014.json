@@ -1,0 +1,37 @@
+{
+  "id": "nocturnal-wonderland-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmlife.com",
+    "url": "https://edmlife.com/insomniac-announces-nocturnal-wonderland-line-tickets-sale-now/",
+    "title": "Insomniac Announces Nocturnal Wonderland Lineup – Tickets On Sale Now!",
+    "publisher": "EDM Life",
+    "published": "2014-08-03",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "fc0f9e36d04cdb3e5d64661d4b7afd85c3596ccd984d8047f6a58c0d6850dba2",
+    "bytes": 2827
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "nocturnal-wonderland",
+    "year": 2014,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2014-09-05..2014-09-06",
+    "evidence": "https://www.billboard.com/music/music-news/insomniac-nocturnal-wonderland-2014-lineup-martin-garrix-glitch-mob-flux-pavilion-among-6193500/",
+    "published": "2014-07-29"
+  },
+  "note": "The artist lineup as printed on 3 August 2014, in alphabetical order with no days or stages; later changes are not shown.",
+  "verified": {
+    "billings": 65,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

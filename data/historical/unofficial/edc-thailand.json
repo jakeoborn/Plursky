@@ -1,0 +1,24 @@
+{
+  "edc-thailand-2025": {
+    "festivalId": "edc-thailand",
+    "name": "EDC Thailand 2025",
+    "year": 2025,
+    "timezone": "Asia/Bangkok",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-01-17",
+        "Friday"
+      ],
+      [
+        "2025-01-18",
+        "Saturday"
+      ],
+      [
+        "2025-01-19",
+        "Sunday"
+      ]
+    ]
+  }
+}

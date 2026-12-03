@@ -162,5 +162,19 @@
         "Friday"
       ]
     ]
+  },
+  "day-zero-tulum-2026": {
+    "festivalId": "day-zero-tulum",
+    "name": "Day Zero Tulum 2026",
+    "year": 2026,
+    "timezone": "America/Cancun",
+    "rolloverHour": 12,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-01-10",
+        "Saturday"
+      ]
+    ]
   }
 }

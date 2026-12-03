@@ -1,0 +1,1269 @@
+{
+ "id": "ultra-europe-2026",
+ "festivalId": "ultra-europe",
+ "name": "Ultra Europe 2026",
+ "year": 2026,
+ "timezone": "Europe/Zagreb",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-07-10",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-07-11",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-07-12",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-europe-2026:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ultra-europe-2026:resistance",
+   "name": "Resistance"
+  },
+  {
+   "id": "ultra-europe-2026:umf-radio",
+   "name": "UMF Radio"
+  },
+  {
+   "id": "ultra-europe-2026:oasis",
+   "name": "Oasis"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-europe-2026:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:afrojack",
+   "name": "AFROJACK",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:halo",
+   "name": "HALŌ",
+   "key": "halo",
+   "performers": [
+    "halo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:mykris",
+   "name": "Mykris",
+   "key": "mykris",
+   "performers": [
+    "mykris"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:worship",
+   "name": "Worship",
+   "key": "worship",
+   "performers": [
+    "worship"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:vanillaz",
+   "name": "Vanillaz",
+   "key": "vanillaz",
+   "performers": [
+    "vanillaz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:bunt",
+   "name": "BUNT.",
+   "key": "bunt",
+   "performers": [
+    "bunt"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:ray-volpe-b2b-sullivan-king",
+   "name": "Ray Volpe B2B Sullivan King",
+   "key": "ray-volpe-b2b-sullivan-king",
+   "performers": [
+    "ray-volpe",
+    "sullivan-king"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:plastik-funk",
+   "name": "Plastik Funk",
+   "key": "plastik-funk",
+   "performers": [
+    "plastik-funk"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:kraundler",
+   "name": "Kraundler",
+   "key": "kraundler",
+   "performers": [
+    "kraundler"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:camelphat",
+   "name": "CamelPhat",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:deer-jade",
+   "name": "Deer Jade",
+   "key": "deer-jade",
+   "performers": [
+    "deer-jade"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:dj-jock",
+   "name": "DJ Jock",
+   "key": "dj-jock",
+   "performers": [
+    "dj-jock"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:ben-sterling",
+   "name": "Ben Sterling",
+   "key": "ben-sterling",
+   "performers": [
+    "ben-sterling"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:malone-morez",
+   "name": "Malóne Morez",
+   "key": "malone-morez",
+   "performers": [
+    "malone-morez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:shipe",
+   "name": "Shipe",
+   "key": "shipe",
+   "performers": [
+    "shipe"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:nico-moreno",
+   "name": "Nico Moreno",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:will-atkinson",
+   "name": "Will Atkinson",
+   "key": "will-atkinson",
+   "performers": [
+    "will-atkinson"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:tomo-in-der-muhlen",
+   "name": "Tomo in der Mühlen",
+   "key": "tomo-in-der-muhlen",
+   "performers": [
+    "tomo-in-der-muhlen"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:resistance"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:tank",
+   "name": "Tank",
+   "key": "tank",
+   "performers": [
+    "tank"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:lia-lisse",
+   "name": "Lia Lisse",
+   "key": "lia-lisse",
+   "performers": [
+    "lia-lisse"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:vinser-b2b-jim",
+   "name": "Vinser B2B Jim",
+   "key": "vinser-b2b-jim",
+   "performers": [
+    "vinser",
+    "jim"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:yamatomaya",
+   "name": "Yamatomaya",
+   "key": "yamatomaya",
+   "performers": [
+    "yamatomaya"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:p-o-u",
+   "name": "P.O.U.",
+   "key": "p-o-u",
+   "performers": [
+    "p-o-u"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:mert-aydin",
+   "name": "Mert Aydin",
+   "key": "mert-aydin",
+   "performers": [
+    "mert-aydin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:lorenzo",
+   "name": "Lorenzo",
+   "key": "lorenzo",
+   "performers": [
+    "lorenzo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:mike-and-me",
+   "name": "Mike & Me",
+   "key": "mike-and-me",
+   "performers": [
+    "mike-and-me"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:block-and-crown",
+   "name": "Block & Crown",
+   "key": "block-and-crown",
+   "performers": [
+    "block-and-crown"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:twoface",
+   "name": "TwoFace",
+   "key": "twoface",
+   "performers": [
+    "twoface"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:niles-van-zandt",
+   "name": "Niles Van Zandt",
+   "key": "niles-van-zandt",
+   "performers": [
+    "niles-van-zandt"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:d-lacrux",
+   "name": "D.Lacrux",
+   "key": "d-lacrux",
+   "performers": [
+    "d-lacrux"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:casper-yu-b2b-jetegg",
+   "name": "Casper Yu B2B Jetegg",
+   "key": "casper-yu-b2b-jetegg",
+   "performers": [
+    "casper-yu",
+    "jetegg"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:yaksa",
+   "name": "Yaksa",
+   "key": "yaksa",
+   "performers": [
+    "yaksa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:ale-basciano-b2b-marco-ninni",
+   "name": "Ale Basciano B2B Marco Ninni",
+   "key": "ale-basciano-b2b-marco-ninni",
+   "performers": [
+    "ale-basciano",
+    "marco-ninni"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:dj-tora",
+   "name": "DJ Tora",
+   "key": "dj-tora",
+   "performers": [
+    "dj-tora"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:mike-bond",
+   "name": "Mike Bond",
+   "key": "mike-bond",
+   "performers": [
+    "mike-bond"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:rester",
+   "name": "Rester",
+   "key": "rester",
+   "performers": [
+    "rester"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:wrex",
+   "name": "Wrex",
+   "key": "wrex",
+   "performers": [
+    "wrex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:seanxxx",
+   "name": "Seanxxx",
+   "key": "seanxxx",
+   "performers": [
+    "seanxxx"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:dj-mii",
+   "name": "DJ MII",
+   "key": "dj-mii",
+   "performers": [
+    "dj-mii"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:kevu",
+   "name": "Kevu",
+   "key": "kevu",
+   "performers": [
+    "kevu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:hrt",
+   "name": "HRT",
+   "key": "hrt",
+   "performers": [
+    "hrt"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:carlom-b2b-arinno",
+   "name": "Carlom B2B Arinno",
+   "key": "carlom-b2b-arinno",
+   "performers": [
+    "carlom",
+    "arinno"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:pette",
+   "name": "Pette",
+   "key": "pette",
+   "performers": [
+    "pette"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:manuals",
+   "name": "Manuals",
+   "key": "manuals",
+   "performers": [
+    "manuals"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:jowaves",
+   "name": "Jowaves",
+   "key": "jowaves",
+   "performers": [
+    "jowaves"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:wags",
+   "name": "Wags",
+   "key": "wags",
+   "performers": [
+    "wags"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:joe2shine",
+   "name": "Joe2Shine",
+   "key": "joe2shine",
+   "performers": [
+    "joe2shine"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:cliff-van-delort",
+   "name": "Cliff Van Delort",
+   "key": "cliff-van-delort",
+   "performers": [
+    "cliff-van-delort"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:umf-radio"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:simo-and-franz",
+   "name": "Simo & Franz",
+   "key": "simo-and-franz",
+   "performers": [
+    "simo-and-franz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:naems-b2b-maski-and-banga",
+   "name": "Naems B2B Maski & Banga",
+   "key": "naems-b2b-maski-and-banga",
+   "performers": [
+    "naems",
+    "maski-and-banga"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:jay-p",
+   "name": "Jay P",
+   "key": "jay-p",
+   "performers": [
+    "jay-p"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:matt",
+   "name": "Matt",
+   "key": "matt",
+   "performers": [
+    "matt"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:ryan-nogar",
+   "name": "Ryan Nogar",
+   "key": "ryan-nogar",
+   "performers": [
+    "ryan-nogar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:looka",
+   "name": "Looka",
+   "key": "looka",
+   "performers": [
+    "looka"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:semerene",
+   "name": "Semerene",
+   "key": "semerene",
+   "performers": [
+    "semerene"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:badvice",
+   "name": "Badvice",
+   "key": "badvice",
+   "performers": [
+    "badvice"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:saberz",
+   "name": "Saberz",
+   "key": "saberz",
+   "performers": [
+    "saberz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:frank-jez",
+   "name": "Frank Jez",
+   "key": "frank-jez",
+   "performers": [
+    "frank-jez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:evan-pierini-b2b-sean-park",
+   "name": "Evan Pierini B2B Sean Park",
+   "key": "evan-pierini-b2b-sean-park",
+   "performers": [
+    "evan-pierini",
+    "sean-park"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:azooland",
+   "name": "Azooland",
+   "key": "azooland",
+   "performers": [
+    "azooland"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:seb-c",
+   "name": "Seb C",
+   "key": "seb-c",
+   "performers": [
+    "seb-c"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:alex-pizzuti",
+   "name": "Alex Pizzuti",
+   "key": "alex-pizzuti",
+   "performers": [
+    "alex-pizzuti"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:madism",
+   "name": "Madism",
+   "key": "madism",
+   "performers": [
+    "madism"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:charles-b",
+   "name": "Charles B",
+   "key": "charles-b",
+   "performers": [
+    "charles-b"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:meaghan",
+   "name": "Meaghan",
+   "key": "meaghan",
+   "performers": [
+    "meaghan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:cirillo-jr",
+   "name": "Cirillo Jr.",
+   "key": "cirillo-jr",
+   "performers": [
+    "cirillo-jr"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2026:mandas",
+   "name": "Mandas",
+   "key": "mandas",
+   "performers": [
+    "mandas"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "ultra-europe-2026:oasis"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "croatiaunscripted.com",
+   "url": "https://croatiaunscripted.com/ultra-europe-2026-lineup/",
+   "title": "Ultra Europe 2026 Lineup: Running Order, Set Times and Timetable",
+   "publisher": "Croatia Unscripted",
+   "published": "2026-07-05",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "687cedd62ce48c610018dc508d682ff1d587f9459b72edc01766e6ecf0f96095",
+   "bytes": 5741
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://croatiaunscripted.com/ultra-europe-2026-lineup/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "687cedd62ce48c610018dc508d682ff1d587f9459b72edc01766e6ecf0f96095"
+   }
+  ]
+ }
+}

@@ -1,0 +1,838 @@
+{
+ "id": "hard-summer-2021",
+ "festivalId": "hard-summer",
+ "name": "HARD Summer 2021",
+ "year": 2021,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-07-31",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2021-08-01",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "hard-summer-2021:2-chainz",
+   "name": "2 Chainz",
+   "key": "2-chainz",
+   "performers": [
+    "2-chainz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:2-deep",
+   "name": "2 DEEP",
+   "key": "2-deep",
+   "performers": [
+    "2-deep"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:1788-l",
+   "name": "1788-L",
+   "key": "1788-l",
+   "performers": [
+    "1788-l"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:not",
+   "name": "$NOT",
+   "key": "not",
+   "performers": [
+    "not"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:a-track",
+   "name": "A-Track",
+   "key": "a-track",
+   "performers": [
+    "a-track"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:anabel-englund",
+   "name": "Anabel Englund",
+   "key": "anabel-englund",
+   "performers": [
+    "anabel-englund"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:ardalan",
+   "name": "Ardalan",
+   "key": "ardalan",
+   "performers": [
+    "ardalan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:arius",
+   "name": "Arius",
+   "key": "arius",
+   "performers": [
+    "arius"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:austin-millz",
+   "name": "Austin Millz",
+   "key": "austin-millz",
+   "performers": [
+    "austin-millz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:bad-boys-club-cray-gg-magree",
+   "name": "Bad Boys Club (CRAY + GG Magree)",
+   "key": "bad-boys-club-cray-gg-magree",
+   "performers": [
+    "bad-boys-club-cray-gg-magree"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:benda",
+   "name": "Benda",
+   "key": "benda",
+   "performers": [
+    "benda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:biicla",
+   "name": "Biicla",
+   "key": "biicla",
+   "performers": [
+    "biicla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:bijou",
+   "name": "BIJOU",
+   "key": "bijou",
+   "performers": [
+    "bijou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:bleep-bloop",
+   "name": "Bleep Bloop",
+   "key": "bleep-bloop",
+   "performers": [
+    "bleep-bloop"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:blunts-and-blondes",
+   "name": "Blunts & Blondes",
+   "key": "blunts-and-blondes",
+   "performers": [
+    "blunts-and-blondes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:born-dirty",
+   "name": "Born Dirty",
+   "key": "born-dirty",
+   "performers": [
+    "born-dirty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:cam-girl",
+   "name": "Cam Girl",
+   "key": "cam-girl",
+   "performers": [
+    "cam-girl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:capozzi",
+   "name": "Capozzi",
+   "key": "capozzi",
+   "performers": [
+    "capozzi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:cassian",
+   "name": "Cassian",
+   "key": "cassian",
+   "performers": [
+    "cassian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:charlesthefirst",
+   "name": "CharlestheFirst",
+   "key": "charlesthefirst",
+   "performers": [
+    "charlesthefirst"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:craze",
+   "name": "Craze",
+   "key": "craze",
+   "performers": [
+    "craze"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:dack-janiels",
+   "name": "Dack Janiels",
+   "key": "dack-janiels",
+   "performers": [
+    "dack-janiels"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:dials",
+   "name": "DIALS",
+   "key": "dials",
+   "performers": [
+    "dials"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:dj-scheme",
+   "name": "DJ Scheme",
+   "key": "dj-scheme",
+   "performers": [
+    "dj-scheme"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:dj-snake-b2b-malaa",
+   "name": "DJ Snake b2b MALAA",
+   "key": "dj-snake-b2b-malaa",
+   "performers": [
+    "dj-snake",
+    "malaa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:don-toliver",
+   "name": "Don Toliver",
+   "key": "don-toliver",
+   "performers": [
+    "don-toliver"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:drezo",
+   "name": "Drezo",
+   "key": "drezo",
+   "performers": [
+    "drezo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:ekali",
+   "name": "Ekali",
+   "key": "ekali",
+   "performers": [
+    "ekali"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:elohim",
+   "name": "Elohim",
+   "key": "elohim",
+   "performers": [
+    "elohim"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:future",
+   "name": "Future",
+   "key": "future",
+   "performers": [
+    "future"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:g-jones-b2b-eprom",
+   "name": "G Jones b2b EPROM",
+   "key": "g-jones-b2b-eprom",
+   "performers": [
+    "g-jones",
+    "eprom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:godlands",
+   "name": "Godlands",
+   "key": "godlands",
+   "performers": [
+    "godlands"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:hekler",
+   "name": "Hekler",
+   "key": "hekler",
+   "performers": [
+    "hekler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:hex-cougar",
+   "name": "Hex Cougar",
+   "key": "hex-cougar",
+   "performers": [
+    "hex-cougar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:holly",
+   "name": "HOLLY",
+   "key": "holly",
+   "performers": [
+    "holly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:hulk-gang-valentino-khan-4b",
+   "name": "Hulk Gang {Valentino Khan + 4B}",
+   "key": "hulk-gang-valentino-khan-4b",
+   "performers": [
+    "hulk-gang-valentino-khan-4b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:iann-dior",
+   "name": "Iann Dior",
+   "key": "iann-dior",
+   "performers": [
+    "iann-dior"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:jauz",
+   "name": "JAUZ",
+   "key": "jauz",
+   "performers": [
+    "jauz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:joyryde",
+   "name": "JOYRYDE",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:k-d",
+   "name": "k?d",
+   "key": "k-d",
+   "performers": [
+    "k-d"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:lee-foss",
+   "name": "Lee Foss",
+   "key": "lee-foss",
+   "performers": [
+    "lee-foss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:lick",
+   "name": "Lick",
+   "key": "lick",
+   "performers": [
+    "lick"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:lil-durk",
+   "name": "Lil Durk",
+   "key": "lil-durk",
+   "performers": [
+    "lil-durk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:lisbona-sisters",
+   "name": "Lisbona Sisters",
+   "key": "lisbona-sisters",
+   "performers": [
+    "lisbona-sisters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:lucati",
+   "name": "Lucati",
+   "key": "lucati",
+   "performers": [
+    "lucati"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:manila-killa",
+   "name": "Manila Killa",
+   "key": "manila-killa",
+   "performers": [
+    "manila-killa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:mario-judah",
+   "name": "Mario Judah",
+   "key": "mario-judah",
+   "performers": [
+    "mario-judah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:monoky",
+   "name": "MONOKY",
+   "key": "monoky",
+   "performers": [
+    "monoky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:mr-carmack",
+   "name": "MR CARMACK",
+   "key": "mr-carmack",
+   "performers": [
+    "mr-carmack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:nina-las-vegas",
+   "name": "Nina Las Vegas",
+   "key": "nina-las-vegas",
+   "performers": [
+    "nina-las-vegas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:nitepunk",
+   "name": "Nitepunk",
+   "key": "nitepunk",
+   "performers": [
+    "nitepunk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:nitti-gritti-b2b-wuki",
+   "name": "Nitti Gritti b2b Wuki",
+   "key": "nitti-gritti-b2b-wuki",
+   "performers": [
+    "nitti-gritti",
+    "wuki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:noizu",
+   "name": "Noizu",
+   "key": "noizu",
+   "performers": [
+    "noizu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:nostalgix",
+   "name": "Nostalgix",
+   "key": "nostalgix",
+   "performers": [
+    "nostalgix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:partiboi69",
+   "name": "Partiboi69",
+   "key": "partiboi69",
+   "performers": [
+    "partiboi69"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:phantoms",
+   "name": "Phantoms",
+   "key": "phantoms",
+   "performers": [
+    "phantoms"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:prospa",
+   "name": "Prospa",
+   "key": "prospa",
+   "performers": [
+    "prospa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:ranger-trucco",
+   "name": "Ranger Trucco",
+   "key": "ranger-trucco",
+   "performers": [
+    "ranger-trucco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:ravell",
+   "name": "Ravell",
+   "key": "ravell",
+   "performers": [
+    "ravell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:rezz",
+   "name": "REZZ",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:rl-grime-b2b-baauer",
+   "name": "RL Grime b2b Baauer",
+   "key": "rl-grime-b2b-baauer",
+   "performers": [
+    "rl-grime",
+    "baauer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:rubi-rose",
+   "name": "Rubi Rose",
+   "key": "rubi-rose",
+   "performers": [
+    "rubi-rose"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:sage-armstrong",
+   "name": "Sage Armstrong",
+   "key": "sage-armstrong",
+   "performers": [
+    "sage-armstrong"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:saymyname",
+   "name": "SAYMYNAME",
+   "key": "saymyname",
+   "performers": [
+    "saymyname"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:schade",
+   "name": "Schade",
+   "key": "schade",
+   "performers": [
+    "schade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:sippy",
+   "name": "SIPPY",
+   "key": "sippy",
+   "performers": [
+    "sippy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:skream-old-skool-dubstep-set",
+   "name": "SKREAM! (Old Skool Dubstep Set)",
+   "key": "skream-old-skool-dubstep-set",
+   "performers": [
+    "skream-old-skool-dubstep-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:slushii",
+   "name": "Slushii",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:softest-hard",
+   "name": "Softest Hard",
+   "key": "softest-hard",
+   "performers": [
+    "softest-hard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:solardo",
+   "name": "Solardo",
+   "key": "solardo",
+   "performers": [
+    "solardo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:soul-clap",
+   "name": "Soul Clap",
+   "key": "soul-clap",
+   "performers": [
+    "soul-clap"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:thee-mike-b",
+   "name": "Thee Mike B",
+   "key": "thee-mike-b",
+   "performers": [
+    "thee-mike-b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:tynan",
+   "name": "TYNAN",
+   "key": "tynan",
+   "performers": [
+    "tynan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:virtual-riot",
+   "name": "Virtual Riot",
+   "key": "virtual-riot",
+   "performers": [
+    "virtual-riot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:vnssa",
+   "name": "VNSSA",
+   "key": "vnssa",
+   "performers": [
+    "vnssa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:walker-and-royce",
+   "name": "Walker & Royce",
+   "key": "walker-and-royce",
+   "performers": [
+    "walker-and-royce"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:wax-motif",
+   "name": "Wax Motif",
+   "key": "wax-motif",
+   "performers": [
+    "wax-motif"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:whipped-cream",
+   "name": "WHIPPED CREAM",
+   "key": "whipped-cream",
+   "performers": [
+    "whipped-cream"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:yultron",
+   "name": "Yultron",
+   "key": "yultron",
+   "performers": [
+    "yultron"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "hard-summer-2021:zia",
+   "name": "ZíA",
+   "key": "zia",
+   "performers": [
+    "zia"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2021/03/30/hard-summer-music-festival-2021-lineup/",
+   "title": "HARD Summer Drops Insane Lineup for 2021 Edition",
+   "publisher": "EDM Identity",
+   "published": "2021-03-30",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "280298618f29804ee136df4a2b23951d5d1f68f287cf82607ec76ee9aec91e01",
+   "bytes": 4087
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2021/03/30/hard-summer-music-festival-2021-lineup/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "280298618f29804ee136df4a2b23951d5d1f68f287cf82607ec76ee9aec91e01"
+   }
+  ]
+ }
+}

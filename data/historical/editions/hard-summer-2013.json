@@ -1,0 +1,791 @@
+{
+ "id": "hard-summer-2013",
+ "festivalId": "hard-summer",
+ "name": "HARD Summer 2013",
+ "year": 2013,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-08-03",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2013-08-04",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "hard-summer-2013:knife-party",
+   "name": "KNIFE PARTY",
+   "key": "knife-party",
+   "performers": [
+    "knife-party"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:duck-sauce",
+   "name": "DUCK SAUCE",
+   "key": "duck-sauce",
+   "performers": [
+    "duck-sauce"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:dog-blood",
+   "name": "DOG BLOOD",
+   "key": "dog-blood",
+   "performers": [
+    "dog-blood"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:flux-pavilion",
+   "name": "FLUX PAVILION",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:flying-lotus",
+   "name": "FLYING LOTUS",
+   "key": "flying-lotus",
+   "performers": [
+    "flying-lotus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:2-chainz",
+   "name": "2 CHAINZ",
+   "key": "2-chainz",
+   "performers": [
+    "2-chainz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:sbtrkt-dj-set",
+   "name": "SBTRKT (DJ SET)",
+   "key": "sbtrkt-dj-set",
+   "performers": [
+    "sbtrkt-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:disclosure",
+   "name": "DISCLOSURE",
+   "key": "disclosure",
+   "performers": [
+    "disclosure"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:tnght",
+   "name": "TNGHT",
+   "key": "tnght",
+   "performers": [
+    "tnght"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:tommy-trash",
+   "name": "TOMMY TRASH",
+   "key": "tommy-trash",
+   "performers": [
+    "tommy-trash"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:kill-the-noise",
+   "name": "KILL THE NOISE",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:rl-grime",
+   "name": "RL GRIME",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:just-blaze",
+   "name": "JUST BLAZE",
+   "key": "just-blaze",
+   "performers": [
+    "just-blaze"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:alvin-risk",
+   "name": "ALVIN RISK",
+   "key": "alvin-risk",
+   "performers": [
+    "alvin-risk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:destructo",
+   "name": "DESTRUCTO",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:julio-bashmore",
+   "name": "JULIO BASHMORE",
+   "key": "julio-bashmore",
+   "performers": [
+    "julio-bashmore"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:oliver",
+   "name": "OLIVER",
+   "key": "oliver",
+   "performers": [
+    "oliver"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:duke-dumont",
+   "name": "DUKE DUMONT",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:xxyyxx",
+   "name": "XXYYXX",
+   "key": "xxyyxx",
+   "performers": [
+    "xxyyxx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:tjr",
+   "name": "TJR",
+   "key": "tjr",
+   "performers": [
+    "tjr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:alex-metric",
+   "name": "ALEX METRIC",
+   "key": "alex-metric",
+   "performers": [
+    "alex-metric"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:ryan-hemsworth",
+   "name": "RYAN HEMSWORTH",
+   "key": "ryan-hemsworth",
+   "performers": [
+    "ryan-hemsworth"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:bondax",
+   "name": "BONDAX",
+   "key": "bondax",
+   "performers": [
+    "bondax"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:keys-n-krates",
+   "name": "KEYS N’ KRATES",
+   "key": "keys-n-krates",
+   "performers": [
+    "keys-n-krates"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:green-lantern",
+   "name": "GREEN LANTERN",
+   "key": "green-lantern",
+   "performers": [
+    "green-lantern"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:daniel-avery",
+   "name": "DANIEL AVERY",
+   "key": "daniel-avery",
+   "performers": [
+    "daniel-avery"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:phil-kieran",
+   "name": "PHIL KIERAN",
+   "key": "phil-kieran",
+   "performers": [
+    "phil-kieran"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:jerome-lol",
+   "name": "JEROME LOL",
+   "key": "jerome-lol",
+   "performers": [
+    "jerome-lol"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:samo-sound-boy",
+   "name": "SAMO SOUND BOY",
+   "key": "samo-sound-boy",
+   "performers": [
+    "samo-sound-boy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:justice-dj-set",
+   "name": "JUSTICE (DJ SET)",
+   "key": "justice-dj-set",
+   "performers": [
+    "justice-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:bassnectar",
+   "name": "BASSNECTAR",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:empire-of-the-sun",
+   "name": "EMPIRE OF THE SUN",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:zedd",
+   "name": "ZEDD",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:crystal-castles",
+   "name": "CRYSTAL CASTLES",
+   "key": "crystal-castles",
+   "performers": [
+    "crystal-castles"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:baauer",
+   "name": "BAAUER",
+   "key": "baauer",
+   "performers": [
+    "baauer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:dillon-francis",
+   "name": "DILLON FRANCIS",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:azealia-banks",
+   "name": "AZEALIA BANKS",
+   "key": "azealia-banks",
+   "performers": [
+    "azealia-banks"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:flosstradamus",
+   "name": "FLOSSTRADAMUS",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:gesaffelstein",
+   "name": "GESAFFELSTEIN",
+   "key": "gesaffelstein",
+   "performers": [
+    "gesaffelstein"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:mr-oizo",
+   "name": "MR. OIZO",
+   "key": "mr-oizo",
+   "performers": [
+    "mr-oizo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:busy-p",
+   "name": "BUSY P",
+   "key": "busy-p",
+   "performers": [
+    "busy-p"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:claude-vonstroke",
+   "name": "CLAUDE VONSTROKE",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:breakbot",
+   "name": "BREAKBOT",
+   "key": "breakbot",
+   "performers": [
+    "breakbot"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:brodinski",
+   "name": "BRODINSKI",
+   "key": "brodinski",
+   "performers": [
+    "brodinski"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:clockwork",
+   "name": "CLOCKWORK",
+   "key": "clockwork",
+   "performers": [
+    "clockwork"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:rudimental-live",
+   "name": "RUDIMENTAL (LIVE)",
+   "key": "rudimental-live",
+   "performers": [
+    "rudimental-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:justin-martin",
+   "name": "JUSTIN MARTIN",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:eats-everything",
+   "name": "EATS EVERYTHING",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:paper-diamond",
+   "name": "PAPER DIAMOND",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:j-phlip",
+   "name": "J. PHLIP",
+   "key": "j-phlip",
+   "performers": [
+    "j-phlip"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:french-fries",
+   "name": "FRENCH FRIES",
+   "key": "french-fries",
+   "performers": [
+    "french-fries"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:feadz",
+   "name": "FEADZ",
+   "key": "feadz",
+   "performers": [
+    "feadz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:so-me",
+   "name": "SO ME",
+   "key": "so-me",
+   "performers": [
+    "so-me"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:gorgon-city",
+   "name": "GORGON CITY",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:justin-jay",
+   "name": "JUSTIN JAY",
+   "key": "justin-jay",
+   "performers": [
+    "justin-jay"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "hard-summer-2013:gladiator",
+   "name": "GLADIATOR",
+   "key": "gladiator",
+   "performers": [
+    "gladiator"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dancingastronaut.com",
+   "url": "https://dancingastronaut.com/2013/04/hard-summer-2013-announces-its-lineup-this-post-contains-dogs/",
+   "title": "HARD Summer 2013 announces its lineup, may contain puppies",
+   "publisher": "Dancing Astronaut",
+   "published": "2013-04-23",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "f106473b779356fd64b79a880183f81eaf87609d77b0d70f31ed5cde304d2e4c",
+   "bytes": 2096
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://dancingastronaut.com/2013/04/hard-summer-2013-announces-its-lineup-this-post-contains-dogs/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "f106473b779356fd64b79a880183f81eaf87609d77b0d70f31ed5cde304d2e4c"
+   }
+  ]
+ }
+}

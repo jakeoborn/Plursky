@@ -1,0 +1,674 @@
+{
+ "id": "suenos-2026",
+ "festivalId": "suenos",
+ "name": "Sueños Music Festival 2026",
+ "year": 2026,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-05-23",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2026-05-24",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "suenos-2026:j-balvin",
+   "name": "J Balvin",
+   "key": "j-balvin",
+   "performers": [
+    "j-balvin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:kali-uchis",
+   "name": "Kali Uchis",
+   "key": "kali-uchis",
+   "performers": [
+    "kali-uchis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:danny-ocean",
+   "name": "Danny Ocean",
+   "key": "danny-ocean",
+   "performers": [
+    "danny-ocean"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:manuel-turizo",
+   "name": "Manuel Turizo",
+   "key": "manuel-turizo",
+   "performers": [
+    "manuel-turizo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:tito-el-bambino",
+   "name": "Tito El Bambino",
+   "key": "tito-el-bambino",
+   "performers": [
+    "tito-el-bambino"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:paulo-londra",
+   "name": "Paulo Londra",
+   "key": "paulo-londra",
+   "performers": [
+    "paulo-londra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:de-la-rose",
+   "name": "De La Rose",
+   "key": "de-la-rose",
+   "performers": [
+    "de-la-rose"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:elena-rose",
+   "name": "Elena Rose",
+   "key": "elena-rose",
+   "performers": [
+    "elena-rose"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:el-bogueto",
+   "name": "El Bogueto",
+   "key": "el-bogueto",
+   "performers": [
+    "el-bogueto"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:easykid",
+   "name": "EasyKid",
+   "key": "easykid",
+   "performers": [
+    "easykid"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:roz",
+   "name": "ROZ",
+   "key": "roz",
+   "performers": [
+    "roz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:pedro-sampaio",
+   "name": "Pedro Sampaio",
+   "key": "pedro-sampaio",
+   "performers": [
+    "pedro-sampaio"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:juos",
+   "name": "Juos",
+   "key": "juos",
+   "performers": [
+    "juos"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:los-kbros",
+   "name": "Los Kbros",
+   "key": "los-kbros",
+   "performers": [
+    "los-kbros"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:chan",
+   "name": "Chan",
+   "key": "chan",
+   "performers": [
+    "chan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:los-picudos",
+   "name": "Los Picudos",
+   "key": "los-picudos",
+   "performers": [
+    "los-picudos"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:los-coroneles",
+   "name": "Los Coroneles",
+   "key": "los-coroneles",
+   "performers": [
+    "los-coroneles"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:los-preferidos-del-valle",
+   "name": "Los Preferidos del Valle",
+   "key": "los-preferidos-del-valle",
+   "performers": [
+    "los-preferidos-del-valle"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:dynamiqo",
+   "name": "Dynamiqo",
+   "key": "dynamiqo",
+   "performers": [
+    "dynamiqo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:dj-miriam",
+   "name": "DJ Miriam",
+   "key": "dj-miriam",
+   "performers": [
+    "dj-miriam"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:orozco",
+   "name": "Orozco",
+   "key": "orozco",
+   "performers": [
+    "orozco"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:banda-la-enkantadora",
+   "name": "Banda La Enkantadora",
+   "key": "banda-la-enkantadora",
+   "performers": [
+    "banda-la-enkantadora"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:dj-smirf",
+   "name": "DJ Smirf",
+   "key": "dj-smirf",
+   "performers": [
+    "dj-smirf"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:j-santos",
+   "name": "J Santos",
+   "key": "j-santos",
+   "performers": [
+    "j-santos"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:fuerza-regida",
+   "name": "Fuerza Regida",
+   "key": "fuerza-regida",
+   "performers": [
+    "fuerza-regida"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:yandel-sinfonico",
+   "name": "Yandel (Sinfónico)",
+   "key": "yandel-sinfonico",
+   "performers": [
+    "yandel-sinfonico"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:ryan-castro",
+   "name": "Ryan Castro",
+   "key": "ryan-castro",
+   "performers": [
+    "ryan-castro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:chino-pacas",
+   "name": "Chino Pacas",
+   "key": "chino-pacas",
+   "performers": [
+    "chino-pacas"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:tokischa",
+   "name": "Tokischa",
+   "key": "tokischa",
+   "performers": [
+    "tokischa"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:alexis-y-fido",
+   "name": "Alexis y Fido",
+   "key": "alexis-y-fido",
+   "performers": [
+    "alexis-y-fido"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:yeri-mua",
+   "name": "Yeri Mua",
+   "key": "yeri-mua",
+   "performers": [
+    "yeri-mua"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:kane-rodriguez",
+   "name": "Kane Rodriguez",
+   "key": "kane-rodriguez",
+   "performers": [
+    "kane-rodriguez"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:omar-camacho",
+   "name": "Omar Camacho",
+   "key": "omar-camacho",
+   "performers": [
+    "omar-camacho"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:bolo",
+   "name": "Bolo",
+   "key": "bolo",
+   "performers": [
+    "bolo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:cachirula-and-loojan",
+   "name": "Cachirula & Loojan",
+   "key": "cachirula-and-loojan",
+   "performers": [
+    "cachirula-and-loojan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:rayburger",
+   "name": "Rayburger",
+   "key": "rayburger",
+   "performers": [
+    "rayburger"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:close-friends-only",
+   "name": "Close Friends Only",
+   "key": "close-friends-only",
+   "performers": [
+    "close-friends-only"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:lemanz",
+   "name": "Lemanz",
+   "key": "lemanz",
+   "performers": [
+    "lemanz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:freddy-fresco",
+   "name": "Freddy Fresco",
+   "key": "freddy-fresco",
+   "performers": [
+    "freddy-fresco"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:los-de-la-homan",
+   "name": "Los de La Homan",
+   "key": "los-de-la-homan",
+   "performers": [
+    "los-de-la-homan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:vanguardia",
+   "name": "Vanguardia",
+   "key": "vanguardia",
+   "performers": [
+    "vanguardia"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:vagos-de-hp",
+   "name": "Vagos de HP",
+   "key": "vagos-de-hp",
+   "performers": [
+    "vagos-de-hp"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:las-bompleneras",
+   "name": "Las Bompleneras",
+   "key": "las-bompleneras",
+   "performers": [
+    "las-bompleneras"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:banda-penasco-de-zacatecas",
+   "name": "Banda Peñasco de Zacatecas",
+   "key": "banda-penasco-de-zacatecas",
+   "performers": [
+    "banda-penasco-de-zacatecas"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:dj-drip",
+   "name": "DJ Drip",
+   "key": "dj-drip",
+   "performers": [
+    "dj-drip"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:dj-chava",
+   "name": "DJ Chava",
+   "key": "dj-chava",
+   "performers": [
+    "dj-chava"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "suenos-2026:los-tucanes-de-tijuana",
+   "name": "Los Tucanes de Tijuana",
+   "key": "los-tucanes-de-tijuana",
+   "performers": [
+    "los-tucanes-de-tijuana"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "telemundochicago.com",
+   "url": "https://www.telemundochicago.com/entretenimiento/festival-suenos-cierre-calles-horarios/2631076/",
+   "title": "Festival Sueños 2026: cierre de calles, artistas y más – Telemundo Chicago",
+   "publisher": "Telemundo Chicago",
+   "published": "2026-05-21",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "7c98e9ac859c20be57fce05553e35ad3ac4d83eb52ac690ab181a5db5d3303cb",
+   "bytes": 2516
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.telemundochicago.com/entretenimiento/festival-suenos-cierre-calles-horarios/2631076/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "7c98e9ac859c20be57fce05553e35ad3ac4d83eb52ac690ab181a5db5d3303cb"
+   }
+  ]
+ }
+}

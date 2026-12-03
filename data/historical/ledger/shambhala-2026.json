@@ -1,0 +1,44 @@
+{
+  "id": "shambhala-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmmaniac.com",
+    "url": "https://edmmaniac.com/festival-report-card-shambhala-music-festival-2026/",
+    "title": "Festival Report Card: Shambhala Music Festival 2026",
+    "publisher": "EDM Maniac",
+    "published": "2026-08-07",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "cde920c7a6ba26aa6142bd2dca1468f7413a8045966358997083e5e1ef0a759c",
+    "bytes": 7690
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "shambhala",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-07-24..2026-07-27",
+    "evidence": "https://rcmp.ca/en/bc/bchp/news/2026/08/4355598",
+    "published": "2026-08-04"
+  },
+  "note": "EDM Maniac's review, published two weeks after the festival, names the sets it describes stage by stage but gives a day for only a few, so the edition is undated; Shambhala's resident DJs it names without a stage are listed with none, and a B2B it prints with a misspelt name (\"The Brother’s Macklovitch\") is left out. The rest of the lineup is not shown.",
+  "verified": {
+    "billings": 87,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "AMP",
+    "Living Room",
+    "Pagoda",
+    "Fractal Forest",
+    "Village",
+    "Grove"
+  ],
+  "dropped": []
+}

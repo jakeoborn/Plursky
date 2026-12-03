@@ -1,0 +1,48 @@
+{
+  "id": "time-warp-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mannheim24.de",
+    "url": "https://www.mannheim24.de/mannheim/maimarkthalle-gelaende-time-warp-techno-house-besucher-rnv-infos-termin-floors-94210139.html",
+    "title": "Time Warp 2026 in Mannheim – alle Infos zum Mega-Event",
+    "publisher": "MANNHEIM24",
+    "published": "2026-03-19",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "fec565955bc19bfa170c0d512089d63c3cccee9d80cafcf7131cb0128e1d4d25",
+    "bytes": 2514
+  },
+  "printed": {
+    "days": {
+      "1": "Samstag (21. März)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "time-warp",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-03-21..2026-03-22",
+    "evidence": "https://www.presseportal.de/blaulicht/pm/14915/6241830",
+    "published": "2026-03-23"
+  },
+  "note": "A Mannheim local news site listing the lineup floor by floor two days before the one-night event (Saturday evening into Sunday afternoon); later changes are not shown, and some names are spelled as the site printed them (Marron, Ogazon, Cloe Caillet).",
+  "emptyDays": [
+    "2026-03-22"
+  ],
+  "verified": {
+    "billings": 37,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4",
+    "Floor 5"
+  ],
+  "dropped": []
+}

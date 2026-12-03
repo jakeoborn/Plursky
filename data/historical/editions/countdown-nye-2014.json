@@ -1,0 +1,100 @@
+{
+ "id": "countdown-nye-2014",
+ "festivalId": "countdown-nye",
+ "name": "Countdown NYE 2014",
+ "year": 2014,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-12-31",
+   "label": "Wednesday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "countdown-nye-2014:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
+   "performers": [
+    "bingo-players"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "countdown-nye-2014:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "countdown-nye-2014:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "countdown-nye-2014:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "countdown-nye-2014:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "countdown-nye-2014:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "thissongslaps.com",
+   "url": "https://www.thissongslaps.com/2014/12/set-times-maps-insomniacs/",
+   "title": "Maps and Set Times Announced for Insomniac's #CountdownNYE and White Wonderland",
+   "publisher": "This Song Slaps",
+   "published": "2014-12-30",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "0e5251be0a91e7932cb503ef62edc966cf37fb29f9d87c48e6870498826aaa83",
+   "bytes": 1605
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.thissongslaps.com/2014/12/set-times-maps-insomniacs/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "0e5251be0a91e7932cb503ef62edc966cf37fb29f9d87c48e6870498826aaa83"
+   }
+  ]
+ }
+}
