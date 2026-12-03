@@ -9842,6 +9842,37 @@
    }
   },
   {
+   "id": "forbidden-kingdom-2026",
+   "festivalId": "forbidden-kingdom",
+   "festivalName": "Forbidden Kingdom",
+   "name": "Forbidden Kingdom 2026",
+   "year": 2026,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "orlandoshine.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-04-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2026-04-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 64,
+    "sets": 0
+   }
+  },
+  {
    "id": "forbidden-kingdom-2025",
    "festivalId": "forbidden-kingdom",
    "festivalName": "Forbidden Kingdom",

@@ -1,4 +1,23 @@
 {
+  "forbidden-kingdom-2026": {
+    "festivalId": "forbidden-kingdom",
+    "name": "Forbidden Kingdom 2026",
+    "year": 2026,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2026-04-25",
+        "Saturday"
+      ],
+      [
+        "2026-04-26",
+        "Sunday"
+      ]
+    ]
+  },
   "forbidden-kingdom-2025": {
     "festivalId": "forbidden-kingdom",
     "name": "Forbidden Kingdom 2025",
