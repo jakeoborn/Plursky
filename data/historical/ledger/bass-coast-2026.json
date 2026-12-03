@@ -1,0 +1,43 @@
+{
+  "id": "bass-coast-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bass-coast-2026",
+    "title": "Bass Coast 2026 Lineup - Jul 10 - 12, 2026",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "bd18f381d5cc33e52854b5afe7b45960f8c83b6642e05bec2ea81168a2dffaf2",
+    "bytes": 2321
+  },
+  "printed": {
+    "days": {
+      "1": "Jul 10, 2026",
+      "2": "Jul 11, 2026",
+      "3": "Jul 12, 2026"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-07-10..2026-07-13",
+    "evidence": "https://exclaim.ca/music/article/special-request-bass-coast-concert-review",
+    "published": "2026-07-14"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date (none under the closing Monday, July 13); the page carries no publication date, its lineup matches the full roster announced on 2 April 2026, and later changes are not shown.",
+  "emptyDays": [
+    "2026-07-13"
+  ],
+  "verified": {
+    "billings": 136,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
