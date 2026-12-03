@@ -102,16 +102,16 @@ const POSTER_CSS = `
 .pc{position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;margin-top:14px;border-radius:18px;
   color:#fff;background:linear-gradient(162deg,${POSTER_FIELD[0]} 0%,${POSTER_FIELD[1]} 46%,${POSTER_FIELD[2]} 100%);
   box-shadow:0 0 0 1px rgba(160,176,255,.22) inset,0 14px 40px -18px rgba(6,17,79,.8)}
-.pc-beams{position:absolute;inset:-40%;z-index:-2;pointer-events:none;transform-origin:78% 22%;
-  background:conic-gradient(from 196deg at 78% 22%,transparent 0deg,
-    rgba(255,45,85,.34) 4deg,transparent 7deg,rgba(255,138,0,.30) 11deg,transparent 14deg,
-    rgba(255,212,0,.26) 18deg,transparent 21deg,rgba(61,220,132,.24) 25deg,transparent 28deg,
-    rgba(0,200,255,.30) 32deg,transparent 35deg,rgba(91,108,255,.32) 39deg,transparent 42deg,
-    rgba(198,75,255,.30) 46deg,transparent 50deg,transparent 360deg);
-  -webkit-mask-image:radial-gradient(closest-side at 78% 22%,#000 10%,rgba(0,0,0,.55) 60%,transparent 100%);
-          mask-image:radial-gradient(closest-side at 78% 22%,#000 10%,rgba(0,0,0,.55) 60%,transparent 100%)}
-.pc-arcs{position:absolute;right:-28%;top:-36%;width:100%;max-width:420px;aspect-ratio:1;z-index:-1;pointer-events:none}
-.pc-orb{position:absolute;right:12%;top:12%;width:64px;height:64px;margin:-32px -32px 0 0;border-radius:50%;z-index:-1;pointer-events:none;
+.pc-beams{position:absolute;inset:-40%;z-index:-2;pointer-events:none;transform-origin:72% 36%;
+  background:conic-gradient(from 196deg at 72% 36%,transparent 0deg,
+    rgba(255,45,85,.44) 4deg,transparent 7deg,rgba(255,138,0,.40) 11deg,transparent 14deg,
+    rgba(255,212,0,.34) 18deg,transparent 21deg,rgba(61,220,132,.32) 25deg,transparent 28deg,
+    rgba(0,200,255,.40) 32deg,transparent 35deg,rgba(91,108,255,.42) 39deg,transparent 42deg,
+    rgba(198,75,255,.40) 46deg,transparent 50deg,transparent 360deg);
+  -webkit-mask-image:radial-gradient(closest-side at 72% 36%,#000 10%,rgba(0,0,0,.55) 60%,transparent 100%);
+          mask-image:radial-gradient(closest-side at 72% 36%,#000 10%,rgba(0,0,0,.55) 60%,transparent 100%)}
+.pc-arcs{position:absolute;right:-30%;top:-18%;width:100%;max-width:420px;aspect-ratio:1;z-index:-1;pointer-events:none}
+.pc-orb{position:absolute;right:10%;top:24%;width:64px;height:64px;margin:-32px -32px 0 0;border-radius:50%;z-index:-1;pointer-events:none;
   background:radial-gradient(circle at 42% 38%,#fff 0 18%,var(--pc-acc) 46%,rgba(255,255,255,0) 72%);
   box-shadow:0 0 0 10px rgba(255,255,255,.06),0 0 0 22px rgba(255,255,255,.035),0 0 60px 18px var(--pc-glow)}
 .pc-in{position:relative;padding:14px 16px 16px}
