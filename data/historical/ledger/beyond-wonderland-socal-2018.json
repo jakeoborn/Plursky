@@ -1,0 +1,40 @@
+{
+  "id": "beyond-wonderland-socal-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2018/02/08/beyond-wonderland-socal-2018-day-lineup/",
+    "title": "Daily Lineups Released For Beyond Wonderland SoCal 2018; Single Day Tickets On Sale Today!",
+    "publisher": "EDM Identity",
+    "published": "2018-02-08",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "a657779947a508f2c4784824e349c0d7c7366f3834e13556901bb2501d934c65",
+    "bytes": 2808
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 16",
+      "2": "Saturday, March 17"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "beyond-wonderland-socal",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-03-16..2018-03-17",
+    "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
+    "published": "2026-11-04T04:47:33Z rev 1383688412"
+  },
+  "note": "The single-day lineups as released on 8 February 2018, without stages; later changes are not shown. The Discovery Project billing and the Bassrush Experience showcase, which name no act, are left out; Space Yacht is listed on both days as printed.",
+  "verified": {
+    "billings": 61,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

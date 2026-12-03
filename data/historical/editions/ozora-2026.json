@@ -1,0 +1,721 @@
+{
+ "id": "ozora-2026",
+ "festivalId": "ozora",
+ "name": "O.Z.O.R.A. Festival 2026",
+ "year": 2026,
+ "timezone": "Europe/Budapest",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-07-24",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-07-25",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-07-26",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2026-07-27",
+   "label": "Monday"
+  },
+  {
+   "day": 5,
+   "date": "2026-07-28",
+   "label": "Tuesday"
+  },
+  {
+   "day": 6,
+   "date": "2026-07-29",
+   "label": "Wednesday"
+  },
+  {
+   "day": 7,
+   "date": "2026-07-30",
+   "label": "Thursday"
+  },
+  {
+   "day": 8,
+   "date": "2026-07-31",
+   "label": "Friday"
+  },
+  {
+   "day": 9,
+   "date": "2026-08-01",
+   "label": "Saturday"
+  },
+  {
+   "day": 10,
+   "date": "2026-08-02",
+   "label": "Sunday"
+  },
+  {
+   "day": 11,
+   "date": "2026-08-03",
+   "label": "Monday"
+  },
+  {
+   "day": 12,
+   "date": "2026-08-04",
+   "label": "Tuesday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "ozora-2026:hilight-tribe",
+   "name": "Hilight Tribe",
+   "key": "hilight-tribe",
+   "performers": [
+    "hilight-tribe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:shpongle-simon-posford-and-raja-ram-live",
+   "name": "Shpongle (Simon Posford & Raja Ram ) – LIVE",
+   "key": "shpongle-simon-posford-and-raja-ram-live",
+   "performers": [
+    "shpongle-simon-posford-and-raja-ram-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:novelty-engine",
+   "name": "Novelty Engine",
+   "key": "novelty-engine",
+   "performers": [
+    "novelty-engine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:star-sounds-orchestra",
+   "name": "Star Sounds Orchestra",
+   "key": "star-sounds-orchestra",
+   "performers": [
+    "star-sounds-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:merkaba",
+   "name": "Merkaba",
+   "key": "merkaba",
+   "performers": [
+    "merkaba"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:strontium-dogs",
+   "name": "Strontium Dogs",
+   "key": "strontium-dogs",
+   "performers": [
+    "strontium-dogs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:atmos",
+   "name": "Atmos",
+   "key": "atmos",
+   "performers": [
+    "atmos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:eat-static",
+   "name": "Eat Static",
+   "key": "eat-static",
+   "performers": [
+    "eat-static"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:egorythmia",
+   "name": "Egorythmia",
+   "key": "egorythmia",
+   "performers": [
+    "egorythmia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:grouch",
+   "name": "Grouch",
+   "key": "grouch",
+   "performers": [
+    "grouch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:raja-ram-and-lucas",
+   "name": "Raja Ram & Lucas",
+   "key": "raja-ram-and-lucas",
+   "performers": [
+    "raja-ram-and-lucas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:thatha",
+   "name": "Thatha",
+   "key": "thatha",
+   "performers": [
+    "thatha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:ajja",
+   "name": "Ajja",
+   "key": "ajja",
+   "performers": [
+    "ajja"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:tristan",
+   "name": "Tristan",
+   "key": "tristan",
+   "performers": [
+    "tristan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:freedom-fighters",
+   "name": "Freedom Fighters",
+   "key": "freedom-fighters",
+   "performers": [
+    "freedom-fighters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:koxbox",
+   "name": "Koxbox",
+   "key": "koxbox",
+   "performers": [
+    "koxbox"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:gms-and-dickster",
+   "name": "GMS & Dickster",
+   "key": "gms-and-dickster",
+   "performers": [
+    "gms-and-dickster"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:astral-projection",
+   "name": "Astral Projection",
+   "key": "astral-projection",
+   "performers": [
+    "astral-projection"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:tsuyoshi-suzuki",
+   "name": "Tsuyoshi Suzuki",
+   "key": "tsuyoshi-suzuki",
+   "performers": [
+    "tsuyoshi-suzuki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:grant-darshan",
+   "name": "Grant Darshan",
+   "key": "grant-darshan",
+   "performers": [
+    "grant-darshan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:talpa",
+   "name": "Talpa",
+   "key": "talpa",
+   "performers": [
+    "talpa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:headroom",
+   "name": "Headroom",
+   "key": "headroom",
+   "performers": [
+    "headroom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:etnica",
+   "name": "Etnica",
+   "key": "etnica",
+   "performers": [
+    "etnica"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:avalon",
+   "name": "Avalon",
+   "key": "avalon",
+   "performers": [
+    "avalon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:humanoids",
+   "name": "Humanoids",
+   "key": "humanoids",
+   "performers": [
+    "humanoids"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:shenanigan",
+   "name": "Shenanigan",
+   "key": "shenanigan",
+   "performers": [
+    "shenanigan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:regan",
+   "name": "Regan",
+   "key": "regan",
+   "performers": [
+    "regan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:blue-planet-corporation",
+   "name": "Blue Planet Corporation",
+   "key": "blue-planet-corporation",
+   "performers": [
+    "blue-planet-corporation"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:gorovich",
+   "name": "Gorovich",
+   "key": "gorovich",
+   "performers": [
+    "gorovich"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:dirty-saffi",
+   "name": "Dirty Saffi",
+   "key": "dirty-saffi",
+   "performers": [
+    "dirty-saffi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:aardvarkk",
+   "name": "Aardvarkk",
+   "key": "aardvarkk",
+   "performers": [
+    "aardvarkk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:8ternal-beings",
+   "name": "8ternal Beings",
+   "key": "8ternal-beings",
+   "performers": [
+    "8ternal-beings"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:starlab",
+   "name": "Starlab",
+   "key": "starlab",
+   "performers": [
+    "starlab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:undefined-behavior",
+   "name": "Undefined Behavior",
+   "key": "undefined-behavior",
+   "performers": [
+    "undefined-behavior"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:braincell",
+   "name": "Braincell",
+   "key": "braincell",
+   "performers": [
+    "braincell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:ninesense",
+   "name": "Ninesense",
+   "key": "ninesense",
+   "performers": [
+    "ninesense"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:noface",
+   "name": "Noface",
+   "key": "noface",
+   "performers": [
+    "noface"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:shred-er",
+   "name": "Shred’er",
+   "key": "shred-er",
+   "performers": [
+    "shred-er"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:asgard",
+   "name": "Asgard",
+   "key": "asgard",
+   "performers": [
+    "asgard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:skizologic",
+   "name": "Skizologic",
+   "key": "skizologic",
+   "performers": [
+    "skizologic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:neo-shaman",
+   "name": "Neo Shaman",
+   "key": "neo-shaman",
+   "performers": [
+    "neo-shaman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:jimi-green",
+   "name": "Jimi Green",
+   "key": "jimi-green",
+   "performers": [
+    "jimi-green"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:amigdala",
+   "name": "Amigdala",
+   "key": "amigdala",
+   "performers": [
+    "amigdala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:kalki",
+   "name": "Kalki",
+   "key": "kalki",
+   "performers": [
+    "kalki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:boogie-knight",
+   "name": "Boogie Knight",
+   "key": "boogie-knight",
+   "performers": [
+    "boogie-knight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:act-one",
+   "name": "Act One",
+   "key": "act-one",
+   "performers": [
+    "act-one"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:para-halu",
+   "name": "Para Halu",
+   "key": "para-halu",
+   "performers": [
+    "para-halu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:rawar",
+   "name": "Rawar",
+   "key": "rawar",
+   "performers": [
+    "rawar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:phobos",
+   "name": "Phobos",
+   "key": "phobos",
+   "performers": [
+    "phobos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:farebi-jalebi",
+   "name": "Farebi Jalebi",
+   "key": "farebi-jalebi",
+   "performers": [
+    "farebi-jalebi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:fantazma",
+   "name": "Fantazma",
+   "key": "fantazma",
+   "performers": [
+    "fantazma"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:codex-spiralis",
+   "name": "Codex Spiralis",
+   "key": "codex-spiralis",
+   "performers": [
+    "codex-spiralis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:giuseppe-parvati",
+   "name": "Giuseppe Parvati",
+   "key": "giuseppe-parvati",
+   "performers": [
+    "giuseppe-parvati"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:vox-fabri",
+   "name": "Vox Fabri",
+   "key": "vox-fabri",
+   "performers": [
+    "vox-fabri"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:he-she-it",
+   "name": "He She It",
+   "key": "he-she-it",
+   "performers": [
+    "he-she-it"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:psynonima",
+   "name": "Psynonima",
+   "key": "psynonima",
+   "performers": [
+    "psynonima"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:cyber-aghori",
+   "name": "Cyber Aghori",
+   "key": "cyber-aghori",
+   "performers": [
+    "cyber-aghori"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:weirdos",
+   "name": "Weirdos",
+   "key": "weirdos",
+   "performers": [
+    "weirdos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:tunderke",
+   "name": "Tündérke",
+   "key": "tunderke",
+   "performers": [
+    "tunderke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:delysid",
+   "name": "Delysid",
+   "key": "delysid",
+   "performers": [
+    "delysid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:spinal-fusion",
+   "name": "Spinal Fusion",
+   "key": "spinal-fusion",
+   "performers": [
+    "spinal-fusion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:originz-and-rajax",
+   "name": "Originz & Rajax",
+   "key": "originz-and-rajax",
+   "performers": [
+    "originz-and-rajax"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:ondrej-psyla",
+   "name": "Ondrej Psyla",
+   "key": "ondrej-psyla",
+   "performers": [
+    "ondrej-psyla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:gino-sonica",
+   "name": "Gino Sonica",
+   "key": "gino-sonica",
+   "performers": [
+    "gino-sonica"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:tsubi",
+   "name": "Tsubi",
+   "key": "tsubi",
+   "performers": [
+    "tsubi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:danger-and-beyond",
+   "name": "Danger & Beyond",
+   "key": "danger-and-beyond",
+   "performers": [
+    "danger-and-beyond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ozora-2026:irgumburgum",
+   "name": "Irgumburgum",
+   "key": "irgumburgum",
+   "performers": [
+    "irgumburgum"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "telekomspots.hu",
+   "url": "https://telekomspots.hu/en/events/ynz6fe0tjmvxhsbnphf3rwtg/ozora-festival-2026",
+   "title": "OZORA Festival 2026",
+   "publisher": "Telekom Spots",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "2e0284bffe44bc5625eb43c2f408813000501d76c8add3e69dcca10dc76c4a4f",
+   "bytes": 1397
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://telekomspots.hu/en/events/ynz6fe0tjmvxhsbnphf3rwtg/ozora-festival-2026",
+    "fetchedAt": "2026-12-03",
+    "sha256": "2e0284bffe44bc5625eb43c2f408813000501d76c8add3e69dcca10dc76c4a4f"
+   }
+  ]
+ }
+}

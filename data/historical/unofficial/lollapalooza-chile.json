@@ -202,5 +202,27 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-chile-2026": {
+    "festivalId": "lollapalooza-chile",
+    "name": "Lollapalooza Chile 2026",
+    "year": 2026,
+    "timezone": "America/Santiago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-03-13",
+        "Friday"
+      ],
+      [
+        "2026-03-14",
+        "Saturday"
+      ],
+      [
+        "2026-03-15",
+        "Sunday"
+      ]
+    ]
   }
 }

@@ -1,0 +1,41 @@
+{
+  "id": "primavera-sound-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "pitchfork.com",
+    "url": "https://pitchfork.com/news/primavera-sound-2026-lineup-and-schedule-all-the-set-times-you-need-to-know/",
+    "title": "Primavera Sound 2026 Lineup & Schedule: All the Set Times You Need to Know",
+    "publisher": "Pitchfork",
+    "published": "2026-06-03",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "201a3648975892cb80ff7fb8e806e11957bef835e19f54c7d8e646f9629dbb97",
+    "bytes": 10345
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday, June 4, 2026",
+      "2": "Friday, June 5, 2026",
+      "3": "Saturday, June 6, 2026"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "primavera-sound",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-06-04..2026-06-06",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound_2026&oldid=1383701435",
+    "published": "2026-11-04T06:53:17Z rev 1383701435"
+  },
+  "note": "Pitchfork's full set-time schedule by day, published the day before the main event; only the three Parc del Fòrum festival days are used, not the Wednesday opening or the Sunday closing day, and stages and times are not used because the article spells several stage names inconsistently. \"Curated by Sonny\" (a slot label, not an act) and a Friday act printed as GREG with a Cyrillic letter in place of the R are left out, as is \"Dj Khalipha\", a second misspelt listing of Friday's Dj Khalifa. Later changes and cancellations are not shown.",
+  "verified": {
+    "billings": 213,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

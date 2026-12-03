@@ -1,0 +1,48 @@
+{
+  "id": "sziget-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "timeout.com",
+    "url": "https://www.timeout.com/budapest/things-to-do/all-you-need-to-know-for-sziget-2026",
+    "title": "All you need to know for Sziget 2026!",
+    "publisher": "Time Out Budapest",
+    "published": "2026-08-03",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "02261b566d1f0c0dee0bc7855cf4cb2304a964a9fc66603ab3c5d4bc0fe724de",
+    "bytes": 3356
+  },
+  "printed": {
+    "days": {
+      "1": "Tuesday, August 11",
+      "2": "Wednesday, August 12",
+      "3": "Thursday, August 13",
+      "4": "Friday, August 14",
+      "5": "Saturday, August 15"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sziget",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-08-11..2026-08-15",
+    "evidence": "https://www.romaniajournal.ro/spare-time/sziget-2026-draws-360000-visitors-from-over-110-countries/",
+    "published": "2026-08-17"
+  },
+  "note": "Time Out Budapest's day-by-day guide, published a week before the festival, names the main acts each day with the stage where it gives one; it notes Carson Coma replacing Tash Sultana on the Wednesday, so Tash Sultana is not listed, and the Flux Pavilion and Jessica Audiffred duo is listed as its two names. The two Hungarian pre-days and the rest of the lineup are not shown.",
+  "verified": {
+    "billings": 46,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Revolut Stage",
+    "BOLT Night Stage",
+    "Main Stage",
+    "Budapest Park Stage"
+  ],
+  "dropped": []
+}

@@ -165,5 +165,27 @@
         "Sunday"
       ]
     ]
+  },
+  "bass-canyon-2026": {
+    "festivalId": "bass-canyon",
+    "name": "Bass Canyon 2026",
+    "year": 2026,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-08-14",
+        "Friday"
+      ],
+      [
+        "2026-08-15",
+        "Saturday"
+      ],
+      [
+        "2026-08-16",
+        "Sunday"
+      ]
+    ]
   }
 }

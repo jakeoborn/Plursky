@@ -433,5 +433,36 @@
         "Monday"
       ]
     ]
+  },
+  "groove-cruise-2026": {
+    "festivalId": "groove-cruise",
+    "name": "Groove Cruise Miami 2026",
+    "year": 2026,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2026-01-22",
+        "Thursday"
+      ],
+      [
+        "2026-01-23",
+        "Friday"
+      ],
+      [
+        "2026-01-24",
+        "Saturday"
+      ],
+      [
+        "2026-01-25",
+        "Sunday"
+      ],
+      [
+        "2026-01-26",
+        "Monday"
+      ]
+    ]
   }
 }

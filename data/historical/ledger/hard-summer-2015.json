@@ -1,0 +1,40 @@
+{
+  "id": "hard-summer-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "music.mxdwn.com",
+    "url": "https://music.mxdwn.com/2015/04/23/news/hard-summer-music-festival-2015-lineup-announced-featuring-the-chemical-brothers-jack-u-and-ratatat/",
+    "title": "Hard Summer Music Festival 2015 Lineup Announced Featuring The Chemical Brothers, Jack U and Ratatat",
+    "publisher": "mxdwn Music",
+    "published": "2015-04-23",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "bff4b34dd15cb985dad4b8624a254e8d719a4c1bfd661a9631ea698c95c83d00",
+    "bytes": 2995
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, August 1",
+      "2": "Sunday, August 2"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "hard-summer",
+    "year": 2015,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2015-08-01..2015-08-02",
+    "evidence": "https://en.wikipedia.org/wiki/Hard_(music_festival)",
+    "published": "2026-11-04T04:39:46Z rev 1383687522"
+  },
+  "note": "mxdwn's daily lineup as announced on 23 April 2015; it runs the names together without separators, split here where By The Wavs' numbered list of the same lineup (22 April 2015) separates them. It prints Gorgon City as Gordon City. Later changes are not shown.",
+  "verified": {
+    "billings": 90,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

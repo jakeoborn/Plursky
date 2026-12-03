@@ -1,0 +1,46 @@
+{
+  "id": "lost-lands-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "edm.fandom.com",
+    "url": "https://edm.fandom.com/wiki/Lost_Lands_2018",
+    "title": "Lost Lands 2018 - EDM Wiki - Fandom",
+    "publisher": "EDM Wiki (Fandom)",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "2cac0fb01f8c5021e932edb87b811729ad493abbb8fbe45594f8b96075bdf517",
+    "bytes": 4141
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, September 14",
+      "2": "Saturday, September 15",
+      "3": "Sunday, September 16"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lost-lands",
+    "year": 2018,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2018-09-14..2018-09-16",
+    "evidence": "https://www.musicfestivalwizard.com/festivals/lost-lands-2018/",
+    "published": ""
+  },
+  "note": "Fan-edited EDM Wiki page (no publication date) with the set-time grid by day and stage, including the late-night sound camps; rows follow that grid. Sunday is the weather-revised schedule the page prints, with the sound camps canceled. Left out: the Jurassic Park screenings, unnamed special-guest slots, and lineup-list names the grid does not place (such as Riot Ten, MONXX, SayMyName and several sound-camp DJs). Text saved from Exa's search extract of the page.",
+  "verified": {
+    "billings": 79,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Prehistoric Paradox",
+    "Wompy Woods",
+    "Neon Sound Camp",
+    "Rockstar Sound Camp",
+    "Pixel Sound Camp"
+  ],
+  "dropped": []
+}

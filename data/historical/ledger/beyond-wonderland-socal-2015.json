@@ -1,0 +1,40 @@
+{
+  "id": "beyond-wonderland-socal-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "orangecountyedm.com",
+    "url": "https://orangecountyedm.com/2015/02/07/beyond-wonderland-2015-lineup-march-20-21-san-manuel-amphitheater-san-bernardino/",
+    "title": "Beyond Wonderland 2015 Lineup - March 20 & 21 (San Manuel Amphitheater, San Bernardino)",
+    "publisher": "Orange County EDM",
+    "published": "2015-02-07",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "833b3907bcffc6b3999ada61691ae5e723b224c090875f7f697f2e6cacee0085",
+    "bytes": 2210
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 20",
+      "2": "Saturday, March 21"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "beyond-wonderland-socal",
+    "year": 2015,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2015-03-20..2015-03-21",
+    "evidence": "https://orangecountyedm.com/2015/02/07/beyond-wonderland-2015-lineup-march-20-21-san-manuel-amphitheater-san-bernardino/",
+    "published": "2015-02-07"
+  },
+  "note": "The Friday and Saturday lineups as printed on 7 February 2015, without stages; later changes are not shown. The Discovery Project billing and the Bassrush Experience showcase, which name no act, are left out. Carl Cox & Friends, Graham Funke and Z-Trip are listed on both days; the Saturday list prints \"Funkadeic Lounge\", kept as printed, where Friday has Funkadelic Lounge.",
+  "verified": {
+    "billings": 59,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

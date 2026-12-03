@@ -1,0 +1,136 @@
+{
+ "id": "beyond-wonderland-socal-2010",
+ "festivalId": "beyond-wonderland-socal",
+ "name": "Beyond Wonderland SoCal 2010",
+ "year": 2010,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-03-20",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "beyond-wonderland-socal-2010:sander-van-doorn",
+   "name": "Sander van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:groove-armada",
+   "name": "Groove Armada",
+   "key": "groove-armada",
+   "performers": [
+    "groove-armada"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:robbie-rivera",
+   "name": "Robbie Rivera",
+   "key": "robbie-rivera",
+   "performers": [
+    "robbie-rivera"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:caspa",
+   "name": "Caspa",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:pendulum",
+   "name": "Pendulum",
+   "key": "pendulum",
+   "performers": [
+    "pendulum"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:wippenberg",
+   "name": "Wippenberg",
+   "key": "wippenberg",
+   "performers": [
+    "wippenberg"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
+   "title": "Beyond Wonderland",
+   "publisher": "Wikipedia",
+   "published": "2026-11-04",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "51ceec1bf6951d8cd3584d7d8be04b5da6a85e7d4303896edeca9275c040cf35",
+   "bytes": 2047
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
+    "fetchedAt": "2026-12-03",
+    "sha256": "51ceec1bf6951d8cd3584d7d8be04b5da6a85e7d4303896edeca9275c040cf35"
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+  "beyond-wonderland-gorge-2025": {
+    "festivalId": "beyond-wonderland-gorge",
+    "name": "Beyond Wonderland at The Gorge 2025",
+    "year": 2025,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 12,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-06-21",
+        "Saturday"
+      ],
+      [
+        "2025-06-22",
+        "Sunday"
+      ]
+    ]
+  },
+  "beyond-wonderland-gorge-2024": {
+    "festivalId": "beyond-wonderland-gorge",
+    "name": "Beyond Wonderland at The Gorge 2024",
+    "year": 2024,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 12,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-06-22",
+        "Saturday"
+      ],
+      [
+        "2024-06-23",
+        "Sunday"
+      ]
+    ]
+  },
+  "beyond-wonderland-gorge-2022": {
+    "festivalId": "beyond-wonderland-gorge",
+    "name": "Beyond Wonderland at The Gorge 2022",
+    "year": 2022,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 12,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2022-06-18",
+        "Saturday"
+      ],
+      [
+        "2022-06-19",
+        "Sunday"
+      ]
+    ]
+  },
+  "beyond-wonderland-gorge-2021": {
+    "festivalId": "beyond-wonderland-gorge",
+    "name": "Beyond Wonderland at The Gorge 2021",
+    "year": 2021,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 12,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2021-10-01",
+        "Friday"
+      ],
+      [
+        "2021-10-02",
+        "Saturday"
+      ]
+    ]
+  }
+}

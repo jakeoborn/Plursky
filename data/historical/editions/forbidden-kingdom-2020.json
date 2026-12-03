@@ -1,0 +1,998 @@
+{
+ "id": "forbidden-kingdom-2020",
+ "festivalId": "forbidden-kingdom",
+ "name": "Forbidden Kingdom 2020",
+ "year": 2020,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2020-02-15",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2020-02-16",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "forbidden-kingdom-2020:3lackshades",
+   "name": "3lackshades",
+   "key": "3lackshades",
+   "performers": [
+    "3lackshades"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:allwack",
+   "name": "Allwack",
+   "key": "allwack",
+   "performers": [
+    "allwack"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:big-n-slim",
+   "name": "Big N Slim",
+   "key": "big-n-slim",
+   "performers": [
+    "big-n-slim"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:carnivore",
+   "name": "Carnivore",
+   "key": "carnivore",
+   "performers": [
+    "carnivore"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:d3v",
+   "name": "D3V",
+   "key": "d3v",
+   "performers": [
+    "d3v"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:donflock",
+   "name": "Donflock",
+   "key": "donflock",
+   "performers": [
+    "donflock"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:exoplanet-fan-danko",
+   "name": "Exoplanet Fan Danko",
+   "key": "exoplanet-fan-danko",
+   "performers": [
+    "exoplanet-fan-danko"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:jvkob",
+   "name": "Jvkob",
+   "key": "jvkob",
+   "performers": [
+    "jvkob"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:matthias",
+   "name": "Matthias",
+   "key": "matthias",
+   "performers": [
+    "matthias"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:paper-mushrooms",
+   "name": "Paper Mushrooms",
+   "key": "paper-mushrooms",
+   "performers": [
+    "paper-mushrooms"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:sosmoov",
+   "name": "SoSmoov",
+   "key": "sosmoov",
+   "performers": [
+    "sosmoov"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:spvd",
+   "name": "SPVD",
+   "key": "spvd",
+   "performers": [
+    "spvd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:symbiotic",
+   "name": "Symbiotic",
+   "key": "symbiotic",
+   "performers": [
+    "symbiotic"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:tah-koh",
+   "name": "Tah-Koh",
+   "key": "tah-koh",
+   "performers": [
+    "tah-koh"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:tasconix",
+   "name": "Tasconix",
+   "key": "tasconix",
+   "performers": [
+    "tasconix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:they-re-here",
+   "name": "They're Here",
+   "key": "they-re-here",
+   "performers": [
+    "they-re-here"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:akylla",
+   "name": "Akylla",
+   "key": "akylla",
+   "performers": [
+    "akylla"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:bear-grillz",
+   "name": "Bear Grillz",
+   "key": "bear-grillz",
+   "performers": [
+    "bear-grillz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:benda",
+   "name": "Benda",
+   "key": "benda",
+   "performers": [
+    "benda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:buku",
+   "name": "Buku",
+   "key": "buku",
+   "performers": [
+    "buku"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:calcium",
+   "name": "Calcium",
+   "key": "calcium",
+   "performers": [
+    "calcium"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:cookie-monsta",
+   "name": "Cookie Monsta",
+   "key": "cookie-monsta",
+   "performers": [
+    "cookie-monsta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:dion-timmer",
+   "name": "Dion Timmer",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:dirt-monkey",
+   "name": "Dirt Monkey",
+   "key": "dirt-monkey",
+   "performers": [
+    "dirt-monkey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:funtcase",
+   "name": "FuntCase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:g-rex",
+   "name": "G-Rex",
+   "key": "g-rex",
+   "performers": [
+    "g-rex"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:midnight-tyrannosaurus",
+   "name": "Midnight Tyrannosaurus",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:monxx",
+   "name": "Monxx",
+   "key": "monxx",
+   "performers": [
+    "monxx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:mother-lotus",
+   "name": "Mother Lotus",
+   "key": "mother-lotus",
+   "performers": [
+    "mother-lotus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:trampa",
+   "name": "Trampa",
+   "key": "trampa",
+   "performers": [
+    "trampa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:um",
+   "name": "Um..",
+   "key": "um",
+   "performers": [
+    "um"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:yakz",
+   "name": "Yakz",
+   "key": "yakz",
+   "performers": [
+    "yakz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:og-nixin",
+   "name": "OG Nixin",
+   "key": "og-nixin",
+   "performers": [
+    "og-nixin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:dug",
+   "name": "DUG",
+   "key": "dug",
+   "performers": [
+    "dug"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:downlink",
+   "name": "Downlink",
+   "key": "downlink",
+   "performers": [
+    "downlink"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:al-ross",
+   "name": "Al Ross",
+   "key": "al-ross",
+   "performers": [
+    "al-ross"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:bommer",
+   "name": "Bommer",
+   "key": "bommer",
+   "performers": [
+    "bommer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:conrank",
+   "name": "ConRank",
+   "key": "conrank",
+   "performers": [
+    "conrank"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:jantsen",
+   "name": "Jantsen",
+   "key": "jantsen",
+   "performers": [
+    "jantsen"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:spag-heddy",
+   "name": "Spag Heddy",
+   "key": "spag-heddy",
+   "performers": [
+    "spag-heddy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:lizzy-jane",
+   "name": "Lizzy Jane",
+   "key": "lizzy-jane",
+   "performers": [
+    "lizzy-jane"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:phaseone",
+   "name": "PhaseOne",
+   "key": "phaseone",
+   "performers": [
+    "phaseone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:marauda",
+   "name": "MARAUDA",
+   "key": "marauda",
+   "performers": [
+    "marauda"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:moody-good",
+   "name": "Moody Good",
+   "key": "moody-good",
+   "performers": [
+    "moody-good"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:figure",
+   "name": "Figure",
+   "key": "figure",
+   "performers": [
+    "figure"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:trollphace",
+   "name": "TrollPhace",
+   "key": "trollphace",
+   "performers": [
+    "trollphace"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:tvboo",
+   "name": "TVBOO",
+   "key": "tvboo",
+   "performers": [
+    "tvboo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:goon",
+   "name": "Goon",
+   "key": "goon",
+   "performers": [
+    "goon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:jandi",
+   "name": "Jandi",
+   "key": "jandi",
+   "performers": [
+    "jandi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:lemony-snicketts",
+   "name": "Lemony Snicketts",
+   "key": "lemony-snicketts",
+   "performers": [
+    "lemony-snicketts"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:merchantz",
+   "name": "Merchantz",
+   "key": "merchantz",
+   "performers": [
+    "merchantz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:nugg",
+   "name": "NUGG",
+   "key": "nugg",
+   "performers": [
+    "nugg"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:odysee",
+   "name": "Odysee",
+   "key": "odysee",
+   "performers": [
+    "odysee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:pnut",
+   "name": "Pnut",
+   "key": "pnut",
+   "performers": [
+    "pnut"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:skyhye",
+   "name": "Skyhye",
+   "key": "skyhye",
+   "performers": [
+    "skyhye"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:sloth",
+   "name": "Sloth",
+   "key": "sloth",
+   "performers": [
+    "sloth"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:smokeyy",
+   "name": "Smokeyy",
+   "key": "smokeyy",
+   "performers": [
+    "smokeyy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:stayns",
+   "name": "STAYNS",
+   "key": "stayns",
+   "performers": [
+    "stayns"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:terminal-velocity",
+   "name": "Terminal Velocity",
+   "key": "terminal-velocity",
+   "performers": [
+    "terminal-velocity"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:the-hunted",
+   "name": "The Hunted",
+   "key": "the-hunted",
+   "performers": [
+    "the-hunted"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:tink",
+   "name": "Tink",
+   "key": "tink",
+   "performers": [
+    "tink"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:too-kind",
+   "name": "Too Kind",
+   "key": "too-kind",
+   "performers": [
+    "too-kind"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2020:vaxle",
+   "name": "Vaxle",
+   "key": "vaxle",
+   "performers": [
+    "vaxle"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/forbidden-kingdom-music-festival-2020",
+   "title": "Forbidden Kingdom Music Festival 2020 Lineup - Feb 15 - 16, 2020",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "339b768ab363b4ad655cf87f2d07f680542ab648005af1ce45aa77306322c589",
+   "bytes": 1588
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/forbidden-kingdom-music-festival-2020",
+    "fetchedAt": "2026-12-03",
+    "sha256": "339b768ab363b4ad655cf87f2d07f680542ab648005af1ce45aa77306322c589"
+   }
+  ]
+ }
+}

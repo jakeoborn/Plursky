@@ -1,0 +1,37 @@
+{
+  "id": "edc-mexico-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mehaceruido.com",
+    "url": "https://www.mehaceruido.com/2018/11/cartel-del-edc-mexico-2019/",
+    "title": "Cartel del EDC México 2019",
+    "publisher": "Me hace ruido",
+    "published": "2018-11-20",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6df1339f2e32efad80e4c7d79a96b5f98eaed3bcec5af31ab568b4229f8d0516",
+    "bytes": 2911
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-mexico",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-02-23..2019-02-24",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "The full lineup as announced in November 2018, printed as one run of names without days; later changes are not shown, the names are split at their boundaries without changing a letter, spellings are kept as printed, and the stage and brand billings Basscon, Bassrush Experience, Insomniac Records and Mayan Warrior (Full Art Car) are left out.",
+  "verified": {
+    "billings": 139,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

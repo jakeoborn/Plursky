@@ -1,0 +1,39 @@
+{
+  "id": "decadence-colorado-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/decadence-colorado-2017",
+    "title": "Decadence Colorado 2017",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "a1439b3ae05eab11f4dab01e4d71e1a33c5c650cc324b6791b04ff44f45c84c9",
+    "bytes": 941
+  },
+  "printed": {
+    "days": {
+      "1": "Dec 30, 2017",
+      "2": "Dec 31, 2017"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-colorado",
+    "year": 2017,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2017-12-30..2017-12-31",
+    "evidence": "https://edmidentity.com/2017/09/21/decadence-colorado-2017-phase-one-lineup/",
+    "published": "2017-09-21"
+  },
+  "note": "JamBase's festival listing page, which prints the lineup by night (no stages). The page's 2017-10-04 date is when the listing was created, so it gives no publication date for this lineup. Text saved from Exa's search extract of the page.",
+  "verified": {
+    "billings": 25,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

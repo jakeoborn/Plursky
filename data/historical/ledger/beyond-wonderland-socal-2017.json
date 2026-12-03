@@ -1,0 +1,46 @@
+{
+  "id": "beyond-wonderland-socal-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2017/02/23/beyond-wonderland-socal-2017-stage-lineup/",
+    "title": "Beyond Wonderland SoCal 2017 || Stage by Stage Lineups & Trailer",
+    "publisher": "EDM Identity",
+    "published": "2017-02-23",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9fdf072d4e855aec3084f6532e806e8b25a66bf6047574132abc3706df5af82b",
+    "bytes": 3659
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 24th",
+      "2": "Saturday, March 25th"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "beyond-wonderland-socal",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-03-24..2017-03-25",
+    "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
+    "published": "2026-11-04T04:47:33Z rev 1383688412"
+  },
+  "note": "The stage-by-stage lineups by day as printed on 23 February 2017; later changes are not shown. The list heading spells the third stage \"Chesire Cove\"; the article's own text calls it Cheshire Cove, which is the name used here.",
+  "verified": {
+    "billings": 74,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Queen’s Domain",
+    "The Outer Realm",
+    "Cheshire Cove",
+    "Upside Down House",
+    "The Aquarium"
+  ],
+  "dropped": []
+}

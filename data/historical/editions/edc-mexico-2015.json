@@ -1,0 +1,663 @@
+{
+ "id": "edc-mexico-2015",
+ "festivalId": "edc-mexico",
+ "name": "EDC Mexico 2015",
+ "year": 2015,
+ "timezone": "America/Mexico_City",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-02-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2015-03-01",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "edc-mexico-2015:3lau",
+   "name": "3lau",
+   "key": "3lau",
+   "performers": [
+    "3lau"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:alex-riedel",
+   "name": "Alex Riedel",
+   "key": "alex-riedel",
+   "performers": [
+    "alex-riedel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:anemik-project",
+   "name": "Anemik Project",
+   "key": "anemik-project",
+   "performers": [
+    "anemik-project"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:annie-mac",
+   "name": "Annie Mac",
+   "key": "annie-mac",
+   "performers": [
+    "annie-mac"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:balcazar-and-sordo",
+   "name": "Balcazar & Sordo",
+   "key": "balcazar-and-sordo",
+   "performers": [
+    "balcazar-and-sordo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:bsno",
+   "name": "BSNO",
+   "key": "bsno",
+   "performers": [
+    "bsno"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:calacas",
+   "name": "Calacas",
+   "key": "calacas",
+   "performers": [
+    "calacas"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:carlo-lio",
+   "name": "Carlo Lio",
+   "key": "carlo-lio",
+   "performers": [
+    "carlo-lio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:carlos-belatti",
+   "name": "Carlos Belatti",
+   "key": "carlos-belatti",
+   "performers": [
+    "carlos-belatti"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:cesar-carrillo",
+   "name": "Cesar Carrillo",
+   "key": "cesar-carrillo",
+   "performers": [
+    "cesar-carrillo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:claude-vonstroke",
+   "name": "Claude Vonstroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:climbers",
+   "name": "Climbers",
+   "key": "climbers",
+   "performers": [
+    "climbers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:diego-samar",
+   "name": "Diego Samar",
+   "key": "diego-samar",
+   "performers": [
+    "diego-samar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
+   "performers": [
+    "dieselboy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:fallen",
+   "name": "Fallen",
+   "key": "fallen",
+   "performers": [
+    "fallen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:fede-mina",
+   "name": "Fede Mina",
+   "key": "fede-mina",
+   "performers": [
+    "fede-mina"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:frank-huber",
+   "name": "Frank Huber",
+   "key": "frank-huber",
+   "performers": [
+    "frank-huber"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:friend-within",
+   "name": "Friend Within",
+   "key": "friend-within",
+   "performers": [
+    "friend-within"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:gio-rugerio",
+   "name": "Gio Rugerio",
+   "key": "gio-rugerio",
+   "performers": [
+    "gio-rugerio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:goshfather-and-jinco",
+   "name": "Goshfather & Jinco",
+   "key": "goshfather-and-jinco",
+   "performers": [
+    "goshfather-and-jinco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:grum",
+   "name": "Grum",
+   "key": "grum",
+   "performers": [
+    "grum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:henry-fong",
+   "name": "Henry Fong",
+   "key": "henry-fong",
+   "performers": [
+    "henry-fong"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:j-phlip",
+   "name": "J Phlip",
+   "key": "j-phlip",
+   "performers": [
+    "j-phlip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:j-zuart",
+   "name": "J Zuart",
+   "key": "j-zuart",
+   "performers": [
+    "j-zuart"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:jack-u-skrillex-and-diplo",
+   "name": "Jack Ü (Skrillex & Diplo)",
+   "key": "jack-u-skrillex-and-diplo",
+   "performers": [
+    "jack-u-skrillex-and-diplo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:jayceeoh",
+   "name": "Jayceeoh",
+   "key": "jayceeoh",
+   "performers": [
+    "jayceeoh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:jochen-miller",
+   "name": "Jochen Miller",
+   "key": "jochen-miller",
+   "performers": [
+    "jochen-miller"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:joe-parra",
+   "name": "Joe Parra",
+   "key": "joe-parra",
+   "performers": [
+    "joe-parra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:junkie-kid",
+   "name": "Junkie Kid",
+   "key": "junkie-kid",
+   "performers": [
+    "junkie-kid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:lemarroy",
+   "name": "Lemarroy",
+   "key": "lemarroy",
+   "performers": [
+    "lemarroy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:marlo",
+   "name": "Marlo",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:mastachi",
+   "name": "Mastachi",
+   "key": "mastachi",
+   "performers": [
+    "mastachi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:mcd-and-castaneda",
+   "name": "MCD & Castaneda",
+   "key": "mcd-and-castaneda",
+   "performers": [
+    "mcd-and-castaneda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:mirelle-noveron",
+   "name": "Mirelle Noverón",
+   "key": "mirelle-noveron",
+   "performers": [
+    "mirelle-noveron"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:moon-boots",
+   "name": "Moon Boots",
+   "key": "moon-boots",
+   "performers": [
+    "moon-boots"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:moti",
+   "name": "MOTi",
+   "key": "moti",
+   "performers": [
+    "moti"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:nava-and-bo",
+   "name": "Nava & Bo",
+   "key": "nava-and-bo",
+   "performers": [
+    "nava-and-bo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:new-world-sound",
+   "name": "New World Sound",
+   "key": "new-world-sound",
+   "performers": [
+    "new-world-sound"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:noisia",
+   "name": "Noisia",
+   "key": "noisia",
+   "performers": [
+    "noisia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:rjan-nilsen",
+   "name": "Ørjan Nilsen",
+   "key": "rjan-nilsen",
+   "performers": [
+    "rjan-nilsen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:party-favor",
+   "name": "Party Favor",
+   "key": "party-favor",
+   "performers": [
+    "party-favor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:paul-oakenfold",
+   "name": "Paul Oakenfold",
+   "key": "paul-oakenfold",
+   "performers": [
+    "paul-oakenfold"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:rickber-serrano",
+   "name": "Rickber Serrano",
+   "key": "rickber-serrano",
+   "performers": [
+    "rickber-serrano"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:route-94",
+   "name": "Route 94",
+   "key": "route-94",
+   "performers": [
+    "route-94"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:sander-van-doorn",
+   "name": "Sander Van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:sasha",
+   "name": "Sasha",
+   "key": "sasha",
+   "performers": [
+    "sasha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:secondcity",
+   "name": "Secondcity",
+   "key": "secondcity",
+   "performers": [
+    "secondcity"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:silver-light",
+   "name": "Silver Light",
+   "key": "silver-light",
+   "performers": [
+    "silver-light"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:simon-patterson",
+   "name": "Simon Patterson",
+   "key": "simon-patterson",
+   "performers": [
+    "simon-patterson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:solar-cage",
+   "name": "Solar Cage",
+   "key": "solar-cage",
+   "performers": [
+    "solar-cage"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "edc-mexico-2015:tommy-trash",
+   "name": "Tommy Trash",
+   "key": "tommy-trash",
+   "performers": [
+    "tommy-trash"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "milenio.com",
+   "url": "https://www.milenio.com/espectaculos/tiesto-david-guetta-cabeza-edc-mexico-2015",
+   "title": "Tiësto y David Guetta a la cabeza del EDC México 2015",
+   "publisher": "Milenio",
+   "published": "2014-12-09",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "27765ab32f905763e801380b0cba9a929b2ff1ca8f5c544d44aac7ef85832a3f",
+   "bytes": 1865
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.milenio.com/espectaculos/tiesto-david-guetta-cabeza-edc-mexico-2015",
+    "fetchedAt": "2026-12-03",
+    "sha256": "27765ab32f905763e801380b0cba9a929b2ff1ca8f5c544d44aac7ef85832a3f"
+   }
+  ]
+ }
+}

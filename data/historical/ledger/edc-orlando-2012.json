@@ -1,0 +1,40 @@
+{
+  "id": "edc-orlando-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "savepleasureisland.blogspot.com",
+    "url": "https://savepleasureisland.blogspot.com/2012/10/edc-update-djs-announced-today.html",
+    "title": "EDC Update: DJ's Announced Today!!",
+    "publisher": "Save Pleasure Island (Orlando blog)",
+    "published": "2012-10-10",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "5ee4c477385f2804c55c64a0f49cfce8fba271d10abbaed865ce89fd9fa3c3bb",
+    "bytes": 2378
+  },
+  "printed": {
+    "days": {
+      "1": "FRIDAY",
+      "2": "SATURDAY"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-orlando",
+    "year": 2012,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2012-11-09..2012-11-10",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "An Orlando local blog's list of the lineup as announced on 10 October 2012, later updated with each act's day; later additions are not shown, spellings are kept as printed (e.g. Cedric Gervias), and the stage-host \"Bassrush\" and the \"Discovery Project DJ's\" billing are left out.",
+  "verified": {
+    "billings": 49,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

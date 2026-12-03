@@ -2299,7 +2299,13 @@ for (const [id, e] of Object.entries(editions)) {
 // look-back can never call a partial lineup complete.
 {
   const { joinLineup, LINEUP_PAGES, aegAppBillings } = await import("./historical/check-insomniac-lineup.mjs");
-  for (const id of Object.keys(EDITIONS).filter(id => EDITIONS[id].year >= 2026 && existsSync(H(`editions/${id}.json`)))) {
+  // An unofficial lineup never claims to be complete: it is lineup-only and
+  // names its press source, so it has no official page to check against.
+  for (const id of Object.keys(EDITIONS).filter(id => EDITIONS[id].year >= 2026 && UNOFFICIAL_IDS.includes(id) && existsSync(H(`editions/${id}.json`)))) {
+    const ed = JSON.parse(readFileSync(H(`editions/${id}.json`), "utf8"));
+    ok(ed.completeness === "lineup_only" && ed.provenance?.unofficial === true && !!ed.provenance?.source?.url, `${id}: a 2026 unofficial lineup must be lineup-only and name its source`);
+  }
+  for (const id of Object.keys(EDITIONS).filter(id => EDITIONS[id].year >= 2026 && !UNOFFICIAL_IDS.includes(id) && existsSync(H(`editions/${id}.json`)))) {
     const lc = JSON.parse(readFileSync(H(`ledger/${id}.json`), "utf8")).lineupCheck;
     ok(lc && lc.billings > 0 && !lc.unmatched.length && !lc.staleOffGraphic?.length && lc.matched + lc.aliased.length + (lc.offGraphic?.length || 0) === lc.billings,
       `${id}: no clean lineup check in its ledger (${lc ? `${lc.unmatched.length} unmatched of ${lc.billings}` : "missing"}) — run check-insomniac-lineup.mjs`);

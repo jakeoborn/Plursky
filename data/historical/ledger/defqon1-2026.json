@@ -1,0 +1,96 @@
+{
+  "id": "defqon1-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "hardstyle.com",
+    "url": "https://hardstyle.com/en/news/defqon-1-line-up-2026jfiejfijVHJGLHFW",
+    "title": "This is the full Defqon.1 2026 weekend line-up",
+    "publisher": "Hardstyle.com",
+    "published": "2026-03-26",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6aeda6bfc3836cfa737efce72abcc3fd352db5b6bb0795ba28ebb560716b2cd8",
+    "bytes": 8423
+  },
+  "printed": {
+    "days": {
+      "1": "THURSDAY - THE GATHERING",
+      "2": "FRIDAY",
+      "3": "SATURDAY",
+      "4": "SUNDAY"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "defqon1",
+    "year": 2026,
+    "lifecycle": "partly_canceled",
+    "dates": "2026-06-25..2026-06-28",
+    "evidence": "https://nltimes.nl/2026/07/01/defqon1-visitors-offered-refunds-guaranteed-2027-tickets-code-red-cancellation",
+    "published": "2026-07-01"
+  },
+  "note": "The full lineup per day and stage as announced on 26 March 2026; only Thursday took place, as Friday to Sunday were called off for extreme heat, and hosts, the Warrior Workout, contest slots and the unnamed RED Race winner slot are left out.",
+  "cancelledDays": [
+    {
+      "date": "2026-06-26",
+      "weekday": "Friday",
+      "reason": "code red extreme heat warning",
+      "quote": "Defqon.1 2026 was officially cancelled for the remainder of the weekend during the evening hours on Thursday, June 25 into Friday.",
+      "source": {
+        "url": "https://nltimes.nl/2026/07/01/defqon1-visitors-offered-refunds-guaranteed-2027-tickets-code-red-cancellation",
+        "site": "nltimes.nl",
+        "title": "Defqon.1 visitors offered refunds or guaranteed 2027 tickets after Code Red cancellation",
+        "publisher": "NL Times",
+        "published": "2026-07-01",
+        "fetchedAt": "2026-12-03",
+        "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
+      },
+      "dropped": 116
+    },
+    {
+      "date": "2026-06-27",
+      "weekday": "Saturday",
+      "reason": "code red extreme heat warning",
+      "quote": "Defqon.1 2026 was officially cancelled for the remainder of the weekend during the evening hours on Thursday, June 25 into Friday.",
+      "source": {
+        "url": "https://nltimes.nl/2026/07/01/defqon1-visitors-offered-refunds-guaranteed-2027-tickets-code-red-cancellation",
+        "site": "nltimes.nl",
+        "title": "Defqon.1 visitors offered refunds or guaranteed 2027 tickets after Code Red cancellation",
+        "publisher": "NL Times",
+        "published": "2026-07-01",
+        "fetchedAt": "2026-12-03",
+        "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
+      },
+      "dropped": 116
+    },
+    {
+      "date": "2026-06-28",
+      "weekday": "Sunday",
+      "reason": "code red extreme heat warning",
+      "quote": "Defqon.1 2026 was officially cancelled for the remainder of the weekend during the evening hours on Thursday, June 25 into Friday.",
+      "source": {
+        "url": "https://nltimes.nl/2026/07/01/defqon1-visitors-offered-refunds-guaranteed-2027-tickets-code-red-cancellation",
+        "site": "nltimes.nl",
+        "title": "Defqon.1 visitors offered refunds or guaranteed 2027 tickets after Code Red cancellation",
+        "publisher": "NL Times",
+        "published": "2026-07-01",
+        "fetchedAt": "2026-12-03",
+        "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
+      },
+      "dropped": 92
+    }
+  ],
+  "verified": {
+    "billings": 17,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "BLUE",
+    "BLACK",
+    "INDIGO"
+  ],
+  "dropped": []
+}

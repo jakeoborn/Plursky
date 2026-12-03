@@ -382,5 +382,36 @@
         "Sunday"
       ]
     ]
+  },
+  "lightning-in-a-bottle-2026": {
+    "festivalId": "lightning-in-a-bottle",
+    "name": "Lightning in a Bottle 2026",
+    "year": 2026,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2026-05-20",
+        "Wednesday"
+      ],
+      [
+        "2026-05-21",
+        "Thursday"
+      ],
+      [
+        "2026-05-22",
+        "Friday"
+      ],
+      [
+        "2026-05-23",
+        "Saturday"
+      ],
+      [
+        "2026-05-24",
+        "Sunday"
+      ]
+    ]
   }
 }
