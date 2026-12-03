@@ -144,7 +144,10 @@ function checkPage(entry, html, { verified }) {
   // "Earlier editions"; an open one lists every edition under "Past editions".
   // Each edition reads its own artist and set counts, and a lineup_only
   // edition says "set times not verified", never "0 sets": none were archived.
-  const past = HIST.filter(e => e.festivalId === id.replace(/-\d{4}$/, ''));
+  // Only EARLIER years: a finished festival's own year can be in the library
+  // too (a 2026 edition kept from its live schedule), and is never its own
+  // past edition.
+  const past = HIST.filter(e => e.festivalId === id.replace(/-\d{4}$/, '') && e.year < +id.slice(-4));
   const lookText = visibleText(section(html, 'lookback-h') || '');
   const pastLines = (section(html, 'past-h') || '').split('</li>').map(visibleText);
   const pastText = [lookText, ...pastLines].join(' ');

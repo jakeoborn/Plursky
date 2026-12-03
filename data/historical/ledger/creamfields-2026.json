@@ -1,0 +1,41 @@
+{
+  "id": "creamfields-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/creamfields-2026",
+    "title": "Creamfields 2026 Lineup - Aug 27 - 30, 2026",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c1ecaeb0c161ed483a06e91ce0079cf8ba70780fb1b38d7421f565e76db0e432",
+    "bytes": 4016
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 27, 2026",
+      "2": "Aug 28, 2026",
+      "3": "Aug 29, 2026",
+      "4": "Aug 30, 2026"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2026,
+    "lifecycle": "occurred",
+    "dates": "2026-08-27..2026-08-30",
+    "evidence": "https://en.wikipedia.org/w/index.php?title=Creamfields&oldid=1383678897",
+    "published": "2026-11-04T03:20:05Z rev 1383678897"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names the partners of back-to-back and featured sets as separate names; three stage names it lists among the acts (Arc, Apex, The Steel Yard) are left out. The page carries no publication date, and no dated article printing the whole lineup by day was found.",
+  "verified": {
+    "billings": 242,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

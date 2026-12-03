@@ -632,6 +632,7 @@ function editionSummary(e) {
   return e.lineupOnly
     ? e.unofficial ? `${actsN(e.artists)} from an unofficial source, ${esc(e.unofficial)}, because Plursky has no official lineup for that year. Set times not verified for this edition.`
       : `${actsN(e.artists)} from the official lineup. Set times not verified for this edition.`
+    : e.liveSource ? `${e.sets} sets on ${e.stages} stages, the schedule Plursky showed during the festival, read from ${e.liveSource.official ? "the festival's own schedule" : `${esc(e.liveSource.site)}, not the festival's own pages`}.`
     : `${e.sets} sets on ${e.stages} stages, with the day, stage and time the festival's official schedule printed.${e.missingStages ? ` Selected stages: the official schedule also listed ${missingList(e.missingStages)}, not included yet.` : ''}`;
 }
 

@@ -1,0 +1,110 @@
+{
+  "method": "live_dataset",
+  "registryId": "summerfest-2026",
+  "file": "data/festivals/summerfest-2026.js",
+  "rowsSha256": "e5fc7cd2642c3ef440207208626091248ccd88312baec72152dc62bb13f96b22",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://summerfest.com/lineup",
+      "observedAt": "2026-08-28",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE lineup + set times: the nine official daily schedule graphics linked from",
+    "//   summerfest.com/lineup (\"view daily schedules\"), hosted at",
+    "//   s3.summerfest.com/assets/files/2026/schedules/updates/, accessed 2026-08-28.",
+    "// SOURCE dates + hours: summerfest.com press release 2026-02-19 (\"Milwaukee’s Summerfest",
+    "//   Reveals 2026 Lineup\") — three weekends, Jun 18-20 / Jun 25-27 / Jul 2-4, noon to midnight.",
+    "// SOURCE stage positions: OpenStreetMap features inside Henry Maier Festival Park —",
+    "//   nine of the ten stages are mapped by name; only the AmFam House stage is placed by hand.",
+    "// SOURCE amenities: OpenStreetMap (First Aid x2, Police/Lost & Found, Event Tickets,",
+    "//   Bo Black Family Fountain, Big Gig BBQ, JoJo’s, Arts & Crafts Market, Wheel in the",
+    "//   Sky, Skyglider). Hydration and restroom pins are placed by hand."
+  ],
+  "stageOrder": [
+    "AmFam Amphitheater",
+    "BMO Pavilion",
+    "Big Backyard",
+    "Generac Power Stage",
+    "Miller Lite Oasis",
+    "Aurora Pavilion",
+    "T-Mobile Stage",
+    "Uline Warehouse",
+    "Summerville",
+    "AmFam House"
+  ],
+  "unconfirmed": [
+    {
+      "day": 4,
+      "stage": "Big Backyard",
+      "artist": "School of Rock",
+      "liveId": "su152",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 4,
+      "stage": "Generac Power Stage",
+      "artist": "School of Rock",
+      "liveId": "su157",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 4,
+      "stage": "Aurora Pavilion",
+      "artist": "School of Rock",
+      "liveId": "su168",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 4,
+      "stage": "T-Mobile Stage",
+      "artist": "School of Rock",
+      "liveId": "su173",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 4,
+      "stage": "Uline Warehouse",
+      "artist": "School of Rock",
+      "liveId": "su179",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 5,
+      "stage": "Big Backyard",
+      "artist": "School of Rock",
+      "liveId": "su198",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 5,
+      "stage": "Generac Power Stage",
+      "artist": "School of Rock",
+      "liveId": "su203",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 5,
+      "stage": "Aurora Pavilion",
+      "artist": "School of Rock",
+      "liveId": "su214",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 5,
+      "stage": "T-Mobile Stage",
+      "artist": "School of Rock",
+      "liveId": "su219",
+      "why": "the dataset marks this set's time unresolved"
+    },
+    {
+      "day": 5,
+      "stage": "Uline Warehouse",
+      "artist": "School of Rock",
+      "liveId": "su224",
+      "why": "the dataset marks this set's time unresolved"
+    }
+  ],
+  "dropped": []
+}

@@ -17,6 +17,7 @@ import { readRun as hardRun } from "./hard-wp-schedule.mjs";
 import { datesFromPost as shambhalaRun } from "./shambhala-webflow-schedule.mjs";
 import { embedPageOk, EMBED_PAGES } from "./dostuff-embed-schedule.mjs";
 import { METHOD as UNOFFICIAL_METHOD, sourceProblems } from "./unofficial.mjs";
+import { METHOD as LIVE_METHOD, ROLLOVER_HOUR as LIVE_ROLLOVER } from "./live-dataset.mjs";
 import { citeToken, datedLabel, dayMinutes, graphicPrints, receiptGaps, sameGraphic, undatedOwnPost, weekdayOf } from "./lib.mjs";
 
 // The festival's own web properties. A capture of anything else is not an
@@ -200,6 +201,31 @@ export function inEditionYear(date, e) {
   return !!date?.startsWith(`${e.year + 1}-01-`) && +date.slice(8, 10) <= 7 && !!first?.startsWith(`${e.year}-12-`);
 }
 
+// A live_dataset edition (live-dataset.mjs) is the app's own finished 2026
+// dataset, not an archived page: it names the dataset it was derived from (a
+// file in this repository and the live registry id the edition registers),
+// the hash of the derived rows, and the dataset's own sources. Whether its
+// rows are still exactly what that dataset gives is the verify gate's re-
+// derivation (scripts/test-historical-editions.mjs), which needs the live
+// registry; these are the checks the edition file answers alone.
+function liveDataset(e, meta, p) {
+  const v = e.provenance, d = v.dataset || {}, c = v.captures || [];
+  if (typeof meta.dataset !== "string" || !meta.dataset.endsWith(`-${e.year}`)) p.push(`${e.id}: a live dataset edition registers no live dataset of ${e.year}`);
+  if (e.year !== 2026) p.push(`${e.id}: a live dataset is the app's 2026 data; ${e.year} is not a live year`);
+  if (d.registryId !== meta.dataset) p.push(`${e.id}: derived from ${d.registryId}, the edition registry names ${meta.dataset}`);
+  if (d.file !== "data.jsx" && d.file !== `data/festivals/${d.registryId}.js`) p.push(`${e.id}: dataset file ${d.file} is neither data.jsx nor data/festivals/${d.registryId}.js`);
+  if (!/^[0-9a-f]{64}$/.test(d.sha256 || "")) p.push(`${e.id}: no hash of the derived rows`);
+  if (c.length !== 1 || c[0].page !== "dataset" || c[0].file !== d.file || c[0].registryId !== d.registryId || c[0].sha256 !== d.sha256) p.push(`${e.id}: its capture is not its dataset`);
+  if ("official" in v) p.push(`${e.id}: a live dataset edition claims an official capture`);
+  if (e.rolloverHour !== LIVE_ROLLOVER) p.push(`${e.id}: rollover ${e.rolloverHour}, the app's night rule is ${LIVE_ROLLOVER}:00`);
+  if (!v.sources || typeof v.sources !== "object" || !Array.isArray(v.sourceComments) || v.sourceComments.some(l => typeof l !== "string" || !/^\s*\/\//.test(l)))
+    p.push(`${e.id}: a live dataset edition carries its dataset's sources and source comments`);
+  else if (!Object.keys(v.sources).length && !v.sourceComments.length) p.push(`${e.id}: its dataset names no source`);
+  for (const u of v.unconfirmed || [])
+    if (!e.days.some(x => x.day === u.day) || !u.stage || !u.billing || !u.why) p.push(`${e.id}: an act left out for want of a time needs its day, stage, billing and reason`);
+  if (e.notes) p.push(`${e.id}: a live dataset edition carries no notes; its dataset's own source notes are its record`);
+}
+
 export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   const p = [];
   const meta = EDITIONS[e.id];
@@ -273,6 +299,8 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     if (c.length !== 1 || c[0].url !== src?.url || c[0].sha256 !== src?.sha256 || c[0].fetchedAt !== src?.fetchedAt) p.push(`${e.id}: its capture is not its source`);
     if (hostIn(OFFICIAL_HOSTS[e.festivalId], hostOf(src?.url || ""))) p.push(`${e.id}: ${hostOf(src?.url || "")} is the festival's own site; read it as an official page`);
   } else if (e.provenance?.unofficial || e.provenance?.source) p.push(`${e.id}: an official extraction carries an unofficial source`);
+  else if (e.provenance?.extractionMethod === LIVE_METHOD) liveDataset(e, meta, p);
+  else if (meta.dataset) p.push(`${e.id}: names a live dataset but is registered as ${meta.method}`);
   else if (e.provenance?.extractionMethod === "official_sources") officialSources(e, meta, p);
   else for (const c of e.provenance?.captures || []) {
     const url = c.archivedUrl || c.pageArchivedUrl;

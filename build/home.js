@@ -1995,7 +1995,7 @@ function HomeScreen({
     eyebrow: "Offline mode",
     text: "Lineup and map stay available on this phone."
   }) : showSetup ? React.createElement(FieldNotice, {
-    text: "Personalize Plursky — name, Spotify, reminders.",
+    text: "Personalize Plursky — name and reminders.",
     action: "Set up",
     onAction: () => window.plurskyOpenPersonalize?.(),
     onDismiss: () => {

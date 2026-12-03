@@ -1,0 +1,47 @@
+{
+  "method": "live_dataset",
+  "registryId": "outside-lands-2026",
+  "file": "data/festivals/outside-lands-2026.js",
+  "rowsSha256": "b0bebdf0520b3eea332d94add425e3e7d56ef52e14e3f392f70ca8b7bb6bd1a1",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://inmusicblog.com/",
+      "observedAt": "2026-08-28",
+      "official": false
+    }
+  },
+  "sourceComments": [
+    "// SOURCE lineup + set times: InMusic per-day set-time listings (inmusicblog.com,",
+    "//   2026-08-07 / -08 / -09), captured 2026-08-28. SECONDARY SOURCE, flagged: the official",
+    "//   sfoutsidelands.com/lineup page was taken down after the festival (404 as of",
+    "//   2026-08-28) and web.archive.org is not reachable from this environment, so the",
+    "//   primary could not be re-read. Headline slots cross-check against the SF Chronicle and",
+    "//   Riff Magazine set-time reports (Charli xcx 8:40 Lands End, The Strokes 8:35,",
+    "//   RÜFÜS DU SOL 8:25, PinkPantheress 8:45 Sutro, The xx 8:10 Twin Peaks).",
+    "// SOURCE hours: gates 11am, music noon-10pm — SF Chronicle 2026 festival guide.",
+    "//   No hours field: sfoutsidelands.com/info prints no hours as of 2026-09-24 (the",
+    "//   festival is over), and press is not a source for the page. Lane ruling 2026-09-24.",
+    "// SOURCE stage positions: OpenStreetMap — Polo Field, Hellman Hollow, Lindley Meadow and",
+    "//   Marx Meadow are measured features; SOMA, Dolores’ and Duboce Triangle are by hand."
+  ],
+  "stageOrder": [
+    "Lands End",
+    "Twin Peaks",
+    "Sutro",
+    "Panhandle",
+    "SOMA Tent",
+    "Dolores'",
+    "Duboce Triangle"
+  ],
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "Duboce Triangle",
+      "start": "19:45",
+      "end": "20:45",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
+}

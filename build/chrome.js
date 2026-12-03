@@ -1914,17 +1914,23 @@ function getSetTrackIntervals(festivalId) {
 function clearSetTrack(festivalId) {
   var all = _readSetTrackStore();
   var taps = _readJsonStore(SET_TAP_STORE_KEY);
+  var kept = _readJsonStore(SET_SUMMARY_STORE_KEY);
   var had = festivalId in all,
-    hadTaps = festivalId in taps;
-  if (!had && !hadTaps) return false;
+    hadTaps = festivalId in taps,
+    hadKept = festivalId in kept;
+  if (!had && !hadTaps && !hadKept) return false;
   delete all[festivalId];
   delete taps[festivalId];
+  delete kept[festivalId];
   _setTrackNativeClear();
   try {
     localStorage.setItem(SET_TRACK_STORE_KEY, JSON.stringify(all));
   } catch {}
   try {
     localStorage.setItem(SET_TAP_STORE_KEY, JSON.stringify(taps));
+  } catch {}
+  try {
+    localStorage.setItem(SET_SUMMARY_STORE_KEY, JSON.stringify(kept));
   } catch {}
   try {
     window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
@@ -1938,13 +1944,16 @@ function clearAllSetTrack() {
   try {
     localStorage.removeItem(SET_TAP_STORE_KEY);
   } catch {}
+  try {
+    localStorage.removeItem(SET_SUMMARY_STORE_KEY);
+  } catch {}
   _setTrackNativeClear();
   try {
     window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
   } catch {}
 }
 function _setTrackHasAny() {
-  return Object.keys(_readSetTrackStore()).length > 0 || Object.keys(_readJsonStore(SET_TAP_STORE_KEY)).length > 0;
+  return Object.keys(_readSetTrackStore()).length > 0 || Object.keys(_readJsonStore(SET_TAP_STORE_KEY)).length > 0 || Object.keys(_readJsonStore(SET_SUMMARY_STORE_KEY)).length > 0;
 }
 function _setTrackNative() {
   var P = window.Capacitor?.isNativePlatform?.() && window.Capacitor?.Plugins?.SetTrack;
@@ -2310,10 +2319,84 @@ function clearStageCalibration(festivalId) {
   } catch {}
   return true;
 }
+var SET_SUMMARY_STORE_KEY = "plursky_set_summary_v1";
+var SET_RETAIN_MS = 30 * 86400000;
+var _SET_SUMMARY_FIELDS = ["verdict", "caught", "minutes", "setMin", "timeClass", "arrivedMin", "leftEarlyMin"];
+function getSetSummary(festivalId) {
+  var s = _readJsonStore(SET_SUMMARY_STORE_KEY)[festivalId];
+  return s && typeof s === "object" && !Array.isArray(s) ? s : null;
+}
+function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
+  var runs = _readSetTrackStore(),
+    taps = _readJsonStore(SET_TAP_STORE_KEY),
+    calib = _readJsonStore(SET_CALIB_STORE_KEY);
+  var done = [];
+  for (var fid of new Set([...Object.keys(runs), ...Object.keys(taps), ...Object.keys(calib)])) {
+    var ds = sets[fid],
+      cfg = ds && ds.config;
+    var w = cfg && typeof _festivalWindow === "function" ? _festivalWindow(cfg) : null;
+    if (!w || !(nowMs > w.endMs + SET_RETAIN_MS) || !Array.isArray(ds.artists)) continue;
+    var c = cfg.id ? cfg : {
+      ...cfg,
+      id: fid
+    };
+    var iv = setTrackEvidence(c);
+    var all = _readJsonStore(SET_SUMMARY_STORE_KEY);
+    var out = {
+      ...(getSetSummary(fid) || {})
+    };
+    for (var a of ds.artists) {
+      if (!a || !a.id) continue;
+      var v = attendanceVerdict(a, iv, c);
+      if (v.verdict === "none") continue;
+      var row = {};
+      for (var _k2 of _SET_SUMMARY_FIELDS) if (v[_k2] !== undefined) row[_k2] = v[_k2];
+      out[a.id] = row;
+    }
+    if (Object.keys(out).length) {
+      all[fid] = out;
+      try {
+        localStorage.setItem(SET_SUMMARY_STORE_KEY, JSON.stringify(all));
+      } catch {
+        continue;
+      }
+    }
+    delete runs[fid];
+    delete taps[fid];
+    delete calib[fid];
+    done.push(fid);
+  }
+  if (!done.length) return done;
+  try {
+    localStorage.setItem(SET_TRACK_STORE_KEY, JSON.stringify(runs));
+  } catch {}
+  try {
+    localStorage.setItem(SET_TAP_STORE_KEY, JSON.stringify(taps));
+  } catch {}
+  try {
+    localStorage.setItem(SET_CALIB_STORE_KEY, JSON.stringify(calib));
+  } catch {}
+  try {
+    window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
+  } catch {}
+  return done;
+}
 function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   if (!a || !cfg || !cfg.id) return null;
   var manual = getSetManual(cfg.id, a.id);
   if (manual === "absent") return null;
+  var kept = !manual && getSetSummary(cfg.id);
+  if (kept && kept[a.id]) {
+    var _k3 = kept[a.id];
+    return {
+      ..._k3,
+      span: null,
+      manual: null,
+      kept: true,
+      label: attendanceVerdictLabel(_k3),
+      receipt: attendanceReceipt(_k3)
+    };
+  }
   var iv = setTrackEvidence(cfg);
   if (!manual && (!iv[a.stage] || !iv[a.stage].length)) return null;
   var v = attendanceVerdict(a, iv, cfg, manual ? {
@@ -2324,7 +2407,8 @@ function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   return {
     ...v,
     manual,
-    label: manual && label ? `${label} · your edit` : label
+    label: manual && label ? `${label} · your edit` : label,
+    receipt: attendanceReceipt(v)
   };
 }
 function setTrackSummary(artists, cfg = window.FESTIVAL_CONFIG) {
@@ -2344,6 +2428,11 @@ function SetTrackingWatcher() {
   var {
     active: bsActive
   } = useBatterySaver();
+  React.useEffect(() => {
+    try {
+      setTrackRetain();
+    } catch {}
+  }, []);
   React.useEffect(() => {
     var on = () => bump();
     window.addEventListener(SET_TRACK_EVENT, on);
@@ -4203,6 +4292,7 @@ function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
   var ds = _attendedDataSets()[cfg.id] || {};
   var artists = ds.artists || (window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id === cfg.id ? window.ARTISTS : []) || [];
   var iv = setTrackEvidence(cfg);
+  var kept = getSetSummary(cfg.id) || {};
   var attended = new Set(Object.values(getAllAttended(cfg.id)).flat());
   var saved = new Set(_savedSetIds(cfg.id));
   var now = Date.now();
@@ -4212,7 +4302,7 @@ function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
     var ev = attendEvidenceList(a, iv, cfg);
     var w = saved.has(a.id) && attendTimeClass(a) !== "blank" ? attendSetWindowMs(a, cfg, []) : null;
     var savedOver = !!w && w.endMs < now;
-    if (!manual && !ev.length && !attended.has(a.id) && !savedOver) continue;
+    if (!manual && !ev.length && !kept[a.id] && !attended.has(a.id) && !savedOver) continue;
     rows.push({
       a,
       manual,
@@ -4474,7 +4564,7 @@ function SetCorrectionPanel({
   var manual = getSetManual(cfg.id, a.id);
   var v = setTrackVerdict(a, cfg);
   var ev = attendEvidenceList(a, setTrackEvidence(cfg), cfg);
-  var said = manual === "absent" ? "You said you weren't there" : v && v.label ? v.label : ev.length ? "You were there, length unknown" : "No record";
+  var said = manual === "absent" ? "You said you weren't there" : v && v.label ? v.receipt ? `${v.label} · ${v.receipt}` : v.label : ev.length ? "You were there, length unknown" : "No record";
   var opt = (value, text) => {
     var on = manual === value;
     return React.createElement("button", {
@@ -4685,7 +4775,7 @@ function SetAttendanceRow({
     style: {
       marginBottom: 6
     }
-  }, manual === "absent" ? "Not there · your edit" : v.label), React.createElement("div", {
+  }, manual === "absent" ? "Not there · your edit" : v.receipt ? `${v.label} · ${v.receipt}` : v.label), React.createElement("div", {
     style: {
       display: "flex",
       columnGap: 8,

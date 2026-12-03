@@ -3787,8 +3787,11 @@ function attendanceVerdict(a, intervals, cfg, opts = {}) {
   if (timeClass === "third_party") return reached || gps.length < inside.length ? res("unknown", true, minutes, setMin, span(inside)) : res("brief", false, minutes, setMin, span(inside));
   const first = gps.length ? Math.min(...gps.map(r => r.from)) : Infinity;
   const last = gps.length ? Math.max(...gps.map(r => r.to)) : -Infinity;
-  if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return res("full", true, minutes, setMin, span(inside));
-  if (reached) return res("partial", true, minutes, setMin, span(inside));
+  // When you got there and when you left, as minutes into the set and before
+  // its end: the receipt's only inputs. Never a time of day.
+  const edges = { arrivedMin: Math.max(0, Math.round((first - w.startMs) / 60000)), leftEarlyMin: Math.max(0, Math.round((w.endMs - last) / 60000)) };
+  if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return { ...res("full", true, minutes, setMin, span(inside)), ...edges };
+  if (reached) return { ...res("partial", true, minutes, setMin, span(inside)), ...edges };
   if (gps.length < inside.length) return res("unknown", true, minutes, setMin, span(inside));   // a photo lifts it to caught, never to full
   return res("brief", false, minutes, setMin, span(inside));
 }
@@ -3800,6 +3803,23 @@ function attendanceVerdictLabel(v) {
   const r5 = n => Math.max(5, Math.round(n / 5) * 5);
   if (v.verdict === "partial") return v.minutes != null && v.setMin ? `≈ ${r5(v.minutes)} of ${r5(v.setMin)} min` : "Part of the set";
   if (v.verdict === "unknown" && v.caught && v.minutes) return `≈ ${r5(v.minutes)} min`;
+  return "";
+}
+
+// The set receipt: how the minutes fell, beside the label. "start to finish"
+// / "arrived 25 min in, left 5 min early". Rounded to 5 like the label, and
+// never a time of day or a place, so a screenshot shows neither. Only a full
+// or part set the evidence timed carries arrivedMin, so a correction, an
+// unknown length or a brief pass gets nothing.
+function attendanceReceipt(v) {
+  if (!v || v.arrivedMin == null || v.leftEarlyMin == null) return "";
+  if (v.verdict === "full") return "start to finish";
+  if (v.verdict !== "partial") return "";
+  const r5 = n => Math.round(n / 5) * 5;
+  const a = r5(v.arrivedMin), l = r5(v.leftEarlyMin);
+  if (a > 0 && l > 0) return `arrived ${a} min in, left ${l} min early`;
+  if (a > 0) return `arrived ${a} min in, stayed to the end`;
+  if (l > 0) return `there from the start, left ${l} min early`;
   return "";
 }
 

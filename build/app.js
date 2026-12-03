@@ -868,13 +868,6 @@ function PersonalizeSheet({
     }
   }), rule, React.createElement("div", {
     style: title
-  }, "Spotify"), React.createElement("p", {
-    style: why
-  }, "Marks the artists you already love across the lineup."), state.spotifyConnected ? done("Connected") : React.createElement(FieldButton, {
-    kind: "secondary",
-    onClick: () => startSpotifyAuth()
-  }, "Connect Spotify"), rule, React.createElement("div", {
-    style: title
   }, "Set reminders"), React.createElement("p", {
     style: why
   }, notifSupported ? "A heads-up 15 minutes before each saved set starts." : "This browser can’t send notifications. You can still set alarms from the Lineup."), notifSupported && (notifPerm === "granted" ? done("On") : React.createElement(FieldButton, {

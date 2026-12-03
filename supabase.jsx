@@ -685,11 +685,11 @@ const _STORAGE_KEY_CLASSES = {
     "am_user_token", "plursky_group_code", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state",
   ],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
-  // Set tracking's evidence stores (GPS runs, taps, corrections, stage anchors
+  // Set tracking's evidence stores (GPS runs, taps, corrections, kept receipts, stage anchors
   // with lat/lng) never leave the phone; only chrome.jsx reads them. Globs, so
   // this file never names their keys. The verdicts they produce are exported
   // through plursky_attended_v2.
-  device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_stage_calib_*"],
+  device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: [
     "artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1",
     "setlist_*_v3", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
@@ -741,6 +741,9 @@ function _accountExportPayload(cloudUser) {
     let raw = null; try { raw = localStorage.getItem(k); } catch {}
     if (raw == null) continue;
     let v = raw; try { v = JSON.parse(raw); } catch {}
+    // Moments leave the phone the way a cloud backup does (_slimMomentsForSync):
+    // without the photo's capture location, compass heading or device file path.
+    if (k === "plursky_moments_v1" && v && typeof v === "object" && !Array.isArray(v)) v = { ...v, ..._slimMomentsForSync(v) };
     (cls === "setting" ? settings : data)[k] = _exportScrub(v);
   }
   return {
@@ -751,7 +754,7 @@ function _accountExportPayload(cloudUser) {
     account: cloudUser ? { id: cloudUser.id || null, email: cloudUser.email || null } : null,
     data,
     settings,
-    notIncluded: "Photo and video files stay on this phone (moments keep their photo ids). Sign-in tokens, crew codes, other people's messages and ids, and downloaded data the app can fetch again are never exported.",
+    notIncluded: "Photo and video files, and where and in which direction each was taken, stay on this phone (moments keep their photo ids). Sign-in tokens, crew codes, other people's messages and ids, and downloaded data the app can fetch again are never exported.",
   };
 }
 async function sbExportUserData() {

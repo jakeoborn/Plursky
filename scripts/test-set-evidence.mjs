@@ -288,7 +288,7 @@ const MUT = [
   ["chrome", ".filter(st => !_stageIsMobile(st.id, stages));", ";"],
   ["chrome", 'if (phase !== "live") return {\n    status: "not-live"\n  };\n  _recordSetTap(cfg.id, nowMs, a.stage, true);', '_recordSetTap(cfg.id, nowMs, a.stage, true);'],
   ["data", "if (!cfg || !cfg.id || typeof stageCalibrationAnchors !== \"function\") return measured;", "return measured;"],
-  ["chrome", "if (!manual && !ev.length && !attended.has(a.id) && !savedOver) continue;", "if (!manual && !ev.length && !attended.has(a.id)) continue;"],
+  ["chrome", "if (!manual && !ev.length && !kept[a.id] && !attended.has(a.id) && !savedOver) continue;", "if (!manual && !ev.length && !kept[a.id] && !attended.has(a.id)) continue;"],
 ];
 let caught = 0, mutFail = 0;
 for (const [file, from, to] of MUT) {

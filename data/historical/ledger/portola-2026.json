@@ -1,0 +1,44 @@
+{
+  "method": "live_dataset",
+  "registryId": "portola-2026",
+  "file": "data/festivals/portola-2026.js",
+  "rowsSha256": "8c8c3c9904a244b53e6b030b799b235ecbd6e43d07a5b0bdacca2ecc030773de",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://portolamusicfestival.com/set-times",
+      "observedAt": "2026-09-06",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE set times: portolamusicfestival.com/set-times — the two official",
+    "//   grid images, 2026-Portola-SetTimes-Saturday.jpg and -Sunday.jpg,",
+    "//   read 2026-09-06. Every start/end below is off those grids.",
+    "// SOURCE stages + day split: the SAME page's four per-stage lineup posters",
+    "//   (warehouse-26.jpg, crane-stage-26.jpg, ship-tent-26.jpg,",
+    "//   pier-stage-26.jpg), read independently of the grids.",
+    "//   ✓ CROSS-CHECKED: the posters and the grids agree act-for-act on all",
+    "//   four stages across both days — 63 acts, zero orphans in either",
+    "//   direction. Two independent official artifacts, one answer.",
+    "//   ⚠ DESPACIO appears ONLY on the set-time grids, never on a poster,",
+    "//   because it has no lineup — it IS the act (the mirrorball soundsystem,",
+    "//   one continuous set per day). That makes FIVE stages, not four. Do not",
+    "//   \"correct\" this down to the four that have posters.",
+    "// SOURCE stage COLOURS: sampled from the poster backgrounds themselves —",
+    "//   #DFB930 Warehouse, #DE6A2F Crane, #2B5223 Ship Tent, #2C4096 Pier.",
+    "//   Despacio has no poster and therefore no official colour; see below.",
+    "// SOURCE hours + policy: portolamusicfestival.com/general-info, read",
+    "//   2026-09-06 — \"Venue doors open at 1pm PT both days\", \"You must be 21",
+    "//   years or older\", \"No Re-Entry\", cashless, no parking, rain or shine.",
+    "// SOURCE venue: OpenStreetMap way 24311406, via Overpass 2026-09-06.",
+    "// SOURCE sun times: api.sunrise-sunset.org at the OSM centroid, 2026-09-06."
+  ],
+  "stageOrder": [
+    "Pier Stage",
+    "Warehouse",
+    "Crane Stage",
+    "Ship Tent",
+    "Despacio"
+  ],
+  "dropped": []
+}

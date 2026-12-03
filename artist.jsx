@@ -2450,7 +2450,11 @@ function ArtistScreen({ state, setState }) {
         </div>
 
         {/* ── Preview player ────────────────────────────────── */}
-        <div style={{
+        {/* Previews come from Spotify only (iTunes previews may only sit
+            next to a store badge), and Spotify is no longer offered as a
+            connection, so the row shows only for a listener who linked it
+            before. Nobody else is asked to connect. */}
+        {connected && <div style={{
           background: "var(--ink)", color: "var(--paper)",
           borderRadius: 16, padding: 14, marginBottom: 16,
           display: "flex", alignItems: "center", gap: 12,
@@ -2492,8 +2496,7 @@ function ArtistScreen({ state, setState }) {
             {/* The card is inverted (ink ground), so the status line takes the
                 card's own text colour; --ink here drew it invisible. */}
             <div className="mono" data-preview-status style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--paper)", opacity: 0.72, marginTop: 3 }}>
-              {!connected     ? "CONNECT SPOTIFY TO PREVIEW"
-               : preview === "none"    ? "NO PREVIEW AVAILABLE"
+              {preview === "none"    ? "NO PREVIEW AVAILABLE"
                : preview === "loading" ? "LOADING…"
                : playing               ? "PLAYING · VIA SPOTIFY"
                :                         "TAP TO PLAY · 30 SEC"}
@@ -2513,7 +2516,7 @@ function ArtistScreen({ state, setState }) {
               }} />
             ))}
           </div>
-        </div>
+        </div>}
 
       </div>
       </ScrollBody>

@@ -244,6 +244,10 @@ export function build(root = ROOT, overrides = null) {
     // A canceled edition never ran: its printed sets are kept in the library
     // as evidence, but nobody is credited with playing it.
     if (!listedEdition(ed)) continue;
+    // A live_dataset edition is a copy of a 2026 dataset the app still
+    // carries: while that dataset is in the registry its rows are read above
+    // as live rows, so reading the copy too would credit every set twice.
+    if (ed.provenance?.extractionMethod === 'live_dataset' && DS[ed.provenance.dataset?.registryId]?.artists?.length) continue;
     const art = new Map(ed.artists.map(a => [a.id, a])), st = new Map(ed.stages.map(s => [s.id, s.name])), days = new Map((ed.days || []).map(d => [d.day, d.date]));
     // §4.5: an archived day is what the official page printed when it was
     // archived, so each set carries that capture's date, in the edition's zone.

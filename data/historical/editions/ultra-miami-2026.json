@@ -1,0 +1,2751 @@
+{
+ "id": "ultra-miami-2026",
+ "festivalId": "ultra-miami",
+ "name": "Ultra Miami 2026",
+ "year": 2026,
+ "timezone": "America/New_York",
+ "rolloverHour": 8,
+ "completeness": "complete_schedule",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-03-27",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-03-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-03-29",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-miami-2026:ultra-main-stage",
+   "name": "ULTRA Main Stage"
+  },
+  {
+   "id": "ultra-miami-2026:worldwide-stage",
+   "name": "Worldwide Stage"
+  },
+  {
+   "id": "ultra-miami-2026:megastructure",
+   "name": "Megastructure"
+  },
+  {
+   "id": "ultra-miami-2026:the-cove",
+   "name": "The Cove"
+  },
+  {
+   "id": "ultra-miami-2026:live-stage",
+   "name": "Live Stage"
+  },
+  {
+   "id": "ultra-miami-2026:umf-radio-stage",
+   "name": "UMF Radio Stage"
+  },
+  {
+   "id": "ultra-miami-2026:oasis",
+   "name": "Oasis"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-miami-2026:frank-walker",
+   "name": "Frank Walker",
+   "key": "frank-walker",
+   "performers": [
+    "frank-walker"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:voyd",
+   "name": "VOYD",
+   "key": "voyd",
+   "performers": [
+    "voyd"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:worship",
+   "name": "Worship",
+   "key": "worship",
+   "performers": [
+    "worship"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:bzrp",
+   "name": "Bzrp",
+   "key": "bzrp",
+   "performers": [
+    "bzrp"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:alesso-b2b-martin-garrix",
+   "name": "Alesso b2b Martin Garrix",
+   "key": "alesso-b2b-martin-garrix",
+   "performers": [
+    "alesso",
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:gil-glaze",
+   "name": "Gil Glaze",
+   "key": "gil-glaze",
+   "performers": [
+    "gil-glaze"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:mykris",
+   "name": "MYKRIS",
+   "key": "mykris",
+   "performers": [
+    "mykris"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:halo",
+   "name": "HALÕ",
+   "key": "halo",
+   "performers": [
+    "halo"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:sebastian-ingrosso-b2b-steve-angello",
+   "name": "Sebastian Ingrosso b2b Steve Angello",
+   "key": "sebastian-ingrosso-b2b-steve-angello",
+   "performers": [
+    "sebastian-ingrosso",
+    "steve-angello"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:kapuchon",
+   "name": "Kapuchon",
+   "key": "kapuchon",
+   "performers": [
+    "kapuchon"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:me-n-u",
+   "name": "ME N U",
+   "key": "me-n-u",
+   "performers": [
+    "me-n-u"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:r3hab",
+   "name": "R3HAB",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:artbat",
+   "name": "ARTBAT",
+   "key": "artbat",
+   "performers": [
+    "artbat"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:marlon-hoffstadt",
+   "name": "Marlon Hoffstadt",
+   "key": "marlon-hoffstadt",
+   "performers": [
+    "marlon-hoffstadt"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:prada2000",
+   "name": "Prada2000",
+   "key": "prada2000",
+   "performers": [
+    "prada2000"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:matty-ralph",
+   "name": "Matty Ralph",
+   "key": "matty-ralph",
+   "performers": [
+    "matty-ralph"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:superstrings",
+   "name": "Superstrings",
+   "key": "superstrings",
+   "performers": [
+    "superstrings"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:armin-van-buuren-b2b-marlon-hoffstadt",
+   "name": "Armin van Buuren b2b Marlon Hoffstadt",
+   "key": "armin-van-buuren-b2b-marlon-hoffstadt",
+   "performers": [
+    "armin-van-buuren",
+    "marlon-hoffstadt"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:julian-cross",
+   "name": "Julian Cross",
+   "key": "julian-cross",
+   "performers": [
+    "julian-cross"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:distinct-motive",
+   "name": "Distinct Motive",
+   "key": "distinct-motive",
+   "performers": [
+    "distinct-motive"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:sidequest",
+   "name": "Sidequest",
+   "key": "sidequest",
+   "performers": [
+    "sidequest"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:daniel-allan",
+   "name": "Daniel Allan",
+   "key": "daniel-allan",
+   "performers": [
+    "daniel-allan"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:armnhmr",
+   "name": "ARMNHMR",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:hol",
+   "name": "HOL!",
+   "key": "hol",
+   "performers": [
+    "hol"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:bou",
+   "name": "BOU",
+   "key": "bou",
+   "performers": [
+    "bou"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:outlaw-b2b-trym",
+   "name": "Outlaw b2b Trym",
+   "key": "outlaw-b2b-trym",
+   "performers": [
+    "outlaw",
+    "trym"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:u-uk-uk1mat-u",
+   "name": "¥ØU$UK€ ¥UK1MAT$U",
+   "key": "u-uk-uk1mat-u",
+   "performers": [
+    "u-uk-uk1mat-u"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:isoxo",
+   "name": "ISOXO",
+   "key": "isoxo",
+   "performers": [
+    "isoxo"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:big-florida",
+   "name": "Big Florida",
+   "key": "big-florida",
+   "performers": [
+    "big-florida"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:bolo",
+   "name": "BOLO",
+   "key": "bolo",
+   "performers": [
+    "bolo"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:layz",
+   "name": "LAYZ",
+   "key": "layz",
+   "performers": [
+    "layz"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:holy-priest",
+   "name": "Holy Priest",
+   "key": "holy-priest",
+   "performers": [
+    "holy-priest"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:peekaboo",
+   "name": "Peekaboo",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:ray-volpe-b2b-sullivan-king",
+   "name": "Ray Volpe b2b Sullivan King",
+   "key": "ray-volpe-b2b-sullivan-king",
+   "performers": [
+    "ray-volpe",
+    "sullivan-king"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:wankdat",
+   "name": "Wankdat",
+   "key": "wankdat",
+   "performers": [
+    "wankdat"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:mar-t",
+   "name": "MAR-T",
+   "key": "mar-t",
+   "performers": [
+    "mar-t"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:massano",
+   "name": "Massano",
+   "key": "massano",
+   "performers": [
+    "massano"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:andy-pate-b2b-rod-b",
+   "name": "Andy Pate b2b Rod B.",
+   "key": "andy-pate-b2b-rod-b",
+   "performers": [
+    "andy-pate",
+    "rod-b"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:juliet-fox",
+   "name": "Juliet Fox",
+   "key": "juliet-fox",
+   "performers": [
+    "juliet-fox"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:alan-fitzpatrick-b2b-marco-faraone",
+   "name": "Alan Fitzpatrick b2b Marco Faraone",
+   "key": "alan-fitzpatrick-b2b-marco-faraone",
+   "performers": [
+    "alan-fitzpatrick",
+    "marco-faraone"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:sasha-john-digweed",
+   "name": "Sasha_John Digweed",
+   "key": "sasha-john-digweed",
+   "performers": [
+    "sasha-john-digweed"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:adam-beyer-b2b-joseph-capriati",
+   "name": "Adam Beyer b2b Joseph Capriati",
+   "key": "adam-beyer-b2b-joseph-capriati",
+   "performers": [
+    "adam-beyer",
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:bassett-b2b-christopher-james",
+   "name": "Bassett b2b Christopher James",
+   "key": "bassett-b2b-christopher-james",
+   "performers": [
+    "bassett",
+    "christopher-james"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:scenarios",
+   "name": "Scenarios",
+   "key": "scenarios",
+   "performers": [
+    "scenarios"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:argy-b2b-mind-against",
+   "name": "Argy b2b Mind Against",
+   "key": "argy-b2b-mind-against",
+   "performers": [
+    "argy",
+    "mind-against"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:amelie-lens-b2b-sara-landry",
+   "name": "Amelie Lens b2b Sara Landry",
+   "key": "amelie-lens-b2b-sara-landry",
+   "performers": [
+    "amelie-lens",
+    "sara-landry"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:godtripper",
+   "name": "Godtripper",
+   "key": "godtripper",
+   "performers": [
+    "godtripper"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:alt8",
+   "name": "ALT8",
+   "key": "alt8",
+   "performers": [
+    "alt8"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:999999999",
+   "name": "999999999",
+   "key": "999999999",
+   "performers": [
+    "999999999"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:clara-cuve",
+   "name": "Clara Cuvé",
+   "key": "clara-cuve",
+   "performers": [
+    "clara-cuve"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:joa",
+   "name": "JOA",
+   "key": "joa",
+   "performers": [
+    "joa"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:olympe",
+   "name": "Olympe",
+   "key": "olympe",
+   "performers": [
+    "olympe"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:rivo",
+   "name": "Rivo",
+   "key": "rivo",
+   "performers": [
+    "rivo"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:kasia",
+   "name": "Kasia",
+   "key": "kasia",
+   "performers": [
+    "kasia"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:deep-dish",
+   "name": "Deep Dish",
+   "key": "deep-dish",
+   "performers": [
+    "deep-dish"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:colyn-b2b-innellea",
+   "name": "Colyn b2b Innellea",
+   "key": "colyn-b2b-innellea",
+   "performers": [
+    "colyn",
+    "innellea"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:cassian",
+   "name": "Cassian",
+   "key": "cassian",
+   "performers": [
+    "cassian"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:joris-voorn-b2b-korolova",
+   "name": "Joris Voorn b2b Korolova",
+   "key": "joris-voorn-b2b-korolova",
+   "performers": [
+    "joris-voorn",
+    "korolova"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:m-o-n-r-o-e",
+   "name": "M.O.N.R.O.E.",
+   "key": "m-o-n-r-o-e",
+   "performers": [
+    "m-o-n-r-o-e"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:plastik-funk",
+   "name": "Plastik Funk",
+   "key": "plastik-funk",
+   "performers": [
+    "plastik-funk"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:black-fancy",
+   "name": "Black Fancy",
+   "key": "black-fancy",
+   "performers": [
+    "black-fancy"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:malone",
+   "name": "Malóne",
+   "key": "malone",
+   "performers": [
+    "malone"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:rossi",
+   "name": "Rossi.",
+   "key": "rossi",
+   "performers": [
+    "rossi"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:dennis-cruz-b2b-seth-troxler",
+   "name": "Dennis Cruz b2b Seth Troxler",
+   "key": "dennis-cruz-b2b-seth-troxler",
+   "performers": [
+    "dennis-cruz",
+    "seth-troxler"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:afrobeta",
+   "name": "Afrobeta",
+   "key": "afrobeta",
+   "performers": [
+    "afrobeta"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:shima",
+   "name": "SHIMA",
+   "key": "shima",
+   "performers": [
+    "shima"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:black-tiger-sex-machine-presents-connected-fighters",
+   "name": "Black Tiger Sex Machine presents Connected Fighters",
+   "key": "black-tiger-sex-machine-presents-connected-fighters",
+   "performers": [
+    "black-tiger-sex-machine-presents-connected-fighters"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:levity-presents-lasership",
+   "name": "Levity presents Lasership",
+   "key": "levity-presents-lasership",
+   "performers": [
+    "levity-presents-lasership"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:miss-bashful",
+   "name": "Miss Bashful",
+   "key": "miss-bashful",
+   "performers": [
+    "miss-bashful"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:confidence-man",
+   "name": "Confidence Man",
+   "key": "confidence-man",
+   "performers": [
+    "confidence-man"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:snow-strippers",
+   "name": "Snow Strippers",
+   "key": "snow-strippers",
+   "performers": [
+    "snow-strippers"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:boys-noize-live",
+   "name": "Boys Noize Live",
+   "key": "boys-noize-live",
+   "performers": [
+    "boys-noize-live"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:brutalismus-3000",
+   "name": "Brutalismus 3000",
+   "key": "brutalismus-3000",
+   "performers": [
+    "brutalismus-3000"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:boiish",
+   "name": "BOIISH",
+   "key": "boiish",
+   "performers": [
+    "boiish"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:parisi",
+   "name": "Parisi",
+   "key": "parisi",
+   "performers": [
+    "parisi"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:tim3less",
+   "name": "TIM3LESS",
+   "key": "tim3less",
+   "performers": [
+    "tim3less"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:zhu",
+   "name": "ZHU",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:linney",
+   "name": "Linney",
+   "key": "linney",
+   "performers": [
+    "linney"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:ookay",
+   "name": "Ookay",
+   "key": "ookay",
+   "performers": [
+    "ookay"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:nostalgix",
+   "name": "Nostalgix",
+   "key": "nostalgix",
+   "performers": [
+    "nostalgix"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:special-guest-b2b-special-guest",
+   "name": "Special Guest b2b Special Guest",
+   "key": "special-guest-b2b-special-guest",
+   "performers": []
+  },
+  {
+   "id": "ultra-miami-2026:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:bloody-beetroots-throwback-electro-set",
+   "name": "Bloody Beetroots (Throwback Electro Set)",
+   "key": "bloody-beetroots-throwback-electro-set",
+   "performers": [
+    "bloody-beetroots-throwback-electro-set"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:cgk",
+   "name": "CGK",
+   "key": "cgk",
+   "performers": [
+    "cgk"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:darksiderz",
+   "name": "Darksiderz",
+   "key": "darksiderz",
+   "performers": [
+    "darksiderz"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:audiofreq",
+   "name": "Audiofreq",
+   "key": "audiofreq",
+   "performers": [
+    "audiofreq"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:the-purge",
+   "name": "The Purge",
+   "key": "the-purge",
+   "performers": [
+    "the-purge"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:the-saints",
+   "name": "The Saints",
+   "key": "the-saints",
+   "performers": [
+    "the-saints"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:mish",
+   "name": "Mish",
+   "key": "mish",
+   "performers": [
+    "mish"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:d-sturb",
+   "name": "D-Sturb",
+   "key": "d-sturb",
+   "performers": [
+    "d-sturb"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:dual-damage",
+   "name": "Dual Damage",
+   "key": "dual-damage",
+   "performers": [
+    "dual-damage"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:soren",
+   "name": "Soren",
+   "key": "soren",
+   "performers": [
+    "soren"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:eera",
+   "name": "EERA",
+   "key": "eera",
+   "performers": [
+    "eera"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:frost-children",
+   "name": "Frost Children",
+   "key": "frost-children",
+   "performers": [
+    "frost-children"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:x-club",
+   "name": "X CLUB.",
+   "key": "x-club",
+   "performers": [
+    "x-club"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:fcukers",
+   "name": "FCUKERS",
+   "key": "fcukers",
+   "performers": [
+    "fcukers"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:mcr-t",
+   "name": "MCR-T",
+   "key": "mcr-t",
+   "performers": [
+    "mcr-t"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:dj-gigola",
+   "name": "DJ Gigola",
+   "key": "dj-gigola",
+   "performers": [
+    "dj-gigola"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:peterblue",
+   "name": "Peterblue",
+   "key": "peterblue",
+   "performers": [
+    "peterblue"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:nundos",
+   "name": "Nundos",
+   "key": "nundos",
+   "performers": [
+    "nundos"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:richard-fraioli-b2b-jimmy-page-b3b-dj-ideal",
+   "name": "Richard Fraioli b2b Jimmy Page b3b DJ Ideal",
+   "key": "richard-fraioli-b2b-jimmy-page-b3b-dj-ideal",
+   "performers": [
+    "richard-fraioli",
+    "jimmy-page",
+    "dj-ideal"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:los-de-la-vega",
+   "name": "Los De La Vega",
+   "key": "los-de-la-vega",
+   "performers": [
+    "los-de-la-vega"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:hymm-marley",
+   "name": "Hymm Marley",
+   "key": "hymm-marley",
+   "performers": [
+    "hymm-marley"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:tak-shak",
+   "name": "Tak Shak",
+   "key": "tak-shak",
+   "performers": [
+    "tak-shak"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:rodrigo-vieira",
+   "name": "Rodrigo Vieira",
+   "key": "rodrigo-vieira",
+   "performers": [
+    "rodrigo-vieira"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:dj-hannah",
+   "name": "DJ Hannah",
+   "key": "dj-hannah",
+   "performers": [
+    "dj-hannah"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:luca-testa",
+   "name": "Luca Testa",
+   "key": "luca-testa",
+   "performers": [
+    "luca-testa"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:cimeo",
+   "name": "Cimeo",
+   "key": "cimeo",
+   "performers": [
+    "cimeo"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:juno-b2b-wyzzard-b3b-bebe-breaks",
+   "name": "Juno b2b Wyzzard b3b Bebe Breaks",
+   "key": "juno-b2b-wyzzard-b3b-bebe-breaks",
+   "performers": [
+    "juno",
+    "wyzzard",
+    "bebe-breaks"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:kauro",
+   "name": "Kauro",
+   "key": "kauro",
+   "performers": [
+    "kauro"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:soul-goodman-b2b-dabura",
+   "name": "Soul Goodman b2b Dabura",
+   "key": "soul-goodman-b2b-dabura",
+   "performers": [
+    "soul-goodman",
+    "dabura"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:cvmrn",
+   "name": "CVMRN",
+   "key": "cvmrn",
+   "performers": [
+    "cvmrn"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:bill-kelly",
+   "name": "Bill Kelly",
+   "key": "bill-kelly",
+   "performers": [
+    "bill-kelly"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:lucy-guo",
+   "name": "Lucy Guo",
+   "key": "lucy-guo",
+   "performers": [
+    "lucy-guo"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:jack-vice",
+   "name": "Jack Vice",
+   "key": "jack-vice",
+   "performers": [
+    "jack-vice"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:pinto",
+   "name": "Pinto",
+   "key": "pinto",
+   "performers": [
+    "pinto"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:marco-ninni",
+   "name": "Marco Ninni",
+   "key": "marco-ninni",
+   "performers": [
+    "marco-ninni"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:alexander-som",
+   "name": "Alexander Som",
+   "key": "alexander-som",
+   "performers": [
+    "alexander-som"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:wally-lopez",
+   "name": "Wally Lopez",
+   "key": "wally-lopez",
+   "performers": [
+    "wally-lopez"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:dubplates-and-dragons",
+   "name": "Dubplates & Dragons",
+   "key": "dubplates-and-dragons",
+   "performers": [
+    "dubplates-and-dragons"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:andy-ares",
+   "name": "Andy Ares",
+   "key": "andy-ares",
+   "performers": [
+    "andy-ares"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:jay-p",
+   "name": "Jay P",
+   "key": "jay-p",
+   "performers": [
+    "jay-p"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:sebastian-morxx",
+   "name": "Sebastian Morxx",
+   "key": "sebastian-morxx",
+   "performers": [
+    "sebastian-morxx"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:wags-b2b-lemony-snickettes",
+   "name": "Wags b2b Lemony Snickettes",
+   "key": "wags-b2b-lemony-snickettes",
+   "performers": [
+    "wags",
+    "lemony-snickettes"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:luke-hunter",
+   "name": "Luke Hunter",
+   "key": "luke-hunter",
+   "performers": [
+    "luke-hunter"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:purple",
+   "name": "Purple",
+   "key": "purple",
+   "performers": [
+    "purple"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:audiosal",
+   "name": "Audiosal",
+   "key": "audiosal",
+   "performers": [
+    "audiosal"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:x-con-b2b-marvin-delgado-b3b-cj",
+   "name": "X-Con b2b Marvin Delgado b3b CJ",
+   "key": "x-con-b2b-marvin-delgado-b3b-cj",
+   "performers": [
+    "x-con",
+    "marvin-delgado",
+    "cj"
+   ]
+  },
+  {
+   "id": "ultra-miami-2026:metaphysical",
+   "name": "Metaphysical",
+   "key": "metaphysical",
+   "performers": [
+    "metaphysical"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "ultra-miami-2026:d1:ultra-main-stage:1600:frank-walker",
+   "artistId": "ultra-miami-2026:frank-walker",
+   "day": 1,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "ultra-miami-2026:d1:ultra-main-stage:1650:voyd",
+   "artistId": "ultra-miami-2026:voyd",
+   "day": 1,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "16:50",
+   "end": "17:55"
+  },
+  {
+   "id": "ultra-miami-2026:d1:ultra-main-stage:1755:worship",
+   "artistId": "ultra-miami-2026:worship",
+   "day": 1,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "17:55",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:ultra-main-stage:1900:illenium",
+   "artistId": "ultra-miami-2026:illenium",
+   "day": 1,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "19:00",
+   "end": "20:05"
+  },
+  {
+   "id": "ultra-miami-2026:d1:ultra-main-stage:2005:bzrp",
+   "artistId": "ultra-miami-2026:bzrp",
+   "day": 1,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "20:05",
+   "end": "21:20"
+  },
+  {
+   "id": "ultra-miami-2026:d1:ultra-main-stage:2120:alesso-b2b-martin-garrix",
+   "artistId": "ultra-miami-2026:alesso-b2b-martin-garrix",
+   "day": 1,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "21:20",
+   "end": "22:45"
+  },
+  {
+   "id": "ultra-miami-2026:d1:ultra-main-stage:2245:major-lazer",
+   "artistId": "ultra-miami-2026:major-lazer",
+   "day": 1,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:1200:gil-glaze",
+   "artistId": "ultra-miami-2026:gil-glaze",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "12:00",
+   "end": "12:55"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:1255:mykris",
+   "artistId": "ultra-miami-2026:mykris",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "12:55",
+   "end": "14:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:1400:halo",
+   "artistId": "ultra-miami-2026:halo",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "14:00",
+   "end": "15:05"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:1505:nicky-romero",
+   "artistId": "ultra-miami-2026:nicky-romero",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "15:05",
+   "end": "16:10"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:1610:loud-luxury",
+   "artistId": "ultra-miami-2026:loud-luxury",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "16:10",
+   "end": "17:15"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:1715:alan-walker",
+   "artistId": "ultra-miami-2026:alan-walker",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "17:15",
+   "end": "18:20"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:1820:steve-aoki",
+   "artistId": "ultra-miami-2026:steve-aoki",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "18:20",
+   "end": "19:25"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:1925:excision",
+   "artistId": "ultra-miami-2026:excision",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "19:25",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:2030:hardwell",
+   "artistId": "ultra-miami-2026:hardwell",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "20:30",
+   "end": "21:35"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:2135:armin-van-buuren",
+   "artistId": "ultra-miami-2026:armin-van-buuren",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "21:35",
+   "end": "22:45"
+  },
+  {
+   "id": "ultra-miami-2026:d2:ultra-main-stage:2245:sebastian-ingrosso-b2b-steve-angello",
+   "artistId": "ultra-miami-2026:sebastian-ingrosso-b2b-steve-angello",
+   "day": 2,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:1215:kapuchon",
+   "artistId": "ultra-miami-2026:kapuchon",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "12:15",
+   "end": "13:05"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:1305:me-n-u",
+   "artistId": "ultra-miami-2026:me-n-u",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "13:05",
+   "end": "14:10"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:1410:r3hab",
+   "artistId": "ultra-miami-2026:r3hab",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "14:10",
+   "end": "15:15"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:1515:maddix",
+   "artistId": "ultra-miami-2026:maddix",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "15:15",
+   "end": "16:20"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:1620:artbat",
+   "artistId": "ultra-miami-2026:artbat",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "16:20",
+   "end": "17:25"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:1725:marlon-hoffstadt",
+   "artistId": "ultra-miami-2026:marlon-hoffstadt",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "17:25",
+   "end": "18:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:1830:afrojack",
+   "artistId": "ultra-miami-2026:afrojack",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "18:30",
+   "end": "19:35"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:1935:dj-snake",
+   "artistId": "ultra-miami-2026:dj-snake",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "19:35",
+   "end": "20:45"
+  },
+  {
+   "id": "ultra-miami-2026:d3:ultra-main-stage:2045:john-summit",
+   "artistId": "ultra-miami-2026:john-summit",
+   "day": 3,
+   "stageId": "ultra-miami-2026:ultra-main-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:worldwide-stage:1600:prada2000",
+   "artistId": "ultra-miami-2026:prada2000",
+   "day": 1,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:worldwide-stage:1700:matty-ralph",
+   "artistId": "ultra-miami-2026:matty-ralph",
+   "day": 1,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:worldwide-stage:1800:superstrings",
+   "artistId": "ultra-miami-2026:superstrings",
+   "day": 1,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:worldwide-stage:1900:vini-vici",
+   "artistId": "ultra-miami-2026:vini-vici",
+   "day": 1,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:worldwide-stage:2000:lilly-palmer",
+   "artistId": "ultra-miami-2026:lilly-palmer",
+   "day": 1,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:worldwide-stage:2100:armin-van-buuren-b2b-marlon-hoffstadt",
+   "artistId": "ultra-miami-2026:armin-van-buuren-b2b-marlon-hoffstadt",
+   "day": 1,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "ultra-miami-2026:d1:worldwide-stage:2230:armin-van-buuren",
+   "artistId": "ultra-miami-2026:armin-van-buuren",
+   "day": 1,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:1210:julian-cross",
+   "artistId": "ultra-miami-2026:julian-cross",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "12:10",
+   "end": "13:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:1300:distinct-motive",
+   "artistId": "ultra-miami-2026:distinct-motive",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:1400:sidequest",
+   "artistId": "ultra-miami-2026:sidequest",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:1500:daniel-allan",
+   "artistId": "ultra-miami-2026:daniel-allan",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:1600:armnhmr",
+   "artistId": "ultra-miami-2026:armnhmr",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:1700:hol",
+   "artistId": "ultra-miami-2026:hol",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:1800:bou",
+   "artistId": "ultra-miami-2026:bou",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:1900:kai-wachi",
+   "artistId": "ultra-miami-2026:kai-wachi",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:2000:outlaw-b2b-trym",
+   "artistId": "ultra-miami-2026:outlaw-b2b-trym",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:2100:hamdi",
+   "artistId": "ultra-miami-2026:hamdi",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:2200:u-uk-uk1mat-u",
+   "artistId": "ultra-miami-2026:u-uk-uk1mat-u",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:worldwide-stage:2300:isoxo",
+   "artistId": "ultra-miami-2026:isoxo",
+   "day": 2,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:1200:big-florida",
+   "artistId": "ultra-miami-2026:big-florida",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:1300:jstjr",
+   "artistId": "ultra-miami-2026:jstjr",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:1400:bolo",
+   "artistId": "ultra-miami-2026:bolo",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:1500:layz",
+   "artistId": "ultra-miami-2026:layz",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:1600:andy-c",
+   "artistId": "ultra-miami-2026:andy-c",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:1700:holy-priest",
+   "artistId": "ultra-miami-2026:holy-priest",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:1800:peekaboo",
+   "artistId": "ultra-miami-2026:peekaboo",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:1900:ray-volpe-b2b-sullivan-king",
+   "artistId": "ultra-miami-2026:ray-volpe-b2b-sullivan-king",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:worldwide-stage:2030:wankdat",
+   "artistId": "ultra-miami-2026:wankdat",
+   "day": 3,
+   "stageId": "ultra-miami-2026:worldwide-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:megastructure:1600:mar-t",
+   "artistId": "ultra-miami-2026:mar-t",
+   "day": 1,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "ultra-miami-2026:d1:megastructure:1730:massano",
+   "artistId": "ultra-miami-2026:massano",
+   "day": 1,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:megastructure:1900:miss-monique",
+   "artistId": "ultra-miami-2026:miss-monique",
+   "day": 1,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-miami-2026:d1:megastructure:2030:vintage-culture",
+   "artistId": "ultra-miami-2026:vintage-culture",
+   "day": 1,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:megastructure:2200:eric-prydz",
+   "artistId": "ultra-miami-2026:eric-prydz",
+   "day": 1,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:megastructure:1200:andy-pate-b2b-rod-b",
+   "artistId": "ultra-miami-2026:andy-pate-b2b-rod-b",
+   "day": 2,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "12:00",
+   "end": "13:15"
+  },
+  {
+   "id": "ultra-miami-2026:d2:megastructure:1315:juliet-fox",
+   "artistId": "ultra-miami-2026:juliet-fox",
+   "day": 2,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "13:15",
+   "end": "14:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:megastructure:1430:alan-fitzpatrick-b2b-marco-faraone",
+   "artistId": "ultra-miami-2026:alan-fitzpatrick-b2b-marco-faraone",
+   "day": 2,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:megastructure:1600:sasha-john-digweed",
+   "artistId": "ultra-miami-2026:sasha-john-digweed",
+   "day": 2,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:megastructure:1730:eli-brown",
+   "artistId": "ultra-miami-2026:eli-brown",
+   "day": 2,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:megastructure:1900:adam-beyer-b2b-joseph-capriati",
+   "artistId": "ultra-miami-2026:adam-beyer-b2b-joseph-capriati",
+   "day": 2,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:megastructure:2100:carl-cox",
+   "artistId": "ultra-miami-2026:carl-cox",
+   "day": 2,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "21:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:megastructure:1200:bassett-b2b-christopher-james",
+   "artistId": "ultra-miami-2026:bassett-b2b-christopher-james",
+   "day": 3,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:megastructure:1400:scenarios",
+   "artistId": "ultra-miami-2026:scenarios",
+   "day": 3,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:megastructure:1530:argy-b2b-mind-against",
+   "artistId": "ultra-miami-2026:argy-b2b-mind-against",
+   "day": 3,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:megastructure:1700:adriatique",
+   "artistId": "ultra-miami-2026:adriatique",
+   "day": 3,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:megastructure:1830:boris-brejcha",
+   "artistId": "ultra-miami-2026:boris-brejcha",
+   "day": 3,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:megastructure:2000:amelie-lens-b2b-sara-landry",
+   "artistId": "ultra-miami-2026:amelie-lens-b2b-sara-landry",
+   "day": 3,
+   "stageId": "ultra-miami-2026:megastructure",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:the-cove:1600:godtripper",
+   "artistId": "ultra-miami-2026:godtripper",
+   "day": 1,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "ultra-miami-2026:d1:the-cove:1730:alt8",
+   "artistId": "ultra-miami-2026:alt8",
+   "day": 1,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:the-cove:1900:999999999",
+   "artistId": "ultra-miami-2026:999999999",
+   "day": 1,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-miami-2026:d1:the-cove:2030:clara-cuve",
+   "artistId": "ultra-miami-2026:clara-cuve",
+   "day": 1,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:the-cove:2200:sara-landry",
+   "artistId": "ultra-miami-2026:sara-landry",
+   "day": 1,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:the-cove:1200:joa",
+   "artistId": "ultra-miami-2026:joa",
+   "day": 2,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "12:00",
+   "end": "13:15"
+  },
+  {
+   "id": "ultra-miami-2026:d2:the-cove:1315:olympe",
+   "artistId": "ultra-miami-2026:olympe",
+   "day": 2,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "13:15",
+   "end": "14:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:the-cove:1430:rivo",
+   "artistId": "ultra-miami-2026:rivo",
+   "day": 2,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:the-cove:1600:kasia",
+   "artistId": "ultra-miami-2026:kasia",
+   "day": 2,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:the-cove:1730:deep-dish",
+   "artistId": "ultra-miami-2026:deep-dish",
+   "day": 2,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:the-cove:1900:colyn-b2b-innellea",
+   "artistId": "ultra-miami-2026:colyn-b2b-innellea",
+   "day": 2,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:the-cove:2030:cassian",
+   "artistId": "ultra-miami-2026:cassian",
+   "day": 2,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:the-cove:2200:joris-voorn-b2b-korolova",
+   "artistId": "ultra-miami-2026:joris-voorn-b2b-korolova",
+   "day": 2,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:the-cove:1200:m-o-n-r-o-e",
+   "artistId": "ultra-miami-2026:m-o-n-r-o-e",
+   "day": 3,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:the-cove:1300:plastik-funk",
+   "artistId": "ultra-miami-2026:plastik-funk",
+   "day": 3,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:the-cove:1400:black-fancy",
+   "artistId": "ultra-miami-2026:black-fancy",
+   "day": 3,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "14:00",
+   "end": "15:15"
+  },
+  {
+   "id": "ultra-miami-2026:d3:the-cove:1515:malone",
+   "artistId": "ultra-miami-2026:malone",
+   "day": 3,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "15:15",
+   "end": "16:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:the-cove:1630:rossi",
+   "artistId": "ultra-miami-2026:rossi",
+   "day": 3,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:the-cove:1800:dennis-cruz-b2b-seth-troxler",
+   "artistId": "ultra-miami-2026:dennis-cruz-b2b-seth-troxler",
+   "day": 3,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:the-cove:2000:the-martinez-brothers",
+   "artistId": "ultra-miami-2026:the-martinez-brothers",
+   "day": 3,
+   "stageId": "ultra-miami-2026:the-cove",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:live-stage:1700:afrobeta",
+   "artistId": "ultra-miami-2026:afrobeta",
+   "day": 1,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:live-stage:1815:shima",
+   "artistId": "ultra-miami-2026:shima",
+   "day": 1,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "18:15",
+   "end": "19:45"
+  },
+  {
+   "id": "ultra-miami-2026:d1:live-stage:1945:black-tiger-sex-machine-presents-connected-fighters",
+   "artistId": "ultra-miami-2026:black-tiger-sex-machine-presents-connected-fighters",
+   "day": 1,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "19:45",
+   "end": "21:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:live-stage:2115:of-the-trees",
+   "artistId": "ultra-miami-2026:of-the-trees",
+   "day": 1,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "ultra-miami-2026:d1:live-stage:2245:levity-presents-lasership",
+   "artistId": "ultra-miami-2026:levity-presents-lasership",
+   "day": 1,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:live-stage:1600:miss-bashful",
+   "artistId": "ultra-miami-2026:miss-bashful",
+   "day": 2,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "16:00",
+   "end": "17:10"
+  },
+  {
+   "id": "ultra-miami-2026:d2:live-stage:1710:confidence-man",
+   "artistId": "ultra-miami-2026:confidence-man",
+   "day": 2,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "17:10",
+   "end": "18:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:live-stage:1830:snow-strippers",
+   "artistId": "ultra-miami-2026:snow-strippers",
+   "day": 2,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:live-stage:2000:madeon",
+   "artistId": "ultra-miami-2026:madeon",
+   "day": 2,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:live-stage:2130:boys-noize-live",
+   "artistId": "ultra-miami-2026:boys-noize-live",
+   "day": 2,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "ultra-miami-2026:d2:live-stage:2245:brutalismus-3000",
+   "artistId": "ultra-miami-2026:brutalismus-3000",
+   "day": 2,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:live-stage:1600:boiish",
+   "artistId": "ultra-miami-2026:boiish",
+   "day": 3,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:live-stage:1700:parisi",
+   "artistId": "ultra-miami-2026:parisi",
+   "day": 3,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "ultra-miami-2026:d3:live-stage:1815:louis-the-child",
+   "artistId": "ultra-miami-2026:louis-the-child",
+   "day": 3,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:live-stage:1930:tim3less",
+   "artistId": "ultra-miami-2026:tim3less",
+   "day": 3,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:live-stage:2100:zhu",
+   "artistId": "ultra-miami-2026:zhu",
+   "day": 3,
+   "stageId": "ultra-miami-2026:live-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:1600:linney",
+   "artistId": "ultra-miami-2026:linney",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:1630:ookay",
+   "artistId": "ultra-miami-2026:ookay",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:1715:nostalgix",
+   "artistId": "ultra-miami-2026:nostalgix",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:1815:jessica-audiffred",
+   "artistId": "ultra-miami-2026:jessica-audiffred",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:1915:steve-aoki",
+   "artistId": "ultra-miami-2026:steve-aoki",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:2015:special-guest-b2b-special-guest",
+   "artistId": "ultra-miami-2026:special-guest-b2b-special-guest",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:2115:laidback-luke",
+   "artistId": "ultra-miami-2026:laidback-luke",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:2215:riot-ten",
+   "artistId": "ultra-miami-2026:riot-ten",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "ultra-miami-2026:d1:umf-radio-stage:2315:bloody-beetroots-throwback-electro-set",
+   "artistId": "ultra-miami-2026:bloody-beetroots-throwback-electro-set",
+   "day": 1,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "23:15",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:1200:cgk",
+   "artistId": "ultra-miami-2026:cgk",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:1330:darksiderz",
+   "artistId": "ultra-miami-2026:darksiderz",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:1500:audiofreq",
+   "artistId": "ultra-miami-2026:audiofreq",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:1600:the-purge",
+   "artistId": "ultra-miami-2026:the-purge",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:1700:the-saints",
+   "artistId": "ultra-miami-2026:the-saints",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:1800:coone",
+   "artistId": "ultra-miami-2026:coone",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:1900:da-tweekaz",
+   "artistId": "ultra-miami-2026:da-tweekaz",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:2000:mish",
+   "artistId": "ultra-miami-2026:mish",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:2100:d-sturb",
+   "artistId": "ultra-miami-2026:d-sturb",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:2200:dual-damage",
+   "artistId": "ultra-miami-2026:dual-damage",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:umf-radio-stage:2300:soren",
+   "artistId": "ultra-miami-2026:soren",
+   "day": 2,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:umf-radio-stage:1200:eera",
+   "artistId": "ultra-miami-2026:eera",
+   "day": 3,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:umf-radio-stage:1330:frost-children",
+   "artistId": "ultra-miami-2026:frost-children",
+   "day": 3,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:umf-radio-stage:1500:x-club",
+   "artistId": "ultra-miami-2026:x-club",
+   "day": 3,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:umf-radio-stage:1630:fcukers",
+   "artistId": "ultra-miami-2026:fcukers",
+   "day": 3,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:umf-radio-stage:1800:mcr-t",
+   "artistId": "ultra-miami-2026:mcr-t",
+   "day": 3,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:umf-radio-stage:1930:dj-gigola",
+   "artistId": "ultra-miami-2026:dj-gigola",
+   "day": 3,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-miami-2026:d3:umf-radio-stage:2030:peterblue",
+   "artistId": "ultra-miami-2026:peterblue",
+   "day": 3,
+   "stageId": "ultra-miami-2026:umf-radio-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:oasis:1600:nundos",
+   "artistId": "ultra-miami-2026:nundos",
+   "day": 1,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:oasis:1700:richard-fraioli-b2b-jimmy-page-b3b-dj-ideal",
+   "artistId": "ultra-miami-2026:richard-fraioli-b2b-jimmy-page-b3b-dj-ideal",
+   "day": 1,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "ultra-miami-2026:d1:oasis:1830:los-de-la-vega",
+   "artistId": "ultra-miami-2026:los-de-la-vega",
+   "day": 1,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "ultra-miami-2026:d1:oasis:1930:hymm-marley",
+   "artistId": "ultra-miami-2026:hymm-marley",
+   "day": 1,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "19:30",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:oasis:2000:tak-shak",
+   "artistId": "ultra-miami-2026:tak-shak",
+   "day": 1,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:oasis:2100:rodrigo-vieira",
+   "artistId": "ultra-miami-2026:rodrigo-vieira",
+   "day": 1,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:oasis:2200:dj-hannah",
+   "artistId": "ultra-miami-2026:dj-hannah",
+   "day": 1,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-miami-2026:d1:oasis:2300:luca-testa",
+   "artistId": "ultra-miami-2026:luca-testa",
+   "day": 1,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:1200:cimeo",
+   "artistId": "ultra-miami-2026:cimeo",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:1300:juno-b2b-wyzzard-b3b-bebe-breaks",
+   "artistId": "ultra-miami-2026:juno-b2b-wyzzard-b3b-bebe-breaks",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:1400:kauro",
+   "artistId": "ultra-miami-2026:kauro",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:1500:soul-goodman-b2b-dabura",
+   "artistId": "ultra-miami-2026:soul-goodman-b2b-dabura",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:1600:cvmrn",
+   "artistId": "ultra-miami-2026:cvmrn",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:1700:bill-kelly",
+   "artistId": "ultra-miami-2026:bill-kelly",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:1800:lucy-guo",
+   "artistId": "ultra-miami-2026:lucy-guo",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:1900:jack-vice",
+   "artistId": "ultra-miami-2026:jack-vice",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:2000:pinto",
+   "artistId": "ultra-miami-2026:pinto",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:2100:marco-ninni",
+   "artistId": "ultra-miami-2026:marco-ninni",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:2200:alexander-som",
+   "artistId": "ultra-miami-2026:alexander-som",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-miami-2026:d2:oasis:2300:wally-lopez",
+   "artistId": "ultra-miami-2026:wally-lopez",
+   "day": 2,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:1200:dubplates-and-dragons",
+   "artistId": "ultra-miami-2026:dubplates-and-dragons",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:1300:andy-ares",
+   "artistId": "ultra-miami-2026:andy-ares",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:1400:jay-p",
+   "artistId": "ultra-miami-2026:jay-p",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:1500:sebastian-morxx",
+   "artistId": "ultra-miami-2026:sebastian-morxx",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:1600:wags-b2b-lemony-snickettes",
+   "artistId": "ultra-miami-2026:wags-b2b-lemony-snickettes",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:1700:luke-hunter",
+   "artistId": "ultra-miami-2026:luke-hunter",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:1800:purple",
+   "artistId": "ultra-miami-2026:purple",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:1900:audiosal",
+   "artistId": "ultra-miami-2026:audiosal",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:2000:x-con-b2b-marvin-delgado-b3b-cj",
+   "artistId": "ultra-miami-2026:x-con-b2b-marvin-delgado-b3b-cj",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-miami-2026:d3:oasis:2100:metaphysical",
+   "artistId": "ultra-miami-2026:metaphysical",
+   "day": 3,
+   "stageId": "ultra-miami-2026:oasis",
+   "start": "21:00",
+   "end": "22:00"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "live_dataset",
+  "dataset": {
+   "registryId": "ultra-miami-2026",
+   "file": "data/festivals/ultra-miami-2026.js",
+   "sha256": "d012e30f9b0f89eafbfeccac3d28dc8b62f0483ffea69380acdf4f942805c77e"
+  },
+  "sources": {
+   "scheduleSource": {
+    "url": "https://ultramusicfestival.com/lineup/set-times/",
+    "observedAt": "2026-08-28",
+    "official": true
+   }
+  },
+  "sourceComments": [
+   "// SOURCE lineup + set times: official set-times graphic, ultramusicfestival.com/lineup/set-times/",
+   "//   (ULTRA2026-SET-TIMES-website-1.png), accessed 2026-08-28.",
+   "// SOURCE hours: Fri 4pm-midnight, Sat noon-midnight, Sun noon-10pm (Miami New Times /",
+   "//   NBC 6 South Florida festival previews, Mar 2026) — matches the graphic, whose",
+   "//   earliest Friday slot is 16:00 and whose latest Sunday slot is 21:00.",
+   "// SOURCE venue centroid + Torch of Friendship + FPL Solar Amphitheater: OpenStreetMap."
+  ],
+  "captures": [
+   {
+    "page": "dataset",
+    "file": "data/festivals/ultra-miami-2026.js",
+    "registryId": "ultra-miami-2026",
+    "sha256": "d012e30f9b0f89eafbfeccac3d28dc8b62f0483ffea69380acdf4f942805c77e"
+   }
+  ]
+ }
+}
