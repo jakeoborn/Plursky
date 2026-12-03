@@ -1,0 +1,56 @@
+{
+  "id": "summerfest-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "milwaukeerecord.com",
+    "url": "https://milwaukeerecord.com/music/hey-here-are-more-than-100-headliners-for-summerfest-2022/",
+    "title": "Here’s the full Summerfest 2022 schedule, with dates, times, and stages",
+    "publisher": "Milwaukee Record",
+    "published": "2022-03-29",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "6bb68c3789e2099a1b0e7be680a93086b338f02b03c009c05f5fe0ac4a978290",
+    "bytes": 13596
+  },
+  "printed": {
+    "days": {
+      "1": "THURSDAY, JUNE 23",
+      "2": "FRIDAY, JUNE 24",
+      "3": "SATURDAY, JUNE 25",
+      "4": "THURSDAY, JUNE 30",
+      "5": "FRIDAY, JULY 1",
+      "6": "SATURDAY, JULY 2",
+      "7": "THURSDAY, JULY 7",
+      "8": "FRIDAY, JULY 8",
+      "9": "SATURDAY, JULY 9"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2022,
+    "lifecycle": "scheduled_unverified",
+    "dates": "W1 2022-06-23..2022-06-25; W2 2022-06-30..2022-07-02; W3 2022-07-07..2022-07-09",
+    "evidence": "https://milwaukeerecord.com/music/hey-here-are-more-than-100-headliners-for-summerfest-2022/",
+    "published": "2022-03-29"
+  },
+  "note": "Headliners only, from the full schedule published on 29 March 2022: every act on the American Family Insurance Amphitheater bills, plus the last act listed each day on each grounds stage (on the Johnson Controls World Sound Stage, the act before the closing DJ set). Earlier and smaller acts on the grounds stages and later changes are not listed. The amphitheater had no show on 24 June, and the article lists no World Sound Stage acts on 7 July.",
+  "verified": {
+    "billings": 83,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "American Family Insurance Amphitheater",
+    "BMO Harris Pavilion",
+    "Miller Lite Oasis",
+    "Generac Power Stage",
+    "Briggs & Stratton Big Backyard",
+    "UScellular Connection Stage",
+    "Uline Warehouse",
+    "Johnson Controls World Sound Stage"
+  ],
+  "dropped": []
+}

@@ -2067,6 +2067,47 @@
    }
   },
   {
+   "id": "bass-coast-2010",
+   "festivalId": "bass-coast",
+   "festivalName": "Bass Coast",
+   "name": "Bass Coast 2010",
+   "year": 2010,
+   "timezone": "America/Vancouver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "piquenewsmagazine.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2010-07-23",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2010-07-24",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2010-07-25",
+     "label": "Sunday"
+    },
+    {
+     "day": 4,
+     "date": "2010-07-26",
+     "label": "Monday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 56,
+    "sets": 0
+   }
+  },
+  {
    "id": "beyond-wonderland-gorge-2026",
    "festivalId": "beyond-wonderland-gorge",
    "festivalName": "Beyond Wonderland at The Gorge",
@@ -6979,6 +7020,37 @@
    "counts": {
     "stages": 0,
     "artists": 21,
+    "sets": 0
+   }
+  },
+  {
+   "id": "decadence-colorado-2017",
+   "festivalId": "decadence-colorado",
+   "festivalName": "Decadence Colorado",
+   "name": "Decadence Colorado 2017",
+   "year": 2017,
+   "timezone": "America/Denver",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-12-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 2,
+     "date": "2017-12-31",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 25,
     "sets": 0
    }
   },
@@ -12377,6 +12449,37 @@
    }
   },
   {
+   "id": "iii-points-2022",
+   "festivalId": "iii-points",
+   "festivalName": "III Points",
+   "name": "III Points 2022",
+   "year": 2022,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-10-21",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2022-10-22",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 168,
+    "sets": 0
+   }
+  },
+  {
    "id": "iii-points-2021",
    "festivalId": "iii-points",
    "festivalName": "III Points",
@@ -12444,6 +12547,114 @@
    }
   },
   {
+   "id": "iii-points-2017",
+   "festivalId": "iii-points",
+   "festivalName": "III Points",
+   "name": "III Points 2017",
+   "year": 2017,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-10-13",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-10-14",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-10-15",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 122,
+    "sets": 0
+   }
+  },
+  {
+   "id": "iii-points-2016",
+   "festivalId": "iii-points",
+   "festivalName": "III Points",
+   "name": "III Points 2016",
+   "year": 2016,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2016-10-07",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2016-10-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2016-10-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 6,
+    "artists": 181,
+    "sets": 0
+   }
+  },
+  {
+   "id": "iii-points-2015",
+   "festivalId": "iii-points",
+   "festivalName": "III Points",
+   "name": "III Points 2015",
+   "year": 2015,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-10-09",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2015-10-10",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2015-10-11",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 132,
+    "sets": 0
+   }
+  },
+  {
    "id": "iii-points-2014",
    "festivalId": "iii-points",
    "festivalName": "III Points",
@@ -12472,6 +12683,42 @@
     "stages": 4,
     "artists": 80,
     "sets": 81
+   }
+  },
+  {
+   "id": "iii-points-2013",
+   "festivalId": "iii-points",
+   "festivalName": "III Points",
+   "name": "III Points 2013",
+   "year": 2013,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "miaminewtimes.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-10-03",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2013-10-04",
+     "label": "Friday"
+    },
+    {
+     "day": 3,
+     "date": "2013-10-05",
+     "label": "Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 50,
+    "sets": 0
    }
   },
   {
@@ -16065,6 +16312,150 @@
    "counts": {
     "stages": 0,
     "artists": 160,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2021",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2021",
+   "year": 2021,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "jambase.com",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2021-09-24",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2021-09-25",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2021-09-26",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 155,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2019",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2019",
+   "year": 2019,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "edm.fandom.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2019-09-27",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2019-09-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2019-09-29",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 104,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2018",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2018",
+   "year": 2018,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "edm.fandom.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-09-14",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2018-09-15",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2018-09-16",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 5,
+    "artists": 79,
+    "sets": 0
+   }
+  },
+  {
+   "id": "lost-lands-2017",
+   "festivalId": "lost-lands",
+   "festivalName": "Lost Lands",
+   "name": "Lost Lands 2017",
+   "year": 2017,
+   "timezone": "America/New_York",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "edm.fandom.com (fan-made)",
+    "scope": "full"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-09-29",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2017-09-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2017-10-01",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 2,
+    "artists": 57,
     "sets": 0
    }
   },
@@ -21206,6 +21597,72 @@
    }
   },
   {
+   "id": "summerfest-2022",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2022",
+   "year": 2022,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeerecord.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2022-06-23",
+     "label": "Weekend 1 · Thursday"
+    },
+    {
+     "day": 2,
+     "date": "2022-06-24",
+     "label": "Weekend 1 · Friday"
+    },
+    {
+     "day": 3,
+     "date": "2022-06-25",
+     "label": "Weekend 1 · Saturday"
+    },
+    {
+     "day": 4,
+     "date": "2022-06-30",
+     "label": "Weekend 2 · Thursday"
+    },
+    {
+     "day": 5,
+     "date": "2022-07-01",
+     "label": "Weekend 2 · Friday"
+    },
+    {
+     "day": 6,
+     "date": "2022-07-02",
+     "label": "Weekend 2 · Saturday"
+    },
+    {
+     "day": 7,
+     "date": "2022-07-07",
+     "label": "Weekend 3 · Thursday"
+    },
+    {
+     "day": 8,
+     "date": "2022-07-08",
+     "label": "Weekend 3 · Friday"
+    },
+    {
+     "day": 9,
+     "date": "2022-07-09",
+     "label": "Weekend 3 · Saturday"
+    }
+   ],
+   "counts": {
+    "stages": 8,
+    "artists": 83,
+    "sets": 0
+   }
+  },
+  {
    "id": "summerfest-2021",
    "festivalId": "summerfest",
    "festivalName": "Summerfest",
@@ -21353,6 +21810,168 @@
    }
   },
   {
+   "id": "summerfest-2018",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2018",
+   "year": 2018,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeerecord.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2018-06-27",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2018-06-28",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2018-06-29",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2018-06-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2018-07-01",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2018-07-02",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2018-07-03",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2018-07-04",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2018-07-05",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2018-07-06",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2018-07-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2018-07-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 151,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2017",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2017",
+   "year": 2017,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "milwaukeerecord.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2017-06-28",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2017-06-29",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2017-06-30",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2017-07-01",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2017-07-02",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2017-07-03",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2017-07-04",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2017-07-05",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2017-07-06",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2017-07-07",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2017-07-08",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2017-07-09",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 161,
+    "sets": 0
+   }
+  },
+  {
    "id": "summerfest-2016",
    "festivalId": "summerfest",
    "festivalName": "Summerfest",
@@ -21430,6 +22049,330 @@
    "counts": {
     "stages": 1,
     "artists": 113,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2015",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2015",
+   "year": 2015,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fox6now.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2015-06-24",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2015-06-25",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2015-06-26",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2015-06-27",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2015-06-28",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2015-06-29",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2015-06-30",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2015-07-01",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2015-07-02",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2015-07-03",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2015-07-04",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2015-07-05",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 95,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2014",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2014",
+   "year": 2014,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "gazettextra.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2014-06-25",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2014-06-26",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2014-06-27",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2014-06-28",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2014-06-29",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2014-06-30",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2014-07-01",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2014-07-02",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2014-07-03",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2014-07-04",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2014-07-05",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2014-07-06",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 89,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2013",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2013",
+   "year": 2013,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "wisn.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2013-06-26",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2013-06-27",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2013-06-28",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2013-06-29",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2013-06-30",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2013-07-01",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2013-07-02",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2013-07-03",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2013-07-04",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2013-07-05",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2013-07-06",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2013-07-07",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 137,
+    "sets": 0
+   }
+  },
+  {
+   "id": "summerfest-2012",
+   "festivalId": "summerfest",
+   "festivalName": "Summerfest",
+   "name": "Summerfest 2012",
+   "year": 2012,
+   "timezone": "America/Chicago",
+   "completeness": "lineup_only",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "broadwayworld.com",
+    "scope": "partial"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2012-06-27",
+     "label": "Wednesday"
+    },
+    {
+     "day": 2,
+     "date": "2012-06-28",
+     "label": "Thursday"
+    },
+    {
+     "day": 3,
+     "date": "2012-06-29",
+     "label": "Friday"
+    },
+    {
+     "day": 4,
+     "date": "2012-06-30",
+     "label": "Saturday"
+    },
+    {
+     "day": 5,
+     "date": "2012-07-01",
+     "label": "Sunday"
+    },
+    {
+     "day": 6,
+     "date": "2012-07-02",
+     "label": "Monday"
+    },
+    {
+     "day": 7,
+     "date": "2012-07-03",
+     "label": "Tuesday"
+    },
+    {
+     "day": 8,
+     "date": "2012-07-04",
+     "label": "Wednesday"
+    },
+    {
+     "day": 9,
+     "date": "2012-07-05",
+     "label": "Thursday"
+    },
+    {
+     "day": 10,
+     "date": "2012-07-06",
+     "label": "Friday"
+    },
+    {
+     "day": 11,
+     "date": "2012-07-07",
+     "label": "Saturday"
+    },
+    {
+     "day": 12,
+     "date": "2012-07-08",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 0,
+    "artists": 24,
     "sets": 0
    }
   },

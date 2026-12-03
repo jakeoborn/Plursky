@@ -1,0 +1,48 @@
+{
+  "id": "iii-points-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/iii-points-announces-2016-set-times-8805353/",
+    "title": "III Points Miami 2016 Set Times and Lineup",
+    "publisher": "Miami New Times",
+    "published": "2016-09-27",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "b0771f4413529440314d0de890d432e80bb1ab3335eca3fa82db3bc2fa3f0785",
+    "bytes": 6512
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, October 7",
+      "2": "Saturday, October 8",
+      "3": "Sunday, October 9"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "iii-points",
+    "year": 2016,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2016-10-07..2016-10-09",
+    "evidence": "https://www.miaminewtimes.com/music/iii-points-announces-2016-set-times-8805353/",
+    "published": "2016-09-27"
+  },
+  "note": "Set times by day and stage for all six stages, released on 27 September 2016, with the article's later update applied: LCD Soundsystem and Oneohtrix Point Never canceled and are left out, and Machinedrum moved from Friday to Sunday (no stage given). Also left out: the HaIIIleen performance-art slots, names the saved text breaks or misprints (\"Ltenght\", \"Early Sweatshirt\", \"Nike JAvan\"), and the \"AKA Freebase\" tag on Poshtronaut & Poshgod, who are listed separately like Loft305 & Ruben Slikk. Set types such as \"(Live)\" are dropped. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 181,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mind Melt",
+    "Isotropic",
+    "Main Frame",
+    "Sector 3",
+    "Door IV",
+    "Sunset @ Noon"
+  ],
+  "dropped": []
+}

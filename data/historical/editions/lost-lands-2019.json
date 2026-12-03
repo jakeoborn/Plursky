@@ -1,0 +1,1553 @@
+{
+ "id": "lost-lands-2019",
+ "festivalId": "lost-lands",
+ "name": "Lost Lands 2019",
+ "year": 2019,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-09-27",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-09-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2019-09-29",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lost-lands-2019:prehistoric-paradox",
+   "name": "Prehistoric Paradox"
+  },
+  {
+   "id": "lost-lands-2019:wompy-woods",
+   "name": "Wompy Woods"
+  },
+  {
+   "id": "lost-lands-2019:takeover-stage",
+   "name": "Takeover Stage"
+  },
+  {
+   "id": "lost-lands-2019:wooky-woods",
+   "name": "Wooky Woods"
+  },
+  {
+   "id": "lost-lands-2019:raptor-alley",
+   "name": "Raptor Alley"
+  },
+  {
+   "id": "lost-lands-2019:the-asteroid",
+   "name": "The Asteroid"
+  },
+  {
+   "id": "lost-lands-2019:the-pit",
+   "name": "The Pit"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lost-lands-2019:ubur",
+   "name": "UBUR",
+   "key": "ubur",
+   "performers": [
+    "ubur"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:hekler",
+   "name": "HEKLER",
+   "key": "hekler",
+   "performers": [
+    "hekler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:whipped-cream",
+   "name": "Whipped Cream",
+   "key": "whipped-cream",
+   "performers": [
+    "whipped-cream"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:midnight-tyrannosaurus",
+   "name": "Midnight Tyrannosaurus",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:ghastly",
+   "name": "Ghastly",
+   "key": "ghastly",
+   "performers": [
+    "ghastly"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:akylla",
+   "name": "Akylla",
+   "key": "akylla",
+   "performers": [
+    "akylla"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:jantsen",
+   "name": "Jantsen",
+   "key": "jantsen",
+   "performers": [
+    "jantsen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:kompany",
+   "name": "Kompany",
+   "key": "kompany",
+   "performers": [
+    "kompany"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:marauda",
+   "name": "Marauda",
+   "key": "marauda",
+   "performers": [
+    "marauda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:ekali",
+   "name": "Ekali",
+   "key": "ekali",
+   "performers": [
+    "ekali"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:cookie-monsta-b2b-doctor-p-b2b-funtcase",
+   "name": "Cookie Monsta b2b Doctor P b2b FuntCase",
+   "key": "cookie-monsta-b2b-doctor-p-b2b-funtcase",
+   "performers": [
+    "cookie-monsta",
+    "doctor-p",
+    "funtcase"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:rusko",
+   "name": "Rusko",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:hydraulix-b2b-krischvn",
+   "name": "Hydraulix b2b Krischvn",
+   "key": "hydraulix-b2b-krischvn",
+   "performers": [
+    "hydraulix",
+    "krischvn"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:luzcid",
+   "name": "LUZCID",
+   "key": "luzcid",
+   "performers": [
+    "luzcid"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:champagne-drip",
+   "name": "Champagne Drip",
+   "key": "champagne-drip",
+   "performers": [
+    "champagne-drip"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:g-rex-b2b-tynan",
+   "name": "G-REX b2b TYNAN",
+   "key": "g-rex-b2b-tynan",
+   "performers": [
+    "g-rex",
+    "tynan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:shadient",
+   "name": "Shadient",
+   "key": "shadient",
+   "performers": [
+    "shadient"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:the-widdler",
+   "name": "The Widdler",
+   "key": "the-widdler",
+   "performers": [
+    "the-widdler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:zeke-beats",
+   "name": "ZEKE BEATS",
+   "key": "zeke-beats",
+   "performers": [
+    "zeke-beats"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:chee",
+   "name": "Chee",
+   "key": "chee",
+   "performers": [
+    "chee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:chime",
+   "name": "Chime",
+   "key": "chime",
+   "performers": [
+    "chime"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:tisoki",
+   "name": "Tisoki",
+   "key": "tisoki",
+   "performers": [
+    "tisoki"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:calcium",
+   "name": "Calcium",
+   "key": "calcium",
+   "performers": [
+    "calcium"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:subdocta",
+   "name": "SubDocta",
+   "key": "subdocta",
+   "performers": [
+    "subdocta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:the-upbeats",
+   "name": "The Upbeats",
+   "key": "the-upbeats",
+   "performers": [
+    "the-upbeats"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:black-sun-empire",
+   "name": "Black Sun Empire",
+   "key": "black-sun-empire",
+   "performers": [
+    "black-sun-empire"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:calyx-and-teebee",
+   "name": "Calyx & TeeBee",
+   "key": "calyx-and-teebee",
+   "performers": [
+    "calyx-and-teebee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:insideinfo",
+   "name": "InsideInfo",
+   "key": "insideinfo",
+   "performers": [
+    "insideinfo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:skudda",
+   "name": "SKUDDA",
+   "key": "skudda",
+   "performers": [
+    "skudda"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lost-lands-2019:the-pit"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:lucii",
+   "name": "Lucii",
+   "key": "lucii",
+   "performers": [
+    "lucii"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:yookie",
+   "name": "YOOKiE",
+   "key": "yookie",
+   "performers": [
+    "yookie"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:dion-timmer",
+   "name": "Dion Timmer",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:boogie-t-b2b-squnto",
+   "name": "Boogie T b2b SQUNTO",
+   "key": "boogie-t-b2b-squnto",
+   "performers": [
+    "boogie-t",
+    "squnto"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:g-rex",
+   "name": "G-REX",
+   "key": "g-rex",
+   "performers": [
+    "g-rex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:eprom-b2b-zeke-beats",
+   "name": "EPROM b2b ZEKE BEATS",
+   "key": "eprom-b2b-zeke-beats",
+   "performers": [
+    "eprom",
+    "zeke-beats"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:boogie-t-rio",
+   "name": "Boogie T.Rio",
+   "key": "boogie-t-rio",
+   "performers": [
+    "boogie-t-rio"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:1788-l",
+   "name": "1788-L",
+   "key": "1788-l",
+   "performers": [
+    "1788-l"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:habstrakt",
+   "name": "Habstrakt",
+   "key": "habstrakt",
+   "performers": [
+    "habstrakt"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:trampa",
+   "name": "Trampa",
+   "key": "trampa",
+   "performers": [
+    "trampa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:kayzo",
+   "name": "KAYZO",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:vampa",
+   "name": "VAMPA",
+   "key": "vampa",
+   "performers": [
+    "vampa"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:al-ross-b2b-codd-dubz",
+   "name": "Al Ross b2b Codd Dubz",
+   "key": "al-ross-b2b-codd-dubz",
+   "performers": [
+    "al-ross",
+    "codd-dubz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:bommer-b2b-codd-dubz",
+   "name": "Bommer b2b Codd Dubz",
+   "key": "bommer-b2b-codd-dubz",
+   "performers": [
+    "bommer",
+    "codd-dubz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:zia",
+   "name": "Zia",
+   "key": "zia",
+   "performers": [
+    "zia"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:sfam",
+   "name": "sfam",
+   "key": "sfam",
+   "performers": [
+    "sfam"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:shlump",
+   "name": "Shlump",
+   "key": "shlump",
+   "performers": [
+    "shlump"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:toadface",
+   "name": "Toadface",
+   "key": "toadface",
+   "performers": [
+    "toadface"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:yakz",
+   "name": "YAKZ",
+   "key": "yakz",
+   "performers": [
+    "yakz"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:carbin",
+   "name": "Carbin",
+   "key": "carbin",
+   "performers": [
+    "carbin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:jinx-us",
+   "name": "Jinx (US)",
+   "key": "jinx-us",
+   "performers": [
+    "jinx-us"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:bawldy",
+   "name": "Bawldy",
+   "key": "bawldy",
+   "performers": [
+    "bawldy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:wenzday",
+   "name": "Wenzday",
+   "key": "wenzday",
+   "performers": [
+    "wenzday"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:lektrique",
+   "name": "LeKtriQue",
+   "key": "lektrique",
+   "performers": [
+    "lektrique"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:fancy-monster",
+   "name": "Fancy Monster",
+   "key": "fancy-monster",
+   "performers": [
+    "fancy-monster"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:kalipzo",
+   "name": "Kalipzo",
+   "key": "kalipzo",
+   "performers": [
+    "kalipzo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:tynan",
+   "name": "TYNAN",
+   "key": "tynan",
+   "performers": [
+    "tynan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:lsdream",
+   "name": "LSDREAM",
+   "key": "lsdream",
+   "performers": [
+    "lsdream"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:dirt-monkey",
+   "name": "Dirt Monkey",
+   "key": "dirt-monkey",
+   "performers": [
+    "dirt-monkey"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:said-the-sky-b2b-dabin",
+   "name": "Said The Sky b2b Dabin",
+   "key": "said-the-sky-b2b-dabin",
+   "performers": [
+    "said-the-sky",
+    "dabin"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:excision-detox-set",
+   "name": "Excision(Detox Set)",
+   "key": "excision-detox-set",
+   "performers": [
+    "excision-detox-set"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:peekaboo",
+   "name": "PEEKABOO",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:slander-b2b-spag-heddy",
+   "name": "SLANDER b2b Spag Heddy",
+   "key": "slander-b2b-spag-heddy",
+   "performers": [
+    "slander",
+    "spag-heddy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:space-jesus",
+   "name": "Space Jesus",
+   "key": "space-jesus",
+   "performers": [
+    "space-jesus"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:excision-b2b-illenium",
+   "name": "Excision b2b Illenium",
+   "key": "excision-b2b-illenium",
+   "performers": [
+    "excision",
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:prehistoric-paradox"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:oolacile",
+   "name": "Oolacile",
+   "key": "oolacile",
+   "performers": [
+    "oolacile"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:figure-b2b-protohype",
+   "name": "Figure b2b Protohype",
+   "key": "figure-b2b-protohype",
+   "performers": [
+    "figure",
+    "protohype"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:phaseone",
+   "name": "PhaseOne",
+   "key": "phaseone",
+   "performers": [
+    "phaseone"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:downlink",
+   "name": "Downlink",
+   "key": "downlink",
+   "performers": [
+    "downlink"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:blunts-and-blondes-b2b-he-h",
+   "name": "Blunts & Blondes b2b HE$H",
+   "key": "blunts-and-blondes-b2b-he-h",
+   "performers": [
+    "blunts-and-blondes",
+    "he-h"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:funtcase",
+   "name": "FuntCase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wompy-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:phiso",
+   "name": "Phiso",
+   "key": "phiso",
+   "performers": [
+    "phiso"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:lev3l-b2b-sweettooth",
+   "name": "LEV3L b2b SweetTooth",
+   "key": "lev3l-b2b-sweettooth",
+   "performers": [
+    "lev3l",
+    "sweettooth"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:savage-society",
+   "name": "Savage Society",
+   "key": "savage-society",
+   "performers": [
+    "savage-society"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:aweminus",
+   "name": "Aweminus",
+   "key": "aweminus",
+   "performers": [
+    "aweminus"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:jkyl-and-hyde",
+   "name": "Jkyl & Hyde",
+   "key": "jkyl-and-hyde",
+   "performers": [
+    "jkyl-and-hyde"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:takeover-stage"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:hydraulix",
+   "name": "Hydraulix",
+   "key": "hydraulix",
+   "performers": [
+    "hydraulix"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:dmvu",
+   "name": "DMVU",
+   "key": "dmvu",
+   "performers": [
+    "dmvu"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:au5",
+   "name": "Au5",
+   "key": "au5",
+   "performers": [
+    "au5"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:wooky-woods"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:wavedash",
+   "name": "WAVEDASH",
+   "key": "wavedash",
+   "performers": [
+    "wavedash"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:spock",
+   "name": "Spock",
+   "key": "spock",
+   "performers": [
+    "spock"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:p0gman",
+   "name": "p0gman",
+   "key": "p0gman",
+   "performers": [
+    "p0gman"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:somnium-sound",
+   "name": "Somnium Sound",
+   "key": "somnium-sound",
+   "performers": [
+    "somnium-sound"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:raptor-alley"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:dorfex-bos",
+   "name": "Dorfex Bos",
+   "key": "dorfex-bos",
+   "performers": [
+    "dorfex-bos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:um",
+   "name": "um..",
+   "key": "um",
+   "performers": [
+    "um"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:stuca",
+   "name": "STUCA",
+   "key": "stuca",
+   "performers": [
+    "stuca"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  },
+  {
+   "id": "lost-lands-2019:com3t",
+   "name": "COM3T",
+   "key": "com3t",
+   "performers": [
+    "com3t"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lost-lands-2019:the-asteroid"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "edm.fandom.com",
+   "url": "https://edm.fandom.com/wiki/Lost_Lands_2019",
+   "title": "Lost Lands 2019",
+   "publisher": "EDM Wiki (Fandom)",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "99ec58614bf69ea48c538475f89f3fd0525838a6ce788261a7837d5782faee7d",
+   "bytes": 7623
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edm.fandom.com/wiki/Lost_Lands_2019",
+    "fetchedAt": "2026-12-03",
+    "sha256": "99ec58614bf69ea48c538475f89f3fd0525838a6ce788261a7837d5782faee7d"
+   }
+  ]
+ }
+}
