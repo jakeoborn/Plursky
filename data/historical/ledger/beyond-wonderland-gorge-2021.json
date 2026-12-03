@@ -1,0 +1,39 @@
+{
+  "id": "beyond-wonderland-gorge-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/beyond-wonderland-at-the-gorge-2021",
+    "title": "Beyond Wonderland at The Gorge 2021 Lineup - Oct 1 - 2, 2021",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ae872b0bd30b5dd9bc7b18d0e804bfdbf00ed9f2d6fef57df4865badce021677",
+    "bytes": 1648
+  },
+  "printed": {
+    "days": {
+      "1": "Oct 1, 2021",
+      "2": "Oct 2, 2021"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "beyond-wonderland-gorge",
+    "year": 2021,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2021-10-01..2021-10-02",
+    "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
+    "published": "2026-11-04T04:47:33Z rev 1383688412"
+  },
+  "note": "JamBase's festival listing page, which prints the lineup by day for the October 2021 debut (moved from June); no publication date. Rohry is listed on both days as printed.",
+  "verified": {
+    "billings": 75,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

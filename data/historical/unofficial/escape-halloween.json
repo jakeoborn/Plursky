@@ -1,0 +1,100 @@
+{
+  "escape-halloween-2018": {
+    "festivalId": "escape-halloween",
+    "name": "Escape Halloween 2018",
+    "year": 2018,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2018-10-26",
+        "Friday"
+      ],
+      [
+        "2018-10-27",
+        "Saturday"
+      ]
+    ]
+  },
+  "escape-halloween-2016": {
+    "festivalId": "escape-halloween",
+    "name": "Escape Halloween 2016",
+    "year": 2016,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2016-10-28",
+        "Friday"
+      ],
+      [
+        "2016-10-29",
+        "Saturday"
+      ]
+    ]
+  },
+  "escape-halloween-2014": {
+    "festivalId": "escape-halloween",
+    "name": "Escape Halloween 2014",
+    "year": 2014,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2014-10-31",
+        "Friday"
+      ],
+      [
+        "2014-11-01",
+        "Saturday"
+      ]
+    ]
+  },
+  "escape-halloween-2013": {
+    "festivalId": "escape-halloween",
+    "name": "Escape Halloween 2013",
+    "year": 2013,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2013-10-26",
+        "Saturday"
+      ]
+    ]
+  },
+  "escape-halloween-2012": {
+    "festivalId": "escape-halloween",
+    "name": "Escape Halloween 2012",
+    "year": 2012,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2012-10-27",
+        "Saturday"
+      ]
+    ]
+  },
+  "escape-halloween-2011": {
+    "festivalId": "escape-halloween",
+    "name": "Escape Halloween 2011",
+    "year": 2011,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2011-10-29",
+        "Saturday"
+      ]
+    ]
+  }
+}
