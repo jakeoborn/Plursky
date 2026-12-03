@@ -798,6 +798,58 @@ const FESTIVALS_REGISTRY = [
     region:    "North America",
   },
   {
+    // ── Outside Lands 2027 — Golden Gate Park, San Francisco CA ──
+    // Added 2026-12-03 as a gated preview. SOURCE sfoutsidelands.com, read
+    // 2026-12-03: the homepage hero says "SAVE THE DATE! See you in the park
+    // August 6-8, 2027", under the OL27 dated logo. No lineup, tickets,
+    // stages or set times are announced; the 2026 lineup
+    // (data/festivals/outside-lands-2026.js) is never reused under this entry.
+    config: {
+      id:        "outside-lands-2027",
+      officialEvent: { website: "https://sfoutsidelands.com/", observedAt: "2026-12-03" },
+      name:      "Outside Lands 2027",
+      shortName: "Outside Lands",
+      brand:     "Outside Lands",
+      tagline:   "Three days of fog in Golden Gate Park",
+      location:  "Golden Gate Park · San Francisco, CA",
+      locationShort: "Golden Gate Park",
+      dates:     "Aug 6–8, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://sfoutsidelands.com/", observedAt: "2026-12-03" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#22c55e",
+    emoji:     "🌁",
+    region:    "North America",
+  },
+  {
+    // ── EDC Orlando 2027 — Tinker Field, Orlando FL ──
+    // Added 2026-12-03 as a gated preview. SOURCE orlando.edc.com, read
+    // 2026-12-03: the page title is "EDC Orlando | November 5-7, 2027 |
+    // Tinker Field" and the site (titled "EDC Orlando 2027") sells GA, GA+
+    // and VIP passes. LINEUP NOT ANNOUNCED: no artist is loaded, and the 2026
+    // lineup is never reused under this entry.
+    config: {
+      id:        "edc-orlando-2027",
+      officialEvent: { website: "https://orlando.edc.com/", observedAt: "2026-12-03" },
+      name:      "EDC Orlando 2027",
+      shortName: "EDC Orlando",
+      brand:     "EDC",
+      tagline:   "Three nights under the kinetic Florida sky",
+      location:  "Tinker Field · Orlando",
+      locationShort: "Tinker Field",
+      dates:     "Nov 5–7, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://orlando.edc.com/", observedAt: "2026-12-03" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#22c55e",
+    emoji:     "🌴",
+    region:    "North America",
+  },
+  {
     // ── EDC Las Vegas 2027 — Las Vegas Motor Speedway, Las Vegas NV ──
     // Added 2026-11-16 as a gated preview (Jake's field-test target).
     // SOURCE lasvegas.edc.com, read 2026-11-16: two weekends, "Dusk" May
