@@ -20,7 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -839,7 +839,7 @@ function stub(entry, statusOverride, lastmod) {
   const editions = pastYearsFor(id);
   const amenities = amenitySummary(DS, id, entry.available);
   const mapHtml = mapSection(entry, plate);
-  const indexable = names.length > 0;
+  const indexable = pageIndexable(entry, ds);
   // The title promises only the sections this page renders.
   const promised = [hasTimes && 'Set Times', names.length && 'Lineup', mapHtml && 'Map'].filter(Boolean);
   const titleTail = promised.length
@@ -879,7 +879,7 @@ function stub(entry, statusOverride, lastmod) {
     ? `${cfg.name} set times and lineup — ${actsN(names.length)} at ${venue}, ${cfg.dates}. Set times by day and stage. Plan your weekend with Plursky.`
     : names.length
       ? `${cfg.name} lineup — ${actsN(names.length)} at ${venue}, ${cfg.dates}. Build your schedule and share your weekend with Plursky.`
-      : `${cfg.name} at ${venue}, ${cfg.dates}. Build your schedule and share your weekend with Plursky.`;
+      : `${cfg.name} dates: ${cfg.dates} at ${venue}, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.`;
 
   // Real URLs from our data only (GSC Events, 2026-11-11). https or nothing.
   const httpsOr = u => (typeof u === 'string' && /^https:\/\/[^\s"<>]+$/.test(u) ? u : null);
@@ -1480,9 +1480,10 @@ const urls = [
   // only moves when the template or the registry does, so the fingerprint is
   // the generated file itself.
   { loc: `${ORIGIN}/welcome/`, pri: '0.9', lastmod: lastmodFor(`${ORIGIN}/welcome/`, fileFp('welcome/index.html')) },
-  // A page with no lineup is noindex, so it stays out of the sitemap until it
-  // has one; its ledger row is kept so its date survives the wait.
-  ...REG.filter(f => (DS[f.config.id]?.artists || []).some(a => a.name))
+  // A noindex page (pageIndexable: no lineup, and no officially dated
+  // edition with a past lineup beside it) stays out of the sitemap until it
+  // qualifies; its ledger row is kept so its date survives the wait.
+  ...REG.filter(f => pageIndexable(f, DS[f.config.id]))
     .map(f => ({ loc: `${ORIGIN}/f/${f.config.id}/`, pri: '0.8', lastmod: festivalLastmod.get(f.config.id) })),
   { loc: `${ORIGIN}/terms.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/terms.html`, fileFp('terms.html')) },
   { loc: `${ORIGIN}/privacy.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/privacy.html`, fileFp('privacy.html')) },
@@ -1502,11 +1503,11 @@ emit(LEDGER, JSON.stringify(ledger, null, 2) + '\n', null, true);
 // ── llms.txt ──────────────────────────────────────────────────────────
 // A plain-text map of the site for AI assistants and answer engines
 // (the llmstxt.org format): what Plursky is, then one line per festival page
-// that is in the sitemap (a page with no lineup is noindex and stays out),
+// that is in the sitemap (a noindex page stays out, see pageIndexable),
 // then the artist and genre directories. No dates of generation, so it only
 // moves when the registry does.
 {
-  const live = REG.filter(f => (DS[f.config.id]?.artists || []).some(a => a.name));
+  const live = REG.filter(f => pageIndexable(f, DS[f.config.id]));
   const line = (f) => {
     const c = f.config;
     const bits = [c.dates, c.location].map(x => String(x || '').trim()).filter(Boolean).join(' · ');
