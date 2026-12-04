@@ -442,17 +442,13 @@ const FESTIVALS_REGISTRY = [
     // EF_AMENITIES ≈ L1426) when the 2027 flip session rebuilds it against the
     // official 2027 map + lineup.
     //
-    // ⛔ NO OFFICIAL 2027 DATES EXIST (checked 2026-08-27). Electric Forest had
-    // not announced them; the only figure in circulation, "Thu Jun 24 2027",
-    // comes from a prediction page, not the festival. `dates` is therefore the
-    // literal string "Dates TBA", which gen-festival-pages.mjs's date regex
-    // deliberately fails to parse — so the /f/ page emits NO JSON-LD
-    // startDate/endDate rather than a fabricated one. Replace with the real
-    // dates when announced; do NOT infer them from 2026's.
+    // Official 2027 dates (read 2026-12-04 on electricforest.com, the festival's
+    // site): "Electric Forest Returns June 24 - 27, 2027" in Rothbury,
+    // Michigan; passes on sale Dec 11, 2026. No 2027 lineup yet.
     config: {
       id:        "electric-forest-2027",
       // Official site, checked reachable 2026-09-24. No 2027 lineup yet.
-      officialEvent: { website: "https://www.electricforestfestival.com/", observedAt: "2026-09-24" },
+      officialEvent: { website: "https://www.electricforest.com/", observedAt: "2026-12-04" },
       // The festival's OWN map page (2026 map; no 2027 map yet), linked never embedded.
       mapSource: { url: "https://www.electricforestfestival.com/maps", observedAt: "2026-09-24", mapYear: 2026 },
       name:      "Electric Forest 2027",
@@ -461,7 +457,7 @@ const FESTIVALS_REGISTRY = [
       tagline:   "Four days under the electric canopy",
       location:  "Double JJ Ranch · Rothbury, MI",
       locationShort: "Double JJ Ranch",
-      dates:     "Dates TBA",
+      dates:     "Jun 24–27, 2027",
       year:      2027,
       // Night Print accent: the festival's own first-party colour (ledger: scripts/test-night-print.mjs)
       print: { accent: "#6244BB", source: { url: "https://www.electricforestfestival.com/", observedAt: "2026-10-09", seenAs: "Inline <style> in the homepage HTML: `.c-button.primary { background-color:#6244BB; border:3px solid #6244BB }`, `a:hover { color:#6244BB }`, `.c-primaryButton:hover` text/border (21 uses); the AEG template sheet style.v3.css carries no site colour.", confidence: "high" }, note: "No <meta theme-color> and no custom properties; the site-specific inline CSS makes purple #6244BB the primary button and link-hover colour (dark green #2d4031 is used for borders/pass headers, teal #02A1A9 for info bars)." },
@@ -476,21 +472,18 @@ const FESTIVALS_REGISTRY = [
     // Added 2026-11-10 as a gated preview. V2 Presents + MASV; the 2026
     // edition ran Aug 7–9 at The Great Saltair.
     //
-    // ⛔ NO OFFICIAL 2027 DATES (checked dasenergifestival.com 2026-11-10).
-    // "Aug 6–8, 2027" circulates on a ticket-listing site only, so it is not
-    // used. `dates` stays the literal "Dates TBA" (see Electric Forest 2027
-    // above for why the /f/ page then emits no JSON-LD dates). Replace when
-    // the festival announces them.
+    // Official 2027 dates (read 2026-12-04 on dasenergifestival.com/info-faq):
+    // "August 6th, 7th and 8th at The Saltair in Salt Lake City, Utah".
     config: {
       id:        "das-energi-2027",
-      officialEvent: { website: "https://dasenergifestival.com/", observedAt: "2026-11-10" },
+      officialEvent: { website: "https://dasenergifestival.com/info-faq/", observedAt: "2026-12-04" },
       name:      "Das Energi 2027",
       shortName: "Das Energi",
       brand:     "Das Energi",
       tagline:   "Three nights on the shore of the Great Salt Lake",
       location:  "The Great Saltair · Magna, UT",
       locationShort: "The Great Saltair",
-      dates:     "Dates TBA",
+      dates:     "Aug 6–8, 2027",
       year:      2027,
       // Night Print accent not measured yet (accent null = neutral print).
       print: { accent: null, source: { url: "https://dasenergifestival.com/", observedAt: "2026-11-10" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
@@ -1886,24 +1879,21 @@ const FESTIVALS_REGISTRY = [
     // 24–26 and never flipped). Always a registry-only preview entry — no
     // data layer to strip.
     //
-    // ⛔ NO OFFICIAL 2027 DATES EXIST (checked 2026-08-27), and the widely
-    // reposted "Jul 17–19 and 24–26, 2027" is demonstrably wrong: those are
-    // 2026's day numbers copied forward. Jul 17 and Jul 24 were FRIDAYS in
-    // 2026 and are SATURDAYS in 2027, and Tomorrowland runs Fri–Sun. The
-    // aggregators pattern-guessed. Do not "correct" this to Jul 16–18 &
-    // 23–25 either — that is our arithmetic, not an announcement.
+    // Official 2027 dates (read 2026-12-04 on tomorrowland.com): "A new
+    // Tomorrowland Belgium chapter awaits... July 16–18 and July 23–25, 2027";
+    // pre-registration opened Dec 2. No 2027 lineup yet.
     config: {
       id:        "tomorrowland-2027",
       // The Belgium edition's own site, linked from tomorrowland.com (whose
       // 2027 news is Tomorrowland Brasil); client-rendered, so its text could
       // not be read automatically. Checked reachable 2026-09-24.
-      officialEvent: { website: "https://belgium.tomorrowland.com/", observedAt: "2026-09-24" },
+      officialEvent: { website: "https://www.tomorrowland.com/", observedAt: "2026-12-04" },
       name:      "Tomorrowland 2027",
       shortName: "Tomorrowland",
       brand:     "Tomorrowland",
       tagline:   "We are one",
       location:  "De Schorre · Boom, Belgium",
-      dates:     "Dates TBA",
+      dates:     "Jul 16–18 & 23–25, 2027",
       year:      2027,
       // Night Print accent: the festival's own first-party colour (ledger: scripts/test-night-print.mjs)
       print: { accent: "#73123A", accent2: "#D63A76", source: { url: "https://belgium.tomorrowland.com/_next/static/css/310ad92fa7d6d932.css", observedAt: "2026-10-09", seenAs: "Site stylesheet custom property `[data-theme=belgium] { --theme-color:335,73%,26% }` (HSL triplet, converted to hex #73123a); the legacy fallback sheet tml-fallback-2.x.css styles its buttons/bar with a magenta gradient #d63a76 -> #9a0b44 -> #8c0038.", confidence: "medium" }, note: "The <meta theme-color> is plain #000000 and the Next.js chunks define eight different per-section `--accent-1-base` values, so the Belgium theme's own `--theme-color` token is the one site-wide accent; the hex is a conversion of an HSL token, not a literal." },

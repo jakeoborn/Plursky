@@ -361,8 +361,8 @@ var FESTIVALS_REGISTRY = [{
   config: {
     id: "electric-forest-2027",
     officialEvent: {
-      website: "https://www.electricforestfestival.com/",
-      observedAt: "2026-09-24"
+      website: "https://www.electricforest.com/",
+      observedAt: "2026-12-04"
     },
     mapSource: {
       url: "https://www.electricforestfestival.com/maps",
@@ -375,7 +375,7 @@ var FESTIVALS_REGISTRY = [{
     tagline: "Four days under the electric canopy",
     location: "Double JJ Ranch · Rothbury, MI",
     locationShort: "Double JJ Ranch",
-    dates: "Dates TBA",
+    dates: "Jun 24–27, 2027",
     year: 2027,
     print: {
       accent: "#6244BB",
@@ -396,8 +396,8 @@ var FESTIVALS_REGISTRY = [{
   config: {
     id: "das-energi-2027",
     officialEvent: {
-      website: "https://dasenergifestival.com/",
-      observedAt: "2026-11-10"
+      website: "https://dasenergifestival.com/info-faq/",
+      observedAt: "2026-12-04"
     },
     name: "Das Energi 2027",
     shortName: "Das Energi",
@@ -405,7 +405,7 @@ var FESTIVALS_REGISTRY = [{
     tagline: "Three nights on the shore of the Great Salt Lake",
     location: "The Great Saltair · Magna, UT",
     locationShort: "The Great Saltair",
-    dates: "Dates TBA",
+    dates: "Aug 6–8, 2027",
     year: 2027,
     print: {
       accent: null,
@@ -1810,15 +1810,15 @@ var FESTIVALS_REGISTRY = [{
   config: {
     id: "tomorrowland-2027",
     officialEvent: {
-      website: "https://belgium.tomorrowland.com/",
-      observedAt: "2026-09-24"
+      website: "https://www.tomorrowland.com/",
+      observedAt: "2026-12-04"
     },
     name: "Tomorrowland 2027",
     shortName: "Tomorrowland",
     brand: "Tomorrowland",
     tagline: "We are one",
     location: "De Schorre · Boom, Belgium",
-    dates: "Dates TBA",
+    dates: "Jul 16–18 & 23–25, 2027",
     year: 2027,
     print: {
       accent: "#73123A",

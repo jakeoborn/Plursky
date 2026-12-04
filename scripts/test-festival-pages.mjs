@@ -128,9 +128,10 @@ function checkPage(entry, html, { verified }) {
   const shouldIndex = pageIndexable(entry, DS[id], ROOT);
   if (noindex === shouldIndex) out.push(`noindex=${noindex} but pageIndexable says ${shouldIndex} (lineup ${names.length} names)`);
   // A page with a lineup is always indexable; an indexable page without one
-  // must lead with a past edition and print its official dates.
+  // must carry its official dates (a MusicEvent startDate) and link the
+  // festival's own site they came from.
   if (names.length && noindex) out.push('has a lineup but is noindex');
-  if (!names.length && !noindex && !/id="lookback-h"/.test(html)) out.push('indexable without a lineup or a Look back section');
+  if (!names.length && !noindex && !/"startDate": "\d{4}-\d{2}-\d{2}"/.test(html)) out.push('indexable without a lineup or official dates');
 
   // Map section iff a plate or an official map page.
   const plate = plateFor(cfg, ROOT);
@@ -338,8 +339,13 @@ for (const d of readdirSync(F_DIR, { withFileTypes: true })) {
   if (d.isDirectory() && !REG.some(e => e.config.id === d.name)) fail(`f/${d.name}/ has no registry festival`);
 }
 
-// Each branch has to be exercised, or its rule is unproven.
-for (const [what, n] of [['plate', plates], ['official-map link only', links], ['noindex', noindexed], ['multi-weekend', multiWeekend]]) {
+// Each branch has to be exercised, or its rule is unproven. Once every
+// registry page is indexable, the noindex branch is proven on a synthetic
+// undated preview instead (same rule, same function).
+const undated = { available: false, config: { id: 'synthetic-undated-2099', dates: 'Dates TBA', officialEvent: { website: 'https://example.com/', observedAt: '2099-01-01' } } };
+const dated = { available: false, config: { ...undated.config, dates: 'Jun 1–2, 2099' } };
+const ruleNoindex = !pageIndexable(undated, {}, ROOT) && pageIndexable(dated, {}, ROOT) ? 1 : 0;
+for (const [what, n] of [['plate', plates], ['official-map link only', links], ['noindex', noindexed || ruleNoindex], ['multi-weekend', multiWeekend]]) {
   if (!n) fail(`no page exercised the ${what} branch — its rule is UNPROVEN`); else ok();
 }
 
