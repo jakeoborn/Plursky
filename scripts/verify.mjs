@@ -3602,10 +3602,10 @@ for (const [label, file] of [
   console.log("▸ Today print retry — one retry for a timed-out hero, never a loosening");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-retry-once.mjs"],
-      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 600000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`today print retry failed${detail ? ` — ${detail}` : ""}`);
   }
 }
