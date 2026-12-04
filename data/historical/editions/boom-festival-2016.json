@@ -1,0 +1,449 @@
+{
+ "id": "boom-festival-2016",
+ "festivalId": "boom-festival",
+ "name": "Boom Festival 2016",
+ "year": 2016,
+ "timezone": "Europe/Lisbon",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-08-11",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2016-08-12",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2016-08-13",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2016-08-14",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2016-08-15",
+   "label": "Monday"
+  },
+  {
+   "day": 6,
+   "date": "2016-08-16",
+   "label": "Tuesday"
+  },
+  {
+   "day": 7,
+   "date": "2016-08-17",
+   "label": "Wednesday"
+  },
+  {
+   "day": 8,
+   "date": "2016-08-18",
+   "label": "Thursday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "boom-festival-2016:ace-ventura-special-boom-long-set-3rd-flight",
+   "name": "Ace Ventura (Special Boom Long Set - 3rd Flight)",
+   "key": "ace-ventura-special-boom-long-set-3rd-flight",
+   "performers": [
+    "ace-ventura-special-boom-long-set-3rd-flight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:aes-dana-s-space-music-exploration-special-4-hour-set",
+   "name": "Aes Dana's Space Music Exploration (Special 4 Hour Set)",
+   "key": "aes-dana-s-space-music-exploration-special-4-hour-set",
+   "performers": [
+    "aes-dana-s-space-music-exploration-special-4-hour-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:animato",
+   "name": "Animato",
+   "key": "animato",
+   "performers": [
+    "animato"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:anyer-quantum",
+   "name": "Anyer Quantum",
+   "key": "anyer-quantum",
+   "performers": [
+    "anyer-quantum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:anoebis",
+   "name": "Anoebis",
+   "key": "anoebis",
+   "performers": [
+    "anoebis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:archaic",
+   "name": "Archaic",
+   "key": "archaic",
+   "performers": [
+    "archaic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:atmos",
+   "name": "Atmos",
+   "key": "atmos",
+   "performers": [
+    "atmos"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:arjuna",
+   "name": "Arjuna",
+   "key": "arjuna",
+   "performers": [
+    "arjuna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:avaris",
+   "name": "Avaris",
+   "key": "avaris",
+   "performers": [
+    "avaris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:braincell",
+   "name": "Braincell",
+   "key": "braincell",
+   "performers": [
+    "braincell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:bumbling-loons",
+   "name": "Bumbling Loons",
+   "key": "bumbling-loons",
+   "performers": [
+    "bumbling-loons"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:clearlight",
+   "name": "Clearlight",
+   "key": "clearlight",
+   "performers": [
+    "clearlight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:crossing-mind",
+   "name": "Crossing Mind",
+   "key": "crossing-mind",
+   "performers": [
+    "crossing-mind"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:dickster",
+   "name": "Dickster",
+   "key": "dickster",
+   "performers": [
+    "dickster"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:drip-drop",
+   "name": "Drip Drop",
+   "key": "drip-drop",
+   "performers": [
+    "drip-drop"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:evil-oil-man",
+   "name": "Evil Oil Man",
+   "key": "evil-oil-man",
+   "performers": [
+    "evil-oil-man"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:fabio-leal",
+   "name": "Fábio Leal",
+   "key": "fabio-leal",
+   "performers": [
+    "fabio-leal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:florian-msk",
+   "name": "Florian MSK",
+   "key": "florian-msk",
+   "performers": [
+    "florian-msk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:grub",
+   "name": "Grub",
+   "key": "grub",
+   "performers": [
+    "grub"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:hutti-heitta",
+   "name": "Hutti Heitta",
+   "key": "hutti-heitta",
+   "performers": [
+    "hutti-heitta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:james-monro-long-set",
+   "name": "James Monro (Long Set)",
+   "key": "james-monro-long-set",
+   "performers": [
+    "james-monro-long-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:kalya-scintilla",
+   "name": "Kalya Scintilla",
+   "key": "kalya-scintilla",
+   "performers": [
+    "kalya-scintilla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:kaya-project-band",
+   "name": "Kaya Project Band",
+   "key": "kaya-project-band",
+   "performers": [
+    "kaya-project-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:kukangherita-sound-system",
+   "name": "Kukangherita Sound System",
+   "key": "kukangherita-sound-system",
+   "performers": [
+    "kukangherita-sound-system"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:loud-band",
+   "name": "Loud Band",
+   "key": "loud-band",
+   "performers": [
+    "loud-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:merkaba",
+   "name": "Merkaba",
+   "key": "merkaba",
+   "performers": [
+    "merkaba"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:milivolt",
+   "name": "Milivolt",
+   "key": "milivolt",
+   "performers": [
+    "milivolt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:mirror-system-and-rainbow-dome-musick",
+   "name": "Mirror System & Rainbow Dome Musick",
+   "key": "mirror-system-and-rainbow-dome-musick",
+   "performers": [
+    "mirror-system-and-rainbow-dome-musick"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:nargun",
+   "name": "Nargun",
+   "key": "nargun",
+   "performers": [
+    "nargun"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:nangijala",
+   "name": "Nangijala",
+   "key": "nangijala",
+   "performers": [
+    "nangijala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:nuky",
+   "name": "Nuky",
+   "key": "nuky",
+   "performers": [
+    "nuky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:olive-tree-dance",
+   "name": "Olive Tree Dance",
+   "key": "olive-tree-dance",
+   "performers": [
+    "olive-tree-dance"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:onion-brain",
+   "name": "Onion Brain",
+   "key": "onion-brain",
+   "performers": [
+    "onion-brain"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:onkel-dunkel",
+   "name": "Onkel Dunkel",
+   "key": "onkel-dunkel",
+   "performers": [
+    "onkel-dunkel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:perfect-stranger-psy-techno-set",
+   "name": "Perfect Stranger (Psy Techno set)",
+   "key": "perfect-stranger-psy-techno-set",
+   "performers": [
+    "perfect-stranger-psy-techno-set"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:quantic-devices",
+   "name": "Quantic Devices",
+   "key": "quantic-devices",
+   "performers": [
+    "quantic-devices"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:symbolic",
+   "name": "Symbolic",
+   "key": "symbolic",
+   "performers": [
+    "symbolic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:thatha",
+   "name": "Thatha",
+   "key": "thatha",
+   "performers": [
+    "thatha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:tripswitch",
+   "name": "Tripswitch",
+   "key": "tripswitch",
+   "performers": [
+    "tripswitch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:tweakers",
+   "name": "Tweakers",
+   "key": "tweakers",
+   "performers": [
+    "tweakers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "boom-festival-2016:yestermorrow",
+   "name": "Yestermorrow",
+   "key": "yestermorrow",
+   "performers": [
+    "yestermorrow"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "efestivals.co.uk",
+   "url": "https://www.efestivals.co.uk/festivals/boom/2016",
+   "title": "Boom Festival 2016",
+   "publisher": "eFestivals",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "f1a2d4a125927ef0602452c4d3cf7192704aca9988e34181b8bab9a88ea7a138",
+   "bytes": 1723
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.efestivals.co.uk/festivals/boom/2016",
+    "fetchedAt": "2026-12-02",
+    "sha256": "f1a2d4a125927ef0602452c4d3cf7192704aca9988e34181b8bab9a88ea7a138"
+   }
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+  "method": "live_dataset",
+  "registryId": "lollapalooza-2026",
+  "file": "data/festivals/lollapalooza-2026.js",
+  "rowsSha256": "de1da92c8583ce601622804d71e2007aa628de3d485138b69b02c2ffd2367b09",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://lollapalooza.com/schedule",
+      "observedAt": "2026-08-28",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE lineup + set times: official daily schedule graphics, lollapalooza.com/schedule",
+    "//   (LOL26_BTSchedule-7.29a Thursday / LOL26_Schedule-7.31-F / LOL26_Schedule-08.01-C-WEB /",
+    "//   SUN SCHED), accessed 2026-08-28.",
+    "// SOURCE stage positions: OpenStreetMap — Butler Field, Lower/Upper Hutchinson Field and",
+    "//   Buckingham Fountain are measured features; the five smaller stages are placed by hand."
+  ],
+  "stageOrder": [
+    "T-Mobile Stage",
+    "Bud Light Stage",
+    "Perry's Stage",
+    "Tito's Stage",
+    "Allianz Stage",
+    "Airbnb Stage",
+    "BMI Stage",
+    "Bonus Tracks",
+    "Kidzapalooza"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Bonus Tracks",
+      "start": "13:30",
+      "end": "14:00",
+      "billing": "DJ Prince Lex",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 1,
+      "stage": "Bonus Tracks",
+      "start": "15:00",
+      "end": "15:30",
+      "billing": "Okamoto Sisters Self-Care Set",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 1,
+      "stage": "Bonus Tracks",
+      "start": "16:30",
+      "end": "17:00",
+      "billing": "DJ Prince Lex",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 1,
+      "stage": "Bonus Tracks",
+      "start": "17:45",
+      "end": "18:15",
+      "billing": "Bella Kay x Mack",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 1,
+      "stage": "Bonus Tracks",
+      "start": "18:30",
+      "end": "19:00",
+      "billing": "Track Star Live: Jack Coyne ft. Penelope Road",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 2,
+      "stage": "Bonus Tracks",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "Zara Larsson x Davis Burleson",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 2,
+      "stage": "Bonus Tracks",
+      "start": "14:00",
+      "end": "14:30",
+      "billing": "DJ Prince Lex",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 2,
+      "stage": "Bonus Tracks",
+      "start": "15:15",
+      "end": "15:30",
+      "billing": "sombr x Davis Burleson",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 2,
+      "stage": "Bonus Tracks",
+      "start": "16:15",
+      "end": "16:30",
+      "billing": "Yungblud with Mack",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 2,
+      "stage": "Bonus Tracks",
+      "start": "17:15",
+      "end": "17:30",
+      "billing": "Slayyyter with Davis Burleson",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 2,
+      "stage": "Bonus Tracks",
+      "start": "17:45",
+      "end": "18:15",
+      "billing": "DJ Prince Lex",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 2,
+      "stage": "Bonus Tracks",
+      "start": "18:45",
+      "end": "19:15",
+      "billing": "Snacktime",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 3,
+      "stage": "Bonus Tracks",
+      "start": "15:15",
+      "end": "15:45",
+      "billing": "The Second City: Lolla Made Us Do It",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 3,
+      "stage": "Bonus Tracks",
+      "start": "16:45",
+      "end": "17:15",
+      "billing": "DJ Prince Lex",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 3,
+      "stage": "Bonus Tracks",
+      "start": "18:45",
+      "end": "19:15",
+      "billing": "The Try Guys Eat The Menu",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 4,
+      "stage": "Bonus Tracks",
+      "start": "13:30",
+      "end": "14:00",
+      "billing": "DJ Prince Lex",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 4,
+      "stage": "Bonus Tracks",
+      "start": "15:15",
+      "end": "15:30",
+      "billing": "Stella Lefty with Davis Burleson",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 4,
+      "stage": "Bonus Tracks",
+      "start": "15:30",
+      "end": "15:45",
+      "billing": "Cruz Beckham x Mack",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 4,
+      "stage": "Bonus Tracks",
+      "start": "17:00",
+      "end": "17:30",
+      "billing": "John Walt Foundation: Chicago's Got Next",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 4,
+      "stage": "Bonus Tracks",
+      "start": "18:00",
+      "end": "18:30",
+      "billing": "DJ Prince Lex",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    },
+    {
+      "day": 4,
+      "stage": "Bonus Tracks",
+      "start": "19:00",
+      "end": "19:45",
+      "billing": "Shout Section ft. Tatum Langley",
+      "category": "bonus-tracks-stage",
+      "reason": "Bonus Tracks stage: talks, activations and host sessions, not part of the historical lineup"
+    }
+  ]
+}

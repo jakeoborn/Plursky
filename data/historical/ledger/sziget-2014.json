@@ -1,0 +1,51 @@
+{
+  "id": "sziget-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Sziget_Festival",
+    "title": "Sziget Festival",
+    "publisher": "Wikipedia (English)",
+    "published": "2026-08-28",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "ecc36db25454ce090a2cde11b5f9edb9cfef250b895d1e75d6a64c706c0143b5",
+    "bytes": 1468
+  },
+  "printed": {
+    "days": {
+      "1": "Monday, August 11",
+      "2": "Tuesday, August 12",
+      "3": "Wednesday, August 13",
+      "4": "Thursday, August 14",
+      "5": "Friday, August 15",
+      "6": "Saturday, August 16",
+      "7": "Sunday, August 17"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sziget",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-08-11..2014-08-18",
+    "evidence": "https://news.pollstar.com/2014/08/21/sziget-does-it-for-the-record/",
+    "published": "2014-08-21"
+  },
+  "note": "The English Wikipedia article's 2014 section, listing the Mainstage and A38 Stage acts by day only; the date is the article revision Exa reported.",
+  "emptyDays": [
+    "2014-08-18"
+  ],
+  "verified": {
+    "billings": 79,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage",
+    "A38 Stage"
+  ],
+  "dropped": []
+}

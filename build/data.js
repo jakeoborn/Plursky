@@ -730,6 +730,91 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "ultra-miami-2027",
+    officialEvent: {
+      website: "https://ultramusicfestival.com/",
+      tickets: "https://ultramusicfestival.com/tickets/miami/",
+      observedAt: "2026-12-03"
+    },
+    name: "Ultra Miami 2027",
+    shortName: "Ultra Miami",
+    brand: "Ultra",
+    tagline: "Three days on Biscayne Bay",
+    location: "Bayfront Park · Miami, FL",
+    locationShort: "Bayfront Park",
+    dates: "Mar 26–28, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://ultramusicfestival.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#2CD0D6",
+  emoji: "🌊",
+  region: "North America"
+}, {
+  config: {
+    id: "outside-lands-2027",
+    officialEvent: {
+      website: "https://sfoutsidelands.com/",
+      observedAt: "2026-12-03"
+    },
+    name: "Outside Lands 2027",
+    shortName: "Outside Lands",
+    brand: "Outside Lands",
+    tagline: "Three days of fog in Golden Gate Park",
+    location: "Golden Gate Park · San Francisco, CA",
+    locationShort: "Golden Gate Park",
+    dates: "Aug 6–8, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://sfoutsidelands.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#22c55e",
+  emoji: "🌁",
+  region: "North America"
+}, {
+  config: {
+    id: "edc-orlando-2027",
+    officialEvent: {
+      website: "https://orlando.edc.com/",
+      observedAt: "2026-12-03"
+    },
+    name: "EDC Orlando 2027",
+    shortName: "EDC Orlando",
+    brand: "EDC",
+    tagline: "Three nights under the kinetic Florida sky",
+    location: "Tinker Field · Orlando",
+    locationShort: "Tinker Field",
+    dates: "Nov 5–7, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://orlando.edc.com/",
+        observedAt: "2026-12-03"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#22c55e",
+  emoji: "🌴",
+  region: "North America"
+}, {
+  config: {
     id: "edc-lv-2027",
     officialEvent: {
       website: "https://lasvegas.edc.com/",
@@ -1293,6 +1378,174 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "veld-2027",
+    officialEvent: {
+      website: "https://veld.frontgatetickets.com/",
+      observedAt: "2026-11-25"
+    },
+    name: "VELD Music Festival 2027",
+    shortName: "VELD",
+    brand: "VELD",
+    tagline: "Three days of electronic music at Downsview Park",
+    location: "Downsview Park · Toronto, ON",
+    locationShort: "Downsview Park",
+    dates: "Jul 30 – Aug 1, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://veld.frontgatetickets.com/",
+        observedAt: "2026-11-25"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#22d3ee",
+  emoji: "🍁",
+  region: "North America"
+}, {
+  config: {
+    id: "ilesoniq-2027",
+    officialEvent: {
+      website: "https://ilesoniq.com/en",
+      observedAt: "2026-11-27"
+    },
+    name: "îLESONIQ 2027",
+    shortName: "îLESONIQ",
+    brand: "îLESONIQ",
+    tagline: "Montreal's electronic music festival on Île Sainte-Hélène",
+    location: "Parc Jean-Drapeau · Montreal, QC",
+    locationShort: "Parc Jean-Drapeau",
+    dates: "Aug 7–8, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://ilesoniq.com/en",
+        observedAt: "2026-11-27"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#34d399",
+  emoji: "🏝️",
+  region: "North America"
+}, {
+  config: {
+    id: "wobbleland-2027",
+    officialEvent: {
+      website: "https://wobbleland.com/",
+      observedAt: "2026-11-27"
+    },
+    name: "Wobbleland 2027",
+    shortName: "Wobbleland",
+    brand: "Wobbleland",
+    tagline: "Two nights of bass music in downtown San Jose",
+    location: "San Jose Convention Center · San Jose, CA",
+    locationShort: "San Jose Convention Center",
+    dates: "Aug 20–21, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://wobbleland.com/",
+        observedAt: "2026-11-27"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#a3e635",
+  emoji: "🔊",
+  region: "North America"
+}, {
+  config: {
+    id: "fvded-2027",
+    officialEvent: {
+      website: "https://www.frontgatetickets.com/events/fvded-in-the-park",
+      observedAt: "2026-12-02"
+    },
+    name: "FVDED in the Park 2027",
+    shortName: "FVDED",
+    brand: "FVDED in the Park",
+    tagline: "Three days of electronic and hip-hop in Surrey's Holland Park",
+    location: "Holland Park · Surrey, BC",
+    locationShort: "Holland Park",
+    dates: "Jul 9–11, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://www.frontgatetickets.com/events/fvded-in-the-park",
+        observedAt: "2026-12-02"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#f472b6",
+  emoji: "🌲",
+  region: "North America"
+}, {
+  config: {
+    id: "feq-2027",
+    officialEvent: {
+      website: "https://www.feq.ca/en",
+      observedAt: "2026-12-02"
+    },
+    name: "Festival d'été de Québec 2027",
+    shortName: "FEQ",
+    brand: "Festival d'été de Québec",
+    tagline: "Eleven days of music in the heart of Quebec City",
+    location: "Plains of Abraham · Quebec City, QC",
+    locationShort: "Plains of Abraham",
+    dates: "Jul 8–18, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://www.feq.ca/en",
+        observedAt: "2026-12-02"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#60a5fa",
+  emoji: "⚜️",
+  region: "North America"
+}, {
+  config: {
+    id: "mysteryland-2027",
+    officialEvent: {
+      website: "https://www.mysteryland.nl/info",
+      observedAt: "2026-12-02"
+    },
+    name: "Mysteryland 2027",
+    shortName: "Mysteryland",
+    brand: "Mysteryland",
+    tagline: "The long-running Dutch dance festival returns with a new concept",
+    location: "Haarlemmermeer · near Amsterdam, Netherlands",
+    locationShort: "Haarlemmermeer",
+    dates: "Aug 27–29, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://www.mysteryland.nl/info",
+        observedAt: "2026-12-02"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#c084fc",
+  emoji: "🌀",
+  region: "Europe"
+}, {
+  config: {
     id: "lost-lands-2026",
     officialEvent: {
       website: "https://www.lostlandsfestival.com/",
@@ -1844,6 +2097,11 @@ function _festivalEventDates(cfg) {
     start: ymd(x[1], x[2], x[3]),
     end: ymd(x[4], x[5], x[6])
   };
+  var xm = /^([A-Z][a-z]{2}) (\d+) ?[–-] ?([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
+  if (xm && MONTHS[xm[1]] && MONTHS[xm[3]] && MONTHS[xm[1]] < MONTHS[xm[3]]) return {
+    start: ymd(xm[1], xm[2], xm[5]),
+    end: ymd(xm[3], xm[4], xm[5])
+  };
   var one = /^([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
   if (one && MONTHS[one[1]]) return {
     start: ymd(one[1], one[2], one[3]),
@@ -1965,6 +2223,10 @@ function getActiveFestivalId() {
 }
 function setActiveFestivalAndReload(id, opts) {
   opts = opts || {};
+  window.__plkSwitching = true;
+  try {
+    sessionStorage.setItem("plk_festival_switch", id);
+  } catch {}
   if (opts.push !== false) {
     try {
       var q = new URLSearchParams();
@@ -3104,8 +3366,18 @@ function attendanceVerdict(a, intervals, cfg, opts = {}) {
   if (timeClass === "third_party") return reached || gps.length < inside.length ? res("unknown", true, minutes, setMin, span(inside)) : res("brief", false, minutes, setMin, span(inside));
   var first = gps.length ? Math.min(...gps.map(r => r.from)) : Infinity;
   var last = gps.length ? Math.max(...gps.map(r => r.to)) : -Infinity;
-  if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return res("full", true, minutes, setMin, span(inside));
-  if (reached) return res("partial", true, minutes, setMin, span(inside));
+  var edges = {
+    arrivedMin: Math.max(0, Math.round((first - w.startMs) / 60000)),
+    leftEarlyMin: Math.max(0, Math.round((w.endMs - last) / 60000))
+  };
+  if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return {
+    ...res("full", true, minutes, setMin, span(inside)),
+    ...edges
+  };
+  if (reached) return {
+    ...res("partial", true, minutes, setMin, span(inside)),
+    ...edges
+  };
   if (gps.length < inside.length) return res("unknown", true, minutes, setMin, span(inside));
   return res("brief", false, minutes, setMin, span(inside));
 }
@@ -3115,6 +3387,18 @@ function attendanceVerdictLabel(v) {
   var r5 = n => Math.max(5, Math.round(n / 5) * 5);
   if (v.verdict === "partial") return v.minutes != null && v.setMin ? `≈ ${r5(v.minutes)} of ${r5(v.setMin)} min` : "Part of the set";
   if (v.verdict === "unknown" && v.caught && v.minutes) return `≈ ${r5(v.minutes)} min`;
+  return "";
+}
+function attendanceReceipt(v) {
+  if (!v || v.arrivedMin == null || v.leftEarlyMin == null) return "";
+  if (v.verdict === "full") return "start to finish";
+  if (v.verdict !== "partial") return "";
+  var r5 = n => Math.round(n / 5) * 5;
+  var a = r5(v.arrivedMin),
+    l = r5(v.leftEarlyMin);
+  if (a > 0 && l > 0) return `arrived ${a} min in, left ${l} min early`;
+  if (a > 0) return `arrived ${a} min in, stayed to the end`;
+  if (l > 0) return `there from the start, left ${l} min early`;
   return "";
 }
 function setTrackAppend(entry, fix, gapMs = ATTEND_GAP_MS) {

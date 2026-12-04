@@ -1,0 +1,233 @@
+{
+ "id": "electric-love-2018",
+ "festivalId": "electric-love",
+ "name": "Electric Love 2018",
+ "year": 2018,
+ "timezone": "Europe/Vienna",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-07-05",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2018-07-06",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2018-07-07",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "electric-love-2018:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "electric-love-2018:club-circus",
+   "name": "Club Circus"
+  }
+ ],
+ "artists": [
+  {
+   "id": "electric-love-2018:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:salvatore-ganacci",
+   "name": "Salvatore Ganacci",
+   "key": "salvatore-ganacci",
+   "performers": [
+    "salvatore-ganacci"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:dr-phunk",
+   "name": "Dr Phunk",
+   "key": "dr-phunk",
+   "performers": [
+    "dr-phunk"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:paul-elstak",
+   "name": "Paul Elstak",
+   "key": "paul-elstak",
+   "performers": [
+    "paul-elstak"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:club-circus"
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2018:subsurface",
+   "name": "Subsurface",
+   "key": "subsurface",
+   "performers": [
+    "subsurface"
+   ],
+   "appearances": [
+    {
+     "stageId": "electric-love-2018:club-circus"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "de.wikipedia.org",
+   "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+   "title": "Electric Love",
+   "publisher": "Wikipedia (de)",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a",
+   "bytes": 11288
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a"
+   }
+  ]
+ }
+}

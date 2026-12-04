@@ -1,0 +1,40 @@
+{
+  "id": "boom-festival-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "festivalticker.de",
+    "url": "https://www.festivalticker.de/2012/festivals/boom_festival/programm/",
+    "title": "Das Programm von: Boom Festival 2012 - 28.07. - 04.08.2012",
+    "publisher": "Festivalticker",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "416187445743d7c8b1f50892dc3d2cdc8e3bfdfcbf9e7d3547f0b6f22a62b63a",
+    "bytes": 4724
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "boom-festival",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-07-28..2012-08-04",
+    "evidence": "https://visao.pt/atualidade/cultura/2012-08-13-fotos-boom-festivalf680954/",
+    "published": "2012-08-13"
+  },
+  "note": "A German festival directory's archived program for the 28 July - 4 August 2012 edition by area (Dance Temple, Ambient Source, Alchemy Circle), without days and with no publication date on the page, taken from the search excerpt Exa returned; \"Oleg (HUN) vs. Tsubi (HUN)\" is listed as Oleg and Tsubi.",
+  "verified": {
+    "billings": 155,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Dance Temple",
+    "Ambient Source",
+    "Alchemy Circle"
+  ],
+  "dropped": []
+}

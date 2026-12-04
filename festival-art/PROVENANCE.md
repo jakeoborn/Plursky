@@ -57,7 +57,7 @@ The last five festivals that still showed initials now have a photo. Cards are 7
 | `time-warp-2027.webp` | https://commons.wikimedia.org/wiki/File:TDK_Time_Warp_2006.jpg | CC BY-SA 2.5, ftf. Crowd and stage at TDK Time Warp 2006, Maimarkt Mannheim. |
 | `edc-lv-2027.webp` | https://www.flickr.com/photos/41307579@N06/5929382909 | CC BY-SA 2.0, Tony Nungaray (b@nfy). Ferris wheel and arches at Electric Daisy Carnival Las Vegas 2011. |
 
-Day Zero Tulum 2027 has no art (2026-11-15): the site image's reuse was never granted, Commons has no Day Zero photo and the site publishes no press kit. It shows its tinted letter tile until a cleared image exists.
+Day Zero Tulum 2027 had no art from 2026-11-15 to 2026-12-01: the site image's reuse was never granted, Commons has no Day Zero photo and the site publishes no press kit. Restored 2026-12-01 (below).
 
 Tomorrowland Winter 2027 has no art (2026-11-15): its Commons file (File:Alok_Tomorrowland_Winter_2025.jpg) names uploader Lucas Gavi as author, but the photo's embedded EXIF author is RAFAEL DEPROST. Nothing on the page resolves the conflict, so the photo was dropped rather than guessing an owner. It shows its tinted letter tile; listed for Jake.
 
@@ -67,3 +67,38 @@ Time Warp Germany 2027 and Sónar Barcelona 2027 have no art (Jake, 2026-11-15):
 
 ## Letter tiles
 - `edc-lv-2027` (added 2026-11-16): no art. No 2027 photo has been reviewed, and the 2026 card (`edc-lv-2026.webp`) is official-site art with reuse terms not granted, so it is not carried forward. It shows its letter tile until a reuse-cleared photo is found (listed for Jake).
+
+## Letter-tile festivals (2026-12-01)
+Jake approved reusing art for the 10 festivals that still showed letter tiles (Plur thread, 2026-12-01 1:42 pm CT). Official provenance; the organisers have not granted reuse terms, so these stay interim like the 2026-09-22/30 rows. Cards 784x523 WebP q72, tiles 168x168 WebP q55. `data/festival-art.js` holds each direct asset.
+
+| File | Source page | What it shows |
+|---|---|---|
+| `day-zero-tulum-2027.webp` | https://dayzerofestival.com/tulum/ | Site hero, jungle stage and crowd. Restored from #468. |
+| `tomorrowland-winter-2027.webp` | https://commons.wikimedia.org/wiki/File:Alok_Tomorrowland_Winter_2025.jpg | CC BY 4.0 as uploaded; Commons author (Lucas Gavi) and EXIF author (Rafael Deprost) disagree, both credited. Restored from #468. |
+| `lollapalooza-india-2027.webp` | https://lollaindia.com/ | Site collage: stage, fireworks, crowd. |
+| `suenos-2027.webp` | https://suenosmusicfestival.com/ | Aerial: main stage, crowd, Chicago skyline (credit @el_matzu). |
+| `bass-canyon-2027.webp` | https://www.basscanyon.com/ | Night aerial of The Gorge; both corner logos cropped out. |
+| `medusa-2027.webp` | https://www.medusasunbeach.com/ | 2027 site hero, a festival-goer in silhouette. Neither the site nor /prensa serves a crowd or stage photo. |
+| `project-glow-2027.webp` | https://projectglowfest.com/ | Main stage and fireworks (credit JKS). |
+| `beyond-wonderland-midwest-2027.webp` | https://www.insomniac.com/photos/beyond-wonderland-chicago-2026/ | 2026-12-02: replaced the key-art background with the organiser's own gallery photo of the 2026 edition: Mad Hatter's Castle stage, crowd and ferris wheel at night (`BWCHI2026_0606_210908-04348_DIV`). The festival site itself still serves no photo. |
+| `lost-in-dreams-2027.webp` | https://www.lostindreamsfestival.com/ | Fireworks over the crowd (credit KNK). |
+| `wasteland-2027.webp` | https://www.wastelandfest.com/ | Lasers over the crowd (credit JAE). |
+
+## Last three letter-tile festivals (2026-12-01)
+Jake approved the same interim treatment for the three 2027 previews #650 left out. Same terms as the batch above: official sources, reuse not granted by the organisers. Cards 784x523 WebP q72, tiles 168x168 WebP q55.
+
+| File | Source page | What it shows |
+|---|---|---|
+| `veld-2027.webp` | https://veldmusicfestival.com/ | Right panel of the site's totems feature image: fans with a sign in front of the main stage. |
+| `ilesoniq-2027.webp` | https://ilesoniq.com/en | Home-page hero background, glowing mushroom key art with no text. Neither the site nor the festival's recent Instagram posts carry a usable festival photo. |
+| `wobbleland-2027.webp` | https://www.instagram.com/p/DdFK1XNyZOc/ | Cover frame of the festival's own post: stage, lasers and crowd. The post credits @Ojas.devanathan, @theafterhoursdigital and @changchangchaaaang. The site has only key art and a dated share card. |
+
+## Key-art festivals searched for a photo (2026-12-02)
+Four festivals whose card is key art were searched again for an official festival photo (festival site, organiser gallery, official aftermovie frames). None qualified, so each keeps its current art.
+
+| Festival | Finding |
+|---|---|
+| Decadence Colorado | The official photo gallery is watermarked and does not say which city each photo shows. |
+| Das Energi | No festival photo on the site; the official aftermovie is a 640px letterboxed upload. |
+| iLESONIQ | No festival photo on the site; the aftermovie's cover frame is an artist close-up, not the festival. |
+| Ubbi Dubbi | No festival photo on the site. |

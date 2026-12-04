@@ -1,0 +1,622 @@
+{
+ "id": "medusa-2026",
+ "festivalId": "medusa",
+ "name": "Medusa Festival 2026",
+ "year": 2026,
+ "timezone": "Europe/Madrid",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-08-13",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2026-08-14",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2026-08-15",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2026-08-16",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "medusa-2026:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:andres-campo",
+   "name": "Andrés Campo",
+   "key": "andres-campo",
+   "performers": [
+    "andres-campo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:yanamaste",
+   "name": "Yanamaste",
+   "key": "yanamaste",
+   "performers": [
+    "yanamaste"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:elmefti",
+   "name": "Elmefti",
+   "key": "elmefti",
+   "performers": [
+    "elmefti"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:carlos-agraz",
+   "name": "Carlos Agraz",
+   "key": "carlos-agraz",
+   "performers": [
+    "carlos-agraz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:michael-rod",
+   "name": "Michael Rod",
+   "key": "michael-rod",
+   "performers": [
+    "michael-rod"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:relajita",
+   "name": "Relajita",
+   "key": "relajita",
+   "performers": [
+    "relajita"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:hektor-mass",
+   "name": "Hektor Mass",
+   "key": "hektor-mass",
+   "performers": [
+    "hektor-mass"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:rello",
+   "name": "Rello",
+   "key": "rello",
+   "performers": [
+    "rello"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:wade",
+   "name": "Wade",
+   "key": "wade",
+   "performers": [
+    "wade"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:dimitri-vegas",
+   "name": "Dimitri Vegas",
+   "key": "dimitri-vegas",
+   "performers": [
+    "dimitri-vegas"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:djs-from-mars",
+   "name": "DJs From Mars",
+   "key": "djs-from-mars",
+   "performers": [
+    "djs-from-mars"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:luxi-villar",
+   "name": "Luxi Villar",
+   "key": "luxi-villar",
+   "performers": [
+    "luxi-villar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:fatima-hajji",
+   "name": "Fatima Hajji",
+   "key": "fatima-hajji",
+   "performers": [
+    "fatima-hajji"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:pawlowski",
+   "name": "Pawlowski",
+   "key": "pawlowski",
+   "performers": [
+    "pawlowski"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:nico-moreno",
+   "name": "Nico Moreno",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:jp-candela",
+   "name": "JP Candela",
+   "key": "jp-candela",
+   "performers": [
+    "jp-candela"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:claudia-leon",
+   "name": "Claudia León",
+   "key": "claudia-leon",
+   "performers": [
+    "claudia-leon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:aaron-sevilla",
+   "name": "Aaron Sevilla",
+   "key": "aaron-sevilla",
+   "performers": [
+    "aaron-sevilla"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:dj-nano",
+   "name": "DJ Nano",
+   "key": "dj-nano",
+   "performers": [
+    "dj-nano"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:jaime-soeiro",
+   "name": "Jaime Soeiro",
+   "key": "jaime-soeiro",
+   "performers": [
+    "jaime-soeiro"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:fran-hernandez",
+   "name": "Fran Hernández",
+   "key": "fran-hernandez",
+   "performers": [
+    "fran-hernandez"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:chelina-manuhutu",
+   "name": "Chelina Manuhutu",
+   "key": "chelina-manuhutu",
+   "performers": [
+    "chelina-manuhutu"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:nic-fanciulli",
+   "name": "Nic Fanciulli",
+   "key": "nic-fanciulli",
+   "performers": [
+    "nic-fanciulli"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:alvama-ice",
+   "name": "Alvama Ice",
+   "key": "alvama-ice",
+   "performers": [
+    "alvama-ice"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:holy-priest",
+   "name": "Holy Priest",
+   "key": "holy-priest",
+   "performers": [
+    "holy-priest"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:xune",
+   "name": "Xune",
+   "key": "xune",
+   "performers": [
+    "xune"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:lola-bozzano",
+   "name": "Lola Bozzano",
+   "key": "lola-bozzano",
+   "performers": [
+    "lola-bozzano"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:hugel",
+   "name": "Hugel",
+   "key": "hugel",
+   "performers": [
+    "hugel"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:franky-rizardo",
+   "name": "Franky Rizardo",
+   "key": "franky-rizardo",
+   "performers": [
+    "franky-rizardo"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "medusa-2026:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "abc.es",
+   "url": "https://www.abc.es/espana/comunidad-valenciana/medusa-festival-2026-cartel-artistas-horario-conciertos-20260813115018-nt.html",
+   "title": "Medusa Festival 2026: cartel, artistas, horario de los conciertos y cómo llegar a la playa de Cullera",
+   "publisher": "ABC",
+   "published": "2026-08-13",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "dd8fb98d3fa4d168341c3456ed5356b968b873100e91afc4e450a13b88d6d235",
+   "bytes": 3634
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.abc.es/espana/comunidad-valenciana/medusa-festival-2026-cartel-artistas-horario-conciertos-20260813115018-nt.html",
+    "fetchedAt": "2026-12-03",
+    "sha256": "dd8fb98d3fa4d168341c3456ed5356b968b873100e91afc4e450a13b88d6d235"
+   }
+  ]
+ }
+}

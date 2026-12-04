@@ -1,0 +1,40 @@
+{
+  "id": "hard-summer-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "festivalsherpa.com",
+    "url": "https://www.festivalsherpa.com/hard-summer-2014-announces-complete-blockbuster-roster/",
+    "title": "HARD Summer 2014 Announces Complete Blockbuster Roster!",
+    "publisher": "Festival Sherpa",
+    "published": "2014-04-23",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6eb06a79f64ba673705f440d2943a3de06dcff75991371b9ad5024b96c616f93",
+    "bytes": 2306
+  },
+  "printed": {
+    "days": {
+      "1": "2 nd August, Saturday",
+      "2": "3 rd August, Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "hard-summer",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-08-02..2014-08-03",
+    "evidence": "https://www.billboard.com/music/music-news/the-beat-hard-summer-los-angeles-on-aug-2-3-6214153/",
+    "published": "2014-08-08"
+  },
+  "note": "Festival Sherpa's daily lineup as announced on 23 April 2014; later changes are not shown.",
+  "verified": {
+    "billings": 94,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

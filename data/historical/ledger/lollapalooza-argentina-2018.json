@@ -1,0 +1,64 @@
+{
+  "id": "lollapalooza-argentina-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "tn.com.ar",
+    "url": "https://tn.com.ar/musica/recitales/2018/02/27/lollapalooza-2018-ya-estan-los-horarios/",
+    "title": "Lollapalooza 2018: ya están los horarios",
+    "publisher": "TN",
+    "published": "2018-02-27",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6eb751cb9a9dcd2fc0a4ffbe24e38a5f01d4bcc0ec64286d999cc480e8a9e88c",
+    "bytes": 3266
+  },
+  "printed": {
+    "days": {
+      "1": "DÍA 1 - VIERNES 16 DE MARZO",
+      "2": "DÍA 2 - SÁBADO 17 DE MARZO",
+      "3": "DÍA 3 - DOMINGO 18 DE MARZO"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2018,
+    "lifecycle": "partly_canceled",
+    "dates": "2018-03-16..2018-03-18",
+    "evidence": "https://www.ellitoral.com/escenarios-sociedad/jinetes-tormenta_0_3Mplmofy99.html",
+    "published": "2018-03-24"
+  },
+  "note": "TN's day-by-day schedule by stage as published on 27 February 2018 (set times not kept); later changes are not shown. A storm shortened Saturday, so some late Saturday sets may not have happened, and Sunday was called off (its billings are dropped). LEO GARCÍA + BENITO CERATI is listed as two acts.",
+  "cancelledDays": [
+    {
+      "date": "2018-03-18",
+      "weekday": "Sunday",
+      "reason": "storm flooded the grounds",
+      "quote": "un temporal dañó varios de los equipos de sonido e inundó el predio, por lo que se tuvo que acortar la segunda jornada y suspender la tercera",
+      "source": {
+        "url": "https://www.clarin.com/espectaculos/musica/lollapalooza-2019-lineup-artistas-horarios_0_WxO0sFotY.html",
+        "site": "clarin.com",
+        "title": "Lollapalooza 2019: el line up con todos los artistas y horarios",
+        "publisher": "Clarín",
+        "published": "2019-03-28",
+        "fetchedAt": "2026-12-02",
+        "sha256": "22d106bfc3f0674d0c36304864fb7c8ad3b8d9f657c234f02d7093a3c387f2cf"
+      },
+      "dropped": 30
+    }
+  ],
+  "verified": {
+    "billings": 57,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "MAIN STAGE 1",
+    "MAIN STAGE 2",
+    "ALTERNATIVE",
+    "PERRY´S"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "countdown-nye-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "thissongslaps.com",
+    "url": "https://www.thissongslaps.com/2014/12/set-times-maps-insomniacs/",
+    "title": "Maps and Set Times Announced for Insomniac's #CountdownNYE and White Wonderland",
+    "publisher": "This Song Slaps",
+    "published": "2014-12-30",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0e5251be0a91e7932cb503ef62edc966cf37fb29f9d87c48e6870498826aaa83",
+    "bytes": 1605
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "countdown-nye",
+    "year": 2014,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2014-12-31..2014-12-31",
+    "evidence": "https://www.insomniac.com/events/countdown-2014-2014-12-31-san-bernardino-ca/",
+    "published": ""
+  },
+  "note": "This Song Slaps' post on the set-time release of 29 December 2014, naming the six acts on the one-night bill start to finish (the same six as the November lineup announcement); the text prints no date, so the edition is undated. Any support acts not named in the text are not shown.",
+  "verified": {
+    "billings": 6,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

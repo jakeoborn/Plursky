@@ -1,0 +1,642 @@
+{
+ "id": "lightning-in-a-bottle-2013",
+ "festivalId": "lightning-in-a-bottle",
+ "name": "Lightning in a Bottle 2013",
+ "year": 2013,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-07-11",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2013-07-12",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2013-07-13",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2013-07-14",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2013-07-15",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lightning-in-a-bottle-2013:nicolas-jaar",
+   "name": "Nicolas Jaar",
+   "key": "nicolas-jaar",
+   "performers": [
+    "nicolas-jaar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:rusko",
+   "name": "Rusko",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:tycho",
+   "name": "Tycho",
+   "key": "tycho",
+   "performers": [
+    "tycho"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:pantyraid",
+   "name": "PANTyRAiD",
+   "key": "pantyraid",
+   "performers": [
+    "pantyraid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:paper-diamond",
+   "name": "Paper Diamond",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:emancipator",
+   "name": "Emancipator",
+   "key": "emancipator",
+   "performers": [
+    "emancipator"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:lee-burridge",
+   "name": "Lee Burridge",
+   "key": "lee-burridge",
+   "performers": [
+    "lee-burridge"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:griz",
+   "name": "GRiZ",
+   "key": "griz",
+   "performers": [
+    "griz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:miguel-migs",
+   "name": "Miguel Migs",
+   "key": "miguel-migs",
+   "performers": [
+    "miguel-migs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:eskmo",
+   "name": "Eskmo",
+   "key": "eskmo",
+   "performers": [
+    "eskmo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:tim-green",
+   "name": "Tim Green",
+   "key": "tim-green",
+   "performers": [
+    "tim-green"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:francois-k",
+   "name": "François K",
+   "key": "francois-k",
+   "performers": [
+    "francois-k"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:lucent-dossier-experience",
+   "name": "Lucent Dossier Experience",
+   "key": "lucent-dossier-experience",
+   "performers": [
+    "lucent-dossier-experience"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:cari-lekebusch",
+   "name": "Cari Lekebusch",
+   "key": "cari-lekebusch",
+   "performers": [
+    "cari-lekebusch"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:blockhead",
+   "name": "Blockhead",
+   "key": "blockhead",
+   "performers": [
+    "blockhead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:a-skillz",
+   "name": "A.Skillz",
+   "key": "a-skillz",
+   "performers": [
+    "a-skillz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:gladiator",
+   "name": "gLAdiator",
+   "key": "gladiator",
+   "performers": [
+    "gladiator"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:herobust",
+   "name": "HeRobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:the-polish-ambassador",
+   "name": "The Polish Ambassador",
+   "key": "the-polish-ambassador",
+   "performers": [
+    "the-polish-ambassador"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:joel-mull",
+   "name": "Joel Mull",
+   "key": "joel-mull",
+   "performers": [
+    "joel-mull"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:gigamesh",
+   "name": "Gigamesh",
+   "key": "gigamesh",
+   "performers": [
+    "gigamesh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:acid-pauli",
+   "name": "Acid Pauli",
+   "key": "acid-pauli",
+   "performers": [
+    "acid-pauli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:thugfucker",
+   "name": "Thugfucker",
+   "key": "thugfucker",
+   "performers": [
+    "thugfucker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:random-rab",
+   "name": "Random Rab",
+   "key": "random-rab",
+   "performers": [
+    "random-rab"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:worthy",
+   "name": "Worthy",
+   "key": "worthy",
+   "performers": [
+    "worthy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:kastle",
+   "name": "Kastle",
+   "key": "kastle",
+   "performers": [
+    "kastle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:christian-martin",
+   "name": "Christian Martin",
+   "key": "christian-martin",
+   "performers": [
+    "christian-martin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:papadosio",
+   "name": "Papadosio",
+   "key": "papadosio",
+   "performers": [
+    "papadosio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:lusine",
+   "name": "Lusine",
+   "key": "lusine",
+   "performers": [
+    "lusine"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:phutureprimitive",
+   "name": "Phutureprimitive",
+   "key": "phutureprimitive",
+   "performers": [
+    "phutureprimitive"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:marques-wyatt",
+   "name": "Marques Wyatt",
+   "key": "marques-wyatt",
+   "performers": [
+    "marques-wyatt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:goldroom",
+   "name": "Goldroom",
+   "key": "goldroom",
+   "performers": [
+    "goldroom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:blackbird-blackbird",
+   "name": "Blackbird Blackbird",
+   "key": "blackbird-blackbird",
+   "performers": [
+    "blackbird-blackbird"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:jason-bentley",
+   "name": "Jason Bentley",
+   "key": "jason-bentley",
+   "performers": [
+    "jason-bentley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:psychemagik",
+   "name": "Psychemagik",
+   "key": "psychemagik",
+   "performers": [
+    "psychemagik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:lowriderz",
+   "name": "LowRIDERz",
+   "key": "lowriderz",
+   "performers": [
+    "lowriderz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:ill-esha",
+   "name": "ill-esha",
+   "key": "ill-esha",
+   "performers": [
+    "ill-esha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:kalya-scintilla",
+   "name": "Kalya Scintilla",
+   "key": "kalya-scintilla",
+   "performers": [
+    "kalya-scintilla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:andreilien",
+   "name": "Andreilien",
+   "key": "andreilien",
+   "performers": [
+    "andreilien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:desert-dwellers",
+   "name": "Desert Dwellers",
+   "key": "desert-dwellers",
+   "performers": [
+    "desert-dwellers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:gladkill",
+   "name": "Gladkill",
+   "key": "gladkill",
+   "performers": [
+    "gladkill"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:pumpkin",
+   "name": "Pumpkin",
+   "key": "pumpkin",
+   "performers": [
+    "pumpkin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:kaminanda",
+   "name": "Kaminanda",
+   "key": "kaminanda",
+   "performers": [
+    "kaminanda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:eprom",
+   "name": "Eprom",
+   "key": "eprom",
+   "performers": [
+    "eprom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:giraffage",
+   "name": "Giraffage",
+   "key": "giraffage",
+   "performers": [
+    "giraffage"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:maxi-storrs",
+   "name": "Maxi Storrs",
+   "key": "maxi-storrs",
+   "performers": [
+    "maxi-storrs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:sorne",
+   "name": "Sorne",
+   "key": "sorne",
+   "performers": [
+    "sorne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:eduardo-castillo",
+   "name": "Eduardo Castillo",
+   "key": "eduardo-castillo",
+   "performers": [
+    "eduardo-castillo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:vokab-kompany",
+   "name": "Vokab Kompany",
+   "key": "vokab-kompany",
+   "performers": [
+    "vokab-kompany"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:haywyre",
+   "name": "Haywyre",
+   "key": "haywyre",
+   "performers": [
+    "haywyre"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:patricio",
+   "name": "Patricio",
+   "key": "patricio",
+   "performers": [
+    "patricio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:oscure",
+   "name": "Oscure",
+   "key": "oscure",
+   "performers": [
+    "oscure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:black-22s",
+   "name": "Black 22s",
+   "key": "black-22s",
+   "performers": [
+    "black-22s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:chrisb",
+   "name": "ChrisB",
+   "key": "chrisb",
+   "performers": [
+    "chrisb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:jobot",
+   "name": "jobot",
+   "key": "jobot",
+   "performers": [
+    "jobot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:crywolf",
+   "name": "Crywolf",
+   "key": "crywolf",
+   "performers": [
+    "crywolf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:idiot-savant",
+   "name": "idiot Savant",
+   "key": "idiot-savant",
+   "performers": [
+    "idiot-savant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:sammy-bliss",
+   "name": "Sammy Bliss",
+   "key": "sammy-bliss",
+   "performers": [
+    "sammy-bliss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:odesza",
+   "name": "Odesza",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:aaron-snape",
+   "name": "Aaron Snape",
+   "key": "aaron-snape",
+   "performers": [
+    "aaron-snape"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:william-close-and-earth-harp-collective",
+   "name": "William Close and Earth Harp Collective",
+   "key": "william-close-and-earth-harp-collective",
+   "performers": [
+    "william-close-and-earth-harp-collective"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:loomer",
+   "name": "Loomer",
+   "key": "loomer",
+   "performers": [
+    "loomer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:joplin",
+   "name": "Joplin",
+   "key": "joplin",
+   "performers": [
+    "joplin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "lightning-in-a-bottle-2013:cameron-angeli",
+   "name": "Cameron Angeli",
+   "key": "cameron-angeli",
+   "performers": [
+    "cameron-angeli"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "sfstation.com",
+   "url": "https://www.sfstation.com/2013/04/04/lightning-in-a-bottle-festival-lineup-announced/",
+   "title": "Lightning in a Bottle Festival Lineup Announced",
+   "publisher": "SF Station",
+   "published": "2013-04-04",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "822c6b6b2453fa0cba73fdb9fbdab4e06625566c0a4a458c7c9d26eedfdaa595",
+   "bytes": 1699
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.sfstation.com/2013/04/04/lightning-in-a-bottle-festival-lineup-announced/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "822c6b6b2453fa0cba73fdb9fbdab4e06625566c0a4a458c7c9d26eedfdaa595"
+   }
+  ]
+ }
+}

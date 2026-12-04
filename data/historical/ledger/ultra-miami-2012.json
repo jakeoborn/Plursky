@@ -1,0 +1,54 @@
+{
+  "id": "ultra-miami-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/set-times-for-ultra-music-festival-2012-6470340/",
+    "title": "Set Times For Ultra Music Festival 2012",
+    "publisher": "Miami New Times",
+    "published": "2012-03-23",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d88871a3433723ae5e3b97557a2db29bec2aac1c6d5e40761a34c31e5ed3ba1f",
+    "bytes": 9223
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 23",
+      "2": "Saturday, March 24",
+      "3": "Sunday, March 25"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-miami",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-03-23..2012-03-25",
+    "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
+    "published": "2026-11-04T03:10:48Z rev 1383677840"
+  },
+  "note": "The full three-day schedule by stage as published on the opening day, 23 March 2012 (times not kept); later changes are not shown. Names are kept as printed, including the article's spellings Tiėsto and Boregore.",
+  "verified": {
+    "billings": 235,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Live Stage",
+    "Carl Cox & Friends",
+    "UMF Korea",
+    "UMF Worldwide",
+    "UMF Radio",
+    "BAO Dome",
+    "Eco Village",
+    "UMF Brazil",
+    "Annie Mac Presents",
+    "A State of Trance 550",
+    "UMF Ibiza"
+  ],
+  "dropped": []
+}

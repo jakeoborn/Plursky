@@ -1,0 +1,1433 @@
+{
+ "id": "kappa-futurfestival-2025",
+ "festivalId": "kappa-futurfestival",
+ "name": "Kappa FuturFestival 2025",
+ "year": 2025,
+ "timezone": "Europe/Rome",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-07-04",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2025-07-05",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2025-07-06",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "kappa-futurfestival-2025:adiel-b2b-quest",
+   "name": "Adiel B2b Quest",
+   "key": "adiel-b2b-quest",
+   "performers": [
+    "adiel",
+    "quest"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:adrian-mills-b2b-biia",
+   "name": "Adrian Mills B2b Biia",
+   "key": "adrian-mills-b2b-biia",
+   "performers": [
+    "adrian-mills",
+    "biia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:airod-b2b-anxhela",
+   "name": "Airod B2b Anxhela",
+   "key": "airod-b2b-anxhela",
+   "performers": [
+    "airod",
+    "anxhela"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:anyma",
+   "name": "Anyma",
+   "key": "anyma",
+   "performers": [
+    "anyma"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:anotr",
+   "name": "Anotr",
+   "key": "anotr",
+   "performers": [
+    "anotr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:azyr",
+   "name": "Azyr",
+   "key": "azyr",
+   "performers": [
+    "azyr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:bad-boombox",
+   "name": "Bad Boombox",
+   "key": "bad-boombox",
+   "performers": [
+    "bad-boombox"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:ben-ufo-b2b-francesco-del-garda",
+   "name": "Ben Ufo B2b Francesco Del Garda",
+   "key": "ben-ufo-b2b-francesco-del-garda",
+   "performers": [
+    "ben-ufo",
+    "francesco-del-garda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:cloudy-b2b-novah",
+   "name": "Cloudy B2b Novah",
+   "key": "cloudy-b2b-novah",
+   "performers": [
+    "cloudy",
+    "novah"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:dennis-cruz-b2b-the-martinez-brothers",
+   "name": "Dennis Cruz B2b The Martinez Brothers",
+   "key": "dennis-cruz-b2b-the-martinez-brothers",
+   "performers": [
+    "dennis-cruz",
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:donato-dozzy",
+   "name": "Donato Dozzy",
+   "key": "donato-dozzy",
+   "performers": [
+    "donato-dozzy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:drums-and-chants",
+   "name": "Drums And Chants",
+   "key": "drums-and-chants",
+   "performers": [
+    "drums-and-chants"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:east-end-dubs",
+   "name": "East End Dubs",
+   "key": "east-end-dubs",
+   "performers": [
+    "east-end-dubs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:fatima-koanda",
+   "name": "Fatima Koanda",
+   "key": "fatima-koanda",
+   "performers": [
+    "fatima-koanda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:fjaak",
+   "name": "Fjaak",
+   "key": "fjaak",
+   "performers": [
+    "fjaak"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:fleur-shore",
+   "name": "Fleur Shore",
+   "key": "fleur-shore",
+   "performers": [
+    "fleur-shore"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:folamour",
+   "name": "Folamour",
+   "key": "folamour",
+   "performers": [
+    "folamour"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:gandalf",
+   "name": "Gandalf",
+   "key": "gandalf",
+   "performers": [
+    "gandalf"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:gene-on-earth-b2b-dyed-soundorom",
+   "name": "Gene On Earth B2b Dyed Soundorom",
+   "key": "gene-on-earth-b2b-dyed-soundorom",
+   "performers": [
+    "gene-on-earth",
+    "dyed-soundorom"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:kettama",
+   "name": "Kettama",
+   "key": "kettama",
+   "performers": [
+    "kettama"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:lena-willikens",
+   "name": "Lena Willikens",
+   "key": "lena-willikens",
+   "performers": [
+    "lena-willikens"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:nico-moreno",
+   "name": "Nico Moreno",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:nicola-gavino",
+   "name": "Nicola Gavino",
+   "key": "nicola-gavino",
+   "performers": [
+    "nicola-gavino"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:nicola-mazzetti",
+   "name": "Nicola Mazzetti",
+   "key": "nicola-mazzetti",
+   "performers": [
+    "nicola-mazzetti"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:o-bee-b2b-tomas-station",
+   "name": "O.Bee B2b Tomas Station",
+   "key": "o-bee-b2b-tomas-station",
+   "performers": [
+    "o-bee",
+    "tomas-station"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:ogazon-b2b-ryan-elliott",
+   "name": "Ogazon B2b Ryan Elliott",
+   "key": "ogazon-b2b-ryan-elliott",
+   "performers": [
+    "ogazon",
+    "ryan-elliott"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
+   "performers": [
+    "paco-osuna"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:pawsa",
+   "name": "Pawsa",
+   "key": "pawsa",
+   "performers": [
+    "pawsa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:skream-b2b-prospa",
+   "name": "Skream B2b Prospa",
+   "key": "skream-b2b-prospa",
+   "performers": [
+    "skream",
+    "prospa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:soulwax-live-italian-exclusive",
+   "name": "Soulwax Live Italian Exclusive",
+   "key": "soulwax-live-italian-exclusive",
+   "performers": [
+    "soulwax-live-italian-exclusive"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:speedy-j",
+   "name": "Speedy J",
+   "key": "speedy-j",
+   "performers": [
+    "speedy-j"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:surgeon",
+   "name": "Surgeon",
+   "key": "surgeon",
+   "performers": [
+    "surgeon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:the-lady-machine",
+   "name": "The Lady Machine",
+   "key": "the-lady-machine",
+   "performers": [
+    "the-lady-machine"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:alignment",
+   "name": "Alignment",
+   "key": "alignment",
+   "performers": [
+    "alignment"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:anyma-b2b-solomun",
+   "name": "Anyma B2b Solomun",
+   "key": "anyma-b2b-solomun",
+   "performers": [
+    "anyma",
+    "solomun"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:artbat",
+   "name": "Artbat",
+   "key": "artbat",
+   "performers": [
+    "artbat"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:aurora-halal",
+   "name": "Aurora Halal",
+   "key": "aurora-halal",
+   "performers": [
+    "aurora-halal"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:barbara-lago-b2b-daniella-da-silva",
+   "name": "Barbara Lago B2b Daniella Da Silva",
+   "key": "barbara-lago-b2b-daniella-da-silva",
+   "performers": [
+    "barbara-lago",
+    "daniella-da-silva"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:basswell-b2b-onlynumbers",
+   "name": "Basswell B2b Onlynumbers",
+   "key": "basswell-b2b-onlynumbers",
+   "performers": [
+    "basswell",
+    "onlynumbers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:binh",
+   "name": "Binh",
+   "key": "binh",
+   "performers": [
+    "binh"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:chrisliebing",
+   "name": "Chrisliebing",
+   "key": "chrisliebing",
+   "performers": [
+    "chrisliebing"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:colin-benders",
+   "name": "Colin Benders",
+   "key": "colin-benders",
+   "performers": [
+    "colin-benders"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:dexphase-b2b-skryptyon",
+   "name": "Dexphase B2b Skryptyon",
+   "key": "dexphase-b2b-skryptyon",
+   "performers": [
+    "dexphase",
+    "skryptyon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:dj-hell",
+   "name": "Dj Hell",
+   "key": "dj-hell",
+   "performers": [
+    "dj-hell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:dj-stingray-313-b2b-helena-hauff",
+   "name": "Dj Stingray 313 B2b Helena Hauff",
+   "key": "dj-stingray-313-b2b-helena-hauff",
+   "performers": [
+    "dj-stingray-313",
+    "helena-hauff"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:fiorella",
+   "name": "Fiorella",
+   "key": "fiorella",
+   "performers": [
+    "fiorella"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:fjaak-b2b-elli-acula",
+   "name": "Fjaak B2b Elli Acula",
+   "key": "fjaak-b2b-elli-acula",
+   "performers": [
+    "fjaak",
+    "elli-acula"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:floating-points-live-italian-premiere",
+   "name": "Floating Points Live Italian Premiere",
+   "key": "floating-points-live-italian-premiere",
+   "performers": [
+    "floating-points-live-italian-premiere"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:inner-lakes",
+   "name": "Inner Lakes",
+   "key": "inner-lakes",
+   "performers": [
+    "inner-lakes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:jowi",
+   "name": "Jowi",
+   "key": "jowi",
+   "performers": [
+    "jowi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:massano",
+   "name": "Massano",
+   "key": "massano",
+   "performers": [
+    "massano"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:mathew-jonson",
+   "name": "Mathew Jonson",
+   "key": "mathew-jonson",
+   "performers": [
+    "mathew-jonson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:meduza-3",
+   "name": "Meduza 3",
+   "key": "meduza-3",
+   "performers": [
+    "meduza-3"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:nicole-lovera",
+   "name": "Nicole Lovera",
+   "key": "nicole-lovera",
+   "performers": [
+    "nicole-lovera"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:ogazon",
+   "name": "Ogazon",
+   "key": "ogazon",
+   "performers": [
+    "ogazon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:seth-troxler-b2b-dj-tennis",
+   "name": "Seth Troxler B2b Dj Tennis",
+   "key": "seth-troxler-b2b-dj-tennis",
+   "performers": [
+    "seth-troxler",
+    "dj-tennis"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:shlomo",
+   "name": "Shlomo",
+   "key": "shlomo",
+   "performers": [
+    "shlomo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:sneaker-du",
+   "name": "Sneaker Du",
+   "key": "sneaker-du",
+   "performers": [
+    "sneaker-du"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:tatyana-jane",
+   "name": "Tatyana Jane",
+   "key": "tatyana-jane",
+   "performers": [
+    "tatyana-jane"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:the-exaltics-live",
+   "name": "The Exaltics Live",
+   "key": "the-exaltics-live",
+   "performers": [
+    "the-exaltics-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:tini-gessler",
+   "name": "Tini Gessler",
+   "key": "tini-gessler",
+   "performers": [
+    "tini-gessler"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:vintage-culture-b2b-beltran",
+   "name": "Vintage Culture B2b Beltran",
+   "key": "vintage-culture-b2b-beltran",
+   "performers": [
+    "vintage-culture",
+    "beltran"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:voices-from-the-lake-live",
+   "name": "Voices From The Lake Live",
+   "key": "voices-from-the-lake-live",
+   "performers": [
+    "voices-from-the-lake-live"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:youniverse",
+   "name": "Youniverse",
+   "key": "youniverse",
+   "performers": [
+    "youniverse"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:vril",
+   "name": "Vril",
+   "key": "vril",
+   "performers": [
+    "vril"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:19-26",
+   "name": "19:26",
+   "key": "19-26",
+   "performers": [
+    "19-26"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:adam-beyer-b2b-maceo-plex",
+   "name": "Adam Beyer B2b Maceo Plex",
+   "key": "adam-beyer-b2b-maceo-plex",
+   "performers": [
+    "adam-beyer",
+    "maceo-plex"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:caribou-live",
+   "name": "Caribou Live",
+   "key": "caribou-live",
+   "performers": [
+    "caribou-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:carl-cox-live",
+   "name": "Carl Cox Live",
+   "key": "carl-cox-live",
+   "performers": [
+    "carl-cox-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:charlotte-de-witte",
+   "name": "Charlotte De Witte",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:chris-avantgarde",
+   "name": "Chris Avantgarde",
+   "key": "chris-avantgarde",
+   "performers": [
+    "chris-avantgarde"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:christopher-coe",
+   "name": "Christopher Coe",
+   "key": "christopher-coe",
+   "performers": [
+    "christopher-coe"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:dvs1-and-traxx",
+   "name": "Dvs1 & Traxx",
+   "key": "dvs1-and-traxx",
+   "performers": [
+    "dvs1-and-traxx"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:enrico-sangiuliano",
+   "name": "Enrico Sangiuliano",
+   "key": "enrico-sangiuliano",
+   "performers": [
+    "enrico-sangiuliano"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:eris-drew-b2b-octo-octa",
+   "name": "Eris Drew B2b Octo Octa",
+   "key": "eris-drew-b2b-octo-octa",
+   "performers": [
+    "eris-drew",
+    "octo-octa"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:fantasm",
+   "name": "Fantasm",
+   "key": "fantasm",
+   "performers": [
+    "fantasm"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:jane-fitz",
+   "name": "Jane Fitz",
+   "key": "jane-fitz",
+   "performers": [
+    "jane-fitz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:joe-claussell-b2b-ron-trent",
+   "name": "Joe Claussell B2b Ron Trent",
+   "key": "joe-claussell-b2b-ron-trent",
+   "performers": [
+    "joe-claussell",
+    "ron-trent"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:kevin-de-vries",
+   "name": "Kevin De Vries",
+   "key": "kevin-de-vries",
+   "performers": [
+    "kevin-de-vries"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:kerri-chandler",
+   "name": "Kerri Chandler",
+   "key": "kerri-chandler",
+   "performers": [
+    "kerri-chandler"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:lillouis",
+   "name": "Lillouis",
+   "key": "lillouis",
+   "performers": [
+    "lillouis"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:marie-montexier-b2b-simone-de-kunovich",
+   "name": "Marie Montexier B2b Simone De Kunovich",
+   "key": "marie-montexier-b2b-simone-de-kunovich",
+   "performers": [
+    "marie-montexier",
+    "simone-de-kunovich"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:mita-gami-b2b-franky-wah",
+   "name": "Mita Gami B2b Franky Wah",
+   "key": "mita-gami-b2b-franky-wah",
+   "performers": [
+    "mita-gami",
+    "franky-wah"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:octave-one-live",
+   "name": "Octave One Live",
+   "key": "octave-one-live",
+   "performers": [
+    "octave-one-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:oguz",
+   "name": "Oguz",
+   "key": "oguz",
+   "performers": [
+    "oguz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:olympe",
+   "name": "Olympe",
+   "key": "olympe",
+   "performers": [
+    "olympe"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:otta",
+   "name": "Otta",
+   "key": "otta",
+   "performers": [
+    "otta"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:patrick-mason",
+   "name": "Patrick Mason",
+   "key": "patrick-mason",
+   "performers": [
+    "patrick-mason"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:reinier-zonneveld-live",
+   "name": "Reinier Zonneveld Live",
+   "key": "reinier-zonneveld-live",
+   "performers": [
+    "reinier-zonneveld-live"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:sally-c",
+   "name": "Sally C",
+   "key": "sally-c",
+   "performers": [
+    "sally-c"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:sizing",
+   "name": "Sizing",
+   "key": "sizing",
+   "performers": [
+    "sizing"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:solomun-extended-set",
+   "name": "Solomun Extended Set",
+   "key": "solomun-extended-set",
+   "performers": [
+    "solomun-extended-set"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2025:the-robinson",
+   "name": "The Robinson",
+   "key": "the-robinson",
+   "performers": [
+    "the-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "billboard.it",
+   "url": "https://billboard.it/eventi/kappa-futurfestival-2025-line-up-2/2025/02/27180047/",
+   "title": "Kappa FuturFestival 2025: ecco la line up completa",
+   "publisher": "Billboard Italia",
+   "published": "2025-02-27",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "985ec2f57e3da42ebdfd2f22b06173105582def0f666ad486cfab484d3741258",
+   "bytes": 2822
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://billboard.it/eventi/kappa-futurfestival-2025-line-up-2/2025/02/27180047/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "985ec2f57e3da42ebdfd2f22b06173105582def0f666ad486cfab484d3741258"
+   }
+  ]
+ }
+}

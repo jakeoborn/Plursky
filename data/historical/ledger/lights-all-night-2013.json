@@ -1,0 +1,43 @@
+{
+  "id": "lights-all-night-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "electronicmidwest.com",
+    "url": "https://electronicmidwest.com/news/lights-all-night-lineup-additions-adds-stage/",
+    "title": "Lights All Night makes lineup additions, adds third stage",
+    "publisher": "Electronic Midwest",
+    "published": "2013-12-12",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "687a94ce8d6dda50065898f284a80e2dda7c3548134fc19fcb2018b466134809",
+    "bytes": 1408
+  },
+  "printed": {
+    "days": {
+      "1": "Fri., Dec. 27",
+      "2": "Sat., Dec. 28"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lights-all-night",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-12-27..2013-12-28",
+    "evidence": "https://justnoisetome.com/lights-all-night-2013-review/",
+    "published": "2014-01-06"
+  },
+  "note": "Lineup by day and stage for the two main stages ('Boombox' and 'The Mothership') as of 12 December 2013. The silent-disco third stage (ten DJs each night) is left out, as silent-disco programming is not counted as a stage lineup.",
+  "verified": {
+    "billings": 30,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Boombox",
+    "The Mothership"
+  ],
+  "dropped": []
+}

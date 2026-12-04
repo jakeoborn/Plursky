@@ -1,0 +1,40 @@
+{
+  "id": "decadence-colorado-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "303magazine.com",
+    "url": "https://303magazine.com/2025/11/illenium-b2b-excision-fisher-disco-lines-and-more-at-decadence-nye/",
+    "title": "Illenium b2b Excision, Fisher, Disco Lines, and more at DECADENCE NYE",
+    "publisher": "303 Magazine",
+    "published": "2025-11-03",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "25c87f3cfd168a3d52311057c2fc9294ad05382cf4db9f00a1a7dd0ce9f7b36c",
+    "bytes": 1036
+  },
+  "printed": {
+    "days": {
+      "1": "Tuesday, December 30th",
+      "2": "Wednesday, December 31st"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-colorado",
+    "year": 2025,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2025-12-30..2025-12-31",
+    "evidence": "https://edmidentity.com/wp-content/uploads/2025/12/605131967_25274900982169415_2235066997218583289_n.jpg",
+    "published": ""
+  },
+  "note": "The headline lineup by day as announced on 3 November 2025; local support acts are not listed and later changes are not shown. Text saved from the search result's extract of the article.",
+  "verified": {
+    "billings": 22,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

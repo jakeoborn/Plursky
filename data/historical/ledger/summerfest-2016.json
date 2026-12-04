@@ -1,0 +1,39 @@
+{
+  "id": "summerfest-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "milwaukeemag.com",
+    "url": "https://www.milwaukeemag.com/the-2016-summerfest-grounds-stage-headliners-are-here/",
+    "title": "The 2016 Summerfest Grounds Stage Headliners Are Here",
+    "publisher": "Milwaukee Magazine",
+    "published": "2016-03-23",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d7deaeed3fb11280bdcf7b4d48c21b4adcc491704d6f53e9a2f2350103b86fbb",
+    "bytes": 3045
+  },
+  "printed": {
+    "days": {}
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2016,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2016-06-29..2016-07-10",
+    "evidence": "https://s3.summerfest.com/assets/images/lineup-posters/sf16-announcementposter-11x17-052016-final-bleed.jpg",
+    "published": ""
+  },
+  "note": "Headliners only: the grounds stage headliners announced on 23 March 2016 and the Marcus Amphitheater shows announced by then; smaller acts, three amphitheater dates still TBA and later additions are not listed. Undated: the article gives no day for the grounds headliners, and the run has a planned off day on 4 July in the middle, which a dated edition cannot carry. \"(DJ Set)\" and OMD's spelled-out name are dropped from act names.",
+  "verified": {
+    "billings": 113,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Marcus Amphitheater"
+  ],
+  "dropped": []
+}

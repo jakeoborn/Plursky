@@ -1,0 +1,339 @@
+{
+ "id": "decadence-colorado-2025",
+ "festivalId": "decadence-colorado",
+ "name": "Decadence Colorado 2025",
+ "year": 2025,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-12-30",
+   "label": "Tuesday"
+  },
+  {
+   "day": 2,
+   "date": "2025-12-31",
+   "label": "Wednesday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "decadence-colorado-2025:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:dr-fresch",
+   "name": "Dr Fresch",
+   "key": "dr-fresch",
+   "performers": [
+    "dr-fresch"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:knock2",
+   "name": "Knock2",
+   "key": "knock2",
+   "performers": [
+    "knock2"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:mike-posner",
+   "name": "Mike Posner",
+   "key": "mike-posner",
+   "performers": [
+    "mike-posner"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:tape-b",
+   "name": "Tape B",
+   "key": "tape-b",
+   "performers": [
+    "tape-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:zeds-dead-b3b-subtronics-b3b-tape-b",
+   "name": "Zeds Dead b3b Subtronics b3b Tape B",
+   "key": "zeds-dead-b3b-subtronics-b3b-tape-b",
+   "performers": [
+    "zeds-dead",
+    "subtronics",
+    "tape-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:fisher",
+   "name": "FISHER",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:illenium-b2b-excision",
+   "name": "ILLENIUM b2b Excision",
+   "key": "illenium-b2b-excision",
+   "performers": [
+    "illenium",
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:jade-cicada",
+   "name": "Jade Cicada",
+   "key": "jade-cicada",
+   "performers": [
+    "jade-cicada"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:zedd",
+   "name": "ZEDD",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "303magazine.com",
+   "url": "https://303magazine.com/2025/11/illenium-b2b-excision-fisher-disco-lines-and-more-at-decadence-nye/",
+   "title": "Illenium b2b Excision, Fisher, Disco Lines, and more at DECADENCE NYE",
+   "publisher": "303 Magazine",
+   "published": "2025-11-03",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "25c87f3cfd168a3d52311057c2fc9294ad05382cf4db9f00a1a7dd0ce9f7b36c",
+   "bytes": 1036
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://303magazine.com/2025/11/illenium-b2b-excision-fisher-disco-lines-and-more-at-decadence-nye/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "25c87f3cfd168a3d52311057c2fc9294ad05382cf4db9f00a1a7dd0ce9f7b36c"
+   }
+  ]
+ }
+}

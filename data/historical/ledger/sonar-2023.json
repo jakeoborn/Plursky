@@ -1,0 +1,41 @@
+{
+  "id": "sonar-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "highxtar.com",
+    "url": "https://highxtar.com/en/schedules-everything-you-need-to-know-about-sonar-2023/",
+    "title": "Schedules: everything you need to know about Sónar 2023",
+    "publisher": "HIGHXTAR",
+    "published": "2023-05-10",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "434e4ffbf69a2d6e42685ab62c3f455f319f8b3fc4204347c87c769ebaaf18ba",
+    "bytes": 4927
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday 15th June",
+      "2": "Friday 16th June",
+      "3": "Saturday 17th June"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sonar",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-06-15..2023-06-17",
+    "evidence": "https://electronicgroove.com/sonar-is-once-again-consolidated-as-the-pioneering-festival/",
+    "published": "2023-06-22"
+  },
+  "note": "HIGHXTAR's day-and-night programme for the 30th edition as published on 10 May 2023; later changes are not shown. Only the musical performances are listed; the Sónar+D masterclasses, talks and forums the article prints under each day are left out.",
+  "verified": {
+    "billings": 114,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

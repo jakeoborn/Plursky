@@ -16,6 +16,8 @@ import { printedDate as tmlCmsDate } from "./tml-cms-schedule.mjs";
 import { readRun as hardRun } from "./hard-wp-schedule.mjs";
 import { datesFromPost as shambhalaRun } from "./shambhala-webflow-schedule.mjs";
 import { embedPageOk, EMBED_PAGES } from "./dostuff-embed-schedule.mjs";
+import { METHOD as UNOFFICIAL_METHOD, sourceProblems } from "./unofficial.mjs";
+import { METHOD as LIVE_METHOD, ROLLOVER_HOUR as LIVE_ROLLOVER } from "./live-dataset.mjs";
 import { citeToken, datedLabel, dayMinutes, graphicPrints, receiptGaps, sameGraphic, undatedOwnPost, weekdayOf } from "./lib.mjs";
 
 // The festival's own web properties. A capture of anything else is not an
@@ -188,6 +190,42 @@ function earlyNextYear(ts, e) {
   return cap > end && cap - end <= 31 * 864e5;
 }
 
+// A day belongs to the edition's year. The one exception is a New Year's
+// Eve run that carries on into New Year's Day (Lights All Night 2015 ran
+// 31 December and 1 January): a day in the next year counts only when the
+// edition's first day is in its own year and the day falls in the first
+// week of January.
+export function inEditionYear(date, e) {
+  if (date?.startsWith(String(e.year))) return true;
+  const first = (e.days || [])[0]?.date;
+  return !!date?.startsWith(`${e.year + 1}-01-`) && +date.slice(8, 10) <= 7 && !!first?.startsWith(`${e.year}-12-`);
+}
+
+// A live_dataset edition (live-dataset.mjs) is the app's own finished 2026
+// dataset, not an archived page: it names the dataset it was derived from (a
+// file in this repository and the live registry id the edition registers),
+// the hash of the derived rows, and the dataset's own sources. Whether its
+// rows are still exactly what that dataset gives is the verify gate's re-
+// derivation (scripts/test-historical-editions.mjs), which needs the live
+// registry; these are the checks the edition file answers alone.
+function liveDataset(e, meta, p) {
+  const v = e.provenance, d = v.dataset || {}, c = v.captures || [];
+  if (typeof meta.dataset !== "string" || !meta.dataset.endsWith(`-${e.year}`)) p.push(`${e.id}: a live dataset edition registers no live dataset of ${e.year}`);
+  if (e.year !== 2026) p.push(`${e.id}: a live dataset is the app's 2026 data; ${e.year} is not a live year`);
+  if (d.registryId !== meta.dataset) p.push(`${e.id}: derived from ${d.registryId}, the edition registry names ${meta.dataset}`);
+  if (d.file !== "data.jsx" && d.file !== `data/festivals/${d.registryId}.js`) p.push(`${e.id}: dataset file ${d.file} is neither data.jsx nor data/festivals/${d.registryId}.js`);
+  if (!/^[0-9a-f]{64}$/.test(d.sha256 || "")) p.push(`${e.id}: no hash of the derived rows`);
+  if (c.length !== 1 || c[0].page !== "dataset" || c[0].file !== d.file || c[0].registryId !== d.registryId || c[0].sha256 !== d.sha256) p.push(`${e.id}: its capture is not its dataset`);
+  if ("official" in v) p.push(`${e.id}: a live dataset edition claims an official capture`);
+  if (e.rolloverHour !== LIVE_ROLLOVER) p.push(`${e.id}: rollover ${e.rolloverHour}, the app's night rule is ${LIVE_ROLLOVER}:00`);
+  if (!v.sources || typeof v.sources !== "object" || !Array.isArray(v.sourceComments) || v.sourceComments.some(l => typeof l !== "string" || !/^\s*\/\//.test(l)))
+    p.push(`${e.id}: a live dataset edition carries its dataset's sources and source comments`);
+  else if (!Object.keys(v.sources).length && !v.sourceComments.length) p.push(`${e.id}: its dataset names no source`);
+  for (const u of v.unconfirmed || [])
+    if (!e.days.some(x => x.day === u.day) || !u.stage || !u.billing || !u.why) p.push(`${e.id}: an act left out for want of a time needs its day, stage, billing and reason`);
+  if (e.notes) p.push(`${e.id}: a live dataset edition carries no notes; its dataset's own source notes are its record`);
+}
+
 export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   const p = [];
   const meta = EDITIONS[e.id];
@@ -198,7 +236,7 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   e.days.forEach((d, i) => {
     const [date, wd] = meta.dates[i] || [];
     if (d.day !== i + 1 || d.date !== date) p.push(`${e.id}: day ${d.day} is ${d.date}, expected day ${i + 1} = ${date}`);
-    if (!d.date?.startsWith(String(e.year))) p.push(`${e.id}: day ${d.day} date ${d.date} is outside ${e.year}`);
+    if (!inEditionYear(d.date, e)) p.push(`${e.id}: day ${d.day} date ${d.date} is outside ${e.year}`);
     if (d.date && weekdayOf(d.date) !== wd?.toLowerCase()) p.push(`${e.id}: ${d.date} is not a ${wd}`);
     if (!!d.untimed !== (meta.untimedDays || []).includes(d.day)) p.push(`${e.id}: day ${d.day} untimed is ${!!d.untimed}, the edition registry says ${!d.untimed}`);
   });
@@ -237,13 +275,33 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   } else if (meta.canceled) p.push(`${e.id}: carries cancellation evidence but is not canceled`);
   for (const c of meta.cancelledDays || []) {
     if (meta.dates.some(([x]) => x === c.date)) p.push(`${e.id}: cancelled day ${c.date} is still an edition day`);
+    if (meta.method === UNOFFICIAL_METHOD) {
+      // An unofficial edition proves the day with a saved article quoting it.
+      const x = (e.provenance?.cancelledDays || []).find(x => x.date === c.date);
+      if (!x || x.reason !== c.reason || x.quote !== c.quote || !/^[0-9a-f]{64}$/.test(x.source?.sha256 || "") || !(x.dropped >= 0) || x.source?.url !== c.source?.url)
+        p.push(`${e.id}: cancelled day ${c.date} has no ledger proof from its saved article`);
+      continue;
+    }
     if (!(e.notes || []).some(n => !n.days && n.text.includes(c.banner))) p.push(`${e.id}: cancelled day ${c.date} has no edition note quoting its banner`);
     if (!(e.provenance?.cancelledDays || []).some(x => x.date === c.date && x.banner === c.banner && x.blocks > 0)) p.push(`${e.id}: cancelled day ${c.date} has no ledger proof of its banner`);
   }
 
   // Provenance: every capture official, archived, and of the right year.
   if (!e.provenance?.captures?.length) p.push(`${e.id}: no provenance captures`);
-  if (e.provenance?.extractionMethod === "official_sources") officialSources(e, meta, p);
+  if (meta.method !== e.provenance?.extractionMethod) p.push(`${e.id}: extracted as ${e.provenance?.extractionMethod}, registered as ${meta.method}`);
+  if (e.provenance?.extractionMethod === UNOFFICIAL_METHOD) {
+    // An unofficial lineup names its source and keeps the hash of the one
+    // text it was read from; it never claims an official page.
+    const src = e.provenance.source, c = e.provenance.captures || [];
+    p.push(...sourceProblems(src, `${e.id} source`));
+    if (e.provenance.unofficial !== true) p.push(`${e.id}: an unofficial source not marked unofficial`);
+    if ("official" in e.provenance) p.push(`${e.id}: an unofficial lineup names an official source`);
+    if (c.length !== 1 || c[0].url !== src?.url || c[0].sha256 !== src?.sha256 || c[0].fetchedAt !== src?.fetchedAt) p.push(`${e.id}: its capture is not its source`);
+    if (hostIn(OFFICIAL_HOSTS[e.festivalId], hostOf(src?.url || ""))) p.push(`${e.id}: ${hostOf(src?.url || "")} is the festival's own site; read it as an official page`);
+  } else if (e.provenance?.unofficial || e.provenance?.source) p.push(`${e.id}: an official extraction carries an unofficial source`);
+  else if (e.provenance?.extractionMethod === LIVE_METHOD) liveDataset(e, meta, p);
+  else if (meta.dataset) p.push(`${e.id}: names a live dataset but is registered as ${meta.method}`);
+  else if (e.provenance?.extractionMethod === "official_sources") officialSources(e, meta, p);
   else for (const c of e.provenance?.captures || []) {
     const url = c.archivedUrl || c.pageArchivedUrl;
     const where = c.day ? `day ${c.day}` : `${c.page || "?"} page`;
@@ -278,8 +336,10 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     }
   }
   const lineupOnly = e.completeness === "lineup_only";
-  if (lineupOnly && (e.sets?.length || e.provenance?.extractionMethod !== "official_lineup_html"))
-    p.push(`${e.id}: lineup_only must carry no sets (no placeholder times) and come from an official lineup page`);
+  if (lineupOnly && (e.sets?.length || ![ "official_lineup_html", UNOFFICIAL_METHOD].includes(e.provenance?.extractionMethod)))
+    p.push(`${e.id}: lineup_only must carry no sets (no placeholder times) and come from an official lineup page or a named unofficial source`);
+  if (!lineupOnly && e.provenance?.extractionMethod === UNOFFICIAL_METHOD)
+    return p.concat(`${e.id}: an unofficial source is never trusted for set times, so it cannot make a ${e.completeness}`);
   if (!lineupOnly && e.provenance?.extractionMethod === "official_lineup_html")
     return p.concat(`${e.id}: a lineup page has no times, so it cannot make a complete_schedule`);
   if (lineupOnly && !e.artists?.length) p.push(`${e.id}: lineup_only with no artists`);
@@ -434,7 +494,8 @@ function validateLineup(e, { expected, dropped }, stageIds) {
   // edition must say so in a note. Any other lineup edition dates every day.
   if (e.undated) {
     if (e.artists.some(a => (a.appearances || []).some(x => "day" in x))) p.push(`${e.id}: undated lineup, but an artist carries a day`);
-    if (!(e.notes || []).some(n => /printed no days/.test(n.text))) p.push(`${e.id}: undated lineup without a note saying the page printed no days`);
+    // An unofficial source says so in its own "About this lineup" sheet.
+    if (e.provenance?.extractionMethod !== UNOFFICIAL_METHOD && !(e.notes || []).some(n => /printed no days/.test(n.text))) p.push(`${e.id}: undated lineup without a note saying the page printed no days`);
   } else for (const d of e.days) if (!e.artists.some(a => (a.appearances || []).some(x => x.day === d.day))) p.push(`${e.id}: day ${d.day} has no billed artist`);
   if (!expected) return p.concat(`${e.id}: no locked expected counts`);
   if (expected.artists !== e.artists.length) p.push(`${e.id}: ${e.artists.length} artists, locked ${expected.artists}`);

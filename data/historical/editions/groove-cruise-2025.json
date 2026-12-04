@@ -1,0 +1,534 @@
+{
+ "id": "groove-cruise-2025",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2025",
+ "year": 2025,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-01-23",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2025-01-24",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2025-01-25",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2025-01-26",
+   "label": "Sunday"
+  },
+  {
+   "day": 5,
+   "date": "2025-01-27",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2025:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:meduza",
+   "name": "MEDUZA",
+   "key": "meduza",
+   "performers": [
+    "meduza"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:nicole-moudaber",
+   "name": "Nicole Moudaber",
+   "key": "nicole-moudaber",
+   "performers": [
+    "nicole-moudaber"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:anabel-englund",
+   "name": "Anabel Englund",
+   "key": "anabel-englund",
+   "performers": [
+    "anabel-englund"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:bunt",
+   "name": "BUNT.",
+   "key": "bunt",
+   "performers": [
+    "bunt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:cheyenne-giles",
+   "name": "Cheyenne Giles",
+   "key": "cheyenne-giles",
+   "performers": [
+    "cheyenne-giles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:cristoph",
+   "name": "Cristoph",
+   "key": "cristoph",
+   "performers": [
+    "cristoph"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:ida-engberg",
+   "name": "Ida Engberg",
+   "key": "ida-engberg",
+   "performers": [
+    "ida-engberg"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:james-kennedy",
+   "name": "James Kennedy",
+   "key": "james-kennedy",
+   "performers": [
+    "james-kennedy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:jeremy-olander",
+   "name": "Jeremy Olander",
+   "key": "jeremy-olander",
+   "performers": [
+    "jeremy-olander"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:kream",
+   "name": "Kream",
+   "key": "kream",
+   "performers": [
+    "kream"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:layton-giordani",
+   "name": "Layton Giordani",
+   "key": "layton-giordani",
+   "performers": [
+    "layton-giordani"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:matt-sassari",
+   "name": "Matt Sassari",
+   "key": "matt-sassari",
+   "performers": [
+    "matt-sassari"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:odd-mob",
+   "name": "Odd Mob",
+   "key": "odd-mob",
+   "performers": [
+    "odd-mob"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:tita-lau",
+   "name": "Tita Lau",
+   "key": "tita-lau",
+   "performers": [
+    "tita-lau"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:yotto",
+   "name": "YOTTO",
+   "key": "yotto",
+   "performers": [
+    "yotto"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:aimmia",
+   "name": "AIMMIA",
+   "key": "aimmia",
+   "performers": [
+    "aimmia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:alleycvt",
+   "name": "ALLEYCVT",
+   "key": "alleycvt",
+   "performers": [
+    "alleycvt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:annicka",
+   "name": "Annicka",
+   "key": "annicka",
+   "performers": [
+    "annicka"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:dj-ruckus",
+   "name": "DJ Ruckus",
+   "key": "dj-ruckus",
+   "performers": [
+    "dj-ruckus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:far-out",
+   "name": "Far Out",
+   "key": "far-out",
+   "performers": [
+    "far-out"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:gudfella",
+   "name": "GUDFELLA",
+   "key": "gudfella",
+   "performers": [
+    "gudfella"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:it-s-murph",
+   "name": "it’s murph",
+   "key": "it-s-murph",
+   "performers": [
+    "it-s-murph"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:pretty-pink",
+   "name": "Pretty Pink",
+   "key": "pretty-pink",
+   "performers": [
+    "pretty-pink"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:r3wire",
+   "name": "R3WIRE",
+   "key": "r3wire",
+   "performers": [
+    "r3wire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:telykast",
+   "name": "TELYKAST",
+   "key": "telykast",
+   "performers": [
+    "telykast"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:twinsick",
+   "name": "TWINSICK",
+   "key": "twinsick",
+   "performers": [
+    "twinsick"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:vavo",
+   "name": "Vavo",
+   "key": "vavo",
+   "performers": [
+    "vavo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:gene-farris",
+   "name": "Gene Farris",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:blastoyz",
+   "name": "Blastoyz",
+   "key": "blastoyz",
+   "performers": [
+    "blastoyz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:amidy",
+   "name": "AMIDY",
+   "key": "amidy",
+   "performers": [
+    "amidy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:casmalia",
+   "name": "Casmalia",
+   "key": "casmalia",
+   "performers": [
+    "casmalia"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:crystal-skies",
+   "name": "Crystal Skies",
+   "key": "crystal-skies",
+   "performers": [
+    "crystal-skies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:deepfake",
+   "name": "DEEPFAKE",
+   "key": "deepfake",
+   "performers": [
+    "deepfake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:gem-and-tauri",
+   "name": "Gem & Tauri",
+   "key": "gem-and-tauri",
+   "performers": [
+    "gem-and-tauri"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
+   "performers": [
+    "joshwa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:luci",
+   "name": "Luci",
+   "key": "luci",
+   "performers": [
+    "luci"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:max-low",
+   "name": "Max Low",
+   "key": "max-low",
+   "performers": [
+    "max-low"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:mitis",
+   "name": "MitiS",
+   "key": "mitis",
+   "performers": [
+    "mitis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:ranger-trucco",
+   "name": "Ranger Trucco",
+   "key": "ranger-trucco",
+   "performers": [
+    "ranger-trucco"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:rjan-nilsen",
+   "name": "Ørjan Nilsen",
+   "key": "rjan-nilsen",
+   "performers": [
+    "rjan-nilsen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:mark-sixma",
+   "name": "Mark Sixma",
+   "key": "mark-sixma",
+   "performers": [
+    "mark-sixma"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:nilsix",
+   "name": "Nilsix",
+   "key": "nilsix",
+   "performers": [
+    "nilsix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2025:adam-scott",
+   "name": "Adam Scott",
+   "key": "adam-scott",
+   "performers": [
+    "adam-scott"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "thatdrop.com",
+   "url": "https://thatdrop.com/groove-cruise-miami-unveils-2025-lineup/",
+   "title": "Groove Cruise Miami Unveils 2025 Lineup",
+   "publisher": "That Drop",
+   "published": "2024-04-10",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "5df62eb1ab0b8e16be6e39694c5685dba4895a249d923e2aa28cb50861d2090e",
+   "bytes": 4000
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://thatdrop.com/groove-cruise-miami-unveils-2025-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "5df62eb1ab0b8e16be6e39694c5685dba4895a249d923e2aa28cb50861d2090e"
+   }
+  ]
+ }
+}

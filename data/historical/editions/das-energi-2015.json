@@ -1,0 +1,175 @@
+{
+ "id": "das-energi-2015",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2015",
+ "year": 2015,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2015-08-15",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "das-energi-2015:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:morgan-page",
+   "name": "Morgan Page",
+   "key": "morgan-page",
+   "performers": [
+    "morgan-page"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:evol-intent",
+   "name": "Evol Intent",
+   "key": "evol-intent",
+   "performers": [
+    "evol-intent"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:getter",
+   "name": "Getter",
+   "key": "getter",
+   "performers": [
+    "getter"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:late-night-alumni",
+   "name": "Late Night Alumni",
+   "key": "late-night-alumni",
+   "performers": [
+    "late-night-alumni"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2015:patrickreza",
+   "name": "PatrickReza",
+   "key": "patrickreza",
+   "performers": [
+    "patrickreza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "youredm.com",
+   "url": "https://www.youredm.com/2015/08/11/140487/",
+   "title": "Where’s Das Energi?! At Das Energi Festival 2015, Of Course.",
+   "publisher": "Your EDM",
+   "published": "2015-08-11",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "204259afc459a2e66d39d4e79eee324c4078be118ae8a11def51add477d424cc",
+   "bytes": 1168
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.youredm.com/2015/08/11/140487/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "204259afc459a2e66d39d4e79eee324c4078be118ae8a11def51add477d424cc"
+   }
+  ]
+ }
+}

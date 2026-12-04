@@ -1,0 +1,355 @@
+{
+ "id": "electric-forest-2019",
+ "festivalId": "electric-forest",
+ "name": "Electric Forest 2019",
+ "year": 2019,
+ "timezone": "America/Detroit",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-06-27",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2019-06-28",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2019-06-29",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2019-06-30",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "electric-forest-2019:odesza",
+   "name": "ODESZA",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2019:kygo",
+   "name": "Kygo",
+   "key": "kygo",
+   "performers": [
+    "kygo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2019:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2019:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2019:string-cheese-incident",
+   "name": "String Cheese Incident",
+   "key": "string-cheese-incident",
+   "performers": [
+    "string-cheese-incident"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:gramatik",
+   "name": "Gramatik",
+   "key": "gramatik",
+   "performers": [
+    "gramatik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:nghtmre-and-slander-present-gud-vibrations",
+   "name": "NGHTMRE & SLANDER PRESENT: GUD VIBRATIONS",
+   "key": "nghtmre-and-slander-present-gud-vibrations",
+   "performers": [
+    "nghtmre-and-slander-present-gud-vibrations"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:sts9",
+   "name": "STS9",
+   "key": "sts9",
+   "performers": [
+    "sts9"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:lettuce",
+   "name": "Lettuce",
+   "key": "lettuce",
+   "performers": [
+    "lettuce"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:brandon-taz-niederauer",
+   "name": "Brandon “Taz” Niederauer",
+   "key": "brandon-taz-niederauer",
+   "performers": [
+    "brandon-taz-niederauer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:ghost-light",
+   "name": "Ghost Light",
+   "key": "ghost-light",
+   "performers": [
+    "ghost-light"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:ghost-note",
+   "name": "Ghost-Note",
+   "key": "ghost-note",
+   "performers": [
+    "ghost-note"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:quinn-xcii",
+   "name": "Quinn XCII",
+   "key": "quinn-xcii",
+   "performers": [
+    "quinn-xcii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:spafford",
+   "name": "Spafford",
+   "key": "spafford",
+   "performers": [
+    "spafford"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:tierra-whack",
+   "name": "Tierra Whack",
+   "key": "tierra-whack",
+   "performers": [
+    "tierra-whack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:anomalie",
+   "name": "Anomalie",
+   "key": "anomalie",
+   "performers": [
+    "anomalie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:horseshoes-and-hand-grenades",
+   "name": "Horseshoes & Hand Grenades",
+   "key": "horseshoes-and-hand-grenades",
+   "performers": [
+    "horseshoes-and-hand-grenades"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:knower",
+   "name": "KNOWER",
+   "key": "knower",
+   "performers": [
+    "knower"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:mansionair",
+   "name": "Mansionair",
+   "key": "mansionair",
+   "performers": [
+    "mansionair"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:minnesota",
+   "name": "Minnesota",
+   "key": "minnesota",
+   "performers": [
+    "minnesota"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:ookay-live",
+   "name": "Ookay (LIVE)",
+   "key": "ookay-live",
+   "performers": [
+    "ookay-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:pigeons-playing-ping-pong",
+   "name": "Pigeons Playing Ping Pong",
+   "key": "pigeons-playing-ping-pong",
+   "performers": [
+    "pigeons-playing-ping-pong"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:twiddle",
+   "name": "Twiddle",
+   "key": "twiddle",
+   "performers": [
+    "twiddle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:ripe",
+   "name": "Ripe",
+   "key": "ripe",
+   "performers": [
+    "ripe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:said-the-sky",
+   "name": "Said The Sky",
+   "key": "said-the-sky",
+   "performers": [
+    "said-the-sky"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:tauk",
+   "name": "TAUK",
+   "key": "tauk",
+   "performers": [
+    "tauk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:the-knocks",
+   "name": "The Knocks",
+   "key": "the-knocks",
+   "performers": [
+    "the-knocks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:mungion",
+   "name": "Mungion",
+   "key": "mungion",
+   "performers": [
+    "mungion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-forest-2019:the-nth-power-presents-earth-wind-and-power",
+   "name": "The Nth Power Presents: Earth, Wind & Power",
+   "key": "the-nth-power-presents-earth-wind-and-power",
+   "performers": [
+    "the-nth-power-presents-earth-wind-and-power"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "liveforlivemusic.com",
+   "url": "https://liveforlivemusic.com/news/electric-forest-2019-lineup/",
+   "title": "Electric Forest Announces 2019 Lineup Featuring The String Cheese Incident, STS9, Pigeons Playing Ping Pong, & More",
+   "publisher": "Live For Live Music",
+   "published": "2018-12-04",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "be1c7ec97ced012aeebff5153d57dfc3d5ecab279b15876f4facfcedec7bca6e",
+   "bytes": 1645
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://liveforlivemusic.com/news/electric-forest-2019-lineup/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "be1c7ec97ced012aeebff5153d57dfc3d5ecab279b15876f4facfcedec7bca6e"
+   }
+  ]
+ }
+}

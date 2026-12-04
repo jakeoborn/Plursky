@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-chile-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2017",
+    "title": "Lollapalooza Chile 2017",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2026-07-28",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f8561eca95fb1c3e0f378e19a4a410aa0e0f19ea0cba59f6b5fea78ceace446f",
+    "bytes": 2804
+  },
+  "printed": {
+    "days": {
+      "1": "Sábado 1 de abril",
+      "2": "Domingo 2 de abril"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-04-01..2017-04-02",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:18:06Z rev 1386491244"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 28 July 2026), with Diplo in place of The Chainsmokers; the Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 61,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "VTR Stage",
+    "Itaú Stage",
+    "Acer Windows 10 Stage",
+    "Perry's Stage by VTR",
+    "Lotus Stage"
+  ],
+  "dropped": []
+}

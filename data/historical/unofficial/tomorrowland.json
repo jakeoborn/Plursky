@@ -1,0 +1,87 @@
+{
+  "tomorrowland-2025": {
+    "festivalId": "tomorrowland",
+    "name": "Tomorrowland 2025",
+    "year": 2025,
+    "timezone": "Europe/Brussels",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2025-07-18",
+        "Friday"
+      ],
+      [
+        "2025-07-19",
+        "Saturday"
+      ],
+      [
+        "2025-07-20",
+        "Sunday"
+      ],
+      [
+        "2025-07-25",
+        "Friday"
+      ],
+      [
+        "2025-07-26",
+        "Saturday"
+      ],
+      [
+        "2025-07-27",
+        "Sunday"
+      ]
+    ],
+    "dayLabels": [
+      "Weekend 1 · Friday",
+      "Weekend 1 · Saturday",
+      "Weekend 1 · Sunday",
+      "Weekend 2 · Friday",
+      "Weekend 2 · Saturday",
+      "Weekend 2 · Sunday"
+    ]
+  },
+  "tomorrowland-2026": {
+    "festivalId": "tomorrowland",
+    "name": "Tomorrowland 2026",
+    "year": 2026,
+    "timezone": "Europe/Brussels",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-07-17",
+        "Friday"
+      ],
+      [
+        "2026-07-18",
+        "Saturday"
+      ],
+      [
+        "2026-07-19",
+        "Sunday"
+      ],
+      [
+        "2026-07-24",
+        "Friday"
+      ],
+      [
+        "2026-07-25",
+        "Saturday"
+      ],
+      [
+        "2026-07-26",
+        "Sunday"
+      ]
+    ],
+    "dayLabels": [
+      "Weekend 1 · Friday",
+      "Weekend 1 · Saturday",
+      "Weekend 1 · Sunday",
+      "Weekend 2 · Friday",
+      "Weekend 2 · Saturday",
+      "Weekend 2 · Sunday"
+    ]
+  }
+}

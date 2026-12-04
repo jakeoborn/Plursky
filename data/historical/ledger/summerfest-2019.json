@@ -1,0 +1,39 @@
+{
+  "id": "summerfest-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "milwaukeerecord.com",
+    "url": "https://milwaukeerecord.com/music/hey-here-are-the-8000-headliners-for-summerfest-2019/",
+    "title": "Hey! Here are the 8,000 headliners for Summerfest 2019",
+    "publisher": "Milwaukee Record",
+    "published": "2019-04-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "c868a348481fbcf984b273035b99f2f23abe451876ef3f2b2c2e0df9e2959f3d",
+    "bytes": 3340
+  },
+  "printed": {
+    "days": {}
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2019,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2019-06-26..2019-07-07",
+    "evidence": "https://radiomilwaukee.org/discover-music/summerfest/2019-06-11/heres-summerfests-complete-2019-daily-schedule",
+    "published": ""
+  },
+  "note": "Headliners only: the amphitheater shows and the ground stage headliners announced on 9 April 2019; the many smaller side-stage acts are not listed, and later changes are not shown. Kept undated: the run has a planned off day on 1 July in the middle, which a dated edition cannot carry, so the article's dates are not used. Left out: the unannounced 4 July amphitheater slot (\"TBA, formerly Ozzy Osbourne\"), the festival-within-a-festival name \"Outlaw Music Festival\" (its acts are kept) and the one-letter band X.",
+  "verified": {
+    "billings": 159,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "AMERICAN FAMILY INSURANCE AMPHITHEATER"
+  ],
+  "dropped": []
+}

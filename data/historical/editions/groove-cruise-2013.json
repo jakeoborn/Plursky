@@ -1,0 +1,106 @@
+{
+ "id": "groove-cruise-2013",
+ "festivalId": "groove-cruise",
+ "name": "Groove Cruise Miami 2013",
+ "year": 2013,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-01-25",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2013-01-26",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2013-01-27",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2013-01-28",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "groove-cruise-2013:sydney-blu",
+   "name": "Sydney Blu",
+   "key": "sydney-blu",
+   "performers": [
+    "sydney-blu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2013:funkagenda",
+   "name": "Funkagenda",
+   "key": "funkagenda",
+   "performers": [
+    "funkagenda"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2013:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2013:mark-knight",
+   "name": "Mark Knight",
+   "key": "mark-knight",
+   "performers": [
+    "mark-knight"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "groove-cruise-2013:darude",
+   "name": "Darude",
+   "key": "darude",
+   "performers": [
+    "darude"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "miaminewtimes.com",
+   "url": "https://www.miaminewtimes.com/music/sydney-blu-boris-and-darudes-predictions-for-epicness-aboard-groove-cruise-2013-6474123/",
+   "title": "Sydney Blu, Boris, and Darude's Predictions for Epicness Aboard Groove Cruise 2013",
+   "publisher": "Miami New Times",
+   "published": "2013-01-25",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "509ddc8a7b6406cc915ce25d1c47f8ea093e37af5978d2b69ce74348d92a6b24",
+   "bytes": 1951
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.miaminewtimes.com/music/sydney-blu-boris-and-darudes-predictions-for-epicness-aboard-groove-cruise-2013-6474123/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "509ddc8a7b6406cc915ce25d1c47f8ea093e37af5978d2b69ce74348d92a6b24"
+   }
+  ]
+ }
+}

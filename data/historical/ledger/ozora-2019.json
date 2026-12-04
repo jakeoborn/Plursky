@@ -1,0 +1,40 @@
+{
+  "id": "ozora-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "psymedia.co.za",
+    "url": "https://psymedia.co.za/ozora-festival-2019-review/",
+    "title": "Ozora Festival 2019 Review",
+    "publisher": "Psymedia",
+    "published": "2020-04-30",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "f85927ae5f8683db51c4431e95e511347b6a6f9d77662000bf8f41b3fee34a17",
+    "bytes": 7318
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-07-29..2019-08-04",
+    "evidence": "https://www.feol.hu/helyi-kozelet/2019/08/veget-ert-az-egyhetes-igar-dadpusztai-kaland",
+    "published": "2019-08-06"
+  },
+  "note": "A festival-goer's review naming the sets the writer saw from Monday to Friday, with stages where it says them; it covers five of the seven days, so the acts are listed without days, and the rest of the lineup is not shown.",
+  "verified": {
+    "billings": 20,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Pumpui",
+    "Main Stage"
+  ],
+  "dropped": []
+}

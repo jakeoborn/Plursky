@@ -1,0 +1,39 @@
+{
+  "method": "live_dataset",
+  "registryId": "iii-points-2026",
+  "file": "data/festivals/iii-points-2026.js",
+  "rowsSha256": "63f930f8947fde0a281e3b18bf0d2308c0911961c29811503e46f25bfed4e73e",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://www.instagram.com/iiipoints/p/Dej7LGMlHyZ/",
+      "observedAt": "2026-10-18",
+      "official": true,
+      "evidence": "III Points official Instagram carousel post 'UPDATED SET TIMES FOR THE WEEKEND' (posted 2026-10-16), Saturday grid slides 3-4; supersedes the attendee screenshot of 2026-10-05 (RC95 close swapped)",
+      "sha256": "f79e20292fd017cb4e83a86fae8bba5f7b8efa84eb68f1441dbd687f5fd1b7d4"
+    },
+    "lineupSource": {
+      "url": "https://www.iiipoints.com/lineup-2026/",
+      "observedAt": "2026-09-30",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE: attendee-supplied III Points-branded screenshot. It prints Friday"
+  ],
+  "stageOrder": [
+    "MIND MELT",
+    "SECTOR 3",
+    "RC95",
+    "S3QUENC3",
+    "VERTEX",
+    "PLAYERS CLUB",
+    "HALO 88",
+    "GRAND CENTRAL",
+    "DOOR IV",
+    "III POINTS RADIO",
+    "ISOTROPIC",
+    "UNFORESEEN",
+    "444"
+  ],
+  "dropped": []
+}

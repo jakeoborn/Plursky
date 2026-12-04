@@ -1,0 +1,65 @@
+{
+  "id": "tomorrowland-brasil-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "g1.globo.com",
+    "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/10/12/tomorrowland-brasil-comeca-nesta-quinta-feira-com-apresentacoes-de-tiesto-afrojack-e-martin-garrix-confira-o-line-up-completo.ghtml",
+    "title": "Tomorrowland Brasil começa nesta quinta-feira com apresentações de Tiësto, Afrojack e Martin Garrix; confira o line-up completo",
+    "publisher": "G1",
+    "published": "2023-10-12",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "3fea9af4e6bcfff27847b7ad45153de76a1b50649f61916da73c1e338a4fae96",
+    "bytes": 4712
+  },
+  "printed": {
+    "days": {
+      "1": "12 de outubro",
+      "2": "13 de outubro",
+      "3": "14 de outubro"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland-brasil",
+    "year": 2023,
+    "lifecycle": "partly_canceled",
+    "dates": "2023-10-12..2023-10-14",
+    "evidence": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/10/16/3a-edicao-do-tomorrowland-no-brasil-reune-milhares-de-pessoas-veja-os-principais-momentos.ghtml",
+    "published": "2023-10-16"
+  },
+  "note": "G1's timetable for the five stages, published on the opening morning; only the acts are kept, without their times. The text is the article body as Exa's search returned it. The article heads the first day \"Quarta-feira\" although 12 October 2023 was a Thursday. Friday 13 October was called off for rain, so its billings are not counted (see cancelledDays). G1's own spellings Vicotr Lou and Steve Agnello are kept as printed, since the source check needs the printed name. G1 reported afterwards that Amber Broos could not reach the site on the Thursday and Netsky played in that slot; the listing is kept as billed. b2b sets are kept as one billing each.",
+  "cancelledDays": [
+    {
+      "date": "2023-10-13",
+      "weekday": "Friday",
+      "reason": "site flooded after heavy rain",
+      "quote": "a organização do festival anunciou a suspensão da programação de sexta-feira (13) devido aos temporais e alagamentos no Parque Maeda",
+      "source": {
+        "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/10/16/3a-edicao-do-tomorrowland-no-brasil-reune-milhares-de-pessoas-veja-os-principais-momentos.ghtml",
+        "site": "g1.globo.com",
+        "title": "3ª edição do Tomorrowland no Brasil reúne mais de 120 mil pessoas; veja os principais momentos",
+        "publisher": "G1",
+        "published": "2023-10-16",
+        "fetchedAt": "2026-12-02",
+        "sha256": "5613a82c88bc62cd9925bd039a7ce66405796a7fbc262e820249b947acb8db02"
+      },
+      "dropped": 46
+    }
+  ],
+  "verified": {
+    "billings": 83,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage",
+    "Tulip",
+    "Youphoria",
+    "CORE",
+    "Essence by Beck's"
+  ],
+  "dropped": []
+}

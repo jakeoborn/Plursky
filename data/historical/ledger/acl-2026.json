@@ -1,0 +1,139 @@
+{
+  "method": "live_dataset",
+  "registryId": "acl-2026",
+  "file": "data.jsx",
+  "rowsSha256": "b87a0c7af8e411198bf60fd62472c7a6629a170ce43c0c3efc9219f9158d9779",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://www.aclfestival.com/schedule",
+      "observedAt": "2026-09-30",
+      "official": true
+    },
+    "actSources": [
+      {
+        "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6fcc6ad76655bebdac03_ACL26-Schedule-Wk1-Fri-9.30.webp",
+        "observedAt": "2026-09-30",
+        "edition": "2026",
+        "weekend": "W1"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6fead03949087f72e4c5_ACL26-Schedule-Wk2-Fri-9.30.webp",
+        "observedAt": "2026-09-30",
+        "edition": "2026",
+        "weekend": "W2"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6fd9623ef973aebf98f1_ACL26-Schedule-Wk1-Sat-9.30.webp",
+        "observedAt": "2026-09-30",
+        "edition": "2026",
+        "weekend": "W1"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6ff66f4136d6159bf16d_ACL26-Schedule-Wk2-Sat-9.30.webp",
+        "observedAt": "2026-09-30",
+        "edition": "2026",
+        "weekend": "W2"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd6fe2a62fc3440b25e577_ACL26-Schedule-Wk1-Sun-9.30.webp",
+        "observedAt": "2026-09-30",
+        "edition": "2026",
+        "weekend": "W1"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/6abd70001d1b92085a8eedfa_ACL26-Schedule-Wk2-Sun-9.30.webp",
+        "observedAt": "2026-09-30",
+        "edition": "2026",
+        "weekend": "W2"
+      }
+    ]
+  },
+  "sourceComments": [
+    "// ── ACL 2026 lineup — OFFICIAL per-day schedule grid ────────────────",
+    "// Transcribed from the official posters on aclfestival.com/schedule",
+    "// (CDN assets ACL26-Schedule-Wk1/Wk2-...-9.30), September 30 2026;",
+    "// corroborated by CultureMap (Aug 17) and TEENS Media (Aug 18). This",
+    "// REPLACES the previous 2025-estimated grid.",
+    "//",
+    "// Conventions carried from the posters:",
+    "//  · An act on the same stage AND slot both weekends = ONE entry, no wk tag.",
+    "//  · One-weekend-only, or different slot/stage per weekend = paired W1/W2",
+    "//    entries (Faouzia, Paris Paloma, Arcy Drive, Ryan Beatty).",
+    "//  · Posters print START times only for nightly closers; end is 22:00 per",
+    "//    CultureMap (\"will close things out... at 10 pm\").",
+    "//  · \"Silent Disco\" (Tito's, 20:00-22:00 nightly) is a real poster slot.",
+    "//  · Kiddie Limits / side-stage strip excluded — not in the app stage model.",
+    "//",
+    "// 136 music entries across 7 programmed stages — which is now every stage the app",
+    "// defines for ACL music. The official September 30 grids now publish Bonus",
+    "// Tracks programming, recorded separately in data/programming/acl-2026.json",
+    "// (20 events, including three unnamed placeholders). That collection is data",
+    "// readiness only: no app consumer, stage coordinates or GPS anchor is added.",
+    "// Lady Bird remains an entrance/box office, not a programmed stage."
+  ],
+  "stageOrder": [
+    "American Express",
+    "Snapchat Stage",
+    "Tito's Stage",
+    "Miller Lite Stage",
+    "T-Mobile Stage",
+    "BMI Stage",
+    "BEATBOX"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Tito's Stage",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Silent Disco",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Tito's Stage",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Silent Disco",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Tito's Stage",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Silent Disco",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Tito's Stage",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Silent Disco",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Tito's Stage",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Silent Disco",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Tito's Stage",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Silent Disco",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "escape-halloween-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/escape-psycho-circus-music-festival-2016",
+    "title": "Escape: Psycho Circus 2016 Lineup - Oct 28 - 29, 2016",
+    "publisher": "JamBase",
+    "published": "2016-09-19",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d5e9fb4009b531fafabd1254cd3f006356188d0e676a7c8b6321e9954814d273",
+    "bytes": 1389
+  },
+  "printed": {
+    "days": {
+      "1": "Oct 28, 2016",
+      "2": "Oct 29, 2016"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "escape-halloween",
+    "year": 2016,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2016-10-28..2016-10-29",
+    "evidence": "https://edmidentity.com/2016/09/08/escape-psycho-circus-2016-lineup/",
+    "published": "2016-09-08"
+  },
+  "note": "JamBase's festival listing page, which prints the lineup by day; it is short of the full bill, so this is not the complete lineup. The saved text stops before the page's listings of unrelated festivals.",
+  "verified": {
+    "billings": 51,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

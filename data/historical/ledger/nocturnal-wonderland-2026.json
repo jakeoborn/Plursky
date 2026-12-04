@@ -1,0 +1,50 @@
+{
+  "method": "live_dataset",
+  "registryId": "nocturnal-wonderland-2026",
+  "file": "data/festivals/nocturnal-wonderland-2026.js",
+  "rowsSha256": "f499e167d142429943beffc7870eba8cd81d899cff83ee46865298bca1e97a7d",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://nocturnalwonderland.com/lineup/set-times/day-1/",
+      "observedAt": "2026-09-10",
+      "official": true,
+      "dayUrls": {
+        "1": "https://nocturnalwonderland.com/lineup/set-times/day-1/",
+        "2": "https://nocturnalwonderland.com/lineup/set-times/day-2/"
+      }
+    }
+  },
+  "sourceComments": [
+    "// SOURCE lineup: nocturnalwonderland.com/lineup/ (official), accessed",
+    "//   2026-09-06. The page carries TWO independent splits — by day and by stage",
+    "//   — and both were read in full: 86 acts each side, joined on exact artist",
+    "//   name with zero orphans in either direction (40 on Sat, 46 on Sun). B2B",
+    "//   billing is preserved VERBATIM as one act, because that is how the set is",
+    "//   sold and how the schedule will print it.",
+    "// SOURCE stages: nocturnalwonderland.com/experience/stages/ (official),",
+    "//   accessed 2026-09-06 — Mystic Wild, Dawn Mountain, Aurora Plains, Rave",
+    "//   Cave, with the stage blurbs quoted below. ⚠ That page lists FOUR; the",
+    "//   lineup page bills a FIFTH, Beatbox Boombox, with 18 acts on it. Both are",
+    "//   official, so all five ship. Do not \"correct\" this to four.",
+    "// SOURCE hours + age policy: nocturnalwonderland.com/guide/hours-and-info/,",
+    "//   accessed 2026-09-06 — \"Festival Hours: 3PM-12AM daily\", \"You must be 18+",
+    "//   to enter and 21+ for alcohol/VIP.\"",
+    "// SOURCE venue: OpenStreetMap, Glen Helen Amphitheater / festival grounds,",
+    "//   34.2045945,-117.4017347. Address 2555 Glen Helen Pkwy per the official",
+    "//   guide's own map link.",
+    "// SOURCE sun times: api.sunrise-sunset.org at the OSM centroid, 2026-09-06.",
+    "// SOURCE set times: nocturnalwonderland.com/lineup/set-times/day-1/ and",
+    "//   /day-2/ (official), accessed 2026-09-10. The two pages print 86 complete",
+    "//   stage/time rows: 42 Saturday and 44 Sunday. The source epochs encode the",
+    "//   printed wall clock as UTC, so this transcription follows the visible labels",
+    "//   (3PM–12AM PDT), not local conversion of those epoch integers."
+  ],
+  "stageOrder": [
+    "Mystic Wild",
+    "Dawn Mountain",
+    "Aurora Plains",
+    "Rave Cave",
+    "Beatbox Boombox"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,1082 @@
+{
+ "id": "bottlerock-2025",
+ "festivalId": "bottlerock",
+ "name": "BottleRock Napa Valley 2025",
+ "year": 2025,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-05-23",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2025-05-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2025-05-25",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bottlerock-2025:green-day",
+   "name": "Green Day",
+   "key": "green-day",
+   "performers": [
+    "green-day"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:sublime",
+   "name": "Sublime",
+   "key": "sublime",
+   "performers": [
+    "sublime"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:sofi-tukker",
+   "name": "SOFI TUKKER",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:public-enemy",
+   "name": "Public Enemy",
+   "key": "public-enemy",
+   "performers": [
+    "public-enemy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:remi-wolf",
+   "name": "Remi Wolf",
+   "key": "remi-wolf",
+   "performers": [
+    "remi-wolf"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:e-40",
+   "name": "E-40",
+   "key": "e-40",
+   "performers": [
+    "e-40"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:mon-laferte",
+   "name": "Mon Laferte",
+   "key": "mon-laferte",
+   "performers": [
+    "mon-laferte"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:the-story-so-far",
+   "name": "The Story So Far",
+   "key": "the-story-so-far",
+   "performers": [
+    "the-story-so-far"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:beach-bunny",
+   "name": "Beach Bunny",
+   "key": "beach-bunny",
+   "performers": [
+    "beach-bunny"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:dope-lemon",
+   "name": "DOPE LEMON",
+   "key": "dope-lemon",
+   "performers": [
+    "dope-lemon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:balthvs",
+   "name": "BALTHVS",
+   "key": "balthvs",
+   "performers": [
+    "balthvs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:iann-dior",
+   "name": "Iann Dior",
+   "key": "iann-dior",
+   "performers": [
+    "iann-dior"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:mallrat",
+   "name": "Mallrat",
+   "key": "mallrat",
+   "performers": [
+    "mallrat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:bad-nerves",
+   "name": "Bad Nerves",
+   "key": "bad-nerves",
+   "performers": [
+    "bad-nerves"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:miya-folick",
+   "name": "Miya Folick",
+   "key": "miya-folick",
+   "performers": [
+    "miya-folick"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:spiritual-cramp",
+   "name": "Spiritual Cramp",
+   "key": "spiritual-cramp",
+   "performers": [
+    "spiritual-cramp"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:caloncho",
+   "name": "Caloncho",
+   "key": "caloncho",
+   "performers": [
+    "caloncho"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:husbands",
+   "name": "Husbands",
+   "key": "husbands",
+   "performers": [
+    "husbands"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:ultra-q",
+   "name": "Ultra Q",
+   "key": "ultra-q",
+   "performers": [
+    "ultra-q"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:the-alive",
+   "name": "The Alive",
+   "key": "the-alive",
+   "performers": [
+    "the-alive"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:one-less-zero",
+   "name": "One Less Zero",
+   "key": "one-less-zero",
+   "performers": [
+    "one-less-zero"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:bombargo",
+   "name": "Bombargo",
+   "key": "bombargo",
+   "performers": [
+    "bombargo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:alisun",
+   "name": "Alisun",
+   "key": "alisun",
+   "performers": [
+    "alisun"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:dj-umami",
+   "name": "DJ Umami",
+   "key": "dj-umami",
+   "performers": [
+    "dj-umami"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:slippery-people",
+   "name": "Slippery People",
+   "key": "slippery-people",
+   "performers": [
+    "slippery-people"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:summer-brennan",
+   "name": "Summer Brennan",
+   "key": "summer-brennan",
+   "performers": [
+    "summer-brennan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:justin-timberlake",
+   "name": "Justin Timberlake",
+   "key": "justin-timberlake",
+   "performers": [
+    "justin-timberlake"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:benson-boone",
+   "name": "Benson Boone",
+   "key": "benson-boone",
+   "performers": [
+    "benson-boone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:ice-cube",
+   "name": "Ice Cube",
+   "key": "ice-cube",
+   "performers": [
+    "ice-cube"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:rebelution",
+   "name": "Rebelution",
+   "key": "rebelution",
+   "performers": [
+    "rebelution"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:4-non-blondes",
+   "name": "4 Non Blondes",
+   "key": "4-non-blondes",
+   "performers": [
+    "4-non-blondes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:kaleo",
+   "name": "KALEO",
+   "key": "kaleo",
+   "performers": [
+    "kaleo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:lawrence",
+   "name": "Lawrence",
+   "key": "lawrence",
+   "performers": [
+    "lawrence"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:sharon-van-etten-and-the-attachment-theory",
+   "name": "Sharon Van Etten & The Attachment Theory",
+   "key": "sharon-van-etten-and-the-attachment-theory",
+   "performers": [
+    "sharon-van-etten-and-the-attachment-theory"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:lauren-mayberry",
+   "name": "Lauren Mayberry",
+   "key": "lauren-mayberry",
+   "performers": [
+    "lauren-mayberry"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:g-love-and-donavon-frankenreiter",
+   "name": "G. Love & Donavon Frankenreiter",
+   "key": "g-love-and-donavon-frankenreiter",
+   "performers": [
+    "g-love-and-donavon-frankenreiter"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:la-lom",
+   "name": "LA LOM",
+   "key": "la-lom",
+   "performers": [
+    "la-lom"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:two-feet",
+   "name": "Two Feet",
+   "key": "two-feet",
+   "performers": [
+    "two-feet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:kate-hudson",
+   "name": "Kate Hudson",
+   "key": "kate-hudson",
+   "performers": [
+    "kate-hudson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:anders-osborne",
+   "name": "Anders Osborne",
+   "key": "anders-osborne",
+   "performers": [
+    "anders-osborne"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:balu-brigada",
+   "name": "Balu Brigada",
+   "key": "balu-brigada",
+   "performers": [
+    "balu-brigada"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:sasami",
+   "name": "Sasami",
+   "key": "sasami",
+   "performers": [
+    "sasami"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:jalen-ngonda",
+   "name": "Jalen Ngonda",
+   "key": "jalen-ngonda",
+   "performers": [
+    "jalen-ngonda"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:bob-schneider",
+   "name": "Bob Schneider",
+   "key": "bob-schneider",
+   "performers": [
+    "bob-schneider"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:raynes",
+   "name": "Raynes",
+   "key": "raynes",
+   "performers": [
+    "raynes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:the-saint-cecilia",
+   "name": "The Saint Cecilia",
+   "key": "the-saint-cecilia",
+   "performers": [
+    "the-saint-cecilia"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:makua-rothman",
+   "name": "Makua Rothman",
+   "key": "makua-rothman",
+   "performers": [
+    "makua-rothman"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:the-silverado-pickups",
+   "name": "The Silverado Pickups",
+   "key": "the-silverado-pickups",
+   "performers": [
+    "the-silverado-pickups"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:ava-maybee",
+   "name": "Ava Maybee",
+   "key": "ava-maybee",
+   "performers": [
+    "ava-maybee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:weekend-youth",
+   "name": "Weekend Youth",
+   "key": "weekend-youth",
+   "performers": [
+    "weekend-youth"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:megan-katarina",
+   "name": "Megan Katarina",
+   "key": "megan-katarina",
+   "performers": [
+    "megan-katarina"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:napa-valley-youth-symphony",
+   "name": "Napa Valley Youth Symphony",
+   "key": "napa-valley-youth-symphony",
+   "performers": [
+    "napa-valley-youth-symphony"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:noah-kahan",
+   "name": "Noah Kahan",
+   "key": "noah-kahan",
+   "performers": [
+    "noah-kahan"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:khruangbin",
+   "name": "Khruangbin",
+   "key": "khruangbin",
+   "performers": [
+    "khruangbin"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:cage-the-elephant",
+   "name": "Cage the Elephant",
+   "key": "cage-the-elephant",
+   "performers": [
+    "cage-the-elephant"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:carin-leon",
+   "name": "Carín León",
+   "key": "carin-leon",
+   "performers": [
+    "carin-leon"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:goose",
+   "name": "Goose",
+   "key": "goose",
+   "performers": [
+    "goose"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:flo-rida",
+   "name": "Flo Rida",
+   "key": "flo-rida",
+   "performers": [
+    "flo-rida"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:allen-stone",
+   "name": "Allen Stone",
+   "key": "allen-stone",
+   "performers": [
+    "allen-stone"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:drama",
+   "name": "DRAMA",
+   "key": "drama",
+   "performers": [
+    "drama"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:robby-krieger-of-the-doors",
+   "name": "Robby Krieger of The Doors",
+   "key": "robby-krieger-of-the-doors",
+   "performers": [
+    "robby-krieger-of-the-doors"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:the-war-and-treaty",
+   "name": "The War and Treaty",
+   "key": "the-war-and-treaty",
+   "performers": [
+    "the-war-and-treaty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:vacations",
+   "name": "Vacations",
+   "key": "vacations",
+   "performers": [
+    "vacations"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:bby",
+   "name": "bby",
+   "key": "bby",
+   "performers": [
+    "bby"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:eggy",
+   "name": "Eggy",
+   "key": "eggy",
+   "performers": [
+    "eggy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:mix-master-mike",
+   "name": "Mix Master Mike",
+   "key": "mix-master-mike",
+   "performers": [
+    "mix-master-mike"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:grace-bowers-and-the-hodge-podge",
+   "name": "Grace Bowers & The Hodge Podge",
+   "key": "grace-bowers-and-the-hodge-podge",
+   "performers": [
+    "grace-bowers-and-the-hodge-podge"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:chaparelle",
+   "name": "Chaparelle",
+   "key": "chaparelle",
+   "performers": [
+    "chaparelle"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:the-national-parks",
+   "name": "The National Parks",
+   "key": "the-national-parks",
+   "performers": [
+    "the-national-parks"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:mirador",
+   "name": "Mirador",
+   "key": "mirador",
+   "performers": [
+    "mirador"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:hazlett",
+   "name": "Hazlett",
+   "key": "hazlett",
+   "performers": [
+    "hazlett"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:jensen-mcrae",
+   "name": "Jensen McRae",
+   "key": "jensen-mcrae",
+   "performers": [
+    "jensen-mcrae"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:hans-williams",
+   "name": "Hans Williams",
+   "key": "hans-williams",
+   "performers": [
+    "hans-williams"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:bel",
+   "name": "BEL",
+   "key": "bel",
+   "performers": [
+    "bel"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:goldie-boutilier",
+   "name": "Goldie Boutilier",
+   "key": "goldie-boutilier",
+   "performers": [
+    "goldie-boutilier"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:moonalice",
+   "name": "Moonalice",
+   "key": "moonalice",
+   "performers": [
+    "moonalice"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:bella-rayne",
+   "name": "Bella Rayne",
+   "key": "bella-rayne",
+   "performers": [
+    "bella-rayne"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2025:oke-junior",
+   "name": "Oke Junior",
+   "key": "oke-junior",
+   "performers": [
+    "oke-junior"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "napavalleyregister.com",
+   "url": "https://napavalleyregister.com/arts-and-entertainment/music/bottlerock-music-festival-napa-valley-expo/article_1fd73a96-d2dd-11ef-96e9-970c01c119da.html",
+   "title": "BottleRock announces daily lineups for 2025 Napa festival",
+   "publisher": "Napa Valley Register",
+   "published": "2025-01-15",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "ebdd4abc204267a6a4c6dea09380685a9571de1fd7885c080eaf1af602c51f90",
+   "bytes": 1942
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://napavalleyregister.com/arts-and-entertainment/music/bottlerock-music-festival-napa-valley-expo/article_1fd73a96-d2dd-11ef-96e9-970c01c119da.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "ebdd4abc204267a6a4c6dea09380685a9571de1fd7885c080eaf1af602c51f90"
+   }
+  ]
+ }
+}

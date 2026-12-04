@@ -1,0 +1,41 @@
+{
+  "id": "bumbershoot-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "seattlemet.com",
+    "url": "https://www.seattlemet.com/arts-and-culture/bumbershoot-2015-features-elle-goulding-faith-no-more-and-the-weeknd-april-2015/",
+    "title": "Bumbershoot 2015 Features Ellie Goulding, Faith No More, and the Weeknd",
+    "publisher": "Seattle Met",
+    "published": "2015-04-29",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "cb69456bc0c9835a29b73232b8975e2ab2bd0b5b2c62cd7e18d92846049b3240",
+    "bytes": 3280
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, September 5",
+      "2": "Sunday, September 6",
+      "3": "Monday, September 7"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-09-05..2015-09-07",
+    "evidence": "https://www.heraldnet.com/2015/09/10/in-an-important-year-bumbershoot-was-a-success/",
+    "published": "2015-09-10"
+  },
+  "note": "The music lineup by day as announced on 29 April 2015; later additions (such as Built to Spill and Robert DeLong) are not shown. Names are kept as the article prints them, typos included (Ell King, Isreal Nash).",
+  "verified": {
+    "billings": 85,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

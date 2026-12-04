@@ -1,0 +1,24 @@
+{
+  "lollapalooza-2010": {
+    "festivalId": "lollapalooza",
+    "name": "Lollapalooza 2010",
+    "year": 2010,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2010-08-06",
+        "Friday"
+      ],
+      [
+        "2010-08-07",
+        "Saturday"
+      ],
+      [
+        "2010-08-08",
+        "Sunday"
+      ]
+    ]
+  }
+}

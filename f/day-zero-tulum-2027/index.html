@@ -6,7 +6,7 @@
 <title>Day Zero Tulum 2027 — Lineup · Plursky</title>
 <meta name="description" content="Day Zero Tulum 2027 lineup — 30 acts at Tulum, Mexico, Jan 9, 2027. Build your schedule and share your weekend with Plursky.">
 <link rel="canonical" href="https://plursky.com/f/day-zero-tulum-2027/">
-<meta name="apple-itunes-app" content="app-id=6768888507">
+<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-fest-day-zero-tulum-2027">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Day Zero Tulum 2027 — Lineup">
@@ -86,6 +86,8 @@
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
+  .cal-links { font-size:15px; font-weight:650; }
+  .cal-links a { display:inline-block; padding:10px 0; margin-right:20px; }
   .checked { color:var(--text-2); font-size:13px; margin:6px 0 16px; }
   figure { margin:16px 0; }
   figure img { display:block; width:100%; height:auto; max-width:100%; border-radius:8px; background:var(--panel); }
@@ -101,6 +103,8 @@
   ul.lineup { list-style:none; padding:0; margin:12px 0 0; }
   ul.lineup li { padding:9px 0; border-bottom:1px solid var(--line); font-size:15px; display:flex; flex-wrap:wrap; gap:2px 12px; }
   ul.lineup .act { font-weight:600; }
+  ul.lineup a.act { color:var(--ink); text-decoration-color:var(--line-2); }
+  ul.lineup a.act:hover { color:var(--signal); text-decoration-color:currentColor; }
   ul.lineup .slots { color:var(--text-2); font-size:13px; overflow-wrap:anywhere; }
   ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
   ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; scroll-margin-top:136px; }
@@ -118,6 +122,11 @@
   a.cta-secondary { font-weight:600; white-space:nowrap; }
   section[aria-labelledby="app-h"] { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:4px 22px 18px; margin-top:48px; }
   section[aria-labelledby="app-h"] h2 { border-top:0; margin-top:18px; padding-top:0; }
+  /* Desktop only: a computer can't install an iPhone app, so offer the phone a code to scan. */
+  figure.appqr { display:none; margin:14px 0 4px; align-items:center; gap:14px; }
+  figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
+  figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
+  @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
   section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
   section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
   section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
@@ -181,23 +190,28 @@
   "performer": [
     {
       "@type": "MusicGroup",
-      "name": "&ME"
+      "name": "&ME",
+      "url": "https://plursky.com/artists/and-me/"
     },
     {
       "@type": "MusicGroup",
-      "name": "ANTAARES"
+      "name": "ANTAARES",
+      "url": "https://plursky.com/artists/antaares/"
     },
     {
       "@type": "MusicGroup",
-      "name": "BADWOLF"
+      "name": "BADWOLF",
+      "url": "https://plursky.com/artists/badwolf/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Brunello"
+      "name": "Brunello",
+      "url": "https://plursky.com/artists/brunello/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Chloé Caillet"
+      "name": "Chloé Caillet",
+      "url": "https://plursky.com/artists/chloe-caillet/"
     },
     {
       "@type": "MusicGroup",
@@ -205,7 +219,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Damian Lazarus"
+      "name": "Damian Lazarus",
+      "url": "https://plursky.com/artists/damian-lazarus/"
     },
     {
       "@type": "MusicGroup",
@@ -213,7 +228,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Deer Jade"
+      "name": "Deer Jade",
+      "url": "https://plursky.com/artists/deer-jade/"
     },
     {
       "@type": "MusicGroup",
@@ -221,7 +237,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "JANE FITZ"
+      "name": "JANE FITZ",
+      "url": "https://plursky.com/artists/jane-fitz/"
     },
     {
       "@type": "MusicGroup",
@@ -237,11 +254,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "KinAhau"
+      "name": "KinAhau",
+      "url": "https://plursky.com/artists/kinahau/"
     },
     {
       "@type": "MusicGroup",
-      "name": "LP Giobbi"
+      "name": "LP Giobbi",
+      "url": "https://plursky.com/artists/lp-giobbi/"
     },
     {
       "@type": "MusicGroup",
@@ -249,19 +268,23 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "MARY JANE"
+      "name": "MARY JANE",
+      "url": "https://plursky.com/artists/mary-jane/"
     },
     {
       "@type": "MusicGroup",
-      "name": "MIRA"
+      "name": "MIRA",
+      "url": "https://plursky.com/artists/mira/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Mita Gami"
+      "name": "Mita Gami",
+      "url": "https://plursky.com/artists/mita-gami/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Rafael"
+      "name": "Rafael",
+      "url": "https://plursky.com/artists/rafael/"
     },
     {
       "@type": "MusicGroup",
@@ -273,11 +296,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Satori (Live)"
+      "name": "Satori (Live)",
+      "url": "https://plursky.com/artists/satori/"
     },
     {
       "@type": "MusicGroup",
-      "name": "SECRET ECHOES (LIVE)"
+      "name": "SECRET ECHOES (LIVE)",
+      "url": "https://plursky.com/artists/secret-echoes/"
     },
     {
       "@type": "MusicGroup",
@@ -285,15 +310,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Tiga"
+      "name": "Tiga",
+      "url": "https://plursky.com/artists/tiga/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Victor Calderone"
+      "name": "Victor Calderone",
+      "url": "https://plursky.com/artists/victor-calderone/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Vintage Culture"
+      "name": "Vintage Culture",
+      "url": "https://plursky.com/artists/vintage-culture/"
     },
     {
       "@type": "MusicGroup",
@@ -358,7 +386,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Festivals",
-      "item": "https://plursky.com/#festivals"
+      "item": "https://plursky.com/welcome/#festivals"
     },
     {
       "@type": "ListItem",
@@ -385,14 +413,14 @@ two.parentNode.insertBefore(twenty, two);
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a>
-    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav>
+    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-day-zero-tulum-2027&amp;mt=8">Get the app</a></nav>
   </div>
   <div class="rule" aria-hidden="true"></div>
 </header>
 <main>
 <div class="hero">
  <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/#festivals">Festivals</a> › <span aria-current="page">Day Zero Tulum 2027</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Day Zero Tulum 2027</span></nav>
   <h1>Day Zero Tulum 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jan 9, 2027 · Tulum, Mexico</p>
   <p class="tag">Sunset to sunrise in the jungles of Tulum</p>
@@ -423,39 +451,39 @@ two.parentNode.insertBefore(twenty, two);
     <p>30 acts announced.</p>
     <p class="note">Plursky does not have stage assignments or set times for every act at Day Zero Tulum 2027 yet; each row shows what it has.</p>
     <ul class="lineup">
-      <li><span class="act">&amp;ME</span></li>
-      <li><span class="act">ANTAARES</span></li>
-      <li><span class="act">BADWOLF</span></li>
-      <li><span class="act">Brunello</span></li>
-      <li><span class="act">Chloé Caillet</span></li>
+      <li><a class="act" href="/artists/and-me/">&amp;ME</a></li>
+      <li><a class="act" href="/artists/antaares/">ANTAARES</a></li>
+      <li><a class="act" href="/artists/badwolf/">BADWOLF</a></li>
+      <li><a class="act" href="/artists/brunello/">Brunello</a></li>
+      <li><a class="act" href="/artists/chloe-caillet/">Chloé Caillet</a></li>
       <li><span class="act">CULOE DE SONG</span></li>
-      <li><span class="act">Damian Lazarus</span></li>
+      <li><a class="act" href="/artists/damian-lazarus/">Damian Lazarus</a></li>
       <li><span class="act">DAN GHENACIA</span></li>
-      <li><span class="act">Deer Jade</span></li>
+      <li><a class="act" href="/artists/deer-jade/">Deer Jade</a></li>
       <li><span class="act">HARDT ANTOINE</span></li>
-      <li><span class="act">JANE FITZ</span></li>
+      <li><a class="act" href="/artists/jane-fitz/">JANE FITZ</a></li>
       <li><span class="act">JAWAR</span></li>
       <li><span class="act">JHONY CHIEF (LIVE)</span></li>
       <li><span class="act">KATANA</span></li>
-      <li><span class="act">KinAhau</span></li>
-      <li><span class="act">LP Giobbi</span></li>
+      <li><a class="act" href="/artists/kinahau/">KinAhau</a></li>
+      <li><a class="act" href="/artists/lp-giobbi/">LP Giobbi</a></li>
       <li><span class="act">LUM</span></li>
-      <li><span class="act">MARY JANE</span></li>
-      <li><span class="act">MIRA</span></li>
-      <li><span class="act">Mita Gami</span></li>
+      <li><a class="act" href="/artists/mary-jane/">MARY JANE</a></li>
+      <li><a class="act" href="/artists/mira/">MIRA</a></li>
+      <li><a class="act" href="/artists/mita-gami/">Mita Gami</a></li>
     </ul>
     <details class="more">
       <summary>Show all 30 acts</summary>
       <ul class="lineup">
-        <li><span class="act">Rafael</span></li>
+        <li><a class="act" href="/artists/rafael/">Rafael</a></li>
         <li><span class="act">ROBAG WRUHME</span></li>
         <li><span class="act">RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)</span></li>
-        <li><span class="act">Satori (Live)</span></li>
-        <li><span class="act">SECRET ECHOES (LIVE)</span></li>
+        <li><a class="act" href="/artists/satori/">Satori (Live)</a></li>
+        <li><a class="act" href="/artists/secret-echoes/">SECRET ECHOES (LIVE)</a></li>
         <li><span class="act">SOUL OF HEX</span></li>
-        <li><span class="act">Tiga</span></li>
-        <li><span class="act">Victor Calderone</span></li>
-        <li><span class="act">Vintage Culture</span></li>
+        <li><a class="act" href="/artists/tiga/">Tiga</a></li>
+        <li><a class="act" href="/artists/victor-calderone/">Victor Calderone</a></li>
+        <li><a class="act" href="/artists/vintage-culture/">Vintage Culture</a></li>
         <li><span class="act">WADLEY (LIVE)</span></li>
       </ul>
     </details>
@@ -470,25 +498,29 @@ two.parentNode.insertBefore(twenty, two);
   <section aria-labelledby="past-h">
     <h2 id="past-h">Past editions of Day Zero</h2>
     <ul>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2026">Day Zero Tulum 2026</a><span class="sep"> — </span>Jan 10–11, 2026, Cenote Dos Ojos, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2025">Day Zero Tulum 2025</a><span class="sep"> — </span>Jan 11–12, 2025, Cenote Dos Ojos, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2024">Day Zero Tulum 2024</a><span class="sep"> — </span>Jan 12–13, 2024, Cenote Dos Ojos, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2023">Day Zero Tulum 2023</a><span class="sep"> — </span>Jan 9–10, 2023, Cenote Dos Ojos, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2022">Day Zero Tulum 2022</a><span class="sep"> — </span>Jan 10–11, 2022, Cenote Dos Ojos, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2020">Day Zero Tulum 2020</a><span class="sep"> — </span>Jan 10–11, 2020, Cenote Dos Ojos, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2019">Day Zero Tulum 2019</a><span class="sep"> — </span>Jan 11–12, 2019, Cenote Dos Ojos, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2017">Day Zero Tulum 2017</a><span class="sep"> — </span>Jan 13–14, 2017, Cenote Dos Ojos, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2016">Day Zero Tulum 2016</a><span class="sep"> — </span>Jan 8–9, 2016, Cenote Dos Ojos, lineup coming</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2026">Day Zero Tulum 2026</a><span class="sep"> — </span>Jan 10, 2026 (the source listed 1 of the 2 days), 7 acts, unofficial lineup from edmhousenetwork.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2025">Day Zero Tulum 2025</a><span class="sep"> — </span>Jan 11, 2025 (the source listed 1 of the 2 days), 31 acts, unofficial lineup from realmusicandmoney.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2024">Day Zero Tulum 2024</a><span class="sep"> — </span>Jan 12, 2024 (the source listed 1 of the 2 days), 28 acts, unofficial lineup from Music Festival Wizard, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2023">Day Zero Tulum 2023</a><span class="sep"> — </span>Jan 9, 2023 (the source listed 1 of the 2 days), 29 acts, unofficial lineup from decodedmagazine.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2022">Day Zero Tulum 2022</a><span class="sep"> — </span>Jan 10, 2022 (the source listed 1 of the 2 days), 26 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2020">Day Zero Tulum 2020</a><span class="sep"> — </span>Jan 10, 2020 (the source listed 1 of the 2 days), 16 acts, unofficial lineup from decodedmagazine.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2019">Day Zero Tulum 2019</a><span class="sep"> — </span>Jan 11, 2019 (the source listed 1 of the 2 days), 15 acts, unofficial lineup from Resident Advisor, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2017">Day Zero Tulum 2017</a><span class="sep"> — </span>Jan 13, 2017 (the source listed 1 of the 2 days), 10 acts, unofficial lineup from Mixmag, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2016">Day Zero Tulum 2016</a><span class="sep"> — </span>Jan 8–9, 2016, 12 acts, unofficial lineup from EDMTunes, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2015">Day Zero Tulum 2015</a><span class="sep"> — </span>Jan 10, 2015 (the source listed 1 of the 2 days), 11 acts, unofficial lineup from lifeboxset.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2014">Day Zero Tulum 2014</a><span class="sep"> — </span>Jan 11, 2014 (the source listed 1 of the 2 days), 12 acts, unofficial lineup from datatransmission.co, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=day-zero-tulum-2012">Day Zero Tulum 2012</a><span class="sep"> — </span>Dec 20–21, 2012, 17 acts, unofficial lineup from vice.com, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.</p>
+    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
   </section>
 
   <section aria-labelledby="app-h">
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
-      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the Plursky app for iPhone</a>
+      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-day-zero-tulum-2027&amp;mt=8">Get the Plursky app for iPhone</a>
       <a class="cta-secondary" href="/?f=day-zero-tulum-2027">Open in your browser</a>
     </p>
+    <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, meet your crew, and turn the weekend into a shareable recap.</p>
     <p class="note">Day Zero Tulum 2027 is open in the app with the lineup announced so far. Set times appear as soon as the festival publishes them.</p>
   </section>
@@ -520,7 +552,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Tickets: <a href="https://day-zero-tulum.ingresse.com/" rel="noopener">https://day-zero-tulum.ingresse.com/</a> (official)</li>
       <li>Lineup: <a href="https://dayzerofestival.com/tulum/" rel="noopener">https://dayzerofestival.com/tulum/</a> (official, read 2026-11-12)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-11-27">2026-11-27</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-03">2026-12-03</time>.</p>
   </section>
 
   <footer>
@@ -528,5 +560,6 @@ two.parentNode.insertBefore(twenty, two);
   </footer>
 </div>
 </main>
+<script src="/analytics.js" defer></script>
 </body>
 </html>

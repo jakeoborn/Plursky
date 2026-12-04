@@ -1,0 +1,416 @@
+{
+ "id": "bass-canyon-2019",
+ "festivalId": "bass-canyon",
+ "name": "Bass Canyon 2019",
+ "year": 2019,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-08-23",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-08-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2019-08-25",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-canyon-2019:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:badklaat",
+   "name": "Badklaat",
+   "key": "badklaat",
+   "performers": [
+    "badklaat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:blunts-and-blondes",
+   "name": "Blunts & Blondes",
+   "key": "blunts-and-blondes",
+   "performers": [
+    "blunts-and-blondes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:champagne-drip",
+   "name": "Champagne Drip",
+   "key": "champagne-drip",
+   "performers": [
+    "champagne-drip"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:dion-timmer",
+   "name": "Dion Timmer",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:dirt-monkey",
+   "name": "Dirt Monkey",
+   "key": "dirt-monkey",
+   "performers": [
+    "dirt-monkey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:downlink",
+   "name": "Downlink",
+   "key": "downlink",
+   "performers": [
+    "downlink"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:dubloadz",
+   "name": "Dubloadz",
+   "key": "dubloadz",
+   "performers": [
+    "dubloadz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:funtcase",
+   "name": "Funtcase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:he-h",
+   "name": "He$h",
+   "key": "he-h",
+   "performers": [
+    "he-h"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:kompany",
+   "name": "Kompany",
+   "key": "kompany",
+   "performers": [
+    "kompany"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:lsdream",
+   "name": "LSDream",
+   "key": "lsdream",
+   "performers": [
+    "lsdream"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:mastadon",
+   "name": "Mastadon",
+   "key": "mastadon",
+   "performers": [
+    "mastadon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:midnight-tyrannosaurus",
+   "name": "Midnight Tyrannosaurus",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:space-jesus",
+   "name": "Space Jesus",
+   "key": "space-jesus",
+   "performers": [
+    "space-jesus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:spag-heddy",
+   "name": "Spag Heddy",
+   "key": "spag-heddy",
+   "performers": [
+    "spag-heddy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:svdden-death",
+   "name": "Svdden Death",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:trampa",
+   "name": "Trampa",
+   "key": "trampa",
+   "performers": [
+    "trampa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:virtual-riot",
+   "name": "Virtual Riot",
+   "key": "virtual-riot",
+   "performers": [
+    "virtual-riot"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:akylla",
+   "name": "Akylla",
+   "key": "akylla",
+   "performers": [
+    "akylla"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:g-rex",
+   "name": "G-Rex",
+   "key": "g-rex",
+   "performers": [
+    "g-rex"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:lucii",
+   "name": "Lucii",
+   "key": "lucii",
+   "performers": [
+    "lucii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:calcium",
+   "name": "Calcium",
+   "key": "calcium",
+   "performers": [
+    "calcium"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:chime",
+   "name": "Chime",
+   "key": "chime",
+   "performers": [
+    "chime"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:jantsen",
+   "name": "Jantsen",
+   "key": "jantsen",
+   "performers": [
+    "jantsen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:tynan",
+   "name": "Tynan",
+   "key": "tynan",
+   "performers": [
+    "tynan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:ubur",
+   "name": "Ubur",
+   "key": "ubur",
+   "performers": [
+    "ubur"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-canyon-2019:yookie",
+   "name": "Yookie",
+   "key": "yookie",
+   "performers": [
+    "yookie"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "emeraldcityedm.com",
+   "url": "https://www.emeraldcityedm.com/bass-canyon-2019/",
+   "title": "Bass Canyon Festival",
+   "publisher": "EmeraldCityEDM",
+   "published": "2019-01-11",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "8bc8465e6dcb6d776b7bb0fa0e439f992c8bac3e792391ec268d058afe1526a4",
+   "bytes": 2360
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.emeraldcityedm.com/bass-canyon-2019/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "8bc8465e6dcb6d776b7bb0fa0e439f992c8bac3e792391ec268d058afe1526a4"
+   }
+  ]
+ }
+}

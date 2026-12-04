@@ -1,0 +1,43 @@
+{
+  "id": "medusa-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Medusa_Sunbeach_Festival",
+    "title": "Medusa Sunbeach Festival",
+    "publisher": "Wikipedia (es)",
+    "published": "2026-11-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "581887cbcc585fb3f0c0595106dfaf977be4621ccab00fe758936c5bf0e8de47",
+    "bytes": 63052
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "medusa",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-08-12..2016-08-14",
+    "evidence": "https://www.europapress.es/comunitat-valenciana/noticia-medusa-sunbeach-festival-deja-impacto-18-millones-euros-cullera-20160816130916.html",
+    "published": "2016-08-16"
+  },
+  "note": "Spanish Wikipedia article on the festival, whose table for 2016 lists the acts by stage without days; acts the table repeats on a stage are kept once.",
+  "verified": {
+    "billings": 139,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Atlantis Edm stage",
+    "Undersea Techno stage",
+    "Oceanic Indie stage",
+    "Rainbow tent Remember",
+    "Sunshine tent Trap, Dubstep, Hard Techno"
+  ],
+  "dropped": []
+}

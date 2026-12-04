@@ -1,0 +1,1224 @@
+{
+ "id": "dreamstate-socal-2026",
+ "festivalId": "dreamstate-socal",
+ "name": "Dreamstate SoCal 2026",
+ "year": 2026,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 8,
+ "completeness": "complete_schedule",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-11-20",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-11-21",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "dreamstate-socal-2026:sequence",
+   "name": "Sequence"
+  },
+  {
+   "id": "dreamstate-socal-2026:void",
+   "name": "Void"
+  },
+  {
+   "id": "dreamstate-socal-2026:vision",
+   "name": "Vision"
+  },
+  {
+   "id": "dreamstate-socal-2026:dream",
+   "name": "Dream"
+  }
+ ],
+ "artists": [
+  {
+   "id": "dreamstate-socal-2026:maximizer",
+   "name": "Maximizer",
+   "key": "maximizer",
+   "performers": [
+    "maximizer"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:terra",
+   "name": "Terra",
+   "key": "terra",
+   "performers": [
+    "terra"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:kaufmann-de",
+   "name": "KAUFMANN (DE)",
+   "key": "kaufmann-de",
+   "performers": [
+    "kaufmann-de"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:burn-in-noise",
+   "name": "Burn In Noise",
+   "key": "burn-in-noise",
+   "performers": [
+    "burn-in-noise"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:gms",
+   "name": "GMS",
+   "key": "gms",
+   "performers": [
+    "gms"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:phaxe",
+   "name": "Phaxe",
+   "key": "phaxe",
+   "performers": [
+    "phaxe"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:neelix",
+   "name": "Neelix",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:barakuda",
+   "name": "Barakuda",
+   "key": "barakuda",
+   "performers": [
+    "barakuda"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:perfect-stranger",
+   "name": "Perfect Stranger",
+   "key": "perfect-stranger",
+   "performers": [
+    "perfect-stranger"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:rising-dust",
+   "name": "Rising Dust",
+   "key": "rising-dust",
+   "performers": [
+    "rising-dust"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:sighter",
+   "name": "Sighter",
+   "key": "sighter",
+   "performers": [
+    "sighter"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:john-00-fleming",
+   "name": "John 00 Fleming",
+   "key": "john-00-fleming",
+   "performers": [
+    "john-00-fleming"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:giorgia-angiuli",
+   "name": "Giorgia Angiuli",
+   "key": "giorgia-angiuli",
+   "performers": [
+    "giorgia-angiuli"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:ace-ventura",
+   "name": "Ace Ventura",
+   "key": "ace-ventura",
+   "performers": [
+    "ace-ventura"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:animato",
+   "name": "Animato",
+   "key": "animato",
+   "performers": [
+    "animato"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:shay-de-castro",
+   "name": "Shay De Castro",
+   "key": "shay-de-castro",
+   "performers": [
+    "shay-de-castro"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:bk",
+   "name": "BK",
+   "key": "bk",
+   "performers": [
+    "bk"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:lee-ann-roberts",
+   "name": "Lee Ann Roberts",
+   "key": "lee-ann-roberts",
+   "performers": [
+    "lee-ann-roberts"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:a-n-i",
+   "name": "A.N.I.",
+   "key": "a-n-i",
+   "performers": [
+    "a-n-i"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:schrotthagen",
+   "name": "Schrotthagen",
+   "key": "schrotthagen",
+   "performers": [
+    "schrotthagen"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:panteros666",
+   "name": "Panteros666",
+   "key": "panteros666",
+   "performers": [
+    "panteros666"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:pegassi",
+   "name": "Pegassi",
+   "key": "pegassi",
+   "performers": [
+    "pegassi"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:enrico-sangiuliano",
+   "name": "Enrico Sangiuliano",
+   "key": "enrico-sangiuliano",
+   "performers": [
+    "enrico-sangiuliano"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:reinier-zonneveld-live",
+   "name": "Reinier Zonneveld (Live)",
+   "key": "reinier-zonneveld-live",
+   "performers": [
+    "reinier-zonneveld-live"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:hausman",
+   "name": "Hausman",
+   "key": "hausman",
+   "performers": [
+    "hausman"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:roman-messer",
+   "name": "Roman Messer",
+   "key": "roman-messer",
+   "performers": [
+    "roman-messer"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:paul-denton-will-rees-pres-parallel-worlds",
+   "name": "Paul Denton + Will Rees pres Parallel Worlds",
+   "key": "paul-denton-will-rees-pres-parallel-worlds",
+   "performers": [
+    "paul-denton-will-rees-pres-parallel-worlds"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:eddie-halliwell-judge-jules",
+   "name": "Eddie Halliwell + Judge Jules",
+   "key": "eddie-halliwell-judge-jules",
+   "performers": [
+    "eddie-halliwell-judge-jules"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:david-forbes-john-askew",
+   "name": "David Forbes + John Askew",
+   "key": "david-forbes-john-askew",
+   "performers": [
+    "david-forbes-john-askew"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:bryan-kearney-john-o-callaghan-pres-key4050",
+   "name": "Bryan Kearney + John O'Callaghan pres Key4050",
+   "key": "bryan-kearney-john-o-callaghan-pres-key4050",
+   "performers": [
+    "bryan-kearney-john-o-callaghan-pres-key4050"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:aly-and-fila-billy-gillies",
+   "name": "Aly & Fila + Billy Gillies",
+   "key": "aly-and-fila-billy-gillies",
+   "performers": [
+    "aly-and-fila-billy-gillies"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:paul-van-dyk-pres-essence-of-acid",
+   "name": "Paul van Dyk pres Essence Of Acid",
+   "key": "paul-van-dyk-pres-essence-of-acid",
+   "performers": [
+    "paul-van-dyk-pres-essence-of-acid"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:karma",
+   "name": "KARMÅ",
+   "key": "karma",
+   "performers": [
+    "karma"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:steve-dekay",
+   "name": "Steve Dekay",
+   "key": "steve-dekay",
+   "performers": [
+    "steve-dekay"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:frankyeffe",
+   "name": "FRANKYEFFE",
+   "key": "frankyeffe",
+   "performers": [
+    "frankyeffe"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:ferry-tayle-tonks-pres-mirage-live",
+   "name": "Ferry Tayle + Tonks pres Mirage (Live)",
+   "key": "ferry-tayle-tonks-pres-mirage-live",
+   "performers": [
+    "ferry-tayle-tonks-pres-mirage-live"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:nrg2000",
+   "name": "NRG2000",
+   "key": "nrg2000",
+   "performers": [
+    "nrg2000"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:warp-brothers",
+   "name": "Warp Brothers",
+   "key": "warp-brothers",
+   "performers": [
+    "warp-brothers"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:mauro-picotto",
+   "name": "Mauro Picotto",
+   "key": "mauro-picotto",
+   "performers": [
+    "mauro-picotto"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:bt",
+   "name": "BT",
+   "key": "bt",
+   "performers": [
+    "bt"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:marco-v",
+   "name": "Marco V",
+   "key": "marco-v",
+   "performers": [
+    "marco-v"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:sequence-six",
+   "name": "Sequence Six",
+   "key": "sequence-six",
+   "performers": [
+    "sequence-six"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:maria-healy",
+   "name": "Maria Healy",
+   "key": "maria-healy",
+   "performers": [
+    "maria-healy"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:chris-metcalfe",
+   "name": "Chris Metcalfe",
+   "key": "chris-metcalfe",
+   "performers": [
+    "chris-metcalfe"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:andy-moor",
+   "name": "Andy Moor",
+   "key": "andy-moor",
+   "performers": [
+    "andy-moor"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:allen-watts-talla-2xlc",
+   "name": "Allen Watts + Talla 2XLC",
+   "key": "allen-watts-talla-2xlc",
+   "performers": [
+    "allen-watts-talla-2xlc"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:darren-porter-sean-tyas",
+   "name": "Darren Porter + Sean Tyas",
+   "key": "darren-porter-sean-tyas",
+   "performers": [
+    "darren-porter-sean-tyas"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:cold-blue",
+   "name": "Cold Blue",
+   "key": "cold-blue",
+   "performers": [
+    "cold-blue"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:4-strings-classics-set",
+   "name": "4 Strings (Classics Set)",
+   "key": "4-strings-classics-set",
+   "performers": [
+    "4-strings-classics-set"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:solarstone",
+   "name": "Solarstone",
+   "key": "solarstone",
+   "performers": [
+    "solarstone"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:visionv",
+   "name": "VisionV",
+   "key": "visionv",
+   "performers": [
+    "visionv"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:matty-ralph",
+   "name": "Matty Ralph",
+   "key": "matty-ralph",
+   "performers": [
+    "matty-ralph"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:david-rust-olly-james",
+   "name": "David Rust + Olly James",
+   "key": "david-rust-olly-james",
+   "performers": [
+    "david-rust-olly-james"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:the-rocketman",
+   "name": "The Rocketman",
+   "key": "the-rocketman",
+   "performers": [
+    "the-rocketman"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:marlo",
+   "name": "MaRLo",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:andrew-rayel-pres-extasia",
+   "name": "Andrew Rayel pres Extasia",
+   "key": "andrew-rayel-pres-extasia",
+   "performers": [
+    "andrew-rayel-pres-extasia"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:hannah-laing-marie-vaunt",
+   "name": "Hannah Laing + Marie Vaunt",
+   "key": "hannah-laing-marie-vaunt",
+   "performers": [
+    "hannah-laing-marie-vaunt"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:artbat",
+   "name": "ARTBAT",
+   "key": "artbat",
+   "performers": [
+    "artbat"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:das-pharaoh",
+   "name": "Das Pharaoh",
+   "key": "das-pharaoh",
+   "performers": [
+    "das-pharaoh"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:th-en",
+   "name": "TH;EN",
+   "key": "th-en",
+   "performers": [
+    "th-en"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:nu-aspect",
+   "name": "Nu Aspect",
+   "key": "nu-aspect",
+   "performers": [
+    "nu-aspect"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:joa",
+   "name": "JOA",
+   "key": "joa",
+   "performers": [
+    "joa"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:aaron-hibell-live",
+   "name": "Aaron Hibell (Live)",
+   "key": "aaron-hibell-live",
+   "performers": [
+    "aaron-hibell-live"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:alpha-9-ilan-bluestone",
+   "name": "ALPHA 9 + Ilan Bluestone",
+   "key": "alpha-9-ilan-bluestone",
+   "performers": [
+    "alpha-9-ilan-bluestone"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:ferry-corsten-marsh",
+   "name": "Ferry Corsten + Marsh",
+   "key": "ferry-corsten-marsh",
+   "performers": [
+    "ferry-corsten-marsh"
+   ]
+  },
+  {
+   "id": "dreamstate-socal-2026:above-and-beyond-anjunabeats-classics",
+   "name": "Above & Beyond (Anjunabeats Classics)",
+   "key": "above-and-beyond-anjunabeats-classics",
+   "performers": [
+    "above-and-beyond-anjunabeats-classics"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:1600:maximizer",
+   "artistId": "dreamstate-socal-2026:maximizer",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:1700:terra",
+   "artistId": "dreamstate-socal-2026:terra",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:1800:kaufmann-de",
+   "artistId": "dreamstate-socal-2026:kaufmann-de",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:1900:burn-in-noise",
+   "artistId": "dreamstate-socal-2026:burn-in-noise",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:2000:gms",
+   "artistId": "dreamstate-socal-2026:gms",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:2100:phaxe",
+   "artistId": "dreamstate-socal-2026:phaxe",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:2200:astrix",
+   "artistId": "dreamstate-socal-2026:astrix",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:2300:neelix",
+   "artistId": "dreamstate-socal-2026:neelix",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:sequence:0000:infected-mushroom",
+   "artistId": "dreamstate-socal-2026:infected-mushroom",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:1600:barakuda",
+   "artistId": "dreamstate-socal-2026:barakuda",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:1700:perfect-stranger",
+   "artistId": "dreamstate-socal-2026:perfect-stranger",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:1800:rising-dust",
+   "artistId": "dreamstate-socal-2026:rising-dust",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:1900:sighter",
+   "artistId": "dreamstate-socal-2026:sighter",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:2000:john-00-fleming",
+   "artistId": "dreamstate-socal-2026:john-00-fleming",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:2100:giorgia-angiuli",
+   "artistId": "dreamstate-socal-2026:giorgia-angiuli",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:2200:vini-vici",
+   "artistId": "dreamstate-socal-2026:vini-vici",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:2300:ace-ventura",
+   "artistId": "dreamstate-socal-2026:ace-ventura",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:sequence:0000:animato",
+   "artistId": "dreamstate-socal-2026:animato",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:sequence",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:1600:shay-de-castro",
+   "artistId": "dreamstate-socal-2026:shay-de-castro",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:1700:bk",
+   "artistId": "dreamstate-socal-2026:bk",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:1800:lee-ann-roberts",
+   "artistId": "dreamstate-socal-2026:lee-ann-roberts",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:1900:a-n-i",
+   "artistId": "dreamstate-socal-2026:a-n-i",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:2000:schrotthagen",
+   "artistId": "dreamstate-socal-2026:schrotthagen",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:2100:panteros666",
+   "artistId": "dreamstate-socal-2026:panteros666",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:2200:pegassi",
+   "artistId": "dreamstate-socal-2026:pegassi",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:2300:enrico-sangiuliano",
+   "artistId": "dreamstate-socal-2026:enrico-sangiuliano",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:void:0000:reinier-zonneveld-live",
+   "artistId": "dreamstate-socal-2026:reinier-zonneveld-live",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:void:1600:hausman",
+   "artistId": "dreamstate-socal-2026:hausman",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:void:1700:roman-messer",
+   "artistId": "dreamstate-socal-2026:roman-messer",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:void:1800:paul-denton-will-rees-pres-parallel-worlds",
+   "artistId": "dreamstate-socal-2026:paul-denton-will-rees-pres-parallel-worlds",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:void:1900:eddie-halliwell-judge-jules",
+   "artistId": "dreamstate-socal-2026:eddie-halliwell-judge-jules",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:void:2000:david-forbes-john-askew",
+   "artistId": "dreamstate-socal-2026:david-forbes-john-askew",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:void:2115:bryan-kearney-john-o-callaghan-pres-key4050",
+   "artistId": "dreamstate-socal-2026:bryan-kearney-john-o-callaghan-pres-key4050",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:void:2230:aly-and-fila-billy-gillies",
+   "artistId": "dreamstate-socal-2026:aly-and-fila-billy-gillies",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:void:2345:paul-van-dyk-pres-essence-of-acid",
+   "artistId": "dreamstate-socal-2026:paul-van-dyk-pres-essence-of-acid",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:void",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:1600:karma",
+   "artistId": "dreamstate-socal-2026:karma",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:1700:steve-dekay",
+   "artistId": "dreamstate-socal-2026:steve-dekay",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:1800:frankyeffe",
+   "artistId": "dreamstate-socal-2026:frankyeffe",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:1900:ferry-tayle-tonks-pres-mirage-live",
+   "artistId": "dreamstate-socal-2026:ferry-tayle-tonks-pres-mirage-live",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:2000:nrg2000",
+   "artistId": "dreamstate-socal-2026:nrg2000",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:2100:warp-brothers",
+   "artistId": "dreamstate-socal-2026:warp-brothers",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:2200:mauro-picotto",
+   "artistId": "dreamstate-socal-2026:mauro-picotto",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:2300:bt",
+   "artistId": "dreamstate-socal-2026:bt",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:vision:0000:marco-v",
+   "artistId": "dreamstate-socal-2026:marco-v",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:1600:sequence-six",
+   "artistId": "dreamstate-socal-2026:sequence-six",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:1700:maria-healy",
+   "artistId": "dreamstate-socal-2026:maria-healy",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:1800:chris-metcalfe",
+   "artistId": "dreamstate-socal-2026:chris-metcalfe",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:1900:andy-moor",
+   "artistId": "dreamstate-socal-2026:andy-moor",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:2000:allen-watts-talla-2xlc",
+   "artistId": "dreamstate-socal-2026:allen-watts-talla-2xlc",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:2100:darren-porter-sean-tyas",
+   "artistId": "dreamstate-socal-2026:darren-porter-sean-tyas",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:2200:cold-blue",
+   "artistId": "dreamstate-socal-2026:cold-blue",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:2300:4-strings-classics-set",
+   "artistId": "dreamstate-socal-2026:4-strings-classics-set",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:vision:0000:solarstone",
+   "artistId": "dreamstate-socal-2026:solarstone",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:vision",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:1600:visionv",
+   "artistId": "dreamstate-socal-2026:visionv",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:1700:matty-ralph",
+   "artistId": "dreamstate-socal-2026:matty-ralph",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:1800:david-rust-olly-james",
+   "artistId": "dreamstate-socal-2026:david-rust-olly-james",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:1900:the-rocketman",
+   "artistId": "dreamstate-socal-2026:the-rocketman",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:2000:marlo",
+   "artistId": "dreamstate-socal-2026:marlo",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:2100:andrew-rayel-pres-extasia",
+   "artistId": "dreamstate-socal-2026:andrew-rayel-pres-extasia",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:2200:dash-berlin",
+   "artistId": "dreamstate-socal-2026:dash-berlin",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:2300:hannah-laing-marie-vaunt",
+   "artistId": "dreamstate-socal-2026:hannah-laing-marie-vaunt",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d1:dream:0000:artbat",
+   "artistId": "dreamstate-socal-2026:artbat",
+   "day": 1,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:dream:1600:das-pharaoh",
+   "artistId": "dreamstate-socal-2026:das-pharaoh",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:dream:1700:th-en",
+   "artistId": "dreamstate-socal-2026:th-en",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:dream:1800:nu-aspect",
+   "artistId": "dreamstate-socal-2026:nu-aspect",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:dream:1900:joa",
+   "artistId": "dreamstate-socal-2026:joa",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:dream:2000:aaron-hibell-live",
+   "artistId": "dreamstate-socal-2026:aaron-hibell-live",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:dream:2100:alpha-9-ilan-bluestone",
+   "artistId": "dreamstate-socal-2026:alpha-9-ilan-bluestone",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:dream:2200:ferry-corsten-marsh",
+   "artistId": "dreamstate-socal-2026:ferry-corsten-marsh",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "dreamstate-socal-2026:d2:dream:2300:above-and-beyond-anjunabeats-classics",
+   "artistId": "dreamstate-socal-2026:above-and-beyond-anjunabeats-classics",
+   "day": 2,
+   "stageId": "dreamstate-socal-2026:dream",
+   "start": "23:00",
+   "end": "01:00"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "live_dataset",
+  "dataset": {
+   "registryId": "dreamstate-socal-2026",
+   "file": "data/festivals/dreamstate-socal-2026.js",
+   "sha256": "4a512ccf20ab194edf70e9ec51aba6fafebe7a9b894690dbfbf79f8d13383bda"
+  },
+  "sources": {
+   "scheduleSource": {
+    "url": "https://socal.dreamstateusa.com/lineup/set-times/",
+    "observedAt": "2026-11-20",
+    "official": true
+   },
+   "lineupSource": {
+    "url": "https://socal.dreamstateusa.com/lineup/",
+    "observedAt": "2026-11-20",
+    "official": true
+   }
+  },
+  "sourceComments": [
+   "// SOURCE set times: socal.dreamstateusa.com/lineup/set-times/day-1/ (Friday",
+   "//   Nov 20) and /day-2/ (Saturday Nov 21), read 2026-11-20 with",
+   "//   scripts/fetch-insomniac-settimes.mjs. 70 sets on 4 stages (The Dream, The",
+   "//   Void, The Sequence, The Vision): Friday 36, Saturday 34. Every stage runs",
+   "//   16:00 to 01:00 both nights, the printed \"4 PM – 1 AM\". No zone is printed;",
+   "//   the venue is Pacific and there is no DST change that weekend (PST, UTC-8).",
+   "//   The Beatbox Art Car carries no sets on these pages.",
+   "//   ✓ CROSS-CHECKED: the lineup page now prints By Day (Friday 36, Saturday 34)",
+   "//   and By Stage (Dream 17, Void 17, Sequence 18, Vision 18) lists. Both are",
+   "//   disjoint, both union to the 70-row alphabetical list, and that list",
+   "//   matches the 70 set-times rows name for name.",
+   "// SOURCE festival map (2026-11-07): socal.dreamstateusa.com/festival-map/ →",
+   "//   dssc_2026_de_festival_map_1080x1350_r03-1.png (uploads 2026/11/04,",
+   "//   1080x1350, sha256 a7a11e57a5e8bfbc…). Plate = dreamstate-socal-2026-map.webp:",
+   "//   crop x 10..1060, y 280..1005 of that file (title block and legend",
+   "//   removed), centre-padded to 1050x1050 with #0B1030. A pixel (px,py) on",
+   "//   the official file is x% = (px-10)/10.5, y% = (py-117.5)/10.5 on the plate.",
+   "// ── SOURCES ──",
+   "// SOURCE dates: socal.dreamstateusa.com — \"November 20+21, 2026\"; the press",
+   "//   release names them \"Friday, November 20 and Saturday, November 21, 2026\".",
+   "// SOURCE venue + hours + age policy: socal.dreamstateusa.com/hours-and-info/,",
+   "//   accessed 2026-09-09 — \"Queen Mary Waterfront, 1126 Queens Hwy, Long",
+   "//   Beach, CA 90802\", main event \"4 PM – 1 AM\" both days with an afterparty",
+   "//   \"12 AM – 6 AM\", \"You must be 18+ to enter and 21+ for alcohol.\"",
+   "// SOURCE set-time release: socal.dreamstateusa.com/faq/ — \"During the days",
+   "//   leading up to the festival, set times will be posted via this site, our",
+   "//   social media sites, and email updates.\"",
+   "// SOURCE venue geometry: OpenStreetMap way 438331516 \"The Queen Mary\"",
+   "//   (historic=ship, tourism=hotel), centroid 33.752789,-118.189632, fetched",
+   "//   from the OSM map API 2026-09-09.",
+   "// SOURCE sun times: api.sunrise-sunset.org at that centroid, 2026-09-09."
+  ],
+  "captures": [
+   {
+    "page": "dataset",
+    "file": "data/festivals/dreamstate-socal-2026.js",
+    "registryId": "dreamstate-socal-2026",
+    "sha256": "4a512ccf20ab194edf70e9ec51aba6fafebe7a9b894690dbfbf79f8d13383bda"
+   }
+  ]
+ }
+}

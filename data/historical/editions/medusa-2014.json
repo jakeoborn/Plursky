@@ -1,0 +1,640 @@
+{
+ "id": "medusa-2014",
+ "festivalId": "medusa",
+ "name": "Medusa Festival 2014",
+ "year": 2014,
+ "timezone": "Europe/Madrid",
+ "rolloverHour": 8,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-08-16",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "medusa-2014:techno-stage",
+   "name": "Techno stage"
+  },
+  {
+   "id": "medusa-2014:edm-stage",
+   "name": "Edm stage"
+  },
+  {
+   "id": "medusa-2014:neptuno-stage",
+   "name": "Neptuno stage"
+  },
+  {
+   "id": "medusa-2014:remember-stage",
+   "name": "Remember stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "medusa-2014:cristian-valera",
+   "name": "Cristian Valera",
+   "key": "cristian-valera",
+   "performers": [
+    "cristian-valera"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:christian-smith",
+   "name": "Christian Smith",
+   "key": "christian-smith",
+   "performers": [
+    "christian-smith"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:ambivalent",
+   "name": "Ambivalent",
+   "key": "ambivalent",
+   "performers": [
+    "ambivalent"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:fatima-hajji",
+   "name": "Fatima Hajji",
+   "key": "fatima-hajji",
+   "performers": [
+    "fatima-hajji"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:los-suruba",
+   "name": "Los Suruba",
+   "key": "los-suruba",
+   "performers": [
+    "los-suruba"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:derek-muller",
+   "name": "Derek Muller",
+   "key": "derek-muller",
+   "performers": [
+    "derek-muller"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:agatha-pher",
+   "name": "Agatha Pher",
+   "key": "agatha-pher",
+   "performers": [
+    "agatha-pher"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:guille-placencia",
+   "name": "Guille Placencia",
+   "key": "guille-placencia",
+   "performers": [
+    "guille-placencia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:manu-vulcano",
+   "name": "Manu Vulcano",
+   "key": "manu-vulcano",
+   "performers": [
+    "manu-vulcano"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:techno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:dj-nano",
+   "name": "DJ Nano",
+   "key": "dj-nano",
+   "performers": [
+    "dj-nano"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:albert-neve",
+   "name": "Albert Neve",
+   "key": "albert-neve",
+   "performers": [
+    "albert-neve"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:jp-candela",
+   "name": "JP Candela",
+   "key": "jp-candela",
+   "performers": [
+    "jp-candela"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:space-elephants",
+   "name": "Space Elephants",
+   "key": "space-elephants",
+   "performers": [
+    "space-elephants"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:the-river",
+   "name": "The River",
+   "key": "the-river",
+   "performers": [
+    "the-river"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:sandro-avila",
+   "name": "Sandro Ávila",
+   "key": "sandro-avila",
+   "performers": [
+    "sandro-avila"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:miguel-serna",
+   "name": "Miguel Serna",
+   "key": "miguel-serna",
+   "performers": [
+    "miguel-serna"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    },
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:aitor-galan",
+   "name": "Aitor Galán",
+   "key": "aitor-galan",
+   "performers": [
+    "aitor-galan"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:niclab",
+   "name": "Niclab",
+   "key": "niclab",
+   "performers": [
+    "niclab"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:psycho-beat",
+   "name": "Psycho Beat",
+   "key": "psycho-beat",
+   "performers": [
+    "psycho-beat"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:alvaro-hidalgo",
+   "name": "Álvaro Hidalgo",
+   "key": "alvaro-hidalgo",
+   "performers": [
+    "alvaro-hidalgo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:dani-wallace",
+   "name": "Dani Wallace",
+   "key": "dani-wallace",
+   "performers": [
+    "dani-wallace"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:kilo",
+   "name": "Kilo",
+   "key": "kilo",
+   "performers": [
+    "kilo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:dj-nappy",
+   "name": "Dj Nappy",
+   "key": "dj-nappy",
+   "performers": [
+    "dj-nappy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:jorge-millana",
+   "name": "Jorge Millana",
+   "key": "jorge-millana",
+   "performers": [
+    "jorge-millana"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:edm-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:coqui-selection",
+   "name": "Coqui Selection",
+   "key": "coqui-selection",
+   "performers": [
+    "coqui-selection"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:neptuno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:dj-pive",
+   "name": "Dj Pive",
+   "key": "dj-pive",
+   "performers": [
+    "dj-pive"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:neptuno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:fercho-energy",
+   "name": "Fercho Energy",
+   "key": "fercho-energy",
+   "performers": [
+    "fercho-energy"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:neptuno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:javier-medina",
+   "name": "Javier Medina",
+   "key": "javier-medina",
+   "performers": [
+    "javier-medina"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:neptuno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:onieva",
+   "name": "Onieva",
+   "key": "onieva",
+   "performers": [
+    "onieva"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:neptuno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:jose-diaz",
+   "name": "Jose Diaz",
+   "key": "jose-diaz",
+   "performers": [
+    "jose-diaz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:neptuno-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:dj-marta",
+   "name": "Dj Marta",
+   "key": "dj-marta",
+   "performers": [
+    "dj-marta"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:christian-milla",
+   "name": "Christian Milla",
+   "key": "christian-milla",
+   "performers": [
+    "christian-milla"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:dj-tonin",
+   "name": "Dj Toñin",
+   "key": "dj-tonin",
+   "performers": [
+    "dj-tonin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:javi-boss",
+   "name": "Javi Boss",
+   "key": "javi-boss",
+   "performers": [
+    "javi-boss"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:chumi-dj",
+   "name": "Chumi Dj",
+   "key": "chumi-dj",
+   "performers": [
+    "chumi-dj"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:dj-carlo",
+   "name": "Dj Carlo",
+   "key": "dj-carlo",
+   "performers": [
+    "dj-carlo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:jose-conca",
+   "name": "Jose Conca",
+   "key": "jose-conca",
+   "performers": [
+    "jose-conca"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:ismael-lora",
+   "name": "Ismael Lora",
+   "key": "ismael-lora",
+   "performers": [
+    "ismael-lora"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:david-cabeza",
+   "name": "David Cabeza",
+   "key": "david-cabeza",
+   "performers": [
+    "david-cabeza"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:alex-cervera",
+   "name": "Alex Cervera",
+   "key": "alex-cervera",
+   "performers": [
+    "alex-cervera"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  },
+  {
+   "id": "medusa-2014:david-dtx",
+   "name": "David DTX",
+   "key": "david-dtx",
+   "performers": [
+    "david-dtx"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "medusa-2014:remember-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "wikipedia",
+   "site": "es.wikipedia.org",
+   "url": "https://es.wikipedia.org/wiki/Medusa_Sunbeach_Festival",
+   "title": "Medusa Sunbeach Festival",
+   "publisher": "Wikipedia (es)",
+   "published": "2026-11-09",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "5ea63d533993807bb173fc0d49553d3ddf6ac5b5afa706aeb969daacd2da6c02",
+   "bytes": 59588
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://es.wikipedia.org/wiki/Medusa_Sunbeach_Festival",
+    "fetchedAt": "2026-12-02",
+    "sha256": "5ea63d533993807bb173fc0d49553d3ddf6ac5b5afa706aeb969daacd2da6c02"
+   }
+  ]
+ }
+}

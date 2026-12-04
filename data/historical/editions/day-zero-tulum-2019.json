@@ -1,0 +1,240 @@
+{
+ "id": "day-zero-tulum-2019",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2019",
+ "year": 2019,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-01-11",
+   "label": "Friday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2019:bedouin",
+   "name": "Bedouin",
+   "key": "bedouin",
+   "performers": [
+    "bedouin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:blond-ish",
+   "name": "BLOND:ISH",
+   "key": "blond-ish",
+   "performers": [
+    "blond-ish"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:davi",
+   "name": "DAVI",
+   "key": "davi",
+   "performers": [
+    "davi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:dj-three",
+   "name": "DJ Three",
+   "key": "dj-three",
+   "performers": [
+    "dj-three"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:dramian",
+   "name": "Dramian",
+   "key": "dramian",
+   "performers": [
+    "dramian"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:mandrake",
+   "name": "Mandrake",
+   "key": "mandrake",
+   "performers": [
+    "mandrake"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:four-tet",
+   "name": "Four Tet",
+   "key": "four-tet",
+   "performers": [
+    "four-tet"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:lum-mx",
+   "name": "LUM (MX)",
+   "key": "lum-mx",
+   "performers": [
+    "lum-mx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:metrika",
+   "name": "Metrika",
+   "key": "metrika",
+   "performers": [
+    "metrika"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:satori",
+   "name": "Satori",
+   "key": "satori",
+   "performers": [
+    "satori"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:serge-devant",
+   "name": "Serge Devant",
+   "key": "serge-devant",
+   "performers": [
+    "serge-devant"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2019:shaun-reeves",
+   "name": "Shaun Reeves",
+   "key": "shaun-reeves",
+   "performers": [
+    "shaun-reeves"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "ra.co",
+   "url": "https://ra.co/news/47588",
+   "title": "Mexico's Day Zero festival adds Four Tet, DJ Three to 2019 edition",
+   "publisher": "Resident Advisor",
+   "published": "2018-11-14",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "c5d39fec8811250dd4e8ac4237b8f55e39fe693a3fdfb0409251ee5a4689da21",
+   "bytes": 810
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://ra.co/news/47588",
+    "fetchedAt": "2026-12-02",
+    "sha256": "c5d39fec8811250dd4e8ac4237b8f55e39fe693a3fdfb0409251ee5a4689da21"
+   }
+  ]
+ }
+}

@@ -1,0 +1,6192 @@
+{
+ "id": "summerfest-2025",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2025",
+ "year": 2025,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-06-19",
+   "label": "Weekend 1 · Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2025-06-20",
+   "label": "Weekend 1 · Friday"
+  },
+  {
+   "day": 3,
+   "date": "2025-06-21",
+   "label": "Weekend 1 · Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2025-06-26",
+   "label": "Weekend 2 · Thursday"
+  },
+  {
+   "day": 5,
+   "date": "2025-06-27",
+   "label": "Weekend 2 · Friday"
+  },
+  {
+   "day": 6,
+   "date": "2025-06-28",
+   "label": "Weekend 2 · Saturday"
+  },
+  {
+   "day": 7,
+   "date": "2025-07-03",
+   "label": "Weekend 3 · Thursday"
+  },
+  {
+   "day": 8,
+   "date": "2025-07-04",
+   "label": "Weekend 3 · Friday"
+  },
+  {
+   "day": 9,
+   "date": "2025-07-05",
+   "label": "Weekend 3 · Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "summerfest-2025:american-family-insurance-amphitheater",
+   "name": "AMERICAN FAMILY INSURANCE AMPHITHEATER"
+  },
+  {
+   "id": "summerfest-2025:bmo-pavilion",
+   "name": "BMO PAVILION"
+  },
+  {
+   "id": "summerfest-2025:uline-warehouse-stage",
+   "name": "ULINE WAREHOUSE STAGE"
+  },
+  {
+   "id": "summerfest-2025:miller-lite-oasis-stage",
+   "name": "MILLER LITE OASIS STAGE"
+  },
+  {
+   "id": "summerfest-2025:uscellular-connection-stage",
+   "name": "USCELLULAR CONNECTION STAGE"
+  },
+  {
+   "id": "summerfest-2025:aurora-pavilion",
+   "name": "AURORA PAVILION"
+  },
+  {
+   "id": "summerfest-2025:briggs-and-stratton-big-backyard",
+   "name": "BRIGGS & STRATTON BIG BACKYARD"
+  },
+  {
+   "id": "summerfest-2025:generac-power-stage",
+   "name": "GENERAC POWER STAGE"
+  },
+  {
+   "id": "summerfest-2025:johnsonville-summerville",
+   "name": "JOHNSONVILLE SUMMERVILLE"
+  },
+  {
+   "id": "summerfest-2025:american-family-insurance-house-stage",
+   "name": "AMERICAN FAMILY INSURANCE HOUSE STAGE"
+  },
+  {
+   "id": "summerfest-2025:lasso-lounge",
+   "name": "LASSO LOUNGE"
+  }
+ ],
+ "artists": [
+  {
+   "id": "summerfest-2025:def-leppard",
+   "name": "Def Leppard",
+   "key": "def-leppard",
+   "performers": [
+    "def-leppard"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tesla",
+   "name": "Tesla",
+   "key": "tesla",
+   "performers": [
+    "tesla"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:school-of-rock",
+   "name": "School Of Rock",
+   "key": "school-of-rock",
+   "performers": [
+    "school-of-rock"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    },
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    },
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    },
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    },
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:generac-power-stage"
+    },
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    },
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    },
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    },
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    },
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jazzmen",
+   "name": "Jazzmen",
+   "key": "jazzmen",
+   "performers": [
+    "jazzmen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:troy-tyler",
+   "name": "Troy Tyler",
+   "key": "troy-tyler",
+   "performers": [
+    "troy-tyler"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:eric-benet",
+   "name": "Eric Benét",
+   "key": "eric-benet",
+   "performers": [
+    "eric-benet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-isley-brothers",
+   "name": "The Isley Brothers",
+   "key": "the-isley-brothers",
+   "performers": [
+    "the-isley-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:fort-frances",
+   "name": "Fort Frances",
+   "key": "fort-frances",
+   "performers": [
+    "fort-frances"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hiss-golden-messenger",
+   "name": "Hiss Golden Messenger",
+   "key": "hiss-golden-messenger",
+   "performers": [
+    "hiss-golden-messenger"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-record-company",
+   "name": "The Record Company",
+   "key": "the-record-company",
+   "performers": [
+    "the-record-company"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-allman-betts-band",
+   "name": "The Allman Betts Band",
+   "key": "the-allman-betts-band",
+   "performers": [
+    "the-allman-betts-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bryan-cherry",
+   "name": "Bryan Cherry",
+   "key": "bryan-cherry",
+   "performers": [
+    "bryan-cherry"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ben-mulwana",
+   "name": "Ben Mulwana",
+   "key": "ben-mulwana",
+   "performers": [
+    "ben-mulwana"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:buffalo-nichols",
+   "name": "Buffalo Nichols",
+   "key": "buffalo-nichols",
+   "performers": [
+    "buffalo-nichols"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-shonn-hinton-experience",
+   "name": "The Shonn Hinton Experience",
+   "key": "the-shonn-hinton-experience",
+   "performers": [
+    "the-shonn-hinton-experience"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:joy-oladokun",
+   "name": "Joy Oladokun",
+   "key": "joy-oladokun",
+   "performers": [
+    "joy-oladokun"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    },
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:gary-clark-jr",
+   "name": "Gary Clark Jr.",
+   "key": "gary-clark-jr",
+   "performers": [
+    "gary-clark-jr"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:nilexnile",
+   "name": "NilexNile",
+   "key": "nilexnile",
+   "performers": [
+    "nilexnile"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mike-jones",
+   "name": "Mike Jones",
+   "key": "mike-jones",
+   "performers": [
+    "mike-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ginuwine",
+   "name": "Ginuwine",
+   "key": "ginuwine",
+   "performers": [
+    "ginuwine"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    },
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:fabolous",
+   "name": "Fabolous",
+   "key": "fabolous",
+   "performers": [
+    "fabolous"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bow-wow",
+   "name": "Bow Wow",
+   "key": "bow-wow",
+   "performers": [
+    "bow-wow"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:kenny-perez",
+   "name": "Kenny Perez",
+   "key": "kenny-perez",
+   "performers": [
+    "kenny-perez"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ava-maybee",
+   "name": "Ava Maybee",
+   "key": "ava-maybee",
+   "performers": [
+    "ava-maybee"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:zinadelphia",
+   "name": "Zinadelphia",
+   "key": "zinadelphia",
+   "performers": [
+    "zinadelphia"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:aly-and-aj",
+   "name": "Aly & AJ",
+   "key": "aly-and-aj",
+   "performers": [
+    "aly-and-aj"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    },
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:natasha-bedingfield",
+   "name": "Natasha Bedingfield",
+   "key": "natasha-bedingfield",
+   "performers": [
+    "natasha-bedingfield"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:holy-pinto",
+   "name": "Holy Pinto",
+   "key": "holy-pinto",
+   "performers": [
+    "holy-pinto"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:adam-jensen",
+   "name": "Adam Jensen",
+   "key": "adam-jensen",
+   "performers": [
+    "adam-jensen"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:augustana",
+   "name": "Augustana",
+   "key": "augustana",
+   "performers": [
+    "augustana"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jack-s-mannequin",
+   "name": "Jack’s Mannequin",
+   "key": "jack-s-mannequin",
+   "performers": [
+    "jack-s-mannequin"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:christopher-s-project",
+   "name": "Christopher’s Project",
+   "key": "christopher-s-project",
+   "performers": [
+    "christopher-s-project"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:leroy-airmaster-with-junior-brantley",
+   "name": "Leroy Airmaster With Junior Brantley",
+   "key": "leroy-airmaster-with-junior-brantley",
+   "performers": [
+    "leroy-airmaster-with-junior-brantley"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-terry-sims-band",
+   "name": "The Terry Sims Band",
+   "key": "the-terry-sims-band",
+   "performers": [
+    "the-terry-sims-band"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:djay-mando",
+   "name": "DJay Mando",
+   "key": "djay-mando",
+   "performers": [
+    "djay-mando"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    },
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    },
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    },
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    },
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    },
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-whyte-nite",
+   "name": "DJ Whyte Nite",
+   "key": "dj-whyte-nite",
+   "performers": [
+    "dj-whyte-nite"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:madison-county",
+   "name": "Madison County",
+   "key": "madison-county",
+   "performers": [
+    "madison-county"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hozier",
+   "name": "Hozier",
+   "key": "hozier",
+   "performers": [
+    "hozier"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:gigi-perez",
+   "name": "Gigi Perez",
+   "key": "gigi-perez",
+   "performers": [
+    "gigi-perez"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    },
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bad-boy",
+   "name": "Bad Boy",
+   "key": "bad-boy",
+   "performers": [
+    "bad-boy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:substitute-tales-from-the-who",
+   "name": "Substitute: Tales From The Who",
+   "key": "substitute-tales-from-the-who",
+   "performers": [
+    "substitute-tales-from-the-who"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:foghat",
+   "name": "Foghat",
+   "key": "foghat",
+   "performers": [
+    "foghat"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:george-thorogood-and-the-destroyers",
+   "name": "George Thorogood & The Destroyers",
+   "key": "george-thorogood-and-the-destroyers",
+   "performers": [
+    "george-thorogood-and-the-destroyers"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:wang-chung",
+   "name": "Wang Chung",
+   "key": "wang-chung",
+   "performers": [
+    "wang-chung"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:paul-young",
+   "name": "Paul Young",
+   "key": "paul-young",
+   "performers": [
+    "paul-young"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:grand-funk-railroad",
+   "name": "Grand Funk Railroad",
+   "key": "grand-funk-railroad",
+   "performers": [
+    "grand-funk-railroad"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rick-springfield",
+   "name": "Rick Springfield",
+   "key": "rick-springfield",
+   "performers": [
+    "rick-springfield"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:eric-look-band",
+   "name": "Eric Look Band",
+   "key": "eric-look-band",
+   "performers": [
+    "eric-look-band"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:stone-jam-band",
+   "name": "Stone Jam Band",
+   "key": "stone-jam-band",
+   "performers": [
+    "stone-jam-band"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bombargo",
+   "name": "Bombargo",
+   "key": "bombargo",
+   "performers": [
+    "bombargo"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:eggy",
+   "name": "Eggy",
+   "key": "eggy",
+   "performers": [
+    "eggy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:john-butler",
+   "name": "John Butler",
+   "key": "john-butler",
+   "performers": [
+    "john-butler"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dispatch",
+   "name": "Dispatch",
+   "key": "dispatch",
+   "performers": [
+    "dispatch"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:vincent-van-great",
+   "name": "Vincent Van Great",
+   "key": "vincent-van-great",
+   "performers": [
+    "vincent-van-great"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:daniyel",
+   "name": "Daniyel",
+   "key": "daniyel",
+   "performers": [
+    "daniyel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hoodie-allen",
+   "name": "Hoodie Allen",
+   "key": "hoodie-allen",
+   "performers": [
+    "hoodie-allen"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mike-posner",
+   "name": "Mike Posner",
+   "key": "mike-posner",
+   "performers": [
+    "mike-posner"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:marielle-kraft",
+   "name": "Marielle Kraft",
+   "key": "marielle-kraft",
+   "performers": [
+    "marielle-kraft"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:betty-who",
+   "name": "Betty Who",
+   "key": "betty-who",
+   "performers": [
+    "betty-who"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:snow-wife",
+   "name": "Snow Wife",
+   "key": "snow-wife",
+   "performers": [
+    "snow-wife"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:chris-haise-band",
+   "name": "Chris Haise Band",
+   "key": "chris-haise-band",
+   "performers": [
+    "chris-haise-band"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:todd-cameron",
+   "name": "Todd Cameron",
+   "key": "todd-cameron",
+   "performers": [
+    "todd-cameron"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:austin-snell",
+   "name": "Austin Snell",
+   "key": "austin-snell",
+   "performers": [
+    "austin-snell"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:muscadine-bloodline",
+   "name": "Muscadine Bloodline",
+   "key": "muscadine-bloodline",
+   "performers": [
+    "muscadine-bloodline"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:illiterate-light",
+   "name": "Illiterate Light",
+   "key": "illiterate-light",
+   "performers": [
+    "illiterate-light"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:arts-fishing-club",
+   "name": "Arts Fishing Club",
+   "key": "arts-fishing-club",
+   "performers": [
+    "arts-fishing-club"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:yoke-lore",
+   "name": "Yoke Lore",
+   "key": "yoke-lore",
+   "performers": [
+    "yoke-lore"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-head-and-the-heart",
+   "name": "The Head And The Heart",
+   "key": "the-head-and-the-heart",
+   "performers": [
+    "the-head-and-the-heart"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rev-raven-and-the-chain-smokin-altar-boys-with-westside-andy",
+   "name": "Rev Raven & The Chain Smokin’ Altar Boys With Westside Andy",
+   "key": "rev-raven-and-the-chain-smokin-altar-boys-with-westside-andy",
+   "performers": [
+    "rev-raven-and-the-chain-smokin-altar-boys-with-westside-andy"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:panchromatic-steel",
+   "name": "Panchromatic Steel",
+   "key": "panchromatic-steel",
+   "performers": [
+    "panchromatic-steel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-hungry-williams",
+   "name": "The Hungry Williams",
+   "key": "the-hungry-williams",
+   "performers": [
+    "the-hungry-williams"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-marcus-angel",
+   "name": "DJ Marcus Angel",
+   "key": "dj-marcus-angel",
+   "performers": [
+    "dj-marcus-angel"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:lasso-lounge"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:shotgun-jane",
+   "name": "Shotgun Jane",
+   "key": "shotgun-jane",
+   "performers": [
+    "shotgun-jane"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-james-jaxin",
+   "name": "DJ James Jaxin",
+   "key": "dj-james-jaxin",
+   "performers": [
+    "dj-james-jaxin"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "summerfest-2025:lasso-lounge"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:james-taylor",
+   "name": "James Taylor",
+   "key": "james-taylor",
+   "performers": [
+    "james-taylor"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jason-mraz",
+   "name": "Jason Mraz",
+   "key": "jason-mraz",
+   "performers": [
+    "jason-mraz"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tiny-habits",
+   "name": "Tiny Habits",
+   "key": "tiny-habits",
+   "performers": [
+    "tiny-habits"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:brie-stoner",
+   "name": "Brie Stoner",
+   "key": "brie-stoner",
+   "performers": [
+    "brie-stoner"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:collections-of-colonies-of-bees",
+   "name": "Collections Of Colonies Of Bees",
+   "key": "collections-of-colonies-of-bees",
+   "performers": [
+    "collections-of-colonies-of-bees"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:caley-conway",
+   "name": "Caley Conway",
+   "key": "caley-conway",
+   "performers": [
+    "caley-conway"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ratboys",
+   "name": "Ratboys",
+   "key": "ratboys",
+   "performers": [
+    "ratboys"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:japanese-breakfast",
+   "name": "Japanese Breakfast",
+   "key": "japanese-breakfast",
+   "performers": [
+    "japanese-breakfast"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:johnny-stimson",
+   "name": "Johnny Stimson",
+   "key": "johnny-stimson",
+   "performers": [
+    "johnny-stimson"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:justin-nozuka",
+   "name": "Justin Nozuka",
+   "key": "justin-nozuka",
+   "performers": [
+    "justin-nozuka"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:raine-stern",
+   "name": "Raine Stern",
+   "key": "raine-stern",
+   "performers": [
+    "raine-stern"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ben-rector",
+   "name": "Ben Rector",
+   "key": "ben-rector",
+   "performers": [
+    "ben-rector"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-strike",
+   "name": "The Strike",
+   "key": "the-strike",
+   "performers": [
+    "the-strike"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lindsey-stirling",
+   "name": "Lindsey Stirling",
+   "key": "lindsey-stirling",
+   "performers": [
+    "lindsey-stirling"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:waiting-for-eddie",
+   "name": "Waiting For Eddie",
+   "key": "waiting-for-eddie",
+   "performers": [
+    "waiting-for-eddie"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-back-alley",
+   "name": "The Back Alley",
+   "key": "the-back-alley",
+   "performers": [
+    "the-back-alley"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jason-scott-and-the-high-heat",
+   "name": "Jason Scott & The High Heat",
+   "key": "jason-scott-and-the-high-heat",
+   "performers": [
+    "jason-scott-and-the-high-heat"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jack-wharff-and-the-tobacco-flats",
+   "name": "Jack Wharff & The Tobacco Flats",
+   "key": "jack-wharff-and-the-tobacco-flats",
+   "performers": [
+    "jack-wharff-and-the-tobacco-flats"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:kashus-culpepper",
+   "name": "Kashus Culpepper",
+   "key": "kashus-culpepper",
+   "performers": [
+    "kashus-culpepper"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:yung-gravy",
+   "name": "Yung Gravy",
+   "key": "yung-gravy",
+   "performers": [
+    "yung-gravy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:in-the-know",
+   "name": "In The Know",
+   "key": "in-the-know",
+   "performers": [
+    "in-the-know"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:kb-and-the-dungarees",
+   "name": "KB & The Dungarees",
+   "key": "kb-and-the-dungarees",
+   "performers": [
+    "kb-and-the-dungarees"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:luke-borchelt",
+   "name": "Luke Borchelt",
+   "key": "luke-borchelt",
+   "performers": [
+    "luke-borchelt"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:cooper-ramsey",
+   "name": "Cooper Ramsey",
+   "key": "cooper-ramsey",
+   "performers": [
+    "cooper-ramsey"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:shaylen",
+   "name": "Shaylen",
+   "key": "shaylen",
+   "performers": [
+    "shaylen"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:billy-currington",
+   "name": "Billy Currington",
+   "key": "billy-currington",
+   "performers": [
+    "billy-currington"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:laced",
+   "name": "Laced",
+   "key": "laced",
+   "performers": [
+    "laced"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mike-shane",
+   "name": "Mike Shane",
+   "key": "mike-shane",
+   "performers": [
+    "mike-shane"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:groovy",
+   "name": "Groovy",
+   "key": "groovy",
+   "performers": [
+    "groovy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:eric-bellinger",
+   "name": "Eric Bellinger",
+   "key": "eric-bellinger",
+   "performers": [
+    "eric-bellinger"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-paul-h",
+   "name": "DJ Paul H",
+   "key": "dj-paul-h",
+   "performers": [
+    "dj-paul-h"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:aubrey-marie",
+   "name": "Aubrey Marie",
+   "key": "aubrey-marie",
+   "performers": [
+    "aubrey-marie"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:haley-johnsen",
+   "name": "Haley Johnsen",
+   "key": "haley-johnsen",
+   "performers": [
+    "haley-johnsen"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:odie-leigh",
+   "name": "Odie Leigh",
+   "key": "odie-leigh",
+   "performers": [
+    "odie-leigh"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:claire-martine",
+   "name": "Claire Martine",
+   "key": "claire-martine",
+   "performers": [
+    "claire-martine"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-army-the-navy",
+   "name": "The Army, The Navy",
+   "key": "the-army-the-navy",
+   "performers": [
+    "the-army-the-navy"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:matt-maltese",
+   "name": "Matt Maltese",
+   "key": "matt-maltese",
+   "performers": [
+    "matt-maltese"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ellee-grim",
+   "name": "Ellee Grim",
+   "key": "ellee-grim",
+   "performers": [
+    "ellee-grim"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:pink-halo",
+   "name": "Pink Halo",
+   "key": "pink-halo",
+   "performers": [
+    "pink-halo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:immortal-girlfriend",
+   "name": "Immortal Girlfriend",
+   "key": "immortal-girlfriend",
+   "performers": [
+    "immortal-girlfriend"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:iann-dior",
+   "name": "Iann Dior",
+   "key": "iann-dior",
+   "performers": [
+    "iann-dior"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:good-neighbours",
+   "name": "Good Neighbours",
+   "key": "good-neighbours",
+   "performers": [
+    "good-neighbours"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:generac-power-stage"
+    },
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:artemas",
+   "name": "Artemas",
+   "key": "artemas",
+   "performers": [
+    "artemas"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mighty-ms-erica-and-the-sound-production",
+   "name": "Mighty Ms. Erica And The Sound Production",
+   "key": "mighty-ms-erica-and-the-sound-production",
+   "performers": [
+    "mighty-ms-erica-and-the-sound-production"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:maple-road-blues-band",
+   "name": "Maple Road Blues Band",
+   "key": "maple-road-blues-band",
+   "performers": [
+    "maple-road-blues-band"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:something-to-do",
+   "name": "Something To Do",
+   "key": "something-to-do",
+   "performers": [
+    "something-to-do"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:southbound",
+   "name": "Southbound",
+   "key": "southbound",
+   "performers": [
+    "southbound"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lainey-wilson",
+   "name": "Lainey Wilson",
+   "key": "lainey-wilson",
+   "performers": [
+    "lainey-wilson"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lukas-nelson",
+   "name": "Lukas Nelson",
+   "key": "lukas-nelson",
+   "performers": [
+    "lukas-nelson"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:shane-smith-and-the-saints",
+   "name": "Shane Smith & The Saints",
+   "key": "shane-smith-and-the-saints",
+   "performers": [
+    "shane-smith-and-the-saints"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:willow-hill",
+   "name": "Willow Hill",
+   "key": "willow-hill",
+   "performers": [
+    "willow-hill"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hosts",
+   "name": "HOSTS",
+   "key": "hosts",
+   "performers": [
+    "hosts"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bandits-on-the-run",
+   "name": "Bandits On The Run",
+   "key": "bandits-on-the-run",
+   "performers": [
+    "bandits-on-the-run"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:willy-porter",
+   "name": "Willy Porter",
+   "key": "willy-porter",
+   "performers": [
+    "willy-porter"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-avett-brothers",
+   "name": "The Avett Brothers",
+   "key": "the-avett-brothers",
+   "performers": [
+    "the-avett-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lost-orange-cat",
+   "name": "Lost Orange Cat",
+   "key": "lost-orange-cat",
+   "performers": [
+    "lost-orange-cat"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:brett-newski-and-the-bad-inventions",
+   "name": "Brett Newski & The Bad Inventions",
+   "key": "brett-newski-and-the-bad-inventions",
+   "performers": [
+    "brett-newski-and-the-bad-inventions"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:freddy-jones-band",
+   "name": "Freddy Jones Band",
+   "key": "freddy-jones-band",
+   "performers": [
+    "freddy-jones-band"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:xposed-4heads",
+   "name": "Xposed 4Heads",
+   "key": "xposed-4heads",
+   "performers": [
+    "xposed-4heads"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-producers",
+   "name": "The Producers",
+   "key": "the-producers",
+   "performers": [
+    "the-producers"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:devo",
+   "name": "DEVO",
+   "key": "devo",
+   "performers": [
+    "devo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:avenues",
+   "name": "Avenues",
+   "key": "avenues",
+   "performers": [
+    "avenues"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:be-the-young",
+   "name": "Be The Young",
+   "key": "be-the-young",
+   "performers": [
+    "be-the-young"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:olive-vox",
+   "name": "Olive Vox",
+   "key": "olive-vox",
+   "performers": [
+    "olive-vox"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-summer-set",
+   "name": "The Summer Set",
+   "key": "the-summer-set",
+   "performers": [
+    "the-summer-set"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-maine",
+   "name": "The Maine",
+   "key": "the-maine",
+   "performers": [
+    "the-maine"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mayday-parade",
+   "name": "Mayday Parade",
+   "key": "mayday-parade",
+   "performers": [
+    "mayday-parade"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    },
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-incident",
+   "name": "The Incident",
+   "key": "the-incident",
+   "performers": [
+    "the-incident"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bound-for-branson",
+   "name": "Bound For Branson",
+   "key": "bound-for-branson",
+   "performers": [
+    "bound-for-branson"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:scout-speer",
+   "name": "Scout Speer",
+   "key": "scout-speer",
+   "performers": [
+    "scout-speer"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:cowboy-mouth",
+   "name": "Cowboy Mouth",
+   "key": "cowboy-mouth",
+   "performers": [
+    "cowboy-mouth"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:landon-smith",
+   "name": "Landon Smith",
+   "key": "landon-smith",
+   "performers": [
+    "landon-smith"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lecade",
+   "name": "Lecade",
+   "key": "lecade",
+   "performers": [
+    "lecade"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:gavin-adcock",
+   "name": "Gavin Adcock",
+   "key": "gavin-adcock",
+   "performers": [
+    "gavin-adcock"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:krusher",
+   "name": "Krusher",
+   "key": "krusher",
+   "performers": [
+    "krusher"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    },
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-lightways",
+   "name": "The Lightways",
+   "key": "the-lightways",
+   "performers": [
+    "the-lightways"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:greater-than-human",
+   "name": "Greater Than Human",
+   "key": "greater-than-human",
+   "performers": [
+    "greater-than-human"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:extra",
+   "name": "Extra",
+   "key": "extra",
+   "performers": [
+    "extra"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:blonde",
+   "name": "Blonde",
+   "key": "blonde",
+   "performers": [
+    "blonde"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    },
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:violet-wilder",
+   "name": "Violet Wilder",
+   "key": "violet-wilder",
+   "performers": [
+    "violet-wilder"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:wildered",
+   "name": "Wildered",
+   "key": "wildered",
+   "performers": [
+    "wildered"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tiera-kennedy",
+   "name": "Tiera Kennedy",
+   "key": "tiera-kennedy",
+   "performers": [
+    "tiera-kennedy"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:allison-russell",
+   "name": "Allison Russell",
+   "key": "allison-russell",
+   "performers": [
+    "allison-russell"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-gemini-gilly",
+   "name": "DJ Gemini Gilly",
+   "key": "dj-gemini-gilly",
+   "performers": [
+    "dj-gemini-gilly"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:john-kocher",
+   "name": "John Kocher",
+   "key": "john-kocher",
+   "performers": [
+    "john-kocher"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:neriah",
+   "name": "Neriah",
+   "key": "neriah",
+   "performers": [
+    "neriah"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mike-skill",
+   "name": "Mike Skill",
+   "key": "mike-skill",
+   "performers": [
+    "mike-skill"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lille-venn",
+   "name": "Lille Venn",
+   "key": "lille-venn",
+   "performers": [
+    "lille-venn"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:sofia-camara",
+   "name": "Sofia Camara",
+   "key": "sofia-camara",
+   "performers": [
+    "sofia-camara"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:claire-rosinkranz",
+   "name": "Claire Rosinkranz",
+   "key": "claire-rosinkranz",
+   "performers": [
+    "claire-rosinkranz"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-taxmen",
+   "name": "The Taxmen",
+   "key": "the-taxmen",
+   "performers": [
+    "the-taxmen"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-quilz",
+   "name": "The Quilz",
+   "key": "the-quilz",
+   "performers": [
+    "the-quilz"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:circa-79",
+   "name": "Circa 79",
+   "key": "circa-79",
+   "performers": [
+    "circa-79"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-english-beat",
+   "name": "The English Beat",
+   "key": "the-english-beat",
+   "performers": [
+    "the-english-beat"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-chameleons",
+   "name": "The Chameleons",
+   "key": "the-chameleons",
+   "performers": [
+    "the-chameleons"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-psychedelic-furs",
+   "name": "The Psychedelic Furs",
+   "key": "the-psychedelic-furs",
+   "performers": [
+    "the-psychedelic-furs"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:valley-fox",
+   "name": "Valley Fox",
+   "key": "valley-fox",
+   "performers": [
+    "valley-fox"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:driveway-thriftdwellers",
+   "name": "Driveway Thriftdwellers",
+   "key": "driveway-thriftdwellers",
+   "performers": [
+    "driveway-thriftdwellers"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mike-mangione",
+   "name": "Mike Mangione",
+   "key": "mike-mangione",
+   "performers": [
+    "mike-mangione"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:quadi",
+   "name": "Quadi",
+   "key": "quadi",
+   "performers": [
+    "quadi"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bootjack-road",
+   "name": "Bootjack Road",
+   "key": "bootjack-road",
+   "performers": [
+    "bootjack-road"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-zovo",
+   "name": "DJ Zovo",
+   "key": "dj-zovo",
+   "performers": [
+    "dj-zovo"
+   ],
+   "appearances": [
+    {
+     "day": 4,
+     "stageId": "summerfest-2025:lasso-lounge"
+    },
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-killers",
+   "name": "The Killers",
+   "key": "the-killers",
+   "performers": [
+    "the-killers"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:cold-war-kids",
+   "name": "Cold War Kids",
+   "key": "cold-war-kids",
+   "performers": [
+    "cold-war-kids"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:alley-eyes",
+   "name": "Alley Eyes",
+   "key": "alley-eyes",
+   "performers": [
+    "alley-eyes"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:social-cig",
+   "name": "Social Cig",
+   "key": "social-cig",
+   "performers": [
+    "social-cig"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:walt-disco",
+   "name": "Walt Disco",
+   "key": "walt-disco",
+   "performers": [
+    "walt-disco"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:wishy",
+   "name": "Wishy",
+   "key": "wishy",
+   "performers": [
+    "wishy"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:cake",
+   "name": "CAKE",
+   "key": "cake",
+   "performers": [
+    "cake"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:adam-warner",
+   "name": "Adam Warner",
+   "key": "adam-warner",
+   "performers": [
+    "adam-warner"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hotel-california-a-salute-to-the-eagles",
+   "name": "Hotel California: A Salute To The Eagles",
+   "key": "hotel-california-a-salute-to-the-eagles",
+   "performers": [
+    "hotel-california-a-salute-to-the-eagles"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jo-dee-messina",
+   "name": "Jo Dee Messina",
+   "key": "jo-dee-messina",
+   "performers": [
+    "jo-dee-messina"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:infer-red",
+   "name": "Infer/Red",
+   "key": "infer-red",
+   "performers": [
+    "infer-red"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:cordell-winter",
+   "name": "Cordell Winter",
+   "key": "cordell-winter",
+   "performers": [
+    "cordell-winter"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bad-skin",
+   "name": "Bad Skin",
+   "key": "bad-skin",
+   "performers": [
+    "bad-skin"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:return-to-dust",
+   "name": "Return To Dust",
+   "key": "return-to-dust",
+   "performers": [
+    "return-to-dust"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:local-h",
+   "name": "Local H",
+   "key": "local-h",
+   "performers": [
+    "local-h"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:billy-corgan-and-the-machines-of-god",
+   "name": "Billy Corgan And The Machines Of God",
+   "key": "billy-corgan-and-the-machines-of-god",
+   "performers": [
+    "billy-corgan-and-the-machines-of-god"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:manwolves",
+   "name": "Manwolves",
+   "key": "manwolves",
+   "performers": [
+    "manwolves"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:81355",
+   "name": "81355",
+   "key": "81355",
+   "performers": [
+    "81355"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jungle-baby",
+   "name": "Jungle Baby",
+   "key": "jungle-baby",
+   "performers": [
+    "jungle-baby"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ishdarr",
+   "name": "IshDARR",
+   "key": "ishdarr",
+   "performers": [
+    "ishdarr"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:maf-teeski",
+   "name": "Maf Teeski",
+   "key": "maf-teeski",
+   "performers": [
+    "maf-teeski"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:skrilla",
+   "name": "Skrilla",
+   "key": "skrilla",
+   "performers": [
+    "skrilla"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:1900rugrat",
+   "name": "1900Rugrat",
+   "key": "1900rugrat",
+   "performers": [
+    "1900rugrat"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:offset",
+   "name": "Offset",
+   "key": "offset",
+   "performers": [
+    "offset"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mania",
+   "name": "Mania",
+   "key": "mania",
+   "performers": [
+    "mania"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:exchange",
+   "name": "Exchange",
+   "key": "exchange",
+   "performers": [
+    "exchange"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:moon-pool",
+   "name": "Moon Pool",
+   "key": "moon-pool",
+   "performers": [
+    "moon-pool"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:take-back-the-sun",
+   "name": "Take Back The Sun",
+   "key": "take-back-the-sun",
+   "performers": [
+    "take-back-the-sun"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:no-limit",
+   "name": "No Limit",
+   "key": "no-limit",
+   "performers": [
+    "no-limit"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ladybird",
+   "name": "Ladybird",
+   "key": "ladybird",
+   "performers": [
+    "ladybird"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:chaparelle",
+   "name": "Chaparelle",
+   "key": "chaparelle",
+   "performers": [
+    "chaparelle"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:torres",
+   "name": "TORRES",
+   "key": "torres",
+   "performers": [
+    "torres"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rubblebucket",
+   "name": "Rubblebucket",
+   "key": "rubblebucket",
+   "performers": [
+    "rubblebucket"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bg-good",
+   "name": "BG Good",
+   "key": "bg-good",
+   "performers": [
+    "bg-good"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-noize",
+   "name": "The Noize",
+   "key": "the-noize",
+   "performers": [
+    "the-noize"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hell-on-heels",
+   "name": "Hell On Heels",
+   "key": "hell-on-heels",
+   "performers": [
+    "hell-on-heels"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dauzat-st-marie",
+   "name": "Dauzat St. Marie",
+   "key": "dauzat-st-marie",
+   "performers": [
+    "dauzat-st-marie"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:isabel-dumaa",
+   "name": "Isabel Dumaa",
+   "key": "isabel-dumaa",
+   "performers": [
+    "isabel-dumaa"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:yves-jarvis",
+   "name": "Yves Jarvis",
+   "key": "yves-jarvis",
+   "performers": [
+    "yves-jarvis"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:malcom-todd",
+   "name": "Malcom Todd",
+   "key": "malcom-todd",
+   "performers": [
+    "malcom-todd"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:life-after-5",
+   "name": "Life After 5",
+   "key": "life-after-5",
+   "performers": [
+    "life-after-5"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mood-medication",
+   "name": "Mood Medication",
+   "key": "mood-medication",
+   "performers": [
+    "mood-medication"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:people-r-ugly",
+   "name": "People R Ugly",
+   "key": "people-r-ugly",
+   "performers": [
+    "people-r-ugly"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:showoff",
+   "name": "Showoff",
+   "key": "showoff",
+   "performers": [
+    "showoff"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:plain-white-t-s",
+   "name": "Plain White T’s",
+   "key": "plain-white-t-s",
+   "performers": [
+    "plain-white-t-s"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:generac-power-stage"
+    },
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:motion-city-soundtrack",
+   "name": "Motion City Soundtrack",
+   "key": "motion-city-soundtrack",
+   "performers": [
+    "motion-city-soundtrack"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:frogwater",
+   "name": "Frogwater",
+   "key": "frogwater",
+   "performers": [
+    "frogwater"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-zach-pietrini-band",
+   "name": "The Zach Pietrini Band",
+   "key": "the-zach-pietrini-band",
+   "performers": [
+    "the-zach-pietrini-band"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:kyle-feerick",
+   "name": "Kyle Feerick",
+   "key": "kyle-feerick",
+   "performers": [
+    "kyle-feerick"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-korbel",
+   "name": "DJ Korbel",
+   "key": "dj-korbel",
+   "performers": [
+    "dj-korbel"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:lasso-lounge"
+    },
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:gary-mcadams-band",
+   "name": "Gary McAdams Band",
+   "key": "gary-mcadams-band",
+   "performers": [
+    "gary-mcadams-band"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:chasin-mason",
+   "name": "Chasin’ Mason",
+   "key": "chasin-mason",
+   "performers": [
+    "chasin-mason"
+   ],
+   "appearances": [
+    {
+     "day": 5,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:megan-thee-stallion",
+   "name": "Megan Thee Stallion",
+   "key": "megan-thee-stallion",
+   "performers": [
+    "megan-thee-stallion"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:flo-milli",
+   "name": "Flo Milli",
+   "key": "flo-milli",
+   "performers": [
+    "flo-milli"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:brady-lee-band",
+   "name": "Brady Lee Band",
+   "key": "brady-lee-band",
+   "performers": [
+    "brady-lee-band"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:wire-and-nail",
+   "name": "Wire & Nail",
+   "key": "wire-and-nail",
+   "performers": [
+    "wire-and-nail"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bryan-andrews",
+   "name": "Bryan Andrews",
+   "key": "bryan-andrews",
+   "performers": [
+    "bryan-andrews"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:preston-cooper",
+   "name": "Preston Cooper",
+   "key": "preston-cooper",
+   "performers": [
+    "preston-cooper"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:riley-green",
+   "name": "Riley Green",
+   "key": "riley-green",
+   "performers": [
+    "riley-green"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jason-achilles",
+   "name": "Jason Achilles",
+   "key": "jason-achilles",
+   "performers": [
+    "jason-achilles"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rachel-bochner",
+   "name": "Rachel Bochner",
+   "key": "rachel-bochner",
+   "performers": [
+    "rachel-bochner"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:nicotine-dolls",
+   "name": "Nicotine Dolls",
+   "key": "nicotine-dolls",
+   "performers": [
+    "nicotine-dolls"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:amble",
+   "name": "Amble",
+   "key": "amble",
+   "performers": [
+    "amble"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:zach-seabaugh",
+   "name": "Zach Seabaugh",
+   "key": "zach-seabaugh",
+   "performers": [
+    "zach-seabaugh"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-fray",
+   "name": "The Fray",
+   "key": "the-fray",
+   "performers": [
+    "the-fray"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:berlyn-lloyd-quartet",
+   "name": "Berlyn-Lloyd Quartet",
+   "key": "berlyn-lloyd-quartet",
+   "performers": [
+    "berlyn-lloyd-quartet"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:sugo",
+   "name": "Sugo",
+   "key": "sugo",
+   "performers": [
+    "sugo"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:spyro-gyra",
+   "name": "Spyro Gyra",
+   "key": "spyro-gyra",
+   "performers": [
+    "spyro-gyra"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:molly-tuttle",
+   "name": "Molly Tuttle",
+   "key": "molly-tuttle",
+   "performers": [
+    "molly-tuttle"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:cassandra-lewis",
+   "name": "Cassandra Lewis",
+   "key": "cassandra-lewis",
+   "performers": [
+    "cassandra-lewis"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-mavericks",
+   "name": "The Mavericks",
+   "key": "the-mavericks",
+   "performers": [
+    "the-mavericks"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:fake-dad",
+   "name": "Fake Dad",
+   "key": "fake-dad",
+   "performers": [
+    "fake-dad"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:7000apart",
+   "name": "7000apart",
+   "key": "7000apart",
+   "performers": [
+    "7000apart"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dogpark",
+   "name": "Dogpark",
+   "key": "dogpark",
+   "performers": [
+    "dogpark"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:haffway",
+   "name": "HAFFWAY",
+   "key": "haffway",
+   "performers": [
+    "haffway"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:smallpools",
+   "name": "Smallpools",
+   "key": "smallpools",
+   "performers": [
+    "smallpools"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:young-the-giant",
+   "name": "Young The Giant",
+   "key": "young-the-giant",
+   "performers": [
+    "young-the-giant"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    },
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:orquesta-salsoul",
+   "name": "Orquesta Salsoul",
+   "key": "orquesta-salsoul",
+   "performers": [
+    "orquesta-salsoul"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:junior-rivera-and-his-orchestra",
+   "name": "Junior Rivera And His Orchestra",
+   "key": "junior-rivera-and-his-orchestra",
+   "performers": [
+    "junior-rivera-and-his-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:j-torres",
+   "name": "J Torres",
+   "key": "j-torres",
+   "performers": [
+    "j-torres"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:grupo-mania",
+   "name": "Grupo Mania",
+   "key": "grupo-mania",
+   "performers": [
+    "grupo-mania"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mi-gente-latin-summerset",
+   "name": "Mi Gente Latin Summerset",
+   "key": "mi-gente-latin-summerset",
+   "performers": [
+    "mi-gente-latin-summerset"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:new-constellations",
+   "name": "New Constellations",
+   "key": "new-constellations",
+   "performers": [
+    "new-constellations"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bermuda-search-party",
+   "name": "Bermuda Search Party",
+   "key": "bermuda-search-party",
+   "performers": [
+    "bermuda-search-party"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:paul-cebar-tomorrow-sound",
+   "name": "Paul Cebar Tomorrow Sound",
+   "key": "paul-cebar-tomorrow-sound",
+   "performers": [
+    "paul-cebar-tomorrow-sound"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dumpstaphunk",
+   "name": "Dumpstaphunk",
+   "key": "dumpstaphunk",
+   "performers": [
+    "dumpstaphunk"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-cat-empire",
+   "name": "The Cat Empire",
+   "key": "the-cat-empire",
+   "performers": [
+    "the-cat-empire"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:here-come-the-mummies",
+   "name": "Here Come The Mummies",
+   "key": "here-come-the-mummies",
+   "performers": [
+    "here-come-the-mummies"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:guitars-for-vets",
+   "name": "Guitars For Vets",
+   "key": "guitars-for-vets",
+   "performers": [
+    "guitars-for-vets"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:milwaukee-police-band",
+   "name": "Milwaukee Police Band",
+   "key": "milwaukee-police-band",
+   "performers": [
+    "milwaukee-police-band"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:greater-milwaukee-police-and-fire-pipes-and-drums",
+   "name": "Greater Milwaukee Police & Fire Pipes & Drums",
+   "key": "greater-milwaukee-police-and-fire-pipes-and-drums",
+   "performers": [
+    "greater-milwaukee-police-and-fire-pipes-and-drums"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mt-twins",
+   "name": "MT Twins",
+   "key": "mt-twins",
+   "performers": [
+    "mt-twins"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bloodhound-q50",
+   "name": "BloodHound Q50",
+   "key": "bloodhound-q50",
+   "performers": [
+    "bloodhound-q50"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:chuckyy",
+   "name": "Chuckyy",
+   "key": "chuckyy",
+   "performers": [
+    "chuckyy"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ytb-fatt",
+   "name": "YTB Fatt",
+   "key": "ytb-fatt",
+   "performers": [
+    "ytb-fatt"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bossman-dlow",
+   "name": "BossMan Dlow",
+   "key": "bossman-dlow",
+   "performers": [
+    "bossman-dlow"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:amy-lowe-and-king-katz",
+   "name": "Amy Lowe & King Katz",
+   "key": "amy-lowe-and-king-katz",
+   "performers": [
+    "amy-lowe-and-king-katz"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tall-tall-trees",
+   "name": "Tall Tall Trees",
+   "key": "tall-tall-trees",
+   "performers": [
+    "tall-tall-trees"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:allison-mahal",
+   "name": "Allison Mahal",
+   "key": "allison-mahal",
+   "performers": [
+    "allison-mahal"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:crossfire",
+   "name": "Crossfire",
+   "key": "crossfire",
+   "performers": [
+    "crossfire"
+   ],
+   "appearances": [
+    {
+     "day": 6,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:benson-boone",
+   "name": "Benson Boone",
+   "key": "benson-boone",
+   "performers": [
+    "benson-boone"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bishop-briggs",
+   "name": "Bishop Briggs",
+   "key": "bishop-briggs",
+   "performers": [
+    "bishop-briggs"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:doozey",
+   "name": "Doozey",
+   "key": "doozey",
+   "performers": [
+    "doozey"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bug-moment",
+   "name": "Bug Moment",
+   "key": "bug-moment",
+   "performers": [
+    "bug-moment"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:chapped-lips",
+   "name": "Chapped Lips",
+   "key": "chapped-lips",
+   "performers": [
+    "chapped-lips"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:badflower",
+   "name": "Badflower",
+   "key": "badflower",
+   "performers": [
+    "badflower"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:311",
+   "name": "311",
+   "key": "311",
+   "performers": [
+    "311"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:killing-rapunzel",
+   "name": "Killing Rapunzel",
+   "key": "killing-rapunzel",
+   "performers": [
+    "killing-rapunzel"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:chronic-edge",
+   "name": "Chronic Edge",
+   "key": "chronic-edge",
+   "performers": [
+    "chronic-edge"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:enuff-z-nuff",
+   "name": "Enuff Z’Nuff",
+   "key": "enuff-z-nuff",
+   "performers": [
+    "enuff-z-nuff"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:vixen",
+   "name": "Vixen",
+   "key": "vixen",
+   "performers": [
+    "vixen"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rocket-mafia-ft-rikki-rocket",
+   "name": "Rocket Mafia ft. Rikki Rocket",
+   "key": "rocket-mafia-ft-rikki-rocket",
+   "performers": [
+    "rocket-mafia-ft-rikki-rocket"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:sebastian-bach",
+   "name": "Sebastian Bach",
+   "key": "sebastian-bach",
+   "performers": [
+    "sebastian-bach"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ur-mom",
+   "name": "Ur Mom",
+   "key": "ur-mom",
+   "performers": [
+    "ur-mom"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:oh-geeeze-not-again",
+   "name": "Oh Geeeze, Not Again",
+   "key": "oh-geeeze-not-again",
+   "performers": [
+    "oh-geeeze-not-again"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:phoneboy",
+   "name": "Phoneboy",
+   "key": "phoneboy",
+   "performers": [
+    "phoneboy"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:phantom-planet",
+   "name": "Phantom Planet",
+   "key": "phantom-planet",
+   "performers": [
+    "phantom-planet"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:i-don-t-know-how-but-they-found-me",
+   "name": "I Don’t Know How But They Found Me",
+   "key": "i-don-t-know-how-but-they-found-me",
+   "performers": [
+    "i-don-t-know-how-but-they-found-me"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lovejoy",
+   "name": "Lovejoy",
+   "key": "lovejoy",
+   "performers": [
+    "lovejoy"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:aya",
+   "name": "*aya",
+   "key": "aya",
+   "performers": [
+    "aya"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:klassik",
+   "name": "Klassik",
+   "key": "klassik",
+   "performers": [
+    "klassik"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ray-nitti",
+   "name": "Ray Nitti",
+   "key": "ray-nitti",
+   "performers": [
+    "ray-nitti"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hezdes",
+   "name": "Hezdes",
+   "key": "hezdes",
+   "performers": [
+    "hezdes"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:zeeblast",
+   "name": "Zeeblast",
+   "key": "zeeblast",
+   "performers": [
+    "zeeblast"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:gashi",
+   "name": "GASHI",
+   "key": "gashi",
+   "performers": [
+    "gashi"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ayra-starr",
+   "name": "Ayra Starr",
+   "key": "ayra-starr",
+   "performers": [
+    "ayra-starr"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:petti-hendrix",
+   "name": "Petti Hendrix",
+   "key": "petti-hendrix",
+   "performers": [
+    "petti-hendrix"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-preme",
+   "name": "DJ Preme",
+   "key": "dj-preme",
+   "performers": [
+    "dj-preme"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:midwxst",
+   "name": "Midwxst",
+   "key": "midwxst",
+   "performers": [
+    "midwxst"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:unotheactivist",
+   "name": "UnoTheActivist",
+   "key": "unotheactivist",
+   "performers": [
+    "unotheactivist"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rich-amiri",
+   "name": "Rich Amiri",
+   "key": "rich-amiri",
+   "performers": [
+    "rich-amiri"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hipster-disco",
+   "name": "Hipster Disco",
+   "key": "hipster-disco",
+   "performers": [
+    "hipster-disco"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tangled-lines",
+   "name": "Tangled Lines",
+   "key": "tangled-lines",
+   "performers": [
+    "tangled-lines"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:luke-bower",
+   "name": "Luke Bower",
+   "key": "luke-bower",
+   "performers": [
+    "luke-bower"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:timmy-skelly",
+   "name": "Timmy Skelly",
+   "key": "timmy-skelly",
+   "performers": [
+    "timmy-skelly"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:friko",
+   "name": "Friko",
+   "key": "friko",
+   "performers": [
+    "friko"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hey-nothing",
+   "name": "Hey, Nothing",
+   "key": "hey-nothing",
+   "performers": [
+    "hey-nothing"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    },
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mj-lenderman",
+   "name": "MJ Lenderman",
+   "key": "mj-lenderman",
+   "performers": [
+    "mj-lenderman"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:judson-brown-band",
+   "name": "Judson Brown Band",
+   "key": "judson-brown-band",
+   "performers": [
+    "judson-brown-band"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-playlist",
+   "name": "The Playlist",
+   "key": "the-playlist",
+   "performers": [
+    "the-playlist"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:love-monkeys",
+   "name": "Love Monkeys",
+   "key": "love-monkeys",
+   "performers": [
+    "love-monkeys"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bobby-friss",
+   "name": "Bobby Friss",
+   "key": "bobby-friss",
+   "performers": [
+    "bobby-friss"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:twinsick",
+   "name": "TWINSICK",
+   "key": "twinsick",
+   "performers": [
+    "twinsick"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-group",
+   "name": "The Group",
+   "key": "the-group",
+   "performers": [
+    "the-group"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:breaking-cadence",
+   "name": "Breaking Cadence",
+   "key": "breaking-cadence",
+   "performers": [
+    "breaking-cadence"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-people-brothers-band",
+   "name": "The People Brothers Band",
+   "key": "the-people-brothers-band",
+   "performers": [
+    "the-people-brothers-band"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-aces",
+   "name": "The Aces",
+   "key": "the-aces",
+   "performers": [
+    "the-aces"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:moonbow",
+   "name": "Moonbow",
+   "key": "moonbow",
+   "performers": [
+    "moonbow"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:lasso-lounge"
+    },
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mackenzie-o-brien",
+   "name": "Mackenzie O’Brien",
+   "key": "mackenzie-o-brien",
+   "performers": [
+    "mackenzie-o-brien"
+   ],
+   "appearances": [
+    {
+     "day": 7,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bad-omens",
+   "name": "Bad Omens",
+   "key": "bad-omens",
+   "performers": [
+    "bad-omens"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:we-came-as-romans",
+   "name": "We Came As Romans",
+   "key": "we-came-as-romans",
+   "performers": [
+    "we-came-as-romans"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:spiritbox",
+   "name": "Spiritbox",
+   "key": "spiritbox",
+   "performers": [
+    "spiritbox"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:kitty-soft-paw",
+   "name": "Kitty Soft Paw",
+   "key": "kitty-soft-paw",
+   "performers": [
+    "kitty-soft-paw"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bear-supply",
+   "name": "Bear Supply",
+   "key": "bear-supply",
+   "performers": [
+    "bear-supply"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:cold-sweat-and-the-brew-city-horns",
+   "name": "Cold Sweat & The Brew City Horns",
+   "key": "cold-sweat-and-the-brew-city-horns",
+   "performers": [
+    "cold-sweat-and-the-brew-city-horns"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:platinum",
+   "name": "Platinum",
+   "key": "platinum",
+   "performers": [
+    "platinum"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:chicago",
+   "name": "Chicago",
+   "key": "chicago",
+   "performers": [
+    "chicago"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tommy-odetto",
+   "name": "Tommy Odetto",
+   "key": "tommy-odetto",
+   "performers": [
+    "tommy-odetto"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rico",
+   "name": "Rico!",
+   "key": "rico",
+   "performers": [
+    "rico"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:headley-grange",
+   "name": "Headley Grange",
+   "key": "headley-grange",
+   "performers": [
+    "headley-grange"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hannah-mrozak",
+   "name": "Hannah Mrozak",
+   "key": "hannah-mrozak",
+   "performers": [
+    "hannah-mrozak"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:john-waite",
+   "name": "John Waite",
+   "key": "john-waite",
+   "performers": [
+    "john-waite"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:john-oates",
+   "name": "John Oates",
+   "key": "john-oates",
+   "performers": [
+    "john-oates"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:richard-marx",
+   "name": "Richard Marx",
+   "key": "richard-marx",
+   "performers": [
+    "richard-marx"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:diet-lite",
+   "name": "Diet Lite",
+   "key": "diet-lite",
+   "performers": [
+    "diet-lite"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bad-planning",
+   "name": "Bad Planning",
+   "key": "bad-planning",
+   "performers": [
+    "bad-planning"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:plague-vendor",
+   "name": "Plague Vendor",
+   "key": "plague-vendor",
+   "performers": [
+    "plague-vendor"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-ike-reilly-assassination",
+   "name": "The Ike Reilly Assassination",
+   "key": "the-ike-reilly-assassination",
+   "performers": [
+    "the-ike-reilly-assassination"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bully",
+   "name": "Bully",
+   "key": "bully",
+   "performers": [
+    "bully"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:social-distortion",
+   "name": "Social Distortion",
+   "key": "social-distortion",
+   "performers": [
+    "social-distortion"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:paul-spencer-band",
+   "name": "Paul Spencer Band",
+   "key": "paul-spencer-band",
+   "performers": [
+    "paul-spencer-band"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:esquires-ii",
+   "name": "Esquires II",
+   "key": "esquires-ii",
+   "performers": [
+    "esquires-ii"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:gary-lewis-and-the-playboys",
+   "name": "Gary Lewis & The Playboys",
+   "key": "gary-lewis-and-the-playboys",
+   "performers": [
+    "gary-lewis-and-the-playboys"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:darren-kiely",
+   "name": "Darren Kiely",
+   "key": "darren-kiely",
+   "performers": [
+    "darren-kiely"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:georgie-najar",
+   "name": "Georgie Najar",
+   "key": "georgie-najar",
+   "performers": [
+    "georgie-najar"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:max-mcnown",
+   "name": "Max McNown",
+   "key": "max-mcnown",
+   "performers": [
+    "max-mcnown"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    },
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:alex-warren",
+   "name": "Alex Warren",
+   "key": "alex-warren",
+   "performers": [
+    "alex-warren"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ila-rose",
+   "name": "Ila Rose",
+   "key": "ila-rose",
+   "performers": [
+    "ila-rose"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:brent-bel-and-the-boys",
+   "name": "Brent Bel & The Boys",
+   "key": "brent-bel-and-the-boys",
+   "performers": [
+    "brent-bel-and-the-boys"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tyler-nance",
+   "name": "Tyler Nance",
+   "key": "tyler-nance",
+   "performers": [
+    "tyler-nance"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:midnight-south",
+   "name": "Midnight South",
+   "key": "midnight-south",
+   "performers": [
+    "midnight-south"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tim-gleason",
+   "name": "Tim Gleason",
+   "key": "tim-gleason",
+   "performers": [
+    "tim-gleason"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lanco",
+   "name": "Lanco",
+   "key": "lanco",
+   "performers": [
+    "lanco"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-b-lee",
+   "name": "DJ B-Lee",
+   "key": "dj-b-lee",
+   "performers": [
+    "dj-b-lee"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:capital-soiree",
+   "name": "Capital Soiree",
+   "key": "capital-soiree",
+   "performers": [
+    "capital-soiree"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lunde",
+   "name": "Lunde",
+   "key": "lunde",
+   "performers": [
+    "lunde"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:fuzzysurf",
+   "name": "Fuzzysurf",
+   "key": "fuzzysurf",
+   "performers": [
+    "fuzzysurf"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:everclear",
+   "name": "Everclear",
+   "key": "everclear",
+   "performers": [
+    "everclear"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    },
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tripping-daisy",
+   "name": "Tripping Daisy",
+   "key": "tripping-daisy",
+   "performers": [
+    "tripping-daisy"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:fountains-of-wayne",
+   "name": "Fountains Of Wayne",
+   "key": "fountains-of-wayne",
+   "performers": [
+    "fountains-of-wayne"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:that-90s-band",
+   "name": "That ’90s Band",
+   "key": "that-90s-band",
+   "performers": [
+    "that-90s-band"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:7th-heaven",
+   "name": "7th Heaven",
+   "key": "7th-heaven",
+   "performers": [
+    "7th-heaven"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:little-texas",
+   "name": "Little Texas",
+   "key": "little-texas",
+   "performers": [
+    "little-texas"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:church-of-cash",
+   "name": "Church Of Cash",
+   "key": "church-of-cash",
+   "performers": [
+    "church-of-cash"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:frost-children",
+   "name": "Frost Children",
+   "key": "frost-children",
+   "performers": [
+    "frost-children"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dj-apoc",
+   "name": "DJ APOC",
+   "key": "dj-apoc",
+   "performers": [
+    "dj-apoc"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:lasso-lounge"
+    },
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:gimme-skynyrd",
+   "name": "Gimme Skynyrd",
+   "key": "gimme-skynyrd",
+   "performers": [
+    "gimme-skynyrd"
+   ],
+   "appearances": [
+    {
+     "day": 8,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-lumineers",
+   "name": "The Lumineers",
+   "key": "the-lumineers",
+   "performers": [
+    "the-lumineers"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:hippo-campus",
+   "name": "Hippo Campus",
+   "key": "hippo-campus",
+   "performers": [
+    "hippo-campus"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:american-family-insurance-amphitheater"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:coral-moons",
+   "name": "Coral Moons",
+   "key": "coral-moons",
+   "performers": [
+    "coral-moons"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:sunblinds",
+   "name": "Sunblinds",
+   "key": "sunblinds",
+   "performers": [
+    "sunblinds"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:louie-and-the-flashbombs",
+   "name": "Louie & The Flashbombs",
+   "key": "louie-and-the-flashbombs",
+   "performers": [
+    "louie-and-the-flashbombs"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-gufs",
+   "name": "The Gufs",
+   "key": "the-gufs",
+   "performers": [
+    "the-gufs"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:third-eye-blind",
+   "name": "Third Eye Blind",
+   "key": "third-eye-blind",
+   "performers": [
+    "third-eye-blind"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:bmo-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:would-you-kindly",
+   "name": "Would You Kindly?",
+   "key": "would-you-kindly",
+   "performers": [
+    "would-you-kindly"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:pseutopia",
+   "name": "Pseutopia",
+   "key": "pseutopia",
+   "performers": [
+    "pseutopia"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:drown-the-lifeguard",
+   "name": "Drown The Lifeguard",
+   "key": "drown-the-lifeguard",
+   "performers": [
+    "drown-the-lifeguard"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bloodywood",
+   "name": "Bloodywood",
+   "key": "bloodywood",
+   "performers": [
+    "bloodywood"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:jinjer",
+   "name": "Jinjer",
+   "key": "jinjer",
+   "performers": [
+    "jinjer"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:babymetal",
+   "name": "Babymetal",
+   "key": "babymetal",
+   "performers": [
+    "babymetal"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uline-warehouse-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-crombies",
+   "name": "The Crombies",
+   "key": "the-crombies",
+   "performers": [
+    "the-crombies"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:left-on-sunset",
+   "name": "Left On Sunset",
+   "key": "left-on-sunset",
+   "performers": [
+    "left-on-sunset"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:saxsquatch",
+   "name": "Saxsquatch",
+   "key": "saxsquatch",
+   "performers": [
+    "saxsquatch"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rome",
+   "name": "Rome",
+   "key": "rome",
+   "performers": [
+    "rome"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dirty-heads",
+   "name": "Dirty Heads",
+   "key": "dirty-heads",
+   "performers": [
+    "dirty-heads"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:miller-lite-oasis-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:bob-mittnacht-and-the-crowning-glories",
+   "name": "Bob Mittnacht & The Crowning Glories",
+   "key": "bob-mittnacht-and-the-crowning-glories",
+   "performers": [
+    "bob-mittnacht-and-the-crowning-glories"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:van-jaeger",
+   "name": "Van Jaeger",
+   "key": "van-jaeger",
+   "performers": [
+    "van-jaeger"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:aiden-canfield",
+   "name": "Aiden Canfield",
+   "key": "aiden-canfield",
+   "performers": [
+    "aiden-canfield"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lauren-watkins",
+   "name": "Lauren Watkins",
+   "key": "lauren-watkins",
+   "performers": [
+    "lauren-watkins"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:josh-ross",
+   "name": "Josh Ross",
+   "key": "josh-ross",
+   "performers": [
+    "josh-ross"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    },
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:nate-smith",
+   "name": "Nate Smith",
+   "key": "nate-smith",
+   "performers": [
+    "nate-smith"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:uscellular-connection-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:florentine-opera-company",
+   "name": "Florentine Opera Company",
+   "key": "florentine-opera-company",
+   "performers": [
+    "florentine-opera-company"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:sophie-hunter",
+   "name": "Sophie Hunter",
+   "key": "sophie-hunter",
+   "performers": [
+    "sophie-hunter"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:snow-tha-product",
+   "name": "Snow Tha Product",
+   "key": "snow-tha-product",
+   "performers": [
+    "snow-tha-product"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:aurora-pavilion"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:speed-of-light",
+   "name": "Speed Of Light",
+   "key": "speed-of-light",
+   "performers": [
+    "speed-of-light"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:lines-in-the-sky",
+   "name": "Lines In The Sky",
+   "key": "lines-in-the-sky",
+   "performers": [
+    "lines-in-the-sky"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:rivals",
+   "name": "Rivals",
+   "key": "rivals",
+   "performers": [
+    "rivals"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:archers",
+   "name": "Archers",
+   "key": "archers",
+   "performers": [
+    "archers"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dorothy",
+   "name": "Dorothy",
+   "key": "dorothy",
+   "performers": [
+    "dorothy"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:the-warning",
+   "name": "The Warning",
+   "key": "the-warning",
+   "performers": [
+    "the-warning"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:briggs-and-stratton-big-backyard"
+    },
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:american-family-insurance-house-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:part-time-models",
+   "name": "Part Time Models",
+   "key": "part-time-models",
+   "performers": [
+    "part-time-models"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:paytra",
+   "name": "Paytra",
+   "key": "paytra",
+   "performers": [
+    "paytra"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:ray-rizzy",
+   "name": "Ray Rizzy",
+   "key": "ray-rizzy",
+   "performers": [
+    "ray-rizzy"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:steve-da-stoner",
+   "name": "Steve Da Stoner",
+   "key": "steve-da-stoner",
+   "performers": [
+    "steve-da-stoner"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:414-big-frank",
+   "name": "414 Big Frank",
+   "key": "414-big-frank",
+   "performers": [
+    "414-big-frank"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:certified-trapper",
+   "name": "Certified Trapper",
+   "key": "certified-trapper",
+   "performers": [
+    "certified-trapper"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:310babii",
+   "name": "310babii",
+   "key": "310babii",
+   "performers": [
+    "310babii"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:tee-grizzley",
+   "name": "Tee Grizzley",
+   "key": "tee-grizzley",
+   "performers": [
+    "tee-grizzley"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:generac-power-stage"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:big-al-dorn-and-the-blues-howlers",
+   "name": "Big Al Dorn & The Blues Howlers",
+   "key": "big-al-dorn-and-the-blues-howlers",
+   "performers": [
+    "big-al-dorn-and-the-blues-howlers"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:mattias-thedens",
+   "name": "Mattias Thedens",
+   "key": "mattias-thedens",
+   "performers": [
+    "mattias-thedens"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:dorsten",
+   "name": "Dorsten",
+   "key": "dorsten",
+   "performers": [
+    "dorsten"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:johnsonville-summerville"
+    }
+   ]
+  },
+  {
+   "id": "summerfest-2025:road-crew",
+   "name": "Road Crew",
+   "key": "road-crew",
+   "performers": [
+    "road-crew"
+   ],
+   "appearances": [
+    {
+     "day": 9,
+     "stageId": "summerfest-2025:lasso-lounge"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "milwaukeerecord.com",
+   "url": "https://milwaukeerecord.com/music/hey-heres-the-2025-summerfest-lineup/",
+   "title": "Hey! Here’s the 2025 Summerfest lineup!",
+   "publisher": "Milwaukee Record",
+   "published": "2025-02-12",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "152b187ea5d0327df658deb78b9ab643d78917f09b41ecafb3809eac8837c88e",
+   "bytes": 15424
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://milwaukeerecord.com/music/hey-heres-the-2025-summerfest-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "152b187ea5d0327df658deb78b9ab643d78917f09b41ecafb3809eac8837c88e"
+   }
+  ]
+ }
+}

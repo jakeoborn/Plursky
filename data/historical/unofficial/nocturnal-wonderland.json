@@ -1,0 +1,35 @@
+{
+  "nocturnal-wonderland-2014": {
+    "festivalId": "nocturnal-wonderland",
+    "name": "Nocturnal Wonderland 2014",
+    "year": 2014,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2014-09-05",
+        "Friday"
+      ],
+      [
+        "2014-09-06",
+        "Saturday"
+      ]
+    ]
+  },
+  "nocturnal-wonderland-2010": {
+    "festivalId": "nocturnal-wonderland",
+    "name": "Nocturnal Wonderland 2010",
+    "year": 2010,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2010-09-25",
+        "Saturday"
+      ]
+    ]
+  }
+}

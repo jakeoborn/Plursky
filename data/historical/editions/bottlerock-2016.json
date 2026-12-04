@@ -1,0 +1,1069 @@
+{
+ "id": "bottlerock-2016",
+ "festivalId": "bottlerock",
+ "name": "BottleRock Napa Valley 2016",
+ "year": 2016,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-05-27",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-05-28",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2016-05-29",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bottlerock-2016:stevie-wonder",
+   "name": "Stevie Wonder",
+   "key": "stevie-wonder",
+   "performers": [
+    "stevie-wonder"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:lenny-kravitz",
+   "name": "Lenny Kravitz",
+   "key": "lenny-kravitz",
+   "performers": [
+    "lenny-kravitz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:grouplove",
+   "name": "Grouplove",
+   "key": "grouplove",
+   "performers": [
+    "grouplove"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:michael-franti-and-spearhead",
+   "name": "Michael Franti & Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:cold-war-kids",
+   "name": "Cold War Kids",
+   "key": "cold-war-kids",
+   "performers": [
+    "cold-war-kids"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:andy-grammer",
+   "name": "Andy Grammer",
+   "key": "andy-grammer",
+   "performers": [
+    "andy-grammer"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:buddy-guy",
+   "name": "Buddy Guy",
+   "key": "buddy-guy",
+   "performers": [
+    "buddy-guy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:houndmouth",
+   "name": "Houndmouth",
+   "key": "houndmouth",
+   "performers": [
+    "houndmouth"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-orwells",
+   "name": "The Orwells",
+   "key": "the-orwells",
+   "performers": [
+    "the-orwells"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:kaleo",
+   "name": "Kaleo",
+   "key": "kaleo",
+   "performers": [
+    "kaleo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-white-panda",
+   "name": "The White Panda",
+   "key": "the-white-panda",
+   "performers": [
+    "the-white-panda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:nothing-but-thieves",
+   "name": "Nothing But Thieves",
+   "key": "nothing-but-thieves",
+   "performers": [
+    "nothing-but-thieves"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:particle",
+   "name": "Particle",
+   "key": "particle",
+   "performers": [
+    "particle"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-score",
+   "name": "The Score",
+   "key": "the-score",
+   "performers": [
+    "the-score"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:fantastic-negrito",
+   "name": "Fantastic Negrito",
+   "key": "fantastic-negrito",
+   "performers": [
+    "fantastic-negrito"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:white-sea",
+   "name": "White Sea",
+   "key": "white-sea",
+   "performers": [
+    "white-sea"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:machineheart",
+   "name": "machineheart",
+   "key": "machineheart",
+   "performers": [
+    "machineheart"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:black-pistol-fire",
+   "name": "Black Pistol Fire",
+   "key": "black-pistol-fire",
+   "performers": [
+    "black-pistol-fire"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:bird-dog",
+   "name": "Bird Dog",
+   "key": "bird-dog",
+   "performers": [
+    "bird-dog"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:la-misa-negra",
+   "name": "La Misa Negra",
+   "key": "la-misa-negra",
+   "performers": [
+    "la-misa-negra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:heartwatch",
+   "name": "HEARTWATCH",
+   "key": "heartwatch",
+   "performers": [
+    "heartwatch"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:bey-paule-band",
+   "name": "Bey Paule Band",
+   "key": "bey-paule-band",
+   "performers": [
+    "bey-paule-band"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:grass-child-gypsy",
+   "name": "Grass Child Gypsy",
+   "key": "grass-child-gypsy",
+   "performers": [
+    "grass-child-gypsy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:anadel",
+   "name": "Anadel",
+   "key": "anadel",
+   "performers": [
+    "anadel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:guardian-ghost",
+   "name": "Guardian Ghost",
+   "key": "guardian-ghost",
+   "performers": [
+    "guardian-ghost"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-deadlies",
+   "name": "The Deadlies",
+   "key": "the-deadlies",
+   "performers": [
+    "the-deadlies"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:florence-the-machine",
+   "name": "Florence + The Machine",
+   "key": "florence-the-machine",
+   "performers": [
+    "florence-the-machine"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:death-cab-for-cutie",
+   "name": "Death Cab For Cutie",
+   "key": "death-cab-for-cutie",
+   "performers": [
+    "death-cab-for-cutie"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:walk-the-moon",
+   "name": "Walk The Moon",
+   "key": "walk-the-moon",
+   "performers": [
+    "walk-the-moon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:ziggy-marley",
+   "name": "Ziggy Marley",
+   "key": "ziggy-marley",
+   "performers": [
+    "ziggy-marley"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:iration",
+   "name": "Iration",
+   "key": "iration",
+   "performers": [
+    "iration"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:atlas-genius",
+   "name": "Atlas Genius",
+   "key": "atlas-genius",
+   "performers": [
+    "atlas-genius"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-struts",
+   "name": "The Struts",
+   "key": "the-struts",
+   "performers": [
+    "the-struts"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-pharcyde",
+   "name": "The Pharcyde",
+   "key": "the-pharcyde",
+   "performers": [
+    "the-pharcyde"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-joy-formidable",
+   "name": "The Joy Formidable",
+   "key": "the-joy-formidable",
+   "performers": [
+    "the-joy-formidable"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:alina-baraz",
+   "name": "Alina Baraz",
+   "key": "alina-baraz",
+   "performers": [
+    "alina-baraz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:san-fermin",
+   "name": "San Fermin",
+   "key": "san-fermin",
+   "performers": [
+    "san-fermin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:monophonics",
+   "name": "Monophonics",
+   "key": "monophonics",
+   "performers": [
+    "monophonics"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:mike-stud",
+   "name": "Mike Stud",
+   "key": "mike-stud",
+   "performers": [
+    "mike-stud"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:son-little",
+   "name": "Son Little",
+   "key": "son-little",
+   "performers": [
+    "son-little"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:until-the-ribbon-breaks",
+   "name": "Until The Ribbon Breaks",
+   "key": "until-the-ribbon-breaks",
+   "performers": [
+    "until-the-ribbon-breaks"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:rose-s-pawn-shop",
+   "name": "Rose’s Pawn Shop",
+   "key": "rose-s-pawn-shop",
+   "performers": [
+    "rose-s-pawn-shop"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:new-beat-fund",
+   "name": "New Beat Fund",
+   "key": "new-beat-fund",
+   "performers": [
+    "new-beat-fund"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:moonalice",
+   "name": "Moonalice",
+   "key": "moonalice",
+   "performers": [
+    "moonalice"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:x-alfonso",
+   "name": "X Alfonso",
+   "key": "x-alfonso",
+   "performers": [
+    "x-alfonso"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:panic-is-perfect",
+   "name": "Panic Is Perfect",
+   "key": "panic-is-perfect",
+   "performers": [
+    "panic-is-perfect"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:diego-s-umbrella",
+   "name": "Diego’s Umbrella",
+   "key": "diego-s-umbrella",
+   "performers": [
+    "diego-s-umbrella"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:strangers-you-know",
+   "name": "Strangers You Know",
+   "key": "strangers-you-know",
+   "performers": [
+    "strangers-you-know"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:silverado-pickups",
+   "name": "Silverado Pickups",
+   "key": "silverado-pickups",
+   "performers": [
+    "silverado-pickups"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-iron-heart",
+   "name": "The Iron Heart",
+   "key": "the-iron-heart",
+   "performers": [
+    "the-iron-heart"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:92-south",
+   "name": "92 South",
+   "key": "92-south",
+   "performers": [
+    "92-south"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:red-hot-chili-peppers",
+   "name": "Red Hot Chili Peppers",
+   "key": "red-hot-chili-peppers",
+   "performers": [
+    "red-hot-chili-peppers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-lumineers",
+   "name": "The Lumineers",
+   "key": "the-lumineers",
+   "performers": [
+    "the-lumineers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:rodrigo-y-gabriela",
+   "name": "Rodrigo y Gabriela",
+   "key": "rodrigo-y-gabriela",
+   "performers": [
+    "rodrigo-y-gabriela"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:gogol-bordello",
+   "name": "Gogol Bordello",
+   "key": "gogol-bordello",
+   "performers": [
+    "gogol-bordello"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:x-ambassadors",
+   "name": "X Ambassadors",
+   "key": "x-ambassadors",
+   "performers": [
+    "x-ambassadors"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:misterwives",
+   "name": "MisterWives",
+   "key": "misterwives",
+   "performers": [
+    "misterwives"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:andrew-mcmahon-in-the-wilderness",
+   "name": "Andrew McMahon In The Wilderness",
+   "key": "andrew-mcmahon-in-the-wilderness",
+   "performers": [
+    "andrew-mcmahon-in-the-wilderness"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:shovels-and-rope",
+   "name": "Shovels & Rope",
+   "key": "shovels-and-rope",
+   "performers": [
+    "shovels-and-rope"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:coleman-hell",
+   "name": "Coleman Hell",
+   "key": "coleman-hell",
+   "performers": [
+    "coleman-hell"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:ozomatli",
+   "name": "Ozomatli",
+   "key": "ozomatli",
+   "performers": [
+    "ozomatli"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:jamestown-revival",
+   "name": "Jamestown Revival",
+   "key": "jamestown-revival",
+   "performers": [
+    "jamestown-revival"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-suffers",
+   "name": "The Suffers",
+   "key": "the-suffers",
+   "performers": [
+    "the-suffers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:langhorne-slim-and-the-law",
+   "name": "Langhorne Slim & The Law",
+   "key": "langhorne-slim-and-the-law",
+   "performers": [
+    "langhorne-slim-and-the-law"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:pimps-of-joytime",
+   "name": "Pimps of Joytime",
+   "key": "pimps-of-joytime",
+   "performers": [
+    "pimps-of-joytime"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:waters",
+   "name": "WATERS",
+   "key": "waters",
+   "performers": [
+    "waters"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:deap-vally",
+   "name": "Deap Vally",
+   "key": "deap-vally",
+   "performers": [
+    "deap-vally"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:jamie-n-commons",
+   "name": "Jamie N Commons",
+   "key": "jamie-n-commons",
+   "performers": [
+    "jamie-n-commons"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:greg-holden",
+   "name": "Greg Holden",
+   "key": "greg-holden",
+   "performers": [
+    "greg-holden"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:soak",
+   "name": "SOAK",
+   "key": "soak",
+   "performers": [
+    "soak"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:secret-weapons",
+   "name": "Secret Weapons",
+   "key": "secret-weapons",
+   "performers": [
+    "secret-weapons"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-moth-and-the-flame",
+   "name": "The Moth & The Flame",
+   "key": "the-moth-and-the-flame",
+   "performers": [
+    "the-moth-and-the-flame"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:ivan-and-alyosha",
+   "name": "Ivan & Alyosha",
+   "key": "ivan-and-alyosha",
+   "performers": [
+    "ivan-and-alyosha"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:dangermaker",
+   "name": "Dangermaker",
+   "key": "dangermaker",
+   "performers": [
+    "dangermaker"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:taxes",
+   "name": "Taxes",
+   "key": "taxes",
+   "performers": [
+    "taxes"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:the-helmets",
+   "name": "The HELMETS",
+   "key": "the-helmets",
+   "performers": [
+    "the-helmets"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:royal-jelly-jive",
+   "name": "Royal Jelly Jive",
+   "key": "royal-jelly-jive",
+   "performers": [
+    "royal-jelly-jive"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bottlerock-2016:napa-valley-youth-symphony",
+   "name": "Napa Valley Youth Symphony",
+   "key": "napa-valley-youth-symphony",
+   "performers": [
+    "napa-valley-youth-symphony"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "billboard.com",
+   "url": "https://www.billboard.com/music/music-news/bottlerock-napa-valley-daily-lineup-revealed-6859492/",
+   "title": "BottleRock Napa Valley Daily Lineup Revealed",
+   "publisher": "Billboard",
+   "published": "2016-02-01",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "0b5eaf4724e860be1882e0d04c1c028a55eeead6db82095290f2e5da4939cd51",
+   "bytes": 1975
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.billboard.com/music/music-news/bottlerock-napa-valley-daily-lineup-revealed-6859492/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "0b5eaf4724e860be1882e0d04c1c028a55eeead6db82095290f2e5da4939cd51"
+   }
+  ]
+ }
+}

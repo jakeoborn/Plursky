@@ -3,7 +3,7 @@
 // excluded with a reason, the identity rules hold on the cases that defined
 // them, review rows are flagged and never guessed, and the generated files
 // are current. No network.
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { build, parseBilling, keyOf, indexStages } from './build-artist-registry.mjs';
 import { undatedOwnPost } from './historical/lib.mjs';
 
@@ -224,6 +224,21 @@ const out = build();
   check(lasership && lasership.kind === 'project' && lasership.parents.includes('levity'), `Lasership is not Levity's project: ${JSON.stringify(lasership)}`);
   const cl = billings.find(b => /Cloonee/i.test(b.printed) && b.source === 'live');
   check(cl && cl.closing !== null && cl.date, `control: a timed live billing has no closing flag or date: ${JSON.stringify(cl)}`);
+}
+
+// ── A live 2026 dataset is credited once ─────────────────────────────────
+// A live_dataset edition (data/historical) copies a 2026 dataset the app
+// still carries; while that dataset is live its rows are read as live rows,
+// so the copy's sets are not read again.
+{
+  const H = new URL('../data/historical/editions/', import.meta.url);
+  const copies = readdirSync(H).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(new URL(f, H), 'utf8')))
+    .filter(e => e.provenance?.extractionMethod === 'live_dataset');
+  for (const e of copies) {
+    const rid = e.provenance.dataset.registryId;
+    check(!out.rows.some(r => r.source === 'edition' && r.festivalId === e.id), `${e.id}: its sets are credited again beside the live ${rid} rows`);
+    check(out.rows.some(r => r.source === 'live' && r.festivalId === rid), `control: the live ${rid} rows are read (else ${e.id} is credited nowhere)`);
+  }
 }
 
 // ── Every archived set carries its source's date ─────────────────────────

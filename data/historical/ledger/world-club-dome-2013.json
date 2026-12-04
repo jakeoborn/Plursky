@@ -1,0 +1,39 @@
+{
+  "id": "world-club-dome-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dance-charts.de",
+    "url": "https://www.dance-charts.de/201306071885/world-music-dome-09062013-frankfurt",
+    "title": "World Music Dome - 09.06.2013 Frankfurt",
+    "publisher": "Dance-Charts",
+    "published": "2013-06-07",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "cde17530c09219ae935df9907efdcdd50c3ecd1334c19d78c77a296aa9b0512e",
+    "bytes": 1165
+  },
+  "printed": {
+    "days": {
+      "1": "Sonntag den 09.06.2013"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "world-club-dome",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-06-09..2013-06-09",
+    "evidence": "https://www.journal-frankfurt.de/journal_news/stadtleben-2/Big-City-Beats-World-Music-Dome-25000-Menschen-tanzten-18907.html",
+    "published": "2013-06-11"
+  },
+  "note": "A preview two days before the one-day first edition, then called the BigCityBeats World Music Dome; it names the 13 headline acts of about 100 DJs (\"uvm.\").",
+  "verified": {
+    "billings": 13,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "tomorrowland-winter-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/tomorrowland-winter-fest-2025",
+    "title": "Tomorrowland Winter 2025 Lineup - Mar 15 - 22, 2025",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "4fe8668129dd59595b6384df3f85961d10de5ad9f600af13130a6204d20c7ffa",
+    "bytes": 2778
+  },
+  "printed": {
+    "days": {
+      "1": "Mar 15, 2025",
+      "2": "Mar 16, 2025",
+      "3": "Mar 17, 2025",
+      "4": "Mar 18, 2025",
+      "5": "Mar 19, 2025",
+      "6": "Mar 20, 2025",
+      "7": "Mar 21, 2025"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland-winter",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-03-15..2025-03-22",
+    "evidence": "https://www.presences-grenoble.fr/actualites-loisirs-grenoble/tomorrowland-enflamme-l-oisans.htm",
+    "published": "2025-03-28"
+  },
+  "note": "JamBase's festival listing page, which prints the lineup date by date for 15 to 21 March; it lists nothing for the closing day, 22 March, and b2b pairings are shown as separate names. The page carries no publication date.",
+  "emptyDays": [
+    "2025-03-22"
+  ],
+  "verified": {
+    "billings": 119,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

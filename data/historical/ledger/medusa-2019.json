@@ -1,0 +1,43 @@
+{
+  "id": "medusa-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "lasprovincias.es",
+    "url": "https://www.lasprovincias.es/culturas/musica/cartel-medusa-2019-20190807165657-nt.html",
+    "title": "Cartel Medusa 2019: horarios por escenarios y quien actúa en Cullera",
+    "publisher": "Las Provincias",
+    "published": "2019-08-07",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ad7e2fc34387555bd77a2a62a7e39ea481f14e694a4b16aad38c6280d41ce688",
+    "bytes": 5740
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "medusa",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-08-09..2019-08-11",
+    "evidence": "https://www.europapress.es/comunitat-valenciana/noticia-medusa-deja-impacto-mas-25-millones-euros-cullera-20190812144503.html",
+    "published": "2019-08-12"
+  },
+  "note": "Las Provincias article printing the timetable of the five stages for the three main days, as published on 7 August 2019; the day blocks carry no day names, so acts are listed by stage without days, and set times are not recorded. Warm-up slots and opening and closing ceremonies are left out, and acts joined by + are listed separately.",
+  "verified": {
+    "billings": 119,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Queen's Castle",
+    "Resonance",
+    "Symphony",
+    "Medusa Beach",
+    "Rainbow"
+  ],
+  "dropped": []
+}

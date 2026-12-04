@@ -1,0 +1,777 @@
+{
+ "id": "das-energi-2025",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2025",
+ "year": 2025,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-08-08",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2025-08-09",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "das-energi-2025:fransis-derelle",
+   "name": "Fransis Derelle",
+   "key": "fransis-derelle",
+   "performers": [
+    "fransis-derelle"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:alleycvt",
+   "name": "ALLEYCVT",
+   "key": "alleycvt",
+   "performers": [
+    "alleycvt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:andrew-bayer",
+   "name": "Andrew Bayer",
+   "key": "andrew-bayer",
+   "performers": [
+    "andrew-bayer"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:barely-alive",
+   "name": "Barely Alive",
+   "key": "barely-alive",
+   "performers": [
+    "barely-alive"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:charles-d",
+   "name": "Charles D",
+   "key": "charles-d",
+   "performers": [
+    "charles-d"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:chibs",
+   "name": "Chibs",
+   "key": "chibs",
+   "performers": [
+    "chibs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:subfiltronik",
+   "name": "Subfiltronik",
+   "key": "subfiltronik",
+   "performers": [
+    "subfiltronik"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:decadon",
+   "name": "Decadon",
+   "key": "decadon",
+   "performers": [
+    "decadon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:hi-lo",
+   "name": "Hi Lo",
+   "key": "hi-lo",
+   "performers": [
+    "hi-lo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:infekt",
+   "name": "INFEKT",
+   "key": "infekt",
+   "performers": [
+    "infekt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:isoxo",
+   "name": "ISOxo",
+   "key": "isoxo",
+   "performers": [
+    "isoxo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:kream",
+   "name": "KREAM",
+   "key": "kream",
+   "performers": [
+    "kream"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:malaa",
+   "name": "Malaa",
+   "key": "malaa",
+   "performers": [
+    "malaa"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:myla",
+   "name": "Myla",
+   "key": "myla",
+   "performers": [
+    "myla"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:og-nixin",
+   "name": "OG Nixin",
+   "key": "og-nixin",
+   "performers": [
+    "og-nixin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:benda",
+   "name": "Benda",
+   "key": "benda",
+   "performers": [
+    "benda"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:peekaboo",
+   "name": "Peekaboo",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:reaper",
+   "name": "Reaper",
+   "key": "reaper",
+   "performers": [
+    "reaper"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:usaybflow",
+   "name": "Usaybflow",
+   "key": "usaybflow",
+   "performers": [
+    "usaybflow"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:derksta",
+   "name": "Derksta",
+   "key": "derksta",
+   "performers": [
+    "derksta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:dismember",
+   "name": "Dismember",
+   "key": "dismember",
+   "performers": [
+    "dismember"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:parker-andriese",
+   "name": "Parker Andriese",
+   "key": "parker-andriese",
+   "performers": [
+    "parker-andriese"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:jordan-zundel",
+   "name": "Jordan Zundel",
+   "key": "jordan-zundel",
+   "performers": [
+    "jordan-zundel"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:pretty-sweet",
+   "name": "Pretty Sweet",
+   "key": "pretty-sweet",
+   "performers": [
+    "pretty-sweet"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:armanni-reign",
+   "name": "Armanni Reign",
+   "key": "armanni-reign",
+   "performers": [
+    "armanni-reign"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:blossom",
+   "name": "Blossom",
+   "key": "blossom",
+   "performers": [
+    "blossom"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:celestial-void",
+   "name": "Celestial Void",
+   "key": "celestial-void",
+   "performers": [
+    "celestial-void"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:vndetta",
+   "name": "VNDETTA",
+   "key": "vndetta",
+   "performers": [
+    "vndetta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
+   "performers": [
+    "dieselboy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:vegas",
+   "name": "Vegas",
+   "key": "vegas",
+   "performers": [
+    "vegas"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:fury-and-mc-dino",
+   "name": "Fury & MC Dino",
+   "key": "fury-and-mc-dino",
+   "performers": [
+    "fury-and-mc-dino"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:grafix",
+   "name": "Grafix",
+   "key": "grafix",
+   "performers": [
+    "grafix"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:it-s-murph",
+   "name": "it's murph",
+   "key": "it-s-murph",
+   "performers": [
+    "it-s-murph"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:justin-hawkes",
+   "name": "Justin Hawkes",
+   "key": "justin-hawkes",
+   "performers": [
+    "justin-hawkes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:last-heroes",
+   "name": "Last Heroes",
+   "key": "last-heroes",
+   "performers": [
+    "last-heroes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:viperactive",
+   "name": "Viperactive",
+   "key": "viperactive",
+   "performers": [
+    "viperactive"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:nurko",
+   "name": "Nurko",
+   "key": "nurko",
+   "performers": [
+    "nurko"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:rommii",
+   "name": "ROMMII",
+   "key": "rommii",
+   "performers": [
+    "rommii"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:sigma",
+   "name": "Sigma",
+   "key": "sigma",
+   "performers": [
+    "sigma"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:wuki",
+   "name": "Wuki",
+   "key": "wuki",
+   "performers": [
+    "wuki"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:ambience",
+   "name": "Ambience",
+   "key": "ambience",
+   "performers": [
+    "ambience"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:neon-drip",
+   "name": "Neon Drip",
+   "key": "neon-drip",
+   "performers": [
+    "neon-drip"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:min8man",
+   "name": "Min8man",
+   "key": "min8man",
+   "performers": [
+    "min8man"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:mumble",
+   "name": "Mumble",
+   "key": "mumble",
+   "performers": [
+    "mumble"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:nate-lowpass",
+   "name": "Nate Lowpass",
+   "key": "nate-lowpass",
+   "performers": [
+    "nate-lowpass"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:loki",
+   "name": "Loki",
+   "key": "loki",
+   "performers": [
+    "loki"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:mitch",
+   "name": "(Mitch)",
+   "key": "mitch",
+   "performers": [
+    "mitch"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2025:sl-steez",
+   "name": "SL Steez",
+   "key": "sl-steez",
+   "performers": [
+    "sl-steez"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/das-energi-2025",
+   "title": "Das Energi 2025 Lineup - Aug 8 - 9, 2025",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "dd12a4035270c80bed4097740ad1cdf721de4ef5be3d39f9f7dddb3bb3912b28",
+   "bytes": 1163
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/das-energi-2025",
+    "fetchedAt": "2026-12-02",
+    "sha256": "dd12a4035270c80bed4097740ad1cdf721de4ef5be3d39f9f7dddb3bb3912b28"
+   }
+  ]
+ }
+}

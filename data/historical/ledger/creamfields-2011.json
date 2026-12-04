@@ -1,0 +1,59 @@
+{
+  "id": "creamfields-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/List_of_Creamfields_line-ups",
+    "title": "List of Creamfields line-ups",
+    "publisher": "Wikipedia",
+    "published": "2025-04-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "693c35dfa8fb4a88872e50892c8f163b0c66fdf640807b094621acb6df6e8379",
+    "bytes": 3355
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday",
+      "2": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-08-27..2011-08-28",
+    "evidence": "https://www.warrington-worldwide.co.uk/2011/08/31/38-arrested-at-festival-in-the-mud/",
+    "published": "2011-08-31"
+  },
+  "note": "Wikipedia's stage-by-stage table for 2011, citing NME and Resident Advisor; the page's other years are trimmed from the saved text. Billing notes such as \"(UK Festival Exclusive)\" and \"Special Guest:\" are left off the names, percussion and saxophone accompanists are not listed, and a lone \"Alan\" at the end of Sunday's North Stage cell is left out as unreadable.",
+  "verified": {
+    "billings": 152,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "North Stage",
+    "Clublife Stage",
+    "Paul Van Dyk Presents Evolution",
+    "Pryda Friends",
+    "Size Matters",
+    "Annie Mac Presents",
+    "BBC Radio 1 Xtra",
+    "Strongbow ‘The Graft & The Glory'",
+    "Mixmag Future Heroes",
+    "Jäger Rock Truck",
+    "Hed Kandi Hospitality",
+    "South Stage",
+    "Swedish House Mafia",
+    "Cream",
+    "Mixmag Presents Cocoon",
+    "Super You&Me",
+    "Goodgreef Xtra-Hard",
+    "Residents Arena"
+  ],
+  "dropped": []
+}

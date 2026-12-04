@@ -1,0 +1,37 @@
+{
+  "id": "summerfest-2012",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "broadwayworld.com",
+    "url": "https://www.broadwayworld.com/milwaukee/article/Summerfest-Announces-Partial-List-of-Grounds-Stage-Headliners-Gavin-DeGraw-MUTEMATH-and-More-20120322",
+    "title": "Summerfest Announces Partial List of Grounds Stage Headliners: Gavin DeGraw, MUTEMATH and More",
+    "publisher": "BroadwayWorld",
+    "published": "2012-03-22",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d2c2c6d295ef0af64ade5a4871443d292e7b859b1939aaab50c4fc152c850904",
+    "bytes": 3330
+  },
+  "printed": {
+    "days": {}
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "summerfest",
+    "year": 2012,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2012-06-27..2012-07-08",
+    "evidence": "https://www.broadwayworld.com/milwaukee/article/Summerfest-Announces-Partial-List-of-Grounds-Stage-Headliners-Gavin-DeGraw-MUTEMATH-and-More-20120322",
+    "published": "2012-03-22"
+  },
+  "note": "Headliners only: the first batch of grounds stage headliners announced on 22 March 2012; later headliners, the Marcus Amphitheater shows and smaller acts are not listed. Undated: the article gives no day for any act, and the run has a planned off day on 2 July in the middle, which a dated edition cannot carry. Names are as printed (\"Head and the Heart\").",
+  "verified": {
+    "billings": 24,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

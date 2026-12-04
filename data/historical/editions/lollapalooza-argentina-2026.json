@@ -1,0 +1,1080 @@
+{
+ "id": "lollapalooza-argentina-2026",
+ "festivalId": "lollapalooza-argentina",
+ "name": "Lollapalooza Argentina 2026",
+ "year": 2026,
+ "timezone": "America/Argentina/Buenos_Aires",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-03-13",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-03-14",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-03-15",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lollapalooza-argentina-2026:flow-stage",
+   "name": "Flow Stage"
+  },
+  {
+   "id": "lollapalooza-argentina-2026:samsung-stage",
+   "name": "Samsung Stage"
+  },
+  {
+   "id": "lollapalooza-argentina-2026:alternative-stage",
+   "name": "Alternative Stage"
+  },
+  {
+   "id": "lollapalooza-argentina-2026:perry-s-stage",
+   "name": "Perry’s Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lollapalooza-argentina-2026:tiger-mood",
+   "name": "Tiger Mood",
+   "key": "tiger-mood",
+   "performers": [
+    "tiger-mood"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:judeline",
+   "name": "Judeline",
+   "key": "judeline",
+   "performers": [
+    "judeline"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:djo",
+   "name": "Djo",
+   "key": "djo",
+   "performers": [
+    "djo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:turnstile",
+   "name": "Turnstile",
+   "key": "turnstile",
+   "performers": [
+    "turnstile"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:tyler-the-creator",
+   "name": "Tyler, The Creator",
+   "key": "tyler-the-creator",
+   "performers": [
+    "tyler-the-creator"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:joaquina",
+   "name": "Joaquina",
+   "key": "joaquina",
+   "performers": [
+    "joaquina"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:lany",
+   "name": "Lany",
+   "key": "lany",
+   "performers": [
+    "lany"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:marina",
+   "name": "Marina",
+   "key": "marina",
+   "performers": [
+    "marina"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:addison-rae",
+   "name": "Addison Rae",
+   "key": "addison-rae",
+   "performers": [
+    "addison-rae"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:chappell-roan",
+   "name": "Chappell Roan",
+   "key": "chappell-roan",
+   "performers": [
+    "chappell-roan"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:143leti",
+   "name": "143Leti",
+   "key": "143leti",
+   "performers": [
+    "143leti"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:yami-safdie",
+   "name": "Yami Safdie",
+   "key": "yami-safdie",
+   "performers": [
+    "yami-safdie"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:blood-orange",
+   "name": "Blood Orange",
+   "key": "blood-orange",
+   "performers": [
+    "blood-orange"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:doechii",
+   "name": "Doechii",
+   "key": "doechii",
+   "performers": [
+    "doechii"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:sabrina-carpenter",
+   "name": "Sabrina Carpenter",
+   "key": "sabrina-carpenter",
+   "performers": [
+    "sabrina-carpenter"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:flow-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:mora-fisz",
+   "name": "Mora Fisz",
+   "key": "mora-fisz",
+   "performers": [
+    "mora-fisz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:guitarrica-delafuente",
+   "name": "Guitarrica Delafuente",
+   "key": "guitarrica-delafuente",
+   "performers": [
+    "guitarrica-delafuente"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:royel-otis",
+   "name": "Royel Otis",
+   "key": "royel-otis",
+   "performers": [
+    "royel-otis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:katseye",
+   "name": "Katseye",
+   "key": "katseye",
+   "performers": [
+    "katseye"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:lorde",
+   "name": "Lorde",
+   "key": "lorde",
+   "performers": [
+    "lorde"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:tobika",
+   "name": "Tobika",
+   "key": "tobika",
+   "performers": [
+    "tobika"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:nasa-histoires",
+   "name": "Nasa Histoires",
+   "key": "nasa-histoires",
+   "performers": [
+    "nasa-histoires"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:angela-torres",
+   "name": "Angela Torres",
+   "key": "angela-torres",
+   "performers": [
+    "angela-torres"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:paulo-londra",
+   "name": "Paulo Londra",
+   "key": "paulo-londra",
+   "performers": [
+    "paulo-londra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:lewis-capaldi",
+   "name": "Lewis Capaldi",
+   "key": "lewis-capaldi",
+   "performers": [
+    "lewis-capaldi"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:reybruja",
+   "name": "Reybruja",
+   "key": "reybruja",
+   "performers": [
+    "reybruja"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:massacre",
+   "name": "Massacre",
+   "key": "massacre",
+   "performers": [
+    "massacre"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:viagra-boys",
+   "name": "Viagra Boys",
+   "key": "viagra-boys",
+   "performers": [
+    "viagra-boys"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:interpol",
+   "name": "Interpol",
+   "key": "interpol",
+   "performers": [
+    "interpol"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:deftones",
+   "name": "Deftones",
+   "key": "deftones",
+   "performers": [
+    "deftones"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:kygo",
+   "name": "Kygo",
+   "key": "kygo",
+   "performers": [
+    "kygo"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:samsung-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:spaghetti-western",
+   "name": "Spaghetti Western",
+   "key": "spaghetti-western",
+   "performers": [
+    "spaghetti-western"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:militares-del-climax",
+   "name": "Militares del Clímax",
+   "key": "militares-del-climax",
+   "performers": [
+    "militares-del-climax"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:balu-brigada",
+   "name": "Balu Brigada",
+   "key": "balu-brigada",
+   "performers": [
+    "balu-brigada"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:danny-ocean",
+   "name": "Danny Ocean",
+   "key": "danny-ocean",
+   "performers": [
+    "danny-ocean"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:turf",
+   "name": "Turf",
+   "key": "turf",
+   "performers": [
+    "turf"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:martein",
+   "name": "Martein",
+   "key": "martein",
+   "performers": [
+    "martein"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:tim",
+   "name": "Timø",
+   "key": "tim",
+   "performers": [
+    "tim"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:soledad",
+   "name": "Soledad",
+   "key": "soledad",
+   "performers": [
+    "soledad"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:tv-girl",
+   "name": "TV Girl",
+   "key": "tv-girl",
+   "performers": [
+    "tv-girl"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:riize",
+   "name": "Riize",
+   "key": "riize",
+   "performers": [
+    "riize"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:ryan",
+   "name": "Ryan",
+   "key": "ryan",
+   "performers": [
+    "ryan"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:the-warning",
+   "name": "The Warning",
+   "key": "the-warning",
+   "performers": [
+    "the-warning"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:ruel",
+   "name": "Ruel",
+   "key": "ruel",
+   "performers": [
+    "ruel"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:men-i-trust",
+   "name": "Men I Trust",
+   "key": "men-i-trust",
+   "performers": [
+    "men-i-trust"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:ratones-paranoicos",
+   "name": "Ratones Paranoicos",
+   "key": "ratones-paranoicos",
+   "performers": [
+    "ratones-paranoicos"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:alternative-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:jero-jones",
+   "name": "Jero Jones",
+   "key": "jero-jones",
+   "performers": [
+    "jero-jones"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:victoria-whynot",
+   "name": "Victoria Whynot",
+   "key": "victoria-whynot",
+   "performers": [
+    "victoria-whynot"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:little-boogie",
+   "name": "Little Boogie",
+   "key": "little-boogie",
+   "performers": [
+    "little-boogie"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:zell",
+   "name": "Zell",
+   "key": "zell",
+   "performers": [
+    "zell"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:easykid",
+   "name": "Easykid",
+   "key": "easykid",
+   "performers": [
+    "easykid"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:gordo",
+   "name": "Gordo",
+   "key": "gordo",
+   "performers": [
+    "gordo"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:r-z",
+   "name": "RØZ",
+   "key": "r-z",
+   "performers": [
+    "r-z"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:yosuke-yukimatsu",
+   "name": "Yosuke Yukimatsu",
+   "key": "yosuke-yukimatsu",
+   "performers": [
+    "yosuke-yukimatsu"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:paula-os",
+   "name": "Paula OS",
+   "key": "paula-os",
+   "performers": [
+    "paula-os"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:terra",
+   "name": "Terra",
+   "key": "terra",
+   "performers": [
+    "terra"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:imbermind",
+   "name": "Imbermind",
+   "key": "imbermind",
+   "performers": [
+    "imbermind"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:amigo-de-artistas",
+   "name": "Amigo de Artistas",
+   "key": "amigo-de-artistas",
+   "performers": [
+    "amigo-de-artistas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:six-sex",
+   "name": "Six Sex",
+   "key": "six-sex",
+   "performers": [
+    "six-sex"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:hamid",
+   "name": "Hamid",
+   "key": "hamid",
+   "performers": [
+    "hamid"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:2hollis-rommulas",
+   "name": "2Hollis Rommulas",
+   "key": "2hollis-rommulas",
+   "performers": [
+    "2hollis-rommulas"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:brutalismus-3000",
+   "name": "Brutalismus 3000",
+   "key": "brutalismus-3000",
+   "performers": [
+    "brutalismus-3000"
+   ],
+   "appearances": [
+    {
+     "day": 2,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:ludmila-di-pasquale",
+   "name": "Ludmila Di Pasquale",
+   "key": "ludmila-di-pasquale",
+   "performers": [
+    "ludmila-di-pasquale"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:felix-vestre",
+   "name": "Félix Vestre",
+   "key": "felix-vestre",
+   "performers": [
+    "felix-vestre"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:cerounno",
+   "name": "Cerounno",
+   "key": "cerounno",
+   "performers": [
+    "cerounno"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:saramalacara",
+   "name": "Saramalacara",
+   "key": "saramalacara",
+   "performers": [
+    "saramalacara"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:horsegiirl",
+   "name": "Horsegiirl",
+   "key": "horsegiirl",
+   "performers": [
+    "horsegiirl"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:ezequiel-arias",
+   "name": "Ezequiel Arias",
+   "key": "ezequiel-arias",
+   "performers": [
+    "ezequiel-arias"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:bunt",
+   "name": "Bunt.",
+   "key": "bunt",
+   "performers": [
+    "bunt"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2026:ben-bohmer",
+   "name": "Ben Böhmer",
+   "key": "ben-bohmer",
+   "performers": [
+    "ben-bohmer"
+   ],
+   "appearances": [
+    {
+     "day": 3,
+     "stageId": "lollapalooza-argentina-2026:perry-s-stage"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "infobae.com",
+   "url": "https://www.infobae.com/teleshow/2026/02/19/todo-el-line-up-de-lollapalooza-argentina-2026-cuando-tocan-sabrina-carpenter-tyler-the-creator-y-chappell-roan/",
+   "title": "Todo el line up de Lollapalooza Argentina 2026: cuándo tocan Sabrina Carpenter, Tyler, The Creator y Chappell Roan",
+   "publisher": "Infobae",
+   "published": "2026-02-19",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "3e4240054a8b9ac932a48f0139cd4aaf87e9858e4b7acff38e10225e6a4a829b",
+   "bytes": 9066
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.infobae.com/teleshow/2026/02/19/todo-el-line-up-de-lollapalooza-argentina-2026-cuando-tocan-sabrina-carpenter-tyler-the-creator-y-chappell-roan/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "3e4240054a8b9ac932a48f0139cd4aaf87e9858e4b7acff38e10225e6a4a829b"
+   }
+  ]
+ }
+}

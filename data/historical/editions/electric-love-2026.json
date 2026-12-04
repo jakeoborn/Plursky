@@ -1,0 +1,185 @@
+{
+ "id": "electric-love-2026",
+ "festivalId": "electric-love",
+ "name": "Electric Love 2026",
+ "year": 2026,
+ "timezone": "Europe/Vienna",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-07-09",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2026-07-10",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2026-07-11",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "electric-love-2026:swedish-house-mafia",
+   "name": "Swedish House Mafia",
+   "key": "swedish-house-mafia",
+   "performers": [
+    "swedish-house-mafia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:john-newman",
+   "name": "John Newman",
+   "key": "john-newman",
+   "performers": [
+    "john-newman"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:toby-romeo",
+   "name": "Toby Romeo",
+   "key": "toby-romeo",
+   "performers": [
+    "toby-romeo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:hugel",
+   "name": "HUGEL",
+   "key": "hugel",
+   "performers": [
+    "hugel"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:klangkunstler",
+   "name": "Klangkünstler",
+   "key": "klangkunstler",
+   "performers": [
+    "klangkunstler"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:bunt",
+   "name": "BUNT.",
+   "key": "bunt",
+   "performers": [
+    "bunt"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:dimitri-vegas",
+   "name": "Dimitri Vegas",
+   "key": "dimitri-vegas",
+   "performers": [
+    "dimitri-vegas"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-love-2026:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dance-charts.de",
+   "url": "https://www.dance-charts.de/2026070917506/electric-love-festival-2026-startet-das-sind-die-headliner-am-salzburgring",
+   "title": "Electric Love Festival 2026 startet: Das sind die Headliner am Salzburgring",
+   "publisher": "Dance-Charts",
+   "published": "2026-07-09",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "896ad3be58df555bd29db24ed53e4304d88de36cf333ae0510feab11be6c71a6",
+   "bytes": 3669
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.dance-charts.de/2026070917506/electric-love-festival-2026-startet-das-sind-die-headliner-am-salzburgring",
+    "fetchedAt": "2026-12-03",
+    "sha256": "896ad3be58df555bd29db24ed53e4304d88de36cf333ae0510feab11be6c71a6"
+   }
+  ]
+ }
+}

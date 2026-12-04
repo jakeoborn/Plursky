@@ -1,0 +1,62 @@
+{
+  "id": "ubbi-dubbi-2026",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dallasobserver.com",
+    "url": "https://www.dallasobserver.com/music/all-of-the-ubbi-dubbi-set-times-for-this-weekends-rave-40664951/",
+    "title": "All of The Ubbi Dubbi Set Times For This Weekend’s Rave",
+    "publisher": "Dallas Observer",
+    "published": "2026-04-22",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "827c9db526d25a1c7615c1f4f887989cb5017f867fb310760d46ffbef9e39726",
+    "bytes": 3601
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, April 24",
+      "2": "Saturday, April 25"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ubbi-dubbi",
+    "year": 2026,
+    "lifecycle": "partly_canceled",
+    "dates": "2026-04-24..2026-04-25",
+    "evidence": "https://www.dallasobserver.com/music/ubbi-dubbi-edm-fest-day-2-was-good-while-it-lasted-40667993/",
+    "published": "2026-04-27"
+  },
+  "note": "The Dallas Observer's full set list by day and stage, published two days before the festival; set times are not used. Saturday is registered as cancelled: it opened and its early sets played, but the storm evacuation during the sunset sets ended the festival, so none of Saturday's billings are shown. One Saturday Zoom Room billing the article prints garbled (\"Dø denver Westworld fes mina\") is left out.",
+  "cancelledDays": [
+    {
+      "date": "2026-04-25",
+      "weekday": "Saturday",
+      "reason": "storms and funnel-cloud reports",
+      "quote": "reports of funnel clouds caused an early cancellation of the festival",
+      "source": {
+        "url": "https://www.dallasobserver.com/music/ubbi-dubbi-edm-fest-day-2-was-good-while-it-lasted-40667993/",
+        "site": "dallasobserver.com",
+        "title": "Ubbi Dubbi EDM Fest Day 2 Was Good While it Lasted",
+        "publisher": "Dallas Observer",
+        "published": "2026-04-27",
+        "fetchedAt": "2026-12-03",
+        "sha256": "205bf6557ceb09ae68263c23c498759a2cf72a14312f8d56bfbc4b47e59d0622"
+      },
+      "dropped": 24
+    }
+  ],
+  "verified": {
+    "billings": 22,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Ubbi Stage",
+    "Dubbi Stage",
+    "Zoom Room"
+  ],
+  "dropped": []
+}

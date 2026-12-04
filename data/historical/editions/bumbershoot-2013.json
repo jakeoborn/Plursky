@@ -1,0 +1,1342 @@
+{
+ "id": "bumbershoot-2013",
+ "festivalId": "bumbershoot",
+ "name": "Bumbershoot 2013",
+ "year": 2013,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-08-31",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2013-09-01",
+   "label": "Sunday"
+  },
+  {
+   "day": 3,
+   "date": "2013-09-02",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bumbershoot-2013:heart",
+   "name": "Heart",
+   "key": "heart",
+   "performers": [
+    "heart"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:kendrick-lamar",
+   "name": "Kendrick Lamar",
+   "key": "kendrick-lamar",
+   "performers": [
+    "kendrick-lamar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:crystal-castles",
+   "name": "Crystal Castles",
+   "key": "crystal-castles",
+   "performers": [
+    "crystal-castles"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:gary-numan",
+   "name": "Gary Numan",
+   "key": "gary-numan",
+   "performers": [
+    "gary-numan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:jason-bonham-s-led-zeppelin-experience",
+   "name": "Jason Bonham’s Led Zeppelin Experience",
+   "key": "jason-bonham-s-led-zeppelin-experience",
+   "performers": [
+    "jason-bonham-s-led-zeppelin-experience"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:maceo-parker",
+   "name": "Maceo Parker",
+   "key": "maceo-parker",
+   "performers": [
+    "maceo-parker"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:icona-pop",
+   "name": "Icona Pop",
+   "key": "icona-pop",
+   "performers": [
+    "icona-pop"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:joey-bada",
+   "name": "Joey Bada$$",
+   "key": "joey-bada",
+   "performers": [
+    "joey-bada"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:washed-out",
+   "name": "Washed Out",
+   "key": "washed-out",
+   "performers": [
+    "washed-out"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:charles-bradley-and-his-extraordinaires",
+   "name": "Charles Bradley and His Extraordinaires",
+   "key": "charles-bradley-and-his-extraordinaires",
+   "performers": [
+    "charles-bradley-and-his-extraordinaires"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:thao-the-get-down-stay-down",
+   "name": "Thao + The Get Down Stay Down",
+   "key": "thao-the-get-down-stay-down",
+   "performers": [
+    "thao-the-get-down-stay-down"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:robert-glasper-experiment",
+   "name": "Robert Glasper Experiment",
+   "key": "robert-glasper-experiment",
+   "performers": [
+    "robert-glasper-experiment"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:watsky",
+   "name": "Watsky",
+   "key": "watsky",
+   "performers": [
+    "watsky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:zz-ward",
+   "name": "ZZ Ward",
+   "key": "zz-ward",
+   "performers": [
+    "zz-ward"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:diamond-rings",
+   "name": "Diamond Rings",
+   "key": "diamond-rings",
+   "performers": [
+    "diamond-rings"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-physics",
+   "name": "The Physics",
+   "key": "the-physics",
+   "performers": [
+    "the-physics"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:sallie-ford-and-the-sound-outside",
+   "name": "Sallie Ford and The Sound Outside",
+   "key": "sallie-ford-and-the-sound-outside",
+   "performers": [
+    "sallie-ford-and-the-sound-outside"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:lake-street-drive",
+   "name": "Lake Street Drive",
+   "key": "lake-street-drive",
+   "performers": [
+    "lake-street-drive"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:kris-orlowski",
+   "name": "Kris Orlowski",
+   "key": "kris-orlowski",
+   "performers": [
+    "kris-orlowski"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:cookie-monsta",
+   "name": "Cookie Monsta",
+   "key": "cookie-monsta",
+   "performers": [
+    "cookie-monsta"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:nacho-picasso",
+   "name": "Nacho Picasso",
+   "key": "nacho-picasso",
+   "performers": [
+    "nacho-picasso"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:dannic",
+   "name": "Dannic",
+   "key": "dannic",
+   "performers": [
+    "dannic"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:ernie-watts-with-new-stories",
+   "name": "Ernie Watts with New Stories",
+   "key": "ernie-watts-with-new-stories",
+   "performers": [
+    "ernie-watts-with-new-stories"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:grynch",
+   "name": "Grynch",
+   "key": "grynch",
+   "performers": [
+    "grynch"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:gus-scout",
+   "name": "Gus + Scout",
+   "key": "gus-scout",
+   "performers": [
+    "gus-scout"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:hyperfunk",
+   "name": "Hyperfunk",
+   "key": "hyperfunk",
+   "performers": [
+    "hyperfunk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:davidson-hart-kingsbery",
+   "name": "Davidson Hart Kingsbery",
+   "key": "davidson-hart-kingsbery",
+   "performers": [
+    "davidson-hart-kingsbery"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:total-experience-gospel-choir",
+   "name": "Total Experience Gospel Choir",
+   "key": "total-experience-gospel-choir",
+   "performers": [
+    "total-experience-gospel-choir"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-flavr-blue",
+   "name": "The Flavr Blue",
+   "key": "the-flavr-blue",
+   "performers": [
+    "the-flavr-blue"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:sean-majors",
+   "name": "Sean Majors",
+   "key": "sean-majors",
+   "performers": [
+    "sean-majors"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:dave-b",
+   "name": "Dave B",
+   "key": "dave-b",
+   "performers": [
+    "dave-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:human-spirit",
+   "name": "Human Spirit",
+   "key": "human-spirit",
+   "performers": [
+    "human-spirit"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:matt-jorgensen-451",
+   "name": "Matt Jorgensen +451",
+   "key": "matt-jorgensen-451",
+   "performers": [
+    "matt-jorgensen-451"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:down-north",
+   "name": "Down North",
+   "key": "down-north",
+   "performers": [
+    "down-north"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:tyler-brown",
+   "name": "Tyler Brown",
+   "key": "tyler-brown",
+   "performers": [
+    "tyler-brown"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:death-cab-for-cutie-plays-transatlanticism",
+   "name": "Death Cab for Cutie plays Transatlanticism",
+   "key": "death-cab-for-cutie-plays-transatlanticism",
+   "performers": [
+    "death-cab-for-cutie-plays-transatlanticism"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:fun",
+   "name": "fun.",
+   "key": "fun",
+   "performers": [
+    "fun"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:tegan-and-sara",
+   "name": "Tegan and Sara",
+   "key": "tegan-and-sara",
+   "performers": [
+    "tegan-and-sara"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:matt-and-kim",
+   "name": "Matt and Kim",
+   "key": "matt-and-kim",
+   "performers": [
+    "matt-and-kim"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-breeders",
+   "name": "The Breeders",
+   "key": "the-breeders",
+   "performers": [
+    "the-breeders"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:ra-ra-riot",
+   "name": "Ra Ra Riot",
+   "key": "ra-ra-riot",
+   "performers": [
+    "ra-ra-riot"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:beats-antique",
+   "name": "Beats Antique",
+   "key": "beats-antique",
+   "performers": [
+    "beats-antique"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:vintage-trouble",
+   "name": "Vintage Trouble",
+   "key": "vintage-trouble",
+   "performers": [
+    "vintage-trouble"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-zombies",
+   "name": "The Zombies",
+   "key": "the-zombies",
+   "performers": [
+    "the-zombies"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:vicci-martinez",
+   "name": "Vicci Martinez",
+   "key": "vicci-martinez",
+   "performers": [
+    "vicci-martinez"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:eric-burdon",
+   "name": "Eric Burdon",
+   "key": "eric-burdon",
+   "performers": [
+    "eric-burdon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:bob-mould",
+   "name": "Bob Mould",
+   "key": "bob-mould",
+   "performers": [
+    "bob-mould"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:david-bazan",
+   "name": "David Bazan",
+   "key": "david-bazan",
+   "performers": [
+    "david-bazan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-duke-robillard-band",
+   "name": "The Duke Robillard Band",
+   "key": "the-duke-robillard-band",
+   "performers": [
+    "the-duke-robillard-band"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:mates-of-state",
+   "name": "Mates of State",
+   "key": "mates-of-state",
+   "performers": [
+    "mates-of-state"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:sol",
+   "name": "Sol",
+   "key": "sol",
+   "performers": [
+    "sol"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:charli-xcx",
+   "name": "Charli XCX",
+   "key": "charli-xcx",
+   "performers": [
+    "charli-xcx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:fidlar",
+   "name": "FIDLAR",
+   "key": "fidlar",
+   "performers": [
+    "fidlar"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:tamaryn",
+   "name": "Tamaryn",
+   "key": "tamaryn",
+   "performers": [
+    "tamaryn"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:nikki-hill",
+   "name": "Nikki Hill",
+   "key": "nikki-hill",
+   "performers": [
+    "nikki-hill"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:ramona-falls",
+   "name": "Ramona Falls",
+   "key": "ramona-falls",
+   "performers": [
+    "ramona-falls"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:matt-pond",
+   "name": "Matt Pond",
+   "key": "matt-pond",
+   "performers": [
+    "matt-pond"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:broncho",
+   "name": "BRONCHO",
+   "key": "broncho",
+   "performers": [
+    "broncho"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-redwood-plan",
+   "name": "The Redwood Plan",
+   "key": "the-redwood-plan",
+   "performers": [
+    "the-redwood-plan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:ayron-jones-and-the-way",
+   "name": "Ayron Jones & The Way",
+   "key": "ayron-jones-and-the-way",
+   "performers": [
+    "ayron-jones-and-the-way"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-grizzled-mighty",
+   "name": "The Grizzled Mighty",
+   "key": "the-grizzled-mighty",
+   "performers": [
+    "the-grizzled-mighty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:kithkin",
+   "name": "Kithkin",
+   "key": "kithkin",
+   "performers": [
+    "kithkin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:dj-white-shadow",
+   "name": "DJ White Shadow",
+   "key": "dj-white-shadow",
+   "performers": [
+    "dj-white-shadow"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:dj-girl-6",
+   "name": "DJ Girl 6",
+   "key": "dj-girl-6",
+   "performers": [
+    "dj-girl-6"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-comettes",
+   "name": "The Comettes",
+   "key": "the-comettes",
+   "performers": [
+    "the-comettes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:river-giant",
+   "name": "River Giant",
+   "key": "river-giant",
+   "performers": [
+    "river-giant"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:supreme-larock",
+   "name": "Supreme LaRock",
+   "key": "supreme-larock",
+   "performers": [
+    "supreme-larock"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:guy",
+   "name": "GUY",
+   "key": "guy",
+   "performers": [
+    "guy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:rise-over-run",
+   "name": "Rise Over Run",
+   "key": "rise-over-run",
+   "performers": [
+    "rise-over-run"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:dj-phase",
+   "name": "DJ Phase",
+   "key": "dj-phase",
+   "performers": [
+    "dj-phase"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:bassnectar",
+   "name": "BASSNECTAR",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:mgmt",
+   "name": "MGMT",
+   "key": "mgmt",
+   "performers": [
+    "mgmt"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:allen-stone",
+   "name": "Allen Stone",
+   "key": "allen-stone",
+   "performers": [
+    "allen-stone"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:alt-j",
+   "name": "alt-J",
+   "key": "alt-j",
+   "performers": [
+    "alt-j"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-joy-formidable",
+   "name": "The Joy Formidable",
+   "key": "the-joy-formidable",
+   "performers": [
+    "the-joy-formidable"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:trampled-by-turtles",
+   "name": "Trampled by Turtles",
+   "key": "trampled-by-turtles",
+   "performers": [
+    "trampled-by-turtles"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:deerhunter",
+   "name": "Deerhunter",
+   "key": "deerhunter",
+   "performers": [
+    "deerhunter"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:justin-townes-earle",
+   "name": "Justin Townes Earle",
+   "key": "justin-townes-earle",
+   "performers": [
+    "justin-townes-earle"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:kinky",
+   "name": "Kinky",
+   "key": "kinky",
+   "performers": [
+    "kinky"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:baroness",
+   "name": "Baroness",
+   "key": "baroness",
+   "performers": [
+    "baroness"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:delta-rae",
+   "name": "Delta Rae",
+   "key": "delta-rae",
+   "performers": [
+    "delta-rae"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:superchunk",
+   "name": "Superchunk",
+   "key": "superchunk",
+   "performers": [
+    "superchunk"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:bajofondo",
+   "name": "Bajofondo",
+   "key": "bajofondo",
+   "performers": [
+    "bajofondo"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:lissie",
+   "name": "Lissie",
+   "key": "lissie",
+   "performers": [
+    "lissie"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:redd-kross",
+   "name": "Redd Kross",
+   "key": "redd-kross",
+   "performers": [
+    "redd-kross"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-men",
+   "name": "The Men",
+   "key": "the-men",
+   "performers": [
+    "the-men"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:ivan-and-alyosha",
+   "name": "Ivan & Alyosha",
+   "key": "ivan-and-alyosha",
+   "performers": [
+    "ivan-and-alyosha"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-sheepdogs",
+   "name": "The Sheepdogs",
+   "key": "the-sheepdogs",
+   "performers": [
+    "the-sheepdogs"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-mowgli-s",
+   "name": "The Mowgli’s",
+   "key": "the-mowgli-s",
+   "performers": [
+    "the-mowgli-s"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-lone-bellow",
+   "name": "The Lone Bellow",
+   "key": "the-lone-bellow",
+   "performers": [
+    "the-lone-bellow"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:the-maldives",
+   "name": "The Maldives",
+   "key": "the-maldives",
+   "performers": [
+    "the-maldives"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:kopecky-family-band",
+   "name": "Kopecky Family Band",
+   "key": "kopecky-family-band",
+   "performers": [
+    "kopecky-family-band"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:aurelio",
+   "name": "Aurelio",
+   "key": "aurelio",
+   "performers": [
+    "aurelio"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:bellamaine",
+   "name": "BellaMaine",
+   "key": "bellamaine",
+   "performers": [
+    "bellamaine"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:st-paul-de-vence",
+   "name": "St. Paul de Vence",
+   "key": "st-paul-de-vence",
+   "performers": [
+    "st-paul-de-vence"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:mark-pickerel-and-his-praying-hands",
+   "name": "Mark Pickerel and His Praying Hands",
+   "key": "mark-pickerel-and-his-praying-hands",
+   "performers": [
+    "mark-pickerel-and-his-praying-hands"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:hot-bodies-in-motion",
+   "name": "Hot Bodies In Motion",
+   "key": "hot-bodies-in-motion",
+   "performers": [
+    "hot-bodies-in-motion"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:red-jacket-mine",
+   "name": "Red Jacket Mine",
+   "key": "red-jacket-mine",
+   "performers": [
+    "red-jacket-mine"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2013:cascadia-10",
+   "name": "Cascadia ‘10",
+   "key": "cascadia-10",
+   "performers": [
+    "cascadia-10"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/article/bumbershoot-2013-heart-death-cab-for-cutie-bassnectar",
+   "title": "Bumbershoot 2013: Heart, Death Cab For Cutie, Bassnectar",
+   "publisher": "JamBase",
+   "published": "2013-05-03",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "732bbf6858f32a843cfcd6ec809606a5a60dac8e26cd2796d67b1171870d550e",
+   "bytes": 3130
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/article/bumbershoot-2013-heart-death-cab-for-cutie-bassnectar",
+    "fetchedAt": "2026-12-02",
+    "sha256": "732bbf6858f32a843cfcd6ec809606a5a60dac8e26cd2796d67b1171870d550e"
+   }
+  ]
+ }
+}

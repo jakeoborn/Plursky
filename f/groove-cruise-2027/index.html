@@ -6,7 +6,7 @@
 <title>Groove Cruise Miami 2027 — Lineup · Plursky</title>
 <meta name="description" content="Groove Cruise Miami 2027 lineup — 106 acts at Allure of the Seas, Jan 21–25, 2027. Build your schedule and share your weekend with Plursky.">
 <link rel="canonical" href="https://plursky.com/f/groove-cruise-2027/">
-<meta name="apple-itunes-app" content="app-id=6768888507">
+<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-fest-groove-cruise-2027">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Groove Cruise Miami 2027 — Lineup">
@@ -86,6 +86,8 @@
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
+  .cal-links { font-size:15px; font-weight:650; }
+  .cal-links a { display:inline-block; padding:10px 0; margin-right:20px; }
   .checked { color:var(--text-2); font-size:13px; margin:6px 0 16px; }
   figure { margin:16px 0; }
   figure img { display:block; width:100%; height:auto; max-width:100%; border-radius:8px; background:var(--panel); }
@@ -101,6 +103,8 @@
   ul.lineup { list-style:none; padding:0; margin:12px 0 0; }
   ul.lineup li { padding:9px 0; border-bottom:1px solid var(--line); font-size:15px; display:flex; flex-wrap:wrap; gap:2px 12px; }
   ul.lineup .act { font-weight:600; }
+  ul.lineup a.act { color:var(--ink); text-decoration-color:var(--line-2); }
+  ul.lineup a.act:hover { color:var(--signal); text-decoration-color:currentColor; }
   ul.lineup .slots { color:var(--text-2); font-size:13px; overflow-wrap:anywhere; }
   ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
   ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; scroll-margin-top:136px; }
@@ -118,6 +122,11 @@
   a.cta-secondary { font-weight:600; white-space:nowrap; }
   section[aria-labelledby="app-h"] { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:4px 22px 18px; margin-top:48px; }
   section[aria-labelledby="app-h"] h2 { border-top:0; margin-top:18px; padding-top:0; }
+  /* Desktop only: a computer can't install an iPhone app, so offer the phone a code to scan. */
+  figure.appqr { display:none; margin:14px 0 4px; align-items:center; gap:14px; }
+  figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
+  figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
+  @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
   section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
   section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
   section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
@@ -187,7 +196,8 @@
   "performer": [
     {
       "@type": "MusicGroup",
-      "name": "&friends"
+      "name": "&friends",
+      "url": "https://plursky.com/artists/and-friends/"
     },
     {
       "@type": "MusicGroup",
@@ -195,11 +205,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Adam Beyer"
+      "name": "Adam Beyer",
+      "url": "https://plursky.com/artists/adam-beyer/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Adam Scott"
+      "name": "Adam Scott",
+      "url": "https://plursky.com/artists/adam-scott/"
     },
     {
       "@type": "MusicGroup",
@@ -219,15 +231,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Amy Wiles"
+      "name": "Amy Wiles",
+      "url": "https://plursky.com/artists/amy-wiles/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Anabel Englund"
+      "name": "Anabel Englund",
+      "url": "https://plursky.com/artists/anabel-englund/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Andrew Bayer"
+      "name": "Andrew Bayer",
+      "url": "https://plursky.com/artists/andrew-bayer/"
     },
     {
       "@type": "MusicGroup",
@@ -235,7 +250,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Bella Renee"
+      "name": "Bella Renee",
+      "url": "https://plursky.com/artists/bella-renee/"
     },
     {
       "@type": "MusicGroup",
@@ -247,15 +263,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Bunt."
+      "name": "Bunt.",
+      "url": "https://plursky.com/artists/bunt/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Cazztek"
+      "name": "Cazztek",
+      "url": "https://plursky.com/artists/cazztek/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Ciaran McAuley"
+      "name": "Ciaran McAuley",
+      "url": "https://plursky.com/artists/ciaran-mcauley/"
     },
     {
       "@type": "MusicGroup",
@@ -279,15 +298,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Dave Neven"
+      "name": "Dave Neven",
+      "url": "https://plursky.com/artists/dave-neven/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Daxson"
+      "name": "Daxson",
+      "url": "https://plursky.com/artists/daxson/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Deeper Purpose"
+      "name": "Deeper Purpose",
+      "url": "https://plursky.com/artists/deeper-purpose/"
     },
     {
       "@type": "MusicGroup",
@@ -303,19 +325,23 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Disco Lines"
+      "name": "Disco Lines",
+      "url": "https://plursky.com/artists/disco-lines/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Distant Matter"
+      "name": "Distant Matter",
+      "url": "https://plursky.com/artists/distant-matter/"
     },
     {
       "@type": "MusicGroup",
-      "name": "DJ Susan"
+      "name": "DJ Susan",
+      "url": "https://plursky.com/artists/dj-susan/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Doc Brown"
+      "name": "Doc Brown",
+      "url": "https://plursky.com/artists/doc-brown/"
     },
     {
       "@type": "MusicGroup",
@@ -331,11 +357,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Eli Brown"
+      "name": "Eli Brown",
+      "url": "https://plursky.com/artists/eli-brown/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Ely Oaks"
+      "name": "Ely Oaks",
+      "url": "https://plursky.com/artists/ely-oaks/"
     },
     {
       "@type": "MusicGroup",
@@ -343,35 +371,43 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Fallon"
+      "name": "Fallon",
+      "url": "https://plursky.com/artists/fallon/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Gene Farris"
+      "name": "Gene Farris",
+      "url": "https://plursky.com/artists/gene-farris/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Gravagerz"
+      "name": "Gravagerz",
+      "url": "https://plursky.com/artists/gravagerz/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Grube & Hovsepian"
+      "name": "Grube & Hovsepian",
+      "url": "https://plursky.com/artists/grube-and-hovsepian/"
     },
     {
       "@type": "MusicGroup",
-      "name": "GUDFELLA"
+      "name": "GUDFELLA",
+      "url": "https://plursky.com/artists/gudfella/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Jackie Hollander"
+      "name": "Jackie Hollander",
+      "url": "https://plursky.com/artists/jackie-hollander/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Jason Ross"
+      "name": "Jason Ross",
+      "url": "https://plursky.com/artists/jason-ross/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Joshwa"
+      "name": "Joshwa",
+      "url": "https://plursky.com/artists/joshwa/"
     },
     {
       "@type": "MusicGroup",
@@ -379,19 +415,23 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Kettama"
+      "name": "Kettama",
+      "url": "https://plursky.com/artists/kettama/"
     },
     {
       "@type": "MusicGroup",
-      "name": "KsoFresKo"
+      "name": "KsoFresKo",
+      "url": "https://plursky.com/artists/ksofresko/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Laszewo"
+      "name": "Laszewo",
+      "url": "https://plursky.com/artists/laszewo/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Laura van Dam"
+      "name": "Laura van Dam",
+      "url": "https://plursky.com/artists/laura-van-dam/"
     },
     {
       "@type": "MusicGroup",
@@ -399,23 +439,28 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Leena Punks"
+      "name": "Leena Punks",
+      "url": "https://plursky.com/artists/leena-punks/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Linney"
+      "name": "Linney",
+      "url": "https://plursky.com/artists/linney/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Lizzy Jane"
+      "name": "Lizzy Jane",
+      "url": "https://plursky.com/artists/lizzy-jane/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Luccio"
+      "name": "Luccio",
+      "url": "https://plursky.com/artists/luccio/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Luci"
+      "name": "Luci",
+      "url": "https://plursky.com/artists/luci/"
     },
     {
       "@type": "MusicGroup",
@@ -427,23 +472,28 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Marco Faraone"
+      "name": "Marco Faraone",
+      "url": "https://plursky.com/artists/marco-faraone/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Marco Strous"
+      "name": "Marco Strous",
+      "url": "https://plursky.com/artists/marco-strous/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Marie Vaunt"
+      "name": "Marie Vaunt",
+      "url": "https://plursky.com/artists/marie-vaunt/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Markus Schulz"
+      "name": "Markus Schulz",
+      "url": "https://plursky.com/artists/markus-schulz/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Max Low"
+      "name": "Max Low",
+      "url": "https://plursky.com/artists/max-low/"
     },
     {
       "@type": "MusicGroup",
@@ -451,11 +501,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Me n ü"
+      "name": "Me n ü",
+      "url": "https://plursky.com/artists/me-n-u/"
     },
     {
       "@type": "MusicGroup",
-      "name": "MitiS"
+      "name": "MitiS",
+      "url": "https://plursky.com/artists/mitis/"
     },
     {
       "@type": "MusicGroup",
@@ -479,15 +531,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Nifra"
+      "name": "Nifra",
+      "url": "https://plursky.com/artists/nifra/"
     },
     {
       "@type": "MusicGroup",
-      "name": "OKAYVAL"
+      "name": "OKAYVAL",
+      "url": "https://plursky.com/artists/okayval/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Pretty Pink"
+      "name": "Pretty Pink",
+      "url": "https://plursky.com/artists/pretty-pink/"
     },
     {
       "@type": "MusicGroup",
@@ -495,15 +550,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "RaeCola"
+      "name": "RaeCola",
+      "url": "https://plursky.com/artists/raecola/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Ragie Ban"
+      "name": "Ragie Ban",
+      "url": "https://plursky.com/artists/ragie-ban/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Ranger Trucco"
+      "name": "Ranger Trucco",
+      "url": "https://plursky.com/artists/ranger-trucco/"
     },
     {
       "@type": "MusicGroup",
@@ -515,7 +573,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Roddy Lima"
+      "name": "Roddy Lima",
+      "url": "https://plursky.com/artists/roddy-lima/"
     },
     {
       "@type": "MusicGroup",
@@ -527,11 +586,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Sam Feldt"
+      "name": "Sam Feldt",
+      "url": "https://plursky.com/artists/sam-feldt/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Sarah de Warren"
+      "name": "Sarah de Warren",
+      "url": "https://plursky.com/artists/sarah-de-warren/"
     },
     {
       "@type": "MusicGroup",
@@ -543,7 +604,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Sebastian Morxx"
+      "name": "Sebastian Morxx",
+      "url": "https://plursky.com/artists/sebastian-morxx/"
     },
     {
       "@type": "MusicGroup",
@@ -551,15 +613,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Ship Wrek"
+      "name": "Ship Wrek",
+      "url": "https://plursky.com/artists/ship-wrek/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Silva Bumpa"
+      "name": "Silva Bumpa",
+      "url": "https://plursky.com/artists/silva-bumpa/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Sloane Motion"
+      "name": "Sloane Motion",
+      "url": "https://plursky.com/artists/sloane-motion/"
     },
     {
       "@type": "MusicGroup",
@@ -567,7 +632,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Space 92"
+      "name": "Space 92",
+      "url": "https://plursky.com/artists/space-92/"
     },
     {
       "@type": "MusicGroup",
@@ -579,11 +645,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Tini Gessler"
+      "name": "Tini Gessler",
+      "url": "https://plursky.com/artists/tini-gessler/"
     },
     {
       "@type": "MusicGroup",
-      "name": "TINYKVT"
+      "name": "TINYKVT",
+      "url": "https://plursky.com/artists/tinykvt/"
     },
     {
       "@type": "MusicGroup",
@@ -595,7 +663,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Trivecta"
+      "name": "Trivecta",
+      "url": "https://plursky.com/artists/trivecta/"
     },
     {
       "@type": "MusicGroup",
@@ -603,7 +672,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Whipped Cream"
+      "name": "Whipped Cream",
+      "url": "https://plursky.com/artists/whipped-cream/"
     },
     {
       "@type": "MusicGroup",
@@ -664,7 +734,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Festivals",
-      "item": "https://plursky.com/#festivals"
+      "item": "https://plursky.com/welcome/#festivals"
     },
     {
       "@type": "ListItem",
@@ -691,14 +761,14 @@ two.parentNode.insertBefore(twenty, two);
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a>
-    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav>
+    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-groove-cruise-2027&amp;mt=8">Get the app</a></nav>
   </div>
   <div class="rule" aria-hidden="true"></div>
 </header>
 <main>
 <div class="hero">
  <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/#festivals">Festivals</a> › <span aria-current="page">Groove Cruise Miami 2027</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Groove Cruise Miami 2027</span></nav>
   <h1>Groove Cruise Miami 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jan 21–25, 2027 · Allure of the Seas · Miami, FL</p>
   <p class="tag">Four nights of music at sea, Miami to Paradise Island</p>
@@ -729,24 +799,24 @@ two.parentNode.insertBefore(twenty, two);
     <p>106 acts announced.</p>
     <p class="note">Plursky does not have stage assignments or set times for every act at Groove Cruise Miami 2027 yet; each row shows what it has.</p>
     <ul class="lineup">
-      <li><span class="act">&amp;friends</span></li>
+      <li><a class="act" href="/artists/and-friends/">&amp;friends</a></li>
       <li><span class="act">22 Weeks</span></li>
-      <li><span class="act">Adam Beyer</span></li>
-      <li><span class="act">Adam Scott</span></li>
+      <li><a class="act" href="/artists/adam-beyer/">Adam Beyer</a></li>
+      <li><a class="act" href="/artists/adam-scott/">Adam Scott</a></li>
       <li><span class="act">Adina Butar</span></li>
       <li><span class="act">Alley Kay</span></li>
       <li><span class="act">AMIDY</span></li>
       <li><span class="act">AMPRS&amp;ND</span></li>
-      <li><span class="act">Amy Wiles</span></li>
-      <li><span class="act">Anabel Englund</span></li>
-      <li><span class="act">Andrew Bayer</span></li>
+      <li><a class="act" href="/artists/amy-wiles/">Amy Wiles</a></li>
+      <li><a class="act" href="/artists/anabel-englund/">Anabel Englund</a></li>
+      <li><a class="act" href="/artists/andrew-bayer/">Andrew Bayer</a></li>
       <li><span class="act">Anthony Attalla</span></li>
-      <li><span class="act">Bella Renee</span></li>
+      <li><a class="act" href="/artists/bella-renee/">Bella Renee</a></li>
       <li><span class="act">Brookie</span></li>
       <li><span class="act">Bryan Lubliner</span></li>
-      <li><span class="act">Bunt.</span></li>
-      <li><span class="act">Cazztek</span></li>
-      <li><span class="act">Ciaran McAuley</span></li>
+      <li><a class="act" href="/artists/bunt/">Bunt.</a></li>
+      <li><a class="act" href="/artists/cazztek/">Cazztek</a></li>
+      <li><a class="act" href="/artists/ciaran-mcauley/">Ciaran McAuley</a></li>
       <li><span class="act">CICALE</span></li>
       <li><span class="act">Cid</span></li>
     </ul>
@@ -756,88 +826,88 @@ two.parentNode.insertBefore(twenty, two);
         <li><span class="act">Collelo</span></li>
         <li><span class="act">D.O.D</span></li>
         <li><span class="act">Dansyn</span></li>
-        <li><span class="act">Dave Neven</span></li>
-        <li><span class="act">Daxson</span></li>
-        <li><span class="act">Deeper Purpose</span></li>
+        <li><a class="act" href="/artists/dave-neven/">Dave Neven</a></li>
+        <li><a class="act" href="/artists/daxson/">Daxson</a></li>
+        <li><a class="act" href="/artists/deeper-purpose/">Deeper Purpose</a></li>
         <li><span class="act">DEEPFAKE</span></li>
         <li><span class="act">Deerock</span></li>
         <li><span class="act">Dimibo</span></li>
-        <li><span class="act">Disco Lines</span></li>
-        <li><span class="act">Distant Matter</span></li>
-        <li><span class="act">DJ Susan</span></li>
-        <li><span class="act">Doc Brown</span></li>
+        <li><a class="act" href="/artists/disco-lines/">Disco Lines</a></li>
+        <li><a class="act" href="/artists/distant-matter/">Distant Matter</a></li>
+        <li><a class="act" href="/artists/dj-susan/">DJ Susan</a></li>
+        <li><a class="act" href="/artists/doc-brown/">Doc Brown</a></li>
         <li><span class="act">Dose</span></li>
         <li><span class="act">Drums of the Sun</span></li>
         <li><span class="act">DXN3</span></li>
-        <li><span class="act">Eli Brown</span></li>
-        <li><span class="act">Ely Oaks</span></li>
+        <li><a class="act" href="/artists/eli-brown/">Eli Brown</a></li>
+        <li><a class="act" href="/artists/ely-oaks/">Ely Oaks</a></li>
         <li><span class="act">Eskuche</span></li>
-        <li><span class="act">Fallon</span></li>
-        <li><span class="act">Gene Farris</span></li>
-        <li><span class="act">Gravagerz</span></li>
-        <li><span class="act">Grube &amp; Hovsepian</span></li>
-        <li><span class="act">GUDFELLA</span></li>
-        <li><span class="act">Jackie Hollander</span></li>
-        <li><span class="act">Jason Ross</span></li>
-        <li><span class="act">Joshwa</span></li>
+        <li><a class="act" href="/artists/fallon/">Fallon</a></li>
+        <li><a class="act" href="/artists/gene-farris/">Gene Farris</a></li>
+        <li><a class="act" href="/artists/gravagerz/">Gravagerz</a></li>
+        <li><a class="act" href="/artists/grube-and-hovsepian/">Grube &amp; Hovsepian</a></li>
+        <li><a class="act" href="/artists/gudfella/">GUDFELLA</a></li>
+        <li><a class="act" href="/artists/jackie-hollander/">Jackie Hollander</a></li>
+        <li><a class="act" href="/artists/jason-ross/">Jason Ross</a></li>
+        <li><a class="act" href="/artists/joshwa/">Joshwa</a></li>
         <li><span class="act">K3SS</span></li>
-        <li><span class="act">Kettama</span></li>
-        <li><span class="act">KsoFresKo</span></li>
-        <li><span class="act">Laszewo</span></li>
-        <li><span class="act">Laura van Dam</span></li>
+        <li><a class="act" href="/artists/kettama/">Kettama</a></li>
+        <li><a class="act" href="/artists/ksofresko/">KsoFresKo</a></li>
+        <li><a class="act" href="/artists/laszewo/">Laszewo</a></li>
+        <li><a class="act" href="/artists/laura-van-dam/">Laura van Dam</a></li>
         <li><span class="act">Leah Loredo</span></li>
-        <li><span class="act">Leena Punks</span></li>
-        <li><span class="act">Linney</span></li>
-        <li><span class="act">Lizzy Jane</span></li>
-        <li><span class="act">Luccio</span></li>
-        <li><span class="act">Luci</span></li>
+        <li><a class="act" href="/artists/leena-punks/">Leena Punks</a></li>
+        <li><a class="act" href="/artists/linney/">Linney</a></li>
+        <li><a class="act" href="/artists/lizzy-jane/">Lizzy Jane</a></li>
+        <li><a class="act" href="/artists/luccio/">Luccio</a></li>
+        <li><a class="act" href="/artists/luci/">Luci</a></li>
         <li><span class="act">Luke Alexander</span></li>
         <li><span class="act">Maesic</span></li>
-        <li><span class="act">Marco Faraone</span></li>
-        <li><span class="act">Marco Strous</span></li>
-        <li><span class="act">Marie Vaunt</span></li>
-        <li><span class="act">Markus Schulz</span></li>
-        <li><span class="act">Max Low</span></li>
+        <li><a class="act" href="/artists/marco-faraone/">Marco Faraone</a></li>
+        <li><a class="act" href="/artists/marco-strous/">Marco Strous</a></li>
+        <li><a class="act" href="/artists/marie-vaunt/">Marie Vaunt</a></li>
+        <li><a class="act" href="/artists/markus-schulz/">Markus Schulz</a></li>
+        <li><a class="act" href="/artists/max-low/">Max Low</a></li>
         <li><span class="act">Maxinne</span></li>
-        <li><span class="act">Me n ü</span></li>
-        <li><span class="act">MitiS</span></li>
+        <li><a class="act" href="/artists/me-n-u/">Me n ü</a></li>
+        <li><a class="act" href="/artists/mitis/">MitiS</a></li>
         <li><span class="act">MPH</span></li>
         <li><span class="act">Nate Wyatt</span></li>
         <li><span class="act">Nathan Bliss</span></li>
         <li><span class="act">New Girl</span></li>
         <li><span class="act">Nicky Genesis</span></li>
-        <li><span class="act">Nifra</span></li>
-        <li><span class="act">OKAYVAL</span></li>
-        <li><span class="act">Pretty Pink</span></li>
+        <li><a class="act" href="/artists/nifra/">Nifra</a></li>
+        <li><a class="act" href="/artists/okayval/">OKAYVAL</a></li>
+        <li><a class="act" href="/artists/pretty-pink/">Pretty Pink</a></li>
         <li><span class="act">Quackson</span></li>
-        <li><span class="act">RaeCola</span></li>
-        <li><span class="act">Ragie Ban</span></li>
-        <li><span class="act">Ranger Trucco</span></li>
+        <li><a class="act" href="/artists/raecola/">RaeCola</a></li>
+        <li><a class="act" href="/artists/ragie-ban/">Ragie Ban</a></li>
+        <li><a class="act" href="/artists/ranger-trucco/">Ranger Trucco</a></li>
         <li><span class="act">RavnZen</span></li>
         <li><span class="act">Rinaly</span></li>
-        <li><span class="act">Roddy Lima</span></li>
+        <li><a class="act" href="/artists/roddy-lima/">Roddy Lima</a></li>
         <li><span class="act">Romeo</span></li>
         <li><span class="act">SAD BOIS</span></li>
-        <li><span class="act">Sam Feldt</span></li>
-        <li><span class="act">Sarah de Warren</span></li>
+        <li><a class="act" href="/artists/sam-feldt/">Sam Feldt</a></li>
+        <li><a class="act" href="/artists/sarah-de-warren/">Sarah de Warren</a></li>
         <li><span class="act">Scooter &amp; Lavelle</span></li>
         <li><span class="act">Scotty Boy</span></li>
-        <li><span class="act">Sebastian Morxx</span></li>
+        <li><a class="act" href="/artists/sebastian-morxx/">Sebastian Morxx</a></li>
         <li><span class="act">Shannon Scott Williams</span></li>
-        <li><span class="act">Ship Wrek</span></li>
-        <li><span class="act">Silva Bumpa</span></li>
-        <li><span class="act">Sloane Motion</span></li>
+        <li><a class="act" href="/artists/ship-wrek/">Ship Wrek</a></li>
+        <li><a class="act" href="/artists/silva-bumpa/">Silva Bumpa</a></li>
+        <li><a class="act" href="/artists/sloane-motion/">Sloane Motion</a></li>
         <li><span class="act">SOMNiTY</span></li>
-        <li><span class="act">Space 92</span></li>
+        <li><a class="act" href="/artists/space-92/">Space 92</a></li>
         <li><span class="act">Tee So</span></li>
         <li><span class="act">The Brothers Grim</span></li>
-        <li><span class="act">Tini Gessler</span></li>
-        <li><span class="act">TINYKVT</span></li>
+        <li><a class="act" href="/artists/tini-gessler/">Tini Gessler</a></li>
+        <li><a class="act" href="/artists/tinykvt/">TINYKVT</a></li>
         <li><span class="act">Tom Higgenson</span></li>
         <li><span class="act">Travis Clark</span></li>
-        <li><span class="act">Trivecta</span></li>
+        <li><a class="act" href="/artists/trivecta/">Trivecta</a></li>
         <li><span class="act">WES MILES</span></li>
-        <li><span class="act">Whipped Cream</span></li>
+        <li><a class="act" href="/artists/whipped-cream/">Whipped Cream</a></li>
         <li><span class="act">Years of War</span></li>
       </ul>
     </details>
@@ -856,32 +926,33 @@ two.parentNode.insertBefore(twenty, two);
   <section aria-labelledby="past-h">
     <h2 id="past-h">Past editions of Groove Cruise</h2>
     <ul>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2026">Groove Cruise 2026</a><span class="sep"> — </span>Jan 22–26, 2026, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2025">Groove Cruise 2025</a><span class="sep"> — </span>Jan 23–27, 2025, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2024">Groove Cruise 2024</a><span class="sep"> — </span>Jan 24–28, 2024, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2023">Groove Cruise 2023</a><span class="sep"> — </span>Jan 19–23, 2023, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2022">Groove Cruise 2022</a><span class="sep"> — </span>Jan 20–24, 2022, Port Canaveral, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2020">Groove Cruise 2020</a><span class="sep"> — </span>Jan 9–13, 2020, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2019">Groove Cruise 2019</a><span class="sep"> — </span>Jan 10–14, 2019, Port Everglades, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2018">Groove Cruise 2018</a><span class="sep"> — </span>Jan 26–29, 2018, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2017">Groove Cruise 2017</a><span class="sep"> — </span>Jan 23–27, 2017, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2016">Groove Cruise 2016</a><span class="sep"> — </span>Jan 22–26, 2016, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2015">Groove Cruise 2015</a><span class="sep"> — </span>Jan 28 – Feb 1, 2015, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2014">Groove Cruise 2014</a><span class="sep"> — </span>Jan 30 – Feb 3, 2014, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2013">Groove Cruise 2013</a><span class="sep"> — </span>Jan 25–28, 2013, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2012">Groove Cruise 2012</a><span class="sep"> — </span>Jan 27–30, 2012, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2011">Groove Cruise 2011</a><span class="sep"> — </span>Jan 21–24, 2011, PortMiami, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=groove-cruise-2010">Groove Cruise 2010</a><span class="sep"> — </span>Jan 29 – Feb 1, 2010, PortMiami, lineup coming</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2026">Groove Cruise Miami 2026</a><span class="sep"> — </span>Jan 22–26, 2026, 11 acts, unofficial lineup from stagehoppers.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2025">Groove Cruise Miami 2025</a><span class="sep"> — </span>Jan 23–27, 2025, 52 acts, unofficial lineup from thatdrop.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2024">Groove Cruise Miami 2024</a><span class="sep"> — </span>Jan 24–28, 2024, 70 acts, unofficial lineup from mp3-mag.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2023">Groove Cruise Miami 2023</a><span class="sep"> — </span>Jan 19–23, 2023, 23 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2022">Groove Cruise Miami 2022</a><span class="sep"> — </span>Jan 20–23, 2022 (the source listed 4 of the 5 days), 136 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2020">Groove Cruise Miami 2020</a><span class="sep"> — </span>Jan 9–13, 2020, 17 acts, unofficial lineup from travelpulse.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2019">Groove Cruise Miami 2019</a><span class="sep"> — </span>Jan 10–14, 2019, 40 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2018">Groove Cruise Miami 2018</a><span class="sep"> — </span>Jan 26–29, 2018, 47 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2017">Groove Cruise Miami 2017</a><span class="sep"> — </span>Jan 23–27, 2017, 12 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2016">Groove Cruise Miami 2016</a><span class="sep"> — </span>Jan 22–26, 2016, 57 acts, unofficial lineup from groovecruisechris.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2015">Groove Cruise Miami 2015</a><span class="sep"> — </span>Jan 28 – Feb 1, 2015, 38 acts, unofficial lineup from groovecruisechris.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2014">Groove Cruise Miami 2014</a><span class="sep"> — </span>Jan 30 – Feb 2, 2014 (the source listed 4 of the 5 days), 29 acts, unofficial lineup from Dancing Astronaut, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2013">Groove Cruise Miami 2013</a><span class="sep"> — </span>Jan 25–28, 2013, 5 acts, unofficial lineup from miaminewtimes.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2012">Groove Cruise Miami 2012</a><span class="sep"> — </span>Jan 27–30, 2012, 31 acts, unofficial lineup from DJ Mag, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2011">Groove Cruise Miami 2011</a><span class="sep"> — </span>Jan 21–24, 2011, 8 acts, unofficial lineup from miaminewtimes.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=groove-cruise-2010">Groove Cruise Miami 2010</a><span class="sep"> — </span>Jan 29 – Feb 1, 2010, 13 acts, unofficial lineup from mvremix.com, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.</p>
+    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
   </section>
 
   <section aria-labelledby="app-h">
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
-      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the Plursky app for iPhone</a>
+      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-groove-cruise-2027&amp;mt=8">Get the Plursky app for iPhone</a>
       <a class="cta-secondary" href="/?f=groove-cruise-2027">Open in your browser</a>
     </p>
+    <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, meet your crew, and turn the weekend into a shareable recap.</p>
     <p class="note">Groove Cruise Miami 2027 is open in the app with the lineup announced so far. Set times appear as soon as the festival publishes them.</p>
   </section>
@@ -912,7 +983,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.groovecruise.com/" rel="noopener">https://www.groovecruise.com/</a> (read 2026-11-12)</li>
       <li>Lineup: <a href="https://www.groovecruise.com/lineup2027" rel="noopener">https://www.groovecruise.com/lineup2027</a> (official, read 2026-11-12)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-11-27">2026-11-27</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-03">2026-12-03</time>.</p>
   </section>
 
   <footer>
@@ -920,5 +991,6 @@ two.parentNode.insertBefore(twenty, two);
   </footer>
 </div>
 </main>
+<script src="/analytics.js" defer></script>
 </body>
 </html>

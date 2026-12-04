@@ -102,7 +102,8 @@ try {
   await page.getByRole("heading", { name: "Past festivals", level: 1 }).waitFor({ timeout: 10000 });
   await page.getByText(INDEX.editions[0].festivalName, { exact: true }).first().waitFor({ timeout: 10000 });
   for (const e of INDEX.editions) {
-    const want = e.completeness === "lineup_only" ? `${e.counts.artists} artists · lineup only` : `${e.days.length} days · ${e.counts.stages} stages · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · selected stages" : ""}`;
+    // An unofficial edition must SAY so on its row (Jake 2026-11-27: labelled unofficial ok).
+    const want = e.completeness === "lineup_only" ? `${e.counts.artists} artists · lineup only${e.unofficialSource ? ` · unofficial, from ${e.unofficialSource.name}` : ""}` : `${e.days.length} days · ${e.counts.stages} stages · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · selected stages" : ""}`;
     ok(await page.getByText(want, { exact: true }).count() >= 1, `library row for ${e.id} does not read "${want}"`);
   }
   ok(await page.getByText("3 artists · lineup only", { exact: true }).count() === 1, "the lineup_only row does not say it is lineup only");
@@ -222,6 +223,32 @@ try {
       `${id}: ${rows.filter(t => /no printed date/.test(t)).length} of ${rows.length} source rows say "no printed date", ledger has ${undated.length} undated`);
     ok(!rows.some(t => /no printed date/.test(t) && /\b20\d\d\b/.test(t)), `${id}: an undated source row shows a year`);
     await shot(`5c-${id}-undated-provenance`);
+    await page.keyboard.press("Escape");
+  }
+
+  // ── a 2026 edition kept from the app's live schedule: says where it was
+  // read, and plainly when that was not the festival's own pages ──
+  for (const id of ["governors-ball-2026", "lost-lands-2026"]) {
+    const ed = ED[id];
+    ok(ed?.provenance?.extractionMethod === "live_dataset", `${id}: expected a live_dataset edition`);
+    if (!ed) continue;
+    const s = ed.provenance.sources.scheduleSource, site = new URL(s.url).hostname.replace(/^www\./, "");
+    await page.getByRole("button", { name: "Back" }).click();
+    await page.locator("section", { has: page.getByRole("heading", { name: String(ed.year), exact: true }) })
+      .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
+    await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
+    const head = s.official ? `${ed.year} schedule · from the festival's own schedule` : `${ed.year} schedule · from ${site}, not the festival's own`;
+    ok(await page.getByText(head, { exact: true }).count() === 1, `${id}: the header does not read "${head}"`);
+    ok(await page.getByText(/· archived$/).count() === 0, `${id}: a live-schedule edition is called archived`);
+    await page.getByRole("button", { name: "About this schedule" }).click();
+    const about = page.getByRole("dialog", { name: "About this schedule" });
+    await about.waitFor({ timeout: 5000 });
+    const text = (await about.locator("[data-live-dataset-source]").textContent()) || "";
+    ok(/Plursky showed while the festival was on/.test(text) && (s.official ? /the festival's own schedule\./.test(text) : text.includes(`read from ${site}, not the festival's own pages`)),
+      `${id}: the About sheet says "${text.slice(0, 200)}"`);
+    ok(!/Wayback/.test((await about.textContent()) || ""), `${id}: the About sheet claims a Wayback archive`);
+    ok(await about.getByRole("link").count() === (s.official ? 1 : 0), `${id}: the About sheet links ${await about.getByRole("link").count()} sources (want ${s.official ? 1 : 0}: only the festival's own page is linked)`);
+    await shot(`5d-${id}-live-provenance`);
     await page.keyboard.press("Escape");
   }
 

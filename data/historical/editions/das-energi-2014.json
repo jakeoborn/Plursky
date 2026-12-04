@@ -1,0 +1,180 @@
+{
+ "id": "das-energi-2014",
+ "festivalId": "das-energi",
+ "name": "Das Energi 2014",
+ "year": 2014,
+ "timezone": "America/Denver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-08-16",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "das-energi-2014:energi-field",
+   "name": "Energi Field"
+  },
+  {
+   "id": "das-energi-2014:the-bass-chamber",
+   "name": "The Bass Chamber"
+  }
+ ],
+ "artists": [
+  {
+   "id": "das-energi-2014:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:energi-field"
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2014:fury-mc-dino",
+   "name": "Fury + MC Dino",
+   "key": "fury-mc-dino",
+   "performers": [
+    "fury-mc-dino"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:the-bass-chamber"
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2014:bee-s-knees",
+   "name": "Bee’s Knees",
+   "key": "bee-s-knees",
+   "performers": [
+    "bee-s-knees"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:the-bass-chamber"
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2014:brillz",
+   "name": "Brillz",
+   "key": "brillz",
+   "performers": [
+    "brillz"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:the-bass-chamber"
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2014:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:the-bass-chamber"
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2014:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:the-bass-chamber"
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2014:3lau",
+   "name": "3LAU",
+   "key": "3lau",
+   "performers": [
+    "3lau"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:energi-field"
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2014:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:energi-field"
+    }
+   ]
+  },
+  {
+   "id": "das-energi-2014:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
+   "performers": [
+    "bingo-players"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "das-energi-2014:energi-field"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "slugmag.com",
+   "url": "https://www.slugmag.com/music/concert/show-reviews/das-energi-festival-the-great-saltair-0816/",
+   "title": "Das Energi Festival @ The Great Saltair 08.16",
+   "publisher": "SLUG Magazine",
+   "published": "2014-08-19",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "580d7bd3e8bb1be090d5b7d913044c7c4ac36692a9c674a97678410b6b95277e",
+   "bytes": 3436
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.slugmag.com/music/concert/show-reviews/das-energi-festival-the-great-saltair-0816/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "580d7bd3e8bb1be090d5b7d913044c7c4ac36692a9c674a97678410b6b95277e"
+   }
+  ]
+ }
+}

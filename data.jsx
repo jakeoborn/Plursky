@@ -764,6 +764,92 @@ const FESTIVALS_REGISTRY = [
     region:    "North America",
   },
   {
+    // ── Ultra Miami 2027 — Bayfront Park, Miami FL ──
+    // Added 2026-12-03 as a gated preview. SOURCE ultramusicfestival.com,
+    // read 2026-12-03: the homepage hero prints "March 26.27.28 · Miami,
+    // Bayfront Park" and the Ultra Worldwide list "ULTRA Miami · Mar 26 • 27
+    // • 28, 2027 · Miami, FL"; the tickets page's description says "a 3 day
+    // music festival taking place in Downtown Miami on Mar. 26, 27, 28,
+    // 2027". GA and VIP passes are sold through
+    // ultramusicfestival.frontgatetickets.com (links on the tickets page).
+    // The site's lineup page shows a Phase 1 lineup (27 billings, no days,
+    // stages or set times). It is NOT loaded here: loading it means a
+    // festival module (data/festivals/ultra-miami-2027.js) with the billing
+    // rules the other lineup-only modules follow, which is its own task.
+    // The 2026 lineup (data/festivals/ultra-miami-2026.js) is never reused
+    // under this entry.
+    config: {
+      id:        "ultra-miami-2027",
+      officialEvent: { website: "https://ultramusicfestival.com/", tickets: "https://ultramusicfestival.com/tickets/miami/", observedAt: "2026-12-03" },
+      name:      "Ultra Miami 2027",
+      shortName: "Ultra Miami",
+      brand:     "Ultra",
+      tagline:   "Three days on Biscayne Bay",
+      location:  "Bayfront Park · Miami, FL",
+      locationShort: "Bayfront Park",
+      dates:     "Mar 26–28, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://ultramusicfestival.com/", observedAt: "2026-12-03" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#2CD0D6",
+    emoji:     "🌊",
+    region:    "North America",
+  },
+  {
+    // ── Outside Lands 2027 — Golden Gate Park, San Francisco CA ──
+    // Added 2026-12-03 as a gated preview. SOURCE sfoutsidelands.com, read
+    // 2026-12-03: the homepage hero says "SAVE THE DATE! See you in the park
+    // August 6-8, 2027", under the OL27 dated logo. No lineup, tickets,
+    // stages or set times are announced; the 2026 lineup
+    // (data/festivals/outside-lands-2026.js) is never reused under this entry.
+    config: {
+      id:        "outside-lands-2027",
+      officialEvent: { website: "https://sfoutsidelands.com/", observedAt: "2026-12-03" },
+      name:      "Outside Lands 2027",
+      shortName: "Outside Lands",
+      brand:     "Outside Lands",
+      tagline:   "Three days of fog in Golden Gate Park",
+      location:  "Golden Gate Park · San Francisco, CA",
+      locationShort: "Golden Gate Park",
+      dates:     "Aug 6–8, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://sfoutsidelands.com/", observedAt: "2026-12-03" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#22c55e",
+    emoji:     "🌁",
+    region:    "North America",
+  },
+  {
+    // ── EDC Orlando 2027 — Tinker Field, Orlando FL ──
+    // Added 2026-12-03 as a gated preview. SOURCE orlando.edc.com, read
+    // 2026-12-03: the page title is "EDC Orlando | November 5-7, 2027 |
+    // Tinker Field" and the site (titled "EDC Orlando 2027") sells GA, GA+
+    // and VIP passes. LINEUP NOT ANNOUNCED: no artist is loaded, and the 2026
+    // lineup is never reused under this entry.
+    config: {
+      id:        "edc-orlando-2027",
+      officialEvent: { website: "https://orlando.edc.com/", observedAt: "2026-12-03" },
+      name:      "EDC Orlando 2027",
+      shortName: "EDC Orlando",
+      brand:     "EDC",
+      tagline:   "Three nights under the kinetic Florida sky",
+      location:  "Tinker Field · Orlando",
+      locationShort: "Tinker Field",
+      dates:     "Nov 5–7, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://orlando.edc.com/", observedAt: "2026-12-03" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#22c55e",
+    emoji:     "🌴",
+    region:    "North America",
+  },
+  {
     // ── EDC Las Vegas 2027 — Las Vegas Motor Speedway, Las Vegas NV ──
     // Added 2026-11-16 as a gated preview (Jake's field-test target).
     // SOURCE lasvegas.edc.com, read 2026-11-16: two weekends, "Dusk" May
@@ -1265,6 +1351,162 @@ const FESTIVALS_REGISTRY = [
     accent:    "#f97316",
     emoji:     "☢️",
     region:    "North America",
+  },
+  {
+    // ── VELD Music Festival 2027 — Downsview Park, Toronto ──
+    // Added 2026-11-27 as a gated preview. Dates and venue from VELD's official
+    // ticket site (veld.frontgatetickets.com, read 2026-11-25): "July 30 – August
+    // 1, we return to Downsview Park"; page title "VELD MUSIC FESTIVAL | July 30 -
+    // Aug 1, 2027 | DOWNSVIEW PARK". First lineup names posted there (Alesso,
+    // Chris Lake, deadmau5 RETRO5PECTIVE, Loud Luxury, Martin Garrix, Zedd, "many
+    // more to come"); not entered until the full lineup is out.
+    config: {
+      id:        "veld-2027",
+      officialEvent: { website: "https://veld.frontgatetickets.com/", observedAt: "2026-11-25" },
+      name:      "VELD Music Festival 2027",
+      shortName: "VELD",
+      brand:     "VELD",
+      tagline:   "Three days of electronic music at Downsview Park",
+      location:  "Downsview Park · Toronto, ON",
+      locationShort: "Downsview Park",
+      dates:     "Jul 30 – Aug 1, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://veld.frontgatetickets.com/", observedAt: "2026-11-25" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#22d3ee",
+    emoji:     "🍁",
+    region:    "North America",
+  },
+  {
+    // ── îLESONIQ 2027 — Parc Jean-Drapeau, Montreal ──
+    // Added 2026-11-27 as a gated preview. Dates and venue from ilesoniq.com/en
+    // (page title, read 2026-11-27): "îLESONIQ 2027 │ August 7-8 at Parc
+    // Jean-Drapeau │ August 7: îLESONIQ in the city"; weekend tickets on sale.
+    // The 2027 headliners are on an image only; no lineup entered yet.
+    config: {
+      id:        "ilesoniq-2027",
+      officialEvent: { website: "https://ilesoniq.com/en", observedAt: "2026-11-27" },
+      name:      "îLESONIQ 2027",
+      shortName: "îLESONIQ",
+      brand:     "îLESONIQ",
+      tagline:   "Montreal's electronic music festival on Île Sainte-Hélène",
+      location:  "Parc Jean-Drapeau · Montreal, QC",
+      locationShort: "Parc Jean-Drapeau",
+      dates:     "Aug 7–8, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://ilesoniq.com/en", observedAt: "2026-11-27" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#34d399",
+    emoji:     "🏝️",
+    region:    "North America",
+  },
+  {
+    // ── Wobbleland 2027 — San Jose Convention Center, San Jose CA ──
+    // Added 2026-11-27 as a gated preview. Dates and venue from wobbleland.com
+    // (read 2026-11-27): "August 20 + 21, 2027 · San Jose Convention Center ·
+    // San Jose, CA"; 18+, two nights; lineup "coming soon". The 2026 edition is
+    // on insomniac.com at the same venue; the 2027 date is on the festival's own
+    // site only so far.
+    config: {
+      id:        "wobbleland-2027",
+      officialEvent: { website: "https://wobbleland.com/", observedAt: "2026-11-27" },
+      name:      "Wobbleland 2027",
+      shortName: "Wobbleland",
+      brand:     "Wobbleland",
+      tagline:   "Two nights of bass music in downtown San Jose",
+      location:  "San Jose Convention Center · San Jose, CA",
+      locationShort: "San Jose Convention Center",
+      dates:     "Aug 20–21, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://wobbleland.com/", observedAt: "2026-11-27" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#a3e635",
+    emoji:     "🔊",
+    region:    "North America",
+  },
+  {
+    // ── FVDED in the Park 2027 — Holland Park, Surrey BC ──
+    // Added 2026-12-02 as a gated preview. Dates and venue from the festival's
+    // official ticket page on Frontgate (read 2026-12-02): "FVDED In The Park
+    // is back, July 9-11, 2027 at Holland Park". No 2027 lineup yet.
+    config: {
+      id:        "fvded-2027",
+      officialEvent: { website: "https://www.frontgatetickets.com/events/fvded-in-the-park", observedAt: "2026-12-02" },
+      name:      "FVDED in the Park 2027",
+      shortName: "FVDED",
+      brand:     "FVDED in the Park",
+      tagline:   "Three days of electronic and hip-hop in Surrey's Holland Park",
+      location:  "Holland Park · Surrey, BC",
+      locationShort: "Holland Park",
+      dates:     "Jul 9–11, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://www.frontgatetickets.com/events/fvded-in-the-park", observedAt: "2026-12-02" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#f472b6",
+    emoji:     "🌲",
+    region:    "North America",
+  },
+  {
+    // ── Festival d'été de Québec 2027 — Plains of Abraham, Quebec City ──
+    // Added 2026-12-02 as a gated preview. Dates from feq.ca/en (read
+    // 2026-12-02): "See you from July 8 to 18, 2027", "11 days of music in the
+    // heart of Quebec City"; its FAQ also lists July 6 to 16, 2028. Venue from
+    // feq.ca/en/handy-tips/getting-to-the-festival: the Plains of Abraham hold
+    // the Bell Stage, FEQ's biggest, with more stages downtown. Multi-genre; no
+    // 2027 lineup yet.
+    config: {
+      id:        "feq-2027",
+      officialEvent: { website: "https://www.feq.ca/en", observedAt: "2026-12-02" },
+      name:      "Festival d'été de Québec 2027",
+      shortName: "FEQ",
+      brand:     "Festival d'été de Québec",
+      tagline:   "Eleven days of music in the heart of Quebec City",
+      location:  "Plains of Abraham · Quebec City, QC",
+      locationShort: "Plains of Abraham",
+      dates:     "Jul 8–18, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://www.feq.ca/en", observedAt: "2026-12-02" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#60a5fa",
+    emoji:     "⚜️",
+    region:    "North America",
+  },
+  {
+    // ── Mysteryland 2027 — Haarlemmermeer, near Amsterdam ──
+    // Added 2026-12-02 as a gated preview. Mysteryland took 2026 off after its
+    // 2025 edition and returns with a new concept. Dates from mysteryland.nl/info
+    // (read 2026-12-02): "27-28-29 August 2027", 18+, in Haarlemmermeer near
+    // Amsterdam; the weekend ticket covers Sat 28 and Sun 29, Friday 27 is sold
+    // separately. A city listing shows Aug 20-22; the festival's own page wins.
+    // No 2027 lineup yet.
+    config: {
+      id:        "mysteryland-2027",
+      officialEvent: { website: "https://www.mysteryland.nl/info", observedAt: "2026-12-02" },
+      name:      "Mysteryland 2027",
+      shortName: "Mysteryland",
+      brand:     "Mysteryland",
+      tagline:   "The long-running Dutch dance festival returns with a new concept",
+      location:  "Haarlemmermeer · near Amsterdam, Netherlands",
+      locationShort: "Haarlemmermeer",
+      dates:     "Aug 27–29, 2027",
+      year:      2027,
+      // Night Print accent not measured yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://www.mysteryland.nl/info", observedAt: "2026-12-02" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#c084fc",
+    emoji:     "🌀",
+    region:    "Europe",
   },
   {
     // ── Lost Lands 2026 — Legend Valley, Thornville OH ──
@@ -1985,7 +2227,10 @@ function _resolveDefaultFestivalId(now) {
 // why pages read `dates` and not startMs/endMs) and the festival switcher.
 // Handles "Sep 18–20, 2026" and "Oct 2–4 & 9–11, 2026". A span that crosses a
 // month or a year names both ends in full ("Dec 31, 2026 – Jan 1, 2027",
-// Countdown NYE); without that branch it parsed as NO DATES (#109). Anything
+// Countdown NYE); without that branch it parsed as NO DATES (#109). A span
+// that crosses a month inside one year may print the year once ("Jul 30 –
+// Aug 1, 2027", VELD); a span printed that way whose end month comes first
+// would cross a year, so it is ambiguous and parses as nothing. Anything
 // else falls back to dayDates.
 function _festivalEventDates(cfg) {
   const MONTHS = { Jan:1, Feb:2, Mar:3, Apr:4, May:5, Jun:6, Jul:7, Aug:8, Sep:9, Oct:10, Nov:11, Dec:12 };
@@ -1994,6 +2239,8 @@ function _festivalEventDates(cfg) {
   if (m) return { start: ymd(m[1], m[2], m[6]), end: ymd(m[1], m[5] || m[3], m[6]) };
   const x = /^([A-Z][a-z]{2}) (\d+), (\d{4}) [–-] ([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
   if (x && MONTHS[x[1]] && MONTHS[x[4]]) return { start: ymd(x[1], x[2], x[3]), end: ymd(x[4], x[5], x[6]) };
+  const xm = /^([A-Z][a-z]{2}) (\d+) ?[–-] ?([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
+  if (xm && MONTHS[xm[1]] && MONTHS[xm[3]] && MONTHS[xm[1]] < MONTHS[xm[3]]) return { start: ymd(xm[1], xm[2], xm[5]), end: ymd(xm[3], xm[4], xm[5]) };
   // One-night events print one date ("Apr 3, 2027").
   const one = /^([A-Z][a-z]{2}) (\d+), (\d{4})$/.exec(cfg.dates || "");
   if (one && MONTHS[one[1]]) return { start: ymd(one[1], one[2], one[3]), end: ymd(one[1], one[2], one[3]) };
@@ -2143,6 +2390,11 @@ function getActiveFestivalId() {
 // leaves the address alone (the boot's own ?f= switch has already edited it).
 function setActiveFestivalAndReload(id, opts) {
   opts = opts || {};
+  // Analytics (analytics.js): the next load reports festival_opened with
+  // source "switch", and the page view this pushState would log is dropped,
+  // since the reload logs the real one.
+  window.__plkSwitching = true;
+  try { sessionStorage.setItem("plk_festival_switch", id); } catch {}
   // Screen links: the switch becomes a history entry of its own, so Back
   // returns to the screen it was made from. Written before the reload, and
   // before __plkReloading stops any further address writes for this page.
@@ -3540,8 +3792,11 @@ function attendanceVerdict(a, intervals, cfg, opts = {}) {
   if (timeClass === "third_party") return reached || gps.length < inside.length ? res("unknown", true, minutes, setMin, span(inside)) : res("brief", false, minutes, setMin, span(inside));
   const first = gps.length ? Math.min(...gps.map(r => r.from)) : Infinity;
   const last = gps.length ? Math.max(...gps.map(r => r.to)) : -Infinity;
-  if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return res("full", true, minutes, setMin, span(inside));
-  if (reached) return res("partial", true, minutes, setMin, span(inside));
+  // When you got there and when you left, as minutes into the set and before
+  // its end: the receipt's only inputs. Never a time of day.
+  const edges = { arrivedMin: Math.max(0, Math.round((first - w.startMs) / 60000)), leftEarlyMin: Math.max(0, Math.round((w.endMs - last) / 60000)) };
+  if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return { ...res("full", true, minutes, setMin, span(inside)), ...edges };
+  if (reached) return { ...res("partial", true, minutes, setMin, span(inside)), ...edges };
   if (gps.length < inside.length) return res("unknown", true, minutes, setMin, span(inside));   // a photo lifts it to caught, never to full
   return res("brief", false, minutes, setMin, span(inside));
 }
@@ -3553,6 +3808,23 @@ function attendanceVerdictLabel(v) {
   const r5 = n => Math.max(5, Math.round(n / 5) * 5);
   if (v.verdict === "partial") return v.minutes != null && v.setMin ? `≈ ${r5(v.minutes)} of ${r5(v.setMin)} min` : "Part of the set";
   if (v.verdict === "unknown" && v.caught && v.minutes) return `≈ ${r5(v.minutes)} min`;
+  return "";
+}
+
+// The set receipt: how the minutes fell, beside the label. "start to finish"
+// / "arrived 25 min in, left 5 min early". Rounded to 5 like the label, and
+// never a time of day or a place, so a screenshot shows neither. Only a full
+// or part set the evidence timed carries arrivedMin, so a correction, an
+// unknown length or a brief pass gets nothing.
+function attendanceReceipt(v) {
+  if (!v || v.arrivedMin == null || v.leftEarlyMin == null) return "";
+  if (v.verdict === "full") return "start to finish";
+  if (v.verdict !== "partial") return "";
+  const r5 = n => Math.round(n / 5) * 5;
+  const a = r5(v.arrivedMin), l = r5(v.leftEarlyMin);
+  if (a > 0 && l > 0) return `arrived ${a} min in, left ${l} min early`;
+  if (a > 0) return `arrived ${a} min in, stayed to the end`;
+  if (l > 0) return `there from the start, left ${l} min early`;
   return "";
 }
 

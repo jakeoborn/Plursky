@@ -1,0 +1,43 @@
+{
+  "id": "decadence-colorado-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "westword.com",
+    "url": "https://www.westword.com/music/decadence-festival-schedule-announced-by-global-dance-11589216/",
+    "title": "And the Decadence Schedule Is…",
+    "publisher": "Denver Westword",
+    "published": "2019-12-26",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ddb6977f52e5ba417090a745404eaa50cfe83451cdbb4db5ea83f5743a1c8c19",
+    "bytes": 2150
+  },
+  "printed": {
+    "days": {
+      "1": "December 30",
+      "2": "December 31"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "decadence-colorado",
+    "year": 2019,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2019-12-30..2019-12-31",
+    "evidence": "https://decadencenye.com/wp-content/uploads/2019/12/Decadence-2019-Schedule-SQUARE-FINAL.jpg",
+    "published": ""
+  },
+  "note": "The two main stages' schedules by day as published on 26 December 2019 (set times not used); the smaller Sound Off Grid and silent-disco stages are not listed. The schedule's 'Tiësto' comes through garbled, so the act is listed as the article's subtitle spells it, Tiesto.",
+  "verified": {
+    "billings": 31,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Cybernetic Arena",
+    "Evolutionary Arena"
+  ],
+  "dropped": []
+}

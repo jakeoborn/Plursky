@@ -151,6 +151,9 @@ Re-run any claim here with `node scripts/anchor-residuals.mjs`.
 - [x] **Re-verify Govball `snapchat`** — settled via the official 2026
       patron map in #320 (north/south conflict closed; blind waiver re-dated).
 
+## 📲 NATIVE SHARE — next iOS build (2026-12-01)
+- [ ] **Per-plan link previews in Messages**: when a plan is shared from the app, hand the share sheet its own link metadata (festival name, who shared it, a plan-specific image), so iMessage shows that plan instead of the generic site card. A native change (rides the next iOS build, not a web push). Done when a LinkPresentation probe of an in-app share shows the plan-specific title and image.
+
 ## 🖼️ FESTIVAL ART + NEW FAMILIES — tracker rows (2026-11-22, main `c118352a`)
 - [ ] **Official art for 10 registry festivals with no art entry** (strict audit on main `c118352a`, 2026-11-22; #578 `7e169bd9` gave 7 Commons photo tiles on 2026-11-24; the 2026-11-25 pass gave 5 more: BottleRock, Sónar, Time Warp and Beyond Wonderland Midwest from Commons, EDC LV from Flickr. Beyond Wonderland Midwest was dropped back to its letter tile on 2026-11-26 (Jake answered "whatever you recommend" in Slack at 12:33 CT to Instinct's recommendation to drop it; the photo was the SoCal 2010 edition). Each remaining one shows its letter tile, which `scripts/test-festival-art.mjs` accepts as the named fallback): bass-canyon-2027, beyond-wonderland-midwest-2027, day-zero-tulum-2027, lollapalooza-india-2027, lost-in-dreams-2027, medusa-2027, project-glow-2027, suenos-2027, tomorrowland-winter-2027, wasteland-2027. No reuse-cleared photo on Commons or Openverse for any of them on 2026-11-25 (Medusa's Milikinator files are gone from Commons). Each tile needs reuse-cleared art with its provenance in `festival-art/PROVENANCE.md`; nothing traced, nothing generated to look official.
 - [ ] **Rolling Loud Orlando 2026 (May 8–10)**: not in the registry or the census. A new festival family, built from official sources only, one festival per session, after the lineup batch. Tracker row, not a build yet.
@@ -741,10 +744,12 @@ Ordered by impact-per-engineering-hour.
       moments per `FESTIVAL_CONFIG.id` and let users tap back to past
       recaps. Right now the recap only ever represents "this
       festival."
-- [ ] **Account data export** — Apple is starting to ask. JSON dump
-      of `state.saved`, `plursky_attended_v1`, `plursky_moments_v1`
-      (metadata only, not blobs), Memories photo IDs, and any cloud
-      pull. Trigger from Me → Cloud account card → "Export my data".
+- [x] **Account data export** — DONE 2026-12-02: Me → Cloud account →
+      "Export my data", signed in or not. Every stored key is sorted
+      (`_STORAGE_KEY_CLASSES` in supabase.jsx); only the person's own data
+      and settings leave, never tokens, crew codes, other people's data or
+      caches, and photo files stay on the phone. Gate:
+      `scripts/test-account-export.mjs` fails on any unsorted key.
 - [ ] **Smart search bar** — natural-language lineup queries
       ("something like Lane 8 but darker"). Replaces the removed v97
       BYOK chat. Needs a server-side LLM proxy Edge Function +

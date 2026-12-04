@@ -1,0 +1,51 @@
+{
+  "id": "ultra-miami-2011",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "music.mxdwn.com",
+    "url": "https://music.mxdwn.com/2011/02/01/news/ultra-music-festival-announces-second-phase-line-up/",
+    "title": "Ultra Music Festival Announces Full Line-Up",
+    "publisher": "mxdwn Music",
+    "published": "2011-02-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "6c463af82702dca5481a443372107d89400baa71a2bc5be1328ba9d9436290e3",
+    "bytes": 3407
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 25",
+      "2": "Saturday, March 26",
+      "3": "Sunday, March 27"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-miami",
+    "year": 2011,
+    "lifecycle": "occurred",
+    "dates": "2011-03-25..2011-03-27",
+    "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
+    "published": "2026-11-04T03:10:48Z rev 1383677840"
+  },
+  "note": "The lineup by day and stage as announced on 1 February 2011 (\"to date\"); later additions and changes are not shown. The band !!! (Sunday, Live Stage) is left out because a punctuation-only name cannot be checked against the text, and the Saturday \"Roots Society Dome\" is kept as Root Society Dome.",
+  "spellings": {
+    "Armin van Buuren": "Armin Van Buuren"
+  },
+  "verified": {
+    "billings": 122,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Live Stage",
+    "Carl Cox & Friends",
+    "Mid Park Tower",
+    "Root Society Dome",
+    "A State of Trance 500"
+  ],
+  "dropped": []
+}

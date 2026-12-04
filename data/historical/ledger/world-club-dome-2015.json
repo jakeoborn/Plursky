@@ -1,0 +1,43 @@
+{
+  "id": "world-club-dome-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "dance-charts.de",
+    "url": "https://www.dance-charts.de/201502124864/bigcitybeats-world-club-dome-2015-line-up",
+    "title": "BigCityBeats WorldClubDome 2015: Line Up",
+    "publisher": "Dance-Charts",
+    "published": "2015-02-12",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "79dad20b0b1e7f45b4f7235f53b8b70aaae6d6174edcfff54fe7db43ada5d3b7",
+    "bytes": 3843
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "world-club-dome",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-06-05..2015-06-07",
+    "evidence": "https://www.musikwoche.de/live/35000-besucher-kamen-pro-tag-zum-big-city-beats-world-club-dome-6c9cd2295e34c3cbb0da4ac38addec7a",
+    "published": "2015-06-11"
+  },
+  "note": "The lineup as announced on 12 February 2015, four months before the first three-day edition, grouped by stage where the article names one and with no days; several stage lists end in \"uvm.\" (and more), and acts added later are not shown. Names the article repeats under \"Weitere Künstler\" are counted once; its spellings are kept (it prints both Arya Reddy and Ayra Reddy).",
+  "verified": {
+    "billings": 89,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Space Ibiza Stage",
+    "Tonspiel Tent",
+    "Musical Madness Stage",
+    "Hypercat Stage",
+    "Bootshaus Stage"
+  ],
+  "dropped": []
+}

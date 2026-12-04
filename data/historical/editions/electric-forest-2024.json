@@ -1,0 +1,255 @@
+{
+ "id": "electric-forest-2024",
+ "festivalId": "electric-forest",
+ "name": "Electric Forest 2024",
+ "year": 2024,
+ "timezone": "America/Detroit",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2024-06-20",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2024-06-21",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2024-06-22",
+   "label": "Saturday"
+  },
+  {
+   "day": 4,
+   "date": "2024-06-23",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "electric-forest-2024:everything-always-dom-dolla-john-summit",
+   "name": "Everything Always (Dom Dolla + John Summit)",
+   "key": "everything-always-dom-dolla-john-summit",
+   "performers": [
+    "everything-always-dom-dolla-john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:nelly-furtado",
+   "name": "Nelly Furtado",
+   "key": "nelly-furtado",
+   "performers": [
+    "nelly-furtado"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:the-disco-biscuits",
+   "name": "The Disco Biscuits",
+   "key": "the-disco-biscuits",
+   "performers": [
+    "the-disco-biscuits"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:ben-bohmer",
+   "name": "Ben Böhmer",
+   "key": "ben-bohmer",
+   "performers": [
+    "ben-bohmer"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:knock2",
+   "name": "Knock2",
+   "key": "knock2",
+   "performers": [
+    "knock2"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:ludacris",
+   "name": "Ludacris",
+   "key": "ludacris",
+   "performers": [
+    "ludacris"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:subtonics",
+   "name": "Subtonics",
+   "key": "subtonics",
+   "performers": [
+    "subtonics"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:psyren-clozee-lsdream",
+   "name": "Psyren (Clozee + LSDREAM)",
+   "key": "psyren-clozee-lsdream",
+   "performers": [
+    "psyren-clozee-lsdream"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:charlotte-de-witte",
+   "name": "Charlotte de Witte",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:gigantic-nghtmre",
+   "name": "Gigantic NGHTMRE",
+   "key": "gigantic-nghtmre",
+   "performers": [
+    "gigantic-nghtmre"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:umphrey-s-mcgee",
+   "name": "Umphrey's Mcgee",
+   "key": "umphrey-s-mcgee",
+   "performers": [
+    "umphrey-s-mcgee"
+   ],
+   "appearances": [
+    {
+     "day": 4
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "upnorthlive.com",
+   "url": "https://upnorthlive.com/news/local/lineup-announced-for-2024-electric-forest-music-festival",
+   "title": "Lineup announced for 2024 Electric Forest music festival",
+   "publisher": "UpNorthLive (WPBN/WGTU)",
+   "published": "2023-12-05",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "490735eca3e1f5338cd315173c6c4e7108ae6176b4f2b79d0ef863a242a8813d",
+   "bytes": 1140
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://upnorthlive.com/news/local/lineup-announced-for-2024-electric-forest-music-festival",
+    "fetchedAt": "2026-11-27",
+    "sha256": "490735eca3e1f5338cd315173c6c4e7108ae6176b4f2b79d0ef863a242a8813d"
+   }
+  ]
+ }
+}

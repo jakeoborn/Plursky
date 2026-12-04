@@ -1,0 +1,312 @@
+{
+ "id": "decadence-arizona-2016",
+ "festivalId": "decadence-arizona",
+ "name": "Decadence Arizona 2016",
+ "year": 2016,
+ "timezone": "America/Phoenix",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-12-30",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-12-31",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "decadence-arizona-2016:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:deadmau5",
+   "name": "Deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:disclosure",
+   "name": "Disclosure",
+   "key": "disclosure",
+   "performers": [
+    "disclosure"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:jauz",
+   "name": "Jauz",
+   "key": "jauz",
+   "performers": [
+    "jauz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:4b",
+   "name": "4B",
+   "key": "4b",
+   "performers": [
+    "4b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:bijou",
+   "name": "Bijou",
+   "key": "bijou",
+   "performers": [
+    "bijou"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:corporate-slackrs",
+   "name": "Corporate Slackrs",
+   "key": "corporate-slackrs",
+   "performers": [
+    "corporate-slackrs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:the-him",
+   "name": "The Him",
+   "key": "the-him",
+   "performers": [
+    "the-him"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:jackal",
+   "name": "Jackal",
+   "key": "jackal",
+   "performers": [
+    "jackal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:justin-jay",
+   "name": "Justin Jay",
+   "key": "justin-jay",
+   "performers": [
+    "justin-jay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:kennedy-jones",
+   "name": "Kennedy Jones",
+   "key": "kennedy-jones",
+   "performers": [
+    "kennedy-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:kill-paris",
+   "name": "Kill Paris",
+   "key": "kill-paris",
+   "performers": [
+    "kill-paris"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:malaa",
+   "name": "Malaa",
+   "key": "malaa",
+   "performers": [
+    "malaa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:ookay",
+   "name": "Ookay",
+   "key": "ookay",
+   "performers": [
+    "ookay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:pusher",
+   "name": "Pusher",
+   "key": "pusher",
+   "performers": [
+    "pusher"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:sam-feldt",
+   "name": "Sam Feldt",
+   "key": "sam-feldt",
+   "performers": [
+    "sam-feldt"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:slander",
+   "name": "Slander",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:slushii",
+   "name": "Slushii",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:vanic",
+   "name": "Vanic",
+   "key": "vanic",
+   "performers": [
+    "vanic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:yookie",
+   "name": "Yookie",
+   "key": "yookie",
+   "performers": [
+    "yookie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "decadence-arizona-2016:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dancingastronaut.com",
+   "url": "https://dancingastronaut.com/2016/12/decadence-arizona-announces-final-lineup-2016-event-enter-win-vip-tickets/",
+   "title": "Decadence Arizona announces final lineup for 2016 event; Enter to win VIP tickets",
+   "publisher": "Dancing Astronaut",
+   "published": "2016-12-21",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "944dddcf094fb4bcf6246321fdb3328d3b86dfb0a5c24000a144f950585b0f1a",
+   "bytes": 1033
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://dancingastronaut.com/2016/12/decadence-arizona-announces-final-lineup-2016-event-enter-win-vip-tickets/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "944dddcf094fb4bcf6246321fdb3328d3b86dfb0a5c24000a144f950585b0f1a"
+   }
+  ]
+ }
+}

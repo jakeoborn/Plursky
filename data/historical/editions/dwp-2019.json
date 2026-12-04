@@ -1,0 +1,954 @@
+{
+ "id": "dwp-2019",
+ "festivalId": "dwp",
+ "name": "Djakarta Warehouse Project 2019",
+ "year": 2019,
+ "timezone": "Asia/Jakarta",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2019-12-13",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2019-12-14",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2019-12-15",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "dwp-2019:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:jeffrey-sutorius-dash-berlin",
+   "name": "Jeffrey Sutorius (Dash Berlin)",
+   "key": "jeffrey-sutorius-dash-berlin",
+   "performers": [
+    "jeffrey-sutorius-dash-berlin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:22-bullets",
+   "name": "22 Bullets",
+   "key": "22-bullets",
+   "performers": [
+    "22-bullets"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:devarra",
+   "name": "Devarra",
+   "key": "devarra",
+   "performers": [
+    "devarra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:ghastly",
+   "name": "Ghastly",
+   "key": "ghastly",
+   "performers": [
+    "ghastly"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:mark-sixma-b2b-jordan-suckley",
+   "name": "Mark Sixma B2B Jordan Suckley",
+   "key": "mark-sixma-b2b-jordan-suckley",
+   "performers": [
+    "mark-sixma",
+    "jordan-suckley"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:moksi",
+   "name": "Moksi",
+   "key": "moksi",
+   "performers": [
+    "moksi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:rayray",
+   "name": "Rayray",
+   "key": "rayray",
+   "performers": [
+    "rayray"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:sihk",
+   "name": "Sihk",
+   "key": "sihk",
+   "performers": [
+    "sihk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:wiwek",
+   "name": "Wiwek",
+   "key": "wiwek",
+   "performers": [
+    "wiwek"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:aydra",
+   "name": "Aydra",
+   "key": "aydra",
+   "performers": [
+    "aydra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:evan-virgan",
+   "name": "Evan Virgan",
+   "key": "evan-virgan",
+   "performers": [
+    "evan-virgan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:get-looze-b2b-fungfung",
+   "name": "Get Looze B2B Fungfung",
+   "key": "get-looze-b2b-fungfung",
+   "performers": [
+    "get-looze",
+    "fungfung"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:hai",
+   "name": "Hai",
+   "key": "hai",
+   "performers": [
+    "hai"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:hathoris",
+   "name": "Hathoris",
+   "key": "hathoris",
+   "performers": [
+    "hathoris"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:pixiee",
+   "name": "Pixiee",
+   "key": "pixiee",
+   "performers": [
+    "pixiee"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:ride",
+   "name": "Ride",
+   "key": "ride",
+   "performers": [
+    "ride"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:stan",
+   "name": "Stan",
+   "key": "stan",
+   "performers": [
+    "stan"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:trilions",
+   "name": "Trilions",
+   "key": "trilions",
+   "performers": [
+    "trilions"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:zippy",
+   "name": "Zippy",
+   "key": "zippy",
+   "performers": [
+    "zippy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:disclosure",
+   "name": "Disclosure",
+   "key": "disclosure",
+   "performers": [
+    "disclosure"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
+   "performers": [
+    "bassjackers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:cash-cash",
+   "name": "Cash Cash",
+   "key": "cash-cash",
+   "performers": [
+    "cash-cash"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:r3hab",
+   "name": "R3HAB",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:brohug",
+   "name": "Brohug",
+   "key": "brohug",
+   "performers": [
+    "brohug"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:chelina-manuhutu",
+   "name": "Chelina Manuhutu",
+   "key": "chelina-manuhutu",
+   "performers": [
+    "chelina-manuhutu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:dj-l",
+   "name": "DJ L",
+   "key": "dj-l",
+   "performers": [
+    "dj-l"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:fun-on-a-weekend",
+   "name": "Fun On A Weekend",
+   "key": "fun-on-a-weekend",
+   "performers": [
+    "fun-on-a-weekend"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:marc-maya",
+   "name": "Marc Maya",
+   "key": "marc-maya",
+   "performers": [
+    "marc-maya"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:mario-biani",
+   "name": "Mario Biani",
+   "key": "mario-biani",
+   "performers": [
+    "mario-biani"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:meduza",
+   "name": "Meduza",
+   "key": "meduza",
+   "performers": [
+    "meduza"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:riva-starr",
+   "name": "Riva Starr",
+   "key": "riva-starr",
+   "performers": [
+    "riva-starr"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:softest-hard",
+   "name": "Softest Hard",
+   "key": "softest-hard",
+   "performers": [
+    "softest-hard"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:w-w",
+   "name": "w.W",
+   "key": "w-w",
+   "performers": [
+    "w-w"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:andre-dunant",
+   "name": "Andre Dunant",
+   "key": "andre-dunant",
+   "performers": [
+    "andre-dunant"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:hyde",
+   "name": "Hyde",
+   "key": "hyde",
+   "performers": [
+    "hyde"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:jody",
+   "name": "Jody",
+   "key": "jody",
+   "performers": [
+    "jody"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:joyo",
+   "name": "Joyo",
+   "key": "joyo",
+   "performers": [
+    "joyo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:kentaro",
+   "name": "Kentaro",
+   "key": "kentaro",
+   "performers": [
+    "kentaro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:okiocto",
+   "name": "Okiocto",
+   "key": "okiocto",
+   "performers": [
+    "okiocto"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:chromeo-dj-set",
+   "name": "Chromeo (DJ set)",
+   "key": "chromeo-dj-set",
+   "performers": [
+    "chromeo-dj-set"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:jonas-blue",
+   "name": "Jonas Blue",
+   "key": "jonas-blue",
+   "performers": [
+    "jonas-blue"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:martin-solveig",
+   "name": "Martin Solveig",
+   "key": "martin-solveig",
+   "performers": [
+    "martin-solveig"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:mattn",
+   "name": "Mattn",
+   "key": "mattn",
+   "performers": [
+    "mattn"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:tinashe",
+   "name": "Tinashe",
+   "key": "tinashe",
+   "performers": [
+    "tinashe"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:salvatore-ganacci",
+   "name": "Salvatore Ganacci",
+   "key": "salvatore-ganacci",
+   "performers": [
+    "salvatore-ganacci"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:generik",
+   "name": "Generik",
+   "key": "generik",
+   "performers": [
+    "generik"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:motez",
+   "name": "Motez",
+   "key": "motez",
+   "performers": [
+    "motez"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:yung-bae",
+   "name": "Yung Bae",
+   "key": "yung-bae",
+   "performers": [
+    "yung-bae"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:bate",
+   "name": "Bate",
+   "key": "bate",
+   "performers": [
+    "bate"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:fendy",
+   "name": "Fendy",
+   "key": "fendy",
+   "performers": [
+    "fendy"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:hachi",
+   "name": "Hachi",
+   "key": "hachi",
+   "performers": [
+    "hachi"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:hizkia",
+   "name": "Hizkia",
+   "key": "hizkia",
+   "performers": [
+    "hizkia"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:nathalie",
+   "name": "Nathalie",
+   "key": "nathalie",
+   "performers": [
+    "nathalie"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:patricia-schuldtz",
+   "name": "Patricia Schuldtz",
+   "key": "patricia-schuldtz",
+   "performers": [
+    "patricia-schuldtz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:pyt-soundsystem",
+   "name": "PYT Soundsystem",
+   "key": "pyt-soundsystem",
+   "performers": [
+    "pyt-soundsystem"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:whisnu-santika",
+   "name": "Whisnu Santika",
+   "key": "whisnu-santika",
+   "performers": [
+    "whisnu-santika"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:yako",
+   "name": "Yako",
+   "key": "yako",
+   "performers": [
+    "yako"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  },
+  {
+   "id": "dwp-2019:yesterday-afternoon-boys",
+   "name": "Yesterday Afternoon Boys",
+   "key": "yesterday-afternoon-boys",
+   "performers": [
+    "yesterday-afternoon-boys"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "amp.kompas.com",
+   "url": "https://amp.kompas.com/hype/read/2019/11/22/162049266/index.html",
+   "title": "Yuk, Cek Daftar Lengkap Artis Pengisi DWP",
+   "publisher": "Kompas.com",
+   "published": "2019-11-22",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "d7366f84d7ecc8f3323be19f46ab0156e5eb98fc5fd928a86de1dd0b0da1fec2",
+   "bytes": 4382
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://amp.kompas.com/hype/read/2019/11/22/162049266/index.html",
+    "fetchedAt": "2026-12-02",
+    "sha256": "d7366f84d7ecc8f3323be19f46ab0156e5eb98fc5fd928a86de1dd0b0da1fec2"
+   }
+  ]
+ }
+}

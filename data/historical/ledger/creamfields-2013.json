@@ -1,0 +1,59 @@
+{
+  "id": "creamfields-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/List_of_Creamfields_line-ups",
+    "title": "List of Creamfields line-ups",
+    "publisher": "Wikipedia",
+    "published": "2025-04-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d44d5c46338195b1a1f216d3febf14596b3e747a23ed563ff0f93cc22e67265f",
+    "bytes": 2373
+  },
+  "printed": {
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-08-23..2013-08-25",
+    "evidence": "https://www.warringtonguardian.co.uk/news/10637981.more-than-80-arrested-at-creamfields/",
+    "published": "2013-08-28"
+  },
+  "note": "Wikipedia's stage-by-stage table for 2013, citing the Welwyn Hatfield Times; the page's other years are trimmed from the saved text. The last name in Sunday's Nation cell is cut off as \"Jac\" in the saved text and is left out.",
+  "verified": {
+    "billings": 121,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "That Mixmag Thing",
+    "Riva Starr presents Snatch!",
+    "Unit7 Presents WRHSmusic",
+    "North Stage",
+    "Clublife South Stage",
+    "Anjunabeats",
+    "Size Matters",
+    "Pryda Friends",
+    "Annie Mac presents",
+    "Hed Kandi Hospitality",
+    "It's all gone... Pete Tong",
+    "Skream & Benga present",
+    "Toolroom",
+    "Cream",
+    "Richie Hawtin presents Enter",
+    "Sebastian Ingrosso presents",
+    "Nation"
+  ],
+  "dropped": []
+}

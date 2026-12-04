@@ -1,0 +1,2870 @@
+{
+ "id": "coachella-2013",
+ "festivalId": "coachella",
+ "name": "Coachella 2013",
+ "year": 2013,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2013-04-12",
+   "label": "Weekend 1 · Friday"
+  },
+  {
+   "day": 2,
+   "date": "2013-04-13",
+   "label": "Weekend 1 · Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2013-04-14",
+   "label": "Weekend 1 · Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2013-04-19",
+   "label": "Weekend 2 · Friday"
+  },
+  {
+   "day": 5,
+   "date": "2013-04-20",
+   "label": "Weekend 2 · Saturday"
+  },
+  {
+   "day": 6,
+   "date": "2013-04-21",
+   "label": "Weekend 2 · Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "coachella-2013:the-stone-roses",
+   "name": "The Stone Roses",
+   "key": "the-stone-roses",
+   "performers": [
+    "the-stone-roses"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:blur",
+   "name": "Blur",
+   "key": "blur",
+   "performers": [
+    "blur"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:yeah-yeah-yeahs",
+   "name": "Yeah Yeah Yeahs",
+   "key": "yeah-yeah-yeahs",
+   "performers": [
+    "yeah-yeah-yeahs"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:modest-mouse",
+   "name": "Modest Mouse",
+   "key": "modest-mouse",
+   "performers": [
+    "modest-mouse"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:lou-reed",
+   "name": "Lou Reed",
+   "key": "lou-reed",
+   "performers": [
+    "lou-reed"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:jurassic-5",
+   "name": "Jurassic 5",
+   "key": "jurassic-5",
+   "performers": [
+    "jurassic-5"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:grinderman",
+   "name": "Grinderman",
+   "key": "grinderman",
+   "performers": [
+    "grinderman"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dog-blood",
+   "name": "Dog Blood",
+   "key": "dog-blood",
+   "performers": [
+    "dog-blood"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:how-to-destroy-angels",
+   "name": "How To Destroy Angels",
+   "key": "how-to-destroy-angels",
+   "performers": [
+    "how-to-destroy-angels"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:passion-pit",
+   "name": "Passion Pit",
+   "key": "passion-pit",
+   "performers": [
+    "passion-pit"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:tegan-and-sara",
+   "name": "Tegan and Sara",
+   "key": "tegan-and-sara",
+   "performers": [
+    "tegan-and-sara"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:band-of-horses",
+   "name": "Band of Horses",
+   "key": "band-of-horses",
+   "performers": [
+    "band-of-horses"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:beach-house",
+   "name": "Beach House",
+   "key": "beach-house",
+   "performers": [
+    "beach-house"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:metric",
+   "name": "Metric",
+   "key": "metric",
+   "performers": [
+    "metric"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:local-natives",
+   "name": "Local Natives",
+   "key": "local-natives",
+   "performers": [
+    "local-natives"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:of-monsters-and-men",
+   "name": "Of Monsters and Men",
+   "key": "of-monsters-and-men",
+   "performers": [
+    "of-monsters-and-men"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:japandroids",
+   "name": "Japandroids",
+   "key": "japandroids",
+   "performers": [
+    "japandroids"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:divine-fits",
+   "name": "Divine Fits",
+   "key": "divine-fits",
+   "performers": [
+    "divine-fits"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:stars",
+   "name": "Stars",
+   "key": "stars",
+   "performers": [
+    "stars"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:johnny-marr",
+   "name": "Johnny Marr",
+   "key": "johnny-marr",
+   "performers": [
+    "johnny-marr"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:luciano",
+   "name": "Luciano",
+   "key": "luciano",
+   "performers": [
+    "luciano"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:wolfgang-gartner",
+   "name": "Wolfgang Gartner",
+   "key": "wolfgang-gartner",
+   "performers": [
+    "wolfgang-gartner"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:modestep",
+   "name": "Modestep",
+   "key": "modestep",
+   "performers": [
+    "modestep"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:tommy-trash",
+   "name": "Tommy Trash",
+   "key": "tommy-trash",
+   "performers": [
+    "tommy-trash"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-shouting-matches",
+   "name": "The Shouting Matches",
+   "key": "the-shouting-matches",
+   "performers": [
+    "the-shouting-matches"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:four-tet",
+   "name": "Four Tet",
+   "key": "four-tet",
+   "performers": [
+    "four-tet"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:aesop-rock",
+   "name": "Aesop Rock",
+   "key": "aesop-rock",
+   "performers": [
+    "aesop-rock"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:alt-j",
+   "name": "Alt-J",
+   "key": "alt-j",
+   "performers": [
+    "alt-j"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:jello-biafra-and-the-guantanamo-school-of-medicine",
+   "name": "Jello Biafra and the Guantanamo School of Medicine",
+   "key": "jello-biafra-and-the-guantanamo-school-of-medicine",
+   "performers": [
+    "jello-biafra-and-the-guantanamo-school-of-medicine"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:tnight",
+   "name": "TNIGHT",
+   "key": "tnight",
+   "performers": [
+    "tnight"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:jake-bugg",
+   "name": "Jake Bugg",
+   "key": "jake-bugg",
+   "performers": [
+    "jake-bugg"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:earl-sweatshirt",
+   "name": "Earl Sweatshirt",
+   "key": "earl-sweatshirt",
+   "performers": [
+    "earl-sweatshirt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:polica",
+   "name": "Polica",
+   "key": "polica",
+   "performers": [
+    "polica"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:sparks",
+   "name": "Sparks",
+   "key": "sparks",
+   "performers": [
+    "sparks"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:tokyo-ska-paradise-orchestra",
+   "name": "Tokyo Ska Paradise Orchestra",
+   "key": "tokyo-ska-paradise-orchestra",
+   "performers": [
+    "tokyo-ska-paradise-orchestra"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:purity-ring",
+   "name": "Purity Ring",
+   "key": "purity-ring",
+   "performers": [
+    "purity-ring"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:lee-scrath-perry",
+   "name": "Lee Scrath Perry",
+   "key": "lee-scrath-perry",
+   "performers": [
+    "lee-scrath-perry"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dam-funk",
+   "name": "Dam-Funk",
+   "key": "dam-funk",
+   "performers": [
+    "dam-funk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dj-harvey",
+   "name": "DJ Harvey",
+   "key": "dj-harvey",
+   "performers": [
+    "dj-harvey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:jamie-xx",
+   "name": "Jamie xx",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:youth-lagoon",
+   "name": "Youth Lagoon",
+   "key": "youth-lagoon",
+   "performers": [
+    "youth-lagoon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:deathfix",
+   "name": "Deathfix",
+   "key": "deathfix",
+   "performers": [
+    "deathfix"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:c2c",
+   "name": "C2C",
+   "key": "c2c",
+   "performers": [
+    "c2c"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:beardyman",
+   "name": "Beardyman",
+   "key": "beardyman",
+   "performers": [
+    "beardyman"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:lord-huron",
+   "name": "Lord Huron",
+   "key": "lord-huron",
+   "performers": [
+    "lord-huron"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:palma-violets",
+   "name": "Palma Violets",
+   "key": "palma-violets",
+   "performers": [
+    "palma-violets"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:io-echo",
+   "name": "IO Echo",
+   "key": "io-echo",
+   "performers": [
+    "io-echo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:skinny-lister",
+   "name": "Skinny Lister",
+   "key": "skinny-lister",
+   "performers": [
+    "skinny-lister"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-neighbourhod",
+   "name": "The Neighbourhod",
+   "key": "the-neighbourhod",
+   "performers": [
+    "the-neighbourhod"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:sam-xl-pure-filth-sound",
+   "name": "Sam XL Pure Filth Sound",
+   "key": "sam-xl-pure-filth-sound",
+   "performers": [
+    "sam-xl-pure-filth-sound"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    },
+    {
+     "day": 4
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:phoenix",
+   "name": "Phoenix",
+   "key": "phoenix",
+   "performers": [
+    "phoenix"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-xx",
+   "name": "The xx",
+   "key": "the-xx",
+   "performers": [
+    "the-xx"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-postal-service",
+   "name": "The Postal Service",
+   "key": "the-postal-service",
+   "performers": [
+    "the-postal-service"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:sigur-ros",
+   "name": "Sigur Ros",
+   "key": "sigur-ros",
+   "performers": [
+    "sigur-ros"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:new-order",
+   "name": "New Order",
+   "key": "new-order",
+   "performers": [
+    "new-order"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:hot-chip",
+   "name": "Hot Chip",
+   "key": "hot-chip",
+   "performers": [
+    "hot-chip"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:grizzly-bear",
+   "name": "Grizzly Bear",
+   "key": "grizzly-bear",
+   "performers": [
+    "grizzly-bear"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:knife-party",
+   "name": "Knife Party",
+   "key": "knife-party",
+   "performers": [
+    "knife-party"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:two-door-cinema-club",
+   "name": "Two Door Cinema Club",
+   "key": "two-door-cinema-club",
+   "performers": [
+    "two-door-cinema-club"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:moby",
+   "name": "Moby",
+   "key": "moby",
+   "performers": [
+    "moby"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:descendents",
+   "name": "Descendents",
+   "key": "descendents",
+   "performers": [
+    "descendents"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:yeasayer",
+   "name": "Yeasayer",
+   "key": "yeasayer",
+   "performers": [
+    "yeasayer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:franz-ferdinand",
+   "name": "Franz Ferdinand",
+   "key": "franz-ferdinand",
+   "performers": [
+    "franz-ferdinand"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:violent-femmes",
+   "name": "Violent Femmes",
+   "key": "violent-femmes",
+   "performers": [
+    "violent-femmes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:simian-mobile-disco",
+   "name": "Simian Mobile Disco",
+   "key": "simian-mobile-disco",
+   "performers": [
+    "simian-mobile-disco"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:spiritualized",
+   "name": "Spiritualized",
+   "key": "spiritualized",
+   "performers": [
+    "spiritualized"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:puscifer",
+   "name": "Puscifer",
+   "key": "puscifer",
+   "performers": [
+    "puscifer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:cafe-tacvba",
+   "name": "Cafe Tacvba",
+   "key": "cafe-tacvba",
+   "performers": [
+    "cafe-tacvba"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:portugal-the-man",
+   "name": "Portugal the Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-make-up",
+   "name": "The Make-up",
+   "key": "the-make-up",
+   "performers": [
+    "the-make-up"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:bat-for-lashes",
+   "name": "Bat For Lashes",
+   "key": "bat-for-lashes",
+   "performers": [
+    "bat-for-lashes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:fedde-le-grand",
+   "name": "Fedde Le Grand",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dropkick-murphys",
+   "name": "Dropkick Murphys",
+   "key": "dropkick-murphys",
+   "performers": [
+    "dropkick-murphys"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:foals",
+   "name": "FOALS",
+   "key": "foals",
+   "performers": [
+    "foals"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:ben-howard",
+   "name": "Ben Howard",
+   "key": "ben-howard",
+   "performers": [
+    "ben-howard"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:2-chainz",
+   "name": "2 Chainz",
+   "key": "2-chainz",
+   "performers": [
+    "2-chainz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:janelle-monae",
+   "name": "Janelle Monae",
+   "key": "janelle-monae",
+   "performers": [
+    "janelle-monae"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:danny-brown",
+   "name": "Danny Brown",
+   "key": "danny-brown",
+   "performers": [
+    "danny-brown"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:wild-nothing",
+   "name": "Wild Nothing",
+   "key": "wild-nothing",
+   "performers": [
+    "wild-nothing"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:booka-shade",
+   "name": "Booka Shade",
+   "key": "booka-shade",
+   "performers": [
+    "booka-shade"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
+   "performers": [
+    "bingo-players"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:allen-stone",
+   "name": "Allen Stone",
+   "key": "allen-stone",
+   "performers": [
+    "allen-stone"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:el-p",
+   "name": "El-P",
+   "key": "el-p",
+   "performers": [
+    "el-p"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-selecter",
+   "name": "The Selecter",
+   "key": "the-selecter",
+   "performers": [
+    "the-selecter"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:kill-the-noise",
+   "name": "Kill The Noise",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-evens",
+   "name": "The Evens",
+   "key": "the-evens",
+   "performers": [
+    "the-evens"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:biffy-clyro",
+   "name": "Biffy Clyro",
+   "key": "biffy-clyro",
+   "performers": [
+    "biffy-clyro"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:theophilus-london",
+   "name": "Theophilus London",
+   "key": "theophilus-london",
+   "performers": [
+    "theophilus-london"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:baauer",
+   "name": "Baauer",
+   "key": "baauer",
+   "performers": [
+    "baauer"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:zane-lowe",
+   "name": "Zane Lowe",
+   "key": "zane-lowe",
+   "performers": [
+    "zane-lowe"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:trash-talk",
+   "name": "Trash Talk",
+   "key": "trash-talk",
+   "performers": [
+    "trash-talk"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:birdy-nam-nam",
+   "name": "Birdy Nam Nam",
+   "key": "birdy-nam-nam",
+   "performers": [
+    "birdy-nam-nam"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:action-bronson",
+   "name": "Action Bronson",
+   "key": "action-bronson",
+   "performers": [
+    "action-bronson"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:jason-bentley",
+   "name": "Jason Bentley",
+   "key": "jason-bentley",
+   "performers": [
+    "jason-bentley"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-wombats",
+   "name": "The Wombats",
+   "key": "the-wombats",
+   "performers": [
+    "the-wombats"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:guards",
+   "name": "Guards",
+   "key": "guards",
+   "performers": [
+    "guards"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:mona",
+   "name": "Mona",
+   "key": "mona",
+   "performers": [
+    "mona"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:savages",
+   "name": "Savages",
+   "key": "savages",
+   "performers": [
+    "savages"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:shovels-and-rope",
+   "name": "Shovels & Rope",
+   "key": "shovels-and-rope",
+   "performers": [
+    "shovels-and-rope"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:huoratron",
+   "name": "Huoratron",
+   "key": "huoratron",
+   "performers": [
+    "huoratron"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:kurt-vile",
+   "name": "Kurt Vile",
+   "key": "kurt-vile",
+   "performers": [
+    "kurt-vile"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:reignwolf",
+   "name": "Reignwolf",
+   "key": "reignwolf",
+   "performers": [
+    "reignwolf"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:cassy",
+   "name": "Cassy",
+   "key": "cassy",
+   "performers": [
+    "cassy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:3ball-mty",
+   "name": "3Ball MTY",
+   "key": "3ball-mty",
+   "performers": [
+    "3ball-mty"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:kids-these-days",
+   "name": "Kids These Days",
+   "key": "kids-these-days",
+   "performers": [
+    "kids-these-days"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-2-bears",
+   "name": "The 2 Bears",
+   "key": "the-2-bears",
+   "performers": [
+    "the-2-bears"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-colourist",
+   "name": "The Colourist",
+   "key": "the-colourist",
+   "performers": [
+    "the-colourist"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:vintage-trouble",
+   "name": "Vintage Trouble",
+   "key": "vintage-trouble",
+   "performers": [
+    "vintage-trouble"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    },
+    {
+     "day": 5
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:red-hot-chili-peppers",
+   "name": "Red Hot Chili Peppers",
+   "key": "red-hot-chili-peppers",
+   "performers": [
+    "red-hot-chili-peppers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:nick-cave-and-the-bad-seeds",
+   "name": "Nick Cave and the Bad Seeds",
+   "key": "nick-cave-and-the-bad-seeds",
+   "performers": [
+    "nick-cave-and-the-bad-seeds"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:vampire-weekend",
+   "name": "Vampire Weekend",
+   "key": "vampire-weekend",
+   "performers": [
+    "vampire-weekend"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:social-distortion",
+   "name": "Social Distortion",
+   "key": "social-distortion",
+   "performers": [
+    "social-distortion"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:wu-tang-clan",
+   "name": "Wu-Tang Clan",
+   "key": "wu-tang-clan",
+   "performers": [
+    "wu-tang-clan"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:tame-impala",
+   "name": "Tame Impala",
+   "key": "tame-impala",
+   "performers": [
+    "tame-impala"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-lumineers",
+   "name": "The Lumineers",
+   "key": "the-lumineers",
+   "performers": [
+    "the-lumineers"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dead-can-dance",
+   "name": "Dead Can Dance",
+   "key": "dead-can-dance",
+   "performers": [
+    "dead-can-dance"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:la-roux",
+   "name": "La Roux",
+   "key": "la-roux",
+   "performers": [
+    "la-roux"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:james-blake",
+   "name": "James Blake",
+   "key": "james-blake",
+   "performers": [
+    "james-blake"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:grimes",
+   "name": "Grimes",
+   "key": "grimes",
+   "performers": [
+    "grimes"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-gaslight-anthem",
+   "name": "The Gaslight Anthem",
+   "key": "the-gaslight-anthem",
+   "performers": [
+    "the-gaslight-anthem"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-faint",
+   "name": "The Faint",
+   "key": "the-faint",
+   "performers": [
+    "the-faint"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:paul-oakenfold",
+   "name": "Paul Oakenfold",
+   "key": "paul-oakenfold",
+   "performers": [
+    "paul-oakenfold"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dinosaur-jr",
+   "name": "Dinosaur Jr.",
+   "key": "dinosaur-jr",
+   "performers": [
+    "dinosaur-jr"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:raider-klan",
+   "name": "Raider Klan",
+   "key": "raider-klan",
+   "performers": [
+    "raider-klan"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:omd",
+   "name": "OMD",
+   "key": "omd",
+   "performers": [
+    "omd"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:roni-size",
+   "name": "Roni Size",
+   "key": "roni-size",
+   "performers": [
+    "roni-size"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-airborne-toxic-event",
+   "name": "The Airborne Toxic Event",
+   "key": "the-airborne-toxic-event",
+   "performers": [
+    "the-airborne-toxic-event"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:father-john-misty",
+   "name": "Father John Misty",
+   "key": "father-john-misty",
+   "performers": [
+    "father-john-misty"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:tanlines",
+   "name": "Tanlines",
+   "key": "tanlines",
+   "performers": [
+    "tanlines"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:rodriguez",
+   "name": "Rodriguez",
+   "key": "rodriguez",
+   "performers": [
+    "rodriguez"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:alex-clare",
+   "name": "Alex Clare",
+   "key": "alex-clare",
+   "performers": [
+    "alex-clare"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:jessie-ware",
+   "name": "Jessie Ware",
+   "key": "jessie-ware",
+   "performers": [
+    "jessie-ware"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:the-three-o-clock",
+   "name": "The Three O’Clock",
+   "key": "the-three-o-clock",
+   "performers": [
+    "the-three-o-clock"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:disclosure",
+   "name": "Disclosure",
+   "key": "disclosure",
+   "performers": [
+    "disclosure"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:mimosa",
+   "name": "Mimosa",
+   "key": "mimosa",
+   "performers": [
+    "mimosa"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:cloud-nothings",
+   "name": "Cloud Nothings",
+   "key": "cloud-nothings",
+   "performers": [
+    "cloud-nothings"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:parov-stelar-band",
+   "name": "Parov Stelar Band",
+   "key": "parov-stelar-band",
+   "performers": [
+    "parov-stelar-band"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:julio-bashmore",
+   "name": "Julio Bashmore",
+   "key": "julio-bashmore",
+   "performers": [
+    "julio-bashmore"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:thee-oh-sees",
+   "name": "Thee Oh Sees",
+   "key": "thee-oh-sees",
+   "performers": [
+    "thee-oh-sees"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dub-fx",
+   "name": "Dub Fx",
+   "key": "dub-fx",
+   "performers": [
+    "dub-fx"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:jeff-the-brotherhood",
+   "name": "JEFF the Brotherhood",
+   "key": "jeff-the-brotherhood",
+   "performers": [
+    "jeff-the-brotherhood"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:smith-westerns",
+   "name": "Smith Westerns",
+   "key": "smith-westerns",
+   "performers": [
+    "smith-westerns"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:dirtyphonics",
+   "name": "Dirtyphonics",
+   "key": "dirtyphonics",
+   "performers": [
+    "dirtyphonics"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:joris-voorn",
+   "name": "Joris Voorn",
+   "key": "joris-voorn",
+   "performers": [
+    "joris-voorn"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:hanni-el-khatib",
+   "name": "Hanni El Khatib",
+   "key": "hanni-el-khatib",
+   "performers": [
+    "hanni-el-khatib"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:danny-avila",
+   "name": "Danny Avila",
+   "key": "danny-avila",
+   "performers": [
+    "danny-avila"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:ghost",
+   "name": "Ghost",
+   "key": "ghost",
+   "performers": [
+    "ghost"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:diiv",
+   "name": "DIIV",
+   "key": "diiv",
+   "performers": [
+    "diiv"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:little-green-cars",
+   "name": "Little Green Cars",
+   "key": "little-green-cars",
+   "performers": [
+    "little-green-cars"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:mord-fustang",
+   "name": "Mord Fustang",
+   "key": "mord-fustang",
+   "performers": [
+    "mord-fustang"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:james-mccartney",
+   "name": "James McCartney",
+   "key": "james-mccartney",
+   "performers": [
+    "james-mccartney"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:unicorn-kid",
+   "name": "Unicorn Kid",
+   "key": "unicorn-kid",
+   "performers": [
+    "unicorn-kid"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:robert-delong",
+   "name": "Robert Delong",
+   "key": "robert-delong",
+   "performers": [
+    "robert-delong"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:white-arrows",
+   "name": "White Arrows",
+   "key": "white-arrows",
+   "performers": [
+    "white-arrows"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:deep-vally",
+   "name": "Deep Vally",
+   "key": "deep-vally",
+   "performers": [
+    "deep-vally"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:wild-belle",
+   "name": "Wild Belle",
+   "key": "wild-belle",
+   "performers": [
+    "wild-belle"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:adrian-lux",
+   "name": "Adrian Lux",
+   "key": "adrian-lux",
+   "performers": [
+    "adrian-lux"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  },
+  {
+   "id": "coachella-2013:ladies-night",
+   "name": "Ladies Night",
+   "key": "ladies-night",
+   "performers": [
+    "ladies-night"
+   ],
+   "appearances": [
+    {
+     "day": 3
+    },
+    {
+     "day": 6
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "concertaddicts.com",
+   "url": "https://www.concertaddicts.com/news-articles/festivals/festivals-coachella-2013-announces-lineup",
+   "title": "Coachella 2013 Announces Lineup",
+   "publisher": "Concert Addicts",
+   "published": "2013-01-25",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "0e4d7acde3c154ad2d08bf5ffe27b17588063e8e2bd1e37686462fcc7280b3ad",
+   "bytes": 3435
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.concertaddicts.com/news-articles/festivals/festivals-coachella-2013-announces-lineup",
+    "fetchedAt": "2026-12-02",
+    "sha256": "0e4d7acde3c154ad2d08bf5ffe27b17588063e8e2bd1e37686462fcc7280b3ad"
+   }
+  ]
+ }
+}

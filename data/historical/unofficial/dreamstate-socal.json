@@ -1,0 +1,93 @@
+{
+  "dreamstate-socal-2022": {
+    "festivalId": "dreamstate-socal",
+    "name": "Dreamstate SoCal 2022",
+    "year": 2022,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-11-18",
+        "Friday"
+      ],
+      [
+        "2022-11-19",
+        "Saturday"
+      ]
+    ]
+  },
+  "dreamstate-socal-2021": {
+    "festivalId": "dreamstate-socal",
+    "name": "Dreamstate SoCal 2021",
+    "year": 2021,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2021-11-19",
+        "Friday"
+      ],
+      [
+        "2021-11-20",
+        "Saturday"
+      ]
+    ]
+  },
+  "dreamstate-socal-2018": {
+    "festivalId": "dreamstate-socal",
+    "name": "Dreamstate SoCal 2018",
+    "year": 2018,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2018-11-23",
+        "Friday"
+      ],
+      [
+        "2018-11-24",
+        "Saturday"
+      ]
+    ]
+  },
+  "dreamstate-socal-2017": {
+    "festivalId": "dreamstate-socal",
+    "name": "Dreamstate SoCal 2017",
+    "year": 2017,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2017-11-24",
+        "Friday"
+      ],
+      [
+        "2017-11-25",
+        "Saturday"
+      ]
+    ]
+  },
+  "dreamstate-socal-2015": {
+    "festivalId": "dreamstate-socal",
+    "name": "Dreamstate SoCal 2015",
+    "year": 2015,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2015-11-27",
+        "Friday"
+      ],
+      [
+        "2015-11-28",
+        "Saturday"
+      ]
+    ]
+  }
+}

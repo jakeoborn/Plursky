@@ -1,0 +1,39 @@
+{
+  "id": "ubbi-dubbi-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2019",
+    "title": "Ubbi Dubbi Festival 2019 Lineup - Apr 27 - 28, 2019",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9198021993217701a1a8bec968e45525ecf663705c203bfc768b6654c129ac44",
+    "bytes": 1147
+  },
+  "printed": {
+    "days": {
+      "1": "Apr 27, 2019",
+      "2": "Apr 28, 2019"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ubbi-dubbi",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-04-27..2019-04-28",
+    "evidence": "https://pantherislandpavilion.com/past-events/ubbi-dubbi-festival-2019/",
+    "published": "2019-04-30"
+  },
+  "note": "JamBase's festival listing page, which prints the daily lineup; no publication date. Borgore and SVDDEN DEATH are listed singly, as printed. The page's text after the festival summary table is trimmed.",
+  "verified": {
+    "billings": 56,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

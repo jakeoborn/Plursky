@@ -1,0 +1,24 @@
+{
+  "acl-2010": {
+    "festivalId": "acl",
+    "name": "Austin City Limits 2010",
+    "year": 2010,
+    "timezone": "America/Chicago",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2010-10-08",
+        "Friday"
+      ],
+      [
+        "2010-10-09",
+        "Saturday"
+      ],
+      [
+        "2010-10-10",
+        "Sunday"
+      ]
+    ]
+  }
+}

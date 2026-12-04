@@ -26,6 +26,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { checkedOn } from './lib/festival-page-data.mjs';
+import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 
 const GENRE_FESTIVALS = ['edc-lv-2026'];
 const MIN_ACTS = 3;
@@ -88,13 +89,17 @@ const CSS = `<style>
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>`;
 
+// iOS Safari's Smart App Banner, the same tag the festival pages and the home
+// page carry. It is page chrome, not page content, so the lastmod fingerprint
+// leaves it out: adding it must not restamp every page's <lastmod>.
+const APP_BANNER = appBannerMeta('web-genre') + '\n';
 function shell({ title, desc, url, ld, body }, lastmod) {
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(title)}</title>
+${APP_BANNER}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
 <meta property="og:type" content="website">
@@ -112,9 +117,10 @@ ${JSON.stringify(ld, null, 2)}
 </script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="${appStoreHref('web-genre')}">Get the app</a></nav></div></header>
 ${body}
 <footer class="wrap">${lastmod ? `<p>Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p><a href="/genres/">All genres</a> · <a href="/welcome/#festivals">All festivals</a></p></footer>
+<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;
@@ -178,7 +184,7 @@ const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {
 const next = {}, files = new Map(), rows = [];
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const emit = (rel, model, k) => {
-  const h = hash(shell(model, null)), d = ledger[k]?.h === h ? ledger[k].d : TODAY;
+  const h = hash(shell(model, null).replace(APP_BANNER, '')), d = ledger[k]?.h === h ? ledger[k].d : TODAY;
   next[k] = { h, d }; files.set(rel, shell(model, d)); rows.push([model.url, d]);
 };
 emit('index.html', indexPage(), '_index');

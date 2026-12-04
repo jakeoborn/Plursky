@@ -1,0 +1,44 @@
+{
+  "id": "kappa-futurfestival-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "lostingroove.com",
+    "url": "https://lostingroove.com/2017/06/21/kappa-futurfestival-2017-le-informazioni-sulla-line-up-completa-e-progetti-speciali/",
+    "title": "Kappa FuturFestival 2017 – Le informazioni sulla line up completa e progetti speciali",
+    "publisher": "Lost In Groove",
+    "published": "2017-06-21",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "e689b06dd7f46409ef6fe0e9144cb9bac8ae2477d44b493994182a3e28797725",
+    "bytes": 2913
+  },
+  "printed": {
+    "days": {
+      "1": "SABATO 8 luglio",
+      "2": "DOMENICA 9 luglio"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "kappa-futurfestival",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-07-08..2017-07-09",
+    "evidence": "https://www.nssmag.com/en/reportage/11900/kappa-futurfestival-torino-8-9-07-17",
+    "published": "2017-07-10"
+  },
+  "note": "Lost In Groove article printing the full lineup by day and stage, as announced on 21 June 2017; later changes are not shown. The eleven local resident DJs the article lists without a day or stage are left out.",
+  "verified": {
+    "billings": 25,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Jägermeister Stage",
+    "Burn Stage",
+    "House Stage"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,565 @@
+{
+ "id": "bass-coast-2010",
+ "festivalId": "bass-coast",
+ "name": "Bass Coast 2010",
+ "year": 2010,
+ "timezone": "America/Vancouver",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2010-07-23",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2010-07-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2010-07-25",
+   "label": "Sunday"
+  },
+  {
+   "day": 4,
+   "date": "2010-07-26",
+   "label": "Monday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "bass-coast-2010:martyparty",
+   "name": "Martyparty",
+   "key": "martyparty",
+   "performers": [
+    "martyparty"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:megasoid",
+   "name": "Megasoid",
+   "key": "megasoid",
+   "performers": [
+    "megasoid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:djunya",
+   "name": "Djunya",
+   "key": "djunya",
+   "performers": [
+    "djunya"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:el-papa-chango",
+   "name": "El Papa Chango",
+   "key": "el-papa-chango",
+   "performers": [
+    "el-papa-chango"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:adam-shaikh",
+   "name": "Adam Shaikh",
+   "key": "adam-shaikh",
+   "performers": [
+    "adam-shaikh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:mat-the-alien",
+   "name": "Mat the Alien",
+   "key": "mat-the-alien",
+   "performers": [
+    "mat-the-alien"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:hrdvsion",
+   "name": "Hrdvsion",
+   "key": "hrdvsion",
+   "performers": [
+    "hrdvsion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:inkwell",
+   "name": "Inkwell",
+   "key": "inkwell",
+   "performers": [
+    "inkwell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:neighbour",
+   "name": "Neighbour",
+   "key": "neighbour",
+   "performers": [
+    "neighbour"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:bitchin",
+   "name": "Bitchin'",
+   "key": "bitchin",
+   "performers": [
+    "bitchin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:vinyl-ritchie",
+   "name": "Vinyl Ritchie",
+   "key": "vinyl-ritchie",
+   "performers": [
+    "vinyl-ritchie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:foxy-moron",
+   "name": "Foxy Moron",
+   "key": "foxy-moron",
+   "performers": [
+    "foxy-moron"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:adam-bomb",
+   "name": "Adam Bomb",
+   "key": "adam-bomb",
+   "performers": [
+    "adam-bomb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:bevvy-swift",
+   "name": "Bevvy Swift",
+   "key": "bevvy-swift",
+   "performers": [
+    "bevvy-swift"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:daega-sound",
+   "name": "Daega Sound",
+   "key": "daega-sound",
+   "performers": [
+    "daega-sound"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:dj-k-tel",
+   "name": "DJ K-Tel",
+   "key": "dj-k-tel",
+   "performers": [
+    "dj-k-tel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:eames",
+   "name": "Eames",
+   "key": "eames",
+   "performers": [
+    "eames"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:erica-dee",
+   "name": "Erica Dee",
+   "key": "erica-dee",
+   "performers": [
+    "erica-dee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:evolve",
+   "name": "Evolve",
+   "key": "evolve",
+   "performers": [
+    "evolve"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:hooded-fang",
+   "name": "Hooded Fang",
+   "key": "hooded-fang",
+   "performers": [
+    "hooded-fang"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:hxdb",
+   "name": "Hxdb",
+   "key": "hxdb",
+   "performers": [
+    "hxdb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:johnny-dubs",
+   "name": "Johnny Dubs",
+   "key": "johnny-dubs",
+   "performers": [
+    "johnny-dubs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:jpod-the-beat-chef",
+   "name": "Jpod The Beat Chef",
+   "key": "jpod-the-beat-chef",
+   "performers": [
+    "jpod-the-beat-chef"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:just-sheila",
+   "name": "Just Sheila",
+   "key": "just-sheila",
+   "performers": [
+    "just-sheila"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:kiweedtheredeyejedi",
+   "name": "KiweedTheRedEyeJedi",
+   "key": "kiweedtheredeyejedi",
+   "performers": [
+    "kiweedtheredeyejedi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:kori-k",
+   "name": "Kori K",
+   "key": "kori-k",
+   "performers": [
+    "kori-k"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:lighta",
+   "name": "Lighta",
+   "key": "lighta",
+   "performers": [
+    "lighta"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:lion-s",
+   "name": "Lion-S",
+   "key": "lion-s",
+   "performers": [
+    "lion-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:dj-lon",
+   "name": "DJ Lon",
+   "key": "dj-lon",
+   "performers": [
+    "dj-lon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:lorne-b",
+   "name": "Lorne B",
+   "key": "lorne-b",
+   "performers": [
+    "lorne-b"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:longwalkshortdock",
+   "name": "Longwalkshortdock",
+   "key": "longwalkshortdock",
+   "performers": [
+    "longwalkshortdock"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:max-ulis",
+   "name": "Max Ulis",
+   "key": "max-ulis",
+   "performers": [
+    "max-ulis"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:michael-red",
+   "name": "Michael Red",
+   "key": "michael-red",
+   "performers": [
+    "michael-red"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:pirahna-pirahna",
+   "name": "Pirahna Pirahna",
+   "key": "pirahna-pirahna",
+   "performers": [
+    "pirahna-pirahna"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:rawb-banks",
+   "name": "Rawb Banks",
+   "key": "rawb-banks",
+   "performers": [
+    "rawb-banks"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:ricochet",
+   "name": "Ricochet",
+   "key": "ricochet",
+   "performers": [
+    "ricochet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:riddim-fernandez",
+   "name": "Riddim Fernandez",
+   "key": "riddim-fernandez",
+   "performers": [
+    "riddim-fernandez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:ronin",
+   "name": "Ronin",
+   "key": "ronin",
+   "performers": [
+    "ronin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:self-evident",
+   "name": "Self Evident",
+   "key": "self-evident",
+   "performers": [
+    "self-evident"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:joeave",
+   "name": "JoeAve",
+   "key": "joeave",
+   "performers": [
+    "joeave"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:eradik",
+   "name": "Eradik",
+   "key": "eradik",
+   "performers": [
+    "eradik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:shamik",
+   "name": "Shamik",
+   "key": "shamik",
+   "performers": [
+    "shamik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:surgeon",
+   "name": "Surgeon",
+   "key": "surgeon",
+   "performers": [
+    "surgeon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:spilt-milk",
+   "name": "Spilt Milk",
+   "key": "spilt-milk",
+   "performers": [
+    "spilt-milk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:sweet-anomaly",
+   "name": "Sweet Anomaly",
+   "key": "sweet-anomaly",
+   "performers": [
+    "sweet-anomaly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:taal-mala",
+   "name": "Taal Mala",
+   "key": "taal-mala",
+   "performers": [
+    "taal-mala"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:the-librarian",
+   "name": "The Librarian",
+   "key": "the-librarian",
+   "performers": [
+    "the-librarian"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:mc-think-tank",
+   "name": "MC Think Tank",
+   "key": "mc-think-tank",
+   "performers": [
+    "mc-think-tank"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:tank-girl",
+   "name": "Tank Girl",
+   "key": "tank-girl",
+   "performers": [
+    "tank-girl"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:the-funk-hunters",
+   "name": "The Funk Hunters",
+   "key": "the-funk-hunters",
+   "performers": [
+    "the-funk-hunters"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:vincent-parker",
+   "name": "Vincent Parker",
+   "key": "vincent-parker",
+   "performers": [
+    "vincent-parker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:woodhead",
+   "name": "Woodhead",
+   "key": "woodhead",
+   "performers": [
+    "woodhead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:papa-josh",
+   "name": "Papa Josh",
+   "key": "papa-josh",
+   "performers": [
+    "papa-josh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:chadio",
+   "name": "Chadio",
+   "key": "chadio",
+   "performers": [
+    "chadio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:jana-lahti",
+   "name": "Jana Lahti",
+   "key": "jana-lahti",
+   "performers": [
+    "jana-lahti"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "bass-coast-2010:nam-shub",
+   "name": "Nam Shub",
+   "key": "nam-shub",
+   "performers": [
+    "nam-shub"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "piquenewsmagazine.com",
+   "url": "https://www.piquenewsmagazine.com/local-arts/sea-to-sky-festival-guide-2485931",
+   "title": "Sea to Sky festival guide",
+   "publisher": "Pique Newsmagazine",
+   "published": "2010-07-09",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "c2805fb20b51546de1602c8c2fa8d1f373c2b1260ed10e7e3ba64723f046e556",
+   "bytes": 2884
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.piquenewsmagazine.com/local-arts/sea-to-sky-festival-guide-2485931",
+    "fetchedAt": "2026-12-03",
+    "sha256": "c2805fb20b51546de1602c8c2fa8d1f373c2b1260ed10e7e3ba64723f046e556"
+   }
+  ]
+ }
+}

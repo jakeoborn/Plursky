@@ -11,7 +11,9 @@
 //
 // Exits non-zero on the first failure.
 
+import * as fs from "node:fs";
 import { readFileSync, existsSync, readdirSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
@@ -21,6 +23,36 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FESTIVAL_MODULES = readdirSync(join(ROOT, "data", "festivals"))
   .filter(f => f.endsWith(".js")).sort();
 const fail = m => { console.error(`\n✗ ${m}`); process.exit(1); };
+// Why a gate's child process failed, ahead of its output. A gate that printed
+// every check green and then hit its timeout or was killed must not read like
+// a failed check (2026-12-02: two such runs looked like real ✗ and passed alone).
+const gateDetail = e => {
+  const why = e?.code === "ETIMEDOUT" ? `gate timeout, killed by ${e.signal || "signal"}`
+    : e?.signal ? `killed by ${e.signal}`
+    : typeof e?.status === "number" ? `exit ${e.status}`
+    : e?.code ? String(e.code) : String(e?.message || "").split("\n")[0];
+  const out = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+  return [why && `[${why}]`, out].filter(Boolean).join(" ");
+};
+
+// ── Disk preflight ─────────────────────────────────────────────────────────
+// On 2026-12-01 a full disk made a later gate die with ENOSPC deep in the
+// run, which read like a flaky test rather than "the machine is full". Gates
+// write fixtures and browser profiles to the temp dir, so check both it and
+// the repo's volume up front and stop with one plain message.
+// VERIFY_MIN_FREE_GB overrides the floor (and lets the fail path be tested).
+{
+  const minGb = Number(process.env.VERIFY_MIN_FREE_GB ?? 2);
+  // Node before 18.15 has no statfsSync (package.json allows >=18): skip, never crash.
+  for (const dir of typeof fs.statfsSync === "function" ? [...new Set([ROOT, tmpdir()])] : []) {
+    const s = fs.statfsSync(dir);
+    const freeGb = (s.bavail * s.bsize) / 2 ** 30;
+    if (freeGb < minGb) {
+      fail(`Disk preflight: ${freeGb.toFixed(1)} GB free on the volume holding ${dir}; ` +
+        `verify needs at least ${minGb} GB. Free space first, or later gates fail with ENOSPC.`);
+    }
+  }
+}
 
 execFileSync(process.execPath, ["scripts/build-artist-photo-ledger.mjs", "--check"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-artist-photo-ledger.mjs"], { cwd: ROOT, stdio: "inherit" });
@@ -30,7 +62,10 @@ execFileSync(process.execPath, ["scripts/test-artist-bio-sources.mjs"], { cwd: R
 execFileSync(process.execPath, ["scripts/test-poster-billing.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-no-stray-jsx-comments.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-qa-press.mjs"], { cwd: ROOT, stdio: "inherit" });
+execFileSync(process.execPath, ["scripts/test-agent-log-merge.mjs"], { cwd: ROOT, stdio: "inherit" });
+execFileSync(process.execPath, ["scripts/test-app-version.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-welcome-page.mjs"], { cwd: ROOT, stdio: "inherit" });
+execFileSync(process.execPath, ["scripts/test-analytics.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-content-readiness.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-tm-affiliate.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-get-app-banner.mjs"], { cwd: ROOT, stdio: "inherit" });
@@ -396,7 +431,7 @@ if (fdata.length) {
                              { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     console.log("  " + out.trim().replace(/\n/g, "\n  "));
   } catch (e) {
-    const detail = ((e.stderr || "") + (e.stdout || "")).trim();
+    const detail = gateDetail(e);
     if (detail) console.log("  " + detail.replace(/\n/g, "\n  "));
     fail("generated festival pages are stale — run: node scripts/gen-festival-pages.mjs");
   }
@@ -415,7 +450,7 @@ if (fdata.length) {
                              { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     console.log("  " + out.trim());
   } catch (e) {
-    const detail = ((e.stderr || "") + (e.stdout || "")).trim();
+    const detail = gateDetail(e);
     if (detail) console.log("  " + detail.replace(/\n/g, "\n  "));
     fail("the festival status table is stale — run: node scripts/festival-status.mjs");
   }
@@ -433,7 +468,7 @@ if (fdata.length) {
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     console.log("  " + out.trim());
   } catch (e) {
-    const detail = ((e.stderr || "") + (e.stdout || "")).trim();
+    const detail = gateDetail(e);
     if (detail) console.log("  " + detail.replace(/\n/g, "\n  "));
     fail("the set-time importer failed its test — see above");
   }
@@ -449,7 +484,7 @@ if (fdata.length) {
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     console.log("  " + out.trim());
   } catch (e) {
-    const detail = ((e.stderr || "") + (e.stdout || "")).trim();
+    const detail = gateDetail(e);
     if (detail) console.log("  " + detail.replace(/\n/g, "\n  "));
     fail("the festival switcher order failed its test — see above");
   }
@@ -465,7 +500,7 @@ if (fdata.length) {
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     console.log("  " + out.trim());
   } catch (e) {
-    const detail = ((e.stderr || "") + (e.stdout || "")).trim();
+    const detail = gateDetail(e);
     if (detail) console.log("  " + detail.replace(/\n/g, "\n  "));
     fail("a dropped act is back in a lineup, or its record is incomplete — see above");
   }
@@ -2361,11 +2396,11 @@ const REGISTRATION_TOL_M = 25;
 
 console.log("▸ ACL September30 stable-identity and source gate");
 try { console.log(execFileSync(process.execPath, ["scripts/test-acl-september30.mjs"], {cwd:ROOT,encoding:"utf8"})); }
-catch(e) { fail("ACL September30 regression: " + (e.stdout || e.message)); }
+catch(e) { fail("ACL September30 regression: " + gateDetail(e)); }
 console.log("▸ ACL programming readiness - independent event identities and source-only vendor map");
 try {
   console.log(execFileSync(process.execPath, ["scripts/test-acl-programming-readiness.mjs"], { cwd: ROOT }).toString().trim());
-} catch (e) { fail("ACL programming readiness: " + (e.stdout || e.message)); }
+} catch (e) { fail("ACL programming readiness: " + gateDetail(e)); }
 
 if (process.argv.includes("--parse-only")) process.exit(0);
 
@@ -2377,7 +2412,7 @@ if (process.argv.includes("--parse-only")) process.exit(0);
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`mixed-import regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2392,7 +2427,7 @@ if (process.argv.includes("--parse-only")) process.exit(0);
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`EDC photo import regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2411,7 +2446,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`${label} regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2424,7 +2459,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`video mdta GPS regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2437,7 +2472,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`song estimate regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2452,7 +2487,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`setlist.fm fallback regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2469,7 +2504,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Apple Music playlist regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2484,7 +2519,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`attended scope regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2525,7 +2560,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`weekend photo tagging failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2539,7 +2574,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Scan my weekend failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2553,7 +2588,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Scan diagnostic failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2564,7 +2599,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Scan hours + confidence failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2575,7 +2610,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 420000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Multi-pass scan failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2586,7 +2621,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 420000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Past-edition scan failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2597,7 +2632,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 600000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Onboarding scan failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2608,7 +2643,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 120000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Shazam reasons failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2619,7 +2654,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 120000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Tagger trusted-GPS failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2630,7 +2665,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 600000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Lightbox retag search failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2641,7 +2676,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 120000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Share-moment failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2652,7 +2687,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 300000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Toast-over-modals failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2663,7 +2698,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 300000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Error-toast duration failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2674,7 +2709,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 120000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Paywall events failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2685,7 +2720,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 300000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Promo-code redeem failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2696,7 +2731,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`ACL W2 now-playing failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2707,7 +2742,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`capture-time trust failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2723,7 +2758,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`spotify read-only gate failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2740,7 +2775,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`apple music native gate failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2757,8 +2792,20 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`schedule diff engine failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+{
+  console.log("▸ Festival calendar gate — every .ics event = its page row, link iff file, mutants caught");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-festival-ics.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`festival calendars failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -2774,7 +2821,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write("  " + out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`set-times fetcher parser failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2789,7 +2836,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 300000 });
     process.stdout.write("  " + out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`set-times watch self-test failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2805,7 +2852,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 300000 });
     process.stdout.write("  " + out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`site watchdog test failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2822,7 +2869,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`offline packs failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2839,7 +2886,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`real map raw GPS failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2856,7 +2903,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`unregistered-art live fix failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2875,7 +2922,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`poster over real map failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2893,7 +2940,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`schedule review failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2909,7 +2956,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`schedule watch failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2929,7 +2976,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`sitemap fingerprint failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2945,7 +2992,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`map edition label failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2963,7 +3010,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`sitemap commit rows failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -2978,7 +3025,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`gen pages safe clear failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3000,7 +3047,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`memories grouping failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3025,7 +3072,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`memories library failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3044,7 +3091,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`landing state failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3058,7 +3105,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`festival art failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3073,7 +3120,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`artist pop failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3088,7 +3135,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`film strip names failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3104,7 +3151,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`artist no-day failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3120,7 +3167,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`artist spotify player failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3136,7 +3183,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`artist photo reach failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3152,7 +3199,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`page status failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3170,7 +3217,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`map overlay registration failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3189,7 +3236,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`real map default failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3202,7 +3249,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`set row faces failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3216,7 +3263,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`maplibre field load failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3232,7 +3279,7 @@ for (const [script, label] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 300000 });
     process.stdout.write(out.split("\n").filter(l => /✗|^✓/.test(l.trim())).join("\n") + "\n");
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`sw slow link failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3260,7 +3307,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`${file} failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3274,7 +3321,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`split the night failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3288,7 +3335,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`keep alerts failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3303,7 +3350,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`map no signal failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3319,7 +3366,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`III Points day split failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3336,7 +3383,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Coachella 2027 gate failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3353,7 +3400,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 600000 });
     process.stdout.write(out.split("\n").filter(l => !/^\s+✓ /.test(l) || /coachella shortlist:/.test(l)).join("\n"));
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").split("\n").filter(l => /✗|Error/.test(l)).join("\n").trim();
+    const detail = gateDetail({ status: e?.status, signal: e?.signal, code: e?.code, message: e?.message, stdout: [e?.stdout, e?.stderr].filter(Boolean).join("\n").split("\n").filter(l => /✗|Error/.test(l)).join("\n").trim() });
     // The filtered lines can hide a startup error (CI printed only "name: 'Error'"), so print the child's full stderr too.
     if (e?.stderr) process.stdout.write(`  shortlist gate stderr:\n${e.stderr}\n`);
     fail(`Coachella shortlist gate failed${detail ? ` — ${detail}` : ""}`);
@@ -3371,7 +3418,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Escape set times failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3388,7 +3435,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`saved-set view failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3404,7 +3451,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`CRSSD saved orphan failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3419,7 +3466,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Summerfest su24 removal failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3431,7 +3478,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Summerfest time evidence failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3443,7 +3490,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Summerfest School of Rock runtime failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3462,7 +3509,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`lineup readability failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3477,7 +3524,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`lineup stage hues failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3494,7 +3541,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`screen layout failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3511,7 +3558,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`artist registry failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3528,7 +3575,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 600000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`artists directory failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3543,7 +3590,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 600000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`career arc failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3575,7 +3622,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`today print failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3591,7 +3638,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`III Points accent pops failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3611,7 +3658,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`appearance failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3629,7 +3676,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`festival truth audit self-test failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3649,7 +3696,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`spotify image compliance failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3666,7 +3713,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`artist photo machine failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3687,7 +3734,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`media state failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3707,7 +3754,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`landing routing failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3724,8 +3771,24 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`screen links failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-b5e3. Wide layout ──────────────────────────────────────────────────
+// On a computer the tab bar is a side rail, reading screens sit in a centred
+// column, the map is full width and nothing scrolls sideways; a phone keeps
+// its bottom bar with four tabs and none of the rail's extras.
+{
+  console.log("▸ Wide-layout gate — side rail on a computer, phone unchanged");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-wide-layout.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`wide layout failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -3743,7 +3806,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`memories a11y failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3759,7 +3822,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`momentcard bleed failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3789,7 +3852,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`festival migration failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3812,7 +3875,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`festival FAQ structured data failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3834,7 +3897,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`festival capability claims failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3855,7 +3918,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`festival pages failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3873,7 +3936,7 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`artist pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
   }
 }
@@ -3892,22 +3955,23 @@ for (const [label, file] of [
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`official embeds failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
-// ── Public plan-share link, stage 1 (#74, PM spec v2 row 4) ──────────────
+// ── Public plan-share link (#74, PM spec v2 row 4) ───────────────────────
 // The payload allowlist + expiry contract (one file the app and Node share),
-// its in-memory server adapter, and the flag-off preview sheet: no network,
-// no token, no schema, the link item absent as shipped.
-for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"], ["service (in-memory)", "scripts/test-public-plan-share-service.mjs"], ["stage 1 preview", "scripts/test-plan-share-stage1.mjs"]]) {
+// its in-memory server adapter, the in-app link (preview is network-free; the
+// link carries exactly the previewed payload and turns off), and plan.html,
+// the never-indexed public page that re-projects every row through the contract.
+for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"], ["service (in-memory)", "scripts/test-public-plan-share-service.mjs"], ["in-app link", "scripts/test-plan-share-stage1.mjs"], ["public page", "scripts/test-plan-share-page.mjs"]]) {
   console.log(`▸ Plan-share ${label} gate`);
   try {
     const out = execFileSync(process.execPath, [file], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`plan-share ${label} failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3923,7 +3987,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`embeds tap-to-load failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3942,7 +4006,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`day-after cards failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3960,7 +4024,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`maps & hours failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3975,7 +4039,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`readiness probe failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -3992,8 +4056,60 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
     const out = execFileSync(process.execPath, ["scripts/test-genre-pages.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`genre pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8b. 404 page ──────────────────────────────────────────────────────
+// GitHub Pages serves 404.html at every missing path: noindex, root-absolute
+// links that resolve, and the install path (banner + App Store link).
+{
+  console.log("▸ 404 page gate — noindex, every link resolves from any path");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-404-page.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`404 page failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8b2. Desktop App Store QR ─────────────────────────────────────────
+// Festival pages offer desktop visitors a QR to the App Store. The SVG is
+// pinned to the bytes that were decoded; the figure is desktop-only.
+{
+  console.log("▸ App QR gate — decoded file pinned, every festival page, desktop only");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-app-qr.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`app QR failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8b3. App Store campaigns on the website ──────────────────────────
+// Every clickable App Store link on a public page carries Plursky's provider
+// token and a campaign naming the page (web-fest-<id>, web-artist, …).
+{
+  console.log("▸ App Store campaigns gate — every website App Store link carries pt + its page's ct");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-app-store-campaigns.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`App Store campaigns failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8c. App Store rating asks ────────────────────────────────────────
+// One throttle for recap / 10th saved set / Plus purchase: native only, one
+// app-side ask per 120 days, Recap from its 2nd visit.
+{
+  console.log("▸ Rating asks gate — native only, one ask per 120 days");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-rating-ask.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`rating asks failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
   }
 }
 
@@ -4011,7 +4127,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`shell portability failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4026,7 +4142,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`board freshness failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4041,7 +4157,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`session note failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4058,7 +4174,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`historical editions failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4069,7 +4185,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`coverage census failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4080,7 +4196,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`scan calendar failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4095,7 +4211,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
         { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
       process.stdout.write(out);
     } catch (e) {
-      const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+      const detail = gateDetail(e);
       fail(`memory self-test failed (${s})${detail ? ` — ${detail}` : ""}`);
     }
   }
@@ -4113,7 +4229,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Past Festivals UI failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4124,7 +4240,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Past look-backs failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4142,7 +4258,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Season Pass rescue failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4158,7 +4274,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`MusicKit renew failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4175,7 +4291,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Monthly win-back failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4190,7 +4306,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`Plus renewal states failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4205,7 +4321,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`TestFlight internal-only guard failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4277,7 +4393,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`archive recovery attribution failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4294,7 +4410,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`import review failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4311,7 +4427,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`live check-in failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4327,7 +4443,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`set attendance failed${detail ? ` — ${detail}` : ""}`);
   }
 
@@ -4340,7 +4456,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`photo-album replay failed${detail ? ` — ${detail}` : ""}`);
   }
 
@@ -4350,8 +4466,18 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`set evidence failed${detail ? `: ${detail}` : ""}`);
+  }
+
+  console.log("▸ Set receipt gate: start to finish / arrived N min in, no clock or place; runs become receipts 30 days after a festival ends");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-set-receipt.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`set receipt failed${detail ? `: ${detail}` : ""}`);
   }
 
   console.log("▸ Your weekend gate: caught sets only, marks clipped to the set, the 08:00 night rule, behind a flag, never Missed");
@@ -4360,7 +4486,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`your weekend failed${detail ? `: ${detail}` : ""}`);
   }
 
@@ -4370,7 +4496,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`set tracking failed${detail ? ` — ${detail}` : ""}`);
   }
 
@@ -4382,7 +4508,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`set tracking per festival failed${detail ? ` — ${detail}` : ""}`);
   }
 
@@ -4392,7 +4518,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`set tracking B failed${detail ? ` — ${detail}` : ""}`);
   }
 
@@ -4402,8 +4528,18 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`signal-aware failed${detail ? ` — ${detail}` : ""}`);
+  }
+
+  console.log("▸ Account export gate — every stored key sorted, only mine + settings leave, no token or other people, mutations, signed-out download");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-account-export.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`account export failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -4418,7 +4554,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`clash solver failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4434,7 +4570,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`crew meetups failed${detail ? ` — ${detail}` : ""}`);
   }
 
@@ -4444,7 +4580,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`crew beacon failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4459,7 +4595,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`map quick replies failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4475,7 +4611,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`ACL 2026 map failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4491,7 +4627,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`georef failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4508,7 +4644,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`festival stamp provenance failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4525,7 +4661,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`crew radar failed${detail ? ` — ${detail}` : ""}`);
   }
 }
@@ -4542,8 +4678,20 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
-    const detail = [e?.stdout, e?.stderr].filter(Boolean).join("\n").trim();
+    const detail = gateDetail(e);
     fail(`quick name failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// Browser gates that boot the app serve React/ReactDOM/supabase from
+// scripts/vendor/, never the live CDN (f16: a CDN stall failed Season Pass rescue).
+{
+  console.log("▸ Vendor wired — app-booting browser gates use scripts/vendor/");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-vendor-wired.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`vendor wired failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

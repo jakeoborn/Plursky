@@ -25,7 +25,8 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { loadBrowser } from './lib/load-browser.mjs';
-import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours } from './lib/festival-page-data.mjs';
+import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
+import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const F_DIR = join(ROOT, 'f');
@@ -35,6 +36,12 @@ const CAL = existsSync(join(ROOT, 'data/historical/scan-calendar.json')) ? JSON.
 let checks = 0, failed = 0;
 const fail = (msg) => { checks++; failed++; console.log(`  ✗  ${msg}`); };
 const ok = () => { checks++; };
+const QR_OK = appQrIsPinned(ROOT);
+
+// Where a page's "Festivals" breadcrumb leads: the welcome page's list, whose
+// anchor must exist or the breadcrumb lands mid-page on nothing.
+const FEST_LIST = '/welcome/#festivals';
+if (!/\bid="festivals"/.test(readFileSync(join(ROOT, 'welcome/index.html'), 'utf8'))) fail(`welcome/index.html has no id="festivals" for ${FEST_LIST}`); else ok();
 
 const decode = (s) => String(s)
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
@@ -118,7 +125,12 @@ function checkPage(entry, html, { verified }) {
 
   // Index state.
   const noindex = /<meta name="robots" content="noindex">/.test(html);
-  if (noindex !== (names.length === 0)) out.push(`noindex=${noindex} but the lineup has ${names.length} names`);
+  const shouldIndex = pageIndexable(entry, DS[id], ROOT);
+  if (noindex === shouldIndex) out.push(`noindex=${noindex} but pageIndexable says ${shouldIndex} (lineup ${names.length} names)`);
+  // A page with a lineup is always indexable; an indexable page without one
+  // must lead with a past edition and print its official dates.
+  if (names.length && noindex) out.push('has a lineup but is noindex');
+  if (!names.length && !noindex && !/id="lookback-h"/.test(html)) out.push('indexable without a lineup or a Look back section');
 
   // Map section iff a plate or an official map page.
   const plate = plateFor(cfg, ROOT);
@@ -132,7 +144,10 @@ function checkPage(entry, html, { verified }) {
   // "Earlier editions"; an open one lists every edition under "Past editions".
   // Each edition reads its own artist and set counts, and a lineup_only
   // edition says "set times not verified", never "0 sets": none were archived.
-  const past = HIST.filter(e => e.festivalId === id.replace(/-\d{4}$/, ''));
+  // Only EARLIER years: a finished festival's own year can be in the library
+  // too (a 2026 edition kept from its live schedule), and is never its own
+  // past edition.
+  const past = HIST.filter(e => e.festivalId === id.replace(/-\d{4}$/, '') && e.year < +id.slice(-4));
   const lookText = visibleText(section(html, 'lookback-h') || '');
   const pastLines = (section(html, 'past-h') || '').split('</li>').map(visibleText);
   const pastText = [lookText, ...pastLines].join(' ');
@@ -165,8 +180,10 @@ function checkPage(entry, html, { verified }) {
   // Images: our own plate and nothing else. Official festival photos were
   // removed by lane ruling: PROVENANCE.md records where card art came from,
   // not a right to republish it, so festival-art/ never reaches a public page
-  // (in-app card art is unaffected).
-  const allowed = new Set([plate && `/${plate.file}`].filter(Boolean));
+  // (in-app card art is unaffected). One exception, by Jake's ruling
+  // (2026-11-29, option (a)): our own App Store QR, only at its path and only
+  // while its bytes match the decoded file's pinned sha256 (lib/app-qr.mjs).
+  const allowed = new Set([plate && `/${plate.file}`, QR_OK && APP_QR_SRC].filter(Boolean));
   for (const m of html.matchAll(/<img\b[^>]*>/g)) {
     const tag = m[0];
     const src = (/\bsrc="([^"]*)"/.exec(tag) || [])[1] || '';
@@ -203,9 +220,17 @@ function checkPage(entry, html, { verified }) {
 
   // Lineup: every name, once, in its own row.
   const lineup = section(html, 'lineup-h') || '';
-  const acts = [...lineup.matchAll(/<span class="act">(.*?)<\/span>/g)].map(x => decode(x[1]));
+  // A name is a <span class="act"> or, when it is one performer with an
+  // artist page, an <a class="act" href="/artists/…/">.
+  const acts = [...lineup.matchAll(/<(span|a) class="act"(?: href="\/artists\/[^"]+\/")?>(.*?)<\/\1>/g)].map(x => decode(x[2]));
   const missing = names.filter(n => !acts.includes(n));
   if (missing.length) out.push(`lineup is missing ${missing.length} act(s), e.g. ${missing[0]}`);
+  // A whole-name artist link is for ONE performer. A billed collaboration
+  // ("A.M.C w/ Phantom") linking as one artist sends a reader to the wrong page.
+  // A parenthetical is an alias's gloss, not a billing: "Leveltronics
+  // (Subtronics B2B Level Up)" is one act.
+  const collab = [...lineup.matchAll(/<a class="act"[^>]*>(.*?)<\/a>/g)].map(x => decode(x[1])).filter(n => /\s(b2b|b3b|w\/|with|vs\.?)\s/i.test(n.replace(/\([^)]*\)/g, '')));
+  if (collab.length) out.push(`collaboration linked as one artist: ${collab[0]}`);
   if (acts.length !== new Set(acts).size) out.push('lineup repeats a name');
   if (/Schedule TBA/.test(visibleText(lineup))) out.push('lineup shows the placeholder stage');
   // A one-day (or absent) dayDates is a bucket, not a published day split.
@@ -235,7 +260,13 @@ function checkPage(entry, html, { verified }) {
   if (!ev) out.push('no MusicEvent JSON-LD');
   else if (d && (ev.startDate !== d.start || ev.endDate !== d.end)) out.push(`JSON-LD dates ${ev.startDate}..${ev.endDate} are not the visible ${d.start}..${d.end}`);
   if (!text.includes(decode(cfg.dates))) out.push('the visible dates string is not on the page');
-  if (!lds.some(x => x['@type'] === 'BreadcrumbList')) out.push('no BreadcrumbList JSON-LD');
+  const crumbs = lds.find(x => x['@type'] === 'BreadcrumbList');
+  if (!crumbs) out.push('no BreadcrumbList JSON-LD');
+  // "Festivals" leads to the festival list a person can read (/welcome/), not
+  // the app root, whose static list the SPA replaces on boot.
+  const festCrumb = crumbs?.itemListElement?.find(x => x.name === 'Festivals');
+  if (crumbs && festCrumb?.item !== `https://plursky.com${FEST_LIST}`) out.push(`BreadcrumbList "Festivals" is ${festCrumb?.item}, not ${FEST_LIST}`);
+  if (!html.includes(`<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="${FEST_LIST}">Festivals</a>`)) out.push(`visible breadcrumb "Festivals" does not link ${FEST_LIST}`);
   // GSC Events fields (2026-11-11): image, organizer.url, offers. Each from
   // our own files or a real URL already in the data, never invented.
   if (ev) {
@@ -315,6 +346,16 @@ for (const [what, n] of [['plate', plates], ['official-map link only', links], [
 // ── The mutations the spec names, and a control ──────────────────────
 const byId = (id) => REG.find(e => e.config.id === id);
 const pageOf = (id) => readFileSync(join(F_DIR, id, 'index.html'), 'utf8');
+const datesOnly = REG.find(e => /<li><a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?, lineup coming<\/li>/.test(pageOf(e.config.id)));
+
+// Committed collaboration fixture (lane III, #619). "A.M.C w/ Phantom": A.M.C
+// has no artist page, Phantom has one. The billed name stays text and only
+// Phantom is linked after it; the first build linked the whole name to
+// Phantom's page. EDC Las Vegas 2026 has ended, so this row is stable.
+const AMC_ROW = '<span class="act">A.M.C w/ Phantom</span> <span class="slots"><a href="/artists/phantom/">Phantom</a></span>';
+if (!existsSync(join(F_DIR, 'edc-lv-2026', 'index.html'))) fail('collaboration fixture: f/edc-lv-2026/ is missing');
+else if (!pageOf('edc-lv-2026').includes(AMC_ROW)) fail('collaboration fixture: edc-lv-2026 no longer prints "A.M.C w/ Phantom" as text with only Phantom linked after it');
+else ok();
 const unverified = REG.find(e => !verifiedIds.has(e.config.id) && /class="plate"/.test(pageOf(e.config.id)));
 const verified = REG.find(e => verifiedIds.has(e.config.id) && existsSync(join(F_DIR, e.config.id, 'index.html')));
 const artFestival = REG.find(e => e.config.mapImage && !/\.svg$/i.test(e.config.mapImage));
@@ -334,9 +375,16 @@ const endedWithTickets = REG.find(e => {
   return t && d && Date.parse(d.end.slice(0, 10) + 'T00:00:00Z') < Date.now() - 2 * 864e5;
 });
 const mutants = [
+  // The QR exception stays one path wide: a second, unpinned image is still flagged.
+  ['an unpinned image beside the QR', byId('edc-lv-2026'), (h) => h.replace('</main>', `<img src="/app-qr-2.svg" width="10" height="10">\n</main>`), false],
+  // The breadcrumb sending people back into the app root instead of the list.
+  ['a breadcrumb into the app root', byId('edc-lv-2026'), (h) => h.replace(`<a href="${FEST_LIST}">Festivals</a>`, '<a href="/#festivals">Festivals</a>'), false],
+  ['a JSON-LD breadcrumb into the app root', byId('edc-lv-2026'), (h) => h.replace(`"https://plursky.com${FEST_LIST}"`, '"https://plursky.com/#festivals"'), false],
   ['an embedded official map', artFestival, (h) => h.replace('</main>', `<img src="/${artFestival.config.mapImage}" width="10" height="10">\n</main>`), false],
   // The ruled-out photo coming back: festival card art on a public page.
   ['official festival card art', byId('acl-2026'), (h) => h.replace('</main>', `<img src="/festival-art/acl-2026.webp" width="10" height="10">\n</main>`), false],
+  // The collaboration fixture above, linked whole to one performer's page.
+  ['a collaboration linked whole to one artist', byId('edc-lv-2026'), (h) => h.replace(AMC_ROW, '<a class="act" href="/artists/phantom/">A.M.C w/ Phantom</a>'), false],
   ['a dropped act', withLineup, (h) => h.replace(/\n      <li><span class="act">[^\n]*<\/li>/, ''), false],
   ['a walk-time sentence on unverified geometry', unverified, (h) => h.replace('</main>', `${WALK}\n</main>`), false],
   // A lineup-only page losing its only source line, and a preview losing its
@@ -346,8 +394,10 @@ const mutants = [
   // A lineup-only past edition relabelled with the zero its sets list happens to hold.
   ['a lineup-only past edition shown as "0 sets"', byId('nocturnal-wonderland-2026'), (h) => h.replace(', set times not verified</li>', ', 0 sets</li>'), false],
   // A dates-only year dropped from the list, and one given a count it has no source for.
+  // The fixture is the first page that still lists a dates-only year, so it
+  // follows the data as past lineups are added.
   ['a dates-only past year dropped', byId('ultra-miami-2026'), (h) => h.replace(/\s*<li><a href="\/\?tab=past&amp;edition=ultra-miami-2025">[\s\S]*?<\/li>/, ''), false],
-  ['a dates-only past year given a count', byId('ultra-miami-2026'), (h) => h.replace('Bayfront Park, lineup coming</li>', 'Bayfront Park, 120 acts, lineup coming</li>'), false],
+  ['a dates-only past year given a count', datesOnly, (h) => h.replace(/(<li><a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?), lineup coming<\/li>/, '$1, 120 acts, lineup coming</li>'), false],
   // Control: the same sentence on VERIFIED geometry is not what the rule forbids.
   ['a walk-time sentence on verified geometry', verified, (h) => h.replace('</main>', `${WALK}\n</main>`), true],
   // GSC Events fields. Fixtures are chosen by what the data holds, so they

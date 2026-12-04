@@ -1,0 +1,159 @@
+{
+ "id": "day-zero-tulum-2016",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2016",
+ "year": 2016,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-01-08",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-01-09",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2016:acid-pauli",
+   "name": "Acid Pauli",
+   "key": "acid-pauli",
+   "performers": [
+    "acid-pauli"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:bedouin",
+   "name": "Bedouin",
+   "key": "bedouin",
+   "performers": [
+    "bedouin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:blond-ish",
+   "name": "Blond:ish",
+   "key": "blond-ish",
+   "performers": [
+    "blond-ish"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:dj-three",
+   "name": "DJ Three",
+   "key": "dj-three",
+   "performers": [
+    "dj-three"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:eduardo-castillo",
+   "name": "Eduardo Castillo",
+   "key": "eduardo-castillo",
+   "performers": [
+    "eduardo-castillo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:felix-da-housecat",
+   "name": "Felix Da Housecat",
+   "key": "felix-da-housecat",
+   "performers": [
+    "felix-da-housecat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:fur-coat",
+   "name": "Fur Coat",
+   "key": "fur-coat",
+   "performers": [
+    "fur-coat"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:lum",
+   "name": "Lum",
+   "key": "lum",
+   "performers": [
+    "lum"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:metrika-live",
+   "name": "Metrika (live)",
+   "key": "metrika-live",
+   "performers": [
+    "metrika-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:serge-devant",
+   "name": "Serge Devant",
+   "key": "serge-devant",
+   "performers": [
+    "serge-devant"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "day-zero-tulum-2016:sidartha-siliceo-live",
+   "name": "Sidartha Siliceo (live)",
+   "key": "sidartha-siliceo-live",
+   "performers": [
+    "sidartha-siliceo-live"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmtunes.com",
+   "url": "https://www.edmtunes.com/2015/12/09/day-zero-festival-announces-stellar-lineup-including-damian-lazarus-blondish-fur-coat/",
+   "title": "Day Zero Festival Announces Stellar Lineup Including Damian Lazarus, Blond:ish, Fur Coat, and more",
+   "publisher": "EDMTunes",
+   "published": "2015-12-09",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "b5169e9b58b4bf1f912d62c64c3a2d39a5c45bcdbcf5807063b7e3da7688ff35",
+   "bytes": 1493
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.edmtunes.com/2015/12/09/day-zero-festival-announces-stellar-lineup-including-damian-lazarus-blondish-fur-coat/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "b5169e9b58b4bf1f912d62c64c3a2d39a5c45bcdbcf5807063b7e3da7688ff35"
+   }
+  ]
+ }
+}

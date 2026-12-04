@@ -28,34 +28,26 @@ npx cap open ios              # open App.xcworkspace in Xcode
 Notes:
 - Native Swift files (e.g. `ios/App/App/ShazamPlugin.swift`) do **not** need
   `cap sync` — they're in the Xcode project and compile on archive.
-- Verify the public bundle took the latest: `grep -o "v[0-9]*" ios/App/App/public/index.html | head -1`
+- Verify the public bundle took the latest: `grep -o "APP_VERSION = .v[0-9a-f]*" ios/App/App/public/index.html` should match `node scripts/bump.mjs`
 
 ---
 
-## 2. Cache-bust bump (web app version `vNNN`)
+## 2. Cache-bust version (stamped, never bumped)
 
-Bump in lockstep across `index.html` + `sw.js` + `app.jsx` — **use the script,
-never hand-edit one of the three:**
+The repo carries the placeholder `v0000000000` in `index.html`, `sw.js`,
+`app.jsx` and `build/app.js`. Do not change it. The version is a hash of the
+app shell (index.html, sw.js and every file they load or precache), stamped in:
 
-```bash
-node scripts/bump.mjs --next   # or: node scripts/bump.mjs 234
-node scripts/bump.mjs --check  # verify the three agree (CI runs this)
-```
+- **plursky.com:** by `.github/workflows/pages.yml` on every push to `main`.
+- **iOS:** by `node scripts/build.mjs` into `dist/`.
 
-It refuses to move backwards or sideways, refuses to run at all while the three
-files disagree, re-checks after writing, and skips `vNNN` inside comments — the
-repo has historical markers like `app.jsx:494` "(v196)" and the `// vNNN` notes
-in `spotify.jsx` that a blanket `sed` would happily rewrite.
-
-<details><summary>Emergency fallback if the script is broken</summary>
+So the version moves exactly when a file the app runs changes, and two branches
+can never conflict over it.
 
 ```bash
-sed -i '' 's/v233/v234/g' /Users/jaobo/Plursky/index.html \
-                          /Users/jaobo/Plursky/sw.js \
-                          /Users/jaobo/Plursky/app.jsx
+node scripts/bump.mjs          # print the version this tree deploys as
+node scripts/bump.mjs --check  # placeholder in place, no hand-written vNNN (CI runs this)
 ```
-Then check the historical comments were not caught: `grep -n "v19[0-9]" app.jsx spotify.jsx`.
-</details>
 
 New JS files must also be added to **both** `index.html` `<script>` tags and
 the `sw.js` LOCAL precache list (each with `?v=`).

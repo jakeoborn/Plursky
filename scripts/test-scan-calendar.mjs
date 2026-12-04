@@ -125,8 +125,15 @@ ok(targets.length >= 300, `targets: ${targets.length} (want 300+)`);
 ok(targets.every((t, i) => i === 0 || targets[i - 1].entry.year <= t.entry.year), "targets: not oldest first");
 const tEdc = tById.get("edc-las-vegas-2019"), tDas = tById.get("das-energi-2019");
 ok(tEdc?.inLibrary === true && tEdc.cfg.dayDates[1].midnightUtc === Date.UTC(2019, 4, 17, 7), `targets: EDC LV 2019 ${JSON.stringify(tEdc?.cfg?.dayDates?.[1])} inLibrary ${tEdc?.inLibrary}`);
-ok(tDas?.inLibrary === false && tDas.cfg.historical === true && tDas.cfg.dayDates[1].midnightUtc === Date.UTC(2019, 7, 16, 6),
-  `targets: Das Energi 2019 calendar-only, MDT midnight ${JSON.stringify(tDas?.cfg?.dayDates?.[1])}`);
+ok(tDas?.cfg.historical === true && tDas.cfg.dayDates[1].midnightUtc === Date.UTC(2019, 7, 16, 6),
+  `targets: Das Energi 2019 MDT midnight ${JSON.stringify(tDas?.cfg?.dayDates?.[1])}`);
+// A year the calendar knows and the library lacks still scans, on the
+// census's days and footprint. The fixture is the oldest such year, so it
+// follows the data as past lineups are added.
+const tCal = targets.find(t => !t.inLibrary), calRow = tCal && cal.find(e => e.id === tCal.entry.id);
+ok(!!calRow && tCal.cfg.historical === true && JSON.stringify(tCal.cfg.gps) === JSON.stringify(calRow.gps)
+  && Object.keys(tCal.cfg.dayDates).length === calRow.days.length,
+  `targets: calendar-only year ${tCal?.entry?.id} lost its census days or footprint`);
 ok(!tById.has("lights-all-night-2026") && tById.has("lights-all-night-2025"), "targets: a year that has not started yet is scanned (or a past one dropped)");
 ok(!tById.has("das-energi-2020"), "targets: canceled Das Energi 2020 scanned");
 // The library's printed days win over the census (ACL 2013 lost its last day to rain).

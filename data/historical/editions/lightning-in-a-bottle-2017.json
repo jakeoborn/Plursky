@@ -1,0 +1,1441 @@
+{
+ "id": "lightning-in-a-bottle-2017",
+ "festivalId": "lightning-in-a-bottle",
+ "name": "Lightning in a Bottle 2017",
+ "year": 2017,
+ "timezone": "America/Los_Angeles",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-05-24",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2017-05-25",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2017-05-26",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2017-05-27",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2017-05-28",
+   "label": "Sunday"
+  },
+  {
+   "day": 6,
+   "date": "2017-05-29",
+   "label": "Monday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "lightning-in-a-bottle-2017:lightning",
+   "name": "Lightning"
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:thunder",
+   "name": "Thunder"
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:woogie",
+   "name": "Woogie"
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:grand-artique",
+   "name": "Grand Artique"
+  }
+ ],
+ "artists": [
+  {
+   "id": "lightning-in-a-bottle-2017:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:bonobo",
+   "name": "Bonobo",
+   "key": "bonobo",
+   "performers": [
+    "bonobo"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:rufus-du-sol",
+   "name": "RÜFÜS DU SOL",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:jhene-aiko",
+   "name": "Jhené Aiko",
+   "key": "jhene-aiko",
+   "performers": [
+    "jhene-aiko"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:bomba-estereo",
+   "name": "Bomba Estéreo",
+   "key": "bomba-estereo",
+   "performers": [
+    "bomba-estereo"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:big-wild",
+   "name": "Big Wild",
+   "key": "big-wild",
+   "performers": [
+    "big-wild"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:weval",
+   "name": "Weval",
+   "key": "weval",
+   "performers": [
+    "weval"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:nombe",
+   "name": "NoMBe",
+   "key": "nombe",
+   "performers": [
+    "nombe"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:thao-and-the-get-down-stay-down",
+   "name": "Thao & The Get Down Stay Down",
+   "key": "thao-and-the-get-down-stay-down",
+   "performers": [
+    "thao-and-the-get-down-stay-down"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:nicola-cruz",
+   "name": "Nicola Cruz",
+   "key": "nicola-cruz",
+   "performers": [
+    "nicola-cruz"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:brasstracks",
+   "name": "Brasstracks",
+   "key": "brasstracks",
+   "performers": [
+    "brasstracks"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:wafia",
+   "name": "Wafia",
+   "key": "wafia",
+   "performers": [
+    "wafia"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:vallis-alps",
+   "name": "Vallis Alps",
+   "key": "vallis-alps",
+   "performers": [
+    "vallis-alps"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:climbing-poetree",
+   "name": "Climbing Poetree",
+   "key": "climbing-poetree",
+   "performers": [
+    "climbing-poetree"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:ihf",
+   "name": "IHF",
+   "key": "ihf",
+   "performers": [
+    "ihf"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:two-feet",
+   "name": "Two Feet",
+   "key": "two-feet",
+   "performers": [
+    "two-feet"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:wildlight",
+   "name": "Wildlight",
+   "key": "wildlight",
+   "performers": [
+    "wildlight"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:the-seshen",
+   "name": "The Seshen",
+   "key": "the-seshen",
+   "performers": [
+    "the-seshen"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:madame-gandhi",
+   "name": "Madame Gandhi",
+   "key": "madame-gandhi",
+   "performers": [
+    "madame-gandhi"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:el-papachango",
+   "name": "El Papachango",
+   "key": "el-papachango",
+   "performers": [
+    "el-papachango"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:jeremy-sole-and-friends",
+   "name": "Jeremy Sole & Friends",
+   "key": "jeremy-sole-and-friends",
+   "performers": [
+    "jeremy-sole-and-friends"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:demo-taped",
+   "name": "Demo Taped",
+   "key": "demo-taped",
+   "performers": [
+    "demo-taped"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:lightning"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:paper-diamond",
+   "name": "Paper Diamond",
+   "key": "paper-diamond",
+   "performers": [
+    "paper-diamond"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:perfect-stranger",
+   "name": "Perfect Stranger",
+   "key": "perfect-stranger",
+   "performers": [
+    "perfect-stranger"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:machinedrum",
+   "name": "Machinedrum",
+   "key": "machinedrum",
+   "performers": [
+    "machinedrum"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:edit",
+   "name": "eDIT",
+   "key": "edit",
+   "performers": [
+    "edit"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:sam-gellaitry",
+   "name": "Sam Gellaitry",
+   "key": "sam-gellaitry",
+   "performers": [
+    "sam-gellaitry"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:calyx-and-teebee",
+   "name": "Calyx & Teebee",
+   "key": "calyx-and-teebee",
+   "performers": [
+    "calyx-and-teebee"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:fakear",
+   "name": "Fakear",
+   "key": "fakear",
+   "performers": [
+    "fakear"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:kalya-scintilla-and-eve-olution",
+   "name": "Kalya Scintilla & Eve Olution",
+   "key": "kalya-scintilla-and-eve-olution",
+   "performers": [
+    "kalya-scintilla-and-eve-olution"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:barclay-crenshaw",
+   "name": "Barclay Crenshaw",
+   "key": "barclay-crenshaw",
+   "performers": [
+    "barclay-crenshaw"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:dimond-saints",
+   "name": "Dimond Saints",
+   "key": "dimond-saints",
+   "performers": [
+    "dimond-saints"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:ill-gates-b2b-stephan-jacobs",
+   "name": "iLL.GATES B2B Stephan Jacobs",
+   "key": "ill-gates-b2b-stephan-jacobs",
+   "performers": [
+    "ill-gates",
+    "stephan-jacobs"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:the-range",
+   "name": "The Range",
+   "key": "the-range",
+   "performers": [
+    "the-range"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:ivy-lab",
+   "name": "Ivy Lab",
+   "key": "ivy-lab",
+   "performers": [
+    "ivy-lab"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:psymbionic",
+   "name": "Psymbionic",
+   "key": "psymbionic",
+   "performers": [
+    "psymbionic"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:stelouse",
+   "name": "StéLouse",
+   "key": "stelouse",
+   "performers": [
+    "stelouse"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:headphone-activist",
+   "name": "Headphone Activist",
+   "key": "headphone-activist",
+   "performers": [
+    "headphone-activist"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:hedflux",
+   "name": "Hedflux",
+   "key": "hedflux",
+   "performers": [
+    "hedflux"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:elohim",
+   "name": "Elohim",
+   "key": "elohim",
+   "performers": [
+    "elohim"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:asadi",
+   "name": "Asadi",
+   "key": "asadi",
+   "performers": [
+    "asadi"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:frameworks",
+   "name": "Frameworks",
+   "key": "frameworks",
+   "performers": [
+    "frameworks"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:cri",
+   "name": "CRi",
+   "key": "cri",
+   "performers": [
+    "cri"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:erica-dee",
+   "name": "Erica Dee",
+   "key": "erica-dee",
+   "performers": [
+    "erica-dee"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:plantrae",
+   "name": "Plantrae",
+   "key": "plantrae",
+   "performers": [
+    "plantrae"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:jade-cicada",
+   "name": "Jade Cicada",
+   "key": "jade-cicada",
+   "performers": [
+    "jade-cicada"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:charlesthefirst",
+   "name": "Charlesthefirst",
+   "key": "charlesthefirst",
+   "performers": [
+    "charlesthefirst"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:maddy-o-neal",
+   "name": "Maddy O’Neal",
+   "key": "maddy-o-neal",
+   "performers": [
+    "maddy-o-neal"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:spacegeisha",
+   "name": "spacegeishA",
+   "key": "spacegeisha",
+   "performers": [
+    "spacegeisha"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:magic-moments",
+   "name": "Magic Moments",
+   "key": "magic-moments",
+   "performers": [
+    "magic-moments"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:thunder"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:nic-fanciulli",
+   "name": "Nic Fanciulli",
+   "key": "nic-fanciulli",
+   "performers": [
+    "nic-fanciulli"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:hernan-cattaneo",
+   "name": "Hernan Cattaneo",
+   "key": "hernan-cattaneo",
+   "performers": [
+    "hernan-cattaneo"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:stephan-bodzin",
+   "name": "Stephan Bodzin",
+   "key": "stephan-bodzin",
+   "performers": [
+    "stephan-bodzin"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:leon-vynehall",
+   "name": "Leon Vynehall",
+   "key": "leon-vynehall",
+   "performers": [
+    "leon-vynehall"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:tini",
+   "name": "tINI",
+   "key": "tini",
+   "performers": [
+    "tini"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:guy-j",
+   "name": "Guy J",
+   "key": "guy-j",
+   "performers": [
+    "guy-j"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:christian-smith",
+   "name": "Christian Smith",
+   "key": "christian-smith",
+   "performers": [
+    "christian-smith"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:robag-wruhme",
+   "name": "Robag Wruhme",
+   "key": "robag-wruhme",
+   "performers": [
+    "robag-wruhme"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:eagles-and-butterflies",
+   "name": "Eagles & Butterflies",
+   "key": "eagles-and-butterflies",
+   "performers": [
+    "eagles-and-butterflies"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:lauren-lane",
+   "name": "Lauren Lane",
+   "key": "lauren-lane",
+   "performers": [
+    "lauren-lane"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:adam-port",
+   "name": "Adam Port",
+   "key": "adam-port",
+   "performers": [
+    "adam-port"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:satori",
+   "name": "Satori",
+   "key": "satori",
+   "performers": [
+    "satori"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:monolink",
+   "name": "Monolink",
+   "key": "monolink",
+   "performers": [
+    "monolink"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:julia-govor",
+   "name": "Julia Govor",
+   "key": "julia-govor",
+   "performers": [
+    "julia-govor"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:kotelett-and-zadak",
+   "name": "Kotelett&Zadak",
+   "key": "kotelett-and-zadak",
+   "performers": [
+    "kotelett-and-zadak"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:kmln",
+   "name": "KMLN",
+   "key": "kmln",
+   "performers": [
+    "kmln"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:mark-slee",
+   "name": "Mark Slee",
+   "key": "mark-slee",
+   "performers": [
+    "mark-slee"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:marques-wyatt",
+   "name": "Marques Wyatt",
+   "key": "marques-wyatt",
+   "performers": [
+    "marques-wyatt"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:fleetwood-smack",
+   "name": "Fleetwood Smack",
+   "key": "fleetwood-smack",
+   "performers": [
+    "fleetwood-smack"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:masha",
+   "name": "MASHA",
+   "key": "masha",
+   "performers": [
+    "masha"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:woogie"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:too-many-zooz",
+   "name": "Too Many Zooz",
+   "key": "too-many-zooz",
+   "performers": [
+    "too-many-zooz"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:elephant-revival",
+   "name": "Elephant Revival",
+   "key": "elephant-revival",
+   "performers": [
+    "elephant-revival"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:the-california-honeydrops",
+   "name": "The California Honeydrops",
+   "key": "the-california-honeydrops",
+   "performers": [
+    "the-california-honeydrops"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:orgone",
+   "name": "ORGŌNE",
+   "key": "orgone",
+   "performers": [
+    "orgone"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:dirtwire",
+   "name": "Dirtwire",
+   "key": "dirtwire",
+   "performers": [
+    "dirtwire"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:zack-deputy",
+   "name": "Zack Deputy",
+   "key": "zack-deputy",
+   "performers": [
+    "zack-deputy"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:vokab-kompany",
+   "name": "Vokab Kompany",
+   "key": "vokab-kompany",
+   "performers": [
+    "vokab-kompany"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:b-side-players",
+   "name": "B-Side Players",
+   "key": "b-side-players",
+   "performers": [
+    "b-side-players"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:w-c-thornbush-and-the-great-american-show",
+   "name": "W.C. Thornbush & The Great American Show",
+   "key": "w-c-thornbush-and-the-great-american-show",
+   "performers": [
+    "w-c-thornbush-and-the-great-american-show"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:herbert-bail-orchestra",
+   "name": "Herbert Bail Orchestra",
+   "key": "herbert-bail-orchestra",
+   "performers": [
+    "herbert-bail-orchestra"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:gene-evaro-jr",
+   "name": "Gene Evaro Jr",
+   "key": "gene-evaro-jr",
+   "performers": [
+    "gene-evaro-jr"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:edith-crash",
+   "name": "Edith Crash",
+   "key": "edith-crash",
+   "performers": [
+    "edith-crash"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:the-delirians",
+   "name": "The Delirians",
+   "key": "the-delirians",
+   "performers": [
+    "the-delirians"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:andrew-sheppard",
+   "name": "Andrew Sheppard",
+   "key": "andrew-sheppard",
+   "performers": [
+    "andrew-sheppard"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:cactus-wine-experience",
+   "name": "Cactus Wine Experience",
+   "key": "cactus-wine-experience",
+   "performers": [
+    "cactus-wine-experience"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:carlo",
+   "name": "CARLO",
+   "key": "carlo",
+   "performers": [
+    "carlo"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:boostive",
+   "name": "Boostive",
+   "key": "boostive",
+   "performers": [
+    "boostive"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:shovelman",
+   "name": "Shovelman",
+   "key": "shovelman",
+   "performers": [
+    "shovelman"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:the-bloodhounds",
+   "name": "The Bloodhounds",
+   "key": "the-bloodhounds",
+   "performers": [
+    "the-bloodhounds"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:bootleg-sunshine",
+   "name": "Bootleg Sunshine",
+   "key": "bootleg-sunshine",
+   "performers": [
+    "bootleg-sunshine"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:cannibal-catering-company",
+   "name": "Cannibal Catering Company",
+   "key": "cannibal-catering-company",
+   "performers": [
+    "cannibal-catering-company"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:israel-maldonado",
+   "name": "Israel Maldonado",
+   "key": "israel-maldonado",
+   "performers": [
+    "israel-maldonado"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:tah-rei",
+   "name": "Tah Rei",
+   "key": "tah-rei",
+   "performers": [
+    "tah-rei"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:lucia-soaring-diamonds",
+   "name": "Lucia Soaring Diamonds",
+   "key": "lucia-soaring-diamonds",
+   "performers": [
+    "lucia-soaring-diamonds"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:those-folk",
+   "name": "Those Folk",
+   "key": "those-folk",
+   "performers": [
+    "those-folk"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:joaqopelli",
+   "name": "JoaqoPelli",
+   "key": "joaqopelli",
+   "performers": [
+    "joaqopelli"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:brenda-carsey-and-the-awe",
+   "name": "Brenda Carsey & The Awe",
+   "key": "brenda-carsey-and-the-awe",
+   "performers": [
+    "brenda-carsey-and-the-awe"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:the-little-miss",
+   "name": "The Little Miss",
+   "key": "the-little-miss",
+   "performers": [
+    "the-little-miss"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:jeremiah-and-the-red-eyes",
+   "name": "Jeremiah and The Red Eyes",
+   "key": "jeremiah-and-the-red-eyes",
+   "performers": [
+    "jeremiah-and-the-red-eyes"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  },
+  {
+   "id": "lightning-in-a-bottle-2017:breck-dolan-dusty-wagons-aka-mugger",
+   "name": "Breck, Dolan, Dusty, Wagons aka Mugger",
+   "key": "breck-dolan-dusty-wagons-aka-mugger",
+   "performers": [
+    "breck-dolan-dusty-wagons-aka-mugger"
+   ],
+   "appearances": [
+    {
+     "stageId": "lightning-in-a-bottle-2017:grand-artique"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2017/01/23/lightning-in-a-bottle-2017-lineup/",
+   "title": "Lightning in a Bottle 2017 || Lineup Announced!",
+   "publisher": "EDM Identity",
+   "published": "2017-01-23",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "264f98cb1a2c2ce660d94ee1f0fbbb808d4dae527a13bd34e9d490c051bc07ea",
+   "bytes": 3370
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://edmidentity.com/2017/01/23/lightning-in-a-bottle-2017-lineup/",
+    "fetchedAt": "2026-11-27",
+    "sha256": "264f98cb1a2c2ce660d94ee1f0fbbb808d4dae527a13bd34e9d490c051bc07ea"
+   }
+  ]
+ }
+}

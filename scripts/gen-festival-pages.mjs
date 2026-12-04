@@ -20,9 +20,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
+import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
+import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
+import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -234,9 +237,21 @@ function scheduleGrid(entry, dates, blocks) {
   return `
   <section aria-labelledby="schedule-h">
     <h2 id="schedule-h">${esc(cfg.name)} schedule &amp; set times</h2>
-    <p class="note">${srcNote}${cfg.tzAbbr ? ` All times local (${esc(cfg.tzAbbr)}).` : ''}</p>
+    <p class="note">${srcNote}${cfg.tzAbbr ? ` All times local (${esc(cfg.tzAbbr)}).` : ''}</p>${calendarLinks(entry)}
 ${body}
   </section>`;
+}
+
+// Subscribe once, stay current: a webcal:// link opens the calendar app's
+// subscribe sheet (Apple Calendar, Outlook; Google takes the https URL). Shown
+// exactly when scheduleIcs emits the file, so the link never 404s.
+function calendarLinks(entry) {
+  const cfg = entry.config;
+  // The very predicate that decides whether the file is written (the stamp
+  // does not change whether it exists), so link and file cannot disagree.
+  if (!entry.available || !scheduleIcs(entry, '2000-01-01')) return '';
+  const https = `${ORIGIN}/f/${cfg.id}/schedule.ics`;
+  return `\n    <p class="cal-links"><a href="${esc(https.replace(/^https?:/, 'webcal:'))}">Subscribe to every set in your calendar</a> <a href="/f/${esc(cfg.id)}/schedule.ics" download>Download .ics</a></p>`;
 }
 
 // Only a page that renders the section carries its styles, so the other
@@ -325,6 +340,46 @@ ${placed.map(s => `        <li>${esc(s.name)}</li>`).join('\n')}
 //   - the time, as a link to its row in the set-times grid.
 // No billing tiers: `tier` in the data is display weight derived from start
 // hours, not the order a poster printed.
+// Lineup names link to their public artist pages (/artists/<key>/), so the
+// festival pages and the artist pages form one graph in both directions (the
+// artist pages already linked back here). The page set is the artist
+// generator's own rule (scripts/lib/artist-pages.mjs), read from the same
+// careers data, never from artists/ on disk. A name billed as one performer
+// becomes the link; a b2b or co-billed name stays as printed and links each
+// performer that has a page after it.
+const CAREERS = JSON.parse(readFileSync(path.join(root, 'data/artists/careers.json'), 'utf8'));
+const ARTIST_PAGES = new Set(artistPageKeys(CAREERS));
+const artistName = k => CAREERS.artists[k]?.n || k;
+// name -> { pages: Set of artist-page keys, solo }. `solo` is true only when
+// every billing under that name is ONE performer in the registry, counting
+// performers with no page. Without it, "A.M.C w/ Phantom" (A.M.C has no page)
+// read as one performer and the whole name linked to Phantom's page.
+const ALL_ARTIST_KEYS = Object.keys(CAREERS.artists);
+function artistKeysByName(cfg) {
+  const withPage = performersByAct(CAREERS, cfg.id, ARTIST_PAGES);
+  const everyone = performersByAct(CAREERS, cfg.id, ALL_ARTIST_KEYS);
+  const out = new Map();
+  for (const a of DS[cfg.id]?.artists || []) {
+    if (!a.name) continue;
+    if (!out.has(a.name)) out.set(a.name, { pages: new Set(), solo: true });
+    const e = out.get(a.name);
+    for (const k of withPage.get(String(a.id)) || []) e.pages.add(k);
+    if ((everyone.get(String(a.id)) || new Set()).size !== 1) e.solo = false;
+  }
+  return out;
+}
+const artistHref = k => `/artists/${encodeURIComponent(k)}/`;
+// The whole name links only for a solo performer with a page. A multi-performer
+// name stays text and lists each performer that HAS a page after it.
+function soloKey(e) { return e && e.solo && e.pages.size === 1 ? [...e.pages][0] : null; }
+function actHtml(n, e) {
+  const solo = soloKey(e);
+  if (solo) return `<a class="act" href="${artistHref(solo)}">${esc(n)}</a>`;
+  const ks = [...(e?.pages || [])].sort();
+  if (!ks.length) return `<span class="act">${esc(n)}</span>`;
+  return `<span class="act">${esc(n)}</span> <span class="slots">${ks.map(k => `<a href="${artistHref(k)}">${esc(artistName(k))}</a>`).join(', ')}</span>`;
+}
+
 function lineupSection(entry, blocks, dates, names, hasTimes) {
   const cfg = entry.config;
   const artists = DS[cfg.id]?.artists || [];
@@ -346,9 +401,10 @@ function lineupSection(entry, blocks, dates, names, hasTimes) {
     real.has(a.stage) ? esc(real.get(a.stage).name) : '',
     a.start ? `<a href="#${setId(b, a)}">${esc(a.start)}</a>` : a.timeEvidence && a.timeEvidence.status === 'unresolved' ? 'set times unconfirmed' : '',
   ].filter(Boolean).join(' · ')).filter(Boolean);
+  const keysByName = artistKeysByName(cfg);
   const rows = names.map(n => {
     const s = artists.filter(a => a.name === n).flatMap(slots);
-    return `      <li><span class="act">${esc(n)}</span>${s.length ? ` <span class="slots">${s.join('; ')}</span>` : ''}</li>`;
+    return `      <li>${actHtml(n, keysByName.get(n))}${s.length ? ` <span class="slots">${s.join('; ')}</span>` : ''}</li>`;
   });
   return `
   <section aria-labelledby="lineup-h">
@@ -574,7 +630,9 @@ const editionHref = e => `/?tab=past&amp;edition=${esc(e.id)}`;
 const missingList = ms => { const p = ms.map(m => `${esc(m.stage)} (${esc(m.when)})`); return p.length < 2 ? p.join('') : `${p.slice(0, -1).join(', ')} and ${p[p.length - 1]}`; };
 function editionSummary(e) {
   return e.lineupOnly
-    ? `${actsN(e.artists)} from the official lineup. Set times not verified for this edition.`
+    ? e.unofficial ? `${actsN(e.artists)} from an unofficial source, ${esc(e.unofficial)}, because Plursky has no official lineup for that year. Set times not verified for this edition.`
+      : `${actsN(e.artists)} from the official lineup. Set times not verified for this edition.`
+    : e.liveSource ? `${e.sets} sets on ${e.stages} stages, the schedule Plursky showed during the festival, read from ${e.liveSource.official ? "the festival's own schedule" : `${esc(e.liveSource.site)}, not the festival's own pages`}.`
     : `${e.sets} sets on ${e.stages} stages, with the day, stage and time the festival's official schedule printed.${e.missingStages ? ` Selected stages: the official schedule also listed ${missingList(e.missingStages)}, not included yet.` : ''}`;
 }
 
@@ -583,6 +641,8 @@ function editionSummary(e) {
 // past edition, with its own dates and the date of its source (sourceDate), and
 // kept apart from everything this page says about the upcoming edition.
 // A dates-only year (no lineup in the library yet) is never the look-back.
+// A source that listed acts for only part of the run says so beside the dates.
+const listedNote = (e) => e.listedDays ? ` (the source listed ${e.listedDays.n} of the ${e.listedDays.of} days)` : '';
 const lookBackOf = (entry, editions) => entry.available ? null : editions.find(e => !e.datesOnly) || null;
 function lookBackSection(entry, editions) {
   const e = lookBackOf(entry, editions);
@@ -590,7 +650,7 @@ function lookBackSection(entry, editions) {
   return `
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: ${e.year}</h2>
-    <p class="meta"><span class="chip chip-past">Past edition</span>${esc(e.name)} · ${ymdLabel(e.first, e.last)}</p>
+    <p class="meta"><span class="chip chip-past">Past edition</span>${esc(e.name)} · ${ymdLabel(e.first, e.last)}${listedNote(e)}</p>
     <p>${editionSummary(e)}${e.archived ? ` <span class="note">${e.sourceLabel} ${ymdLabel(e.archived)}.</span>` : ''}</p>
     <p><a href="${editionHref(e)}">Open ${esc(e.name)} in Plursky</a></p>
     <p class="note">This is the ${e.year} edition. Nothing here is ${esc(entry.config.name)}'s lineup or schedule.</p>
@@ -609,7 +669,7 @@ function pastSection(entry, editions) {
     <ul>
 ${rest.map(e => e.datesOnly
     ? `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.venue ? `, ${esc(e.venue)}` : ''}, lineup coming</li>`
-    : `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? ', set times not verified' : ''}${e.missingStages ? ', selected stages' : ''}</li>`).join('\n')}
+    : `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, unofficial lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : ''}${e.missingStages ? ', selected stages' : ''}</li>`).join('\n')}
     </ul>
     <p class="note">Each link opens that edition in Past Festivals in Plursky.${datesOnly ? ' A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.' : ''}</p>
   </section>`;
@@ -779,7 +839,7 @@ function stub(entry, statusOverride, lastmod) {
   const editions = pastYearsFor(id);
   const amenities = amenitySummary(DS, id, entry.available);
   const mapHtml = mapSection(entry, plate);
-  const indexable = names.length > 0;
+  const indexable = pageIndexable(entry, ds);
   // The title promises only the sections this page renders.
   const promised = [hasTimes && 'Set Times', names.length && 'Lineup', mapHtml && 'Map'].filter(Boolean);
   const titleTail = promised.length
@@ -819,7 +879,7 @@ function stub(entry, statusOverride, lastmod) {
     ? `${cfg.name} set times and lineup — ${actsN(names.length)} at ${venue}, ${cfg.dates}. Set times by day and stage. Plan your weekend with Plursky.`
     : names.length
       ? `${cfg.name} lineup — ${actsN(names.length)} at ${venue}, ${cfg.dates}. Build your schedule and share your weekend with Plursky.`
-      : `${cfg.name} at ${venue}, ${cfg.dates}. Build your schedule and share your weekend with Plursky.`;
+      : `${cfg.name} dates: ${cfg.dates} at ${venue}, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.`;
 
   // Real URLs from our data only (GSC Events, 2026-11-11). https or nothing.
   const httpsOr = u => (typeof u === 'string' && /^https:\/\/[^\s"<>]+$/.test(u) ? u : null);
@@ -847,7 +907,11 @@ function stub(entry, statusOverride, lastmod) {
     // performer is emitted ONLY when the names are also visible on the page
     // below — structured data that isn't in the rendered content is a
     // Google structured-data violation.
-    ...(names.length ? { performer: names.map(n => ({ '@type': 'MusicGroup', name: n })) } : {}),
+    // A name billed as one performer with a page carries that page as its url.
+    ...(names.length ? { performer: (() => { const kb = artistKeysByName(cfg); return names.map(n => {
+      const solo = soloKey(kb.get(n));
+      return { '@type': 'MusicGroup', name: n, ...(solo ? { url: `${ORIGIN}${artistHref(solo)}` } : {}) };
+    }); })() } : {}),
     // organizer is the festival's own brand, so its url is the festival's
     // official site, never plursky.com (that would name us as the
     // organizer's website). No official site in the data: no url.
@@ -872,7 +936,7 @@ function stub(entry, statusOverride, lastmod) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Plursky', item: `${ORIGIN}/` },
-      { '@type': 'ListItem', position: 2, name: 'Festivals', item: `${ORIGIN}/#festivals` },
+      { '@type': 'ListItem', position: 2, name: 'Festivals', item: `${ORIGIN}/welcome/#festivals` },
       { '@type': 'ListItem', position: 3, name: cfg.name, item: url },
     ],
   };
@@ -919,7 +983,7 @@ ${pastSection(entry, editions)}`;
 <title>${esc(cfg.name)} — ${titleTail} · Plursky</title>
 <meta name="description" content="${esc(desc)}">
 ${indexable ? '' : '<meta name="robots" content="noindex">\n'}<link rel="canonical" href="${url}">
-<meta name="apple-itunes-app" content="app-id=6768888507">
+${appBannerMeta(festivalCt(id))}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="${esc(cfg.name)} — ${titleTail}">
@@ -999,6 +1063,8 @@ ${indexable ? '' : '<meta name="robots" content="noindex">\n'}<link rel="canonic
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
+  .cal-links { font-size:15px; font-weight:650; }
+  .cal-links a { display:inline-block; padding:10px 0; margin-right:20px; }
   .checked { color:var(--text-2); font-size:13px; margin:6px 0 16px; }
   figure { margin:16px 0; }
   figure img { display:block; width:100%; height:auto; max-width:100%; border-radius:8px; background:var(--panel); }
@@ -1014,6 +1080,8 @@ ${indexable ? '' : '<meta name="robots" content="noindex">\n'}<link rel="canonic
   ul.lineup { list-style:none; padding:0; margin:12px 0 0; }
   ul.lineup li { padding:9px 0; border-bottom:1px solid var(--line); font-size:15px; display:flex; flex-wrap:wrap; gap:2px 12px; }
   ul.lineup .act { font-weight:600; }
+  ul.lineup a.act { color:var(--ink); text-decoration-color:var(--line-2); }
+  ul.lineup a.act:hover { color:var(--signal); text-decoration-color:currentColor; }
   ul.lineup .slots { color:var(--text-2); font-size:13px; overflow-wrap:anywhere; }
   ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
   ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; scroll-margin-top:136px; }
@@ -1031,6 +1099,11 @@ ${indexable ? '' : '<meta name="robots" content="noindex">\n'}<link rel="canonic
   a.cta-secondary { font-weight:600; white-space:nowrap; }
   section[aria-labelledby="app-h"] { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:4px 22px 18px; margin-top:48px; }
   section[aria-labelledby="app-h"] h2 { border-top:0; margin-top:18px; padding-top:0; }
+  /* Desktop only: a computer can't install an iPhone app, so offer the phone a code to scan. */
+  figure.appqr { display:none; margin:14px 0 4px; align-items:center; gap:14px; }
+  figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
+  figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
+  @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
   section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
   section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
   section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
@@ -1089,14 +1162,14 @@ ${stayScript(isPast)}</head>
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a>
-    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav>
+    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="${appStoreHref(festivalCt(id))}">Get the app</a></nav>
   </div>
   <div class="rule" aria-hidden="true"></div>
 </header>
 <main>
 <div class="hero">
  <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/#festivals">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>
   <p class="tag">${esc(cfg.tagline || '')}</p>
@@ -1109,9 +1182,10 @@ ${bodyHtml}
   <section aria-labelledby="app-h">
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
-      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the Plursky app for iPhone</a>
+      <a class="cta" href="${appStoreHref(festivalCt(id))}">Get the Plursky app for iPhone</a>
       <a class="cta-secondary" href="/?f=${esc(id)}">${entry.available ? (isPast ? 'Relive it in the browser' : 'Open in your browser') : 'Open Plursky in the browser'}</a>
     </p>
+    <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, ${mapBacked ? 'find stages on a live map, ' : ''}meet your crew, and turn the weekend into a shareable recap.</p>
 ${entry.available
   ? (entry.scheduleTBA
@@ -1137,6 +1211,7 @@ ${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}${lastmod
   </footer>
 </div>
 </main>
+<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;
@@ -1201,6 +1276,9 @@ const drift = [];
 const norm = (t, f) => CHECK_STRICT ? t
   : f === 'sitemap.xml' ? t.replace(/<lastmod>[^<]*<\/lastmod>/g, '<lastmod>-</lastmod>')
   : /^f\/[^/]+\/index\.html$/.test(f) ? t.replace(/<time class="updated" datetime="[^"]*">[^<]*<\/time>/g, '<time class="updated">-</time>')
+  // DTSTAMP is the page's lastmod, so it moves with the calendar for the same
+  // reason the page's "Last updated" does.
+  : /^f\/[^/]+\/schedule\.ics$/.test(f) ? t.replace(/DTSTAMP:\d{8}T\d{6}Z/g, 'DTSTAMP:-')
   : t;
 // strictOnly: a file whose whole job is to carry dates across runs moves on the
 // calendar for the same reason the dates do, so the PR-facing --check skips it
@@ -1238,6 +1316,32 @@ function scheduleFeed(entry) {
   const hash = createHash('sha256').update(JSON.stringify(acts)).digest('hex').slice(0, 16);
   return `{\n  "festivalId": ${JSON.stringify(cfg.id)},\n  "source": ${JSON.stringify(cfg.scheduleSource || null)},\n` +
          `  "scheduleHash": "${hash}",\n  "acts": [\n${acts.map(o => '    ' + JSON.stringify(o)).join(',\n')}\n  ]\n}\n`;
+}
+
+// /f/<id>/schedule.ics: the same timed sets as the grid above, as a calendar a
+// person subscribes to once (webcal://). Rules live in scripts/lib/festival-ics.mjs.
+// Same block/day/date logic as scheduleGrid, so the calendar and the page
+// cannot put a set on different dates (ACL W2, Summerfest's three blocks).
+function scheduleIcs(entry, lastmod) {
+  const cfg = entry.config;
+  const dates = eventDates(cfg);
+  if (!dates || !cfg.tz) return null;
+  const stages = DS[cfg.id]?.stages || [];
+  const stageName = (sid) => stages.find(t => t.id === sid)?.name || null;
+  const acts = scheduleActs(DS[cfg.id]?.artists).filter(a => a.start && a.start !== '');
+  if (!acts.length) return null;
+  const blocks = weekendBlocks(cfg);
+  const pageUrl = `${ORIGIN}/f/${cfg.id}/`;
+  const sets = [];
+  for (const b of blocks) for (const a of acts.filter(inBlock(blocks, b))) {
+    const { ymd } = dayLabel(cfg.dayDates, a.day, dates, b.shift);
+    if (!ymd) continue;
+    const anchor = setId(b, a);
+    sets.push({ uid: `${cfg.id}-${anchor}@plursky.com`, ymd, start: a.start, end: a.end, name: a.name, stage: stageName(a.stage), url: `${pageUrl}#${anchor}` });
+  }
+  const venue = String(cfg.location || '').split('·').map(s => s.trim()).filter(Boolean).join(', ');
+  const { text, events } = festivalIcs({ id: cfg.id, name: cfg.name, tz: cfg.tz, location: venue, url: pageUrl, stamp: lastmod }, sets);
+  return events ? text : null;
 }
 
 const rows = [];
@@ -1306,6 +1410,8 @@ for (const entry of REG) {
   // would blind schedule-change detection for exactly the five festivals
   // whose schedules are about to drop.
   if (entry.available) emit(path.join(dir, 'schedule.json'), scheduleFeed(entry));
+  const ics = entry.available ? scheduleIcs(entry, lastmod) : null;
+  if (ics) emit(path.join(dir, 'schedule.ics'), ics);
   const n = new Set((DS[id]?.artists || []).map(a => a.name)).size;
   const d = eventDates(entry.config);
   rows.push({ id, artists: n, dates: d ? `${d.start}..${d.end}` : 'NO DATES' });
@@ -1375,9 +1481,10 @@ const urls = [
   // only moves when the template or the registry does, so the fingerprint is
   // the generated file itself.
   { loc: `${ORIGIN}/welcome/`, pri: '0.9', lastmod: lastmodFor(`${ORIGIN}/welcome/`, fileFp('welcome/index.html')) },
-  // A page with no lineup is noindex, so it stays out of the sitemap until it
-  // has one; its ledger row is kept so its date survives the wait.
-  ...REG.filter(f => (DS[f.config.id]?.artists || []).some(a => a.name))
+  // A noindex page (pageIndexable: no lineup, and no officially dated
+  // edition with a past lineup beside it) stays out of the sitemap until it
+  // qualifies; its ledger row is kept so its date survives the wait.
+  ...REG.filter(f => pageIndexable(f, DS[f.config.id]))
     .map(f => ({ loc: `${ORIGIN}/f/${f.config.id}/`, pri: '0.8', lastmod: festivalLastmod.get(f.config.id) })),
   { loc: `${ORIGIN}/terms.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/terms.html`, fileFp('terms.html')) },
   { loc: `${ORIGIN}/privacy.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/privacy.html`, fileFp('privacy.html')) },
@@ -1397,11 +1504,11 @@ emit(LEDGER, JSON.stringify(ledger, null, 2) + '\n', null, true);
 // ── llms.txt ──────────────────────────────────────────────────────────
 // A plain-text map of the site for AI assistants and answer engines
 // (the llmstxt.org format): what Plursky is, then one line per festival page
-// that is in the sitemap (a page with no lineup is noindex and stays out),
+// that is in the sitemap (a noindex page stays out, see pageIndexable),
 // then the artist and genre directories. No dates of generation, so it only
 // moves when the registry does.
 {
-  const live = REG.filter(f => (DS[f.config.id]?.artists || []).some(a => a.name));
+  const live = REG.filter(f => pageIndexable(f, DS[f.config.id]));
   const line = (f) => {
     const c = f.config;
     const bits = [c.dates, c.location].map(x => String(x || '').trim()).filter(Boolean).join(' · ');

@@ -12,7 +12,7 @@
 //      a good line, and OFFLINE (not WEAK SIGNAL) when offline; the Battery
 //      Saver card says what weak signal changes, and no longer promises a
 //      2 AM trigger the code doesn't have.
-//   3. Static: the data export reads the battery saver's real key; the
+//   3. Static: the data export sorts the battery saver's real key as a setting; the
 //      auto-backup effect asks plurskyNetSaver.
 //   4. Mutations on the policy slices must each fail a check.
 import vm from "node:vm";
@@ -83,9 +83,9 @@ for (const [src, which, from, to] of MUT) {
 let statFail = 0, statN = 0;
 const sCheck = (ok, msg) => { statN++; if (!ok) { statFail++; console.log(`  ✗  ${msg}`); } };
 const code = s => s.split("\n").filter(l => !/^\s*\/\//.test(l)).join("\n");
-const exportFn = slice(code(SUPA), "async function sbExportUserData", "const json = JSON.stringify(payload");
+const exportKeys = slice(code(SUPA), "const _STORAGE_KEY_CLASSES = {", "const _EXPORTED_CLASSES");
 sCheck(/const BATTERY_SAVER_KEY = "battery_saver_mode";/.test(CHROME), "positive control: the battery saver's key is battery_saver_mode");
-sCheck(exportFn.length > 300 && /batterySaver:\s*safeLs\("battery_saver_mode"\)/.test(exportFn) && !/plursky_battery_saver/.test(exportFn), "the export reads the battery saver's real key");
+sCheck(exportKeys.length > 300 && /setting: \[[^\]]*"battery_saver_mode"/.test(exportKeys) && !/plursky_battery_saver/.test(exportKeys), "the export carries the battery saver's real key as a setting");
 const autoFx = slice(code(SPOT), "if (!autoOn || !_isPlusSub() || !_onWifi()", "_backupMyWeekend()");
 sCheck(autoFx.length > 0 && /plurskyNetSaver\(\)\) return;/.test(autoFx), "auto-backup waits under plurskyNetSaver");
 sCheck(/_heartbeatId = setTimeout\(beat, _presHeartbeatMs\(\)\)/.test(code(SUPA)) && !/_heartbeatId = setInterval/.test(code(SUPA)), "the heartbeat re-reads the policy every beat");

@@ -1,0 +1,37 @@
+{
+  "id": "day-zero-tulum-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "edmtunes.com",
+    "url": "https://www.edmtunes.com/2015/12/09/day-zero-festival-announces-stellar-lineup-including-damian-lazarus-blondish-fur-coat/",
+    "title": "Day Zero Festival Announces Stellar Lineup Including Damian Lazarus, Blond:ish, Fur Coat, and more",
+    "publisher": "EDMTunes",
+    "published": "2015-12-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "b5169e9b58b4bf1f912d62c64c3a2d39a5c45bcdbcf5807063b7e3da7688ff35",
+    "bytes": 1493
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "day-zero-tulum",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-01-08..2016-01-09",
+    "evidence": "https://www.billboard.com/music/music-news/damian-lazarus-day-zero-mexico-2016-6843787/",
+    "published": "2016-01-15"
+  },
+  "note": "Lineup announcement for the 2016 edition; the article prints no date for the party, so the edition is undated. Massive Attack, Jamie Jones and Trentemøller are named only as past artists and are left out.",
+  "verified": {
+    "billings": 12,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

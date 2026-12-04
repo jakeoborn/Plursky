@@ -1,0 +1,264 @@
+{
+  "medusa-2014": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2014",
+    "year": 2014,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2014-08-16",
+        "Saturday"
+      ]
+    ]
+  },
+  "medusa-2015": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2015",
+    "year": 2015,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2015-08-14",
+        "Friday"
+      ],
+      [
+        "2015-08-15",
+        "Saturday"
+      ]
+    ]
+  },
+  "medusa-2016": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2016",
+    "year": 2016,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2016-08-12",
+        "Friday"
+      ],
+      [
+        "2016-08-13",
+        "Saturday"
+      ],
+      [
+        "2016-08-14",
+        "Sunday"
+      ]
+    ],
+    "undated": true
+  },
+  "medusa-2017": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2017",
+    "year": 2017,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2017-08-10",
+        "Thursday"
+      ],
+      [
+        "2017-08-11",
+        "Friday"
+      ],
+      [
+        "2017-08-12",
+        "Saturday"
+      ]
+    ],
+    "undated": true
+  },
+  "medusa-2018": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2018",
+    "year": 2018,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2018-08-10",
+        "Friday"
+      ],
+      [
+        "2018-08-11",
+        "Saturday"
+      ],
+      [
+        "2018-08-12",
+        "Sunday"
+      ]
+    ],
+    "undated": true
+  },
+  "medusa-2019": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2019",
+    "year": 2019,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2019-08-09",
+        "Friday"
+      ],
+      [
+        "2019-08-10",
+        "Saturday"
+      ],
+      [
+        "2019-08-11",
+        "Sunday"
+      ]
+    ],
+    "undated": true
+  },
+  "medusa-2022": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2022",
+    "year": 2022,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2022-08-12",
+        "Friday"
+      ]
+    ],
+    "cancelledDays": [
+      {
+        "date": "2022-08-13",
+        "weekday": "Saturday",
+        "reason": "storm damage and a fatal accident",
+        "quote": "debía haberse celebrado del 12 al 14 de agosto pero se suspendió tras la tragedia ocurrida la primera madrugada de conciertos",
+        "source": {
+          "url": "https://efe.com/cultura/2022-09-15/el-medusa-festival-abre-este-viernes-el-plazo-de-devolucion-de-entradas-y-abonos/",
+          "title": "El Medusa Festival abre este viernes el plazo de devolución de entradas y abonos",
+          "publisher": "EFE",
+          "published": "2022-09-15",
+          "fetchedAt": "2026-12-02"
+        }
+      },
+      {
+        "date": "2022-08-14",
+        "weekday": "Sunday",
+        "reason": "storm damage and a fatal accident",
+        "quote": "debía haberse celebrado del 12 al 14 de agosto pero se suspendió tras la tragedia ocurrida la primera madrugada de conciertos",
+        "source": {
+          "url": "https://efe.com/cultura/2022-09-15/el-medusa-festival-abre-este-viernes-el-plazo-de-devolucion-de-entradas-y-abonos/",
+          "title": "El Medusa Festival abre este viernes el plazo de devolución de entradas y abonos",
+          "publisher": "EFE",
+          "published": "2022-09-15",
+          "fetchedAt": "2026-12-02"
+        }
+      }
+    ]
+  },
+  "medusa-2023": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2023",
+    "year": 2023,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2023-08-11",
+        "Friday"
+      ],
+      [
+        "2023-08-12",
+        "Saturday"
+      ],
+      [
+        "2023-08-13",
+        "Sunday"
+      ]
+    ]
+  },
+  "medusa-2024": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2024",
+    "year": 2024,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2024-08-09",
+        "Friday"
+      ],
+      [
+        "2024-08-10",
+        "Saturday"
+      ],
+      [
+        "2024-08-11",
+        "Sunday"
+      ]
+    ]
+  },
+  "medusa-2025": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2025",
+    "year": 2025,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2025-08-07",
+        "Thursday"
+      ],
+      [
+        "2025-08-08",
+        "Friday"
+      ],
+      [
+        "2025-08-09",
+        "Saturday"
+      ],
+      [
+        "2025-08-10",
+        "Sunday"
+      ]
+    ]
+  },
+  "medusa-2026": {
+    "festivalId": "medusa",
+    "name": "Medusa Festival 2026",
+    "year": 2026,
+    "timezone": "Europe/Madrid",
+    "rolloverHour": 8,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2026-08-13",
+        "Thursday"
+      ],
+      [
+        "2026-08-14",
+        "Friday"
+      ],
+      [
+        "2026-08-15",
+        "Saturday"
+      ],
+      [
+        "2026-08-16",
+        "Sunday"
+      ]
+    ]
+  }
+}

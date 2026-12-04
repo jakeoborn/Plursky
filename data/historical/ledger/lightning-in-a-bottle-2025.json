@@ -1,0 +1,37 @@
+{
+  "id": "lightning-in-a-bottle-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "liveforlivemusic.com",
+    "url": "https://liveforlivemusic.com/news/lightning-in-a-bottle-festival-2025-lineup/",
+    "title": "Lightning In A Bottle Sets 2025 Lineup: Khruangbin, John Summit, Four Tet, Channel Tres, More",
+    "publisher": "Live for Live Music",
+    "published": "2024-12-03",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "3565fc4218fb92753c3bc749e896234d8760df774300f68710caa352664f8475",
+    "bytes": 1650
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-05-21..2025-05-25",
+    "evidence": "https://en.wikipedia.org/wiki/Lightning_in_a_Bottle",
+    "published": "2026-11-12T22:29:09Z rev 1385346618"
+  },
+  "note": "The A-Z music lineup as announced on 3 December 2024, with no days; the smaller community stages announced later and any later changes are not shown.",
+  "verified": {
+    "billings": 69,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

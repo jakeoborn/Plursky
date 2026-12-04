@@ -1,0 +1,39 @@
+{
+  "id": "lights-all-night-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/lights-all-night-2023",
+    "title": "Lights All Night 2023 Lineup - Dec 30 - 31, 2023",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "cf056cc42e7b5ea0ad9113f6a4fa4075e79b62450152df1d0eacabc702281b2a",
+    "bytes": 1033
+  },
+  "printed": {
+    "days": {
+      "1": "Dec 30, 2023",
+      "2": "Dec 31, 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lights-all-night",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-12-30..2023-12-31",
+    "evidence": "https://weraveyou.com/2024/01/lights-all-night-2023-a-new-years-eve-party-as-big-as-the-texas-stars-at-night-full-review/",
+    "published": "2024-01-15"
+  },
+  "note": "JamBase festival listing page (no publication date) with the announced lineup by day; it lists the NGHTMRE b2b Diesel set as two names, and the fourth stage's local acts are not listed.",
+  "verified": {
+    "billings": 43,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

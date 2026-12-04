@@ -868,13 +868,6 @@ function PersonalizeSheet({
     }
   }), rule, React.createElement("div", {
     style: title
-  }, "Spotify"), React.createElement("p", {
-    style: why
-  }, "Marks the artists you already love across the lineup."), state.spotifyConnected ? done("Connected") : React.createElement(FieldButton, {
-    kind: "secondary",
-    onClick: () => startSpotifyAuth()
-  }, "Connect Spotify"), rule, React.createElement("div", {
-    style: title
   }, "Set reminders"), React.createElement("p", {
     style: why
   }, notifSupported ? "A heads-up 15 minutes before each saved set starts." : "This browser can’t send notifications. You can still set alarms from the Lineup."), notifSupported && (notifPerm === "granted" ? done("On") : React.createElement(FieldButton, {
@@ -1896,6 +1889,27 @@ function App() {
       clearTimeout(t);
     };
   }, [state.saved.join(",")]);
+  React.useEffect(() => {
+    if (state.tab === "landing") return;
+    var id = window.FESTIVAL_CONFIG?.id || null;
+    if (!id || window.__plkFestivalOpenedSent) return;
+    window.__plkFestivalOpenedSent = true;
+    var source = "app_open";
+    try {
+      if (sessionStorage.getItem("plk_festival_switch") === id) source = "switch";else if (new URLSearchParams(window.location.search).has("f")) source = "link";
+      sessionStorage.removeItem("plk_festival_switch");
+    } catch {}
+    window.plurskyTrack?.("festival_opened", {
+      festival_id: id,
+      source
+    });
+  }, [state.tab]);
+  React.useEffect(() => {
+    if (state.tab !== "lineup" || state.artist) return;
+    window.plurskyTrack?.("lineup_viewed", {
+      festival_id: window.FESTIVAL_CONFIG?.id || null
+    });
+  }, [state.tab, state.artist]);
   var body;
   if (state.tab === "landing") body = React.createElement(GeneralLandingScreen, {
     state: state,
@@ -1935,7 +1949,7 @@ function App() {
   return React.createElement(IOSDevice, {
     dark: statusBarStyle === "light"
   }, React.createElement("div", {
-    className: state.tab === "home" && !state.artist ? "np" : undefined,
+    className: [state.tab === "home" && !state.artist ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" "),
     style: {
       position: "absolute",
       inset: 0,
@@ -1951,13 +1965,14 @@ function App() {
   }, React.createElement("div", {
     key: state.artist ? "artist" : state.tab,
     className: state.artist ? "ps-view ps-view-push" : "ps-view",
+    "data-wide": state.tab === "map" && !state.artist ? "full" : undefined,
     style: {
       position: "absolute",
       inset: 0,
       display: "flex",
       flexDirection: "column"
     }
-  }, body), React.createElement(ToastHost, null)), !state.artist && state.tab !== "landing" && (() => {
+  }, body), React.createElement(ToastHost, null)), state.tab !== "landing" && (() => {
     var postFest = (() => {
       try {
         return Date.now() > (FESTIVAL_CONFIG?.endMs || Infinity);
@@ -1968,9 +1983,12 @@ function App() {
     var meFold = postFest ? ["spotify", "recap", "past", "artists"] : ["spotify", "memories", "recap", "past", "artists"];
     return React.createElement(TabBar, {
       active: meFold.includes(state.tab) ? "me" : state.tab,
+      current: state.artist ? null : state.tab,
+      railOnly: !!state.artist,
       onChange: t => setState({
         ...state,
-        tab: t
+        tab: t,
+        artist: null
       })
     });
   })()), typeof ScheduleWatch === "function" && React.createElement(ScheduleWatch, {
@@ -2084,7 +2102,7 @@ class RootErrorBoundary extends React.Component {
         stack: err?.stack?.slice(0, 4000) || null,
         compStack: info?.componentStack?.slice(0, 2000) || null,
         ts: new Date().toISOString(),
-        version: "v688"
+        version: "v0000000000"
       }));
     } catch {}
   }
@@ -2136,7 +2154,7 @@ class RootErrorBoundary extends React.Component {
         style: {
           marginTop: 22
         }
-      }, "Plursky · v688"))
+      }, "Plursky · v0000000000"))
     );
   }
 }

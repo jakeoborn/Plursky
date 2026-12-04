@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mp3-mag.com",
+    "url": "https://mp3-mag.com/groove-cruise-celebrates-20-years-with-star-studded-lineup-including-john-summit-diplo-more/",
+    "title": "Groove Cruise Celebrates 20 Years with Star-Studded Lineup Including John Summit, Diplo & More",
+    "publisher": "MP3 MAG",
+    "published": "2023-04-14",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c9ad71aa999a04a06d7c7c0036549a2d5842433cd14971f6aeba13f7ef01984e",
+    "bytes": 2306
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-01-24..2024-01-28",
+    "evidence": "https://uproxx.com/life/groove-cruise-20-anniversary-review/",
+    "published": "2024-02-09"
+  },
+  "note": "Full A-Z lineup (headliners, support, additional support) as announced in April 2023, with no days. Names are printed in capitals and are given in ordinary case with spelling as printed ('Tiesto', 'Pig&Dan'); 'Diplo presents Higher Ground' and 'John Summit presents Off The Grid' are kept as Diplo and John Summit (the takeovers are their own sets). Marie Vaunt and Max Styler are printed in two tiers and counted once. 'CЯISPY' is left out because it is billed with a Cyrillic look-alike letter. Saved text trimmed of an embedded social post and site navigation.",
+  "verified": {
+    "billings": 70,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

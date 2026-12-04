@@ -24,27 +24,17 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
 
-const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 432 * 1024;   // 55 tiles at ~7.5 KB (photo pass 2, 2026-11-14)
+const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 492 * 1024;   // 75 tiles at ~6.7 KB (2026-12-01: the last 3 letter-tile festivals got art; was 484 KiB for 72, 432 for 55)
 // Every listed festival carries art (Jake 2026-10-18: "a visual based app,
 // lots of photos"). A festival allowed the tinted letter tile goes here, with
-// why. None today.
+// why.
 const FALLBACK = {
-  // Jake 2026-11-15: replace official-site images whose reuse was never
-  // granted. Day Zero has no cleared image: Commons has none, the site no press kit.
-  "day-zero-tulum-2027": "no reuse-cleared photo (Commons none, site has no press kit); letter tile until one exists",
-  // Commons author (Lucas Gavi) and embedded EXIF author (Rafael Deprost) disagree; no owner guessed.
-  "tomorrowland-winter-2027": "Commons author and EXIF author conflict; letter tile until resolved",
-  // Added 2026-11-15 by festival batch 6, after photo pass 2;
-  // each needs an official tile in data/festival-art.js.
-  "lollapalooza-india-2027": "official art not fetched yet; tile owed before the flip",
-  "suenos-2027": "official art not fetched yet; tile owed before the flip",
-  "bass-canyon-2027": "official art not fetched yet; tile owed before the flip",
-  "medusa-2027": "official art not fetched yet; tile owed before the flip",
-  "project-glow-2027": "official art not fetched yet; tile owed before the flip",
-  // Jake 2026-11-26, Slack 12:33 CT, "whatever you recommend" (Instinct recommended the drop): the only reuse-cleared photo (#613) was Beyond Wonderland SoCal 2010, the wrong edition.
-  "beyond-wonderland-midwest-2027": "official art not fetched yet; tile owed before the flip",
-  "lost-in-dreams-2027": "official art not fetched yet; tile owed before the flip",
-  "wasteland-2027": "official art not fetched yet; tile owed before the flip",
+  "fvded-2027": "official art not fetched yet; tile owed before the flip",
+  "feq-2027": "official art not fetched yet; tile owed before the flip",
+  "mysteryland-2027": "official art not fetched yet; tile owed before the flip",
+  "ultra-miami-2027": "official 2027 art not fetched yet; tile owed before the flip",
+  "outside-lands-2027": "official 2027 art not fetched yet; tile owed before the flip",
+  "edc-orlando-2027": "official 2027 art not fetched yet; tile owed before the flip",
 };
 // Sat Oct 17, 4 pm ET: III Points is live, so all three chip kinds are on the page.
 const AT = "2026-10-17T20:00:00Z";

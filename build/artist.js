@@ -3583,7 +3583,7 @@ function ArtistScreen({
       color: "var(--ink)",
       outline: "none"
     }
-  })), React.createElement("div", {
+  })), connected && React.createElement("div", {
     style: {
       background: "var(--ink)",
       color: "var(--paper)",
@@ -3665,7 +3665,7 @@ function ArtistScreen({
       opacity: 0.72,
       marginTop: 3
     }
-  }, !connected ? "CONNECT SPOTIFY TO PREVIEW" : preview === "none" ? "NO PREVIEW AVAILABLE" : preview === "loading" ? "LOADING…" : playing ? "PLAYING · VIA SPOTIFY" : "TAP TO PLAY · 30 SEC")), React.createElement("div", {
+  }, preview === "none" ? "NO PREVIEW AVAILABLE" : preview === "loading" ? "LOADING…" : playing ? "PLAYING · VIA SPOTIFY" : "TAP TO PLAY · 30 SEC")), React.createElement("div", {
     style: {
       display: "flex",
       alignItems: "center",

@@ -1,0 +1,37 @@
+{
+  "id": "electric-forest-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mlive.com",
+    "url": "https://www.mlive.com/news/muskegon/2017/01/electric_forest_2016_find_out.html",
+    "title": "Electric Forest 2017: Find out what artists round out the headliners",
+    "publisher": "MLive",
+    "published": "2017-01-03",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d09fd4a5cc6fd4218a5dc1146857fee2512a6811d6f926c488bb061bfaff4282",
+    "bytes": 3425
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-forest",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "W1 2017-06-22..2017-06-25; W2 2017-06-29..2017-07-02",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
+    "published": "2026-11-04T04:09:15Z rev 1383684089"
+  },
+  "note": "MLive's lists of the lineup for each of the two weekends as announced by 3 January 2017, with no days; acts are listed by weekend only, so the edition is undated. Over 95 acts added in February 2017 and later changes are not shown.",
+  "verified": {
+    "billings": 95,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

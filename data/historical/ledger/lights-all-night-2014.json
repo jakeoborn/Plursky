@@ -1,0 +1,44 @@
+{
+  "id": "lights-all-night-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "infraredmag.com",
+    "url": "https://infraredmag.com/lights-all-night-music-festival-december-26-27-dallas-w-skrillex-zedd-and-more-unveils-set-times-and-updated-ticket-info/",
+    "title": "LIGHTS ALL NIGHT Music Festival December 26 & 27 Dallas w. Skrillex, Zedd and More Unveils Set Times and Updated Ticket Info",
+    "publisher": "Infrared Magazine",
+    "published": "2014-12-18",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0dab3be800e041ce3b8a98e8bcb62b6a63bf8971cda98318beec5c796fb01ee8",
+    "bytes": 2361
+  },
+  "printed": {
+    "days": {
+      "1": "FRIDAY, DECEMBER 26",
+      "2": "SATURDAY, DECEMBER 27"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lights-all-night",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-12-26..2014-12-27",
+    "evidence": "https://music.mxdwn.com/2015/01/24/reviews/lights-all-night-2014/",
+    "published": "2015-01-24"
+  },
+  "note": "Set-time release of 18 December 2014, by day and stage (times not used). The second main room is printed only as 'STAGE???', so its acts carry no stage. Names are printed in capitals and are given in ordinary case with spelling as printed (e.g. 'Jesse Huton', 'Sunnery James &Ryan Marciano', '12 th Planet', 'Zed’s Dead', 'Jayceooh'). 'DJ WINNER' (an unnamed contest-winner slot) is left out. Saved text trimmed of sponsor and ticket paragraphs and press contacts.",
+  "verified": {
+    "billings": 56,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "MOTHERSHIP 2.0",
+    "THE DEEP END",
+    "THE TURN UP"
+  ],
+  "dropped": []
+}

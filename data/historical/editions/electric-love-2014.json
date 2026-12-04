@@ -1,0 +1,254 @@
+{
+ "id": "electric-love-2014",
+ "festivalId": "electric-love",
+ "name": "Electric Love 2014",
+ "year": 2014,
+ "timezone": "Europe/Vienna",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2014-07-10",
+   "label": "Thursday"
+  },
+  {
+   "day": 2,
+   "date": "2014-07-11",
+   "label": "Friday"
+  },
+  {
+   "day": 3,
+   "date": "2014-07-12",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "electric-love-2014:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:lil-jon",
+   "name": "Lil Jon",
+   "key": "lil-jon",
+   "performers": [
+    "lil-jon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:dannic",
+   "name": "Dannic",
+   "key": "dannic",
+   "performers": [
+    "dannic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
+   "performers": [
+    "bassjackers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:ummet-ozcan",
+   "name": "Ummet Ozcan",
+   "key": "ummet-ozcan",
+   "performers": [
+    "ummet-ozcan"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:klingande",
+   "name": "Klingande",
+   "key": "klingande",
+   "performers": [
+    "klingande"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:felice-b2b-dave-pap",
+   "name": "Felice b2b Dave Pap",
+   "key": "felice-b2b-dave-pap",
+   "performers": [
+    "felice",
+    "dave-pap"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:dusty-kid",
+   "name": "Dusty Kid",
+   "key": "dusty-kid",
+   "performers": [
+    "dusty-kid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:monkey-safari",
+   "name": "Monkey Safari",
+   "key": "monkey-safari",
+   "performers": [
+    "monkey-safari"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:pegboard-nerds",
+   "name": "Pegboard Nerds",
+   "key": "pegboard-nerds",
+   "performers": [
+    "pegboard-nerds"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:frontliner",
+   "name": "Frontliner",
+   "key": "frontliner",
+   "performers": [
+    "frontliner"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:technoboy",
+   "name": "Technoboy",
+   "key": "technoboy",
+   "performers": [
+    "technoboy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "electric-love-2014:stephanie",
+   "name": "Stephanie",
+   "key": "stephanie",
+   "performers": [
+    "stephanie"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "festivalticker.de",
+   "url": "https://www.festivalticker.de/festivals/electric_love_festival/archiv/",
+   "title": "Das Archiv von: Electric Love Festival",
+   "publisher": "Festivalticker",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "26a94cfdc27d4f9cd5adcd28960433bb1b2668ea5efa463f0cc0eb8a7e7d3725",
+   "bytes": 3970
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.festivalticker.de/festivals/electric_love_festival/archiv/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "26a94cfdc27d4f9cd5adcd28960433bb1b2668ea5efa463f0cc0eb8a7e7d3725"
+   }
+  ]
+ }
+}

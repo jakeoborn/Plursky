@@ -1,0 +1,66 @@
+{
+  "id": "creamfields-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/List_of_Creamfields_line-ups",
+    "title": "List of Creamfields line-ups",
+    "publisher": "Wikipedia",
+    "published": "2025-04-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "4d6c1bf09c19f8115987670a7e83e5f12146b1e77af38d6139445ce3239552e0",
+    "bytes": 3830
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday",
+      "2": "Friday",
+      "3": "Saturday",
+      "4": "Sunday"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "creamfields",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-08-25..2016-08-28",
+    "evidence": "https://www.liverpoolecho.co.uk/news/local-news/nearly-140-arrests-made-police-11818885",
+    "published": "2016-08-30"
+  },
+  "note": "Wikipedia's stage-by-stage table for 2016, citing the Liverpool Echo's full line-up of 10 August 2016; the page's other years are trimmed from the saved text, the MC credits on the Andy C stage are not listed as acts, and later changes are not shown. Axwell and Ingrosso's billing is left out: the page writes it with the Greek letter Λ, which the look-alike check does not allow, and no Latin spelling of it is in the saved text.",
+  "verified": {
+    "billings": 209,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Cream",
+    "Sexy by Nature",
+    "Cream Terrace",
+    "Cream Hospitality",
+    "North Stage",
+    "Armada",
+    "Paradise",
+    "Andy C Presents Ram",
+    "Pepsi Max Arena",
+    "New Arena",
+    "South Stage",
+    "Hard Fest presents",
+    "Jam Packed",
+    "All Gone Pete Tong",
+    "Ants",
+    "Tidy",
+    "Fatboy Slim Presents Smile High Club",
+    "Smash the House",
+    "MK Area 10",
+    "Pryda",
+    "Revealed",
+    "Goodgreef Xtra Hard",
+    "Cream Classics"
+  ],
+  "dropped": []
+}

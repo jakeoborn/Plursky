@@ -6,7 +6,7 @@
 <title>Lights All Night 2026 — Lineup · Plursky</title>
 <meta name="description" content="Lights All Night 2026 lineup — 39 acts at Fair Park, Dec 30–31, 2026. Build your schedule and share your weekend with Plursky.">
 <link rel="canonical" href="https://plursky.com/f/lights-all-night-2026/">
-<meta name="apple-itunes-app" content="app-id=6768888507">
+<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-fest-lights-all-night-2026">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Lights All Night 2026 — Lineup">
@@ -86,6 +86,8 @@
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
+  .cal-links { font-size:15px; font-weight:650; }
+  .cal-links a { display:inline-block; padding:10px 0; margin-right:20px; }
   .checked { color:var(--text-2); font-size:13px; margin:6px 0 16px; }
   figure { margin:16px 0; }
   figure img { display:block; width:100%; height:auto; max-width:100%; border-radius:8px; background:var(--panel); }
@@ -101,6 +103,8 @@
   ul.lineup { list-style:none; padding:0; margin:12px 0 0; }
   ul.lineup li { padding:9px 0; border-bottom:1px solid var(--line); font-size:15px; display:flex; flex-wrap:wrap; gap:2px 12px; }
   ul.lineup .act { font-weight:600; }
+  ul.lineup a.act { color:var(--ink); text-decoration-color:var(--line-2); }
+  ul.lineup a.act:hover { color:var(--signal); text-decoration-color:currentColor; }
   ul.lineup .slots { color:var(--text-2); font-size:13px; overflow-wrap:anywhere; }
   ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
   ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; scroll-margin-top:136px; }
@@ -118,6 +122,11 @@
   a.cta-secondary { font-weight:600; white-space:nowrap; }
   section[aria-labelledby="app-h"] { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:4px 22px 18px; margin-top:48px; }
   section[aria-labelledby="app-h"] h2 { border-top:0; margin-top:18px; padding-top:0; }
+  /* Desktop only: a computer can't install an iPhone app, so offer the phone a code to scan. */
+  figure.appqr { display:none; margin:14px 0 4px; align-items:center; gap:14px; }
+  figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
+  figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
+  @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
   section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
   section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
   section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
@@ -187,7 +196,8 @@
   "performer": [
     {
       "@type": "MusicGroup",
-      "name": "ARMNHMR"
+      "name": "ARMNHMR",
+      "url": "https://plursky.com/artists/armnhmr/"
     },
     {
       "@type": "MusicGroup",
@@ -195,19 +205,23 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "ATLiens"
+      "name": "ATLiens",
+      "url": "https://plursky.com/artists/atliens/"
     },
     {
       "@type": "MusicGroup",
-      "name": "AVELLO"
+      "name": "AVELLO",
+      "url": "https://plursky.com/artists/avello/"
     },
     {
       "@type": "MusicGroup",
-      "name": "AZYR"
+      "name": "AZYR",
+      "url": "https://plursky.com/artists/azyr/"
     },
     {
       "@type": "MusicGroup",
-      "name": "BEAUZ"
+      "name": "BEAUZ",
+      "url": "https://plursky.com/artists/beauz/"
     },
     {
       "@type": "MusicGroup",
@@ -215,7 +229,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Chris Lake"
+      "name": "Chris Lake",
+      "url": "https://plursky.com/artists/chris-lake/"
     },
     {
       "@type": "MusicGroup",
@@ -223,11 +238,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Devault"
+      "name": "Devault",
+      "url": "https://plursky.com/artists/devault/"
     },
     {
       "@type": "MusicGroup",
-      "name": "DJ Mandy"
+      "name": "DJ Mandy",
+      "url": "https://plursky.com/artists/dj-mandy/"
     },
     {
       "@type": "MusicGroup",
@@ -235,15 +252,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "GG Magree"
+      "name": "GG Magree",
+      "url": "https://plursky.com/artists/gg-magree/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Gryffin"
+      "name": "Gryffin",
+      "url": "https://plursky.com/artists/gryffin/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Hershe"
+      "name": "Hershe",
+      "url": "https://plursky.com/artists/hershe/"
     },
     {
       "@type": "MusicGroup",
@@ -251,39 +271,48 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Hydraulix"
+      "name": "Hydraulix",
+      "url": "https://plursky.com/artists/hydraulix/"
     },
     {
       "@type": "MusicGroup",
-      "name": "I Hate Models"
+      "name": "I Hate Models",
+      "url": "https://plursky.com/artists/i-hate-models/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Ian Asher"
+      "name": "Ian Asher",
+      "url": "https://plursky.com/artists/ian-asher/"
     },
     {
       "@type": "MusicGroup",
-      "name": "JIGITZ"
+      "name": "JIGITZ",
+      "url": "https://plursky.com/artists/jigitz/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Jon Casey"
+      "name": "Jon Casey",
+      "url": "https://plursky.com/artists/jon-casey/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Josh Baker"
+      "name": "Josh Baker",
+      "url": "https://plursky.com/artists/josh-baker/"
     },
     {
       "@type": "MusicGroup",
-      "name": "KETTAMA"
+      "name": "KETTAMA",
+      "url": "https://plursky.com/artists/kettama/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Level Up"
+      "name": "Level Up",
+      "url": "https://plursky.com/artists/level-up/"
     },
     {
       "@type": "MusicGroup",
-      "name": "LYNY"
+      "name": "LYNY",
+      "url": "https://plursky.com/artists/lyny/"
     },
     {
       "@type": "MusicGroup",
@@ -291,43 +320,53 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "MADGRRL"
+      "name": "MADGRRL",
+      "url": "https://plursky.com/artists/madgrrl/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Marie Vaunt"
+      "name": "Marie Vaunt",
+      "url": "https://plursky.com/artists/marie-vaunt/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Mindset"
+      "name": "Mindset",
+      "url": "https://plursky.com/artists/mindset/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Ninajirachi"
+      "name": "Ninajirachi",
+      "url": "https://plursky.com/artists/ninajirachi/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Sidequest"
+      "name": "Sidequest",
+      "url": "https://plursky.com/artists/sidequest/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Skull Machine (Black Tiger Sex Machine x Kai Wachi)"
+      "name": "Skull Machine (Black Tiger Sex Machine x Kai Wachi)",
+      "url": "https://plursky.com/artists/skull-machine/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Subtronics"
+      "name": "Subtronics",
+      "url": "https://plursky.com/artists/subtronics/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Telykast"
+      "name": "Telykast",
+      "url": "https://plursky.com/artists/telykast/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Tiësto"
+      "name": "Tiësto",
+      "url": "https://plursky.com/artists/tiesto/"
     },
     {
       "@type": "MusicGroup",
-      "name": "William Black"
+      "name": "William Black",
+      "url": "https://plursky.com/artists/william-black/"
     },
     {
       "@type": "MusicGroup",
@@ -400,7 +439,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Festivals",
-      "item": "https://plursky.com/#festivals"
+      "item": "https://plursky.com/welcome/#festivals"
     },
     {
       "@type": "ListItem",
@@ -427,14 +466,14 @@ two.parentNode.insertBefore(twenty, two);
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a>
-    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav>
+    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-lights-all-night-2026&amp;mt=8">Get the app</a></nav>
   </div>
   <div class="rule" aria-hidden="true"></div>
 </header>
 <main>
 <div class="hero">
  <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/#festivals">Festivals</a> › <span aria-current="page">Lights All Night 2026</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Lights All Night 2026</span></nav>
   <h1>Lights All Night 2026</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Dec 30–31, 2026 · Fair Park · Dallas, TX</p>
   <p class="tag">Two nights into the new year in Dallas</p>
@@ -465,46 +504,46 @@ two.parentNode.insertBefore(twenty, two);
     <p>39 acts announced.</p>
     <p class="note">Plursky does not have stage assignments or set times for every act at Lights All Night 2026 yet; each row shows what it has.</p>
     <ul class="lineup">
-      <li><span class="act">ARMNHMR</span></li>
+      <li><a class="act" href="/artists/armnhmr/">ARMNHMR</a></li>
       <li><span class="act">ARTIFAKTS</span></li>
-      <li><span class="act">ATLiens</span></li>
-      <li><span class="act">AVELLO</span></li>
-      <li><span class="act">AZYR</span></li>
-      <li><span class="act">BEAUZ</span></li>
+      <li><a class="act" href="/artists/atliens/">ATLiens</a></li>
+      <li><a class="act" href="/artists/avello/">AVELLO</a></li>
+      <li><a class="act" href="/artists/azyr/">AZYR</a></li>
+      <li><a class="act" href="/artists/beauz/">BEAUZ</a></li>
       <li><span class="act">BYORN</span></li>
-      <li><span class="act">Chris Lake</span></li>
+      <li><a class="act" href="/artists/chris-lake/">Chris Lake</a></li>
       <li><span class="act">Conrad Taylor</span></li>
-      <li><span class="act">Devault</span></li>
-      <li><span class="act">DJ Mandy</span></li>
+      <li><a class="act" href="/artists/devault/">Devault</a></li>
+      <li><a class="act" href="/artists/dj-mandy/">DJ Mandy</a></li>
       <li><span class="act">FLY</span></li>
-      <li><span class="act">GG Magree</span></li>
-      <li><span class="act">Gryffin</span></li>
-      <li><span class="act">Hershe</span></li>
+      <li><a class="act" href="/artists/gg-magree/">GG Magree</a></li>
+      <li><a class="act" href="/artists/gryffin/">Gryffin</a></li>
+      <li><a class="act" href="/artists/hershe/">Hershe</a></li>
       <li><span class="act">HHUNTER</span></li>
-      <li><span class="act">Hydraulix</span></li>
-      <li><span class="act">I Hate Models</span></li>
-      <li><span class="act">Ian Asher</span></li>
-      <li><span class="act">JIGITZ</span></li>
+      <li><a class="act" href="/artists/hydraulix/">Hydraulix</a></li>
+      <li><a class="act" href="/artists/i-hate-models/">I Hate Models</a></li>
+      <li><a class="act" href="/artists/ian-asher/">Ian Asher</a></li>
+      <li><a class="act" href="/artists/jigitz/">JIGITZ</a></li>
     </ul>
     <details class="more">
       <summary>Show all 39 acts</summary>
       <ul class="lineup">
-        <li><span class="act">Jon Casey</span></li>
-        <li><span class="act">Josh Baker</span></li>
-        <li><span class="act">KETTAMA</span></li>
-        <li><span class="act">Level Up</span></li>
-        <li><span class="act">LYNY</span></li>
-        <li><span class="act">Mad Dubz b2b VKTM</span></li>
-        <li><span class="act">MADGRRL</span></li>
-        <li><span class="act">Marie Vaunt</span></li>
-        <li><span class="act">Mindset</span></li>
-        <li><span class="act">Ninajirachi</span></li>
-        <li><span class="act">Sidequest</span></li>
-        <li><span class="act">Skull Machine (Black Tiger Sex Machine x Kai Wachi)</span></li>
-        <li><span class="act">Subtronics</span></li>
-        <li><span class="act">Telykast</span></li>
-        <li><span class="act">Tiësto</span></li>
-        <li><span class="act">William Black</span></li>
+        <li><a class="act" href="/artists/jon-casey/">Jon Casey</a></li>
+        <li><a class="act" href="/artists/josh-baker/">Josh Baker</a></li>
+        <li><a class="act" href="/artists/kettama/">KETTAMA</a></li>
+        <li><a class="act" href="/artists/level-up/">Level Up</a></li>
+        <li><a class="act" href="/artists/lyny/">LYNY</a></li>
+        <li><span class="act">Mad Dubz b2b VKTM</span> <span class="slots"><a href="/artists/mad-dubz/">Mad Dubz</a>, <a href="/artists/vktm/">VKTM</a></span></li>
+        <li><a class="act" href="/artists/madgrrl/">MADGRRL</a></li>
+        <li><a class="act" href="/artists/marie-vaunt/">Marie Vaunt</a></li>
+        <li><a class="act" href="/artists/mindset/">Mindset</a></li>
+        <li><a class="act" href="/artists/ninajirachi/">Ninajirachi</a></li>
+        <li><a class="act" href="/artists/sidequest/">Sidequest</a></li>
+        <li><a class="act" href="/artists/skull-machine/">Skull Machine (Black Tiger Sex Machine x Kai Wachi)</a></li>
+        <li><a class="act" href="/artists/subtronics/">Subtronics</a></li>
+        <li><a class="act" href="/artists/telykast/">Telykast</a></li>
+        <li><a class="act" href="/artists/tiesto/">Tiësto</a></li>
+        <li><a class="act" href="/artists/william-black/">William Black</a></li>
         <li><span class="act">WTCHCRFT</span></li>
         <li><span class="act">YDG</span></li>
         <li><span class="act">YØU$UKE YUK1MAT$U</span></li>
@@ -525,31 +564,32 @@ two.parentNode.insertBefore(twenty, two);
   <section aria-labelledby="past-h">
     <h2 id="past-h">Past editions of Lights All Night</h2>
     <ul>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2025">Lights All Night 2025</a><span class="sep"> — </span>Dec 30–31, 2025, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2024">Lights All Night 2024</a><span class="sep"> — </span>Dec 28–29, 2024, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2023">Lights All Night 2023</a><span class="sep"> — </span>Dec 30–31, 2023, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2022">Lights All Night 2022</a><span class="sep"> — </span>Dec 29–30, 2022, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2021">Lights All Night 2021</a><span class="sep"> — </span>Dec 30–31, 2021, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2019">Lights All Night 2019</a><span class="sep"> — </span>Dec 27–28, 2019, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2018">Lights All Night 2018</a><span class="sep"> — </span>Dec 28–29, 2018, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2017">Lights All Night 2017</a><span class="sep"> — </span>Dec 29–30, 2017, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2016">Lights All Night 2016</a><span class="sep"> — </span>Dec 30–31, 2016, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2015">Lights All Night 2015</a><span class="sep"> — </span>Dec 31, 2015 – Jan 1, 2016, Dallas Market Hall, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2014">Lights All Night 2014</a><span class="sep"> — </span>Dec 26–27, 2014, Kay Bailey Hutchison Convention Center, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2013">Lights All Night 2013</a><span class="sep"> — </span>Dec 27–28, 2013, Kay Bailey Hutchison Convention Center, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2012">Lights All Night 2012</a><span class="sep"> — </span>Dec 29–31, 2012, Fair Park, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2011">Lights All Night 2011</a><span class="sep"> — </span>Dec 30–31, 2011, Kay Bailey Hutchison Convention Center, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lights-all-night-2010">Lights All Night 2010</a><span class="sep"> — </span>Dec 31, 2010, Plaza of the Americas, lineup coming</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2025">Lights All Night 2025</a><span class="sep"> — </span>Dec 30–31, 2025, 70 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2024">Lights All Night 2024</a><span class="sep"> — </span>Dec 28–29, 2024, 60 acts, unofficial lineup from gratefulweb.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2023">Lights All Night 2023</a><span class="sep"> — </span>Dec 30–31, 2023, 43 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2022">Lights All Night 2022</a><span class="sep"> — </span>Dec 29–30, 2022, 60 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2021">Lights All Night 2021</a><span class="sep"> — </span>Dec 30–31, 2021, 54 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2019">Lights All Night 2019</a><span class="sep"> — </span>Dec 27–28, 2019, 28 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2018">Lights All Night 2018</a><span class="sep"> — </span>Dec 28–29, 2018, 50 acts, unofficial lineup from EDM.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2017">Lights All Night 2017</a><span class="sep"> — </span>Dec 29–30, 2017, 27 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2016">Lights All Night 2016</a><span class="sep"> — </span>Dec 30–31, 2016, 43 acts, unofficial lineup from broadwayworld.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2015">Lights All Night 2015</a><span class="sep"> — </span>Dec 31, 2015 – Jan 1, 2016, 52 acts, unofficial lineup from broadwayworld.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2014">Lights All Night 2014</a><span class="sep"> — </span>Dec 26–27, 2014, 56 acts, unofficial lineup from infraredmag.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2013">Lights All Night 2013</a><span class="sep"> — </span>Dec 27–28, 2013, 30 acts, unofficial lineup from electronicmidwest.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2012">Lights All Night 2012</a><span class="sep"> — </span>Dec 29–31, 2012, 45 acts, unofficial lineup from electronicmidwest.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2011">Lights All Night 2011</a><span class="sep"> — </span>Dec 30–31, 2011, 35 acts, unofficial lineup from dfwhappenings.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lights-all-night-2010">Lights All Night 2010</a><span class="sep"> — </span>Dec 31, 2010, 5 acts, unofficial lineup from jambase.com, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.</p>
+    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
   </section>
 
   <section aria-labelledby="app-h">
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
-      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the Plursky app for iPhone</a>
+      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-lights-all-night-2026&amp;mt=8">Get the Plursky app for iPhone</a>
       <a class="cta-secondary" href="/?f=lights-all-night-2026">Open in your browser</a>
     </p>
+    <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, meet your crew, and turn the weekend into a shareable recap.</p>
     <p class="note">Lights All Night 2026 is open in the app with the lineup announced so far. Set times appear as soon as the festival publishes them.</p>
   </section>
@@ -581,7 +621,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Tickets: <a href="https://wl.eventim.us/event/Lights-All-Night-2026/696830" rel="noopener">https://wl.eventim.us/event/Lights-All-Night-2026/696830</a> (official)</li>
       <li>Lineup: <a href="https://www.edmtunes.com/2026/07/09/lights-all-night-2026-lineup-tiesto-chris-lake-subtronics-more/" rel="noopener">https://www.edmtunes.com/2026/07/09/lights-all-night-2026-lineup-tiesto-chris-lake-subtronics-more/</a> (community source, read 2026-11-10)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-11-27">2026-11-27</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-03">2026-12-03</time>.</p>
   </section>
 
   <footer>
@@ -589,5 +629,6 @@ two.parentNode.insertBefore(twenty, two);
   </footer>
 </div>
 </main>
+<script src="/analytics.js" defer></script>
 </body>
 </html>

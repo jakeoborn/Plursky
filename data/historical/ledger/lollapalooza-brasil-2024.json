@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-brasil-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "g1.globo.com",
+    "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2024/noticia/2024/03/01/lollapalooza-2024-veja-horarios-de-cada-um-dos-shows-do-festival.ghtml",
+    "title": "Lollapalooza 2024: veja horários de cada um dos shows do festival",
+    "publisher": "g1",
+    "published": "2024-03-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ddf5ac8d925fc8a104725bfcd14fa2c6f8753f04a862f77dcca91e4c0e2c9e6e",
+    "bytes": 3798
+  },
+  "printed": {
+    "days": {
+      "1": "Sexta-feira (22 de março)",
+      "2": "Sábado (23 de março)",
+      "3": "Domingo (24 de março)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-03-22..2024-03-24",
+    "evidence": "https://portalpopline.com.br/lollapalloza-brasil-2024-reune-240-mil-pessoas-gera-mais-14-mil-empregos/",
+    "published": "2024-04-11"
+  },
+  "note": "g1's day-by-day schedule by stage as published on 1 March 2024, three weeks before the festival (set times not kept); later changes are not shown. Shared Perry's slots printed as one line (Vulgo FK + Dricka, TZ da Coronel + Oruam, Livinho + MC Davi, Sarah Stenzel B2B Curol) are split into separate acts. Names are kept as printed (Medusa, Titãs Encontro). The Saturday Budweiser opening slot, printed only as the winner of a radio contest with no act named, is left out.",
+  "verified": {
+    "billings": 80,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Palco Budweiser",
+    "Palco Samsung Galaxy",
+    "Palco Alternativo",
+    "Palco Perry's By Johnnie Walker"
+  ],
+  "dropped": []
+}

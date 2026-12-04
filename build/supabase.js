@@ -15,7 +15,7 @@ function _paywallEventRow(event, {
   var s = _paywallSlug(surface);
   if (!s) return null;
   var id = v => typeof v === "string" && /^[a-z0-9_.]{1,80}$/.test(v) ? v : null;
-  var ver = typeof APP_VERSION === "string" && /^v\d{1,5}$/.test(APP_VERSION) ? APP_VERSION : null;
+  var ver = typeof APP_VERSION === "string" && /^v(?:\d{1,5}|[0-9a-f]{10})$/.test(APP_VERSION) ? APP_VERSION : null;
   var offer = id(offerId);
   return {
     event,
@@ -221,6 +221,55 @@ async function sbGetUser() {
   } = await _sb.auth.getUser();
   return data?.user || null;
 }
+function _planShareToken() {
+  var b = new Uint8Array(32);
+  crypto.getRandomValues(b);
+  var s = "";
+  for (var x of b) s += String.fromCharCode(x);
+  return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+async function sbPlanShareCreate(payload) {
+  if (!_sb) return {
+    error: "offline"
+  };
+  var user = await sbGetUser().catch(() => null);
+  if (!user) return {
+    error: "signin"
+  };
+  var token = _planShareToken();
+  var {
+    error
+  } = await _sb.from("public_shares").insert({
+    token,
+    kind: payload.kind,
+    festival_id: payload.festivalId,
+    payload,
+    display_name: payload.displayName || null,
+    expires_at: payload.expiresAt
+  });
+  return error ? {
+    error: "failed"
+  } : {
+    token,
+    expiresAt: payload.expiresAt
+  };
+}
+async function sbPlanShareRevoke(token) {
+  if (!_sb) return {
+    error: "offline"
+  };
+  var {
+    data,
+    error
+  } = await _sb.from("public_shares").update({
+    revoked_at: new Date().toISOString()
+  }).eq("token", token).select("token");
+  return error || !data || !data.length ? {
+    error: "failed"
+  } : {
+    ok: true
+  };
+}
 function sbOnAuthChange(cb) {
   if (!_sb) return () => {};
   var {
@@ -419,55 +468,89 @@ async function sbGetArtistSaveCounts(artistIds) {
   } catch {}
   return result;
 }
-async function sbExportUserData(state) {
+var _STORAGE_KEY_CLASSES = {
+  mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
+  setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_crew_autojoin", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
+  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state"],
+  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
+  device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
+  cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v3", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
+  internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1"]
+};
+var _EXPORTED_CLASSES = ["mine", "setting"];
+var _storageKeyRules = Object.entries(_STORAGE_KEY_CLASSES).flatMap(([cls, globs]) => globs.map(g => ({
+  cls,
+  glob: g,
+  exact: !g.includes("*"),
+  re: new RegExp("^" + g.split("*").map(p => p.replace(/[.+?^${}()|[\]\\-]/g, "\\$&")).join(".+") + "$")
+})));
+function _storageKeyClass(k) {
+  var exact = _storageKeyRules.find(r => r.exact && r.glob === k);
+  if (exact) return exact.cls;
+  var hits = _storageKeyRules.filter(r => !r.exact && r.re.test(k));
+  return (hits.find(r => !_EXPORTED_CLASSES.includes(r.cls)) || hits[0])?.cls || null;
+}
+var _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|api[_-]?key|session|authorization|cookie|(^|_)code$/i;
+function _exportScrub(v) {
+  if (typeof v === "string") return /^(data|blob):/i.test(v) ? "[stays on this device]" : v;
+  if (Array.isArray(v)) return v.map(_exportScrub);
+  if (v && typeof v === "object") {
+    var o = {};
+    for (var [k, x] of Object.entries(v)) if (!_EXPORT_DROP_FIELD.test(k)) o[k] = _exportScrub(x);
+    return o;
+  }
+  return v;
+}
+function _accountExportPayload(cloudUser) {
+  var data = {},
+    settings = {};
+  var keys = [];
+  try {
+    for (var i = 0; i < localStorage.length; i++) keys.push(localStorage.key(i));
+  } catch {}
+  for (var k of keys.filter(Boolean).sort()) {
+    var cls = _storageKeyClass(k);
+    if (!_EXPORTED_CLASSES.includes(cls)) continue;
+    var raw = null;
+    try {
+      raw = localStorage.getItem(k);
+    } catch {}
+    if (raw == null) continue;
+    var v = raw;
+    try {
+      v = JSON.parse(raw);
+    } catch {}
+    if (k === "plursky_moments_v1" && v && typeof v === "object" && !Array.isArray(v)) v = {
+      ...v,
+      ..._slimMomentsForSync(v)
+    };
+    (cls === "setting" ? settings : data)[k] = _exportScrub(v);
+  }
+  return {
+    format: "plursky-export",
+    formatVersion: 2,
+    exportedAt: new Date().toISOString(),
+    appVersion: typeof APP_VERSION === "string" ? APP_VERSION : null,
+    account: cloudUser ? {
+      id: cloudUser.id || null,
+      email: cloudUser.email || null
+    } : null,
+    data,
+    settings,
+    notIncluded: "Photo and video files, and where and in which direction each was taken, stay on this phone (moments keep their photo ids). Sign-in tokens, crew codes, other people's messages and ids, and downloaded data the app can fetch again are never exported."
+  };
+}
+async function sbExportUserData() {
   var cloudUser = null;
   try {
     if (window.sbGetUser) cloudUser = await window.sbGetUser();
   } catch {}
-  var safeLs = k => {
-    try {
-      return localStorage.getItem(k);
-    } catch {
-      return null;
-    }
-  };
-  var parseJson = s => {
-    try {
-      return JSON.parse(s);
-    } catch {
-      return null;
-    }
-  };
-  var payload = {
-    exportedAt: new Date().toISOString(),
-    plurskyVersion: safeLs("app_version"),
-    festival: window.FESTIVAL_CONFIG?.id || null,
-    user: {
-      pid: safeLs("plursky_pid"),
-      displayName: safeLs("plursky_display_name") || safeLs("user_name"),
-      cloudId: cloudUser?.id || null,
-      cloudEmail: cloudUser?.email || null,
-      spotifyProfile: parseJson(safeLs("spotify_profile"))
-    },
-    saved: state.saved || [],
-    attended: (typeof getAttendedStore === "function" ? getAttendedStore() : parseJson(safeLs("plursky_attended_v1"))) || {},
-    moments: parseJson(safeLs("plursky_moments_v1")) || {},
-    notes: parseJson(safeLs("artist_notes_v1")) || {},
-    crewCode: safeLs("plursky_group_code"),
-    settings: {
-      reminderLeadMin: parseJson(safeLs("plursky_reminder_lead_min")),
-      batterySaver: safeLs("battery_saver_mode"),
-      pinger: safeLs("plursky_pinger_v1")
-    },
-    keptBothConflicts: parseJson(safeLs("plursky_conflicts_kept_both_v1")) || [],
-    blockedPids: parseJson(safeLs("plursky_blocked_pids_v1")) || [],
-    importLog: parseJson(safeLs("plursky_import_log_v1")) || []
-  };
+  var payload = _accountExportPayload(cloudUser);
   var json = JSON.stringify(payload, null, 2);
   var blob = new Blob([json], {
     type: "application/json"
   });
-  var filename = `plursky-export-${window.FESTIVAL_CONFIG?.id || "festival"}-${Date.now()}.json`;
+  var filename = `plursky-export-${payload.exportedAt.slice(0, 10)}.json`;
   var title = "Plursky data export";
   var capShare = window.Capacitor?.Plugins?.Share;
   if (capShare?.share && window.Capacitor?.isNativePlatform?.()) {
@@ -525,6 +608,7 @@ function AccountCard({
   var [syncing, setSyncing] = React.useState(false);
   var [syncMsg, setSyncMsg] = React.useState("");
   var [deletePhase, setDeletePhase] = React.useState("idle");
+  var [exporting, setExporting] = React.useState(false);
   var [deleteErr, setDeleteErr] = React.useState("");
   var [expanded, setExpanded] = React.useState(false);
   React.useEffect(() => {
@@ -876,25 +960,6 @@ function AccountCard({
       }
     }, "SIGN OUT")), React.createElement("div", {
       style: {
-        marginTop: 14,
-        paddingTop: 12,
-        borderTop: "1px solid var(--line)"
-      }
-    }, React.createElement("button", {
-      onClick: () => sbExportUserData(state),
-      style: {
-        background: "transparent",
-        border: "none",
-        padding: "4px 0",
-        cursor: "pointer",
-        fontFamily: "Geist Mono, monospace",
-        fontSize: 10,
-        letterSpacing: 1.2,
-        color: "var(--ink-2)",
-        textDecoration: "underline"
-      }
-    }, "↓ EXPORT MY DATA")), React.createElement("div", {
-      style: {
         marginTop: 10,
         paddingTop: 12,
         borderTop: "1px solid var(--line)"
@@ -1056,7 +1121,42 @@ function AccountCard({
       letterSpacing: 1.2,
       fontWeight: 700
     }
-  }, "TRY AGAIN")))));
+  }, "TRY AGAIN"))), React.createElement("div", {
+    style: {
+      marginTop: 14,
+      paddingTop: 12,
+      borderTop: "1px solid var(--line)"
+    }
+  }, React.createElement("button", {
+    "data-account-export": "1",
+    disabled: exporting,
+    onClick: async () => {
+      setExporting(true);
+      try {
+        await sbExportUserData();
+      } catch {} finally {
+        setExporting(false);
+      }
+    },
+    style: {
+      background: "transparent",
+      border: "none",
+      padding: "4px 0",
+      cursor: exporting ? "default" : "pointer",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 10,
+      letterSpacing: 1.2,
+      color: "var(--ink-2)",
+      textDecoration: "underline"
+    }
+  }, exporting ? "PREPARING…" : "↓ EXPORT MY DATA"), React.createElement("div", {
+    style: {
+      fontSize: 11,
+      color: "var(--ink-3)",
+      lineHeight: 1.45,
+      marginTop: 2
+    }
+  }, "A file with your saved and attended sets, moments, notes and settings. Photos stay on this phone."))));
 }
 var PRESENCE_COLORS = ["#FFD60A", "#30D158", "#64D2FF", "#B79CFF", "#FF6FB5", "#FF9F0A"];
 function _crewFid() {

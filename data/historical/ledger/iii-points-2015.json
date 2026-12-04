@@ -1,0 +1,47 @@
+{
+  "id": "iii-points-2015",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/here-are-this-years-iii-points-set-times-7956888/",
+    "title": "Here are Your 2015 III Points Set Times",
+    "publisher": "Miami New Times",
+    "published": "2015-10-06",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "80b0b774063d78507cf5024bde46f93c8efee985edc958dcd2074c9560dc8b5f",
+    "bytes": 4420
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, October 9",
+      "2": "Saturday, October 10",
+      "3": "Sunday, October 11"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "iii-points",
+    "year": 2015,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2015-10-09..2015-10-11",
+    "evidence": "https://www.miaminewtimes.com/music/here-are-this-years-iii-points-set-times-7956888/",
+    "published": "2015-10-06"
+  },
+  "note": "Set times by day and stage for all five stages, released on 6 October 2015; later changes are not shown. Left out: names the saved text breaks across lines so they cannot be read whole (Twelve'len, Krisp), the misspelled \"Will Renaurt\", and a garbled 7:10 p.m. Sector 3 slot (\"VIIGO\"); Illa is listed once. Set types such as \"(DJ set)\" and \"(live)\" are dropped, and the paired bills Ghostface Killah + Doom and Corbin (Spooky Black) & Bobby Raps are listed as separate acts. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 132,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Main Frame Stage",
+    "Mind Melt Stage",
+    "Black Hole Stage",
+    "Sector 3 Stage",
+    "Bridge Portal Stage"
+  ],
+  "dropped": []
+}

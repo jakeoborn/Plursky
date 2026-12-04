@@ -69,10 +69,39 @@ function TopBar({
     }
   }, title)), right);
 }
+var _PLK_WIDE_MQ = "(min-width: 1024px)";
+function usePlurskyWide() {
+  var get = () => {
+    try {
+      return !!(window.matchMedia && window.matchMedia(_PLK_WIDE_MQ).matches);
+    } catch {
+      return false;
+    }
+  };
+  var [wide, setWide] = React.useState(get);
+  React.useEffect(() => {
+    var mq;
+    try {
+      mq = window.matchMedia && window.matchMedia(_PLK_WIDE_MQ);
+    } catch {}
+    if (!mq) return;
+    var on = () => setWide(mq.matches);
+    on();
+    if (mq.addEventListener) mq.addEventListener("change", on);else if (mq.addListener) mq.addListener(on);
+    return () => {
+      if (mq.removeEventListener) mq.removeEventListener("change", on);else if (mq.removeListener) mq.removeListener(on);
+    };
+  }, []);
+  return wide;
+}
+window.usePlurskyWide = usePlurskyWide;
 function TabBar({
   active,
-  onChange
+  onChange,
+  current,
+  railOnly
 }) {
+  var wide = usePlurskyWide();
   var isPostFestival = (() => {
     try {
       return Date.now() > (window.FESTIVAL_CONFIG?.endMs || Infinity);
@@ -113,10 +142,11 @@ function TabBar({
     label: "Me",
     icon: MeIcon
   }];
+  if (railOnly && !wide) return null;
   var idx = Math.max(0, tabs.findIndex(t => t.id === active));
   var lit = tabs.some(t => t.id === active);
   return React.createElement("div", {
-    className: "ps-tabbar",
+    className: railOnly ? "ps-tabbar ps-tabbar-railonly" : "ps-tabbar",
     style: {
       position: "relative",
       background: "var(--chrome)",
@@ -151,7 +181,22 @@ function TabBar({
       background: "var(--acc-14)",
       boxShadow: "inset 0 0 0 1px var(--acc-30)"
     }
-  })), tabs.map(t => {
+  })), wide && React.createElement("div", {
+    className: "ps-rail-only ps-rail-head"
+  }, React.createElement("div", {
+    className: "ps-rail-brand"
+  }, "Plursky"), React.createElement("div", {
+    className: "ps-rail-fest"
+  }, window.FESTIVAL_CONFIG && (window.FESTIVAL_CONFIG.name || window.FESTIVAL_CONFIG.shortName) || ""), React.createElement("button", {
+    type: "button",
+    className: "ps-rail-all",
+    onClick: () => {
+      haptic.light();
+      onChange("landing");
+    }
+  }, React.createElement("span", {
+    "aria-hidden": "true"
+  }, "←"), " All festivals")), tabs.map(t => {
     var Icon = t.icon;
     var on = active === t.id;
     return React.createElement("button", {
@@ -208,7 +253,71 @@ function TabBar({
         textAlign: "center"
       }
     }, t.label));
-  }));
+  }), wide && React.createElement("div", {
+    className: "ps-rail-only ps-rail-more"
+  }, React.createElement("div", {
+    className: "ps-rail-sect"
+  }, "More"), _railMore(isPostFestival).map(m => {
+    var Icon = m.icon;
+    var on = current === m.id;
+    return React.createElement("button", {
+      key: m.id,
+      type: "button",
+      className: "ps-tab ps-rail-link",
+      "aria-current": on ? "page" : undefined,
+      onClick: () => {
+        haptic.light();
+        onChange(m.id);
+      },
+      style: {
+        position: "relative",
+        background: "transparent",
+        border: "none",
+        cursor: "pointer",
+        display: "flex",
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 12,
+        font: "inherit",
+        textAlign: "left",
+        color: on ? "var(--ink)" : "var(--ink-3)"
+      }
+    }, React.createElement("span", {
+      className: "ps-tab-icon",
+      style: {
+        display: "flex"
+      }
+    }, React.createElement(Icon, {
+      on: on
+    })), React.createElement("span", {
+      className: "ps-rail-label",
+      style: {
+        fontSize: 14,
+        lineHeight: 1.2,
+        fontWeight: on ? 600 : 500
+      }
+    }, m.label));
+  })));
+}
+function _railMore(postFest) {
+  var more = [{
+    id: "spotify",
+    label: "Music",
+    icon: MusicIcon
+  }, {
+    id: "artists",
+    label: "Artists",
+    icon: ArtistsIcon
+  }, {
+    id: "past",
+    label: "Past festivals",
+    icon: PastIcon
+  }];
+  return postFest ? more : [{
+    id: "memories",
+    label: "Memories",
+    icon: MemoriesIcon
+  }, ...more];
 }
 var stroke = on => ({
   fill: "none",
@@ -234,6 +343,8 @@ var HomeIcon = _tabIcon("M12 20 3.5 9 M12 20 8.5 5 M12 20 15.5 5 M12 20 20.5 9 M
 var LineupIcon = _tabIcon("M4 6h16 M4 12h11 M4 18h14");
 var MapIcon = _tabIcon("M9 4 3 6.2v13.8l6-2.2 6 2.2 6-2.2V4l-6 2.2L9 4z M9 4v13.8 M15 6.2V20");
 var MeIcon = _tabIcon("M12 12.5a4.25 4.25 0 1 0 0-8.5 4.25 4.25 0 0 0 0 8.5z M4.5 20.5c1.4-3.7 4.3-5.6 7.5-5.6s6.1 1.9 7.5 5.6");
+var ArtistsIcon = _tabIcon("M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20c1-3.3 3.6-5 6.5-5s5.5 1.7 6.5 5 M16 4.3a3.5 3.5 0 0 1 0 6.4 M18 15.2c1.7.7 2.9 2.3 3.5 4.8");
+var PastIcon = _tabIcon("M12 21a9 9 0 1 0-8.5-6 M3.5 15l-.6 3.6 M3.5 15l3.5.9 M12 7v5l3.5 2");
 var MemoriesIcon = _tabIcon("M4 6.5h16v12H4z M4 15.5l4.5-4 3.5 3 2.5-2 5.5 4.5 M15.5 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z");
 function MusicIcon({
   on
@@ -1803,17 +1914,23 @@ function getSetTrackIntervals(festivalId) {
 function clearSetTrack(festivalId) {
   var all = _readSetTrackStore();
   var taps = _readJsonStore(SET_TAP_STORE_KEY);
+  var kept = _readJsonStore(SET_SUMMARY_STORE_KEY);
   var had = festivalId in all,
-    hadTaps = festivalId in taps;
-  if (!had && !hadTaps) return false;
+    hadTaps = festivalId in taps,
+    hadKept = festivalId in kept;
+  if (!had && !hadTaps && !hadKept) return false;
   delete all[festivalId];
   delete taps[festivalId];
+  delete kept[festivalId];
   _setTrackNativeClear();
   try {
     localStorage.setItem(SET_TRACK_STORE_KEY, JSON.stringify(all));
   } catch {}
   try {
     localStorage.setItem(SET_TAP_STORE_KEY, JSON.stringify(taps));
+  } catch {}
+  try {
+    localStorage.setItem(SET_SUMMARY_STORE_KEY, JSON.stringify(kept));
   } catch {}
   try {
     window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
@@ -1827,13 +1944,16 @@ function clearAllSetTrack() {
   try {
     localStorage.removeItem(SET_TAP_STORE_KEY);
   } catch {}
+  try {
+    localStorage.removeItem(SET_SUMMARY_STORE_KEY);
+  } catch {}
   _setTrackNativeClear();
   try {
     window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
   } catch {}
 }
 function _setTrackHasAny() {
-  return Object.keys(_readSetTrackStore()).length > 0 || Object.keys(_readJsonStore(SET_TAP_STORE_KEY)).length > 0;
+  return Object.keys(_readSetTrackStore()).length > 0 || Object.keys(_readJsonStore(SET_TAP_STORE_KEY)).length > 0 || Object.keys(_readJsonStore(SET_SUMMARY_STORE_KEY)).length > 0;
 }
 function _setTrackNative() {
   var P = window.Capacitor?.isNativePlatform?.() && window.Capacitor?.Plugins?.SetTrack;
@@ -2199,10 +2319,84 @@ function clearStageCalibration(festivalId) {
   } catch {}
   return true;
 }
+var SET_SUMMARY_STORE_KEY = "plursky_set_summary_v1";
+var SET_RETAIN_MS = 30 * 86400000;
+var _SET_SUMMARY_FIELDS = ["verdict", "caught", "minutes", "setMin", "timeClass", "arrivedMin", "leftEarlyMin"];
+function getSetSummary(festivalId) {
+  var s = _readJsonStore(SET_SUMMARY_STORE_KEY)[festivalId];
+  return s && typeof s === "object" && !Array.isArray(s) ? s : null;
+}
+function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
+  var runs = _readSetTrackStore(),
+    taps = _readJsonStore(SET_TAP_STORE_KEY),
+    calib = _readJsonStore(SET_CALIB_STORE_KEY);
+  var done = [];
+  for (var fid of new Set([...Object.keys(runs), ...Object.keys(taps), ...Object.keys(calib)])) {
+    var ds = sets[fid],
+      cfg = ds && ds.config;
+    var w = cfg && typeof _festivalWindow === "function" ? _festivalWindow(cfg) : null;
+    if (!w || !(nowMs > w.endMs + SET_RETAIN_MS) || !Array.isArray(ds.artists)) continue;
+    var c = cfg.id ? cfg : {
+      ...cfg,
+      id: fid
+    };
+    var iv = setTrackEvidence(c);
+    var all = _readJsonStore(SET_SUMMARY_STORE_KEY);
+    var out = {
+      ...(getSetSummary(fid) || {})
+    };
+    for (var a of ds.artists) {
+      if (!a || !a.id) continue;
+      var v = attendanceVerdict(a, iv, c);
+      if (v.verdict === "none") continue;
+      var row = {};
+      for (var _k2 of _SET_SUMMARY_FIELDS) if (v[_k2] !== undefined) row[_k2] = v[_k2];
+      out[a.id] = row;
+    }
+    if (Object.keys(out).length) {
+      all[fid] = out;
+      try {
+        localStorage.setItem(SET_SUMMARY_STORE_KEY, JSON.stringify(all));
+      } catch {
+        continue;
+      }
+    }
+    delete runs[fid];
+    delete taps[fid];
+    delete calib[fid];
+    done.push(fid);
+  }
+  if (!done.length) return done;
+  try {
+    localStorage.setItem(SET_TRACK_STORE_KEY, JSON.stringify(runs));
+  } catch {}
+  try {
+    localStorage.setItem(SET_TAP_STORE_KEY, JSON.stringify(taps));
+  } catch {}
+  try {
+    localStorage.setItem(SET_CALIB_STORE_KEY, JSON.stringify(calib));
+  } catch {}
+  try {
+    window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
+  } catch {}
+  return done;
+}
 function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   if (!a || !cfg || !cfg.id) return null;
   var manual = getSetManual(cfg.id, a.id);
   if (manual === "absent") return null;
+  var kept = !manual && getSetSummary(cfg.id);
+  if (kept && kept[a.id]) {
+    var _k3 = kept[a.id];
+    return {
+      ..._k3,
+      span: null,
+      manual: null,
+      kept: true,
+      label: attendanceVerdictLabel(_k3),
+      receipt: attendanceReceipt(_k3)
+    };
+  }
   var iv = setTrackEvidence(cfg);
   if (!manual && (!iv[a.stage] || !iv[a.stage].length)) return null;
   var v = attendanceVerdict(a, iv, cfg, manual ? {
@@ -2213,7 +2407,8 @@ function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   return {
     ...v,
     manual,
-    label: manual && label ? `${label} · your edit` : label
+    label: manual && label ? `${label} · your edit` : label,
+    receipt: attendanceReceipt(v)
   };
 }
 function setTrackSummary(artists, cfg = window.FESTIVAL_CONFIG) {
@@ -2233,6 +2428,11 @@ function SetTrackingWatcher() {
   var {
     active: bsActive
   } = useBatterySaver();
+  React.useEffect(() => {
+    try {
+      setTrackRetain();
+    } catch {}
+  }, []);
   React.useEffect(() => {
     var on = () => bump();
     window.addEventListener(SET_TRACK_EVENT, on);
@@ -4092,6 +4292,7 @@ function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
   var ds = _attendedDataSets()[cfg.id] || {};
   var artists = ds.artists || (window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id === cfg.id ? window.ARTISTS : []) || [];
   var iv = setTrackEvidence(cfg);
+  var kept = getSetSummary(cfg.id) || {};
   var attended = new Set(Object.values(getAllAttended(cfg.id)).flat());
   var saved = new Set(_savedSetIds(cfg.id));
   var now = Date.now();
@@ -4101,7 +4302,7 @@ function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
     var ev = attendEvidenceList(a, iv, cfg);
     var w = saved.has(a.id) && attendTimeClass(a) !== "blank" ? attendSetWindowMs(a, cfg, []) : null;
     var savedOver = !!w && w.endMs < now;
-    if (!manual && !ev.length && !attended.has(a.id) && !savedOver) continue;
+    if (!manual && !ev.length && !kept[a.id] && !attended.has(a.id) && !savedOver) continue;
     rows.push({
       a,
       manual,
@@ -4363,7 +4564,7 @@ function SetCorrectionPanel({
   var manual = getSetManual(cfg.id, a.id);
   var v = setTrackVerdict(a, cfg);
   var ev = attendEvidenceList(a, setTrackEvidence(cfg), cfg);
-  var said = manual === "absent" ? "You said you weren't there" : v && v.label ? v.label : ev.length ? "You were there, length unknown" : "No record";
+  var said = manual === "absent" ? "You said you weren't there" : v && v.label ? v.receipt ? `${v.label} · ${v.receipt}` : v.label : ev.length ? "You were there, length unknown" : "No record";
   var opt = (value, text) => {
     var on = manual === value;
     return React.createElement("button", {
@@ -4574,7 +4775,7 @@ function SetAttendanceRow({
     style: {
       marginBottom: 6
     }
-  }, manual === "absent" ? "Not there · your edit" : v.label), React.createElement("div", {
+  }, manual === "absent" ? "Not there · your edit" : v.receipt ? `${v.label} · ${v.receipt}` : v.label), React.createElement("div", {
     style: {
       display: "flex",
       columnGap: 8,

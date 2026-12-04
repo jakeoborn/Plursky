@@ -2595,7 +2595,7 @@ function _scanDiagExportText(meta = {}) {
   const beforeT = b && typeof b.t === "string" && _SCAN_DIAG_ISO_RE.test(b.t) ? b.t : null;
   const beforeCut = !!(b && b.truncated);
   const events = (Array.isArray(d.events) ? d.events : []).map(_scanDiagCleanEvent).filter(Boolean);
-  const ver = typeof meta.appVersion === "string" && /^v\d+$/.test(meta.appVersion) ? meta.appVersion : null;
+  const ver = typeof meta.appVersion === "string" && /^v(?:\d+|[0-9a-f]{10})$/.test(meta.appVersion) ? meta.appVersion : null;
   const created = new Date().toISOString();
   const head = () => ({
     schema: "plursky-scan-diag/1", created, app: ver,

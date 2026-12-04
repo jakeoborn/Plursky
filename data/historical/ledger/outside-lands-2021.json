@@ -1,0 +1,41 @@
+{
+  "id": "outside-lands-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "riffmagazine.com",
+    "url": "https://riffmagazine.com/festivals/outside-lands-2021-daily-lineups/",
+    "title": "Outside Lands reveals daily lineups, 1-day tickets on sale Thursday",
+    "publisher": "RIFF Magazine",
+    "published": "2021-04-27",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "96e492df92d60e883545ae0d46a353e2f2bc0a212c7c8938b3324dfbeb97f553",
+    "bytes": 1774
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, Oct. 29",
+      "2": "Saturday, Oct. 30",
+      "3": "Sunday, Oct. 31"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "outside-lands",
+    "year": 2021,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2021-10-29..2021-10-31",
+    "evidence": "https://web.archive.org/web/20211024181324/http://www.sfoutsidelands.com/",
+    "published": "2021-10-24"
+  },
+  "note": "RIFF Magazine's copy of the daily lineups as announced on 27 April 2021; later changes are not shown.",
+  "verified": {
+    "billings": 76,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

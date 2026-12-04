@@ -1,0 +1,39 @@
+{
+  "id": "das-energi-2022",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/das-energi-2022",
+    "title": "Das Energi 2022 Lineup - Aug 12 - 13, 2022",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "e182729799f2e3bc0234942ef42620ccb52c408bae276d1eb18c4ab4bbaaeda7",
+    "bytes": 1194
+  },
+  "printed": {
+    "days": {
+      "1": "Aug 12, 2022",
+      "2": "Aug 13, 2022"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "das-energi",
+    "year": 2022,
+    "lifecycle": "occurred",
+    "dates": "2022-08-12..2022-08-13",
+    "evidence": "https://edmidentity.com/2022/08/21/das-energi-2022-review/",
+    "published": "2022-08-21"
+  },
+  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "verified": {
+    "billings": 56,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

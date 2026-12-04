@@ -1,0 +1,24 @@
+{
+  "outside-lands-2021": {
+    "festivalId": "outside-lands",
+    "name": "Outside Lands 2021",
+    "year": 2021,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "dates": [
+      [
+        "2021-10-29",
+        "Friday"
+      ],
+      [
+        "2021-10-30",
+        "Saturday"
+      ],
+      [
+        "2021-10-31",
+        "Sunday"
+      ]
+    ]
+  }
+}

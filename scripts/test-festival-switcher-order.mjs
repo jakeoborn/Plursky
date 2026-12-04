@@ -121,6 +121,25 @@ check(!tbaWithDates.length, `TBA only for entries with no date at all: ${ids(tba
 const ups = real.filter((f, i) => phases[i] === "upcoming")
   .map(f => (_festivalEventDates(f.config) || {}).start || new Date(_festivalWindow(f.config).startMs).toISOString().slice(0, 10));
 check(ups.every((s, i) => i === 0 || ups[i - 1] <= s), `upcoming runs soonest first by printed date: ${ups.join(",")}`);
+// Every printed date the registry carries must parse, or the entry silently
+// sorts as TBA and its page loses JSON-LD and hotel dates (VELD 2027 did).
+const unparsed = REG.filter(f => f.config.dates && !/\bTBA\b/.test(f.config.dates) && !_festivalEventDates(f.config));
+check(!unparsed.length, `printed dates the app can't read: ${unparsed.map(f => `${f.config.id} "${f.config.dates}"`).join(", ")}`);
+// The parser on fixed strings, one per printed shape (no dayDates fallback).
+for (const [dates, want] of [
+  ["Sep 18–20, 2026", "2026-09-18..2026-09-20"],
+  ["Oct 2–4 & 9–11, 2026", "2026-10-02..2026-10-11"],
+  ["Dec 31, 2026 – Jan 1, 2027", "2026-12-31..2027-01-01"],
+  ["Jul 30 – Aug 1, 2027", "2027-07-30..2027-08-01"],
+  ["Jul 30–Aug 1, 2027", "2027-07-30..2027-08-01"],
+  ["Apr 3, 2027", "2027-04-03..2027-04-03"],
+  ["Dec 31 – Jan 1, 2027", null],   // crosses a year with one year printed: ambiguous
+  ["Jux 30 – Aug 1, 2027", null],
+]) {
+  const ev = _festivalEventDates({ dates });
+  const got = ev ? `${ev.start}..${ev.end}` : null;
+  check(got === want, `"${dates}" parses to ${want}, got ${got}`);
+}
 const count = p => phases.filter(x => x === p).length;
 
 console.log(`${checks - failed}/${checks} switcher-order checks passed ` +

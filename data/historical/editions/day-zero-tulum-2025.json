@@ -1,0 +1,461 @@
+{
+ "id": "day-zero-tulum-2025",
+ "festivalId": "day-zero-tulum",
+ "name": "Day Zero Tulum 2025",
+ "year": 2025,
+ "timezone": "America/Cancun",
+ "rolloverHour": 12,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2025-01-11",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "day-zero-tulum-2025:el-teatro",
+   "name": "El Teatro"
+  }
+ ],
+ "artists": [
+  {
+   "id": "day-zero-tulum-2025:adam-ten",
+   "name": "Adam Ten",
+   "key": "adam-ten",
+   "performers": [
+    "adam-ten"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:airrica",
+   "name": "Airrica",
+   "key": "airrica",
+   "performers": [
+    "airrica"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:anthony-middleton",
+   "name": "Anthony Middleton",
+   "key": "anthony-middleton",
+   "performers": [
+    "anthony-middleton"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:bartolomeo",
+   "name": "Bartolomeo",
+   "key": "bartolomeo",
+   "performers": [
+    "bartolomeo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:cameron-jack",
+   "name": "Cameron Jack",
+   "key": "cameron-jack",
+   "performers": [
+    "cameron-jack"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:carlita",
+   "name": "Carlita",
+   "key": "carlita",
+   "performers": [
+    "carlita"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:cole-knight",
+   "name": "Cole Knight",
+   "key": "cole-knight",
+   "performers": [
+    "cole-knight"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:dj-harvey",
+   "name": "DJ Harvey",
+   "key": "dj-harvey",
+   "performers": [
+    "dj-harvey"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:francesca-lombardo",
+   "name": "Francesca Lombardo",
+   "key": "francesca-lombardo",
+   "performers": [
+    "francesca-lombardo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:lee-burridge",
+   "name": "Lee Burridge",
+   "key": "lee-burridge",
+   "performers": [
+    "lee-burridge"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:lum",
+   "name": "Lum",
+   "key": "lum",
+   "performers": [
+    "lum"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:major-league-djz",
+   "name": "Major League Djz",
+   "key": "major-league-djz",
+   "performers": [
+    "major-league-djz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:meera",
+   "name": "Meera",
+   "key": "meera",
+   "performers": [
+    "meera"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:mestiza",
+   "name": "Mestiza",
+   "key": "mestiza",
+   "performers": [
+    "mestiza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:mita-gami",
+   "name": "Mita Gami",
+   "key": "mita-gami",
+   "performers": [
+    "mita-gami"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:patrick-mason",
+   "name": "Patrick Mason",
+   "key": "patrick-mason",
+   "performers": [
+    "patrick-mason"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:priku",
+   "name": "Priku",
+   "key": "priku",
+   "performers": [
+    "priku"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:salome-le-chat",
+   "name": "Salome le Chat",
+   "key": "salome-le-chat",
+   "performers": [
+    "salome-le-chat"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:sonja-moonear",
+   "name": "Sonja Moonear",
+   "key": "sonja-moonear",
+   "performers": [
+    "sonja-moonear"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:victor-calderone",
+   "name": "Victor Calderone",
+   "key": "victor-calderone",
+   "performers": [
+    "victor-calderone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:sainte-vie-live",
+   "name": "Sainte Vie (live)",
+   "key": "sainte-vie-live",
+   "performers": [
+    "sainte-vie-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2025:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:sabrina",
+   "name": "Sabrina",
+   "key": "sabrina",
+   "performers": [
+    "sabrina"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2025:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:mnty",
+   "name": "MNTY",
+   "key": "mnty",
+   "performers": [
+    "mnty"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2025:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:rafatel",
+   "name": "Rafatel",
+   "key": "rafatel",
+   "performers": [
+    "rafatel"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2025:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:roderic-live",
+   "name": "Roderic (live)",
+   "key": "roderic-live",
+   "performers": [
+    "roderic-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2025:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:discosis",
+   "name": "Discosis",
+   "key": "discosis",
+   "performers": [
+    "discosis"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2025:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:secret-echoes-live",
+   "name": "Secret Echoes (live)",
+   "key": "secret-echoes-live",
+   "performers": [
+    "secret-echoes-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2025:el-teatro"
+    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2025:sidartha-siliceo-live",
+   "name": "Sidartha Siliceo (live)",
+   "key": "sidartha-siliceo-live",
+   "performers": [
+    "sidartha-siliceo-live"
+   ],
+   "appearances": [
+    {
+     "day": 1,
+     "stageId": "day-zero-tulum-2025:el-teatro"
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "realmusicandmoney.com",
+   "url": "https://www.realmusicandmoney.com/news/damian-lazarus-announces-day-zero-tulum-2025",
+   "title": "Damian Lazarus Announces Day Zero Tulum 2025",
+   "publisher": "Music & Money",
+   "published": "2024-08-19",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "27eeb032f54511dda999abffb84e0b538202077340a6a94602d48eb98c560768",
+   "bytes": 3961
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.realmusicandmoney.com/news/damian-lazarus-announces-day-zero-tulum-2025",
+    "fetchedAt": "2026-12-02",
+    "sha256": "27eeb032f54511dda999abffb84e0b538202077340a6a94602d48eb98c560768"
+   }
+  ]
+ }
+}

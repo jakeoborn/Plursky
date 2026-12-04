@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "thatdrop.com",
+    "url": "https://thatdrop.com/groove-cruise-miami-unveils-2025-lineup/",
+    "title": "Groove Cruise Miami Unveils 2025 Lineup",
+    "publisher": "That Drop",
+    "published": "2024-04-10",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "5df62eb1ab0b8e16be6e39694c5685dba4895a249d923e2aa28cb50861d2090e",
+    "bytes": 4000
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-01-23..2025-01-27",
+    "evidence": "https://edmidentity.com/2025/02/06/groove-cruise-miami-2025-review/",
+    "published": "2025-02-06"
+  },
+  "note": "Lineup announcement of April 2024 naming the acts in running text, with no days; the organizers speak of nearly 100 acts, so this is a partial list. Nilsix (Ørjan Nilsen and Mark Sixma's joint project) is kept beside both solo names, as the article bills all three. Adam Scott is named as host of a takeover. Label takeovers are not counted as acts. Saved text trimmed of site navigation and the later travel and charity paragraphs.",
+  "verified": {
+    "billings": 52,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

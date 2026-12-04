@@ -1,0 +1,59 @@
+{
+  "method": "live_dataset",
+  "registryId": "dreamstate-socal-2026",
+  "file": "data/festivals/dreamstate-socal-2026.js",
+  "rowsSha256": "4a512ccf20ab194edf70e9ec51aba6fafebe7a9b894690dbfbf79f8d13383bda",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://socal.dreamstateusa.com/lineup/set-times/",
+      "observedAt": "2026-11-20",
+      "official": true
+    },
+    "lineupSource": {
+      "url": "https://socal.dreamstateusa.com/lineup/",
+      "observedAt": "2026-11-20",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE set times: socal.dreamstateusa.com/lineup/set-times/day-1/ (Friday",
+    "//   Nov 20) and /day-2/ (Saturday Nov 21), read 2026-11-20 with",
+    "//   scripts/fetch-insomniac-settimes.mjs. 70 sets on 4 stages (The Dream, The",
+    "//   Void, The Sequence, The Vision): Friday 36, Saturday 34. Every stage runs",
+    "//   16:00 to 01:00 both nights, the printed \"4 PM – 1 AM\". No zone is printed;",
+    "//   the venue is Pacific and there is no DST change that weekend (PST, UTC-8).",
+    "//   The Beatbox Art Car carries no sets on these pages.",
+    "//   ✓ CROSS-CHECKED: the lineup page now prints By Day (Friday 36, Saturday 34)",
+    "//   and By Stage (Dream 17, Void 17, Sequence 18, Vision 18) lists. Both are",
+    "//   disjoint, both union to the 70-row alphabetical list, and that list",
+    "//   matches the 70 set-times rows name for name.",
+    "// SOURCE festival map (2026-11-07): socal.dreamstateusa.com/festival-map/ →",
+    "//   dssc_2026_de_festival_map_1080x1350_r03-1.png (uploads 2026/11/04,",
+    "//   1080x1350, sha256 a7a11e57a5e8bfbc…). Plate = dreamstate-socal-2026-map.webp:",
+    "//   crop x 10..1060, y 280..1005 of that file (title block and legend",
+    "//   removed), centre-padded to 1050x1050 with #0B1030. A pixel (px,py) on",
+    "//   the official file is x% = (px-10)/10.5, y% = (py-117.5)/10.5 on the plate.",
+    "// ── SOURCES ──",
+    "// SOURCE dates: socal.dreamstateusa.com — \"November 20+21, 2026\"; the press",
+    "//   release names them \"Friday, November 20 and Saturday, November 21, 2026\".",
+    "// SOURCE venue + hours + age policy: socal.dreamstateusa.com/hours-and-info/,",
+    "//   accessed 2026-09-09 — \"Queen Mary Waterfront, 1126 Queens Hwy, Long",
+    "//   Beach, CA 90802\", main event \"4 PM – 1 AM\" both days with an afterparty",
+    "//   \"12 AM – 6 AM\", \"You must be 18+ to enter and 21+ for alcohol.\"",
+    "// SOURCE set-time release: socal.dreamstateusa.com/faq/ — \"During the days",
+    "//   leading up to the festival, set times will be posted via this site, our",
+    "//   social media sites, and email updates.\"",
+    "// SOURCE venue geometry: OpenStreetMap way 438331516 \"The Queen Mary\"",
+    "//   (historic=ship, tourism=hotel), centroid 33.752789,-118.189632, fetched",
+    "//   from the OSM map API 2026-09-09.",
+    "// SOURCE sun times: api.sunrise-sunset.org at that centroid, 2026-09-09."
+  ],
+  "stageOrder": [
+    "Sequence",
+    "Void",
+    "Vision",
+    "Dream",
+    "Beatbox Art Car"
+  ],
+  "dropped": []
+}

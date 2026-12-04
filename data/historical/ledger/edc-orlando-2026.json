@@ -1,0 +1,40 @@
+{
+  "method": "live_dataset",
+  "registryId": "edc-orlando-2026",
+  "file": "data.jsx",
+  "rowsSha256": "6d60f0e52c8a963f996b8f7bb501c64d05209197114157ddf09e73856e7a7ba2",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://orlando.edc.com/lineup/set-times/day-1/",
+      "observedAt": "2026-11-04",
+      "official": true,
+      "dayUrls": {
+        "1": "https://orlando.edc.com/lineup/set-times/day-1/",
+        "2": "https://orlando.edc.com/lineup/set-times/day-2/",
+        "3": "https://orlando.edc.com/lineup/set-times/day-3/"
+      }
+    },
+    "lineupSource": {
+      "url": "https://orlando.edc.com/lineup/",
+      "observedAt": "2026-11-04",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// Official day-by-day lineup (orlando.edc.com/lineup day filters, audited",
+    "// 2026-08-22; re-diffed 2026-09-13 against the page's day <li> elements:",
+    "// Fri 36 / Sat 36 / Sun 36 = 108 acts, name-for-name; re-diffed again",
+    "// 2026-11-04: Fri 43 / Sat 43 / Sun 45 + 2 same-day repeat sets = 133). id prefix:",
+    "// ecf Fri Nov 6 / ecs Sat Nov 7 / ecu Sun Nov 8. Genre tags agent-assigned",
+    "// for the press-release groupings, default \"Electronic\" otherwise.",
+    "  // source: https://orlando.edc.com/lineup/set-times/ · imported 2026-11-04 · 133 of 133 acts"
+  ],
+  "stageOrder": [
+    "kineticFIELD",
+    "circuitGROUNDS",
+    "neonGARDEN",
+    "stereoBLOOM",
+    "CASA BACARDÍ"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ultra-miami-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "prnewswire.com",
+    "url": "https://www.prnewswire.com/news-releases/ultra-music-festival-the-worlds-premier-electronic-music-festival-announces-the-second-phase-of-2010-line-up-84032357.html",
+    "title": "ULTRA MUSIC FESTIVAL: The World's Premier Electronic Music Festival Announces the Second Phase of 2010 Line-up",
+    "publisher": "PR Newswire",
+    "published": "2010-02-10",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "d042d54703f72965bc9a3d6fbe6ac64de8168ae073274dea7c47691267a534a4",
+    "bytes": 3651
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, March 26",
+      "2": "Saturday, March 27"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ultra-miami",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-03-26..2010-03-27",
+    "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
+    "published": "2026-11-04T03:10:48Z rev 1383677840"
+  },
+  "note": "The festival's phase-two press release as carried by PR Newswire on 10 February 2010, listing the lineup by day and stage in capitals; acts added later and smaller stages are not shown.",
+  "verified": {
+    "billings": 80,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "ULTRA MAIN STAGE",
+    "BAYFRONT LIVE STAGE",
+    "CARL COX & FRIENDS ARENA",
+    "UMF IBIZA ARENA",
+    "BISCAYNE STAGE",
+    "UMF BRAZIL ARENA"
+  ],
+  "dropped": []
+}

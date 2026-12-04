@@ -1,0 +1,62 @@
+{
+  "id": "sunset-on-the-river-2018",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "groovecruisechris.com",
+    "url": "https://www.groovecruisechris.com/smf-tampa-2018-set-times-released-plan-your-weekend-now/",
+    "title": "SMF Tampa 2018 set times released, Plan your weekend now",
+    "publisher": "Groove Cruise Chris",
+    "published": "2018-04-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f304f2f032526929362d4d64246f466e70022a394f96a65a424ccf245ac57f06",
+    "bytes": 2182
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1",
+      "2": "Day 2"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "sunset-on-the-river",
+    "year": 2018,
+    "lifecycle": "partly_canceled",
+    "dates": "2018-05-26..2018-05-27",
+    "evidence": "https://www.wusf.org/news/2018-05-29/threats-of-severe-weather-dampens-weekend-music-festivals",
+    "published": "2018-05-29"
+  },
+  "note": "A fan blog's day-by-day, stage-by-stage list of the official schedule, published 9 April 2018 and updated 16 April; set times are not used and the \"Reverb Nation Winner\" placeholder is left out. Sunday's acts are dropped because day 2 was cancelled.",
+  "cancelledDays": [
+    {
+      "date": "2018-05-27",
+      "weekday": "Sunday",
+      "reason": "Subtropical Storm Alberto",
+      "quote": "we are sad to announce the second day of Sunset Music Festival 2018 (Sunday, May 27, 2018) has been cancelled",
+      "source": {
+        "url": "https://www.youredm.com/2018/05/27/sunset-2nd-day-cancelled/",
+        "site": "youredm.com",
+        "title": "Sunset Music Festival’s 2nd Day Cancelled Due To Tropical Storm",
+        "publisher": "Your EDM",
+        "published": "2018-05-27",
+        "fetchedAt": "2026-12-02",
+        "sha256": "266e538ed386ae5b773d761747f6ee77dfd88339c780545ca44979409746ab91"
+      },
+      "dropped": 25
+    }
+  ],
+  "verified": {
+    "billings": 25,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Sunset Stage",
+    "Eclipse Stage",
+    "Horizon Stage"
+  ],
+  "dropped": []
+}

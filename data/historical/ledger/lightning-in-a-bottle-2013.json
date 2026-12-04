@@ -1,0 +1,37 @@
+{
+  "id": "lightning-in-a-bottle-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "sfstation.com",
+    "url": "https://www.sfstation.com/2013/04/04/lightning-in-a-bottle-festival-lineup-announced/",
+    "title": "Lightning in a Bottle Festival Lineup Announced",
+    "publisher": "SF Station",
+    "published": "2013-04-04",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "822c6b6b2453fa0cba73fdb9fbdab4e06625566c0a4a458c7c9d26eedfdaa595",
+    "bytes": 1699
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-07-11..2013-07-15",
+    "evidence": "https://www.theuntz.com/news/lightning-in-a-bottle-slideshow-plus-review-pt-1-lake-skinner-county-park-temecula-ca-july-1115-2013/",
+    "published": "2013-07-26"
+  },
+  "note": "The full music lineup as announced on 4 April 2013, with no days or stages; the list's last line runs three acts together (Loomer, Joplin, Cameron Angeli) and is split into them; later changes are not shown.",
+  "verified": {
+    "billings": 64,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

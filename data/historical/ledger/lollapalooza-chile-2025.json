@@ -1,0 +1,46 @@
+{
+  "id": "lollapalooza-chile-2025",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2025",
+    "title": "Lollapalooza Chile 2025",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2026-03-05",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "8e15aa6e6b021ebae40bb5da6631e94cfea071d7ffe0a03052d3d24c46125881",
+    "bytes": 3810
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes 21 de marzo",
+      "2": "Sábado 22 de marzo",
+      "3": "Domingo 23 de marzo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2025,
+    "lifecycle": "occurred",
+    "dates": "2025-03-21..2025-03-23",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:18:06Z rev 1386491244"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 5 March 2026), with Claudio Narea in place of Fontaines D.C.; the Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 77,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Cenco Malls Stage",
+    "Banco de Chile Stage",
+    "Smart Fit Stage",
+    "Perry's Stage by Cenco Malls"
+  ],
+  "dropped": []
+}

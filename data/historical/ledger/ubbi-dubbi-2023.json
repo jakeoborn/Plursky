@@ -1,0 +1,39 @@
+{
+  "id": "ubbi-dubbi-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2023",
+    "title": "Ubbi Dubbi Festival 2023 Lineup - Apr 22 - 23, 2023",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ad14a74fc11a1392da7f5a7d7cc5fb373de81294262b2f74a6d32e13a0c25c80",
+    "bytes": 1032
+  },
+  "printed": {
+    "days": {
+      "1": "Apr 22, 2023",
+      "2": "Apr 23, 2023"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ubbi-dubbi",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-04-22..2023-04-23",
+    "evidence": "https://www.star-telegram.com/news/local/fort-worth/article274647426.html",
+    "published": "2023-04-24"
+  },
+  "note": "JamBase's festival listing page, which prints the daily lineup; no publication date. HEYZ and Tape B, billed together, are listed singly, as printed.",
+  "verified": {
+    "billings": 47,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,1460 @@
+{
+ "id": "summerfest-2018",
+ "festivalId": "summerfest",
+ "name": "Summerfest 2018",
+ "year": 2018,
+ "timezone": "America/Chicago",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-06-27",
+   "label": "Wednesday"
+  },
+  {
+   "day": 2,
+   "date": "2018-06-28",
+   "label": "Thursday"
+  },
+  {
+   "day": 3,
+   "date": "2018-06-29",
+   "label": "Friday"
+  },
+  {
+   "day": 4,
+   "date": "2018-06-30",
+   "label": "Saturday"
+  },
+  {
+   "day": 5,
+   "date": "2018-07-01",
+   "label": "Sunday"
+  },
+  {
+   "day": 6,
+   "date": "2018-07-02",
+   "label": "Monday"
+  },
+  {
+   "day": 7,
+   "date": "2018-07-03",
+   "label": "Tuesday"
+  },
+  {
+   "day": 8,
+   "date": "2018-07-04",
+   "label": "Wednesday"
+  },
+  {
+   "day": 9,
+   "date": "2018-07-05",
+   "label": "Thursday"
+  },
+  {
+   "day": 10,
+   "date": "2018-07-06",
+   "label": "Friday"
+  },
+  {
+   "day": 11,
+   "date": "2018-07-07",
+   "label": "Saturday"
+  },
+  {
+   "day": 12,
+   "date": "2018-07-08",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "summerfest-2018:imagine-dragons",
+   "name": "Imagine Dragons",
+   "key": "imagine-dragons",
+   "performers": [
+    "imagine-dragons"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:grace-vanderwaal",
+   "name": "Grace VanderWaal",
+   "key": "grace-vanderwaal",
+   "performers": [
+    "grace-vanderwaal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:james-taylor-and-his-all-star-band",
+   "name": "James Taylor & His All-Star Band",
+   "key": "james-taylor-and-his-all-star-band",
+   "performers": [
+    "james-taylor-and-his-all-star-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:bonnie-raitt-and-her-band",
+   "name": "Bonnie Raitt & Her Band",
+   "key": "bonnie-raitt-and-her-band",
+   "performers": [
+    "bonnie-raitt-and-her-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:halsey",
+   "name": "Halsey",
+   "key": "halsey",
+   "performers": [
+    "halsey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:logic",
+   "name": "Logic",
+   "key": "logic",
+   "performers": [
+    "logic"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:nf",
+   "name": "NF",
+   "key": "nf",
+   "performers": [
+    "nf"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:florida-georgia-line",
+   "name": "Florida Georgia Line",
+   "key": "florida-georgia-line",
+   "performers": [
+    "florida-georgia-line"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:bebe-rexha",
+   "name": "Bebe Rexha",
+   "key": "bebe-rexha",
+   "performers": [
+    "bebe-rexha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:dave-matthews-band",
+   "name": "Dave Matthews Band",
+   "key": "dave-matthews-band",
+   "performers": [
+    "dave-matthews-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:j-cole",
+   "name": "J. Cole",
+   "key": "j-cole",
+   "performers": [
+    "j-cole"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:journey",
+   "name": "Journey",
+   "key": "journey",
+   "performers": [
+    "journey"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:def-leppard",
+   "name": "Def Leppard",
+   "key": "def-leppard",
+   "performers": [
+    "def-leppard"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:shawn-mendes",
+   "name": "Shawn Mendes",
+   "key": "shawn-mendes",
+   "performers": [
+    "shawn-mendes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:charli-xcx",
+   "name": "Charli XCX",
+   "key": "charli-xcx",
+   "performers": [
+    "charli-xcx"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:luke-combs",
+   "name": "Luke Combs",
+   "key": "luke-combs",
+   "performers": [
+    "luke-combs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-weeknd",
+   "name": "The Weeknd",
+   "key": "the-weeknd",
+   "performers": [
+    "the-weeknd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:arcade-fire",
+   "name": "Arcade Fire",
+   "key": "arcade-fire",
+   "performers": [
+    "arcade-fire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:manchester-orchestra",
+   "name": "Manchester Orchestra",
+   "key": "manchester-orchestra",
+   "performers": [
+    "manchester-orchestra"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:lil-uzi-vert",
+   "name": "Lil Uzi Vert",
+   "key": "lil-uzi-vert",
+   "performers": [
+    "lil-uzi-vert"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:steven-tyler",
+   "name": "Steven Tyler",
+   "key": "steven-tyler",
+   "performers": [
+    "steven-tyler"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:ke-ha",
+   "name": "Ke$ha",
+   "key": "ke-ha",
+   "performers": [
+    "ke-ha"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:jason-isbell-and-the-400-unit",
+   "name": "Jason Isbell And The 400 Unit",
+   "key": "jason-isbell-and-the-400-unit",
+   "performers": [
+    "jason-isbell-and-the-400-unit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
+   "performers": [
+    "the-flaming-lips"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:pixies",
+   "name": "Pixies",
+   "key": "pixies",
+   "performers": [
+    "pixies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:greta-van-fleet",
+   "name": "Greta Van Fleet",
+   "key": "greta-van-fleet",
+   "performers": [
+    "greta-van-fleet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:foster-the-people",
+   "name": "Foster The People",
+   "key": "foster-the-people",
+   "performers": [
+    "foster-the-people"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:billy-currington",
+   "name": "Billy Currington",
+   "key": "billy-currington",
+   "performers": [
+    "billy-currington"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:janelle-monae",
+   "name": "Janelle Monáe",
+   "key": "janelle-monae",
+   "performers": [
+    "janelle-monae"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:jethro-tull",
+   "name": "Jethro Tull",
+   "key": "jethro-tull",
+   "performers": [
+    "jethro-tull"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:tory-lanez",
+   "name": "Tory Lanez",
+   "key": "tory-lanez",
+   "performers": [
+    "tory-lanez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:kip-moore",
+   "name": "Kip Moore",
+   "key": "kip-moore",
+   "performers": [
+    "kip-moore"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:kaleo",
+   "name": "Kaleo",
+   "key": "kaleo",
+   "performers": [
+    "kaleo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-neighbourhood",
+   "name": "The Neighbourhood",
+   "key": "the-neighbourhood",
+   "performers": [
+    "the-neighbourhood"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:rachel-platten",
+   "name": "Rachel Platten",
+   "key": "rachel-platten",
+   "performers": [
+    "rachel-platten"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:phantogram",
+   "name": "Phantogram",
+   "key": "phantogram",
+   "performers": [
+    "phantogram"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:cheap-trick",
+   "name": "Cheap Trick",
+   "key": "cheap-trick",
+   "performers": [
+    "cheap-trick"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:grizzly-bear",
+   "name": "Grizzly Bear",
+   "key": "grizzly-bear",
+   "performers": [
+    "grizzly-bear"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:spoon",
+   "name": "Spoon",
+   "key": "spoon",
+   "performers": [
+    "spoon"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:b-rns",
+   "name": "Børns",
+   "key": "b-rns",
+   "performers": [
+    "b-rns"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:yonder-mountain-string-band",
+   "name": "Yonder Mountain String Band",
+   "key": "yonder-mountain-string-band",
+   "performers": [
+    "yonder-mountain-string-band"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-fray",
+   "name": "The Fray",
+   "key": "the-fray",
+   "performers": [
+    "the-fray"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:hellyeah",
+   "name": "HELLYEAH",
+   "key": "hellyeah",
+   "performers": [
+    "hellyeah"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:buddy-guy",
+   "name": "Buddy Guy",
+   "key": "buddy-guy",
+   "performers": [
+    "buddy-guy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:kane-brown",
+   "name": "Kane Brown",
+   "key": "kane-brown",
+   "performers": [
+    "kane-brown"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:slightly-stoopid",
+   "name": "Slightly Stoopid",
+   "key": "slightly-stoopid",
+   "performers": [
+    "slightly-stoopid"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:maze-featuring-frankie-beverly",
+   "name": "Maze featuring Frankie Beverly",
+   "key": "maze-featuring-frankie-beverly",
+   "performers": [
+    "maze-featuring-frankie-beverly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:cheat-codes",
+   "name": "Cheat Codes",
+   "key": "cheat-codes",
+   "performers": [
+    "cheat-codes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:chromeo",
+   "name": "Chromeo",
+   "key": "chromeo",
+   "performers": [
+    "chromeo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:o-a-r",
+   "name": "O.A.R.",
+   "key": "o-a-r",
+   "performers": [
+    "o-a-r"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:jon-batiste",
+   "name": "Jon Batiste",
+   "key": "jon-batiste",
+   "performers": [
+    "jon-batiste"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-dap-kings",
+   "name": "The Dap-Kings",
+   "key": "the-dap-kings",
+   "performers": [
+    "the-dap-kings"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:goldlink",
+   "name": "GoldLink",
+   "key": "goldlink",
+   "performers": [
+    "goldlink"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:machine-gun-kelly",
+   "name": "Machine Gun Kelly",
+   "key": "machine-gun-kelly",
+   "performers": [
+    "machine-gun-kelly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:timeflies",
+   "name": "Timeflies",
+   "key": "timeflies",
+   "performers": [
+    "timeflies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:nelly",
+   "name": "Nelly",
+   "key": "nelly",
+   "performers": [
+    "nelly"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:benjamin-booker",
+   "name": "Benjamin Booker",
+   "key": "benjamin-booker",
+   "performers": [
+    "benjamin-booker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:capital-cities",
+   "name": "Capital Cities",
+   "key": "capital-cities",
+   "performers": [
+    "capital-cities"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:judah-and-the-lion",
+   "name": "Judah & The Lion",
+   "key": "judah-and-the-lion",
+   "performers": [
+    "judah-and-the-lion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:victor-manuelle",
+   "name": "Victor Manuelle",
+   "key": "victor-manuelle",
+   "performers": [
+    "victor-manuelle"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:george-thorogood-and-the-destroyers",
+   "name": "George Thorogood & The Destroyers",
+   "key": "george-thorogood-and-the-destroyers",
+   "performers": [
+    "george-thorogood-and-the-destroyers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:social-distortion",
+   "name": "Social Distortion",
+   "key": "social-distortion",
+   "performers": [
+    "social-distortion"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:gavin-degraw",
+   "name": "Gavin DeGraw",
+   "key": "gavin-degraw",
+   "performers": [
+    "gavin-degraw"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:echosmith",
+   "name": "Echosmith",
+   "key": "echosmith",
+   "performers": [
+    "echosmith"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:rick-springfield",
+   "name": "Rick Springfield",
+   "key": "rick-springfield",
+   "performers": [
+    "rick-springfield"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:dj-jazzy-jeff",
+   "name": "DJ Jazzy Jeff",
+   "key": "dj-jazzy-jeff",
+   "performers": [
+    "dj-jazzy-jeff"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:mayer-hawthorne",
+   "name": "Mayer Hawthorne",
+   "key": "mayer-hawthorne",
+   "performers": [
+    "mayer-hawthorne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:trace-adkins",
+   "name": "Trace Adkins",
+   "key": "trace-adkins",
+   "performers": [
+    "trace-adkins"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:buckcherry",
+   "name": "Buckcherry",
+   "key": "buckcherry",
+   "performers": [
+    "buckcherry"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:p-o-d",
+   "name": "P.O.D.",
+   "key": "p-o-d",
+   "performers": [
+    "p-o-d"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:black-violin",
+   "name": "Black Violin",
+   "key": "black-violin",
+   "performers": [
+    "black-violin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:pat-benatar-and-neil-giraldo",
+   "name": "Pat Benatar and Neil Giraldo",
+   "key": "pat-benatar-and-neil-giraldo",
+   "performers": [
+    "pat-benatar-and-neil-giraldo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:party-favor",
+   "name": "Party Favor",
+   "key": "party-favor",
+   "performers": [
+    "party-favor"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:trampled-by-turtles",
+   "name": "Trampled By Turtles",
+   "key": "trampled-by-turtles",
+   "performers": [
+    "trampled-by-turtles"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:gin-blossoms",
+   "name": "Gin Blossoms",
+   "key": "gin-blossoms",
+   "performers": [
+    "gin-blossoms"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:hunter-hayes",
+   "name": "Hunter Hayes",
+   "key": "hunter-hayes",
+   "performers": [
+    "hunter-hayes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:boz-scaggs",
+   "name": "Boz Scaggs",
+   "key": "boz-scaggs",
+   "performers": [
+    "boz-scaggs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:bishop-briggs",
+   "name": "Bishop Briggs",
+   "key": "bishop-briggs",
+   "performers": [
+    "bishop-briggs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:anderson-east",
+   "name": "Anderson East",
+   "key": "anderson-east",
+   "performers": [
+    "anderson-east"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:lukas-nelson-and-promise-of-the-real",
+   "name": "Lukas Nelson and Promise Of The Real",
+   "key": "lukas-nelson-and-promise-of-the-real",
+   "performers": [
+    "lukas-nelson-and-promise-of-the-real"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:sugar-hill-gang",
+   "name": "Sugar Hill Gang",
+   "key": "sugar-hill-gang",
+   "performers": [
+    "sugar-hill-gang"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:grandmaster-melle-mel-and-scorpio",
+   "name": "Grandmaster Melle Mel & Scorpio",
+   "key": "grandmaster-melle-mel-and-scorpio",
+   "performers": [
+    "grandmaster-melle-mel-and-scorpio"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:howard-jones",
+   "name": "Howard Jones",
+   "key": "howard-jones",
+   "performers": [
+    "howard-jones"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:michael-franti-and-spearhead",
+   "name": "Michael Franti & Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-soul-rebels",
+   "name": "The Soul Rebels",
+   "key": "the-soul-rebels",
+   "performers": [
+    "the-soul-rebels"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-crystal-method",
+   "name": "The Crystal Method",
+   "key": "the-crystal-method",
+   "performers": [
+    "the-crystal-method"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:high-valley",
+   "name": "High Valley",
+   "key": "high-valley",
+   "performers": [
+    "high-valley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:plain-white-t-s",
+   "name": "Plain White T's",
+   "key": "plain-white-t-s",
+   "performers": [
+    "plain-white-t-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:xavier-omar",
+   "name": "Xavier Omar",
+   "key": "xavier-omar",
+   "performers": [
+    "xavier-omar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:hurray-for-the-riff-raff",
+   "name": "Hurray For The Riff Raff",
+   "key": "hurray-for-the-riff-raff",
+   "performers": [
+    "hurray-for-the-riff-raff"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:lissie",
+   "name": "Lissie",
+   "key": "lissie",
+   "performers": [
+    "lissie"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:medasin",
+   "name": "Medasin",
+   "key": "medasin",
+   "performers": [
+    "medasin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-wild-feathers",
+   "name": "The Wild Feathers",
+   "key": "the-wild-feathers",
+   "performers": [
+    "the-wild-feathers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:knox-fortune",
+   "name": "Knox Fortune",
+   "key": "knox-fortune",
+   "performers": [
+    "knox-fortune"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-edgar-winter-group",
+   "name": "The Edgar Winter Group",
+   "key": "the-edgar-winter-group",
+   "performers": [
+    "the-edgar-winter-group"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:joywave",
+   "name": "Joywave",
+   "key": "joywave",
+   "performers": [
+    "joywave"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:maxi-priest",
+   "name": "Maxi Priest",
+   "key": "maxi-priest",
+   "performers": [
+    "maxi-priest"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:devin-dawson",
+   "name": "Devin Dawson",
+   "key": "devin-dawson",
+   "performers": [
+    "devin-dawson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:cvbz",
+   "name": "CVBZ",
+   "key": "cvbz",
+   "performers": [
+    "cvbz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:carlie-hanson",
+   "name": "Carlie Hanson",
+   "key": "carlie-hanson",
+   "performers": [
+    "carlie-hanson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:candlebox",
+   "name": "Candlebox",
+   "key": "candlebox",
+   "performers": [
+    "candlebox"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:jonny-lang",
+   "name": "Jonny Lang",
+   "key": "jonny-lang",
+   "performers": [
+    "jonny-lang"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:great-white",
+   "name": "Great White",
+   "key": "great-white",
+   "performers": [
+    "great-white"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:matthew-sweet",
+   "name": "Matthew Sweet",
+   "key": "matthew-sweet",
+   "performers": [
+    "matthew-sweet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:walker-hayes",
+   "name": "Walker Hayes",
+   "key": "walker-hayes",
+   "performers": [
+    "walker-hayes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:savannah-conley",
+   "name": "Savannah Conley",
+   "key": "savannah-conley",
+   "performers": [
+    "savannah-conley"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:pop-evil",
+   "name": "Pop Evil",
+   "key": "pop-evil",
+   "performers": [
+    "pop-evil"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:nick-lowe",
+   "name": "Nick Lowe",
+   "key": "nick-lowe",
+   "performers": [
+    "nick-lowe"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:los-straitjackets",
+   "name": "Los Straitjackets",
+   "key": "los-straitjackets",
+   "performers": [
+    "los-straitjackets"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:lynch-mob",
+   "name": "Lynch Mob",
+   "key": "lynch-mob",
+   "performers": [
+    "lynch-mob"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:welshly-arms",
+   "name": "Welshly Arms",
+   "key": "welshly-arms",
+   "performers": [
+    "welshly-arms"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-posies",
+   "name": "The Posies",
+   "key": "the-posies",
+   "performers": [
+    "the-posies"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:lit",
+   "name": "Lit",
+   "key": "lit",
+   "performers": [
+    "lit"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-james-hunter-six",
+   "name": "The James Hunter Six",
+   "key": "the-james-hunter-six",
+   "performers": [
+    "the-james-hunter-six"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:molly-hatchet",
+   "name": "Molly Hatchet",
+   "key": "molly-hatchet",
+   "performers": [
+    "molly-hatchet"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:drivin-n-cryin",
+   "name": "Drivin N Cryin",
+   "key": "drivin-n-cryin",
+   "performers": [
+    "drivin-n-cryin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:meat-puppets",
+   "name": "Meat Puppets",
+   "key": "meat-puppets",
+   "performers": [
+    "meat-puppets"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:fastball",
+   "name": "Fastball",
+   "key": "fastball",
+   "performers": [
+    "fastball"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:roger-clyne-and-the-peacemakers",
+   "name": "Roger Clyne & The Peacemakers",
+   "key": "roger-clyne-and-the-peacemakers",
+   "performers": [
+    "roger-clyne-and-the-peacemakers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:a-flock-of-seagulls",
+   "name": "A Flock Of Seagulls",
+   "key": "a-flock-of-seagulls",
+   "performers": [
+    "a-flock-of-seagulls"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:chris-lane",
+   "name": "Chris Lane",
+   "key": "chris-lane",
+   "performers": [
+    "chris-lane"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:under-the-streetlamp",
+   "name": "Under The Streetlamp",
+   "key": "under-the-streetlamp",
+   "performers": [
+    "under-the-streetlamp"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:dead-horses",
+   "name": "Dead Horses",
+   "key": "dead-horses",
+   "performers": [
+    "dead-horses"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:wishbone-ash",
+   "name": "Wishbone Ash",
+   "key": "wishbone-ash",
+   "performers": [
+    "wishbone-ash"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:alien-ant-farm",
+   "name": "Alien Ant Farm",
+   "key": "alien-ant-farm",
+   "performers": [
+    "alien-ant-farm"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:andreas-moss",
+   "name": "Andreas Moss",
+   "key": "andreas-moss",
+   "performers": [
+    "andreas-moss"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:bay-ledges",
+   "name": "Bay Ledges",
+   "key": "bay-ledges",
+   "performers": [
+    "bay-ledges"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:jimmie-allen",
+   "name": "Jimmie Allen",
+   "key": "jimmie-allen",
+   "performers": [
+    "jimmie-allen"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:jake-ross",
+   "name": "Jake Ross",
+   "key": "jake-ross",
+   "performers": [
+    "jake-ross"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-o-my-s",
+   "name": "The O'My's",
+   "key": "the-o-my-s",
+   "performers": [
+    "the-o-my-s"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:john-nemeth",
+   "name": "John Nemeth",
+   "key": "john-nemeth",
+   "performers": [
+    "john-nemeth"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:walter-trout",
+   "name": "Walter Trout",
+   "key": "walter-trout",
+   "performers": [
+    "walter-trout"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:the-wombats",
+   "name": "The Wombats",
+   "key": "the-wombats",
+   "performers": [
+    "the-wombats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:liza-anne",
+   "name": "Liza Anne",
+   "key": "liza-anne",
+   "performers": [
+    "liza-anne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:justin-caruso",
+   "name": "Justin Caruso",
+   "key": "justin-caruso",
+   "performers": [
+    "justin-caruso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:cade",
+   "name": "CADE",
+   "key": "cade",
+   "performers": [
+    "cade"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:men-i-trust",
+   "name": "Men I Trust",
+   "key": "men-i-trust",
+   "performers": [
+    "men-i-trust"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:soccer-mommy",
+   "name": "Soccer Mommy",
+   "key": "soccer-mommy",
+   "performers": [
+    "soccer-mommy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:caroline-rose",
+   "name": "Caroline Rose",
+   "key": "caroline-rose",
+   "performers": [
+    "caroline-rose"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:abby-jeanne",
+   "name": "Abby Jeanne",
+   "key": "abby-jeanne",
+   "performers": [
+    "abby-jeanne"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:waker",
+   "name": "Waker",
+   "key": "waker",
+   "performers": [
+    "waker"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:sunflower-bean",
+   "name": "Sunflower Bean",
+   "key": "sunflower-bean",
+   "performers": [
+    "sunflower-bean"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:too-many-zooz",
+   "name": "Too Many Zooz",
+   "key": "too-many-zooz",
+   "performers": [
+    "too-many-zooz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:milck",
+   "name": "MILCK",
+   "key": "milck",
+   "performers": [
+    "milck"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:little-feather",
+   "name": "Little Feather",
+   "key": "little-feather",
+   "performers": [
+    "little-feather"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:malo",
+   "name": "MALO",
+   "key": "malo",
+   "performers": [
+    "malo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "summerfest-2018:alex-guthrie",
+   "name": "Alex Guthrie",
+   "key": "alex-guthrie",
+   "performers": [
+    "alex-guthrie"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "milwaukeerecord.com",
+   "url": "https://milwaukeerecord.com/music/hey-here-8000-headliners-summerfest-2018/",
+   "title": "Hey! Here are the 8000 headliners for Summerfest 2018",
+   "publisher": "Milwaukee Record",
+   "published": "2018-04-04",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "42180ab500000c7a8812969919fcbd4e23782ee9c92300eb5f341173f2e14544",
+   "bytes": 2984
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://milwaukeerecord.com/music/hey-here-8000-headliners-summerfest-2018/",
+    "fetchedAt": "2026-12-03",
+    "sha256": "42180ab500000c7a8812969919fcbd4e23782ee9c92300eb5f341173f2e14544"
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lost-lands-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "edm.fandom.com",
+    "url": "https://edm.fandom.com/wiki/Lost_Lands_2019",
+    "title": "Lost Lands 2019",
+    "publisher": "EDM Wiki (Fandom)",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "99ec58614bf69ea48c538475f89f3fd0525838a6ce788261a7837d5782faee7d",
+    "bytes": 7623
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, September 27",
+      "2": "Saturday, September 28",
+      "3": "Sunday, September 29"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lost-lands",
+    "year": 2019,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2019-09-27..2019-09-29",
+    "evidence": "https://dancingastronaut.com/2019/04/lost-lands-unveils-2019-lineup-btsm-zeds-dead-ngtmre-3-excision-sets/",
+    "published": "2019-04-24"
+  },
+  "note": "Fan-edited EDM Wiki page (no publication date) with the set-time grid by day and stage; rows follow the grid, and the page's per-day set list settles each stage where the grid's columns run ragged. Where the grid and the announced lineup differ (Dion Timmer played alone after Dubloadz's travel issues; Trampa was billed as a special guest), rows follow the grid. Left out: the label takeover and #IAM WAKAAN family sets, the Main Stage Artist Free For All, the Producer's Den, and names the grid does not place. Text saved from Exa's search extract of the page.",
+  "verified": {
+    "billings": 104,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Prehistoric Paradox",
+    "Wompy Woods",
+    "Takeover Stage",
+    "Wooky Woods",
+    "Raptor Alley",
+    "The Asteroid",
+    "The Pit"
+  ],
+  "dropped": []
+}

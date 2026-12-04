@@ -1,0 +1,46 @@
+{
+  "id": "dwp-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "go-stage.com",
+    "url": "https://go-stage.com/2013/12/17/djakarta-warehouse-project-dwp-2013/",
+    "title": "Djakarta Warehouse Project (DWP) 2013",
+    "publisher": "GO-STAGE.com",
+    "published": "2013-12-16",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "1cb08b7f95d479ad103716e4b74b56d0b3000b97e0364e4fca986ae50336f7f7",
+    "bytes": 1776
+  },
+  "printed": {
+    "days": {
+      "1": "Jumat, 13 Desember 2013"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "dwp",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-12-13..2013-12-14",
+    "evidence": "https://money.kompas.com/read/2013/12/22/1143017/DWP.2013.Mantra.Global.Pemecah.Ekstase",
+    "published": "2013-12-22"
+  },
+  "note": "A post-festival write-up of the one-night edition (Friday evening into Saturday morning) listing each of the three stages' acts; spellings are kept as printed (Leamitre, Breakboat), the \"(DJ Hunt)\" tags on the two competition winners are dropped, and Gareth Emery, announced but not listed here, is not shown.",
+  "emptyDays": [
+    "2013-12-14"
+  ],
+  "verified": {
+    "billings": 28,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Neon Jungle",
+    "Cosmic Station",
+    "Garudha Ice Land"
+  ],
+  "dropped": []
+}

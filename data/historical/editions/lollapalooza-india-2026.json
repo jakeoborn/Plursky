@@ -1,0 +1,570 @@
+{
+ "id": "lollapalooza-india-2026",
+ "festivalId": "lollapalooza-india",
+ "name": "Lollapalooza India 2026",
+ "year": 2026,
+ "timezone": "Asia/Kolkata",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-01-24",
+   "label": "Saturday"
+  },
+  {
+   "day": 2,
+   "date": "2026-01-25",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "lollapalooza-india-2026:playboi-carti",
+   "name": "Playboi Carti",
+   "key": "playboi-carti",
+   "performers": [
+    "playboi-carti"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:yungblud",
+   "name": "Yungblud",
+   "key": "yungblud",
+   "performers": [
+    "yungblud"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:knock2",
+   "name": "Knock2",
+   "key": "knock2",
+   "performers": [
+    "knock2"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:fujii-kaze",
+   "name": "Fujii Kaze",
+   "key": "fujii-kaze",
+   "performers": [
+    "fujii-kaze"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:the-midnight",
+   "name": "The Midnight",
+   "key": "the-midnight",
+   "performers": [
+    "the-midnight"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:mother-mother",
+   "name": "Mother Mother",
+   "key": "mother-mother",
+   "performers": [
+    "mother-mother"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:prithvi-presents",
+   "name": "Prithvi Presents",
+   "key": "prithvi-presents",
+   "performers": [
+    "prithvi-presents"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:hot-milk",
+   "name": "Hot Milk",
+   "key": "hot-milk",
+   "performers": [
+    "hot-milk"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:ankur-tewari",
+   "name": "Ankur Tewari",
+   "key": "ankur-tewari",
+   "performers": [
+    "ankur-tewari"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:mu540",
+   "name": "MU540",
+   "key": "mu540",
+   "performers": [
+    "mu540"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:zoya",
+   "name": "Zoya",
+   "key": "zoya",
+   "performers": [
+    "zoya"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:gauley-bhai",
+   "name": "Gauley bhai",
+   "key": "gauley-bhai",
+   "performers": [
+    "gauley-bhai"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:nate08",
+   "name": "Nate08",
+   "key": "nate08",
+   "performers": [
+    "nate08"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:pho",
+   "name": "Pho",
+   "key": "pho",
+   "performers": [
+    "pho"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:still-in-therapy",
+   "name": "Still in Therapy",
+   "key": "still-in-therapy",
+   "performers": [
+    "still-in-therapy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:rounak-maiti",
+   "name": "Rounak Maiti",
+   "key": "rounak-maiti",
+   "performers": [
+    "rounak-maiti"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:sijya",
+   "name": "Sijya",
+   "key": "sijya",
+   "performers": [
+    "sijya"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:ken-carson",
+   "name": "Ken Carson",
+   "key": "ken-carson",
+   "performers": [
+    "ken-carson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:destroy-lonely",
+   "name": "Destroy Lonely",
+   "key": "destroy-lonely",
+   "performers": [
+    "destroy-lonely"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:homixide-gang",
+   "name": "Homixide Gang",
+   "key": "homixide-gang",
+   "performers": [
+    "homixide-gang"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:linkin-park",
+   "name": "Linkin Park",
+   "key": "linkin-park",
+   "performers": [
+    "linkin-park"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:kehlani",
+   "name": "Kehlani",
+   "key": "kehlani",
+   "performers": [
+    "kehlani"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:lany",
+   "name": "Lany",
+   "key": "lany",
+   "performers": [
+    "lany"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:sammy-virji",
+   "name": "Sammy Virji",
+   "key": "sammy-virji",
+   "performers": [
+    "sammy-virji"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:bloodywood",
+   "name": "Bloodywood",
+   "key": "bloodywood",
+   "performers": [
+    "bloodywood"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:calum-scott",
+   "name": "Calum Scott",
+   "key": "calum-scott",
+   "performers": [
+    "calum-scott"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:nubiyan-twist",
+   "name": "Nubiyan Twist",
+   "key": "nubiyan-twist",
+   "performers": [
+    "nubiyan-twist"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:baalti",
+   "name": "Baalti",
+   "key": "baalti",
+   "performers": [
+    "baalti"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:bunt",
+   "name": "Bunt",
+   "key": "bunt",
+   "performers": [
+    "bunt"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:karsh-kale",
+   "name": "Karsh Kale",
+   "key": "karsh-kale",
+   "performers": [
+    "karsh-kale"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:oaff-savera",
+   "name": "Oaff Savera",
+   "key": "oaff-savera",
+   "performers": [
+    "oaff-savera"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:mxrci",
+   "name": "Mxrci",
+   "key": "mxrci",
+   "performers": [
+    "mxrci"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:sen",
+   "name": "Sen",
+   "key": "sen",
+   "performers": [
+    "sen"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:gini",
+   "name": "Gini",
+   "key": "gini",
+   "performers": [
+    "gini"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:pacifist",
+   "name": "Pacifist",
+   "key": "pacifist",
+   "performers": [
+    "pacifist"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:zokova",
+   "name": "Zokova",
+   "key": "zokova",
+   "performers": [
+    "zokova"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:excise-dept",
+   "name": "Excise Dept",
+   "key": "excise-dept",
+   "performers": [
+    "excise-dept"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:rudy-mukta",
+   "name": "Rudy Mukta",
+   "key": "rudy-mukta",
+   "performers": [
+    "rudy-mukta"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "lollapalooza-india-2026:trance-effect",
+   "name": "Trance Effect",
+   "key": "trance-effect",
+   "performers": [
+    "trance-effect"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "firstpost.com",
+   "url": "https://www.firstpost.com/entertainment/lollapalooza-india-2026-dates-artists-venue-tickets-travel-info-and-all-details-13970504.html",
+   "title": "Lollapalooza India 2026: Dates, artists, venue, tickets, travel info and all details",
+   "publisher": "Firstpost",
+   "published": "2026-01-20",
+   "fetchedAt": "2026-12-03",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "d74c88272d335bb129083cc6fe8285fc582aeffe972d4f26641c664f37ecd470",
+   "bytes": 2214
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.firstpost.com/entertainment/lollapalooza-india-2026-dates-artists-venue-tickets-travel-info-and-all-details-13970504.html",
+    "fetchedAt": "2026-12-03",
+    "sha256": "d74c88272d335bb129083cc6fe8285fc582aeffe972d4f26641c664f37ecd470"
+   }
+  ]
+ }
+}

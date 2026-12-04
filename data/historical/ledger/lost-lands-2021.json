@@ -1,0 +1,40 @@
+{
+  "id": "lost-lands-2021",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/lost-lands-2021",
+    "title": "Lost Lands 2021 Lineup - Sep 24",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "81c937267e8a0c97b24e7c7ec7b39ee60e5386b3e9bda817bf49a09b06f98eed",
+    "bytes": 2230
+  },
+  "printed": {
+    "days": {
+      "1": "Sep 24, 2021",
+      "2": "Sep 25, 2021",
+      "3": "Sep 26, 2021"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lost-lands",
+    "year": 2021,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2021-09-24..2021-09-26",
+    "evidence": "https://edmidentity.com/2021/09/20/lost-lands-2021-essentials/",
+    "published": "2021-09-20"
+  },
+  "note": "JamBase festival listing with the lineup by date (no stages). The page's 2020-06-26 date is when the listing was created, so it gives no publication date for this lineup. A name the listing prints twice on one day (Felmax) is kept once. Text saved from Exa's search extract of the page.",
+  "verified": {
+    "billings": 155,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

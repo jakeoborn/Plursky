@@ -6,7 +6,7 @@
 <title>Djakarta Warehouse Project 2026 — Lineup · Plursky</title>
 <meta name="description" content="Djakarta Warehouse Project 2026 lineup — 27 acts at JIExpo Kemayoran, Dec 11–13, 2026. Build your schedule and share your weekend with Plursky.">
 <link rel="canonical" href="https://plursky.com/f/dwp-2026/">
-<meta name="apple-itunes-app" content="app-id=6768888507">
+<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-fest-dwp-2026">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Djakarta Warehouse Project 2026 — Lineup">
@@ -86,6 +86,8 @@
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
+  .cal-links { font-size:15px; font-weight:650; }
+  .cal-links a { display:inline-block; padding:10px 0; margin-right:20px; }
   .checked { color:var(--text-2); font-size:13px; margin:6px 0 16px; }
   figure { margin:16px 0; }
   figure img { display:block; width:100%; height:auto; max-width:100%; border-radius:8px; background:var(--panel); }
@@ -101,6 +103,8 @@
   ul.lineup { list-style:none; padding:0; margin:12px 0 0; }
   ul.lineup li { padding:9px 0; border-bottom:1px solid var(--line); font-size:15px; display:flex; flex-wrap:wrap; gap:2px 12px; }
   ul.lineup .act { font-weight:600; }
+  ul.lineup a.act { color:var(--ink); text-decoration-color:var(--line-2); }
+  ul.lineup a.act:hover { color:var(--signal); text-decoration-color:currentColor; }
   ul.lineup .slots { color:var(--text-2); font-size:13px; overflow-wrap:anywhere; }
   ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
   ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; scroll-margin-top:136px; }
@@ -118,6 +122,11 @@
   a.cta-secondary { font-weight:600; white-space:nowrap; }
   section[aria-labelledby="app-h"] { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:4px 22px 18px; margin-top:48px; }
   section[aria-labelledby="app-h"] h2 { border-top:0; margin-top:18px; padding-top:0; }
+  /* Desktop only: a computer can't install an iPhone app, so offer the phone a code to scan. */
+  figure.appqr { display:none; margin:14px 0 4px; align-items:center; gap:14px; }
+  figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
+  figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
+  @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
   section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
   section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
   section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
@@ -190,15 +199,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Afrojack"
+      "name": "Afrojack",
+      "url": "https://plursky.com/artists/afrojack/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Agents of Time"
+      "name": "Agents of Time",
+      "url": "https://plursky.com/artists/agents-of-time/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Alok"
+      "name": "Alok",
+      "url": "https://plursky.com/artists/alok/"
     },
     {
       "@type": "MusicGroup",
@@ -206,11 +218,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Angger Dimas"
+      "name": "Angger Dimas",
+      "url": "https://plursky.com/artists/angger-dimas/"
     },
     {
       "@type": "MusicGroup",
-      "name": "ARTBAT"
+      "name": "ARTBAT",
+      "url": "https://plursky.com/artists/artbat/"
     },
     {
       "@type": "MusicGroup",
@@ -218,39 +232,48 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Billy Gillies"
+      "name": "Billy Gillies",
+      "url": "https://plursky.com/artists/billy-gillies/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Cosmic Gate"
+      "name": "Cosmic Gate",
+      "url": "https://plursky.com/artists/cosmic-gate/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Dimension"
+      "name": "Dimension",
+      "url": "https://plursky.com/artists/dimension/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Dimitri Vegas"
+      "name": "Dimitri Vegas",
+      "url": "https://plursky.com/artists/dimitri-vegas/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Eli & Fur"
+      "name": "Eli & Fur",
+      "url": "https://plursky.com/artists/eli-and-fur/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Ely Oaks"
+      "name": "Ely Oaks",
+      "url": "https://plursky.com/artists/ely-oaks/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Gil Glaze"
+      "name": "Gil Glaze",
+      "url": "https://plursky.com/artists/gil-glaze/"
     },
     {
       "@type": "MusicGroup",
-      "name": "HALO"
+      "name": "HALO",
+      "url": "https://plursky.com/artists/halo/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Ian Asher"
+      "name": "Ian Asher",
+      "url": "https://plursky.com/artists/ian-asher/"
     },
     {
       "@type": "MusicGroup",
@@ -258,15 +281,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Lilly Palmer"
+      "name": "Lilly Palmer",
+      "url": "https://plursky.com/artists/lilly-palmer/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Maddix"
+      "name": "Maddix",
+      "url": "https://plursky.com/artists/maddix/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Marlo"
+      "name": "Marlo",
+      "url": "https://plursky.com/artists/marlo/"
     },
     {
       "@type": "MusicGroup",
@@ -274,7 +300,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "R3hab"
+      "name": "R3hab",
+      "url": "https://plursky.com/artists/r3hab/"
     },
     {
       "@type": "MusicGroup",
@@ -290,7 +317,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Whisnu Santika"
+      "name": "Whisnu Santika",
+      "url": "https://plursky.com/artists/whisnu-santika/"
     }
   ],
   "organizer": {
@@ -347,7 +375,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Festivals",
-      "item": "https://plursky.com/#festivals"
+      "item": "https://plursky.com/welcome/#festivals"
     },
     {
       "@type": "ListItem",
@@ -374,14 +402,14 @@ two.parentNode.insertBefore(twenty, two);
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a>
-    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav>
+    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-dwp-2026&amp;mt=8">Get the app</a></nav>
   </div>
   <div class="rule" aria-hidden="true"></div>
 </header>
 <main>
 <div class="hero">
  <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/#festivals">Festivals</a> › <span aria-current="page">Djakarta Warehouse Project 2026</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Djakarta Warehouse Project 2026</span></nav>
   <h1>Djakarta Warehouse Project 2026</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Dec 11–13, 2026 · JIExpo Kemayoran · Jakarta, Indonesia</p>
   <p class="tag">Three nights of dance music in Jakarta</p>
@@ -413,36 +441,36 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">Plursky does not have stage assignments or set times for every act at Djakarta Warehouse Project 2026 yet; each row shows what it has.</p>
     <ul class="lineup">
       <li><span class="act">Adnan Veron x HBRP</span></li>
-      <li><span class="act">Afrojack</span></li>
-      <li><span class="act">Agents of Time</span></li>
-      <li><span class="act">Alok</span></li>
+      <li><a class="act" href="/artists/afrojack/">Afrojack</a></li>
+      <li><a class="act" href="/artists/agents-of-time/">Agents of Time</a></li>
+      <li><a class="act" href="/artists/alok/">Alok</a></li>
       <li><span class="act">ALZENA</span></li>
-      <li><span class="act">Angger Dimas</span></li>
-      <li><span class="act">ARTBAT</span></li>
-      <li><span class="act">Axwell B2B Sebastian Ingrosso</span></li>
-      <li><span class="act">Billy Gillies</span></li>
-      <li><span class="act">Cosmic Gate</span></li>
-      <li><span class="act">Dimension</span></li>
-      <li><span class="act">Dimitri Vegas</span></li>
-      <li><span class="act">Eli &amp; Fur</span></li>
-      <li><span class="act">Ely Oaks</span></li>
-      <li><span class="act">Gil Glaze</span></li>
-      <li><span class="act">HALO</span></li>
-      <li><span class="act">Ian Asher</span></li>
+      <li><a class="act" href="/artists/angger-dimas/">Angger Dimas</a></li>
+      <li><a class="act" href="/artists/artbat/">ARTBAT</a></li>
+      <li><span class="act">Axwell B2B Sebastian Ingrosso</span> <span class="slots"><a href="/artists/axwell/">Axwell</a>, <a href="/artists/sebastian-ingrosso/">Sebastian Ingrosso</a></span></li>
+      <li><a class="act" href="/artists/billy-gillies/">Billy Gillies</a></li>
+      <li><a class="act" href="/artists/cosmic-gate/">Cosmic Gate</a></li>
+      <li><a class="act" href="/artists/dimension/">Dimension</a></li>
+      <li><a class="act" href="/artists/dimitri-vegas/">Dimitri Vegas</a></li>
+      <li><a class="act" href="/artists/eli-and-fur/">Eli &amp; Fur</a></li>
+      <li><a class="act" href="/artists/ely-oaks/">Ely Oaks</a></li>
+      <li><a class="act" href="/artists/gil-glaze/">Gil Glaze</a></li>
+      <li><a class="act" href="/artists/halo/">HALO</a></li>
+      <li><a class="act" href="/artists/ian-asher/">Ian Asher</a></li>
       <li><span class="act">Josiah</span></li>
-      <li><span class="act">Lilly Palmer</span></li>
-      <li><span class="act">Maddix</span></li>
+      <li><a class="act" href="/artists/lilly-palmer/">Lilly Palmer</a></li>
+      <li><a class="act" href="/artists/maddix/">Maddix</a></li>
     </ul>
     <details class="more">
       <summary>Show all 27 acts</summary>
       <ul class="lineup">
-        <li><span class="act">Marlo</span></li>
+        <li><a class="act" href="/artists/marlo/">Marlo</a></li>
         <li><span class="act">NENSHIN</span></li>
-        <li><span class="act">R3hab</span></li>
+        <li><a class="act" href="/artists/r3hab/">R3hab</a></li>
         <li><span class="act">Syber</span></li>
         <li><span class="act">Tye Turner</span></li>
         <li><span class="act">W.w</span></li>
-        <li><span class="act">Whisnu Santika</span></li>
+        <li><a class="act" href="/artists/whisnu-santika/">Whisnu Santika</a></li>
       </ul>
     </details>
   </section>
@@ -456,30 +484,31 @@ two.parentNode.insertBefore(twenty, two);
   <section aria-labelledby="past-h">
     <h2 id="past-h">Past editions of Djakarta Warehouse Project</h2>
     <ul>
-      <li><a href="/?tab=past&amp;edition=dwp-2025">Djakarta Warehouse Project 2025</a><span class="sep"> — </span>Dec 12–14, 2025, GWK Cultural Park, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2024">Djakarta Warehouse Project 2024</a><span class="sep"> — </span>Dec 13–15, 2024, JIExpo Kemayoran, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2023">Djakarta Warehouse Project 2023</a><span class="sep"> — </span>Dec 8–10, 2023, GWK Cultural Park, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2022">Djakarta Warehouse Project 2022</a><span class="sep"> — </span>Dec 9–11, 2022, JIExpo Kemayoran, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2019">Djakarta Warehouse Project 2019</a><span class="sep"> — </span>Dec 13–15, 2019, JIExpo Kemayoran, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2018">Djakarta Warehouse Project 2018</a><span class="sep"> — </span>Dec 7–9, 2018, GWK Cultural Park, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2017">Djakarta Warehouse Project 2017</a><span class="sep"> — </span>Dec 15–16, 2017, JIExpo Kemayoran, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2016">Djakarta Warehouse Project 2016</a><span class="sep"> — </span>Dec 9–10, 2016, JIExpo Kemayoran, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2015">Djakarta Warehouse Project 2015</a><span class="sep"> — </span>Dec 11–12, 2015, JIExpo Kemayoran, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2014">Djakarta Warehouse Project 2014</a><span class="sep"> — </span>Dec 12–13, 2014, JIExpo Kemayoran, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2013">Djakarta Warehouse Project 2013</a><span class="sep"> — </span>Dec 13–14, 2013, Ancol Eco Park, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2012">Djakarta Warehouse Project 2012</a><span class="sep"> — </span>Dec 7, 2012, Istora Senayan, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2011">Djakarta Warehouse Project 2011</a><span class="sep"> — </span>Dec 9, 2011, Tennis Indoor Senayan, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=dwp-2010">Djakarta Warehouse Project 2010</a><span class="sep"> — </span>Apr 24, 2010, Pantai Carnaval Ancol, lineup coming</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2025">Djakarta Warehouse Project 2025</a><span class="sep"> — </span>Dec 12–14, 2025, 55 acts, unofficial lineup from detik.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2024">Djakarta Warehouse Project 2024</a><span class="sep"> — </span>Dec 13–15, 2024, 59 acts, unofficial lineup from sukabumiupdate.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2023">Djakarta Warehouse Project 2023</a><span class="sep"> — </span>Dec 8–10, 2023, 54 acts, unofficial lineup from tirto.id, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2022">Djakarta Warehouse Project 2022</a><span class="sep"> — </span>Dec 9–11, 2022, 44 acts, unofficial lineup from cnnindonesia.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2019">Djakarta Warehouse Project 2019</a><span class="sep"> — </span>Dec 13–15, 2019, 69 acts, unofficial lineup from amp.kompas.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2018">Djakarta Warehouse Project 2018</a><span class="sep"> — </span>Dec 7–9, 2018, 17 acts, unofficial lineup from entertainment.kompas.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2017">Djakarta Warehouse Project 2017</a><span class="sep"> — </span>Dec 15–16, 2017, 48 acts, unofficial lineup from thedisplay.net, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2016">Djakarta Warehouse Project 2016</a><span class="sep"> — </span>Dec 9–10, 2016, 52 acts, unofficial lineup from concertkaki.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2015">Djakarta Warehouse Project 2015</a><span class="sep"> — </span>Dec 11–12, 2015, 46 acts, unofficial lineup from Dancing Astronaut, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2014">Djakarta Warehouse Project 2014</a><span class="sep"> — </span>Dec 12–13, 2014, 49 acts, unofficial lineup from blackxperience.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2013">Djakarta Warehouse Project 2013</a><span class="sep"> — </span>Dec 13, 2013 (the source listed 1 of the 2 days), 28 acts, unofficial lineup from go-stage.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2012">Djakarta Warehouse Project 2012</a><span class="sep"> — </span>Dec 7, 2012, 26 acts, unofficial lineup from jakartakita.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2011">Djakarta Warehouse Project 2011</a><span class="sep"> — </span>Dec 9, 2011, 11 acts, unofficial lineup from hot.detik.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=dwp-2010">Djakarta Warehouse Project 2010</a><span class="sep"> — </span>Apr 24, 2010, 5 acts, unofficial lineup from hai.grid.id, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.</p>
+    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
   </section>
 
   <section aria-labelledby="app-h">
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
-      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the Plursky app for iPhone</a>
+      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-dwp-2026&amp;mt=8">Get the Plursky app for iPhone</a>
       <a class="cta-secondary" href="/?f=dwp-2026">Open in your browser</a>
     </p>
+    <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, meet your crew, and turn the weekend into a shareable recap.</p>
     <p class="note">Djakarta Warehouse Project 2026 is open in the app with the lineup announced so far. Set times appear as soon as the festival publishes them.</p>
   </section>
@@ -510,7 +539,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://dwpfest.com/" rel="noopener">https://dwpfest.com/</a> (read 2026-11-11)</li>
       <li>Lineup: <a href="https://dwpfest.com/lineup" rel="noopener">https://dwpfest.com/lineup</a> (official, read 2026-11-16)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-11-27">2026-11-27</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-03">2026-12-03</time>.</p>
   </section>
 
   <footer>
@@ -518,5 +547,6 @@ two.parentNode.insertBefore(twenty, two);
   </footer>
 </div>
 </main>
+<script src="/analytics.js" defer></script>
 </body>
 </html>

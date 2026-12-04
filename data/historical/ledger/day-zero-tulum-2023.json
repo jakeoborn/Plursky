@@ -1,0 +1,44 @@
+{
+  "id": "day-zero-tulum-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "decodedmagazine.com",
+    "url": "https://www.decodedmagazine.com/damian-lazarus-announces-complete-lineup-for-day-zero-tulum/",
+    "title": "Damian Lazarus announces complete lineup for Day Zero Tulum",
+    "publisher": "Decoded Magazine",
+    "published": "2022-10-10",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "f3b3ea803f257a98179527dfcd9b669b8d1d8b5cf13154e00a2c00eeae6268b2",
+    "bytes": 4073
+  },
+  "printed": {
+    "days": {
+      "1": "January 9th"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "day-zero-tulum",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-01-09..2023-01-10",
+    "evidence": "https://edm.com/events/day-zero-tulum-2023-recap/",
+    "published": "2023-01-16"
+  },
+  "note": "Complete lineup announcement written as prose, for the one-night party on January 9 (the census's second day is left out as empty). Seth Troxler and DJ Krust are named only as Crosstown Rebels artists, not as billed acts, so they are left out. El Teatro is the stage the article names for the Mexican acts.",
+  "emptyDays": [
+    "2023-01-10"
+  ],
+  "verified": {
+    "billings": 29,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "El Teatro"
+  ],
+  "dropped": []
+}

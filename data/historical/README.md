@@ -1,7 +1,8 @@
 # Historical editions (Past Festivals)
 
 Past festival editions as frozen facts, read from **archived official pages**
-through the Wayback Machine. They are kept apart from `data/festivals/` and
+through the Wayback Machine (a finished 2026 festival is copied from the app's
+own sourced 2026 dataset instead: see "Live 2026 datasets"). They are kept apart from `data/festivals/` and
 `_DATA_SETS`, so a past edition can never become the active festival. Nothing
 here feeds the live schedule, map, notifications, photo tagging or Memories.
 
@@ -18,6 +19,7 @@ files into the iOS bundle. Sheets, ledgers and review manifests never ship.
 | `editions/` | the generated edition files (do not hand-edit; `--check` fails) | `build-editions.mjs` |
 | `index.json` | the library's table of contents: one row per edition with days and counts (generated; `--check` fails on drift) | `build-editions.mjs` |
 | `expected-counts.json` | stage and per-day set counts locked from review | by hand, after review |
+| `sheets/`, `ledger/` of a `live_dataset` edition | the live 2026 dataset's rows, its source notes and the hash of the derived rows | `extract-live-dataset.mjs` |
 
 Raw archived HTML and schedule graphics are research artifacts. They live in
 `~/Plursky-private/historical-cache/` and are **never committed or shipped**;
@@ -993,6 +995,103 @@ Then, for any path:
     # lock counts in expected-counts.json, then
     node scripts/test-historical-editions.mjs
 
+## Unofficial lineups (`unofficial/<family>.json`)
+
+For years where no official page or graphic survives, a lineup may come from
+somewhere else: a fan-made Clashfinder timetable, a news article, Wikipedia, a
+social post or a poster. Jake approved this on 2026-11-27, provided every such
+year says where its lineup came from. These editions are always `lineup_only`
+(method `unofficial_lineup`): no unofficial source is trusted for set times,
+and the gate refuses one that tries to make a schedule.
+
+Register the edition in `unofficial/<family>.json` (official entries in
+`editions.mjs` win on a clash), save the source once into the research cache as
+`<cache>/unofficial/<edition-id>/source.json` and `source.txt`, then:
+
+    node scripts/historical/extract-unofficial-lineup.mjs <edition-id>
+
+`source.json` names the source (`kind`: fan_timetable, press, wikipedia,
+social, poster; `url`, `title`, `publisher`, `published`, `fetchedAt`,
+`fetchedVia`, `scope` full or partial) and its `format`: `clashfinder` parses
+the line-up view (`clashfinder.com/m/<event>/`, never a `?user=` selection);
+`rows` reads `rows.tsv` beside it (artist, day, stage), listed by hand from the
+text, with `days` giving the words the source prints for each day. Every
+billing, printed day and stage must appear in the saved text; the dates come
+from the census's dated run for that year; day numbers count over that whole
+run, and its first or last day may be empty (an arrival or departure day). A
+festival held over several weekends (census dates `W1 a..b; W2 c..d`) runs
+over each weekend's days only, numbered on across the weekends, and its
+registry entry carries `dayLabels` ("Weekend 1 · Friday", ...) for the days it
+keeps; a single run carries none. A
+day the festival cancelled goes in the registry's `cancelledDays` (date,
+weekday, reason, a quote and its source, the article saved as
+`cancelled-<date>.txt` beside the lineup source): it is left out of the
+edition, every billing on it is dropped, and the app says so. An act the
+source prints two ways that read as one name keeps its first spelling (the
+ledger's `spellings`). The ledger keeps the text's hash,
+and the app shows "unofficial, from <source>" wherever the year appears, with
+a link to the source.
+
+## Live 2026 datasets (method `live_dataset`)
+
+A 2026 festival that is over already has its finished lineup and set times in
+the app: `data/festivals/<id>.js`, or `data.jsx` for the festivals still
+defined there. That live dataset was read off the festival's own schedule
+while it was current, and each one names its sources in its own `SOURCE`
+comments. Method `live_dataset` copies it into the library as that year's
+edition, instead of waiting for an archived page; nothing in the live data,
+the app or the live 2026 view changes.
+
+Register the edition in `editions.mjs` under the library's own id and family
+(`edc-las-vegas-2026`, festivalId `edc-lv`) with `method: "live_dataset"`,
+`dataset` naming the live registry id it is derived from (`edc-lv-2026`), the
+live registry's dates and timezone, `rolloverHour: 8` and, for a festival held
+over several weekends, `dayLabels` ("Weekend 1 · Friday", ...). Then:
+
+    node scripts/historical/extract-live-dataset.mjs <edition-id>
+    node scripts/historical/build-editions.mjs
+
+`extract-live-dataset.mjs` reads the dataset through
+`scripts/lib/load-registry.mjs` (`live-dataset.mjs` holds the rules) and
+writes the sheet, the ledger and the edition's line in `expected-counts.json`.
+It refuses a dataset whose schedule is not final (`scheduleTBA`,
+`setTimesProvisional`) and a registry entry whose dates, labels or timezone
+are not the live registry's. The rules are the app's own:
+
+- Days are the registry's `dayDates`. A festival held over two weekends
+  (`weekendStartMs`) repeats its days for each later weekend, shifted as
+  `festivalWeekendShifts` shifts them, numbered on across the weekends; an act
+  plays a weekend when `actPlaysWeekend` says so.
+- Stage names are the ones the app prints; billings and times are exactly the
+  dataset's, festival-local, with an hour before 08:00 on the night before
+  (the app's night rule, hence `rolloverHour: 8`).
+- An act the app shows with no time (no start, or a time the dataset marks
+  unresolved) is not a set: the edition lists it under
+  `provenance.unconfirmed` with the reason, never with an invented time.
+- The library's drop rules still apply (a Bonus Tracks stage, Silent Disco,
+  an unnamed slot), each dropped row recorded in the ledger as usual.
+
+The edition's provenance names the dataset (`dataset.registryId`,
+`dataset.file`, the hash of the derived rows), the registry's
+`scheduleSource` / `lineupSource` and each act's `scheduleSources` as data,
+and the dataset's own source notes verbatim (`sourceComments`: a module's
+`// SOURCE` blocks, or the comment block above a `data.jsx` artists list and
+its `SCHEDULE` block's `// source:` lines). It carries no `official` claim and
+no notes; whether a source was official is the dataset's own word, kept as it
+says it.
+
+**Exactness.** The verify gate re-derives every `live_dataset` edition from
+the live dataset as it is today (extract and build in memory) and fails on any
+difference in the registry entry, sheet, ledger, edition file or locked
+counts: an act, stage, day, time or source note changed on either side.
+While the live dataset is still in the app, the artist registry
+(`scripts/build-artist-registry.mjs`) credits its rows as live rows and skips
+the edition, so no set is credited twice; once the dataset leaves the app the
+edition takes over.
+That re-derivation replaces the archived lineup check the gate asks of other
+2026 editions (section 2b). If the live dataset is corrected later, rerun the
+extractor and the build; the gate says so until you do.
+
 ## Rules the gate enforces
 
 - An edition is identified by what its page prints (weekday + date), never by
@@ -1007,7 +1106,8 @@ Then, for any path:
   (`dropped`). Rules and the activity list live in
   `scripts/historical/editions.mjs`. Kids-stage acts are billed acts and stay (including the named
   "SPECIAL GUEST: THE HAPPINESS CLUB").
-- A `lineup_only` edition comes from an official lineup page and carries no
+- A `lineup_only` edition comes from an official lineup page, or from a named
+  unofficial source (above), and carries no
   sets and no times. An artist's day and stage appear only where that page
   printed them (By Day / By Stage tabs), joined only when unambiguous; every
   disagreement between the tabs is listed in the ledger's `crossTab`.
@@ -1038,7 +1138,7 @@ ship it.
 | `evidence_url`, `evidence_kind` | the one source for that year's state: `official` (festival or promoter page, live or archived), `press` (dated article), `wikipedia` (edition table; lifecycle only), `research_receipt` (the archived official page or graphic an earlier lineup gather already read) |
 | `fetched` | the date the source was read, or the Wayback capture timestamp. Never evidence of occurrence |
 | `published` | the source's own date: an article's publication date, a Wayback copy's capture date (matches the URL), or a Wikipedia revision's own edit timestamp (`YYYY-MM-DDTHH:MM:SSZ rev N`, never the day it was read); blank when the source has none |
-| `held_*` | what this repo already holds for that year: the edition id in `editions/`, its set count, sets with a start time, and stages with a map pin. `current-2026-dataset` marks a live 2026 lineup in `data/festivals/`, not counted here |
+| `held_*` | what this repo already holds for that year: the edition id in `editions/`, its set count, sets with a start time, and stages with a map pin. `current-2026-dataset` marks a live 2026 lineup in `data/festivals/` or `data.jsx`, not counted here; once that festival is over and its dataset is copied in as a `live_dataset` edition, the row names that edition and its counts instead (stage pins stay 0: the edition carries none) |
 
 Lifecycle and held data are **separate measures**. A row can be `occurred`
 with nothing held (the backfill queue) or hold data while its lifecycle says

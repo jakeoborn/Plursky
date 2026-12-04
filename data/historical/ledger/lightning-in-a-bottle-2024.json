@@ -1,0 +1,37 @@
+{
+  "id": "lightning-in-a-bottle-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "variety.com",
+    "url": "https://variety.com/2024/music/news/lightning-in-a-bottle-2024-lineup-labrinth-james-blake-1235879740/",
+    "title": "Lightning in a Bottle Festival 2024: James Blake, M.I.A., Labrinth, Bomba Estéreo and More",
+    "publisher": "Variety",
+    "published": "2024-01-22",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "20ddc464753c4f5d1f9b29cdbf15c24716b6bdff60c084442b285cd216e34e07",
+    "bytes": 2163
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lightning-in-a-bottle",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-05-22..2024-05-27",
+    "evidence": "https://www.edmtunes.com/2024/05/31/event-review-lightning-in-a-bottle-2024/",
+    "published": "2024-05-31"
+  },
+  "note": "The complete music lineup as announced on 22 January 2024, with no days; the community stages announced later and any later changes are not shown. Names are kept as printed (the article spells Barclay Crenshaw as \"Barclay Cresnshaw\" in its list).",
+  "verified": {
+    "billings": 70,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

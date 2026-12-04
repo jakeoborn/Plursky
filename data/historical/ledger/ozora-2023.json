@@ -1,0 +1,37 @@
+{
+  "id": "ozora-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "mixenet.bigxhost.hu",
+    "url": "https://mixenet.bigxhost.hu/egyeb/fesztivalok-2023-idopontok-fellepok-jegyek/",
+    "title": "Fesztiválok 2023: időpontok, fellépők, jegyek",
+    "publisher": "BigX Podcast & Music",
+    "published": "2023-07-25",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "9ceca3bc14eed562031629880a8217d0a02b63fb8393f3e53fdaa6e38afe82c8",
+    "bytes": 883
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "ozora",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-07-31..2023-08-06",
+    "evidence": "https://www.teol.hu/helyi-kek-hirek/2023/08/holttest-ozora-fesztival",
+    "published": "2023-08-08"
+  },
+  "note": "A Hungarian 2023 festival guide's Ozora entry naming 42 acts from the main stage lineup, without days or stages; the text is the search excerpt Exa returned, and the rest of the lineup is not shown.",
+  "verified": {
+    "billings": 42,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

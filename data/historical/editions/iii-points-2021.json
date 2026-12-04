@@ -1,0 +1,2012 @@
+{
+ "id": "iii-points-2021",
+ "festivalId": "iii-points",
+ "name": "III Points 2021",
+ "year": 2021,
+ "timezone": "America/New_York",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "days": [
+  {
+   "day": 1,
+   "date": "2021-10-22",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2021-10-23",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "iii-points-2021:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
+   "performers": [
+    "the-strokes"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:khruangbin",
+   "name": "Khruangbin",
+   "key": "khruangbin",
+   "performers": [
+    "khruangbin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:jamie-xx",
+   "name": "Jamie xx",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:patrick-topping",
+   "name": "Patrick Topping",
+   "key": "patrick-topping",
+   "performers": [
+    "patrick-topping"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:devendra-banhart",
+   "name": "Devendra Banhart",
+   "key": "devendra-banhart",
+   "performers": [
+    "devendra-banhart"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:moses-sumney",
+   "name": "Moses Sumney",
+   "key": "moses-sumney",
+   "performers": [
+    "moses-sumney"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:romy",
+   "name": "Romy",
+   "key": "romy",
+   "performers": [
+    "romy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:whomadewho",
+   "name": "WhoMadeWho",
+   "key": "whomadewho",
+   "performers": [
+    "whomadewho"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:sama-abdulhadi",
+   "name": "Sama' Abdulhadi",
+   "key": "sama-abdulhadi",
+   "performers": [
+    "sama-abdulhadi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:acid-pauli",
+   "name": "Acid Pauli",
+   "key": "acid-pauli",
+   "performers": [
+    "acid-pauli"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:mano-le-tough",
+   "name": "Mano Le Tough",
+   "key": "mano-le-tough",
+   "performers": [
+    "mano-le-tough"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:kelly-lee-owens",
+   "name": "Kelly Lee Owens",
+   "key": "kelly-lee-owens",
+   "performers": [
+    "kelly-lee-owens"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:boy-harsher",
+   "name": "Boy Harsher",
+   "key": "boy-harsher",
+   "performers": [
+    "boy-harsher"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:cristoph",
+   "name": "Cristoph",
+   "key": "cristoph",
+   "performers": [
+    "cristoph"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:william-basinski",
+   "name": "William Basinski",
+   "key": "william-basinski",
+   "performers": [
+    "william-basinski"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:yves-tumor",
+   "name": "Yves Tumor",
+   "key": "yves-tumor",
+   "performers": [
+    "yves-tumor"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:danny-daze",
+   "name": "Danny Daze",
+   "key": "danny-daze",
+   "performers": [
+    "danny-daze"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:phoenicia",
+   "name": "Phoenicia",
+   "key": "phoenicia",
+   "performers": [
+    "phoenicia"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ela-minus",
+   "name": "Ela Minus",
+   "key": "ela-minus",
+   "performers": [
+    "ela-minus"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:vegyn",
+   "name": "Vegyn",
+   "key": "vegyn",
+   "performers": [
+    "vegyn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:gerd-janson",
+   "name": "Gerd Janson",
+   "key": "gerd-janson",
+   "performers": [
+    "gerd-janson"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:mount-kimbie",
+   "name": "Mount Kimbie",
+   "key": "mount-kimbie",
+   "performers": [
+    "mount-kimbie"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:objekt",
+   "name": "Objekt",
+   "key": "objekt",
+   "performers": [
+    "objekt"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:park-hye-jin",
+   "name": "Park Hye Jin",
+   "key": "park-hye-jin",
+   "performers": [
+    "park-hye-jin"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:george-clanton",
+   "name": "George Clanton",
+   "key": "george-clanton",
+   "performers": [
+    "george-clanton"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ian-isiah",
+   "name": "Ian Isiah",
+   "key": "ian-isiah",
+   "performers": [
+    "ian-isiah"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:eartheater",
+   "name": "Eartheater",
+   "key": "eartheater",
+   "performers": [
+    "eartheater"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:maye",
+   "name": "maye",
+   "key": "maye",
+   "performers": [
+    "maye"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:nick-leon",
+   "name": "Nick León",
+   "key": "nick-leon",
+   "performers": [
+    "nick-leon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:jaialai",
+   "name": "Jaialai",
+   "key": "jaialai",
+   "performers": [
+    "jaialai"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:will-buck",
+   "name": "Will Buck",
+   "key": "will-buck",
+   "performers": [
+    "will-buck"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:felipe-gordon",
+   "name": "Felipe Gordon",
+   "key": "felipe-gordon",
+   "performers": [
+    "felipe-gordon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:tara-long",
+   "name": "Tara Long",
+   "key": "tara-long",
+   "performers": [
+    "tara-long"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ms-mada",
+   "name": "Ms. Mada",
+   "key": "ms-mada",
+   "performers": [
+    "ms-mada"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:twelve-len",
+   "name": "Twelve'Len",
+   "key": "twelve-len",
+   "performers": [
+    "twelve-len"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:donzii",
+   "name": "Donzii",
+   "key": "donzii",
+   "performers": [
+    "donzii"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:bear",
+   "name": "Bear",
+   "key": "bear",
+   "performers": [
+    "bear"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:danyelino",
+   "name": "Danyelino",
+   "key": "danyelino",
+   "performers": [
+    "danyelino"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:tama-gucci",
+   "name": "Tama Gucci",
+   "key": "tama-gucci",
+   "performers": [
+    "tama-gucci"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:sister-system",
+   "name": "Sister System",
+   "key": "sister-system",
+   "performers": [
+    "sister-system"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:monoky",
+   "name": "Monoky",
+   "key": "monoky",
+   "performers": [
+    "monoky"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:malone",
+   "name": "Malóne",
+   "key": "malone",
+   "performers": [
+    "malone"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:bakke",
+   "name": "Bakke",
+   "key": "bakke",
+   "performers": [
+    "bakke"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:terence-tabeau",
+   "name": "Terence Tabeau",
+   "key": "terence-tabeau",
+   "performers": [
+    "terence-tabeau"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:djembe",
+   "name": "Djembe",
+   "key": "djembe",
+   "performers": [
+    "djembe"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:byrdipop",
+   "name": "Byrdipop",
+   "key": "byrdipop",
+   "performers": [
+    "byrdipop"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:rick-moon",
+   "name": "Rick Moon",
+   "key": "rick-moon",
+   "performers": [
+    "rick-moon"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ghost-flower",
+   "name": "Ghost Flower",
+   "key": "ghost-flower",
+   "performers": [
+    "ghost-flower"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:virgo",
+   "name": "Virgo",
+   "key": "virgo",
+   "performers": [
+    "virgo"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ultrathem",
+   "name": "Ultrathem",
+   "key": "ultrathem",
+   "performers": [
+    "ultrathem"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:get-face",
+   "name": "Get Face",
+   "key": "get-face",
+   "performers": [
+    "get-face"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:lilith",
+   "name": "Lilith",
+   "key": "lilith",
+   "performers": [
+    "lilith"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:coffintexts",
+   "name": "Coffintexts",
+   "key": "coffintexts",
+   "performers": [
+    "coffintexts"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:sohn-jamal",
+   "name": "Sohn Jamal",
+   "key": "sohn-jamal",
+   "performers": [
+    "sohn-jamal"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:patrick-walsh",
+   "name": "Patrick Walsh",
+   "key": "patrick-walsh",
+   "performers": [
+    "patrick-walsh"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:laura-of-miami",
+   "name": "Laura of Miami",
+   "key": "laura-of-miami",
+   "performers": [
+    "laura-of-miami"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:jason-rault",
+   "name": "Jason Rault",
+   "key": "jason-rault",
+   "performers": [
+    "jason-rault"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:dj-ray",
+   "name": "DJ Ray",
+   "key": "dj-ray",
+   "performers": [
+    "dj-ray"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:artime",
+   "name": "Artime",
+   "key": "artime",
+   "performers": [
+    "artime"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:m-o-n-r-o-e",
+   "name": "m.O.N.R.O.E",
+   "key": "m-o-n-r-o-e",
+   "performers": [
+    "m-o-n-r-o-e"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:generous-b",
+   "name": "Generous B",
+   "key": "generous-b",
+   "performers": [
+    "generous-b"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:basti",
+   "name": "Basti",
+   "key": "basti",
+   "performers": [
+    "basti"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ennio-skoto",
+   "name": "Ennio Skoto",
+   "key": "ennio-skoto",
+   "performers": [
+    "ennio-skoto"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:roiju",
+   "name": "Roiju",
+   "key": "roiju",
+   "performers": [
+    "roiju"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:radar",
+   "name": "Radar",
+   "key": "radar",
+   "performers": [
+    "radar"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:bort",
+   "name": "Bort",
+   "key": "bort",
+   "performers": [
+    "bort"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:chris-hurst",
+   "name": "Chris Hurst",
+   "key": "chris-hurst",
+   "performers": [
+    "chris-hurst"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ackdaddy",
+   "name": "Ackdaddy",
+   "key": "ackdaddy",
+   "performers": [
+    "ackdaddy"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:dza",
+   "name": "DZA",
+   "key": "dza",
+   "performers": [
+    "dza"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:twyn",
+   "name": "Twyn",
+   "key": "twyn",
+   "performers": [
+    "twyn"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:tidur",
+   "name": "Tidur",
+   "key": "tidur",
+   "performers": [
+    "tidur"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:le-poodle",
+   "name": "Le Poodle",
+   "key": "le-poodle",
+   "performers": [
+    "le-poodle"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:souls-departed",
+   "name": "Souls Departed",
+   "key": "souls-departed",
+   "performers": [
+    "souls-departed"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:june-arc-orphenage",
+   "name": "June Arc Orphenage",
+   "key": "june-arc-orphenage",
+   "performers": [
+    "june-arc-orphenage"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:nadhi",
+   "name": "Nadhi",
+   "key": "nadhi",
+   "performers": [
+    "nadhi"
+   ],
+   "appearances": [
+    {
+     "day": 1
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:wu-tang-clan",
+   "name": "Wu-Tang Clan",
+   "key": "wu-tang-clan",
+   "performers": [
+    "wu-tang-clan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:rufus-du-sol",
+   "name": "RÜFÜS DU SOL",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:zhu",
+   "name": "Zhu",
+   "key": "zhu",
+   "performers": [
+    "zhu"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:three-6-mafia",
+   "name": "Three 6 Mafia",
+   "key": "three-6-mafia",
+   "performers": [
+    "three-6-mafia"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:thundercat",
+   "name": "Thundercat",
+   "key": "thundercat",
+   "performers": [
+    "thundercat"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:keinemusik",
+   "name": "Keinemusik",
+   "key": "keinemusik",
+   "performers": [
+    "keinemusik"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:marc-rebillet",
+   "name": "Marc Rebillet",
+   "key": "marc-rebillet",
+   "performers": [
+    "marc-rebillet"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:slowthai",
+   "name": "slowthai",
+   "key": "slowthai",
+   "performers": [
+    "slowthai"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:virgil-abloh",
+   "name": "Virgil Abloh",
+   "key": "virgil-abloh",
+   "performers": [
+    "virgil-abloh"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:channel-tres",
+   "name": "Channel Tres",
+   "key": "channel-tres",
+   "performers": [
+    "channel-tres"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:michael-bibi",
+   "name": "Michael Bibi",
+   "key": "michael-bibi",
+   "performers": [
+    "michael-bibi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:washed-out",
+   "name": "Washed Out",
+   "key": "washed-out",
+   "performers": [
+    "washed-out"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:crumb",
+   "name": "Crumb",
+   "key": "crumb",
+   "performers": [
+    "crumb"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:alex-g",
+   "name": "Alex G",
+   "key": "alex-g",
+   "performers": [
+    "alex-g"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:nicola-cruz",
+   "name": "Nicola Cruz",
+   "key": "nicola-cruz",
+   "performers": [
+    "nicola-cruz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:fjaak",
+   "name": "FJAAK",
+   "key": "fjaak",
+   "performers": [
+    "fjaak"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:gabriel-garzon-montano",
+   "name": "Gabriel Garzón‐Montano",
+   "key": "gabriel-garzon-montano",
+   "performers": [
+    "gabriel-garzon-montano"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:special-request",
+   "name": "Special Request",
+   "key": "special-request",
+   "performers": [
+    "special-request"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:acemoma",
+   "name": "AceMoMa",
+   "key": "acemoma",
+   "performers": [
+    "acemoma"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:jacques-greene",
+   "name": "Jacques Greene",
+   "key": "jacques-greene",
+   "performers": [
+    "jacques-greene"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:buscabulla",
+   "name": "Buscabulla",
+   "key": "buscabulla",
+   "performers": [
+    "buscabulla"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:moscoman",
+   "name": "Moscoman",
+   "key": "moscoman",
+   "performers": [
+    "moscoman"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:manfredas",
+   "name": "Manfredas",
+   "key": "manfredas",
+   "performers": [
+    "manfredas"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:partiboi69",
+   "name": "Partiboi69",
+   "key": "partiboi69",
+   "performers": [
+    "partiboi69"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:john-tejada",
+   "name": "John Tejada",
+   "key": "john-tejada",
+   "performers": [
+    "john-tejada"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:zenker-brothers",
+   "name": "Zenker Brothers",
+   "key": "zenker-brothers",
+   "performers": [
+    "zenker-brothers"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:prospa",
+   "name": "Prospa",
+   "key": "prospa",
+   "performers": [
+    "prospa"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:layla-benitez",
+   "name": "Layla Benitez",
+   "key": "layla-benitez",
+   "performers": [
+    "layla-benitez"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:seeyousoon",
+   "name": "seeyousoon",
+   "key": "seeyousoon",
+   "performers": [
+    "seeyousoon"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:natalia-roth",
+   "name": "Natalia Roth",
+   "key": "natalia-roth",
+   "performers": [
+    "natalia-roth"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:invt",
+   "name": "INVT",
+   "key": "invt",
+   "performers": [
+    "invt"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:mustard-service",
+   "name": "Mustard Service",
+   "key": "mustard-service",
+   "performers": [
+    "mustard-service"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:richie-hell",
+   "name": "Richie Hell",
+   "key": "richie-hell",
+   "performers": [
+    "richie-hell"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:nicholas-g-padilla",
+   "name": "Nicholas G. Padilla",
+   "key": "nicholas-g-padilla",
+   "performers": [
+    "nicholas-g-padilla"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:butterfly-snapple",
+   "name": "Butterfly Snapple",
+   "key": "butterfly-snapple",
+   "performers": [
+    "butterfly-snapple"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ashley-venom",
+   "name": "Ashley Venom",
+   "key": "ashley-venom",
+   "performers": [
+    "ashley-venom"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:fiin",
+   "name": "Fiin",
+   "key": "fiin",
+   "performers": [
+    "fiin"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:las-nubes",
+   "name": "Las Nubes",
+   "key": "las-nubes",
+   "performers": [
+    "las-nubes"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:jonny-from-space",
+   "name": "Jonny From Space",
+   "key": "jonny-from-space",
+   "performers": [
+    "jonny-from-space"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:thunderpony",
+   "name": "Thunderpony",
+   "key": "thunderpony",
+   "performers": [
+    "thunderpony"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:adam-at-the-door",
+   "name": "Adam At The Door",
+   "key": "adam-at-the-door",
+   "performers": [
+    "adam-at-the-door"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:plastic-pinks",
+   "name": "Plastic Pinks",
+   "key": "plastic-pinks",
+   "performers": [
+    "plastic-pinks"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:rick-guerre",
+   "name": "Rick Guerre",
+   "key": "rick-guerre",
+   "performers": [
+    "rick-guerre"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:brother-dan",
+   "name": "Brother Dan",
+   "key": "brother-dan",
+   "performers": [
+    "brother-dan"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:bitter-babe",
+   "name": "Bitter Babe",
+   "key": "bitter-babe",
+   "performers": [
+    "bitter-babe"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:lazaro-casanova",
+   "name": "Lazaro Casanova",
+   "key": "lazaro-casanova",
+   "performers": [
+    "lazaro-casanova"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:palomino-blond",
+   "name": "Palomino Blond",
+   "key": "palomino-blond",
+   "performers": [
+    "palomino-blond"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:andres-line",
+   "name": "Andres Line",
+   "key": "andres-line",
+   "performers": [
+    "andres-line"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:holly-hunt",
+   "name": "Holly Hunt",
+   "key": "holly-hunt",
+   "performers": [
+    "holly-hunt"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:diego-andres",
+   "name": "Diego Andres",
+   "key": "diego-andres",
+   "performers": [
+    "diego-andres"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:sel-6",
+   "name": "Sel.6",
+   "key": "sel-6",
+   "performers": [
+    "sel-6"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:monterrey",
+   "name": "Monterrey",
+   "key": "monterrey",
+   "performers": [
+    "monterrey"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:pressure-point",
+   "name": "Pressure Point",
+   "key": "pressure-point",
+   "performers": [
+    "pressure-point"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:haute-tension",
+   "name": "Haute Tension",
+   "key": "haute-tension",
+   "performers": [
+    "haute-tension"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:taimur",
+   "name": "Taimur",
+   "key": "taimur",
+   "performers": [
+    "taimur"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:true-vine",
+   "name": "True Vine",
+   "key": "true-vine",
+   "performers": [
+    "true-vine"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:dude-skywalker",
+   "name": "Dude Skywalker",
+   "key": "dude-skywalker",
+   "performers": [
+    "dude-skywalker"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:maccabi",
+   "name": "Maccabi",
+   "key": "maccabi",
+   "performers": [
+    "maccabi"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:discosexo",
+   "name": "Discosexo",
+   "key": "discosexo",
+   "performers": [
+    "discosexo"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:daisy-cutter",
+   "name": "Daisy Cutter",
+   "key": "daisy-cutter",
+   "performers": [
+    "daisy-cutter"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:daizy",
+   "name": "Daizy",
+   "key": "daizy",
+   "performers": [
+    "daizy"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:yung-algebra",
+   "name": "Yung Algebra",
+   "key": "yung-algebra",
+   "performers": [
+    "yung-algebra"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:pablo-arrangoiz",
+   "name": "Pablo Arrangoiz",
+   "key": "pablo-arrangoiz",
+   "performers": [
+    "pablo-arrangoiz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:differ",
+   "name": "Differ",
+   "key": "differ",
+   "performers": [
+    "differ"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:gad",
+   "name": "Gad",
+   "key": "gad",
+   "performers": [
+    "gad"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:bed-scene",
+   "name": "Bed Scene",
+   "key": "bed-scene",
+   "performers": [
+    "bed-scene"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:jbz",
+   "name": "JBZ",
+   "key": "jbz",
+   "performers": [
+    "jbz"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:chaos",
+   "name": "Chaos",
+   "key": "chaos",
+   "performers": [
+    "chaos"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:rubio",
+   "name": "Rubio",
+   "key": "rubio",
+   "performers": [
+    "rubio"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:ahamed",
+   "name": "Ahamed",
+   "key": "ahamed",
+   "performers": [
+    "ahamed"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  },
+  {
+   "id": "iii-points-2021:realliveanimals",
+   "name": "RealLiveAnimals",
+   "key": "realliveanimals",
+   "performers": [
+    "realliveanimals"
+   ],
+   "appearances": [
+    {
+     "day": 2
+    }
+   ]
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "jambase.com",
+   "url": "https://www.jambase.com/festival/iii-points-2021",
+   "title": "III Points 2021 Lineup - Oct 22 - 23, 2021",
+   "publisher": "JamBase",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "6b5076f0dec164ff21fce7113161e66b89ba16b751c208170d71811c5d525eff",
+   "bytes": 2577
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.jambase.com/festival/iii-points-2021",
+    "fetchedAt": "2026-12-02",
+    "sha256": "6b5076f0dec164ff21fce7113161e66b89ba16b751c208170d71811c5d525eff"
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "bumbershoot-2017",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/bumbershoot-2017",
+    "title": "Bumbershoot 2017 Lineup - Sep 1 - 3, 2017",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "6324d5ea8e3446d61f49a53f1c0d52777dbe55b3db4d858f0e842d54f08ca71a",
+    "bytes": 1747
+  },
+  "printed": {
+    "days": {
+      "1": "Sep 1, 2017",
+      "2": "Sep 2, 2017",
+      "3": "Sep 3, 2017"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bumbershoot",
+    "year": 2017,
+    "lifecycle": "occurred",
+    "dates": "2017-09-01..2017-09-03",
+    "evidence": "https://seattleite.com/2017/09/08/bumbershoot-2017-concluding-thoughts/",
+    "published": "2017-09-08"
+  },
+  "note": "JamBase's festival listing page, music lineup by day; no publication date. Comedy and the silent disco are not listed.",
+  "verified": {
+    "billings": 89,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

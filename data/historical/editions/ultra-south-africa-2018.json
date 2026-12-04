@@ -1,0 +1,604 @@
+{
+ "id": "ultra-south-africa-2018",
+ "festivalId": "ultra-south-africa",
+ "name": "Ultra South Africa 2018",
+ "year": 2018,
+ "timezone": "Africa/Johannesburg",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2018-02-10",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [],
+ "artists": [
+  {
+   "id": "ultra-south-africa-2018:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:timo-odv",
+   "name": "Timo ODV",
+   "key": "timo-odv",
+   "performers": [
+    "timo-odv"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:sketchy-bongo",
+   "name": "Sketchy Bongo",
+   "key": "sketchy-bongo",
+   "performers": [
+    "sketchy-bongo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:crazy-white-boy",
+   "name": "Crazy White Boy",
+   "key": "crazy-white-boy",
+   "performers": [
+    "crazy-white-boy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:good-luck",
+   "name": "Good Luck",
+   "key": "good-luck",
+   "performers": [
+    "good-luck"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:fresh",
+   "name": "Fresh",
+   "key": "fresh",
+   "performers": [
+    "fresh"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:euphonik",
+   "name": "Euphonik",
+   "key": "euphonik",
+   "performers": [
+    "euphonik"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:shimza",
+   "name": "Shimza",
+   "key": "shimza",
+   "performers": [
+    "shimza"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:da-capo",
+   "name": "Da Capo",
+   "key": "da-capo",
+   "performers": [
+    "da-capo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:kyle-watson",
+   "name": "Kyle Watson",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:axwell-ingrosso",
+   "name": "Axwell /\\ Ingrosso",
+   "key": "axwell-ingrosso",
+   "performers": [
+    "axwell-ingrosso"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:malaa",
+   "name": "Malaa",
+   "key": "malaa",
+   "performers": [
+    "malaa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:abby-nurock",
+   "name": "Abby Nurock",
+   "key": "abby-nurock",
+   "performers": [
+    "abby-nurock"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:aux-gawd",
+   "name": "Aux Gawd",
+   "key": "aux-gawd",
+   "performers": [
+    "aux-gawd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:bhavs",
+   "name": "Bhavs",
+   "key": "bhavs",
+   "performers": [
+    "bhavs"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:bhibo",
+   "name": "Bhibo",
+   "key": "bhibo",
+   "performers": [
+    "bhibo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:bruce-loko",
+   "name": "Bruce Loko",
+   "key": "bruce-loko",
+   "performers": [
+    "bruce-loko"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:chrizz-beats",
+   "name": "Chrizz Beats",
+   "key": "chrizz-beats",
+   "performers": [
+    "chrizz-beats"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:chuck-tailored",
+   "name": "Chuck Tailored",
+   "key": "chuck-tailored",
+   "performers": [
+    "chuck-tailored"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:chunda-munki",
+   "name": "Chunda Munki",
+   "key": "chunda-munki",
+   "performers": [
+    "chunda-munki"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:da-lootz",
+   "name": "Da Lootz",
+   "key": "da-lootz",
+   "performers": [
+    "da-lootz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:das-kapital",
+   "name": "Das Kapital",
+   "key": "das-kapital",
+   "performers": [
+    "das-kapital"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:dbn-gogo",
+   "name": "DBN GoGO",
+   "key": "dbn-gogo",
+   "performers": [
+    "dbn-gogo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:dean-fuel",
+   "name": "Dean FUEL",
+   "key": "dean-fuel",
+   "performers": [
+    "dean-fuel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:dirty-skittlez",
+   "name": "Dirty Skittlez",
+   "key": "dirty-skittlez",
+   "performers": [
+    "dirty-skittlez"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:dj-azhul",
+   "name": "DJ Azhul",
+   "key": "dj-azhul",
+   "performers": [
+    "dj-azhul"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:dj-double-d",
+   "name": "DJ Double D",
+   "key": "dj-double-d",
+   "performers": [
+    "dj-double-d"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:dogstarr",
+   "name": "Dogstarr",
+   "key": "dogstarr",
+   "performers": [
+    "dogstarr"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:feu",
+   "name": "FeU",
+   "key": "feu",
+   "performers": [
+    "feu"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:gil-glaze",
+   "name": "Gil Glaze",
+   "key": "gil-glaze",
+   "performers": [
+    "gil-glaze"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:gina-jeanz",
+   "name": "Gina Jeanz",
+   "key": "gina-jeanz",
+   "performers": [
+    "gina-jeanz"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:guy-herman",
+   "name": "Guy Herman",
+   "key": "guy-herman",
+   "performers": [
+    "guy-herman"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:hannibal",
+   "name": "Hannibal",
+   "key": "hannibal",
+   "performers": [
+    "hannibal"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:ivan-turanjanin",
+   "name": "Ivan Turanjanin",
+   "key": "ivan-turanjanin",
+   "performers": [
+    "ivan-turanjanin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:jnn-kpn",
+   "name": "Jnn Kpn",
+   "key": "jnn-kpn",
+   "performers": [
+    "jnn-kpn"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:kanan-k7",
+   "name": "Kanan K7",
+   "key": "kanan-k7",
+   "performers": [
+    "kanan-k7"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:k-yeezi",
+   "name": "K Yeezi",
+   "key": "k-yeezi",
+   "performers": [
+    "k-yeezi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:kyle-cassim",
+   "name": "Kyle Cassim",
+   "key": "kyle-cassim",
+   "performers": [
+    "kyle-cassim"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:kyle-worde",
+   "name": "Kyle Worde",
+   "key": "kyle-worde",
+   "performers": [
+    "kyle-worde"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:lea",
+   "name": "Lea",
+   "key": "lea",
+   "performers": [
+    "lea"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:maphorisa",
+   "name": "Maphorisa",
+   "key": "maphorisa",
+   "performers": [
+    "maphorisa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:no-method",
+   "name": "No Method",
+   "key": "no-method",
+   "performers": [
+    "no-method"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:pascal-and-pearce",
+   "name": "Pascal & Pearce",
+   "key": "pascal-and-pearce",
+   "performers": [
+    "pascal-and-pearce"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:ricardo-da-costa",
+   "name": "Ricardo Da Costa",
+   "key": "ricardo-da-costa",
+   "performers": [
+    "ricardo-da-costa"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:rickay",
+   "name": "Rickay",
+   "key": "rickay",
+   "performers": [
+    "rickay"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:sam-world",
+   "name": "Sam World",
+   "key": "sam-world",
+   "performers": [
+    "sam-world"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:sho-madjozi",
+   "name": "Sho Madjozi",
+   "key": "sho-madjozi",
+   "performers": [
+    "sho-madjozi"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:sonic-bloom-and-venture",
+   "name": "Sonic Bloom & Venture",
+   "key": "sonic-bloom-and-venture",
+   "performers": [
+    "sonic-bloom-and-venture"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:strange-loving",
+   "name": "Strange Loving",
+   "key": "strange-loving",
+   "performers": [
+    "strange-loving"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:step-brothers",
+   "name": "Step Brothers",
+   "key": "step-brothers",
+   "performers": [
+    "step-brothers"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:thor-rixon-live",
+   "name": "Thor Rixon Live",
+   "key": "thor-rixon-live",
+   "performers": [
+    "thor-rixon-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:venom",
+   "name": "Venom",
+   "key": "venom",
+   "performers": [
+    "venom"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:vimo",
+   "name": "Vimo",
+   "key": "vimo",
+   "performers": [
+    "vimo"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:vin-groovin",
+   "name": "Vin Groovin",
+   "key": "vin-groovin",
+   "performers": [
+    "vin-groovin"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:vj-jonno",
+   "name": "Vj Jonno",
+   "key": "vj-jonno",
+   "performers": [
+    "vj-jonno"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2018:vj-vybez",
+   "name": "Vj Vybez",
+   "key": "vj-vybez",
+   "performers": [
+    "vj-vybez"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "samusicmag.co.za",
+   "url": "https://samusicmag.co.za/2017/12/dj-eats-everything-added-to-the-ultra-sa-2018-artist-line-up/",
+   "title": "DJ Eats Everything Added To The Ultra SA 2018 Artist Line-Up",
+   "publisher": "SA Music Magazine",
+   "published": "2017-12-11",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "full",
+   "sha256": "1e7e4a59396efaed2fd8c440f95bab3a8ae2187146e1a6c3d1069c60116c9970",
+   "bytes": 1885
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://samusicmag.co.za/2017/12/dj-eats-everything-added-to-the-ultra-sa-2018-artist-line-up/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "1e7e4a59396efaed2fd8c440f95bab3a8ae2187146e1a6c3d1069c60116c9970"
+   }
+  ]
+ }
+}

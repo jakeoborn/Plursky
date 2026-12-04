@@ -1,0 +1,37 @@
+{
+  "id": "bass-coast-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "ra.co",
+    "url": "https://ra.co/news/19755",
+    "title": "Goth-Trad headlines Bass Coast 2013",
+    "publisher": "Resident Advisor",
+    "published": "2013-05-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "e71d2e785379e86d48450aedbe78a718bb1547ed7471cc55e721dcac311c4f2c",
+    "bytes": 512
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-08-02..2013-08-05",
+    "evidence": "https://vancouversun.com/entertainment/music/squamishs-andrea-graham-turns-up-the-volume-on-bcs-electronic-underground-with-video",
+    "published": "2013-08-20"
+  },
+  "note": "Resident Advisor's news item on the lineup announcement, with the festival's event listing attached; the listing names 36 billings (Little Dinosaur twice, kept once) with no days or stages, so the edition is undated. It is likely not the whole lineup (the article names the festival organizer, The Librarian, who is not in the listing), so the scope is partial. JETS is Jimmy Edgar and Machinedrum's joint set and is kept as printed.",
+  "verified": {
+    "billings": 35,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

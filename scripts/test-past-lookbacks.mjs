@@ -39,8 +39,21 @@ const H = p => JSON.parse(readFileSync(join(ROOT, "data/historical", p), "utf8")
 // What a look-back may claim about its source, stated here and not read from
 // the generator: a Wayback capture is "archived"; an official_sources edition
 // can date from a re-hosted graphic's publish date, so it says "latest source".
-const wording = ed => ed.provenance?.extractionMethod === "official_sources"
+// An unofficial lineup (a fan-made timetable, an article) was read, not archived.
+const wording = ed => ed.provenance?.unofficial ? { page: "Unofficial source read", app: "source read" }
+  : ed.provenance?.extractionMethod === "official_sources"
   ? { page: "Latest official source", app: "latest source" } : { page: "Official source archived", app: "source archived" };
+// A live_dataset edition is the schedule the app itself showed during the
+// festival: it was read, not archived, and its source may be a third-party
+// site. Its read date can be a whole day or only a month ("May 2026").
+const live = ed => ed.provenance?.extractionMethod === "live_dataset" ? (() => {
+  const s = ed.provenance.sources?.scheduleSource || {};
+  let site = ""; try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
+  const at = s.observedAt || "", [y, m, d] = at.split("-").map(Number);
+  const read = /^\d{4}-\d{2}-\d{2}$/.test(at) ? `${MON[m - 1]} ${d}, ${y}` : /^\d{4}-\d{2}$/.test(at) ? `${MON[m - 1]} ${y}` : "";
+  return { official: s.official === true, site, read };
+})() : null;
+const frozenLabel = (ed, year) => { const l = live(ed); return l ? `${year} schedule · ${l.official ? "from the festival's own schedule" : `from ${l.site}, not the festival's own`}` : `Official ${year} schedule · archived`; };
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const dateLabel = iso => { const [y, m, d] = iso.split("-").map(Number); return `${MON[m - 1]} ${d}, ${y}`; };
 const INDEX = H("index.json");
@@ -65,10 +78,24 @@ ok(stubs.length >= 6, `expected the gated stubs in the registry, found ${stubs.l
 ok(qualified.length >= 1, "no gated stub has a past edition in the library; this gate would pass vacuously");
 
 // ── 1. the /f/ pages ──
+let partial = 0;
 for (const f of REG) {
   const id = f.config.id, html = readFileSync(join(ROOT, `f/${id}/index.html`), "utf8");
   const listed = pastEditionsFor(id);
   ok(listed.every(e => e.year < yearOf(id)), `/f/${id}/ lists an edition from its own year or later: ${listed.map(e => e.id).join(", ")}`);
+  // A source that listed only part of the census's run must say so on the
+  // page, read straight from the ledger (not from pastEditionsFor, which is the
+  // code under test): "Jan 11, 2014" alone passes one day off as the whole run.
+  for (const e of listed) {
+    const lf = join(ROOT, "data/historical/ledger", `${e.id}.json`);
+    const empty = existsSync(lf) ? (JSON.parse(readFileSync(lf, "utf8")).emptyDays || []).length : 0;
+    // The past-years row, or the look-back panel's date line when it leads.
+    const li = (new RegExp(`<li><a href="/\\?tab=past&amp;edition=${e.id}">[^\\n]*`).exec(html) || [])[0]
+      || html.split("\n").find(l => l.includes(`chip-past">Past edition</span>${e.name} · `)) || "";
+    const n = H(`editions/${e.id}.json`).days.length, note = `(the source listed ${n} of the ${n + empty} days)`;
+    ok(empty ? li.includes(note) : !li.includes("(the source listed"), `/f/${id}/ ${e.id}: ${empty ? `missing "${note}"` : "claims a partial source with no empty day"}`);
+    if (empty) partial++;
+  }
   const lb = !f.available ? lookBackOf(id) : null;
   const section = (/<section class="lookback"[\s\S]*?<\/section>/.exec(html) || [])[0];
   if (!lb) { ok(!section, `/f/${id}/ has a look-back panel but no qualified past edition`); continue; }
@@ -77,8 +104,11 @@ for (const f of REG) {
   ok(section.includes(`Look back: ${lb.year}</h2>`), `/f/${id}/ look-back is not headed "Look back: ${lb.year}"`);
   ok(section.includes(`<span class="chip chip-past">Past edition</span>${lb.name}`), `/f/${id}/ look-back does not name ${lb.name} as a Past edition`);
   ok(section.includes(`href="/?tab=past&amp;edition=${lb.id}"`), `/f/${id}/ look-back does not link to ${lb.id}`);
-  const lbEd = H(`editions/${lb.id}.json`), src = sourceDate(lbEd), want = src && `${wording(lbEd).page} ${dateLabel(src.date)}.`;
+  const lbEd = H(`editions/${lb.id}.json`), lv = live(lbEd), src = sourceDate(lbEd);
+  const want = lv ? `the schedule Plursky showed during the festival, read from ${lv.official ? "the festival's own schedule" : `${lv.site}, not the festival's own pages`}.`
+    : src && `${wording(lbEd).page} ${dateLabel(src.date)}.`;
   ok(!!want && section.includes(want), `/f/${id}/ look-back does not say "${want}" for its source`);
+  if (lv) ok(!/archived|Official source/.test(section), `/f/${id}/ look-back calls a schedule read during the festival archived or official`);
   ok(lb.completeness === "lineup_only" ? section.includes("Set times not verified for this edition") : section.includes(`${lb.counts.sets} sets on ${lb.counts.stages} stages`),
     `/f/${id}/ look-back misstates what the ${lb.year} record holds`);
   ok(html.indexOf('class="lookback"') < html.indexOf('id="answers-h"'), `/f/${id}/ look-back is not the first thing after the header`);
@@ -179,10 +209,10 @@ try {
     await page.locator("[data-edition-status]").waitFor({ timeout: 10000 });
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
     const status = await page.locator("[data-edition-status]").textContent();
-    const src = sourceDate(ed), want = src && `· ${wording(ed).app} ${dateLabel(src.date)}`;
+    const src = sourceDate(ed), lv = live(ed), want = lv ? lv.read && `· source read ${lv.read}` : src && `· ${wording(ed).app} ${dateLabel(src.date)}`;
     ok(status.startsWith("Past edition · ") && status.includes(String(lb.year)) && !!want && status.endsWith(want),
       `the look-back does not say Past edition, its dates and "${want}": "${status}"`);
-    ok(await page.getByText(`Official ${lb.year} schedule · archived`, { exact: true }).count() === 1, `the look-back is not labelled as the official ${lb.year} schedule`);
+    ok(await page.getByText(frozenLabel(ed, lb.year), { exact: true }).count() === 1, `the look-back is not labelled "${frozenLabel(ed, lb.year)}"`);
     ok(await page.getByText(String(yearOf(Q.id))).count() === 0, `the ${lb.year} look-back shows the year ${yearOf(Q.id)}`);
     const d1 = ed.sets.filter(s => s.day === 1).length;
     ok(await page.locator("[data-stage] li").count() === d1, `the look-back renders ${await page.locator("[data-stage] li").count()} day-1 sets, the edition has ${d1}`);
@@ -223,7 +253,7 @@ try {
     await page.goto(`http://127.0.0.1:${PORT}/?tab=past&edition=${lb.id}`, { waitUntil: "domcontentloaded" });
     await ready(page);
     await page.locator("[data-edition-status]").waitFor({ timeout: 15000 }).catch(() => {});
-    ok(await page.getByText(`Official ${lb.year} schedule · archived`, { exact: true }).count() === 1, `?tab=past&edition=${lb.id} does not open that edition`);
+    ok(await page.getByText(frozenLabel(H(`editions/${lb.id}.json`), lb.year), { exact: true }).count() === 1, `?tab=past&edition=${lb.id} does not open that edition`);
     await page.goto(`http://127.0.0.1:${PORT}/?tab=past&edition=${baseOf(Q.id)}-1999`, { waitUntil: "domcontentloaded" });
     await ready(page);
     await page.getByText("That edition isn't in the library.").waitFor({ timeout: 15000 }).catch(() => {});
@@ -282,4 +312,4 @@ try {
   server.kill("SIGTERM");
 }
 if (fails.length) { fails.forEach(f => console.error(`  ✗ ${f}`)); console.error(`  ${fails.length} of ${checks} past look-back checks failed`); process.exit(1); }
-console.log(`  ✓ Past look-backs: ${qualified.length} of ${stubs.length} gated stubs open a past edition (${qualified.map(f => f.config.id).join(", ")}), ${unqualified.length} stay gated, ${checks} checks`);
+console.log(`  ✓ Past look-backs: ${qualified.length} of ${stubs.length} gated stubs open a past edition (${qualified.map(f => f.config.id).join(", ")}), ${unqualified.length} stay gated, ${partial} partial-source past years say so, ${checks} checks`);

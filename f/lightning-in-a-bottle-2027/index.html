@@ -6,7 +6,7 @@
 <title>Lightning in a Bottle 2027 — Lineup · Plursky</title>
 <meta name="description" content="Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, CA, May 26–30, 2027. Build your schedule and share your weekend with Plursky.">
 <link rel="canonical" href="https://plursky.com/f/lightning-in-a-bottle-2027/">
-<meta name="apple-itunes-app" content="app-id=6768888507">
+<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-fest-lightning-in-a-bottle-2027">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Lightning in a Bottle 2027 — Lineup">
@@ -86,6 +86,8 @@
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
+  .cal-links { font-size:15px; font-weight:650; }
+  .cal-links a { display:inline-block; padding:10px 0; margin-right:20px; }
   .checked { color:var(--text-2); font-size:13px; margin:6px 0 16px; }
   figure { margin:16px 0; }
   figure img { display:block; width:100%; height:auto; max-width:100%; border-radius:8px; background:var(--panel); }
@@ -101,6 +103,8 @@
   ul.lineup { list-style:none; padding:0; margin:12px 0 0; }
   ul.lineup li { padding:9px 0; border-bottom:1px solid var(--line); font-size:15px; display:flex; flex-wrap:wrap; gap:2px 12px; }
   ul.lineup .act { font-weight:600; }
+  ul.lineup a.act { color:var(--ink); text-decoration-color:var(--line-2); }
+  ul.lineup a.act:hover { color:var(--signal); text-decoration-color:currentColor; }
   ul.lineup .slots { color:var(--text-2); font-size:13px; overflow-wrap:anywhere; }
   ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
   ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; scroll-margin-top:136px; }
@@ -118,6 +122,11 @@
   a.cta-secondary { font-weight:600; white-space:nowrap; }
   section[aria-labelledby="app-h"] { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:4px 22px 18px; margin-top:48px; }
   section[aria-labelledby="app-h"] h2 { border-top:0; margin-top:18px; padding-top:0; }
+  /* Desktop only: a computer can't install an iPhone app, so offer the phone a code to scan. */
+  figure.appqr { display:none; margin:14px 0 4px; align-items:center; gap:14px; }
+  figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
+  figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
+  @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
   section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
   section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
   section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
@@ -189,11 +198,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Amelie Lens"
+      "name": "Amelie Lens",
+      "url": "https://plursky.com/artists/amelie-lens/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Andy C"
+      "name": "Andy C",
+      "url": "https://plursky.com/artists/andy-c/"
     },
     {
       "@type": "MusicGroup",
@@ -201,23 +212,28 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "ATRIP"
+      "name": "ATRIP",
+      "url": "https://plursky.com/artists/atrip/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Baby J"
+      "name": "Baby J",
+      "url": "https://plursky.com/artists/baby-j/"
     },
     {
       "@type": "MusicGroup",
-      "name": "bad juuju"
+      "name": "bad juuju",
+      "url": "https://plursky.com/artists/bad-juuju/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Basement Jaxx"
+      "name": "Basement Jaxx",
+      "url": "https://plursky.com/artists/basement-jaxx/"
     },
     {
       "@type": "MusicGroup",
-      "name": "BiiSHOP"
+      "name": "BiiSHOP",
+      "url": "https://plursky.com/artists/biishop/"
     },
     {
       "@type": "MusicGroup",
@@ -225,7 +241,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "bushbaby"
+      "name": "bushbaby",
+      "url": "https://plursky.com/artists/bushbaby/"
     },
     {
       "@type": "MusicGroup",
@@ -233,7 +250,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Carlita"
+      "name": "Carlita",
+      "url": "https://plursky.com/artists/carlita/"
     },
     {
       "@type": "MusicGroup",
@@ -241,15 +259,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Champion"
+      "name": "Champion",
+      "url": "https://plursky.com/artists/champion/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Chloé Caillet"
+      "name": "Chloé Caillet",
+      "url": "https://plursky.com/artists/chloe-caillet/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Danni G"
+      "name": "Danni G",
+      "url": "https://plursky.com/artists/danni-g/"
     },
     {
       "@type": "MusicGroup",
@@ -257,15 +278,18 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Dirtwire"
+      "name": "Dirtwire",
+      "url": "https://plursky.com/artists/dirtwire/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Distinct Motive"
+      "name": "Distinct Motive",
+      "url": "https://plursky.com/artists/distinct-motive/"
     },
     {
       "@type": "MusicGroup",
-      "name": "DJ Habibeats"
+      "name": "DJ Habibeats",
+      "url": "https://plursky.com/artists/dj-habibeats/"
     },
     {
       "@type": "MusicGroup",
@@ -273,7 +297,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "DJ Minx"
+      "name": "DJ Minx",
+      "url": "https://plursky.com/artists/dj-minx/"
     },
     {
       "@type": "MusicGroup",
@@ -285,7 +310,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Effin"
+      "name": "Effin",
+      "url": "https://plursky.com/artists/effin/"
     },
     {
       "@type": "MusicGroup",
@@ -301,19 +327,23 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "HAAi"
+      "name": "HAAi",
+      "url": "https://plursky.com/artists/haai/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Honey Dijon"
+      "name": "Honey Dijon",
+      "url": "https://plursky.com/artists/honey-dijon/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Hybrid Minds"
+      "name": "Hybrid Minds",
+      "url": "https://plursky.com/artists/hybrid-minds/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Jackie Hollander"
+      "name": "Jackie Hollander",
+      "url": "https://plursky.com/artists/jackie-hollander/"
     },
     {
       "@type": "MusicGroup",
@@ -321,11 +351,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Jungle"
+      "name": "Jungle",
+      "url": "https://plursky.com/artists/jungle/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Justice (DJ Set)"
+      "name": "Justice (DJ Set)",
+      "url": "https://plursky.com/artists/justice/"
     },
     {
       "@type": "MusicGroup",
@@ -333,51 +365,63 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Leon Vynehall"
+      "name": "Leon Vynehall",
+      "url": "https://plursky.com/artists/leon-vynehall/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Luke Alessi"
+      "name": "Luke Alessi",
+      "url": "https://plursky.com/artists/luke-alessi/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Mary Droppinz"
+      "name": "Mary Droppinz",
+      "url": "https://plursky.com/artists/mary-droppinz/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Matisa"
+      "name": "Matisa",
+      "url": "https://plursky.com/artists/matisa/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Mia Koden"
+      "name": "Mia Koden",
+      "url": "https://plursky.com/artists/mia-koden/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Neumonic"
+      "name": "Neumonic",
+      "url": "https://plursky.com/artists/neumonic/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Nikita, the Wicked"
+      "name": "Nikita, the Wicked",
+      "url": "https://plursky.com/artists/nikita-the-wicked/"
     },
     {
       "@type": "MusicGroup",
-      "name": "nimino"
+      "name": "nimino",
+      "url": "https://plursky.com/artists/nimino/"
     },
     {
       "@type": "MusicGroup",
-      "name": "NOTION"
+      "name": "NOTION",
+      "url": "https://plursky.com/artists/notion/"
     },
     {
       "@type": "MusicGroup",
-      "name": "OMRI."
+      "name": "OMRI.",
+      "url": "https://plursky.com/artists/omri/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Pretty Lights"
+      "name": "Pretty Lights",
+      "url": "https://plursky.com/artists/pretty-lights/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Rafael"
+      "name": "Rafael",
+      "url": "https://plursky.com/artists/rafael/"
     },
     {
       "@type": "MusicGroup",
@@ -385,11 +429,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "RL Grime"
+      "name": "RL Grime",
+      "url": "https://plursky.com/artists/rl-grime/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Saint Ludo"
+      "name": "Saint Ludo",
+      "url": "https://plursky.com/artists/saint-ludo/"
     },
     {
       "@type": "MusicGroup",
@@ -405,11 +451,13 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "SIPPY"
+      "name": "SIPPY",
+      "url": "https://plursky.com/artists/sippy/"
     },
     {
       "@type": "MusicGroup",
-      "name": "SOFI TUKKER"
+      "name": "SOFI TUKKER",
+      "url": "https://plursky.com/artists/sofi-tukker/"
     },
     {
       "@type": "MusicGroup",
@@ -421,27 +469,33 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Techno Tupac"
+      "name": "Techno Tupac",
+      "url": "https://plursky.com/artists/techno-tupac/"
     },
     {
       "@type": "MusicGroup",
-      "name": "TEED"
+      "name": "TEED",
+      "url": "https://plursky.com/artists/teed/"
     },
     {
       "@type": "MusicGroup",
-      "name": "The Glitch Mob"
+      "name": "The Glitch Mob",
+      "url": "https://plursky.com/artists/the-glitch-mob/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Tiffy Vera"
+      "name": "Tiffy Vera",
+      "url": "https://plursky.com/artists/tiffy-vera/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Tinzo + Jojo"
+      "name": "Tinzo + Jojo",
+      "url": "https://plursky.com/artists/tinzo-jojo/"
     },
     {
       "@type": "MusicGroup",
-      "name": "Vandelux"
+      "name": "Vandelux",
+      "url": "https://plursky.com/artists/vandelux/"
     },
     {
       "@type": "MusicGroup",
@@ -449,7 +503,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Whethan"
+      "name": "Whethan",
+      "url": "https://plursky.com/artists/whethan/"
     },
     {
       "@type": "MusicGroup",
@@ -457,7 +512,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "X CLUB."
+      "name": "X CLUB.",
+      "url": "https://plursky.com/artists/x-club/"
     }
   ],
   "organizer": {
@@ -514,7 +570,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Festivals",
-      "item": "https://plursky.com/#festivals"
+      "item": "https://plursky.com/welcome/#festivals"
     },
     {
       "@type": "ListItem",
@@ -541,14 +597,14 @@ two.parentNode.insertBefore(twenty, two);
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a>
-    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the app</a></nav>
+    <nav aria-label="Plursky"><a class="lnk" href="/welcome/#festivals">All festivals</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-lightning-in-a-bottle-2027&amp;mt=8">Get the app</a></nav>
   </div>
   <div class="rule" aria-hidden="true"></div>
 </header>
 <main>
 <div class="hero">
  <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/#festivals">Festivals</a> › <span aria-current="page">Lightning in a Bottle 2027</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Lightning in a Bottle 2027</span></nav>
   <h1>Lightning in a Bottle 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>May 26–30, 2027 · Buena Vista Lake, CA</p>
   <p class="tag">Five days of music, art and camping by Do LaB</p>
@@ -580,78 +636,78 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">Plursky does not have stage assignments or set times for every act at Lightning in a Bottle 2027 yet; each row shows what it has.</p>
     <ul class="lineup">
       <li><span class="act">A Club Called Rhonda</span></li>
-      <li><span class="act">Amelie Lens</span></li>
-      <li><span class="act">Andy C</span></li>
+      <li><a class="act" href="/artists/amelie-lens/">Amelie Lens</a></li>
+      <li><a class="act" href="/artists/andy-c/">Andy C</a></li>
       <li><span class="act">Arthi</span></li>
-      <li><span class="act">ATRIP</span></li>
-      <li><span class="act">Baby J</span></li>
-      <li><span class="act">bad juuju</span></li>
-      <li><span class="act">Basement Jaxx</span></li>
-      <li><span class="act">BiiSHOP</span></li>
+      <li><a class="act" href="/artists/atrip/">ATRIP</a></li>
+      <li><a class="act" href="/artists/baby-j/">Baby J</a></li>
+      <li><a class="act" href="/artists/bad-juuju/">bad juuju</a></li>
+      <li><a class="act" href="/artists/basement-jaxx/">Basement Jaxx</a></li>
+      <li><a class="act" href="/artists/biishop/">BiiSHOP</a></li>
       <li><span class="act">BRIDGE</span></li>
-      <li><span class="act">bushbaby</span></li>
+      <li><a class="act" href="/artists/bushbaby/">bushbaby</a></li>
       <li><span class="act">Cain Culto</span></li>
-      <li><span class="act">Carlita</span></li>
+      <li><a class="act" href="/artists/carlita/">Carlita</a></li>
       <li><span class="act">Carré</span></li>
-      <li><span class="act">Champion</span></li>
-      <li><span class="act">Chloé Caillet</span></li>
-      <li><span class="act">Danni G</span></li>
+      <li><a class="act" href="/artists/champion/">Champion</a></li>
+      <li><a class="act" href="/artists/chloe-caillet/">Chloé Caillet</a></li>
+      <li><a class="act" href="/artists/danni-g/">Danni G</a></li>
       <li><span class="act">Digital Mystikz (Mala + Coki)</span></li>
-      <li><span class="act">Dirtwire</span></li>
-      <li><span class="act">Distinct Motive</span></li>
+      <li><a class="act" href="/artists/dirtwire/">Dirtwire</a></li>
+      <li><a class="act" href="/artists/distinct-motive/">Distinct Motive</a></li>
     </ul>
     <details class="more">
       <summary>Show all 69 acts</summary>
       <ul class="lineup">
-        <li><span class="act">DJ Habibeats</span></li>
+        <li><a class="act" href="/artists/dj-habibeats/">DJ Habibeats</a></li>
         <li><span class="act">DJ Kerry</span></li>
-        <li><span class="act">DJ Minx</span></li>
+        <li><a class="act" href="/artists/dj-minx/">DJ Minx</a></li>
         <li><span class="act">DJ_Dave</span></li>
         <li><span class="act">Dr. Chaii</span></li>
-        <li><span class="act">Effin</span></li>
+        <li><a class="act" href="/artists/effin/">Effin</a></li>
         <li><span class="act">Eliza Rose</span></li>
         <li><span class="act">En:vy</span></li>
         <li><span class="act">Fcukers (DJs)</span></li>
-        <li><span class="act">HAAi</span></li>
-        <li><span class="act">Honey Dijon</span></li>
-        <li><span class="act">Hybrid Minds</span></li>
-        <li><span class="act">Jackie Hollander</span></li>
+        <li><a class="act" href="/artists/haai/">HAAi</a></li>
+        <li><a class="act" href="/artists/honey-dijon/">Honey Dijon</a></li>
+        <li><a class="act" href="/artists/hybrid-minds/">Hybrid Minds</a></li>
+        <li><a class="act" href="/artists/jackie-hollander/">Jackie Hollander</a></li>
         <li><span class="act">Jennifer Loveless</span></li>
-        <li><span class="act">Jungle</span></li>
-        <li><span class="act">Justice (DJ Set)</span></li>
+        <li><a class="act" href="/artists/jungle/">Jungle</a></li>
+        <li><a class="act" href="/artists/justice/">Justice (DJ Set)</a></li>
         <li><span class="act">Klo</span></li>
-        <li><span class="act">Leon Vynehall</span></li>
-        <li><span class="act">Luke Alessi</span></li>
-        <li><span class="act">Mary Droppinz</span></li>
-        <li><span class="act">Matisa</span></li>
-        <li><span class="act">Mia Koden</span></li>
-        <li><span class="act">Neumonic</span></li>
-        <li><span class="act">Nikita, the Wicked</span></li>
-        <li><span class="act">nimino</span></li>
-        <li><span class="act">NOTION</span></li>
-        <li><span class="act">OMRI.</span></li>
-        <li><span class="act">Pretty Lights</span></li>
-        <li><span class="act">Rafael</span></li>
+        <li><a class="act" href="/artists/leon-vynehall/">Leon Vynehall</a></li>
+        <li><a class="act" href="/artists/luke-alessi/">Luke Alessi</a></li>
+        <li><a class="act" href="/artists/mary-droppinz/">Mary Droppinz</a></li>
+        <li><a class="act" href="/artists/matisa/">Matisa</a></li>
+        <li><a class="act" href="/artists/mia-koden/">Mia Koden</a></li>
+        <li><a class="act" href="/artists/neumonic/">Neumonic</a></li>
+        <li><a class="act" href="/artists/nikita-the-wicked/">Nikita, the Wicked</a></li>
+        <li><a class="act" href="/artists/nimino/">nimino</a></li>
+        <li><a class="act" href="/artists/notion/">NOTION</a></li>
+        <li><a class="act" href="/artists/omri/">OMRI.</a></li>
+        <li><a class="act" href="/artists/pretty-lights/">Pretty Lights</a></li>
+        <li><a class="act" href="/artists/rafael/">Rafael</a></li>
         <li><span class="act">RICHE</span></li>
-        <li><span class="act">RL Grime</span></li>
-        <li><span class="act">Saint Ludo</span></li>
+        <li><a class="act" href="/artists/rl-grime/">RL Grime</a></li>
+        <li><a class="act" href="/artists/saint-ludo/">Saint Ludo</a></li>
         <li><span class="act">Sana Sana Música</span></li>
         <li><span class="act">Saqib</span></li>
         <li><span class="act">Scarlett O&#39;Malley</span></li>
-        <li><span class="act">SIPPY</span></li>
-        <li><span class="act">SOFI TUKKER</span></li>
+        <li><a class="act" href="/artists/sippy/">SIPPY</a></li>
+        <li><a class="act" href="/artists/sofi-tukker/">SOFI TUKKER</a></li>
         <li><span class="act">Soraya</span></li>
         <li><span class="act">Spektrum &amp; Adam</span></li>
-        <li><span class="act">Techno Tupac</span></li>
-        <li><span class="act">TEED</span></li>
-        <li><span class="act">The Glitch Mob</span></li>
-        <li><span class="act">Tiffy Vera</span></li>
-        <li><span class="act">Tinzo + Jojo</span></li>
-        <li><span class="act">Vandelux</span></li>
+        <li><a class="act" href="/artists/techno-tupac/">Techno Tupac</a></li>
+        <li><a class="act" href="/artists/teed/">TEED</a></li>
+        <li><a class="act" href="/artists/the-glitch-mob/">The Glitch Mob</a></li>
+        <li><a class="act" href="/artists/tiffy-vera/">Tiffy Vera</a></li>
+        <li><a class="act" href="/artists/tinzo-jojo/">Tinzo + Jojo</a></li>
+        <li><a class="act" href="/artists/vandelux/">Vandelux</a></li>
         <li><span class="act">VITA</span></li>
-        <li><span class="act">Whethan</span></li>
+        <li><a class="act" href="/artists/whethan/">Whethan</a></li>
         <li><span class="act">Womb Tang</span></li>
-        <li><span class="act">X CLUB.</span></li>
+        <li><a class="act" href="/artists/x-club/">X CLUB.</a></li>
       </ul>
     </details>
   </section>
@@ -665,31 +721,32 @@ two.parentNode.insertBefore(twenty, two);
   <section aria-labelledby="past-h">
     <h2 id="past-h">Past editions of Lightning in a Bottle</h2>
     <ul>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2026">Lightning in a Bottle 2026</a><span class="sep"> — </span>May 20–24, 2026, Buena Vista Lake, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2025">Lightning in a Bottle 2025</a><span class="sep"> — </span>May 21–25, 2025, Buena Vista Lake, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2024">Lightning in a Bottle 2024</a><span class="sep"> — </span>May 22–27, 2024, Buena Vista Lake, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2023">Lightning in a Bottle 2023</a><span class="sep"> — </span>May 24–29, 2023, Buena Vista Lake, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2022">Lightning in a Bottle 2022</a><span class="sep"> — </span>May 25–30, 2022, Buena Vista Lake, lineup coming</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2026">Lightning in a Bottle 2026</a><span class="sep"> — </span>May 20–24, 2026, 16 acts, unofficial lineup from electronicgroove.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2025">Lightning in a Bottle 2025</a><span class="sep"> — </span>May 21–25, 2025, 69 acts, unofficial lineup from liveforlivemusic.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2024">Lightning in a Bottle 2024</a><span class="sep"> — </span>May 22–27, 2024, 70 acts, unofficial lineup from variety.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2023">Lightning in a Bottle 2023</a><span class="sep"> — </span>May 24–29, 2023, 74 acts, unofficial lineup from brooklynvegan.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2022">Lightning in a Bottle 2022</a><span class="sep"> — </span>May 25–30, 2022, 70 acts, unofficial lineup from festivalsquad.com, set times not verified</li>
       <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2019">Lightning in a Bottle 2019</a><span class="sep"> — </span>May 8–12, 2019, 216 acts, 229 sets</li>
       <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2018">Lightning in a Bottle 2018</a><span class="sep"> — </span>May 24–27, 2018, 214 acts, 224 sets</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2017">Lightning in a Bottle 2017</a><span class="sep"> — </span>May 24–29, 2017, Lake San Antonio, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2016">Lightning in a Bottle 2016</a><span class="sep"> — </span>May 25–30, 2016, Lake San Antonio, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2015">Lightning in a Bottle 2015</a><span class="sep"> — </span>May 21–25, 2015, Lake San Antonio, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2014">Lightning in a Bottle 2014</a><span class="sep"> — </span>May 22–26, 2014, Lake San Antonio, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2013">Lightning in a Bottle 2013</a><span class="sep"> — </span>Jul 11–15, 2013, Lake Skinner, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2012">Lightning in a Bottle 2012</a><span class="sep"> — </span>May 24–28, 2012, Oak Canyon Ranch, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2011">Lightning in a Bottle 2011</a><span class="sep"> — </span>May 27–30, 2011, Oak Canyon Ranch, lineup coming</li>
-      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2010">Lightning in a Bottle 2010</a><span class="sep"> — </span>May 28–31, 2010, Oak Canyon Ranch, lineup coming</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2017">Lightning in a Bottle 2017</a><span class="sep"> — </span>May 24–29, 2017, 104 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2016">Lightning in a Bottle 2016</a><span class="sep"> — </span>May 25–30, 2016, 70 acts, unofficial lineup from laweekly.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2015">Lightning in a Bottle 2015</a><span class="sep"> — </span>May 21–25, 2015, 72 acts, unofficial lineup from ocweekly.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2014">Lightning in a Bottle 2014</a><span class="sep"> — </span>May 22–26, 2014, 70 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2013">Lightning in a Bottle 2013</a><span class="sep"> — </span>Jul 11–15, 2013, 64 acts, unofficial lineup from sfstation.com, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2012">Lightning in a Bottle 2012</a><span class="sep"> — </span>May 24–28, 2012, 64 acts, unofficial lineup from Music Festival Wizard, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2011">Lightning in a Bottle 2011</a><span class="sep"> — </span>May 27–30, 2011, 67 acts, unofficial lineup from Consequence, set times not verified</li>
+      <li><a href="/?tab=past&amp;edition=lightning-in-a-bottle-2010">Lightning in a Bottle 2010</a><span class="sep"> — </span>May 28–31, 2010, 78 acts, unofficial lineup from theuntz.com, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.</p>
+    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
   </section>
 
   <section aria-labelledby="app-h">
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
-      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507">Get the Plursky app for iPhone</a>
+      <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-lightning-in-a-bottle-2027&amp;mt=8">Get the Plursky app for iPhone</a>
       <a class="cta-secondary" href="/?f=lightning-in-a-bottle-2027">Open in your browser</a>
     </p>
+    <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, meet your crew, and turn the weekend into a shareable recap.</p>
     <p class="note">Lightning in a Bottle 2027 is open in the app with the lineup announced so far. Set times appear as soon as the festival publishes them.</p>
   </section>
@@ -720,7 +777,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.libfestival.org/" rel="noopener">https://www.libfestival.org/</a> (read 2026-11-17)</li>
       <li>Lineup: <a href="https://www.libfestival.org/lineup" rel="noopener">https://www.libfestival.org/lineup</a> (official, read 2026-11-23)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-11-27">2026-11-27</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-03">2026-12-03</time>.</p>
   </section>
 
   <footer>
@@ -728,5 +785,6 @@ two.parentNode.insertBefore(twenty, two);
   </footer>
 </div>
 </main>
+<script src="/analytics.js" defer></script>
 </body>
 </html>

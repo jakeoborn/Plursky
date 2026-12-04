@@ -1,0 +1,47 @@
+{
+  "id": "lollapalooza-chile-2024",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "es.wikipedia.org",
+    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2024",
+    "title": "Lollapalooza Chile 2024",
+    "publisher": "Wikipedia (Spanish)",
+    "published": "2025-04-25",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "8caaef22bc8ce4c8f9568e45bcd2c9076ad71c2e40662a4122e3436b36a02ee9",
+    "bytes": 4128
+  },
+  "printed": {
+    "days": {
+      "1": "Viernes 15 de marzo",
+      "2": "Sábado 16 de marzo",
+      "3": "Domingo 17 de marzo"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-03-15..2024-03-17",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:18:06Z rev 1386491244"
+  },
+  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 25 April 2025), after the late cancellations and replacements; the Kidzapalooza children's stage is left out.",
+  "verified": {
+    "billings": 96,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Cenco Malls Stage",
+    "Banco de Chile Stage",
+    "Alternative Stage",
+    "Perry's Stage by Cenco Malls",
+    "Lotus Stage"
+  ],
+  "dropped": []
+}

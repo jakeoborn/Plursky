@@ -1,0 +1,37 @@
+{
+  "id": "edc-orlando-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "bythewavs.com",
+    "url": "https://bythewavs.com/edc-orlando-2014-lineup-announced/",
+    "title": "EDC Orlando 2014 Lineup Announced",
+    "publisher": "By The Wavs",
+    "published": "2014-09-15",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d22e4bbfe6cb1330216a7de913a1a8db9e2c6cb33c25502bc81fc499613b8114",
+    "bytes": 1644
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-orlando",
+    "year": 2014,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2014-11-07..2014-11-08",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+    "published": "2026-11-04T04:12:24Z rev 1383684436"
+  },
+  "note": "A blog's text version of the lineup poster as announced on 15 September 2014, printed without days; later changes are not shown, spellings and splits are kept as printed (Ookay and Kennedy Jones listed separately), and the stage-host billing \"Bassrush Experience\" is left out as it is not an act.",
+  "verified": {
+    "billings": 61,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

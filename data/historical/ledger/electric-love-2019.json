@@ -1,0 +1,40 @@
+{
+  "id": "electric-love-2019",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "wikipedia",
+    "site": "de.wikipedia.org",
+    "url": "https://de.wikipedia.org/wiki/Electric_Love_Festival",
+    "title": "Electric Love",
+    "publisher": "Wikipedia (de)",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "b462f5a61bac313ddb912224f95d2b58184ac00b1ee1f62992b1194cf582891a",
+    "bytes": 11288
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-07-04..2019-07-06",
+    "evidence": "https://salzburg.orf.at/stories/3003565/",
+    "published": "2019-07-07"
+  },
+  "note": "German Wikipedia's editions table, a selection of the lineup by stage (Line-Up (Auswahl)); no revision date read. Axwell is printed but cancelled the day before his set (Salzburger Nachrichten, 6 July 2019), so he is left out.",
+  "verified": {
+    "billings": 31,
+    "inSourceText": true
+  },
+  "stageOrder": [
+    "Mainstage",
+    "Club Circus",
+    "Honeycomb"
+  ],
+  "dropped": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "bottlerock-2016",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "billboard.com",
+    "url": "https://www.billboard.com/music/music-news/bottlerock-napa-valley-daily-lineup-revealed-6859492/",
+    "title": "BottleRock Napa Valley Daily Lineup Revealed",
+    "publisher": "Billboard",
+    "published": "2016-02-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0b5eaf4724e860be1882e0d04c1c028a55eeead6db82095290f2e5da4939cd51",
+    "bytes": 1975
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, May 27",
+      "2": "Saturday, May 28",
+      "3": "Sunday, May 29"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bottlerock",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-05-27..2016-05-29",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-04T05:11:56Z rev 1383690942"
+  },
+  "note": "Billboard's copy of the daily lineup announced on 1 February 2016; later changes are not shown (some copies of the same release list machineheart on Sunday instead of Friday). Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 78,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

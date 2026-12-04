@@ -1,0 +1,37 @@
+{
+  "id": "groove-cruise-2020",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "travelpulse.com",
+    "url": "https://www.travelpulse.com/news/cruise/groove-cruise-miami-2020-announces-musical-lineup",
+    "title": "Groove Cruise Miami 2020 Announces Musical Lineup",
+    "publisher": "TravelPulse",
+    "published": "2019-08-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "b651f03fd6f671f854084cb7cb06d2579a199ccc1d7bd9eddc7b17f5a4fa4072",
+    "bytes": 1573
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "groove-cruise",
+    "year": 2020,
+    "lifecycle": "occurred",
+    "dates": "2020-01-09..2020-01-13",
+    "evidence": "https://edm.com/events/groove-cruise-2020-review/",
+    "published": "2020-01-24"
+  },
+  "note": "Lineup announcement naming the headliners and the acts playing multiple sets, with no days; the sailing billed more than 30 acts, so this is a partial list. Label-hosted stages are not counted as acts. Saved text trimmed of the ticket line and site navigation.",
+  "verified": {
+    "billings": 17,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

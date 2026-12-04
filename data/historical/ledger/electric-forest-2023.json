@@ -1,0 +1,42 @@
+{
+  "id": "electric-forest-2023",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "grooveist.com",
+    "url": "https://grooveist.com/news/electric-forest-2023-lineup-announced/",
+    "title": "Electric Forest 2023 Lineup Announced",
+    "publisher": "Grooveist",
+    "published": "2022-12-02",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "da3800877d41be82b0d36711baddeae576574e18c913c4ce149ba50887d5df04",
+    "bytes": 1191
+  },
+  "printed": {
+    "days": {
+      "1": "Thursday:",
+      "2": "Friday:",
+      "3": "Saturday:",
+      "4": "Sunday:"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-forest",
+    "year": 2023,
+    "lifecycle": "occurred",
+    "dates": "2023-06-22..2023-06-25",
+    "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
+    "published": "2026-11-04T04:09:15Z rev 1383684089"
+  },
+  "note": "Grooveist's report of the initial lineup (2 December 2022, updated 31 March 2023), which gives each day's headliners and a short list of other acts with no day; the full undercard and later changes are not shown.",
+  "verified": {
+    "billings": 28,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

@@ -1,0 +1,404 @@
+{
+ "id": "ultra-south-africa-2016",
+ "festivalId": "ultra-south-africa",
+ "name": "Ultra South Africa 2016",
+ "year": 2016,
+ "timezone": "Africa/Johannesburg",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2016-02-26",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2016-02-27",
+   "label": "Saturday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "ultra-south-africa-2016:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "ultra-south-africa-2016:resistance-stage",
+   "name": "RESISTANCE Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "ultra-south-africa-2016:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:mr-carmack",
+   "name": "Mr. Carmack",
+   "key": "mr-carmack",
+   "performers": [
+    "mr-carmack"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:resistance-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:resistance-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:resistance-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:goldfish",
+   "name": "Goldfish",
+   "key": "goldfish",
+   "performers": [
+    "goldfish"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:timo-odv",
+   "name": "TiMO ODV",
+   "key": "timo-odv",
+   "performers": [
+    "timo-odv"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:fresh",
+   "name": "Fresh",
+   "key": "fresh",
+   "performers": [
+    "fresh"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:euphonik",
+   "name": "Euphonik",
+   "key": "euphonik",
+   "performers": [
+    "euphonik"
+   ],
+   "appearances": [
+    {
+     "stageId": "ultra-south-africa-2016:main-stage"
+    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2016:roger-goode",
+   "name": "Roger Goode",
+   "key": "roger-goode",
+   "performers": [
+    "roger-goode"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:dean-fuel",
+   "name": "Dean FUEL",
+   "key": "dean-fuel",
+   "performers": [
+    "dean-fuel"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:pascal-and-pearce",
+   "name": "Pascal & Pearce",
+   "key": "pascal-and-pearce",
+   "performers": [
+    "pascal-and-pearce"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:juicy-m",
+   "name": "Juicy M",
+   "key": "juicy-m",
+   "performers": [
+    "juicy-m"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:saubomb",
+   "name": "SauBomb",
+   "key": "saubomb",
+   "performers": [
+    "saubomb"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:kyle-cassim",
+   "name": "Kyle Cassim",
+   "key": "kyle-cassim",
+   "performers": [
+    "kyle-cassim"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:pop-art-live",
+   "name": "Pop Art Live",
+   "key": "pop-art-live",
+   "performers": [
+    "pop-art-live"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:ryan-murgatroyd",
+   "name": "Ryan Murgatroyd",
+   "key": "ryan-murgatroyd",
+   "performers": [
+    "ryan-murgatroyd"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:kyle-watson",
+   "name": "Kyle Watson",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:strange-loving",
+   "name": "Strange Loving",
+   "key": "strange-loving",
+   "performers": [
+    "strange-loving"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:nightrider",
+   "name": "NightRider",
+   "key": "nightrider",
+   "performers": [
+    "nightrider"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:household-funk",
+   "name": "HouseHold Funk",
+   "key": "household-funk",
+   "performers": [
+    "household-funk"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:milkshake",
+   "name": "Milkshake",
+   "key": "milkshake",
+   "performers": [
+    "milkshake"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:poppy",
+   "name": "Poppy",
+   "key": "poppy",
+   "performers": [
+    "poppy"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:rob-forbes",
+   "name": "Rob Forbes",
+   "key": "rob-forbes",
+   "performers": [
+    "rob-forbes"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "ultra-south-africa-2016:nick-hamman",
+   "name": "Nick Hamman",
+   "key": "nick-hamman",
+   "performers": [
+    "nick-hamman"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "iol.co.za",
+   "url": "https://iol.co.za/entertainment/music/2015-11-24-ultra-south-africa-drops-final-lineup/",
+   "title": "ULTRA South Africa drops final lineup",
+   "publisher": "IOL",
+   "published": "2015-11-24",
+   "fetchedAt": "2026-12-02",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "918e9a8c28c45abb4495d59a47f83b094d6296fd9da4715b0d35e8667c0a42eb",
+   "bytes": 5300
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://iol.co.za/entertainment/music/2015-11-24-ultra-south-africa-drops-final-lineup/",
+    "fetchedAt": "2026-12-02",
+    "sha256": "918e9a8c28c45abb4495d59a47f83b094d6296fd9da4715b0d35e8667c0a42eb"
+   }
+  ]
+ }
+}

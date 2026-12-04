@@ -1,0 +1,1300 @@
+{
+ "id": "world-club-dome-2017",
+ "festivalId": "world-club-dome",
+ "name": "World Club Dome 2017",
+ "year": 2017,
+ "timezone": "Europe/Berlin",
+ "rolloverHour": 6,
+ "completeness": "lineup_only",
+ "undated": true,
+ "days": [
+  {
+   "day": 1,
+   "date": "2017-06-02",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2017-06-03",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2017-06-04",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "world-club-dome-2017:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "world-club-dome-2017:skyline-stage",
+   "name": "Skyline Stage"
+  },
+  {
+   "id": "world-club-dome-2017:pool-stage",
+   "name": "Pool Stage"
+  },
+  {
+   "id": "world-club-dome-2017:q-dance-stage",
+   "name": "Q-Dance Stage"
+  }
+ ],
+ "artists": [
+  {
+   "id": "world-club-dome-2017:afrojack",
+   "name": "AFROJACK",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:alok",
+   "name": "ALOK",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:angemi",
+   "name": "ANGEMI",
+   "key": "angemi",
+   "performers": [
+    "angemi"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:bingo-players",
+   "name": "BINGO PLAYERS",
+   "key": "bingo-players",
+   "performers": [
+    "bingo-players"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:chase-and-status-dj-set",
+   "name": "CHASE & STATUS (DJ-Set)",
+   "key": "chase-and-status-dj-set",
+   "performers": [
+    "chase-and-status-dj-set"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:deadmau5",
+   "name": "DEADMAU5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:deichkind",
+   "name": "DEICHKIND",
+   "key": "deichkind",
+   "performers": [
+    "deichkind"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:dimitri-vegas-and-like-mike",
+   "name": "DIMITRI VEGAS & LIKE MIKE",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:hardwell",
+   "name": "HARDWELL",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:hypercat",
+   "name": "HYPERCAT",
+   "key": "hypercat",
+   "performers": [
+    "hypercat"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:krewella",
+   "name": "KREWELLA",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:kriss-kross-amsterdam",
+   "name": "KRISS KROSS AMSTERDAM",
+   "key": "kriss-kross-amsterdam",
+   "performers": [
+    "kriss-kross-amsterdam"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:laidback-luke",
+   "name": "LAIDBACK LUKE",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:le-shuuk",
+   "name": "LE SHUUK",
+   "key": "le-shuuk",
+   "performers": [
+    "le-shuuk"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:marshmello",
+   "name": "MARSHMELLO",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:martin-garrix",
+   "name": "MARTIN GARRIX",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:nicky-romero",
+   "name": "NICKY ROMERO",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:robin-schulz",
+   "name": "ROBIN SCHULZ",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:steve-aoki",
+   "name": "STEVE AOKI",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:switch-off",
+   "name": "SWITCH OFF",
+   "key": "switch-off",
+   "performers": [
+    "switch-off"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:tchami",
+   "name": "TCHAMI",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:ummet-ozcan",
+   "name": "UMMET OZCAN",
+   "key": "ummet-ozcan",
+   "performers": [
+    "ummet-ozcan"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:zedd",
+   "name": "ZEDD",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:mainstage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:alle-farben",
+   "name": "ALLE FARBEN",
+   "key": "alle-farben",
+   "performers": [
+    "alle-farben"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:codeko",
+   "name": "CODEKO",
+   "key": "codeko",
+   "performers": [
+    "codeko"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:drunken-masters",
+   "name": "DRUNKEN MASTERS",
+   "key": "drunken-masters",
+   "performers": [
+    "drunken-masters"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:edx",
+   "name": "EDX",
+   "key": "edx",
+   "performers": [
+    "edx"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:freischwimmer",
+   "name": "FREISCHWIMMER",
+   "key": "freischwimmer",
+   "performers": [
+    "freischwimmer"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:gestort-aber-geil",
+   "name": "GESTÖRT ABER GEIL",
+   "key": "gestort-aber-geil",
+   "performers": [
+    "gestort-aber-geil"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:grandtheft",
+   "name": "GRANDTHEFT",
+   "key": "grandtheft",
+   "performers": [
+    "grandtheft"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:jauz",
+   "name": "JAUZ",
+   "key": "jauz",
+   "performers": [
+    "jauz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:jerome",
+   "name": "JEROME",
+   "key": "jerome",
+   "performers": [
+    "jerome"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:karol-tip",
+   "name": "KAROL TIP",
+   "key": "karol-tip",
+   "performers": [
+    "karol-tip"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:king-arthur",
+   "name": "KING ARTHUR",
+   "key": "king-arthur",
+   "performers": [
+    "king-arthur"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:kungs",
+   "name": "KUNGS",
+   "key": "kungs",
+   "performers": [
+    "kungs"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:luca-schreiner",
+   "name": "LUCA SCHREINER",
+   "key": "luca-schreiner",
+   "performers": [
+    "luca-schreiner"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:markus-gardeweg",
+   "name": "MARKUS GARDEWEG",
+   "key": "markus-gardeweg",
+   "performers": [
+    "markus-gardeweg"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:mike-cervello",
+   "name": "MIKE CERVELLO",
+   "key": "mike-cervello",
+   "performers": [
+    "mike-cervello"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:neptunica",
+   "name": "NEPTUNICA",
+   "key": "neptunica",
+   "performers": [
+    "neptunica"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:pegboard-nerds",
+   "name": "PEGBOARD NERDS",
+   "key": "pegboard-nerds",
+   "performers": [
+    "pegboard-nerds"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:valentino-khan",
+   "name": "VALENTINO KHAN",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:waka-flocka-flame",
+   "name": "WAKA FLOCKA FLAME",
+   "key": "waka-flocka-flame",
+   "performers": [
+    "waka-flocka-flame"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:yellow-claw",
+   "name": "YELLOW CLAW",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:skyline-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:adana-twins",
+   "name": "ADANA TWINS",
+   "key": "adana-twins",
+   "performers": [
+    "adana-twins"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:adriatique",
+   "name": "ADRIATIQUE",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:anna-reusch",
+   "name": "ANNA REUSCH",
+   "key": "anna-reusch",
+   "performers": [
+    "anna-reusch"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:andhim",
+   "name": "ANDHIM",
+   "key": "andhim",
+   "performers": [
+    "andhim"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:andre-galluzzi",
+   "name": "ANDRE GALLUZZI",
+   "key": "andre-galluzzi",
+   "performers": [
+    "andre-galluzzi"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:ask-me",
+   "name": "ASK:ME",
+   "key": "ask-me",
+   "performers": [
+    "ask-me"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:dj-koze",
+   "name": "DJ KOZE",
+   "key": "dj-koze",
+   "performers": [
+    "dj-koze"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:drag-and-drop",
+   "name": "DRAG & DROP",
+   "key": "drag-and-drop",
+   "performers": [
+    "drag-and-drop"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:fabe",
+   "name": "FABE",
+   "key": "fabe",
+   "performers": [
+    "fabe"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:felix-krocher",
+   "name": "FELIX KRÖCHER",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:h-o-s-h",
+   "name": "H.O.S.H.",
+   "key": "h-o-s-h",
+   "performers": [
+    "h-o-s-h"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:ilario-alicante",
+   "name": "ILARIO ALICANTE",
+   "key": "ilario-alicante",
+   "performers": [
+    "ilario-alicante"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:josh-wink",
+   "name": "JOSH WINK",
+   "key": "josh-wink",
+   "performers": [
+    "josh-wink"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:juan-manuel",
+   "name": "JUAN MANUEL",
+   "key": "juan-manuel",
+   "performers": [
+    "juan-manuel"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:kenny-glasgow",
+   "name": "KENNY GLASGOW",
+   "key": "kenny-glasgow",
+   "performers": [
+    "kenny-glasgow"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:kink-live",
+   "name": "KINK (LIVE)",
+   "key": "kink-live",
+   "performers": [
+    "kink-live"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:kollektiv-turmstrasse",
+   "name": "KOLLEKTIV TURMSTRASSE",
+   "key": "kollektiv-turmstrasse",
+   "performers": [
+    "kollektiv-turmstrasse"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:luciano",
+   "name": "LUCIANO",
+   "key": "luciano",
+   "performers": [
+    "luciano"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:magdalena",
+   "name": "MAGDALENA",
+   "key": "magdalena",
+   "performers": [
+    "magdalena"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:marek-hemmann-live",
+   "name": "MAREK HEMMANN (LIVE)",
+   "key": "marek-hemmann-live",
+   "performers": [
+    "marek-hemmann-live"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:max-buchalik",
+   "name": "MAX BUCHALIK",
+   "key": "max-buchalik",
+   "performers": [
+    "max-buchalik"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:miss-kittin",
+   "name": "MISS KITTIN",
+   "key": "miss-kittin",
+   "performers": [
+    "miss-kittin"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:monkey-safari",
+   "name": "MONKEY SAFARI",
+   "key": "monkey-safari",
+   "performers": [
+    "monkey-safari"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:pretty-pink",
+   "name": "PRETTY PINK",
+   "key": "pretty-pink",
+   "performers": [
+    "pretty-pink"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:skai",
+   "name": "SKAI",
+   "key": "skai",
+   "performers": [
+    "skai"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:solomun",
+   "name": "SOLOMUN",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:super-flu",
+   "name": "SUPER FLU",
+   "key": "super-flu",
+   "performers": [
+    "super-flu"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:sven-vath",
+   "name": "SVEN VÄTH",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:younotus",
+   "name": "YOUNOTUS",
+   "key": "younotus",
+   "performers": [
+    "younotus"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:pool-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:adrenalize",
+   "name": "ADRENALIZE",
+   "key": "adrenalize",
+   "performers": [
+    "adrenalize"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:atmozfears",
+   "name": "ATMOZFEARS",
+   "key": "atmozfears",
+   "performers": [
+    "atmozfears"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:audiotricz",
+   "name": "AUDIOTRICZ",
+   "key": "audiotricz",
+   "performers": [
+    "audiotricz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:bass-modulators",
+   "name": "BASS MODULATORS",
+   "key": "bass-modulators",
+   "performers": [
+    "bass-modulators"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:brennan-heart",
+   "name": "BRENNAN HEART",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:charly-lownoise-and-mental-theo",
+   "name": "CHARLY LOWNOISE & MENTAL THEO",
+   "key": "charly-lownoise-and-mental-theo",
+   "performers": [
+    "charly-lownoise-and-mental-theo"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:code-black",
+   "name": "CODE BLACK",
+   "key": "code-black",
+   "performers": [
+    "code-black"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:coone",
+   "name": "COONE",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:da-tweekaz",
+   "name": "DA TWEEKAZ",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:dr-rude",
+   "name": "DR. RUDE",
+   "key": "dr-rude",
+   "performers": [
+    "dr-rude"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:luna",
+   "name": "LUNA",
+   "key": "luna",
+   "performers": [
+    "luna"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:max-enforcer",
+   "name": "MAX ENFORCER",
+   "key": "max-enforcer",
+   "performers": [
+    "max-enforcer"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:noisecontrollers",
+   "name": "NOISECONTROLLERS",
+   "key": "noisecontrollers",
+   "performers": [
+    "noisecontrollers"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:psyko-punkz",
+   "name": "PSYKO PUNKZ",
+   "key": "psyko-punkz",
+   "performers": [
+    "psyko-punkz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:rebourne",
+   "name": "REBOURNE",
+   "key": "rebourne",
+   "performers": [
+    "rebourne"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:sound-rush",
+   "name": "SOUND RUSH",
+   "key": "sound-rush",
+   "performers": [
+    "sound-rush"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:tnt",
+   "name": "TNT",
+   "key": "tnt",
+   "performers": [
+    "tnt"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:wasted-penguinz",
+   "name": "WASTED PENGUINZ",
+   "key": "wasted-penguinz",
+   "performers": [
+    "wasted-penguinz"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:wildstylez",
+   "name": "WILDSTYLEZ",
+   "key": "wildstylez",
+   "performers": [
+    "wildstylez"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:zatox",
+   "name": "ZATOX",
+   "key": "zatox",
+   "performers": [
+    "zatox"
+   ],
+   "appearances": [
+    {
+     "stageId": "world-club-dome-2017:q-dance-stage"
+    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2017:fedde-le-grand",
+   "name": "FEDDE LE GRAND",
+   "key": "fedde-le-grand",
+   "performers": [
+    "fedde-le-grand"
+   ],
+   "appearances": []
+  },
+  {
+   "id": "world-club-dome-2017:sigala",
+   "name": "SIGALA",
+   "key": "sigala",
+   "performers": [
+    "sigala"
+   ],
+   "appearances": []
+  }
+ ],
+ "sets": [],
+ "provenance": {
+  "extractionMethod": "unofficial_lineup",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "dance-charts.de",
+   "url": "https://www.dance-charts.de/201704238548/world-club-dome-2017-line-up-infos",
+   "title": "World Club Dome 2017: Line-Up & Infos",
+   "publisher": "Dance-Charts",
+   "published": "2017-04-23",
+   "fetchedAt": "2026-11-27",
+   "fetchedVia": "exa",
+   "scope": "partial",
+   "sha256": "78cba963862e4ac3c1f9b68bb80cd6a8e162de446755a2b5bf09f206d6cf4901",
+   "bytes": 4909
+  },
+  "captures": [
+   {
+    "page": "lineup",
+    "url": "https://www.dance-charts.de/201704238548/world-club-dome-2017-line-up-infos",
+    "fetchedAt": "2026-11-27",
+    "sha256": "78cba963862e4ac3c1f9b68bb80cd6a8e162de446755a2b5bf09f206d6cf4901"
+   }
+  ]
+ }
+}

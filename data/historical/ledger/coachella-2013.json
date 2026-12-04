@@ -1,0 +1,44 @@
+{
+  "id": "coachella-2013",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "concertaddicts.com",
+    "url": "https://www.concertaddicts.com/news-articles/festivals/festivals-coachella-2013-announces-lineup",
+    "title": "Coachella 2013 Announces Lineup",
+    "publisher": "Concert Addicts",
+    "published": "2013-01-25",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0e4d7acde3c154ad2d08bf5ffe27b17588063e8e2bd1e37686462fcc7280b3ad",
+    "bytes": 3435
+  },
+  "printed": {
+    "days": {
+      "1": "Day 1 (April 12 & April 19)",
+      "2": "Day 2 (April 13 & April 20)",
+      "3": "Day 3 (April 14 & April 21)",
+      "4": "Day 1 (April 12 & April 19)",
+      "5": "Day 2 (April 13 & April 20)",
+      "6": "Day 3 (April 14 & April 21)"
+    }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "coachella",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "W1 2013-04-12..2013-04-14; W2 2013-04-19..2013-04-21",
+    "evidence": "https://en.wikipedia.org/wiki/Coachella",
+    "published": "2026-11-04T02:48:15Z rev 1383675426"
+  },
+  "note": "Concert Addicts' copy of the lineup as announced on 24 January 2013, listed by day; each day's list applies to both weekends, so every act is listed on both, and later changes (cancellations, weekend-only acts, stages) are not shown.",
+  "verified": {
+    "billings": 175,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

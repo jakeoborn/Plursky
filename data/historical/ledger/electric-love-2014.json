@@ -1,0 +1,36 @@
+{
+  "id": "electric-love-2014",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "festivalticker.de",
+    "url": "https://www.festivalticker.de/festivals/electric_love_festival/archiv/",
+    "title": "Das Archiv von: Electric Love Festival",
+    "publisher": "Festivalticker",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "26a94cfdc27d4f9cd5adcd28960433bb1b2668ea5efa463f0cc0eb8a7e7d3725",
+    "bytes": 3970
+  },
+  "printed": {
+    "days": null
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "electric-love",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-07-10..2014-07-12",
+    "evidence": "https://salzburg.orf.at/v2/news/stories/2657573/",
+    "published": "2014-07-13"
+  },
+  "note": "Festivalticker's archive page, a short list of the 2014 bill; no publication date.",
+  "verified": {
+    "billings": 22,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}

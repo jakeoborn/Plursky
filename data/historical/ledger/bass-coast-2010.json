@@ -1,0 +1,37 @@
+{
+  "id": "bass-coast-2010",
+  "method": "unofficial_lineup",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "piquenewsmagazine.com",
+    "url": "https://www.piquenewsmagazine.com/local-arts/sea-to-sky-festival-guide-2485931",
+    "title": "Sea to Sky festival guide",
+    "publisher": "Pique Newsmagazine",
+    "published": "2010-07-09",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "c2805fb20b51546de1602c8c2fa8d1f373c2b1260ed10e7e3ba64723f046e556",
+    "bytes": 2884
+  },
+  "printed": {
+    "days": {}
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "bass-coast",
+    "year": 2010,
+    "lifecycle": "occurred",
+    "dates": "2010-07-23..2010-07-26",
+    "evidence": "https://www.squamishchief.com/local-arts/global-sounds-at-third-annual-bass-coast-3336411",
+    "published": "2011-07-22"
+  },
+  "note": "The artist list in Pique's 9 July 2010 summer festival guide, a few weeks before the festival; it is not presented as the complete bill, and later changes are not shown. Undated: the guide gives no day or stage for any act. \"The Librarian MC Think Tank\" is read as The Librarian and MC Think Tank; the run-together \"Water's Alkarhythm\" cannot be read as a name for certain and is left out. Text saved from Exa's search extract of the article.",
+  "verified": {
+    "billings": 56,
+    "inSourceText": true
+  },
+  "stageOrder": [],
+  "dropped": []
+}
