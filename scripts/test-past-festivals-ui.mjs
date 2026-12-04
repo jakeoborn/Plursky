@@ -175,7 +175,7 @@ try {
     const HIST = H("history/edc-lv.json");
     const reach = a => Math.max(0, ...(a.performers?.length ? a.performers : [a.key]).map(k => HIST.artists[k]?.n || 0));
     const here = a => a.performers?.length === 1 ? (HIST.artists[a.performers[0]]?.y || []).length : 0;
-    const want = edc.artists.map(a => ({ a, n: reach(a), h: here(a) })).filter(x => x.n > 0)
+    const want = edc.artists.filter(a => (a.performers?.length || 1) === 1).map(a => ({ a, n: reach(a), h: here(a) })).filter(x => x.n > 0)
       .sort((x, y) => y.n - x.n || y.h - x.h || x.a.name.localeCompare(y.a.name)).slice(0, 3).map(x => x.a.name);
     ok(await page.locator('[data-edition-cover="edc-las-vegas-2025"]').count() === 1, "EDC 2025 opens with no year cover");
     ok(await page.getByRole("heading", { level: 1, name: "EDC Las Vegas 2025" }).count() === 1, "the cover's heading does not name the festival and the year");

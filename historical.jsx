@@ -514,11 +514,13 @@ function _histAlsoLine(years, year) {
   return `Also here ${other.length} other years · ${Math.min(...other)}–${Math.max(...other)}`;
 }
 
-// The bill: up to 21 acts in three sizes (3, 6, 12), most-booked first, ties
+// The bill: up to 21 solo acts in three sizes (3, 6, 12), most-booked first, ties
 // by years at this festival, then name. A thin lineup keeps every act.
 function _histBill(edition, hist) {
   if (!edition || !hist) return null;
-  const ranked = edition.artists.map(a => {
+  // Solo acts only: a pairing ("A B2B B") would be sized by its bigger name
+  // and print that name twice. Pairings stay in the full list below.
+  const ranked = edition.artists.filter(a => _histKeys(a).length === 1).map(a => {
     const r = _histReach(hist, a);
     return { a, n: r.n, here: (r.years || []).length };
   }).filter(x => x.n > 0)

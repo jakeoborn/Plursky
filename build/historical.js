@@ -883,7 +883,7 @@ function _histAlsoLine(years, year) {
 }
 function _histBill(edition, hist) {
   if (!edition || !hist) return null;
-  var ranked = edition.artists.map(a => {
+  var ranked = edition.artists.filter(a => _histKeys(a).length === 1).map(a => {
     var r = _histReach(hist, a);
     return {
       a,
