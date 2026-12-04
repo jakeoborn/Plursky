@@ -21,6 +21,8 @@ const COPY = [
   'privacy.html',
   'manifest.json',
   'sw.js',
+  // Loaded by index.html; in the app it only defines a no-op plurskyTrack.
+  'analytics.js',
   'apple-touch-icon.png',
   'icon-192.png',
   'icon-512.png',

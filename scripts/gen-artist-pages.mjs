@@ -220,6 +220,7 @@ ${ld.map(x => `<script type="application/ld+json">\n${JSON.stringify(x, null, 2)
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="lnk" href="/artists/">Artists</a><a class="btn primary" href="${appStoreHref('web-artist')}">Get the app</a></nav></div></header>
 ${body.replace('<footer><p>', `<footer>${lastmod ? `<p class="note">Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p>`)}
+<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;

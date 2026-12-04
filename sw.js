@@ -328,6 +328,7 @@ const LOCAL = [
   './festival-art/tiles/ilesoniq-2027.webp',
   './festival-art/tiles/wobbleland-2027.webp',
   './festival-art/tiles/tomorrowland-winter-2027.webp',
+  `./analytics.js?v=${APP_VER}`,
   `./build/ios-frame.js?v=${APP_VER}`,
   `./build/data.js?v=${APP_VER}`,
   `./build/supabase.js?v=${APP_VER}`,
@@ -384,7 +385,8 @@ function isPassThrough(url) {
          url.includes('api.music.apple.com')   ||
          url.includes('anthropic.com')          ||
          url.includes('/v1/messages')           ||
-         url.includes('.supabase.co');
+         url.includes('.supabase.co')          ||
+         url.includes('i.posthog.com');
 }
 
 function isCDN(url) {
