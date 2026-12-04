@@ -20,6 +20,7 @@ import { EDITIONS, dropReason, lineupDropReason } from "./editions.mjs";
 import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
+import { writeHistory } from "./build-artist-history.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -233,5 +234,8 @@ if (isMain) {
     if (!existsSync(idxFile) || readFileSync(idxFile, "utf8") !== idx) { bad++; console.error("  ✗ index.json is not what the editions build — rerun build-editions.mjs"); }
     else console.log(`  ✓ index.json matches ${built.length} editions`);
   } else { writeFileSync(idxFile, idx); console.log(`  ✓ index.json: ${built.length} editions · ${idx.length} B`); }
+  // The per-festival artist history (Also here, the poster bill) reads the
+  // edition files just written, so it can never fall behind a new year.
+  bad += writeHistory({ check });
   process.exit(bad ? 1 : 0);
 }

@@ -170,6 +170,58 @@ try {
   await noSideScroll("EDC day 1");
   await shot("3-edc-friday");
 
+  // ── the year cover: a poster per year, the bill, the years ribbon, Also here ──
+  {
+    const HIST = H("history/edc-lv.json");
+    const reach = a => Math.max(0, ...(a.performers?.length ? a.performers : [a.key]).map(k => HIST.artists[k]?.n || 0));
+    const here = a => a.performers?.length === 1 ? (HIST.artists[a.performers[0]]?.y || []).length : 0;
+    const want = edc.artists.map(a => ({ a, n: reach(a), h: here(a) })).filter(x => x.n > 0)
+      .sort((x, y) => y.n - x.n || y.h - x.h || x.a.name.localeCompare(y.a.name)).slice(0, 3).map(x => x.a.name);
+    ok(await page.locator('[data-edition-cover="edc-las-vegas-2025"]').count() === 1, "EDC 2025 opens with no year cover");
+    ok(await page.getByRole("heading", { level: 1, name: "EDC Las Vegas 2025" }).count() === 1, "the cover's heading does not name the festival and the year");
+    await page.locator("[data-edition-bill]").waitFor({ timeout: 10000 });
+    const xl = await page.locator(".hist-bill-xl > span").allTextContents();
+    ok(JSON.stringify(xl) === JSON.stringify(want), `the bill's top line is ${xl.join(", ")}, the archive's most-booked acts are ${want.join(", ")}`);
+    const yrs = INDEX.editions.filter(e => e.festivalId === "edc-lv");
+    ok(await page.locator("[data-edition-years] .hist-y").count() === yrs.length, `the years ribbon shows ${await page.locator("[data-edition-years] .hist-y").count()} years, the library has ${yrs.length}`);
+    ok((await page.locator('[data-edition-years] [aria-current="page"]').textContent()).includes("2025"), "the years ribbon does not mark 2025 as this page");
+    const also = await page.locator("[data-stage] [data-also-here]").allTextContents();
+    ok(also.length > 0 && also.every(t => /^Also here (\d{4}( · \d{4})*|\d+ other years · \d{4}–\d{4})$/.test(t)), `Also here lines are missing or malformed: ${also.slice(0, 3).join(" | ")}`);
+    ok(await page.locator("[data-stage] [data-also-here]").filter({ hasText: "2025" }).count() === 0, "an Also here line lists the year on screen");
+    await noSideScroll("EDC cover");
+    // the list scrolls under the pinned days and search
+    await page.evaluate(() => { const sc = document.querySelector("[data-past-edition] [data-scroll-body]"), tb = document.querySelector(".hist-tools"); sc.scrollTop = tb.offsetTop + 160; });
+    await sleep(200);
+    ok(await page.evaluate(() => { const tb = document.querySelector(".hist-tools"), sc = document.querySelector("[data-past-edition] [data-scroll-body]"); return Math.abs(tb.getBoundingClientRect().top - sc.getBoundingClientRect().top) < 2; }), "days and search do not stay pinned over the list");
+    await shot("3a-edc-2025-list");
+    // the ribbon switches year in place: a set-times year, then a lineup-only one
+    const other = yrs.filter(e => e.id !== "edc-las-vegas-2025" && e.completeness !== "lineup_only").sort((a, b) => a.year - b.year)[0];
+    const lineup = yrs.find(e => e.completeness === "lineup_only");
+    await page.evaluate(() => document.querySelector("[data-past-edition] [data-scroll-body]").scrollTo({ top: 0 }));
+    await page.getByRole("button", { name: `${other.year}, set times` }).click();
+    await page.locator(`[data-edition-cover="${other.id}"]`).waitFor({ timeout: 10000 });
+    await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
+    await noSideScroll(`${other.id} cover`);
+    await shot(`3b-${other.id}-cover`);
+    if (lineup) {
+      await page.getByRole("button", { name: `${lineup.year}, lineup` }).click();
+      await page.locator(`[data-edition-cover="${lineup.id}"]`).waitFor({ timeout: 10000 });
+      await page.locator("[data-edition-bill]").waitFor({ timeout: 10000 });
+      ok(await page.locator('[data-edition-stamp]').getAttribute("aria-label") === "Lineup", `${lineup.id}'s stamp does not say Lineup`);
+      ok(await page.getByText(/\d:\d\d [AP]M/).count() === 0, `${lineup.id}, a lineup-only year, shows a time`);
+      await noSideScroll(`${lineup.id} cover`);
+      await shot(`3c-${lineup.id}-lineup-cover`);
+    }
+    // a computer-width look at one cover, then back to the phone
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await sleep(300);
+    await shot(`3d-${(lineup || other).id}-wide`);
+    await page.setViewportSize({ width: 393, height: 852 });
+    await page.getByRole("button", { name: "2025, set times" }).click();
+    await page.locator('[data-edition-cover="edc-las-vegas-2025"]').waitFor({ timeout: 10000 });
+    await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
+  }
+
   // ── search spans every day ──
   const needle = edc.artists.find(a => edc.sets.filter(s => s.artistId === a.id).length > 1) || edc.artists[0];
   const hits = edc.sets.filter(s => edc.artists.find(a => a.id === s.artistId).name.toLowerCase().includes(needle.name.toLowerCase()));
@@ -261,6 +313,8 @@ try {
   ok(await page.getByText(/\d:\d\d [AP]M/).count() === 0, "lineup_only shows a time");
   ok(await page.locator("[aria-pressed]").count() === 0, "lineup_only shows day tabs");
   await noSideScroll("lineup_only");
+  ok(await page.locator('[data-edition-cover="fixture-fest-2024"]').count() === 1, "a lineup_only edition opens with no year cover");
+  ok(await page.locator("[data-edition-bill], [data-also-here], [data-edition-years]").count() === 0, "a festival with no history file (and one year) shows a bill, Also here lines or a years ribbon");
   await shot("6-lineup-only");
 
   // ── real lineup_only editions: the day and stage the official lineup printed, no times ──

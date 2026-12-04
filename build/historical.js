@@ -768,9 +768,19 @@ function HistoricalEditionView({
     id: state.pastEdition,
     back: back
   });
+  var listed = _histListedEditions(idx.data);
+  var years = listed.filter(e => e.festivalId === meta.festivalId).sort((a, b) => b.year - a.year);
+  var go = id => setState(s => ({
+    ...s,
+    pastEdition: id
+  }));
   return React.createElement(_HistEdition, {
+    key: meta.id,
     meta: meta,
-    back: back
+    back: back,
+    years: years,
+    go: go,
+    archiveSize: listed.length
   });
 }
 function _HistCalendarYear({
@@ -845,12 +855,183 @@ function _HistCalendarYear({
     }
   }, "This year's lineup isn't in Plursky yet. Your photos stay filed under ", entry.name, " and will sit beside its lineup once it's added."))));
 }
+var _histKeys = a => a && a.performers && a.performers.length ? a.performers : a && a.key ? [a.key] : [];
+function _histReach(hist, a) {
+  if (!hist || !a) return {
+    n: 0,
+    years: null
+  };
+  var keys = _histKeys(a);
+  var n = Math.max(0, ...keys.map(k => hist.artists[k] && hist.artists[k].n || 0));
+  var years = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].y : null;
+  return {
+    n,
+    years
+  };
+}
+function _histAlsoLine(years, year) {
+  var other = (years || []).filter(y => y !== year);
+  if (!other.length) return null;
+  if (other.length <= 4) return `Also here ${[...other].sort((a, b) => a - b).join(" · ")}`;
+  return `Also here ${other.length} other years · ${Math.min(...other)}–${Math.max(...other)}`;
+}
+function _histBill(edition, hist) {
+  if (!edition || !hist) return null;
+  var ranked = edition.artists.map(a => {
+    var r = _histReach(hist, a);
+    return {
+      a,
+      n: r.n,
+      here: (r.years || []).length
+    };
+  }).filter(x => x.n > 0).sort((x, y) => y.n - x.n || y.here - x.here || x.a.name.localeCompare(y.a.name));
+  if (!ranked.length) return null;
+  var top = ranked.slice(0, 21);
+  var most = ranked.reduce((m, x) => x.here > (m ? m.here : 0) ? x : m, null);
+  return {
+    xl: top.slice(0, 3),
+    l: top.slice(3, 9),
+    m: top.slice(9, 21),
+    more: edition.artists.length - top.length,
+    most
+  };
+}
+function _HistCover({
+  meta,
+  edition,
+  hist,
+  years,
+  go,
+  archiveSize
+}) {
+  var lineupOnly = meta.completeness === "lineup_only";
+  var order = [...years].sort((a, b) => a.year - b.year);
+  var no = order.findIndex(e => e.id === meta.id) + 1;
+  var range = _histDateRange(meta.days);
+  var stats = [meta.days.length > 1 && [meta.days.length, "Days"], meta.counts.stages > 0 && [meta.counts.stages, meta.counts.stages === 1 ? "Stage" : "Stages"], lineupOnly || !meta.counts.sets ? [meta.counts.artists, "Acts"] : [meta.counts.sets, "Sets"]].filter(Boolean);
+  var bill = _histBill(edition, hist);
+  var name = a => a.name;
+  var barcode = typeof npBarcode === "function" ? npBarcode(meta.id) : undefined;
+  return React.createElement("div", {
+    className: "np-poster hist-cover",
+    "data-edition-cover": meta.id
+  }, React.createElement("div", {
+    className: "np-meta"
+  }, React.createElement("div", null, React.createElement("div", {
+    className: "np-mono"
+  }, "Plursky archive"), no > 0 && React.createElement("div", {
+    className: "np-mono",
+    style: {
+      marginTop: 2
+    }
+  }, "No. ", String(no).padStart(2, "0"), " of ", String(order.length).padStart(2, "0"))), React.createElement("div", {
+    className: "np-stamp",
+    "data-edition-stamp": true,
+    "aria-label": lineupOnly ? "Lineup" : "Set times"
+  }, lineupOnly ? "Lineup" : React.createElement(React.Fragment, null, "Set", React.createElement("br", null), "times"))), React.createElement("div", {
+    className: "hist-titlebox"
+  }, React.createElement("div", {
+    className: "hist-year",
+    "aria-hidden": "true"
+  }, meta.year), React.createElement("h1", {
+    className: "hist-fname"
+  }, meta.festivalName, React.createElement("span", {
+    className: "hist-sr"
+  }, " ", meta.year)), range && React.createElement("div", {
+    className: "np-mono-m hist-dates"
+  }, range)), React.createElement("dl", {
+    className: "hist-stats",
+    "data-edition-stats": true
+  }, stats.map(([v, l]) => React.createElement("div", {
+    key: l
+  }, React.createElement("dt", {
+    className: "np-mono"
+  }, l), React.createElement("dd", null, v.toLocaleString("en-US"))))), bill && React.createElement(React.Fragment, null, React.createElement("div", {
+    className: "np-cut"
+  }, React.createElement("b", null, "The bill"), React.createElement("span", null, meta.counts.artists.toLocaleString("en-US"), " acts")), React.createElement("div", {
+    className: "hist-bill",
+    "data-edition-bill": true
+  }, bill.xl.length > 0 && React.createElement("p", {
+    className: "hist-bill-xl"
+  }, bill.xl.map(x => React.createElement("span", {
+    key: x.a.id
+  }, name(x.a)))), bill.l.length > 0 && React.createElement("p", {
+    className: "hist-bill-l"
+  }, bill.l.map((x, i) => React.createElement(React.Fragment, {
+    key: x.a.id
+  }, i > 0 && React.createElement("i", {
+    "aria-hidden": "true"
+  }, " / "), React.createElement("span", null, name(x.a))))), bill.m.length > 0 && React.createElement("p", {
+    className: "hist-bill-m"
+  }, bill.m.map((x, i) => React.createElement(React.Fragment, {
+    key: x.a.id
+  }, i > 0 && React.createElement("i", {
+    "aria-hidden": "true"
+  }, " · "), React.createElement("span", null, name(x.a))))), bill.more > 0 && React.createElement("p", {
+    className: "np-mono hist-bill-more"
+  }, "+ ", bill.more.toLocaleString("en-US"), " more below"), React.createElement("p", {
+    className: "hist-bill-note"
+  }, "Sized by how many of the ", archiveSize.toLocaleString("en-US"), " festival years in Plursky list each act."), bill.most && bill.most.here >= 3 && years.length >= 3 && React.createElement("p", {
+    className: "hist-bill-most",
+    "data-edition-most": true
+  }, React.createElement("span", {
+    className: "np-mono"
+  }, "Most years here"), React.createElement("b", null, bill.most.a.name), " ", React.createElement("span", null, bill.most.here, " of the ", years.length, " years in Plursky")))), years.length > 1 && React.createElement("div", {
+    className: "hist-years",
+    "data-edition-years": true
+  }, React.createElement("div", {
+    className: "np-mono"
+  }, React.createElement("span", {
+    id: `hist-years-${meta.id}`
+  }, meta.festivalName, " in Plursky"), React.createElement("span", {
+    "aria-hidden": "true"
+  }, " · ■ set times")), React.createElement("div", {
+    className: "hist-yrow",
+    role: "group",
+    "aria-labelledby": `hist-years-${meta.id}`
+  }, years.map(e => {
+    var label = `${e.year}, ${e.completeness === "lineup_only" ? "lineup" : "set times"}`;
+    return e.id === meta.id ? React.createElement("span", {
+      key: e.id,
+      className: "hist-y",
+      "aria-current": "page",
+      "aria-label": label
+    }, e.completeness !== "lineup_only" && React.createElement("i", {
+      "aria-hidden": "true"
+    }, "■"), e.year) : React.createElement("button", {
+      key: e.id,
+      type: "button",
+      className: "hist-y",
+      "aria-label": label,
+      onClick: () => go(e.id)
+    }, e.completeness !== "lineup_only" && React.createElement("i", {
+      "aria-hidden": "true"
+    }, "■"), e.year);
+  }))), React.createElement("div", {
+    className: "np-foot hist-foot"
+  }, React.createElement("div", {
+    className: "np-barcode",
+    "aria-hidden": "true",
+    style: barcode ? {
+      background: barcode
+    } : undefined
+  }), React.createElement("div", {
+    className: "np-mono"
+  }, meta.id.toUpperCase())));
+}
 function _HistEdition({
   meta,
-  back
+  back,
+  years = [],
+  go = () => {},
+  archiveSize = 0
 }) {
   var [res, retry] = useHistorical(`editions/${meta.id}.json`);
+  var [histRes] = useHistorical(`history/${/^[a-z0-9-]+$/.test(meta.festivalId || "") ? meta.festivalId : "none"}.json`);
+  var hist = histRes.status === "ready" && histRes.data && histRes.data.artists ? histRes.data : null;
   var [day, setDay] = React.useState(meta.days[0]?.day);
+  var toolbar = React.useRef(null),
+    pin = React.useRef(null);
   var [q, setQ] = React.useState("");
   var [about, setAbout] = React.useState(false);
   var scroller = React.useRef(null);
@@ -929,6 +1110,13 @@ function _HistEdition({
     day: "numeric",
     year: "numeric"
   }), ")"))));
+  var also = a => {
+    var line = hist && _histAlsoLine(_histReach(hist, a).years, meta.year);
+    return line ? React.createElement("div", {
+      "data-also-here": true,
+      className: "np-mono hist-also"
+    }, line) : null;
+  };
   var setRow = (s, sub) => React.createElement("li", {
     key: s.id,
     style: {
@@ -971,7 +1159,7 @@ function _HistEdition({
       lineHeight: "18px",
       color: "var(--text-2)"
     }
-  }, sub)));
+  }, sub), also(view.artist[s.artistId])));
   var body = null;
   var place = a => (a.appearances || []).map(x => [x.day && _histDayParts(meta.days.find(d => d.day === x.day) || {}).name, view.stage[x.stageId]?.name].filter(Boolean).join(" · ")).filter(Boolean).join("; ");
   var nameRow = (a, sub) => React.createElement("li", {
@@ -993,7 +1181,7 @@ function _HistEdition({
       lineHeight: "18px",
       color: "var(--text-2)"
     }
-  }, sub));
+  }, sub), also(a));
   var byName = (a, b) => a.name.localeCompare(b.name);
   if (e && lineupOnly) {
     var printedDays = e.artists.some(a => (a.appearances || []).some(x => x.day));
@@ -1096,7 +1284,7 @@ function _HistEdition({
     var jump = id => {
       var el = scroller.current?.querySelector(`[data-stage="${CSS.escape(id)}"]`);
       if (el && scroller.current) scroller.current.scrollTo({
-        top: el.offsetTop - 8,
+        top: el.offsetTop - (toolbar.current?.offsetHeight || 0) - 8,
         behavior: "smooth"
       });
     };
@@ -1161,17 +1349,55 @@ function _HistEdition({
       short: p.name
     });
   });
-  return React.createElement(Screen, null, React.createElement(_HistHeader, {
-    title: meta.festivalName,
-    sub: frozen,
-    onBack: back,
-    right: infoBtn
+  var toTools = () => {
+    var sc = scroller.current,
+      at = pin.current;
+    if (sc && at && sc.scrollTop > at.offsetTop) sc.scrollTo({
+      top: at.offsetTop
+    });
+  };
+  return React.createElement(Screen, null, React.createElement("div", {
+    className: "np hist-page",
+    "data-past-edition": meta.id
+  }, React.createElement("div", {
+    className: "hist-bar"
+  }, React.createElement("button", {
+    onClick: back,
+    "aria-label": "Back",
+    style: fieldIconBtn
+  }, React.createElement("svg", {
+    width: "20",
+    height: "20",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  }, React.createElement("path", {
+    d: "M15 6 L9 12 L15 18"
+  }))), React.createElement("div", {
+    className: "np-mono hist-bar-sub"
+  }, frozen), infoBtn), React.createElement(ScrollBody, {
+    ref: scroller,
+    style: {
+      position: "relative",
+      padding: "0 0 94px"
+    }
+  }, React.createElement("div", {
+    className: "hist-sheet"
+  }, React.createElement(_HistCover, {
+    meta: meta,
+    edition: e,
+    hist: hist,
+    years: years,
+    go: go,
+    archiveSize: archiveSize
   }), React.createElement("div", {
     style: {
-      padding: "8px 20px 8px",
+      padding: "14px 20px 0",
       display: "grid",
-      gap: 8,
-      borderBottom: "1px solid var(--line)"
+      gap: 8
     }
   }, React.createElement("p", {
     "data-edition-status": true,
@@ -1189,7 +1415,13 @@ function _HistEdition({
   }, "Past edition"), " · ", _histDateRange(meta.days), checked && React.createElement(React.Fragment, null, " · ", e?.provenance?.unofficial || e?.provenance?.extractionMethod === "live_dataset" ? "source read" : e?.provenance?.extractionMethod === "official_sources" ? "latest source" : "source archived", " ", checked)), React.createElement(_HistYourPhotos, {
     editionId: meta.id,
     artistName: id => view?.artist[id]?.name || null
-  }), (!lineupOnly || lineupDays) && !query && groups.map(g => React.createElement("div", {
+  })), React.createElement("div", {
+    ref: pin,
+    "aria-hidden": "true"
+  }), React.createElement("div", {
+    ref: toolbar,
+    className: "hist-tools"
+  }, (!lineupOnly || lineupDays) && !query && groups.map(g => React.createElement("div", {
     key: g.name || "days",
     role: "group",
     "aria-label": g.name || "Days",
@@ -1214,18 +1446,14 @@ function _HistEdition({
     })}`,
     onClick: () => {
       setDay(d.day);
-      scroller.current?.scrollTo({
-        top: 0
-      });
+      toTools();
     }
   }, d.short.slice(0, 3), " ", +d.date.slice(8))), lineupOnly && React.createElement(_HistChip, {
     on: day === "all",
     label: "The whole lineup",
     onClick: () => {
       setDay("all");
-      scroller.current?.scrollTo({
-        top: 0
-      });
+      toTools();
     }
   }, "All"))), React.createElement("input", {
     type: "search",
@@ -1238,25 +1466,23 @@ function _HistEdition({
       boxSizing: "border-box",
       minHeight: 40,
       padding: "0 12px",
-      borderRadius: 10,
+      borderRadius: 4,
       border: "1px solid var(--line-2)",
       background: "var(--paper-2)",
       color: "var(--ink)",
       fontFamily: "inherit",
       fontSize: 16
     }
-  })), React.createElement(ScrollBody, {
-    ref: scroller,
+  })), React.createElement("div", {
     style: {
-      position: "relative",
-      padding: "8px 20px 94px"
+      padding: "8px 20px 0"
     }
   }, res.status !== "ready" ? React.createElement(_HistStatus, {
     res: res,
     retry: retry,
     what: meta.name
-  }) : React.createElement(React.Fragment, null, noteBlock, body)), about && e && React.createElement(_HistProvenance, {
+  }) : React.createElement(React.Fragment, null, noteBlock, body)))), about && e && React.createElement(_HistProvenance, {
     edition: e,
     onClose: () => setAbout(false)
-  }));
+  })));
 }

@@ -4209,8 +4209,11 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
 {
   console.log("▸ Past Festivals UI gate — the archived library renders from its files, read-only");
   try {
+    // In CI the year covers' screenshots ride along with the wide-layout
+    // shots artifact (WIDE_SHOTS), so a design change shows its pixels.
+    const pastShots = process.env.PLURSKY_PAST_SHOTS || (process.env.WIDE_SHOTS ? join(process.env.WIDE_SHOTS, "past-festivals") : "");
     const out = execFileSync(process.execPath, ["scripts/test-past-festivals-ui.mjs"],
-      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], env: { ...process.env, ...(pastShots && { PLURSKY_PAST_SHOTS: pastShots }) } });
     process.stdout.write(out);
   } catch (e) {
     const detail = gateDetail(e);
