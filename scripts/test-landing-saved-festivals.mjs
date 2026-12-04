@@ -44,7 +44,7 @@ ctx.addEventListener = noop; ctx.removeEventListener = noop; ctx.dispatchEvent =
 ctx.matchMedia = () => ({ matches: false, addEventListener: noop, addListener: noop });
 vm.createContext(ctx);
 vm.runInContext(MODS, ctx);
-for (const n of ["data", "photo-tag", "landing", "spotify"]) {
+for (const n of ["data", "photo-tag", "landing", "poster", "spotify"]) {
   vm.runInContext(readFileSync(join(ROOT, "build", `${n}.js`), "utf8"), ctx, { filename: `build/${n}.js` });
 }
 const S = vm.runInContext(
@@ -53,6 +53,7 @@ const S = vm.runInContext(
       momentsForFestival, unattributedMoments, festivalMemoryCount,
       readFestivalView, writeFestivalView, _landingFestivalState,
       _dedupeLibrary, _dedupeByMedia, _landingPrimary, landingCanEnter,
+      _landingCountdownTarget, posterCountdownModel,
       _sortFestivalsForSwitcher, _festivalPhase,
       FESTIVALS_REGISTRY, FESTIVAL_CONFIG, _DATA_SETS,
       getActiveFestivalId, festivalCanBeActive, _setPlusSub })`, ctx);
@@ -407,6 +408,61 @@ if (typeof S._landingPrimary === "function") {
     "primary: enterability is the SAME predicate the row locks on, entitlement included");
 } else {
   check(false, "HARNESS: _landingPrimary not reachable from build/landing.js");
+}
+
+// ── 4f. The home countdown: which festival, and what it says ─────────────
+// Jake, Dec 3: count down to your next saved festival, or the next big one if
+// none is saved. The poster's button walks in, so only an enterable festival
+// with real dates may be the target, the same lock as the primary action.
+{
+  const T0 = Date.UTC(2027, 0, 10, 20, 0, 0);
+  const day = 864e5;
+  const mk = (id, startIn, extra = {}) => ({ available: true, previewOnly: false, ...extra, config: {
+    id, name: id, location: "Somewhere", dates: "Jan",
+    startMs: T0 + startIn, endMs: T0 + startIn + 2 * day, ...(extra.config || {}) } });
+  const soon = mk("soon", 3 * day), later = mk("later", 40 * day), mineLater = mk("mine-later", 60 * day);
+  const gatedSoon = mk("gated-soon", 1 * day, { available: false });
+  const liveOne = mk("live-one", -day);
+  const ended = mk("ended", -30 * day);
+  const tgt = (list, ids) => S._landingCountdownTarget(list, ids, T0, false);
+  let t = tgt([soon, later, mineLater], ["mine-later"]);
+  check(t && t.entry === mineLater && t.kind === "saved",
+    "countdown: a saved festival beats a sooner one you did not save");
+  t = tgt([soon, later, mineLater], ["later", "mine-later"]);
+  check(t && t.entry === later, "countdown: of your saved festivals, the soonest one");
+  t = tgt([soon, later, liveOne], ["later", "live-one"]);
+  check(t && t.entry === liveOne && t.kind === "saved", "countdown: a saved festival that is on now comes first");
+  t = tgt([gatedSoon, later, soon], []);
+  check(t && t.entry === soon && t.kind === "next",
+    "countdown: with nothing saved, the soonest festival you can open (a gated one is skipped)");
+  t = tgt([ended, later], ["ended"]);
+  check(t && t.entry === later && t.kind === "next",
+    "countdown: a saved festival that has ended hands over to the next one up");
+  check(tgt([gatedSoon, ended], []) === null, "countdown: no enterable festival ahead, no countdown");
+  check(tgt([mk("tba", 0, { config: { startMs: undefined, endMs: undefined } })], []) === null,
+    "countdown: a festival with no dates is never counted down to");
+
+  // The numbers. Three days at local midnight (Pacific: 08:00Z), 10 days,
+  // 5 hours and 3 minutes ahead of the clock.
+  const start = Date.UTC(2027, 0, 21, 8, 0, 0);
+  const fx = { available: true, config: { id: "fx", name: "Fixture Fest", location: "Desert, NV", year: 2027,
+    startMs: start, endMs: start + 3 * day - 1,
+    dayDates: { 1: { y: 2027, m: 0, d: 21, midnightUtc: start }, 2: { y: 2027, m: 0, d: 22, midnightUtc: start + day },
+                3: { y: 2027, m: 0, d: 23, midnightUtc: start + 2 * day } } } };
+  const now = start - (10 * day + 5 * 36e5 + 3 * 6e4);
+  const m = S.posterCountdownModel(fx, now);
+  check(m && m.big === "10" && m.unit === "DAYS TO GO",
+    `countdown: the hero numeral is whole days down (got ${m && m.big} ${m && m.unit})`);
+  check(m && JSON.stringify(m.cells) === JSON.stringify([["DAYS", "10"], ["HRS", "05"], ["MIN", "03"]]),
+    `countdown: days, hours and minutes in the grid (got ${JSON.stringify(m && m.cells)})`);
+  check(m && m.dates && m.dates.from.d === 21 && m.dates.to.d === 23 && m.dates.from.m === 0,
+    "countdown: the date numerals are the festival's own first and last day");
+  const h = S.posterCountdownModel(fx, start - 6 * 36e5);
+  check(h && h.big === "6" && h.unit === "HOURS TO GO", "countdown: under a day it counts hours");
+  const l = S.posterCountdownModel(fx, start + day + 36e5);
+  check(l && l.phase === "live" && l.big === "2" && /Day 2 of 3/.test(l.caption),
+    `countdown: on day two it says so (got ${JSON.stringify(l && [l.phase, l.big, l.caption])})`);
+  check(!/NaN|undefined/.test(JSON.stringify([m, h, l])), "countdown: no NaN or undefined anywhere in the model");
 }
 
 // ── 5. Per-festival view state is per festival ────────────────────────────

@@ -2390,6 +2390,11 @@ function getActiveFestivalId() {
 // leaves the address alone (the boot's own ?f= switch has already edited it).
 function setActiveFestivalAndReload(id, opts) {
   opts = opts || {};
+  // Analytics (analytics.js): the next load reports festival_opened with
+  // source "switch", and the page view this pushState would log is dropped,
+  // since the reload logs the real one.
+  window.__plkSwitching = true;
+  try { sessionStorage.setItem("plk_festival_switch", id); } catch {}
   // Screen links: the switch becomes a history entry of its own, so Back
   // returns to the screen it was made from. Written before the reload, and
   // before __plkReloading stops any further address writes for this page.

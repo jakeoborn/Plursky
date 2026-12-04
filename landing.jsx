@@ -269,6 +269,24 @@ function _landingPrimary(ordered, savedIds, now, plus) {
       || null;
 }
 
+// The countdown's festival (Jake, Dec 3: "counts down to the user's next saved
+// festival, or the next big one if none is saved"). Only an ENTERABLE festival
+// with real dates, because the poster's button walks into it. The registry is
+// already only the top festivals, so "the next big one" is the soonest of it.
+// kind: "saved" (one of yours) or "next" (the soonest anyone can open).
+function _landingCountdownTarget(ordered, savedIds, now, plus) {
+  const ids = savedIds || [];
+  const phase = (f) => (typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming");
+  const list = (ordered || []).filter(f => f && f.config && typeof f.config.startMs === "number"
+    && typeof f.config.endMs === "number" && landingCanEnter(f, now, plus));
+  const soonest = (arr) => arr.filter(f => phase(f) === "upcoming").sort((a, b) => a.config.startMs - b.config.startMs)[0];
+  const mine = list.filter(f => ids.includes(f.config.id));
+  const pick = mine.find(f => phase(f) === "live") || soonest(mine);
+  if (pick) return { entry: pick, kind: "saved" };
+  const any = list.find(f => phase(f) === "live") || soonest(list);
+  return any ? { entry: any, kind: "next" } : null;
+}
+
 function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, plus }) {
   const now = Date.now();
   const st = _landingFestivalState(entry, now, plus);
@@ -670,6 +688,10 @@ function GeneralLandingScreen({ state, setState }) {
   );
 
   const primary = _landingPrimary(ordered, savedIds, now, plus);
+  const countdown = typeof PosterCountdown === "function" ? _landingCountdownTarget(ordered, savedIds, now, plus) : null;
+  // The poster carries its own button; the plain one stays only when it goes
+  // somewhere else (a saved festival that has ended, say).
+  const showPrimary = primary && !(countdown && countdown.entry === primary);
 
   if (plusOpen && typeof PlusSheet === "function") {
     return <PlusSheet feature="early festival access" onClose={() => setPlusOpen(false)} />;
@@ -689,8 +711,10 @@ function GeneralLandingScreen({ state, setState }) {
 
         <GetTheAppCard />
 
+        {countdown && <PosterCountdown target={countdown} onEnter={enterFestival} />}
+
         {/* One clear primary action, answering "what can I do now?". */}
-        {primary && (
+        {showPrimary && (
           <button
             onClick={() => enterFestival(primary.config.id)}
             style={{

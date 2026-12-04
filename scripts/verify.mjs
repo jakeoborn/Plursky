@@ -65,6 +65,7 @@ execFileSync(process.execPath, ["scripts/test-qa-press.mjs"], { cwd: ROOT, stdio
 execFileSync(process.execPath, ["scripts/test-agent-log-merge.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-app-version.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-welcome-page.mjs"], { cwd: ROOT, stdio: "inherit" });
+execFileSync(process.execPath, ["scripts/test-analytics.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-content-readiness.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-tm-affiliate.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-get-app-banner.mjs"], { cwd: ROOT, stdio: "inherit" });
@@ -3591,6 +3592,21 @@ for (const [label, file] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`career arc failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-tp0. Today print hero retry (f4): a timed-out hero render gets one
+// retry on a fresh boot; a second timeout or any other throw fails, and every
+// hero must still be measured. Pure, no browser: runs before the gate it guards.
+{
+  console.log("▸ Today print retry — one retry for a timed-out hero, never a loosening");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-retry-once.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 600000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`today print retry failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

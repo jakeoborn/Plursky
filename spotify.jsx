@@ -6443,6 +6443,8 @@ function MemoriesScreen({ state, setState }) {
   const handleBatchPick = async (e) => {
     const files = Array.from(e.target.files || []);
     e.target.value = ""; // allow re-pick of same files
+    // Web analytics (analytics.js): the photo picker is the web's scan.
+    if (files.length) window.plurskyTrack?.("photo_scan_started", { festival_id: window.FESTIVAL_CONFIG?.id || null, files: files.length, mode: "pick" });
     return processImportedFiles(files);
   };
 
@@ -10411,9 +10413,9 @@ async function _purchaseWinBack(offer) {
   }
 }
 
-// Narrow event adapter. There is no production analytics SDK in Plursky, so
-// events go to a capped local audit log (and a DOM event a future sink can
-// subscribe to). Only allowlisted keys with primitive values survive: no
+// Narrow event adapter. Events go to a capped local audit log and a DOM
+// event; on the web, analytics.js listens to that event and sends two of
+// them (paywall view, purchase start). The iOS app sends nothing. Only allowlisted keys with primitive values survive: no
 // receipt, transaction or customer payload can reach it by construction.
 const PLUS_EVENT_KEY = "plursky_plus_events";
 const _PLUS_EVENT_PROPS = ["entry_feature", "view_number", "is_native", "storefront", "rescue_eligible",
