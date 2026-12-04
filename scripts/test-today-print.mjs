@@ -74,15 +74,16 @@ try {
   const open = async ({ fid, at, saved, extra, width, pick, motion = 'reduce', query = 'tab=home', ready = '[data-night-print]' }) => {
     // open() owns the context until it returns: a throw inside (a goto or ready-wait timeout)
     // closes it, so a hero retry never leaves the first one running (lane III, #631).
+    // The factory only creates the context, so everything after it (wiring included) runs inside
+    // ownedContext's try and a throw anywhere closes it.
     return ownedContext(async () => {
       const ctx = await browser.newContext({ viewport: { width, height: 852 }, serviceWorkers: 'block', reducedMotion: motion, colorScheme: pick });
-      // Nothing leaves the box: the app's CDN scripts come from scripts/vendor/ and every other
-      // outside call is refused, so the print is measured on fixture data alone. wireVendor goes
-      // last: Playwright tries the newest route first, so the vendored copies win over the refusal.
-      await ctx.route(u => !u.toString().startsWith(`http://127.0.0.1:${PORT}/`), r => r.abort());
-      await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/
       return ctx;
     }, async ctx => {
+    // Nothing leaves the box: the app's CDN scripts come from scripts/vendor/ and every other
+    // outside call is refused, so the print is measured on fixture data alone.
+    await ctx.route(u => !u.toString().startsWith(`http://127.0.0.1:${PORT}/`), r => r.abort());
+    await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/; nothing else leaves the box
     await ctx.clock.install({ time: new Date(at) });
     // A forecast in the app's own cache, dated at the pinned clock, so the Sun & weather
     // sheet prints real values (the live fetch is refused) and their inks can be measured.

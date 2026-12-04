@@ -80,7 +80,7 @@ check(/const res = await runOnce\(async \(\) => \{\n(?:[^\n]*TP_HERO_FAULT[^\n]*
 check(!readFileSync(join(ROOT, 'scripts/verify.mjs'), 'utf8').includes('TP_HERO_FAULT') && /process\.env\.TP_HERO_FAULT \|\| ''/.test(gate), 'the TP_HERO_FAULT seam is off unless set by hand (verify never sets it)');
 check(/if \(!res\.ok\) check\(false, `\$\{tag\} threw/.test(gate), 'a hero that still fails is a failed check');
 check(gate.includes('heroRuns === acts.length * 4 && heroesSeen === heroRuns'), 'the floor still requires every hero measured');
-check(/const open = async \([^\n]*\n(?:\s*\/\/[^\n]*\n)*\s*return ownedContext\(\(\) => browser\.newContext\(/.test(gate), 'open() creates its context through ownedContext, so a throw inside closes it');
+check(/const open = async \([^\n]*\n(?:\s*\/\/[^\n]*\n)*\s*return ownedContext\(async \(\) => \{\s*const ctx = await browser\.newContext\([^\n]*\n\s*return ctx;\s*\}, async ctx => \{/.test(gate), 'open() creates its context through ownedContext, and the factory does nothing else, so a throw inside closes it');
 check(!/runOnce\([^)]*\{\s*retries:/.test(gate) && (gate.match(/runOnce\(/g) || []).length === 1, 'runOnce is used once, for heroes only');
 
 // Mutants of the helper: each must fail the suite.
