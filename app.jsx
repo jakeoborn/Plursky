@@ -1248,7 +1248,7 @@ function App() {
       _navFollowRef.current = true;
       setState(p => ({
         ...p, tab: nextTab, artist: nextArtist,
-        ...(nextTab === "past" ? { pastEdition: nextEdition } : {}),
+        ...(nextTab === "past" ? { pastEdition: nextEdition, pastBefore: null } : {}),
       }));
     };
     // A page restored from the back/forward cache after a festival switch is

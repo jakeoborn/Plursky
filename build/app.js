@@ -1802,7 +1802,8 @@ function App() {
         tab: nextTab,
         artist: nextArtist,
         ...(nextTab === "past" ? {
-          pastEdition: nextEdition
+          pastEdition: nextEdition,
+          pastBefore: null
         } : {})
       }));
     };

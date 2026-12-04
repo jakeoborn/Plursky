@@ -81,12 +81,14 @@ function _histBack(state, setState) {
     setState(s => ({
       ...s,
       pastEdition: null,
-      pastDirect: false
+      pastDirect: false,
+      pastBefore: null
     }));
     window._popNav();
   } else if (state.pastEdition) setState(s => ({
     ...s,
-    pastEdition: null
+    pastEdition: null,
+    pastBefore: null
   }));else if (window._popNav) window._popNav();else setState(s => ({
     ...s,
     tab: "home"
@@ -193,11 +195,12 @@ function usePastEditionIndex() {
   var [res] = useHistorical("index.json");
   return res.status === "ready" ? res.data : null;
 }
-function openPastEdition(id) {
+function openPastEdition(id, before) {
   (window._pushNav || (() => {}))({
     tab: "past",
     pastEdition: id,
     pastDirect: true,
+    pastBefore: before || null,
     artist: null
   });
 }
@@ -215,6 +218,7 @@ function PastEditionsSection({
   var {
     editions
   } = usePastEditions(festivalId);
+  var before = +(/-(\d{4})$/.exec(festivalId || "") || [])[1] || null;
   if (!editions.length) return null;
   return React.createElement("section", {
     "aria-labelledby": "past-editions-h",
@@ -229,7 +233,7 @@ function PastEditionsSection({
     }
   }, "Past editions"), editions.map(e => React.createElement("button", {
     key: e.id,
-    onClick: () => openPastEdition(e.id),
+    onClick: () => openPastEdition(e.id, before),
     style: {
       width: "100%",
       display: "flex",
@@ -769,7 +773,8 @@ function HistoricalEditionView({
     back: back
   });
   var listed = _histListedEditions(idx.data);
-  var years = listed.filter(e => e.festivalId === meta.festivalId).sort((a, b) => b.year - a.year);
+  var cap = state.pastBefore;
+  var years = listed.filter(e => e.festivalId === meta.festivalId && (e.id === meta.id || !cap || e.year < cap)).sort((a, b) => b.year - a.year);
   var go = id => setState(s => ({
     ...s,
     pastEdition: id
@@ -780,7 +785,8 @@ function HistoricalEditionView({
     back: back,
     years: years,
     go: go,
-    archiveSize: listed.length
+    archiveSize: listed.length,
+    cap: cap
   });
 }
 function _HistCalendarYear({
@@ -1024,11 +1030,24 @@ function _HistEdition({
   back,
   years = [],
   go = () => {},
-  archiveSize = 0
+  archiveSize = 0,
+  cap = null
 }) {
   var [res, retry] = useHistorical(`editions/${meta.id}.json`);
   var [histRes] = useHistorical(`history/${/^[a-z0-9-]+$/.test(meta.festivalId || "") ? meta.festivalId : "none"}.json`);
-  var hist = histRes.status === "ready" && histRes.data && histRes.data.artists ? histRes.data : null;
+  var rawHist = histRes.status === "ready" && histRes.data && histRes.data.artists ? histRes.data : null;
+  var hist = React.useMemo(() => {
+    if (!rawHist || !cap) return rawHist;
+    var artists = {};
+    for (var [k, v] of Object.entries(rawHist.artists)) artists[k] = {
+      ...v,
+      y: v.y.filter(y => y < cap || y === meta.year)
+    };
+    return {
+      ...rawHist,
+      artists
+    };
+  }, [rawHist, cap, meta.year]);
   var [day, setDay] = React.useState(meta.days[0]?.day);
   var toolbar = React.useRef(null),
     pin = React.useRef(null);

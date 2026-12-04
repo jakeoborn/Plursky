@@ -7572,7 +7572,7 @@ function MemoriesScreen({ state, setState }) {
                           <div style={{ display: "flex", gap: 8, marginTop: 8, flexWrap: "wrap" }}>
                             {(pm.editions || []).map(e => (
                               <button key={e.id} data-scan-past-open={e.id} style={ghost}
-                                onClick={() => (window._pushNav || (() => {}))({ tab: "past", pastEdition: e.id, pastDirect: true, artist: null })}>
+                                onClick={() => (window._pushNav || (() => {}))({ tab: "past", pastEdition: e.id, pastDirect: true, pastBefore: null, artist: null })}>
                                 {e.name} · {e.count}
                               </button>
                             ))}

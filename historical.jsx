@@ -73,9 +73,9 @@ function _histBack(state, setState) {
   // Opened straight from a festival (its Home, or its switcher row): back
   // returns there, not to the library the user never saw.
   if (state.pastEdition && state.pastDirect && window._popNav) {
-    setState(s => ({ ...s, pastEdition: null, pastDirect: false }));
+    setState(s => ({ ...s, pastEdition: null, pastDirect: false, pastBefore: null }));
     window._popNav();
-  } else if (state.pastEdition) setState(s => ({ ...s, pastEdition: null }));
+  } else if (state.pastEdition) setState(s => ({ ...s, pastEdition: null, pastBefore: null }));
   else if (window._popNav) window._popNav();
   else setState(s => ({ ...s, tab: "home" }));
 }
@@ -136,8 +136,11 @@ function usePastEditionIndex() {
   return res.status === "ready" ? res.data : null;
 }
 
-function openPastEdition(id) {
-  (window._pushNav || (() => {}))({ tab: "past", pastEdition: id, pastDirect: true, artist: null });
+// before: the year of the festival it was opened from, when it was opened as
+// that festival's look-back. The page then never offers that year or a later
+// one in its year ribbon, just as the look-back itself never does.
+function openPastEdition(id, before) {
+  (window._pushNav || (() => {}))({ tab: "past", pastEdition: id, pastDirect: true, pastBefore: before || null, artist: null });
 }
 
 // The one-line summary a past edition row carries: dates, then what the
@@ -161,12 +164,13 @@ function pastEditionLine(e) {
 // no empty year card pretends an edition exists.
 function PastEditionsSection({ festivalId }) {
   const { editions } = usePastEditions(festivalId);
+  const before = +((/-(\d{4})$/.exec(festivalId || "") || [])[1]) || null;
   if (!editions.length) return null;
   return (
     <section aria-labelledby="past-editions-h" style={{ padding: "0 20px" }}>
       <h2 id="past-editions-h" className="duo-sect" style={{ marginBottom: 4 }}>Past editions</h2>
       {editions.map(e => (
-        <button key={e.id} onClick={() => openPastEdition(e.id)} style={{
+        <button key={e.id} onClick={() => openPastEdition(e.id, before)} style={{
           width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 64, padding: "10px 0",
           background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
           color: "var(--ink)", textAlign: "left", fontFamily: "inherit", cursor: "pointer",
@@ -433,9 +437,12 @@ function HistoricalEditionView({ state, setState }) {
   const listed = _histListedEditions(idx.data);
   // The festival's other years in the library, newest first: the cover's
   // year ribbon switches between them in place (Back still leaves the page).
-  const years = listed.filter(e => e.festivalId === meta.festivalId).sort((a, b) => b.year - a.year);
+  // Opened as a festival's look-back, the ribbon stops short of that
+  // festival's own year: a look-back never offers its year or a later one.
+  const cap = state.pastBefore;
+  const years = listed.filter(e => e.festivalId === meta.festivalId && (e.id === meta.id || !cap || e.year < cap)).sort((a, b) => b.year - a.year);
   const go = id => setState(s => ({ ...s, pastEdition: id }));
-  return <_HistEdition key={meta.id} meta={meta} back={back} years={years} go={go} archiveSize={listed.length} />;
+  return <_HistEdition key={meta.id} meta={meta} back={back} years={years} go={go} archiveSize={listed.length} cap={cap} />;
 }
 
 // A festival year the photo scan knows (data/historical/scan-calendar.json:
@@ -593,12 +600,20 @@ function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
   );
 }
 
-function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0 }) {
+function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, cap = null }) {
   const [res, retry] = useHistorical(`editions/${meta.id}.json`);
   // Only an id the index lists is fetched (meta came from it), so the path
   // can never be arbitrary; a failed history just leaves the extras off.
   const [histRes] = useHistorical(`history/${/^[a-z0-9-]+$/.test(meta.festivalId || "") ? meta.festivalId : "none"}.json`);
-  const hist = histRes.status === "ready" && histRes.data && histRes.data.artists ? histRes.data : null;
+  const rawHist = histRes.status === "ready" && histRes.data && histRes.data.artists ? histRes.data : null;
+  // As a look-back (cap), the "Also here" years stop short of the festival's
+  // own year too, like the ribbon.
+  const hist = React.useMemo(() => {
+    if (!rawHist || !cap) return rawHist;
+    const artists = {};
+    for (const [k, v] of Object.entries(rawHist.artists)) artists[k] = { ...v, y: v.y.filter(y => y < cap || y === meta.year) };
+    return { ...rawHist, artists };
+  }, [rawHist, cap, meta.year]);
   const [day, setDay] = React.useState(meta.days[0]?.day);
   const toolbar = React.useRef(null), pin = React.useRef(null);
   const [q, setQ] = React.useState("");
