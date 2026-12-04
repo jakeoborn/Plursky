@@ -1327,6 +1327,27 @@ function App() {
     return () => { cancelled = true; clearTimeout(t); };
   }, [state.saved.join(",")]);
 
+  // Web analytics (analytics.js; a no-op in the iOS app). festival_opened once
+  // per load of a festival-scoped screen: "switch" when the festival switcher
+  // reloaded into it, "link" for a ?f= link, otherwise "app_open".
+  React.useEffect(() => {
+    if (state.tab === "landing") return;
+    const id = window.FESTIVAL_CONFIG?.id || null;
+    if (!id || window.__plkFestivalOpenedSent) return;
+    window.__plkFestivalOpenedSent = true;
+    let source = "app_open";
+    try {
+      if (sessionStorage.getItem("plk_festival_switch") === id) source = "switch";
+      else if (new URLSearchParams(window.location.search).has("f")) source = "link";
+      sessionStorage.removeItem("plk_festival_switch");
+    } catch {}
+    window.plurskyTrack?.("festival_opened", { festival_id: id, source });
+  }, [state.tab]);
+  React.useEffect(() => {
+    if (state.tab !== "lineup" || state.artist) return;
+    window.plurskyTrack?.("lineup_viewed", { festival_id: window.FESTIVAL_CONFIG?.id || null });
+  }, [state.tab, state.artist]);
+
   let body;
   // General Home is checked BEFORE state.artist: it is the one surface that is
   // not scoped to a festival, so no festival-scoped screen may mount under it
