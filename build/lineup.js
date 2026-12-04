@@ -5310,6 +5310,7 @@ function ShareLineupButton({
     return next;
   });
   var [linkOpen, setLinkOpen] = React.useState(false);
+  var [cardOpen, setCardOpen] = React.useState(false);
   var [busy, setBusy] = React.useState(false);
   var [done, setDone] = React.useState(null);
   var wrap = (key, fn) => async () => {
@@ -5422,7 +5423,10 @@ function ShareLineupButton({
       icon: "img",
       label: "Image for stories",
       sub: "1080×1920 PNG",
-      onClick: wrap("image", shareLineupImage)
+      onClick: typeof SetTimesCardSheet === "function" ? () => {
+        setOpen(false);
+        setCardOpen(true);
+      } : wrap("image", shareLineupImage)
     }), React.createElement(ShareMenuItem, {
       icon: "cal",
       label: "Add to calendar",
@@ -5448,7 +5452,15 @@ function ShareLineupButton({
       }
     })));
     return untimed ? ReactDOM.createPortal(menu, document.body) : menu;
-  })(), PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(React.createElement(PlanShareLinkSheet, {
+  })(), cardOpen && typeof SetTimesCardSheet === "function" && ReactDOM.createPortal(React.createElement(SetTimesCardSheet, {
+    saved: state.saved,
+    onClose: () => setCardOpen(false),
+    onDone: k => {
+      setCardOpen(false);
+      setDone(k);
+      setTimeout(() => setDone(null), 1800);
+    }
+  }), document.body), PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(React.createElement(PlanShareLinkSheet, {
     saved: savedInLineup(state.saved),
     onClose: () => setLinkOpen(false)
   }), document.body));
@@ -5686,153 +5698,7 @@ function toggleSave(state, setState, id) {
   } catch {}
 }
 async function shareLineupImage(state) {
-  var saved = state.saved.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean).sort((a, b) => a.day - b.day || compareSetsByTime(a, b, STAGES));
-  if (saved.length === 0) return {
-    ok: false,
-    reason: "empty"
-  };
-  try {
-    await document.fonts?.ready;
-  } catch {}
-  var W = 1080,
-    H = 1920;
-  var cv = document.createElement("canvas");
-  cv.width = W;
-  cv.height = H;
-  var ctx = cv.getContext("2d");
-  var bg = ctx.createLinearGradient(0, 0, 0, H);
-  bg.addColorStop(0, "#f7ede0");
-  bg.addColorStop(0.55, "#eee0cb");
-  bg.addColorStop(1, "#e6d3b6");
-  ctx.fillStyle = bg;
-  ctx.fillRect(0, 0, W, H);
-  var glow = ctx.createRadialGradient(W * 0.85, 220, 30, W * 0.85, 220, 600);
-  glow.addColorStop(0, "rgba(245,154,54,0.42)");
-  glow.addColorStop(1, "rgba(245,154,54,0)");
-  ctx.fillStyle = glow;
-  ctx.fillRect(0, 0, W, 700);
-  ctx.textAlign = "left";
-  ctx.fillStyle = "rgba(26,18,13,0.55)";
-  ctx.font = '600 22px "Geist Mono", monospace';
-  ctx.fillText(`PLURSKY · MY ${(FESTIVAL_CONFIG.shortName || "").toUpperCase()}`, 80, 130);
-  ctx.fillStyle = "#1a120d";
-  ctx.font = '108px "Instrument Serif", serif';
-  ctx.fillText(`My ${FESTIVAL_CONFIG.brand || "Festival"}`, 80, 280);
-  ctx.font = 'italic 108px "Instrument Serif", serif';
-  ctx.fillStyle = "#e85d2e";
-  ctx.fillText("plan", 380, 280);
-  ctx.fillStyle = "rgba(26,18,13,0.6)";
-  ctx.font = '500 26px "Geist Mono", monospace';
-  var stages = [...new Set(saved.map(a => a.stage))].length;
-  ctx.fillText(`${saved.length} SETS · ${stages} STAGES · 3 NIGHTS`, 80, 340);
-  var y = 470;
-  var lastDay = null;
-  var dayMeta = Object.fromEntries(DAYS.map(d => [d.n, {
-    label: d.label,
-    date: d.date.toUpperCase()
-  }]));
-  var _loop6 = async function (a) {
-    if (a.day !== lastDay) {
-      lastDay = a.day;
-      var dm = dayMeta[a.day];
-      ctx.fillStyle = "rgba(26,18,13,0.18)";
-      ctx.fillRect(80, y - 20, W - 160, 1);
-      ctx.fillStyle = "#1a120d";
-      ctx.font = '500 28px "Geist Mono", monospace';
-      ctx.fillText(`${dm.label} · ${dm.date}`, 80, y + 18);
-      ctx.fillStyle = "rgba(26,18,13,0.4)";
-      var dayCount = saved.filter(s => s.day === a.day).length;
-      ctx.textAlign = "right";
-      ctx.fillText(`${dayCount} SETS`, W - 80, y + 18);
-      ctx.textAlign = "left";
-      y += 70;
-    }
-    var stage = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
-    ctx.fillStyle = stage.color;
-    ctx.fillRect(80, y, 6, 78);
-    var unconfirmed = setTimesUnconfirmed(a);
-    if (!unconfirmed) {
-      ctx.fillStyle = "#1a120d";
-      ctx.font = '500 28px "Geist Mono", monospace';
-      ctx.fillText(fmt12(a.start), 110, y + 32);
-      ctx.fillStyle = "rgba(26,18,13,0.45)";
-      ctx.font = '400 20px "Geist Mono", monospace';
-      ctx.fillText(fmt12(a.end), 110, y + 60);
-    }
-    ctx.fillStyle = "#1a120d";
-    ctx.font = '46px "Instrument Serif", serif';
-    var name = a.name;
-    if (ctx.measureText(name).width > 760) {
-      while (ctx.measureText(name + "…").width > 760 && name.length > 0) name = name.slice(0, -1);
-      name = name + "…";
-    }
-    ctx.fillText(name, 250, y + 38);
-    ctx.fillStyle = stage.color;
-    ctx.font = '600 18px "Geist Mono", monospace';
-    ctx.fillText(stage.name.toUpperCase() + " · " + (unconfirmed ? SET_TIMES_UNCONFIRMED : a.genre).toUpperCase(), 250, y + 64);
-    y += 92;
-    if (y > H - 180) return 1;
-  };
-  for (var a of saved) {
-    if (await _loop6(a)) break;
-  }
-  ctx.fillStyle = "#1a120d";
-  ctx.font = '500 22px "Geist Mono", monospace';
-  ctx.textAlign = "center";
-  ctx.fillText("plursky.com", W / 2, H - 110);
-  ctx.fillStyle = "rgba(26,18,13,0.45)";
-  ctx.font = 'italic 26px "Instrument Serif", serif';
-  ctx.fillText("Three nights under the electric sky", W / 2, H - 70);
-  var fname = `my-${(FESTIVAL_CONFIG.id || FESTIVAL_CONFIG.shortName || "festival").toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`;
-  return new Promise(resolve => {
-    cv.toBlob(async blob => {
-      if (!blob) {
-        resolve({
-          ok: false,
-          reason: "encode_fail"
-        });
-        return;
-      }
-      var file = new File([blob], fname, {
-        type: "image/png"
-      });
-      if (navigator.canShare?.({
-        files: [file]
-      }) && navigator.share) {
-        try {
-          await navigator.share({
-            files: [file],
-            title: `My ${FESTIVAL_CONFIG.shortName || "festival"} plan`
-          });
-          resolve({
-            ok: true,
-            mode: "share"
-          });
-          return;
-        } catch (e) {
-          if (e.name === "AbortError") {
-            resolve({
-              ok: true,
-              mode: "abort"
-            });
-            return;
-          }
-        }
-      }
-      var url = URL.createObjectURL(blob);
-      var link = document.createElement("a");
-      link.href = url;
-      link.download = fname;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      setTimeout(() => URL.revokeObjectURL(url), 1500);
-      resolve({
-        ok: true,
-        mode: "download"
-      });
-    }, "image/png");
-  });
+  return shareSetTimesCard(state.saved, null, "share");
 }
 Object.assign(window, {
   LineupScreen,

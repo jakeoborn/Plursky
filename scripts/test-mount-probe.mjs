@@ -142,6 +142,7 @@ const FNS = [
   "_parseDateString",    // photo-tag.jsx
   "_loadMusicKit",       // spotify-api.jsx
   "_buildVideoTimeline", // recap-engine.jsx
+  "PosterCountdown",     // poster.jsx
   "PlusGate",            // spotify.jsx
   "_purchasePlus", "_isPlusSub",
 ];

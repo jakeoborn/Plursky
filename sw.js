@@ -345,6 +345,7 @@ const LOCAL = [
   `./build/historical.js?v=${APP_VER}`,
   `./build/artists.js?v=${APP_VER}`,
   `./build/landing.js?v=${APP_VER}`,
+  `./build/poster.js?v=${APP_VER}`,
   `./build/spotify.js?v=${APP_VER}`,
   `./build/app.js?v=${APP_VER}`,
 ];

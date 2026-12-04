@@ -3545,6 +3545,7 @@ function ShareLineupButton({ state, weekend }) {
     return next;
   });
   const [linkOpen, setLinkOpen] = React.useState(false);
+  const [cardOpen, setCardOpen] = React.useState(false);
   const [busy, setBusy] = React.useState(false);
   const [done, setDone] = React.useState(null); // 'image' | 'cal' | 'pdf' | 'txt' | null
 
@@ -3612,7 +3613,7 @@ function ShareLineupButton({ state, weekend }) {
                 </>
               ) : (
                 <>
-                  <ShareMenuItem icon="img"  label="Image for stories" sub="1080×1920 PNG" onClick={wrap("image", shareLineupImage)} />
+                  <ShareMenuItem icon="img"  label="Image for stories" sub="1080×1920 PNG" onClick={typeof SetTimesCardSheet === "function" ? () => { setOpen(false); setCardOpen(true); } : wrap("image", shareLineupImage)} />
                   <ShareMenuItem icon="cal"  label="Add to calendar"   sub=".ics with 15-min reminders" onClick={wrap("cal", exportLineupICS)} />
                   <ShareMenuItem icon="prn"  label="Print schedule"    sub="Save as PDF from print dialog" onClick={wrap("pdf", async (s) => printLineupPDF(s))} />
                   <ShareMenuItem icon="txt"  label="Copy as text"      sub="Paste anywhere" onClick={wrap("txt", copyScheduleText)} />
@@ -3628,6 +3629,10 @@ function ShareLineupButton({ state, weekend }) {
       })()}
       {/* Portaled like the menu above: inside this screen the sheet's footer
           (CREATE LINK) sat under the tab bar. */}
+      {cardOpen && typeof SetTimesCardSheet === "function" && ReactDOM.createPortal(
+        <SetTimesCardSheet saved={state.saved} onClose={() => setCardOpen(false)}
+          onDone={(k) => { setCardOpen(false); setDone(k); setTimeout(() => setDone(null), 1800); }} />,
+        document.body)}
       {PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(
         <PlanShareLinkSheet saved={savedInLineup(state.saved)} onClose={() => setLinkOpen(false)} />,
         document.body)}
@@ -3717,152 +3722,11 @@ function toggleSave(state, setState, id) {
   } catch {}
 }
 
-// ── Share lineup image (canvas → PNG → Web Share / download) ──
+// ── Share lineup image ──
+// The story image of every saved day, as the set-times card (poster.jsx)
+// draws it. The menu opens the card's preview sheet; this is the direct path.
 async function shareLineupImage(state) {
-  const saved = state.saved
-    .map(id => ARTISTS.find(a => a.id === id))
-    .filter(Boolean)
-    .sort((a, b) => a.day - b.day || compareSetsByTime(a, b, STAGES));
-
-  if (saved.length === 0) return { ok: false, reason: "empty" };
-
-  // Make sure custom fonts are loaded before drawing — canvas needs them ready
-  try { await document.fonts?.ready; } catch {}
-
-  // 1080×1920 = IG/TikTok story aspect
-  const W = 1080, H = 1920;
-  const cv = document.createElement("canvas");
-  cv.width = W; cv.height = H;
-  const ctx = cv.getContext("2d");
-
-  // Paper-tone gradient ground
-  const bg = ctx.createLinearGradient(0, 0, 0, H);
-  bg.addColorStop(0,    "#f7ede0");
-  bg.addColorStop(0.55, "#eee0cb");
-  bg.addColorStop(1,    "#e6d3b6");
-  ctx.fillStyle = bg;
-  ctx.fillRect(0, 0, W, H);
-
-  // Sun-glow corner — distinct EDC desert vibe
-  const glow = ctx.createRadialGradient(W * 0.85, 220, 30, W * 0.85, 220, 600);
-  glow.addColorStop(0, "rgba(245,154,54,0.42)");
-  glow.addColorStop(1, "rgba(245,154,54,0)");
-  ctx.fillStyle = glow;
-  ctx.fillRect(0, 0, W, 700);
-
-  // Header
-  ctx.textAlign = "left";
-  ctx.fillStyle = "rgba(26,18,13,0.55)";
-  ctx.font = '600 22px "Geist Mono", monospace';
-  ctx.fillText(`PLURSKY · MY ${(FESTIVAL_CONFIG.shortName || "").toUpperCase()}`, 80, 130);
-
-  ctx.fillStyle = "#1a120d";
-  ctx.font = '108px "Instrument Serif", serif';
-  ctx.fillText(`My ${FESTIVAL_CONFIG.brand || "Festival"}`, 80, 280);
-  ctx.font = 'italic 108px "Instrument Serif", serif';
-  ctx.fillStyle = "#e85d2e";
-  ctx.fillText("plan", 380, 280);
-
-  ctx.fillStyle = "rgba(26,18,13,0.6)";
-  ctx.font = '500 26px "Geist Mono", monospace';
-  const stages = [...new Set(saved.map(a => a.stage))].length;
-  ctx.fillText(`${saved.length} SETS · ${stages} STAGES · 3 NIGHTS`, 80, 340);
-
-  // Set list
-  let y = 470;
-  let lastDay = null;
-  const dayMeta = Object.fromEntries(DAYS.map(d => [d.n, { label: d.label, date: d.date.toUpperCase() }]));
-
-  for (const a of saved) {
-    if (a.day !== lastDay) {
-      lastDay = a.day;
-      // Day section header
-      const dm = dayMeta[a.day];
-      ctx.fillStyle = "rgba(26,18,13,0.18)";
-      ctx.fillRect(80, y - 20, W - 160, 1);
-      ctx.fillStyle = "#1a120d";
-      ctx.font = '500 28px "Geist Mono", monospace';
-      ctx.fillText(`${dm.label} · ${dm.date}`, 80, y + 18);
-      ctx.fillStyle = "rgba(26,18,13,0.4)";
-      const dayCount = saved.filter(s => s.day === a.day).length;
-      ctx.textAlign = "right";
-      ctx.fillText(`${dayCount} SETS`, W - 80, y + 18);
-      ctx.textAlign = "left";
-      y += 70;
-    }
-
-    const stage = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-
-    // Stage colour stripe
-    ctx.fillStyle = stage.color;
-    ctx.fillRect(80, y, 6, 78);
-
-    // Time — an unconfirmed set draws none; its stage line says so instead.
-    const unconfirmed = setTimesUnconfirmed(a);
-    if (!unconfirmed) {
-      ctx.fillStyle = "#1a120d";
-      ctx.font = '500 28px "Geist Mono", monospace';
-      ctx.fillText(fmt12(a.start), 110, y + 32);
-      ctx.fillStyle = "rgba(26,18,13,0.45)";
-      ctx.font = '400 20px "Geist Mono", monospace';
-      ctx.fillText(fmt12(a.end), 110, y + 60);
-    }
-
-    // Name + stage
-    ctx.fillStyle = "#1a120d";
-    ctx.font = '46px "Instrument Serif", serif';
-    let name = a.name;
-    if (ctx.measureText(name).width > 760) {
-      while (ctx.measureText(name + "…").width > 760 && name.length > 0) name = name.slice(0, -1);
-      name = name + "…";
-    }
-    ctx.fillText(name, 250, y + 38);
-
-    ctx.fillStyle = stage.color;
-    ctx.font = '600 18px "Geist Mono", monospace';
-    ctx.fillText(stage.name.toUpperCase() + " · " + (unconfirmed ? SET_TIMES_UNCONFIRMED : a.genre).toUpperCase(), 250, y + 64);
-
-    y += 92;
-    if (y > H - 180) break; // safety: don't overflow story height
-  }
-
-  // Footer
-  ctx.fillStyle = "#1a120d";
-  ctx.font = '500 22px "Geist Mono", monospace';
-  ctx.textAlign = "center";
-  ctx.fillText("plursky.com", W / 2, H - 110);
-
-  ctx.fillStyle = "rgba(26,18,13,0.45)";
-  ctx.font = 'italic 26px "Instrument Serif", serif';
-  ctx.fillText("Three nights under the electric sky", W / 2, H - 70);
-
-  // Export — filename derives from the ACTIVE festival (was hardcoded to EDC,
-  // which exported the wrong brand for ACL + every future festival).
-  const fname = `my-${(FESTIVAL_CONFIG.id || FESTIVAL_CONFIG.shortName || "festival").toLowerCase().replace(/[^a-z0-9]+/g, "-")}.png`;
-  return new Promise((resolve) => {
-    cv.toBlob(async (blob) => {
-      if (!blob) { resolve({ ok: false, reason: "encode_fail" }); return; }
-      const file = new File([blob], fname, { type: "image/png" });
-      // Try Web Share API w/ files first (iOS 15+, Android Chrome)
-      if (navigator.canShare?.({ files: [file] }) && navigator.share) {
-        try {
-          await navigator.share({ files: [file], title: `My ${FESTIVAL_CONFIG.shortName || "festival"} plan` });
-          resolve({ ok: true, mode: "share" });
-          return;
-        } catch (e) {
-          if (e.name === "AbortError") { resolve({ ok: true, mode: "abort" }); return; }
-          // fall through to download
-        }
-      }
-      // Fallback: trigger download
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement("a");
-      link.href = url; link.download = fname;
-      document.body.appendChild(link); link.click(); document.body.removeChild(link);
-      setTimeout(() => URL.revokeObjectURL(url), 1500);
-      resolve({ ok: true, mode: "download" });
-    }, "image/png");
-  });
+  return shareSetTimesCard(state.saved, null, "share");
 }
 
 Object.assign(window, { LineupScreen, NightWizard, toggleSave, toNightMin, overlaps, shareLineupImage, ShareLineupButton });
