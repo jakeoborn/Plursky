@@ -1,0 +1,623 @@
+{
+ "checked": "2026-12-05",
+ "source": "Each festival's official site; each fact links the page it came from.",
+ "festivals": {
+  "awakenings-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://www.awakenings.com/en/festival26-practical-info/381703/",
+    "edition": "2026"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.awakenings.com/en/awakenings-festival-camping-2025/399400/",
+    "edition": "2027"
+   },
+   "tickets": "https://shop.awakenings.com/en/awakenings-festival-2027"
+  },
+  "bass-canyon-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://www.basscanyon.com/faq/",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.basscanyon.com/camping/",
+    "edition": "2027"
+   },
+   "tickets": "https://www.basscanyon.com/tickets/"
+  },
+  "bass-coast-2027": {
+   "age": {
+    "min": "19+",
+    "url": "https://basscoast.ca/pages/first-timers-guide",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://basscoast.ca/pages/first-timers-guide",
+    "edition": "undated"
+   },
+   "tickets": "https://basscoast.ca/pages/buy-tickets-2027"
+  },
+  "beyond-wonderland-gorge-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://pnw.beyondwonderland.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://pnw.beyondwonderland.com/camping/hours-and-info/",
+    "edition": "2027"
+   },
+   "tickets": "https://pnw.beyondwonderland.com/passes/"
+  },
+  "beyond-wonderland-midwest-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://midwest.beyondwonderland.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://midwest.beyondwonderland.com/camping/camping-guidelines/",
+    "edition": "undated"
+   }
+  },
+  "beyond-wonderland-socal-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://socal.beyondwonderland.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": false,
+    "url": "https://socal.beyondwonderland.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "tickets": "https://socal.beyondwonderland.com/passes/"
+  },
+  "boom-festival-2027": {
+   "age": {
+    "min": "All ages",
+    "url": "https://www.boomfestival.org/tickets/tickets-info",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.boomfestival.org/boom-guide/accommodation",
+    "edition": "2027"
+   },
+   "tickets": "https://www.boomfestival.org/tickets/tickets-info"
+  },
+  "bottlerock-2027": {
+   "age": {
+    "min": "All ages",
+    "alcohol": "21+",
+    "url": "https://www.bottlerocknapavalley.com/info/",
+    "edition": "undated"
+   },
+   "tickets": "https://www.bottlerocknapavalley.com/tickets/"
+  },
+  "bumbershoot-2027": {
+   "age": {
+    "min": "All ages",
+    "alcohol": "21+",
+    "url": "https://bumbershoot.com/frequently-asked-questions",
+    "edition": "undated"
+   },
+   "tickets": "https://bumbershoot.com/tickets"
+  },
+  "coachella-2027": {
+   "age": {
+    "min": "All ages",
+    "url": "https://www.coachella.com/health-safety",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.coachella.com/festival-info",
+    "edition": "undated"
+   },
+   "tickets": "https://www.coachella.com/passes"
+  },
+  "creamfields-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://creamfields.com/info/what-age-do-you-need-to-be-to-attend/",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://creamfields.com/accommodation/",
+    "edition": "undated"
+   },
+   "tickets": "https://creamfields.com/tickets/"
+  },
+  "das-energi-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://dasenergifestival.com/info-faq/",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": false,
+    "url": "https://dasenergifestival.com/info-faq/",
+    "edition": "undated"
+   },
+   "tickets": "https://www.tixr.com/groups/v2presents/events/das-energi-2027-202585"
+  },
+  "day-zero-tulum-2027": {
+   "tickets": "https://day-zero-tulum.ingresse.com/"
+  },
+  "defqon1-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://www.q-dance.com/l/defqon1-2027-faq",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.q-dance.com/l/defqon1-2027-weekend-tickets",
+    "edition": "2027"
+   },
+   "tickets": "https://www.q-dance.com/l/defqon1-2027-tickets"
+  },
+  "edc-lv-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://lasvegas.edc.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://lasvegas.edc.com/camp-edc/entry/",
+    "edition": "undated"
+   },
+   "tickets": "https://lasvegas.edc.com/tickets/"
+  },
+  "edc-mexico-2027": {
+   "age": {
+    "min": "16+",
+    "note": "Under 16 with an adult",
+    "alcohol": "18+",
+    "url": "https://mexico.edc.com/en/guide/hours-info/",
+    "edition": "2026"
+   },
+   "tickets": "https://mexico.edc.com/en/tickets/"
+  },
+  "edc-orlando-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://orlando.edc.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "tickets": "https://orlando.edc.com/tickets/"
+  },
+  "electric-forest-2027": {
+   "age": {
+    "min": "All ages",
+    "alcohol": "21+",
+    "url": "https://www.electricforest.com/plan/",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.electricforest.com/accessibility/",
+    "edition": "undated"
+   },
+   "tickets": "https://www.electricforest.com/know-before-you-buy/"
+  },
+  "electric-love-2027": {
+   "age": {
+    "min": "16+",
+    "url": "https://www.electriclove.at/en/faq/",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.electriclove.at/de/ticket/",
+    "edition": "2027"
+   },
+   "tickets": "https://www.electriclove.at/en/ticket/"
+  },
+  "feq-2027": {
+   "age": {
+    "min": "All ages",
+    "note": "12 and under with an adult",
+    "url": "https://www.feq.ca/en/passes/general-admission",
+    "edition": "undated"
+   },
+   "tickets": "https://www.feq.ca/en/passes/general-admission"
+  },
+  "forbidden-kingdom-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://www.forbiddenkingdomfestival.com/passes/",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": false,
+    "url": "https://www.forbiddenkingdomfestival.com/guide/hours-and-info/",
+    "edition": "undated"
+   },
+   "tickets": "https://www.forbiddenkingdomfestival.com/passes/"
+  },
+  "fvded-2027": {
+   "tickets": "https://www.fvdedinthepark.com/tickets"
+  },
+  "groove-cruise-2027": {
+   "age": {
+    "min": "21+",
+    "url": "https://www.groovecruise.com/faqs-2027",
+    "edition": "2027"
+   },
+   "tickets": "https://www.groovecruise.com/pricing-2027"
+  },
+  "ilesoniq-2027": {
+   "age": {
+    "min": "All ages",
+    "alcohol": "18+",
+    "url": "https://ilesoniq.com/en/faq",
+    "edition": "undated"
+   },
+   "tickets": "https://ilesoniq.com/en/tickets"
+  },
+  "kappa-futurfestival-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://www.kappafuturfestival.it/",
+    "edition": "2027"
+   },
+   "tickets": "https://www.kappafuturfestival.it/events/kappa-futurfestival-2027-b39b/tickets"
+  },
+  "lightning-in-a-bottle-2027": {
+   "age": {
+    "min": "All ages",
+    "url": "https://www.libfestival.org/info-faq",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.libfestival.org/passes",
+    "edition": "2027"
+   },
+   "tickets": "https://www.libfestival.org/passes"
+  },
+  "lollapalooza-argentina-2027": {
+   "age": {
+    "min": "All ages",
+    "alcohol": "18+",
+    "url": "https://www.lollapaloozaar.com/informacion",
+    "edition": "2027"
+   },
+   "tickets": "https://www.allaccess.com.ar/"
+  },
+  "lollapalooza-brasil-2027": {
+   "age": {
+    "min": "All ages",
+    "note": "Under 16 with a guardian",
+    "url": "https://www.lollapaloozabr.com/information",
+    "edition": "undated"
+   },
+   "tickets": "https://www.lollapaloozabr.com/ingressos"
+  },
+  "lollapalooza-chile-2027": {
+   "age": {
+    "min": "All ages",
+    "url": "https://lollapaloozacl.com/preguntas-frecuentes/",
+    "edition": "undated"
+   },
+   "tickets": "https://www.ticketmaster.cl/event/lollapalooza-chile-2027"
+  },
+  "lollapalooza-india-2027": {
+   "age": {
+    "min": "All ages",
+    "url": "https://lollaindia.com/tickets",
+    "edition": "undated"
+   },
+   "tickets": "https://lollaindia.com/tickets"
+  },
+  "lost-in-dreams-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://www.lostindreamsfestival.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": false,
+    "url": "https://www.lostindreamsfestival.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "tickets": "https://www.lostindreamsfestival.com/tickets/"
+  },
+  "medusa-2027": {
+   "age": {
+    "min": "16+",
+    "note": "With parental authorization",
+    "url": "https://www.medusasunbeach.com/festival-electronica-espana",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.medusasunbeach.com/aviso-legal",
+    "edition": "undated"
+   },
+   "tickets": "https://www.medusasunbeach.com/entradas"
+  },
+  "movement-2027": {
+   "age": {
+    "min": "All ages",
+    "url": "https://movementfestival.com/start-here",
+    "edition": "2026"
+   },
+   "tickets": "https://movementfestival.com/tickets"
+  },
+  "mysteryland-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://www.mysteryland.nl/info",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.mysteryland.nl/info",
+    "edition": "2027"
+   },
+   "tickets": "https://www.mysteryland.nl/tickets"
+  },
+  "outside-lands-2027": {
+   "age": {
+    "min": "All ages",
+    "url": "https://sfoutsidelands.com/faq-app",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": false,
+    "url": "https://sfoutsidelands.com/faq-app",
+    "edition": "undated"
+   },
+   "tickets": "https://sfoutsidelands.com/tickets"
+  },
+  "ozora-2027": {
+   "age": {
+    "min": "All ages",
+    "note": "Under 14 free, registered in advance",
+    "url": "https://2026.ozorafestival.eu/about-our-gathering/faq-2/",
+    "edition": "2026"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://2026.ozorafestival.eu/about-our-gathering/camping-caravans/",
+    "edition": "2026"
+   },
+   "tickets": "https://ticket.ozorafestival.eu/HUOZ27"
+  },
+  "parookaville-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://www.parookaville.com/en/gtc",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.parookaville.com/en/experience/campsite/camping-district",
+    "edition": "undated"
+   },
+   "tickets": "https://www.parookaville.com/en/tickets"
+  },
+  "primavera-sound-2027": {
+   "age": {
+    "min": "13+",
+    "note": "13 to 15 with a guardian",
+    "url": "https://www.primaverasound.com/en/barcelona/primavera-sound-barcelona-frequently-asked-questions-faqs",
+    "edition": "undated"
+   },
+   "tickets": "https://www.primaverasound.com/en/barcelona/tickets-barcelona"
+  },
+  "project-glow-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://projectglowfest.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "tickets": "https://projectglowfest.com/tickets/"
+  },
+  "shambhala-2027": {
+   "age": {
+    "min": "19+",
+    "url": "https://shambhalamusicfestival.com/faqs",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://www.shambhalamusicfestival.com/blog/how-to-prepare-for-the-shambhala-2027-ticket-sale",
+    "edition": "2027"
+   },
+   "tickets": "https://www.shambhalamusicfestival.com/tickets-camping"
+  },
+  "sonar-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://sonar.es/en/terms-and-conditons",
+    "edition": "undated"
+   },
+   "tickets": "https://sonar.es/en/tickets"
+  },
+  "suenos-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://suenosmusicfestival.com/single-day/",
+    "edition": "2026"
+   },
+   "camping": {
+    "onsite": false,
+    "url": "https://help.suenosmusicfestival.com/article/668-camping",
+    "edition": "undated"
+   },
+   "tickets": "https://suenosmusicfestival.com/passes/"
+  },
+  "sunset-on-the-river-2027": {
+   "age": {
+    "min": "21+",
+    "url": "https://sunsetotr.com/terms-and-conditions",
+    "edition": "2027"
+   }
+  },
+  "sziget-2027": {
+   "age": {
+    "min": "All ages",
+    "note": "Under 14 with an adult",
+    "url": "https://szigetfestival.com/en/festival-info",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://szigetfestival.com/en/accommodation/bring-your-own-tent",
+    "edition": "2027"
+   },
+   "tickets": "https://szigetfestival.com/en/tickets"
+  },
+  "time-warp-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://www.time-warp.de/gtc/",
+    "edition": "undated"
+   }
+  },
+  "tomorrowland-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://belgium.tomorrowland.com/en/sales-info/general-terms-conditions/",
+    "edition": "2027"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://belgium.tomorrowland.com/en/tickets/accommodations/",
+    "edition": "undated"
+   },
+   "tickets": "https://belgium.tomorrowland.com/en/tickets/"
+  },
+  "tomorrowland-brasil-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://brasil.tomorrowland.com/pt/vendas/datas-de-vendas/termos-condicoes/",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://brasil.tomorrowland.com/pt/ingressos-pacotes/ingressos-festival-e-acomodacao/pacotes-dreamville/",
+    "edition": "undated"
+   },
+   "tickets": "https://brasil.tomorrowland.com/en/tickets/"
+  },
+  "tomorrowland-winter-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://winter.tomorrowland.com/en/sales-info/general-terms-and-conditions/",
+    "edition": "undated"
+   },
+   "tickets": "https://winter.tomorrowland.com/en/tickets/festival-ticket/"
+  },
+  "ubbi-dubbi-2027": {
+   "tickets": "https://wl.eventim.us/event/Ubbi-Dubbi-2027/708224"
+  },
+  "ultra-europe-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://help.ultraeurope.com/portal/en/kb/articles/is-there-an-age-limit-for-the-festival",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://ultraeurope.com/tickets/camping-combo/",
+    "edition": "2027"
+   },
+   "tickets": "https://ultraeurope.com/tickets/festival/"
+  },
+  "ultra-miami-2027": {
+   "age": {
+    "min": "18+",
+    "alcohol": "21+",
+    "url": "https://help.ultramusicfestival.com/portal/en/kb/articles/is-there-a-minimum-age-for-ultra-music-festival",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": false,
+    "url": "https://ultramusicfestival.com/festival-info",
+    "edition": "2027"
+   },
+   "tickets": "https://ultramusicfestival.com/tickets"
+  },
+  "ultra-south-africa-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://help.ultrasouthafrica.com/portal/en/kb/articles/is-there-a-minimum-age-for-ultra-south-africa",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": false,
+    "url": "https://help.ultrasouthafrica.com/portal/en/kb/articles/what-items-are-prohibited-and-acceptable-16-3-2020-1",
+    "edition": "undated"
+   },
+   "tickets": "https://ultrasouthafrica.com/tickets/"
+  },
+  "untold-2027": {
+   "age": {
+    "min": "All ages",
+    "note": "Under 14 with an adult",
+    "url": "https://untold.com/info/84f33fde-eef2-480c-8dc4-c789593c707f",
+    "edition": "undated"
+   },
+   "tickets": "https://tickets.untold.com/"
+  },
+  "veld-2027": {
+   "age": {
+    "min": "All ages",
+    "note": "Under 16 with a parent",
+    "url": "https://veldmusicfestival.com/festival-guide/",
+    "edition": "2027"
+   },
+   "tickets": "https://veld.frontgatetickets.com/"
+  },
+  "wasteland-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://www.wastelandfest.com/guide/hours-and-info/",
+    "edition": "2027"
+   },
+   "tickets": "https://www.wastelandfest.com/tickets/"
+  },
+  "wobbleland-2027": {
+   "age": {
+    "min": "18+",
+    "url": "https://wobbleland.com/",
+    "edition": "2027"
+   }
+  },
+  "world-club-dome-2027": {
+   "age": {
+    "min": "16+",
+    "note": "VIP and camping 18+",
+    "url": "https://worldclubdome.com/ticket-info",
+    "edition": "undated"
+   },
+   "camping": {
+    "onsite": true,
+    "url": "https://worldclubdome.com/ticket-info",
+    "edition": "undated"
+   },
+   "tickets": "https://www.worldclubdome.com/en/tickets"
+  }
+ }
+}

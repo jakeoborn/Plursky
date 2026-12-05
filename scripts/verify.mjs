@@ -3823,6 +3823,21 @@ for (const [label, file] of [
   }
 }
 
+// ── 1z-b5e6. Festival page facts ──────────────────────────────────────────
+// Ages, camping and tickets on the 2027 pages come from each festival's
+// official site, each linking the page that says so; no other page shows them.
+{
+  console.log("▸ Festival facts gate — ages, camping and tickets link their official source");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-festival-facts.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`festival facts failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-b5f. Memories v2 / Landing accessibility + large text ──────────────
 // Target size, accessible names, heading structure, horizontal pan, clipping,
 // text-over-text and reduced motion, at 393 and 320 CSS px and again with

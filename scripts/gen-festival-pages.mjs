@@ -20,7 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -699,7 +699,11 @@ ${[lead, own, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
 // What we know: one cell per fact this page can back, each pointing at the
 // section or source that holds it. A fact Plursky lacks says so about
 // Plursky, never about the festival (the same rule faqItems follows).
-function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body }) {
+const FACT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); return `${FACT_MONTHS[m - 1]} ${dd}, ${y}`; };
+// A fact read off a page about another edition says which.
+const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
+function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts }) {
   const cfg = entry.config;
   const site = cfg.officialEvent && cfg.officialEvent.website;
   const has = h => body.includes(`id="${h}"`);
@@ -711,6 +715,8 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
     ['Set times', has('schedule-h') ? '<a href="#schedule-h">On this page</a>' : 'Not on Plursky yet'],
     has('map-h') && ['Map', `<a href="#map-h">${plate ? "Plursky's site plate" : "The festival's map"}</a>`],
     ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener">Official tickets</a>`],
+    facts?.age && ['Ages', `<a href="${esc(facts.age.url)}" rel="noopener">${esc(facts.age.min)}</a>${facts.age.note ? ` <span class="sub">${esc(facts.age.note)}</span>` : ''}${facts.age.alcohol ? ` <span class="sub">${esc(facts.age.alcohol)} to drink</span>` : ''}${factYear(facts.age, cfg)}`],
+    facts?.camping && ['Camping', `<a href="${esc(facts.camping.url)}" rel="noopener">${facts.camping.onsite ? 'On site' : 'No camping on site'}</a>${factYear(facts.camping, cfg)}`],
     editions.length && ['Past years', `<a href="#past-h">${yearsN(editions.length)} on Plursky</a>`],
     site && ['Official site', `<a href="${esc(site)}" rel="noopener">${esc(host(site))}</a>`],
   ].filter(Boolean);
@@ -719,7 +725,8 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
     <h2 id="facts-h">${isPast ? 'At a glance' : 'What we know so far'}</h2>
     <dl class="facts">
 ${cells.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n')}
-    </dl>
+    </dl>${facts && (facts.age || facts.camping) ? `
+    <p class="note">Ages and camping are from ${esc(nameNoYear(cfg))}'s official site, checked ${factDay(facts.checked)}. Each links the page that says so.</p>` : ''}
   </section>`;
 }
 
@@ -1022,7 +1029,8 @@ function stub(entry, statusOverride, lastmod) {
   // and only before the edition ends: a past edition sells nothing. No price
   // or availability is claimed, because none is recorded. The same link is
   // printed in the sources list below, so the markup matches the page.
-  const ticketsUrl = isPast ? null : httpsOr(cfg.officialEvent && cfg.officialEvent.tickets);
+  const facts = isPast ? null : festivalFacts(id);
+  const ticketsUrl = isPast ? null : httpsOr((cfg.officialEvent && cfg.officialEvent.tickets) || (facts && facts.tickets));
 
   const ld = {
     '@context': 'https://schema.org',
@@ -1104,7 +1112,7 @@ ${lineupSection(entry, blocks, dates, names, hasTimes)}${regularsSection(entry, 
 ${stagesSection(entry, blocks, dates)}
 ${pastSection(entry, editions, story, { isPast, next })}${numbersSection(entry, story)}
 ${planSection(entry, amenities)}${ticketsSection(entry, isPast)}${staySection(entry, dates, isPast)}${eatSection(entry)}`;
-  const bodyHtml = `${factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body: mainHtml })}
+  const bodyHtml = `${factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body: mainHtml, facts })}
 ${mainHtml}`;
   const hero2 = heroJump(bodyHtml, names);
   const shownNear = otherFestivals(entry), shownRegion = sameRegion(entry, shownNear);
