@@ -306,6 +306,22 @@ function censusRows(root) {
 // is never one of these, whatever the census row says.
 const GAP_LABEL = { canceled: 'Canceled', hiatus: 'No edition that year' };
 
+// Ages, camping and a tickets page for an edition, read from the festival's
+// own official site (data/festival-facts.json, each fact with the page that
+// says it and the edition that page is about). Jake, 2026-12-05: "Yes,
+// gather them" (2027 tickets, ages and camping). A fact the file lacks is
+// absent, never guessed.
+const _facts = new Map();
+export function festivalFacts(id, root = ROOT) {
+  if (!_facts.has(root)) {
+    const f = path.join(root, 'data', 'festival-facts.json');
+    _facts.set(root, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : { festivals: {} });
+  }
+  const all = _facts.get(root);
+  const e = all.festivals?.[id];
+  return e ? { checked: all.checked, ...e } : null;
+}
+
 export function festivalStory(id, root = ROOT) {
   const m = /^(.*)-(\d{4})$/.exec(String(id));
   const base = m ? m[1] : String(id), pageYear = m ? +m[2] : Infinity;
