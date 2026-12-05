@@ -768,7 +768,7 @@ function numbersSection(entry, story) {
     <h2 id="numbers-h">${esc(nameNoYear(cfg))} in numbers</h2>
     <div class="stats">
       <p><b>${yrs.length}</b><span>years on Plursky, ${first} to ${last}</span></p>
-      <p><b>${story.performers.toLocaleString('en-US')}</b><span>different acts billed</span></p>
+      <p><b>${story.performers.toLocaleString('en-US')}</b><span>different artists billed</span></p>
       <p><b>${peak.acts}</b><span>acts in ${peak.year}, the biggest lineup</span></p>
 ${top ? `      <p><b>${top.years.length}</b><span>years for ${esc(top.name)}, the most of any act</span></p>\n` : ''}    </div>
     <h3>Acts on the lineup, year by year</h3>
