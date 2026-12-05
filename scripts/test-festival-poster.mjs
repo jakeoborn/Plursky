@@ -56,7 +56,10 @@ const ratio = (a, b) => { const [x, y] = [lum(rgb(a)), lum(rgb(b))].sort((p, q) 
 
 try {
   await serverReady(`${BASE}/f/edc-lv-2027/`);
-  const browser = await chromium.launch();
+  // The system Chrome, as the other browser gates use (CI installs no
+  // Playwright browser of its own).
+  const executablePath = ['/opt/google/chrome/chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(existsSync);
+  const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
   for (const pg of PAGES) {
     for (const [w, h] of WIDTHS) {
       const tag = `${pg.id} @${w}`;
