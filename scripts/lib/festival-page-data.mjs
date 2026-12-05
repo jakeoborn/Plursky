@@ -143,13 +143,13 @@ export function pastYearsFor(id, root = ROOT) {
 //   2. it is a gated (not-yet-open) edition whose dates the festival's OWN
 //      site published (officialEvent.website plus a dated observedAt read,
 //      and a `dates` string with a real start day, so "Dates TBA" never
-//      qualifies) AND the page leads with a past edition that has a lineup
-//      (the "Look back" section). "<festival> 2027 dates" is a real query,
-//      and such a page answers it from the official source with substance
-//      beside it: last year's lineup and set times, earlier editions, travel.
-// A page with neither (dates and venue only, nothing else of its own) stays
-// noindex and out of the sitemap until its lineup lands: thin pages cost a
-// small site more than they earn.
+//      qualifies). "<festival> 2027 dates" is a real query, and the page
+//      answers it from the official source.
+// Jake, 2026-12-04: "each festival should have its own festival page that is
+// indexed". Until then a dated preview also had to lead with a past edition's
+// lineup, which left ten official-dated 2027 pages out of search. A page with
+// no lineup and no official dates ("Dates TBA") still stays noindex and out
+// of the sitemap: it has nothing true to answer yet.
 export function pageIndexable(entry, ds, root = ROOT) {
   const cfg = entry && entry.config;
   if (!cfg) return false;
@@ -157,8 +157,7 @@ export function pageIndexable(entry, ds, root = ROOT) {
   if (entry.available) return false;
   const site = cfg.officialEvent;
   if (!(site && /^https:\/\//.test(String(site.website || '')) && /^\d{4}-\d{2}-\d{2}$/.test(String(site.observedAt || '')))) return false;
-  if (!editionStart(cfg.dates)) return false;
-  return pastYearsFor(cfg.id, root).some(e => !e.datesOnly);
+  return !!editionStart(cfg.dates);
 }
 
 const AMENITY_LABELS = {

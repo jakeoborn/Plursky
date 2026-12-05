@@ -82,11 +82,11 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | BottleRock Napa Valley 2027 | `bottlerock-2027` | May 28–30, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Bumbershoot 2027 | `bumbershoot-2027` | Sep 4–5, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Creamfields 2027 | `creamfields-2027` | Aug 26–29, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Das Energi 2027 | `das-energi-2027` | Dates TBA | 0 | 0 | 0 | 0 | page only (no data set) |
+| Das Energi 2027 | `das-energi-2027` | Aug 6–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Defqon.1 2027 | `defqon1-2027` | Jun 24–27, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | EDC Las Vegas 2027 | `edc-lv-2027` | May 14–16 & 21–23, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | EDC Orlando 2027 | `edc-orlando-2027` | Nov 5–7, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Electric Forest 2027 | `electric-forest-2027` | Dates TBA | 0 | 0 | 0 | 0 | page only (no data set) |
+| Electric Forest 2027 | `electric-forest-2027` | Jun 24–27, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Electric Love 2027 | `electric-love-2027` | Jul 8–10, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Festival d'été de Québec 2027 | `feq-2027` | Jul 8–18, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | FVDED in the Park 2027 | `fvded-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
@@ -107,7 +107,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Sónar Barcelona 2027 | `sonar-2027` | Jun 17–19, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Sueños Music Festival 2027 | `suenos-2027` | May 29–30, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Sziget 2027 | `sziget-2027` | Aug 10–14, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Tomorrowland 2027 | `tomorrowland-2027` | Dates TBA | 0 | 0 | 0 | 0 | page only (no data set) |
+| Tomorrowland 2027 | `tomorrowland-2027` | Jul 16–18 & 23–25, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30, 2027 – May 2, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra Europe 2027 | `ultra-europe-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
