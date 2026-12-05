@@ -2145,9 +2145,10 @@ function _histMomentEditionIds() {
 // festival, and the attendance kept in the auto-archive snapshots. Only ids,
 // flags and counts leave here; the photos themselves stay in Memories.
 function _histCareerSource() {
-  const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") || d; } catch { return d; } };
+  const parse = (raw, d) => { try { return JSON.parse(raw || "null") || d; } catch { return d; } };
+  const get = k => { try { return k === "moments" ? localStorage.getItem("plursky_moments_v1") : localStorage.getItem("plursky_festival_archive_v1"); } catch { return null; } };
   const yearId = id => typeof id === "string" && /^[a-z0-9-]+-\d{4}$/.test(id);
-  const all = read("plursky_moments_v1", {});
+  const all = parse(get("moments"), {});
   const moments = [];
   for (const night of Object.keys(all)) for (const m of (Array.isArray(all[night]) ? all[night] : [])) {
     if (!m || !yearId(m.festivalId)) continue;
@@ -2168,7 +2169,7 @@ function _histCareerSource() {
   let store = {};
   try { store = typeof getAttendedStore === "function" ? getAttendedStore() : {}; } catch {}
   for (const fid of Object.keys(store || {})) add(fid, store[fid]);
-  const archive = read("plursky_festival_archive_v1", {});
+  const archive = parse(get("archive"), {});
   for (const fid of Object.keys(archive || {})) add(fid, archive[fid] && archive[fid].attended);
   const seen = {};
   for (const fid of Object.keys(attended)) if (attended[fid].size) seen[fid] = [...attended[fid]];

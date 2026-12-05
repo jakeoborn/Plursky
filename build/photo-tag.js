@@ -2415,15 +2415,22 @@ function _histMomentEditionIds() {
   return ids;
 }
 function _histCareerSource() {
-  var read = (k, d) => {
+  var parse = (raw, d) => {
     try {
-      return JSON.parse(localStorage.getItem(k) || "null") || d;
+      return JSON.parse(raw || "null") || d;
     } catch {
       return d;
     }
   };
+  var get = k => {
+    try {
+      return k === "moments" ? localStorage.getItem("plursky_moments_v1") : localStorage.getItem("plursky_festival_archive_v1");
+    } catch {
+      return null;
+    }
+  };
   var yearId = id => typeof id === "string" && /^[a-z0-9-]+-\d{4}$/.test(id);
-  var all = read("plursky_moments_v1", {});
+  var all = parse(get("moments"), {});
   var moments = [];
   for (var night of Object.keys(all)) for (var m of Array.isArray(all[night]) ? all[night] : []) {
     if (!m || !yearId(m.festivalId)) continue;
@@ -2446,7 +2453,7 @@ function _histCareerSource() {
     store = typeof getAttendedStore === "function" ? getAttendedStore() : {};
   } catch {}
   for (var fid of Object.keys(store || {})) add(fid, store[fid]);
-  var archive = read("plursky_festival_archive_v1", {});
+  var archive = parse(get("archive"), {});
   for (var _fid of Object.keys(archive || {})) add(_fid, archive[_fid] && archive[_fid].attended);
   var seen = {};
   for (var _fid2 of Object.keys(attended)) if (attended[_fid2].size) seen[_fid2] = [...attended[_fid2]];
