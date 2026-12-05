@@ -1190,6 +1190,8 @@ ${appBannerMeta(festivalCt(id))}
   .poster-art .bands i:nth-child(4) { background:#2F6F86; }
   .poster-art .bigyear { position:absolute; left:14px; bottom:-10px; font-size:96px; font-weight:600; line-height:1; letter-spacing:-.05em;
                          color:var(--cream-ink); text-shadow:4px 4px 0 var(--fest); font-variant-numeric:tabular-nums; }
+  .poster-art .vert .loc { display:none; }
+  @media (min-width:760px) { .poster-art .vert .loc { display:inline; } }
   .poster-art .vert { position:absolute; right:12px; top:14px; bottom:14px; writing-mode:vertical-rl; font-size:11px; font-weight:600; letter-spacing:.28em;
                       text-transform:uppercase; color:var(--cream-ink); white-space:nowrap; overflow:hidden; }
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
@@ -1407,7 +1409,7 @@ ${stayScript(isPast)}</head>
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">${esc(String(cfg.year || id.slice(-4)))}</span><span class="vert">${esc(nameNoYear(cfg))}${cfg.locationShort ? ` · ${esc(cfg.locationShort)}` : ''}</span></div>
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">${esc(String(cfg.year || id.slice(-4)))}</span><span class="vert">${esc(nameNoYear(cfg))}${cfg.locationShort ? `<span class="loc"> · ${esc(cfg.locationShort)}</span>` : ''}</span></div>
    <div class="poster-copy">
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>

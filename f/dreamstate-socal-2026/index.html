@@ -79,6 +79,8 @@
   .poster-art .bands i:nth-child(4) { background:#2F6F86; }
   .poster-art .bigyear { position:absolute; left:14px; bottom:-10px; font-size:96px; font-weight:600; line-height:1; letter-spacing:-.05em;
                          color:var(--cream-ink); text-shadow:4px 4px 0 var(--fest); font-variant-numeric:tabular-nums; }
+  .poster-art .vert .loc { display:none; }
+  @media (min-width:760px) { .poster-art .vert .loc { display:inline; } }
   .poster-art .vert { position:absolute; right:12px; top:14px; bottom:14px; writing-mode:vertical-rl; font-size:11px; font-weight:600; letter-spacing:.28em;
                       text-transform:uppercase; color:var(--cream-ink); white-space:nowrap; overflow:hidden; }
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
@@ -722,7 +724,7 @@
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Dreamstate SoCal 2026</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Dreamstate SoCal · Queen Mary Waterfront</span></div>
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Dreamstate SoCal<span class="loc"> · Queen Mary Waterfront</span></span></div>
    <div class="poster-copy">
   <h1>Dreamstate SoCal 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>Nov 20–21, 2026 · Queen Mary Waterfront · Long Beach, CA</p>
