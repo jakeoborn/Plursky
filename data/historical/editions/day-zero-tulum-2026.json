@@ -4,8 +4,8 @@
  "name": "Day Zero Tulum 2026",
  "year": 2026,
  "timezone": "America/Cancun",
- "rolloverHour": 12,
- "completeness": "lineup_only",
+ "rolloverHour": 15,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -15,59 +15,49 @@
  ],
  "stages": [
   {
+   "id": "day-zero-tulum-2026:main-stage",
+   "name": "Main Stage"
+  },
+  {
    "id": "day-zero-tulum-2026:club-stage",
    "name": "Club Stage"
   },
   {
    "id": "day-zero-tulum-2026:el-teatro",
    "name": "El Teatro"
-  },
-  {
-   "id": "day-zero-tulum-2026:main-stage",
-   "name": "Main Stage"
   }
  ],
  "artists": [
   {
-   "id": "day-zero-tulum-2026:jamiie",
-   "name": "JAMIIE",
-   "key": "jamiie",
+   "id": "day-zero-tulum-2026:lum",
+   "name": "Lum",
+   "key": "lum",
    "performers": [
-    "jamiie"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "day-zero-tulum-2026:club-stage"
-    }
+    "lum"
    ]
   },
   {
-   "id": "day-zero-tulum-2026:mahmut-orhan",
-   "name": "Mahmut Orhan",
-   "key": "mahmut-orhan",
+   "id": "day-zero-tulum-2026:lilya-mandre",
+   "name": "Lilya Mandre",
+   "key": "lilya-mandre",
    "performers": [
-    "mahmut-orhan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "day-zero-tulum-2026:club-stage"
-    }
+    "lilya-mandre"
    ]
   },
   {
-   "id": "day-zero-tulum-2026:luch",
-   "name": "Luch",
-   "key": "luch",
+   "id": "day-zero-tulum-2026:silvie-loto",
+   "name": "Silvie Loto",
+   "key": "silvie-loto",
    "performers": [
-    "luch"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "day-zero-tulum-2026:el-teatro"
-    }
+    "silvie-loto"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:omri",
+   "name": "Omri.",
+   "key": "omri",
+   "performers": [
+    "omri"
    ]
   },
   {
@@ -76,12 +66,22 @@
    "key": "indo-warehouse",
    "performers": [
     "indo-warehouse"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "day-zero-tulum-2026:main-stage"
-    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:jonathan-kaspar",
+   "name": "Jonathan Kaspar",
+   "key": "jonathan-kaspar",
+   "performers": [
+    "jonathan-kaspar"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
    ]
   },
   {
@@ -91,12 +91,6 @@
    "performers": [
     "mau-p",
     "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "day-zero-tulum-2026:main-stage"
-    }
    ]
   },
   {
@@ -105,11 +99,6 @@
    "key": "damian-lazarus",
    "performers": [
     "damian-lazarus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -118,37 +107,418 @@
    "key": "marco-carola",
    "performers": [
     "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:damian-lazarus-b2b-marco-carola",
+   "name": "Damian Lazarus B2B Marco Carola",
+   "key": "damian-lazarus-b2b-marco-carola",
+   "performers": [
+    "damian-lazarus",
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:superpitcher",
+   "name": "Superpitcher",
+   "key": "superpitcher",
+   "performers": [
+    "superpitcher"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:jamiie",
+   "name": "Jamiie",
+   "key": "jamiie",
+   "performers": [
+    "jamiie"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:maz",
+   "name": "Maz",
+   "key": "maz",
+   "performers": [
+    "maz"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:perel",
+   "name": "Perel",
+   "key": "perel",
+   "performers": [
+    "perel"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:mahmut-orhan",
+   "name": "Mahmut Orhan",
+   "key": "mahmut-orhan",
+   "performers": [
+    "mahmut-orhan"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:acid-pauli",
+   "name": "Acid Pauli",
+   "key": "acid-pauli",
+   "performers": [
+    "acid-pauli"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:nicola-cruz",
+   "name": "Nicola Cruz",
+   "key": "nicola-cruz",
+   "performers": [
+    "nicola-cruz"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:traumer",
+   "name": "Traumer",
+   "key": "traumer",
+   "performers": [
+    "traumer"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:cinthie",
+   "name": "Cinthie",
+   "key": "cinthie",
+   "performers": [
+    "cinthie"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:sidartha-siliceo-live",
+   "name": "Sidartha Siliceo (Live)",
+   "key": "sidartha-siliceo-live",
+   "performers": [
+    "sidartha-siliceo-live"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:le-president-live",
+   "name": "Le President (Live)",
+   "key": "le-president-live",
+   "performers": [
+    "le-president-live"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:puma",
+   "name": "Puma",
+   "key": "puma",
+   "performers": [
+    "puma"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:rigopolar-live",
+   "name": "Rigopolar (Live)",
+   "key": "rigopolar-live",
+   "performers": [
+    "rigopolar-live"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:metrika",
+   "name": "Metrika",
+   "key": "metrika",
+   "performers": [
+    "metrika"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:maria-nocheydia",
+   "name": "Maria Nocheydia",
+   "key": "maria-nocheydia",
+   "performers": [
+    "maria-nocheydia"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:luch",
+   "name": "Luch",
+   "key": "luch",
+   "performers": [
+    "luch"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:zombie-affair-live",
+   "name": "Zombie Affair (Live)",
+   "key": "zombie-affair-live",
+   "performers": [
+    "zombie-affair-live"
+   ]
+  },
+  {
+   "id": "day-zero-tulum-2026:mental",
+   "name": "Mental",
+   "key": "mental",
+   "performers": [
+    "mental"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:1700:lum",
+   "artistId": "day-zero-tulum-2026:lum",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:1800:lilya-mandre",
+   "artistId": "day-zero-tulum-2026:lilya-mandre",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:1930:silvie-loto",
+   "artistId": "day-zero-tulum-2026:silvie-loto",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:2100:omri",
+   "artistId": "day-zero-tulum-2026:omri",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:2230:indo-warehouse",
+   "artistId": "day-zero-tulum-2026:indo-warehouse",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:0000:jonathan-kaspar",
+   "artistId": "day-zero-tulum-2026:jonathan-kaspar",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:0130:vintage-culture",
+   "artistId": "day-zero-tulum-2026:vintage-culture",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "01:30",
+   "end": "03:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:0330:mau-p-b2b-seth-troxler",
+   "artistId": "day-zero-tulum-2026:mau-p-b2b-seth-troxler",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "03:30",
+   "end": "06:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:0600:damian-lazarus",
+   "artistId": "day-zero-tulum-2026:damian-lazarus",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "06:00",
+   "end": "08:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:0800:marco-carola",
+   "artistId": "day-zero-tulum-2026:marco-carola",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "08:00",
+   "end": "10:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:main-stage:1000:damian-lazarus-b2b-marco-carola",
+   "artistId": "day-zero-tulum-2026:damian-lazarus-b2b-marco-carola",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:main-stage",
+   "start": "10:00",
+   "end": "13:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:2200:superpitcher",
+   "artistId": "day-zero-tulum-2026:superpitcher",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:2330:jamiie",
+   "artistId": "day-zero-tulum-2026:jamiie",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:0100:maz",
+   "artistId": "day-zero-tulum-2026:maz",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:0230:perel",
+   "artistId": "day-zero-tulum-2026:perel",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:0400:mahmut-orhan",
+   "artistId": "day-zero-tulum-2026:mahmut-orhan",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:0530:acid-pauli",
+   "artistId": "day-zero-tulum-2026:acid-pauli",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "05:30",
+   "end": "07:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:0730:nicola-cruz",
+   "artistId": "day-zero-tulum-2026:nicola-cruz",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "07:30",
+   "end": "09:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:0930:traumer",
+   "artistId": "day-zero-tulum-2026:traumer",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "09:30",
+   "end": "11:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:club-stage:1130:cinthie",
+   "artistId": "day-zero-tulum-2026:cinthie",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:club-stage",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:2000:sidartha-siliceo-live",
+   "artistId": "day-zero-tulum-2026:sidartha-siliceo-live",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:2100:le-president-live",
+   "artistId": "day-zero-tulum-2026:le-president-live",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:2230:puma",
+   "artistId": "day-zero-tulum-2026:puma",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:0000:rigopolar-live",
+   "artistId": "day-zero-tulum-2026:rigopolar-live",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:0130:metrika",
+   "artistId": "day-zero-tulum-2026:metrika",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:0300:maria-nocheydia",
+   "artistId": "day-zero-tulum-2026:maria-nocheydia",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:0500:luch",
+   "artistId": "day-zero-tulum-2026:luch",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "05:00",
+   "end": "07:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:0700:zombie-affair-live",
+   "artistId": "day-zero-tulum-2026:zombie-affair-live",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "07:00",
+   "end": "09:00"
+  },
+  {
+   "id": "day-zero-tulum-2026:d1:el-teatro:0900:mental",
+   "artistId": "day-zero-tulum-2026:mental",
+   "day": 1,
+   "stageId": "day-zero-tulum-2026:el-teatro",
+   "start": "09:00",
+   "end": "11:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "edmhousenetwork.com",
-   "url": "https://edmhousenetwork.com/day-zero-tulum-2026-damian-lazarus-and-marco-carola-deliver-historic-jungle-ritual/",
-   "title": "Day Zero Tulum 2026: Damian Lazarus and Marco Carola Deliver Historic Jungle Ritual",
-   "publisher": "EDM House Network",
-   "published": "2026-01-20",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "e6817be655cd3b126617aa6b3e476fbe147c5cb25c8dbcbd6ff50f5cdd356751",
-   "bytes": 4005
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/dayzerotulum2026/",
+   "title": "Day Zero 2026 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2026-01-10",
+   "fetchedAt": "2026-12-04",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "ca2dd7a5e6dd2319265db6779afe1ef8ab0393171d3ad05436005c159810c399",
+   "bytes": 3561
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://edmhousenetwork.com/day-zero-tulum-2026-damian-lazarus-and-marco-carola-deliver-historic-jungle-ritual/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "e6817be655cd3b126617aa6b3e476fbe147c5cb25c8dbcbd6ff50f5cdd356751"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/dayzerotulum2026/",
+    "fetchedAt": "2026-12-04",
+    "sha256": "ca2dd7a5e6dd2319265db6779afe1ef8ab0393171d3ad05436005c159810c399"
    }
   ]
  }

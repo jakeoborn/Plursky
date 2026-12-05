@@ -5,7 +5,7 @@
  "year": 2026,
  "timezone": "Africa/Johannesburg",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,584 +13,680 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "ultra-south-africa-2026:ultra-mainstage",
+   "name": "ULTRA Mainstage"
+  },
+  {
+   "id": "ultra-south-africa-2026:resistance",
+   "name": "RESISTANCE"
+  },
+  {
+   "id": "ultra-south-africa-2026:the-groove-room",
+   "name": "The Groove Room"
+  },
+  {
+   "id": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "name": "UMF Radio (Hosted by Confessions.ZA)"
+  }
+ ],
  "artists": [
   {
-   "id": "ultra-south-africa-2026:afrojack-b2b-r3hab",
-   "name": "AFROJACK B2B R3HAB",
-   "key": "afrojack-b2b-r3hab",
-   "performers": [
-    "afrojack",
-    "r3hab"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:axwell",
-   "name": "AXWELL",
-   "key": "axwell",
-   "performers": [
-    "axwell"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:dennis-ferrer",
-   "name": "DENNIS FERRER",
-   "key": "dennis-ferrer",
-   "performers": [
-    "dennis-ferrer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:dj-snake",
-   "name": "DJ SNAKE",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:john-summit",
-   "name": "JOHN SUMMIT",
-   "key": "john-summit",
-   "performers": [
-    "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:shimza",
-   "name": "SHIMZA",
-   "key": "shimza",
-   "performers": [
-    "shimza"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:apashe",
-   "name": "APASHE",
-   "key": "apashe",
-   "performers": [
-    "apashe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:caiiro-b3b-enoo-b3b-da-capo",
-   "name": "CAIIRO B3B ENOO B3B DA CAPO",
-   "key": "caiiro-b3b-enoo-b3b-da-capo",
-   "performers": [
-    "caiiro",
-    "enoo",
-    "da-capo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:dbn-gogo",
-   "name": "DBN GOGO",
-   "key": "dbn-gogo",
-   "performers": [
-    "dbn-gogo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:kitty-amor",
-   "name": "KITTY AMOR",
-   "key": "kitty-amor",
-   "performers": [
-    "kitty-amor"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:kyle-watson",
-   "name": "KYLE WATSON",
-   "key": "kyle-watson",
-   "performers": [
-    "kyle-watson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:major-league-djz",
-   "name": "MAJOR LEAGUE DJZ",
-   "key": "major-league-djz",
-   "performers": [
-    "major-league-djz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:2shoes",
-   "name": "2SHOES",
-   "key": "2shoes",
-   "performers": [
-    "2shoes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:aidin-caye",
-   "name": "AIDIN CAYE",
-   "key": "aidin-caye",
-   "performers": [
-    "aidin-caye"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:baby-whitz",
-   "name": "BABY WHITZ",
-   "key": "baby-whitz",
-   "performers": [
-    "baby-whitz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:chunda-munki",
-   "name": "CHUNDA MUNKI",
-   "key": "chunda-munki",
-   "performers": [
-    "chunda-munki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:cinimin",
-   "name": "CINIMIN",
-   "key": "cinimin",
-   "performers": [
-    "cinimin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:connie",
-   "name": "CONNIE",
-   "key": "connie",
-   "performers": [
-    "connie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:dean-fuel",
-   "name": "DEAN FUEL",
-   "key": "dean-fuel",
-   "performers": [
-    "dean-fuel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:dj-kent",
-   "name": "DJ KENT",
-   "key": "dj-kent",
-   "performers": [
-    "dj-kent"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:dj-lag-x-que-dj",
-   "name": "DJ LAG x QUE DJ",
-   "key": "dj-lag-x-que-dj",
-   "performers": [
-    "dj-lag-x-que-dj"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:dlala-thukzin",
-   "name": "DLALA THUKZIN",
-   "key": "dlala-thukzin",
-   "performers": [
-    "dlala-thukzin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:dwson",
-   "name": "DWSON",
-   "key": "dwson",
-   "performers": [
-    "dwson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:headroom-b2b-geometric-flux",
-   "name": "HEADROOM B2B GEOMETRIC FLUX",
-   "key": "headroom-b2b-geometric-flux",
-   "performers": [
-    "headroom",
-    "geometric-flux"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
    "id": "ultra-south-africa-2026:indigo",
-   "name": "INDIGO",
+   "name": "Indigo",
    "key": "indigo",
    "performers": [
     "indigo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:jevan-binder",
-   "name": "JEVAN BINDER",
-   "key": "jevan-binder",
-   "performers": [
-    "jevan-binder"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:kid-fonque",
-   "name": "KID FONQUE",
-   "key": "kid-fonque",
-   "performers": [
-    "kid-fonque"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:kurt-april",
-   "name": "KURT APRIL",
-   "key": "kurt-april",
-   "performers": [
-    "kurt-april"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:lelowhatsgood",
-   "name": "LELOWHATSGOOD",
-   "key": "lelowhatsgood",
-   "performers": [
-    "lelowhatsgood"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:liquideep",
-   "name": "LIQUIDEEP",
-   "key": "liquideep",
-   "performers": [
-    "liquideep"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:mia",
-   "name": "MIA",
-   "key": "mia",
-   "performers": [
-    "mia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:mila-rose",
-   "name": "MILA-ROSE",
-   "key": "mila-rose",
-   "performers": [
-    "mila-rose"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:mpho-wav",
-   "name": "MPHO.WAV",
-   "key": "mpho-wav",
-   "performers": [
-    "mpho-wav"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:niskerone-b2b-dakota",
-   "name": "NISKERONE B2B DAKOTA",
-   "key": "niskerone-b2b-dakota",
-   "performers": [
-    "niskerone",
-    "dakota"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:oscar-mbo",
-   "name": "OSCAR MBO",
-   "key": "oscar-mbo",
-   "performers": [
-    "oscar-mbo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:roz",
-   "name": "ROZ",
-   "key": "roz",
-   "performers": [
-    "roz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:skelm",
-   "name": "SKELM",
-   "key": "skelm",
-   "performers": [
-    "skelm"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:slow-poison",
-   "name": "SLOW POISON",
-   "key": "slow-poison",
-   "performers": [
-    "slow-poison"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:sun-el-musician",
-   "name": "SUN-EL MUSICIAN",
-   "key": "sun-el-musician",
-   "performers": [
-    "sun-el-musician"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2026:threemanweave",
-   "name": "THREEMANWEAVE",
-   "key": "threemanweave",
-   "performers": [
-    "threemanweave"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "ultra-south-africa-2026:timo-odv-b2b-kyle-cassim",
-   "name": "TIMO ODV B2B KYLE CASSIM",
+   "name": "Timo ODV B2B Kyle Cassim",
    "key": "timo-odv-b2b-kyle-cassim",
    "performers": [
     "timo-odv",
     "kyle-cassim"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:dj-kent",
+   "name": "DJ Kent",
+   "key": "dj-kent",
+   "performers": [
+    "dj-kent"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:kyle-watson",
+   "name": "Kyle Watson",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:apashe",
+   "name": "Apashe",
+   "key": "apashe",
+   "performers": [
+    "apashe"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:afrojack-b2b-r3hab",
+   "name": "Afrojack B2B R3HAB",
+   "key": "afrojack-b2b-r3hab",
+   "performers": [
+    "afrojack",
+    "r3hab"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:axwell",
+   "name": "Axwell",
+   "key": "axwell",
+   "performers": [
+    "axwell"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:baby-whitz",
+   "name": "Baby Whitz",
+   "key": "baby-whitz",
+   "performers": [
+    "baby-whitz"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:mila-rose",
+   "name": "Mila-Rose",
+   "key": "mila-rose",
+   "performers": [
+    "mila-rose"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:mpho-waw",
+   "name": "MPHO.WAW",
+   "key": "mpho-waw",
+   "performers": [
+    "mpho-waw"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:kitty-amor",
+   "name": "Kitty Amor",
+   "key": "kitty-amor",
+   "performers": [
+    "kitty-amor"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:major-league-djz",
+   "name": "Major League DJz",
+   "key": "major-league-djz",
+   "performers": [
+    "major-league-djz"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:caiiro-b3b-da-capo-b3b-enoo-napa",
+   "name": "Caiiro B3B Da Capo B3B Enoo Napa",
+   "key": "caiiro-b3b-da-capo-b3b-enoo-napa",
+   "performers": [
+    "caiiro",
+    "da-capo",
+    "enoo-napa"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:dennis-ferrer",
+   "name": "Dennis Ferrer",
+   "key": "dennis-ferrer",
+   "performers": [
+    "dennis-ferrer"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:shimza",
+   "name": "Shimza",
+   "key": "shimza",
+   "performers": [
+    "shimza"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:afrojack-b2b-shimza",
+   "name": "Afrojack B2B Shimza",
+   "key": "afrojack-b2b-shimza",
+   "performers": [
+    "afrojack",
+    "shimza"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:slow-poison",
+   "name": "Slow Poison",
+   "key": "slow-poison",
+   "performers": [
+    "slow-poison"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:lelowhatsgood",
+   "name": "Lelowhatsgood",
+   "key": "lelowhatsgood",
+   "performers": [
+    "lelowhatsgood"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:2shoes",
+   "name": "2Shoes",
+   "key": "2shoes",
+   "performers": [
+    "2shoes"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:sun-el-musician",
+   "name": "Sun-El Musician",
+   "key": "sun-el-musician",
+   "performers": [
+    "sun-el-musician"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:dj-lag-b2b-que-dj",
+   "name": "DJ Lag B2B Que DJ",
+   "key": "dj-lag-b2b-que-dj",
+   "performers": [
+    "dj-lag",
+    "que-dj"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:oscar-mbo",
+   "name": "Oscar MBO",
+   "key": "oscar-mbo",
+   "performers": [
+    "oscar-mbo"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:dlala-thukzin",
+   "name": "Dlala Thukzin",
+   "key": "dlala-thukzin",
+   "performers": [
+    "dlala-thukzin"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:dbn-gogo",
+   "name": "DBN Gogo",
+   "key": "dbn-gogo",
+   "performers": [
+    "dbn-gogo"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:scorpion-kings",
+   "name": "Scorpion Kings",
+   "key": "scorpion-kings",
+   "performers": [
+    "scorpion-kings"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:liquideep",
+   "name": "Liquideep",
+   "key": "liquideep",
+   "performers": [
+    "liquideep"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:axe-cllusive",
+   "name": "Axe Cllusive",
+   "key": "axe-cllusive",
+   "performers": [
+    "axe-cllusive"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:threemanweave",
+   "name": "ThreeManWeave",
+   "key": "threemanweave",
+   "performers": [
+    "threemanweave"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:jevan-binder",
+   "name": "Jevan Binder",
+   "key": "jevan-binder",
+   "performers": [
+    "jevan-binder"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:skelm",
+   "name": "Skelm",
+   "key": "skelm",
+   "performers": [
+    "skelm"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:mia",
+   "name": "Mia",
+   "key": "mia",
+   "performers": [
+    "mia"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:aidin-caye",
+   "name": "Aidin Caye",
+   "key": "aidin-caye",
+   "performers": [
+    "aidin-caye"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:connie",
+   "name": "Connie",
+   "key": "connie",
+   "performers": [
+    "connie"
    ]
   },
   {
    "id": "ultra-south-africa-2026:vimo",
-   "name": "VIMO",
+   "name": "Vimo",
    "key": "vimo",
    "performers": [
     "vimo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:chunda-munki",
+   "name": "Chunda Munki",
+   "key": "chunda-munki",
+   "performers": [
+    "chunda-munki"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:cinimin",
+   "name": "Cinimin",
+   "key": "cinimin",
+   "performers": [
+    "cinimin"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2026:dean-fuel",
+   "name": "Dean Fuel",
+   "key": "dean-fuel",
+   "performers": [
+    "dean-fuel"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:1400:indigo",
+   "artistId": "ultra-south-africa-2026:indigo",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:1500:timo-odv-b2b-kyle-cassim",
+   "artistId": "ultra-south-africa-2026:timo-odv-b2b-kyle-cassim",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "15:00",
+   "end": "16:20"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:1620:dj-kent",
+   "artistId": "ultra-south-africa-2026:dj-kent",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "16:20",
+   "end": "17:25"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:1725:kyle-watson",
+   "artistId": "ultra-south-africa-2026:kyle-watson",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "17:25",
+   "end": "18:35"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:1835:apashe",
+   "artistId": "ultra-south-africa-2026:apashe",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "18:35",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:2000:afrojack-b2b-r3hab",
+   "artistId": "ultra-south-africa-2026:afrojack-b2b-r3hab",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "20:00",
+   "end": "21:40"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:2140:axwell",
+   "artistId": "ultra-south-africa-2026:axwell",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "21:40",
+   "end": "23:05"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:2305:dj-snake",
+   "artistId": "ultra-south-africa-2026:dj-snake",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "23:05",
+   "end": "00:30"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:ultra-mainstage:0030:john-summit",
+   "artistId": "ultra-south-africa-2026:john-summit",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:ultra-mainstage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:1400:baby-whitz",
+   "artistId": "ultra-south-africa-2026:baby-whitz",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:1500:mila-rose",
+   "artistId": "ultra-south-africa-2026:mila-rose",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:1600:mpho-waw",
+   "artistId": "ultra-south-africa-2026:mpho-waw",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:1700:kitty-amor",
+   "artistId": "ultra-south-africa-2026:kitty-amor",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:1830:major-league-djz",
+   "artistId": "ultra-south-africa-2026:major-league-djz",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:2000:caiiro-b3b-da-capo-b3b-enoo-napa",
+   "artistId": "ultra-south-africa-2026:caiiro-b3b-da-capo-b3b-enoo-napa",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:2200:dennis-ferrer",
+   "artistId": "ultra-south-africa-2026:dennis-ferrer",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:0000:shimza",
+   "artistId": "ultra-south-africa-2026:shimza",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:resistance:0100:afrojack-b2b-shimza",
+   "artistId": "ultra-south-africa-2026:afrojack-b2b-shimza",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:resistance",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:1400:slow-poison",
+   "artistId": "ultra-south-africa-2026:slow-poison",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:1600:lelowhatsgood",
+   "artistId": "ultra-south-africa-2026:lelowhatsgood",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:1700:2shoes",
+   "artistId": "ultra-south-africa-2026:2shoes",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:1800:sun-el-musician",
+   "artistId": "ultra-south-africa-2026:sun-el-musician",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:1900:dj-lag-b2b-que-dj",
+   "artistId": "ultra-south-africa-2026:dj-lag-b2b-que-dj",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:2000:oscar-mbo",
+   "artistId": "ultra-south-africa-2026:oscar-mbo",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:2100:dlala-thukzin",
+   "artistId": "ultra-south-africa-2026:dlala-thukzin",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:2200:dbn-gogo",
+   "artistId": "ultra-south-africa-2026:dbn-gogo",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:2300:scorpion-kings",
+   "artistId": "ultra-south-africa-2026:scorpion-kings",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:the-groove-room:0000:liquideep",
+   "artistId": "ultra-south-africa-2026:liquideep",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:the-groove-room",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:1400:axe-cllusive",
+   "artistId": "ultra-south-africa-2026:axe-cllusive",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:1500:threemanweave",
+   "artistId": "ultra-south-africa-2026:threemanweave",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:1600:jevan-binder",
+   "artistId": "ultra-south-africa-2026:jevan-binder",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:1700:skelm",
+   "artistId": "ultra-south-africa-2026:skelm",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:1800:mia",
+   "artistId": "ultra-south-africa-2026:mia",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:1900:aidin-caye",
+   "artistId": "ultra-south-africa-2026:aidin-caye",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:2000:connie",
+   "artistId": "ultra-south-africa-2026:connie",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:2100:vimo",
+   "artistId": "ultra-south-africa-2026:vimo",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:2200:chunda-munki",
+   "artistId": "ultra-south-africa-2026:chunda-munki",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:2300:cinimin",
+   "artistId": "ultra-south-africa-2026:cinimin",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-south-africa-2026:d1:umf-radio-hosted-by-confessions-za:0000:dean-fuel",
+   "artistId": "ultra-south-africa-2026:dean-fuel",
+   "day": 1,
+   "stageId": "ultra-south-africa-2026:umf-radio-hosted-by-confessions-za",
+   "start": "00:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "anythinggoes.co.za",
-   "url": "https://anythinggoes.co.za/news/ultra-south-africa-reveals-full-lineup-for-2026-edition-main-stage-headliners-include-john-summit-dj-snake-axwell-and-afrojack-b2b-r3hab-resistance-will-feature-headlining-performances-from-dennis-ferrer-shimza",
-   "title": "ULTRA South Africa reveals full lineup for 2026 edition. Main Stage headliners include John Summit, DJ Snake, Axwell and Afrojack b2b R3hab. RESISTANCE will feature headlining performances from Dennis Ferrer & Shimza.",
-   "publisher": "Anything Goes",
-   "published": "2026-03-03",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/umfsouthafrica2026/",
+   "title": "Ultra Music Festival South Africa 2026 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2026-04-23",
+   "fetchedAt": "2026-12-04",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "ba76495fdfdd3b10270712c7c78092b98a90c2a55e57b4e19c79c484c80f8064",
-   "bytes": 3092
+   "sha256": "81dc76f316bd7c90cbccf0db3013ecce75a682acbcbc652ae1e6c1d32b4e5217",
+   "bytes": 4413
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://anythinggoes.co.za/news/ultra-south-africa-reveals-full-lineup-for-2026-edition-main-stage-headliners-include-john-summit-dj-snake-axwell-and-afrojack-b2b-r3hab-resistance-will-feature-headlining-performances-from-dennis-ferrer-shimza",
-    "fetchedAt": "2026-12-03",
-    "sha256": "ba76495fdfdd3b10270712c7c78092b98a90c2a55e57b4e19c79c484c80f8064"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/umfsouthafrica2026/",
+    "fetchedAt": "2026-12-04",
+    "sha256": "81dc76f316bd7c90cbccf0db3013ecce75a682acbcbc652ae1e6c1d32b4e5217"
    }
   ]
  }

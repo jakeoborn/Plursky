@@ -1,27 +1,29 @@
 {
   "id": "defqon1-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "hardstyle.com",
-    "url": "https://hardstyle.com/en/news/defqon-1-line-up-2026jfiejfijVHJGLHFW",
-    "title": "This is the full Defqon.1 2026 weekend line-up",
-    "publisher": "Hardstyle.com",
-    "published": "2026-03-26",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/defqon12026/",
+    "title": "Defqon.1 Festival 2026 - Sacred Oath 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-06-24",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6aeda6bfc3836cfa737efce72abcc3fd352db5b6bb0795ba28ebb560716b2cd8",
-    "bytes": 8423
+    "sha256": "454d5827312b530ad35e6f31db76cbc59d977160d6d2c534c9a1ec27789ee5b0",
+    "bytes": 17517
   },
   "printed": {
-    "days": {
-      "1": "THURSDAY - THE GATHERING",
-      "2": "FRIDAY",
-      "3": "SATURDAY",
-      "4": "SUNDAY"
-    }
+    "title": "Defqon.1 Festival 2026 - Sacred Oath 2026",
+    "days": [
+      "Friday 26th June",
+      "Saturday 27th June",
+      "Sunday 28th June",
+      "Thursday 25th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,7 +34,7 @@
     "evidence": "https://nltimes.nl/2026/07/01/defqon1-visitors-offered-refunds-guaranteed-2027-tickets-code-red-cancellation",
     "published": "2026-07-01"
   },
-  "note": "The full lineup per day and stage as announced on 26 March 2026; only Thursday took place, as Friday to Sunday were called off for extreme heat, and hosts, the Warrior Workout, contest slots and the unnamed RED Race winner slot are left out.",
+  "note": "Shows the PLANNED timetable for all four days: Thu 25 Jun 35 sets, Fri 26 143, Sat 27 149, Sun 28 106 (433 sets, 15 stages). Only Thursday 25 June was held: the festival was cancelled for the rest of the weekend (gates closed from Friday 26 June) after a KNMI code-red extreme-heat warning (NL Times, 2026-06-26, https://nltimes.nl/2026/06/26/defqon1-festival-canceled-netherlands-issues-code-red-alarm-extreme-heat). This Clashfinder does not mark the cancellation; Fri-Sun sets did not happen and should not be imported as played. Last edit 2026-06-24, the day before the festival. Other versions compared: /m/defqon12026sacredoath/ (same 433 sets, 20 stage headings because Stampkroeg is split into sub-stages, edit date 2026-06-24 00:02, 14 edits - older); /m/dq126/ (only Thursday, 18 sets on BLUE/BLACK/UV/INDIGO, edit date 2026-06-26 - the only version edited during the festival, but it lacks Thursday's MAGENTA, BROWN and StampKroeg sets); /m/defqon2026/ (10 placeholder entries, edit date 2026-05-26 - useless). Thursday set list matches between defqon12026 and the sacredoath version.",
   "cancelledDays": [
     {
       "date": "2026-06-26",
@@ -48,7 +50,7 @@
         "fetchedAt": "2026-12-03",
         "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
       },
-      "dropped": 116
+      "dropped": 143
     },
     {
       "date": "2026-06-27",
@@ -64,7 +66,7 @@
         "fetchedAt": "2026-12-03",
         "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
       },
-      "dropped": 116
+      "dropped": 149
     },
     {
       "date": "2026-06-28",
@@ -80,17 +82,22 @@
         "fetchedAt": "2026-12-03",
         "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
       },
-      "dropped": 92
+      "dropped": 106
     }
   ],
   "verified": {
-    "billings": 17,
-    "inSourceText": true
+    "billings": 35,
+    "inSourceText": true,
+    "sets": 35
   },
   "stageOrder": [
     "BLUE",
     "BLACK",
-    "INDIGO"
+    "UV",
+    "MAGENTA",
+    "StampKroeg",
+    "INDIGO",
+    "BROWN"
   ],
   "dropped": []
 }

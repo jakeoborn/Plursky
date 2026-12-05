@@ -1,26 +1,28 @@
 {
   "id": "sonar-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "lahiguera.net",
-    "url": "https://www.lahiguera.net/musicalia/noticias/31504.html",
-    "title": "Sónar Barcelona 2026: Cartel por días",
-    "publisher": "lahiguera.net",
-    "published": "2026-03-11",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sonar2026/",
+    "title": "Sónar Festival 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-06-15",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "8bbc25b96f4214a51977e49ff14b023afa4f9fe1bb78d65c81464b04763fc1f5",
-    "bytes": 3149
+    "sha256": "1bae108e973458864cafe11e49852d0af0a1194a4f4c81dff6de5eb1bc05a0ba",
+    "bytes": 6330
   },
   "printed": {
-    "days": {
-      "1": "Jueves 18",
-      "2": "Viernes 19",
-      "3": "Sábado 20"
-    }
+    "title": "Sónar Festival 2026",
+    "days": [
+      "Thursday 18th",
+      "Friday 19th",
+      "Saturday 20th"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,19 @@
     "evidence": "https://www.catalannews.com/culture/item/150000-fans-enjoy-sonar-2026-as-new-edition-marked-by-change-of-directorship-and-location-draws-to-a-close",
     "published": "2026-06-22"
   },
-  "note": "lahiguera.net's day-by-day listing of the complete Sónar 2026 music programme, published a month after the full lineup was announced; Speedy J's STOOR Live appears once a day with its different guests. Later changes are not shown.",
+  "note": "102 sets on 6 stages (SonarVillage by Estrella Damm, SonarHall, SonarPark, SonarClub, SonarLab x Rinse, SonarCar) over Thu 18 (20), Fri 19 (41), Sat 20 (41) June. Day headings print no month ('Friday 19th'). The six stages match the six Sónar 2026 announced in its full-lineup news (all at Fira Gran Via); Sónar+D (conference at Llotja de Mar) not included. SonarCar holds one long STOOR Live session per day. Only Clashfinder version found; last edited 2026-06-15, three days before the festival, so on-the-day changes are not reflected.",
   "verified": {
-    "billings": 100,
-    "inSourceText": true
+    "billings": 102,
+    "inSourceText": true,
+    "sets": 102
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "SonarCar",
+    "SonarHall",
+    "SonarPark",
+    "SonarVillage by Estrella Damm",
+    "SonarClub",
+    "SonarLab x Rinse"
+  ],
   "dropped": []
 }

@@ -632,6 +632,8 @@ function editionSummary(e) {
   return e.lineupOnly
     ? e.unofficial ? `${actsN(e.artists)} from an unofficial source, ${esc(e.unofficial)}, because Plursky has no official lineup for that year. Set times not verified for this edition.`
       : `${actsN(e.artists)} from the official lineup. Set times not verified for this edition.`
+    : e.unofficial && e.ownSite ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from the festival's own timetable on ${esc(e.unofficial)}.`
+    : e.unofficial ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from an unofficial source, ${esc(e.unofficial)}, because Plursky has no official schedule for that year.`
     : e.liveSource ? `${e.sets} sets on ${e.stages} stages, the schedule Plursky showed during the festival, read from ${e.liveSource.official ? "the festival's own schedule" : `${esc(e.liveSource.site)}, not the festival's own pages`}.`
     : `${e.sets} sets on ${e.stages} stages, with the day, stage and time the festival's official schedule printed.${e.missingStages ? ` Selected stages: the official schedule also listed ${missingList(e.missingStages)}, not included yet.` : ''}`;
 }
@@ -669,7 +671,7 @@ function pastSection(entry, editions) {
     <ul>
 ${rest.map(e => e.datesOnly
     ? `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.venue ? `, ${esc(e.venue)}` : ''}, lineup coming</li>`
-    : `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, unofficial lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : ''}${e.missingStages ? ', selected stages' : ''}</li>`).join('\n')}
+    : `      <li><a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, unofficial lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : e.unofficial ? `, ${e.ownSite ? '' : 'unofficial '}set times from ${esc(e.unofficial)}` : ''}${e.missingStages ? ', selected stages' : ''}</li>`).join('\n')}
     </ul>
     <p class="note">Each link opens that edition in Past Festivals in Plursky.${datesOnly ? ' A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.' : ''}</p>
   </section>`;

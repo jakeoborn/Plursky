@@ -5,7 +5,7 @@
  "year": 2026,
  "timezone": "Europe/Rome",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,58 +23,76 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "kappa-futurfestival-2026:futur",
+   "name": "Futur"
+  },
+  {
+   "id": "kappa-futurfestival-2026:solar",
+   "name": "Solar"
+  },
+  {
+   "id": "kappa-futurfestival-2026:voyager-takeover-by-shout",
+   "name": "Voyager (Takeover by Shout!)"
+  },
+  {
+   "id": "kappa-futurfestival-2026:nova",
+   "name": "Nova"
+  },
+  {
+   "id": "kappa-futurfestival-2026:kosmo",
+   "name": "Kosmo"
+  },
+  {
+   "id": "kappa-futurfestival-2026:lab",
+   "name": "Lab"
+  },
+  {
+   "id": "kappa-futurfestival-2026:voyager",
+   "name": "Voyager"
+  },
+  {
+   "id": "kappa-futurfestival-2026:nova-hosted-by-ear-wax",
+   "name": "Nova (Hosted By Ear\\Wax)"
+  },
+  {
+   "id": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "name": "Nova (Hosted By Gou Talk by Peggy Gou)"
+  }
+ ],
  "artists": [
   {
-   "id": "kappa-futurfestival-2026:armin-van-buuren",
-   "name": "Armin Van Buuren",
-   "key": "armin-van-buuren",
+   "id": "kappa-futurfestival-2026:luca-sottil",
+   "name": "Luca Sottil",
+   "key": "luca-sottil",
    "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "luca-sottil"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:avalan-rokston",
-   "name": "Avalan Rokston",
-   "key": "avalan-rokston",
+   "id": "kappa-futurfestival-2026:tini-gessler",
+   "name": "Tini Gessler",
+   "key": "tini-gessler",
    "performers": [
-    "avalan-rokston"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "tini-gessler"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:beatrice-m",
-   "name": "Beatrice M.",
-   "key": "beatrice-m",
+   "id": "kappa-futurfestival-2026:wade",
+   "name": "Wade",
+   "key": "wade",
    "performers": [
-    "beatrice-m"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "wade"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:dean-bryce",
-   "name": "Dean Bryce",
-   "key": "dean-bryce",
+   "id": "kappa-futurfestival-2026:paco-osuna-b2b-nicole-moudaber",
+   "name": "Paco Osuna B2B Nicole Moudaber",
+   "key": "paco-osuna-b2b-nicole-moudaber",
    "performers": [
-    "dean-bryce"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "paco-osuna",
+    "nicole-moudaber"
    ]
   },
   {
@@ -85,37 +103,79 @@
     "diplo",
     "busy-p",
     "tatyana-jane"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:micheal-bibi",
+   "name": "Micheal Bibi",
+   "key": "micheal-bibi",
+   "performers": [
+    "micheal-bibi"
    ]
   },
   {
    "id": "kappa-futurfestival-2026:disclosure-dj-set",
-   "name": "Disclosure Dj-Set",
+   "name": "Disclosure (DJ Set)",
    "key": "disclosure-dj-set",
    "performers": [
     "disclosure-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:drums-and-chants",
-   "name": "Drums and Chants",
-   "key": "drums-and-chants",
+   "id": "kappa-futurfestival-2026:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
    "performers": [
-    "drums-and-chants"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "armin-van-buuren"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:rebhell",
+   "name": "Rebhell",
+   "key": "rebhell",
+   "performers": [
+    "rebhell"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:gandalf",
+   "name": "Gandalf",
+   "key": "gandalf",
+   "performers": [
+    "gandalf"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:jazzy",
+   "name": "Jazzy",
+   "key": "jazzy",
+   "performers": [
+    "jazzy"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:vieze-asbak",
+   "name": "Vieze Asbak",
+   "key": "vieze-asbak",
+   "performers": [
+    "vieze-asbak"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:kuko",
+   "name": "Kuko",
+   "key": "kuko",
+   "performers": [
+    "kuko"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:serafina-b2b-fumi",
+   "name": "Serafina B2B Fumi",
+   "key": "serafina-b2b-fumi",
+   "performers": [
+    "serafina",
+    "fumi"
    ]
   },
   {
@@ -124,51 +184,39 @@
    "key": "dyen",
    "performers": [
     "dyen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:enrico-sangiuliano",
-   "name": "Enrico Sangiuliano",
-   "key": "enrico-sangiuliano",
+   "id": "kappa-futurfestival-2026:onlynumbers",
+   "name": "Onlynumbers",
+   "key": "onlynumbers",
    "performers": [
-    "enrico-sangiuliano"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "onlynumbers"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:floating-points-b2b-palms-trax",
-   "name": "Floating Points B2B Palms Trax",
-   "key": "floating-points-b2b-palms-trax",
+   "id": "kappa-futurfestival-2026:groovycat",
+   "name": "Groovycat",
+   "key": "groovycat",
    "performers": [
-    "floating-points",
-    "palms-trax"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "groovycat"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:four-tet",
-   "name": "Four Tet",
-   "key": "four-tet",
+   "id": "kappa-futurfestival-2026:nicola-gavino",
+   "name": "Nicola Gavino",
+   "key": "nicola-gavino",
    "performers": [
-    "four-tet"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "nicola-gavino"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:skream-b2b-fleur-shore",
+   "name": "Skream B2B Fleur Shore",
+   "key": "skream-b2b-fleur-shore",
+   "performers": [
+    "skream",
+    "fleur-shore"
    ]
   },
   {
@@ -179,89 +227,14 @@
     "jamie-jones",
     "joseph-capriati",
     "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:jazzy",
-   "name": "Jazzy",
-   "key": "jazzy",
+   "id": "kappa-futurfestival-2026:four-tet",
+   "name": "Four Tet",
+   "key": "four-tet",
    "performers": [
-    "jazzy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:john-talabot",
-   "name": "John Talabot",
-   "key": "john-talabot",
-   "performers": [
-    "john-talabot"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:kuko",
-   "name": "Kuko",
-   "key": "kuko",
-   "performers": [
-    "kuko"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:massano",
-   "name": "Massano",
-   "key": "massano",
-   "performers": [
-    "massano"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:max-cooper-live-av",
-   "name": "Max Cooper Live Av",
-   "key": "max-cooper-live-av",
-   "performers": [
-    "max-cooper-live-av"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:michael-bibi",
-   "name": "Michael Bibi",
-   "key": "michael-bibi",
-   "performers": [
-    "michael-bibi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "four-tet"
    ]
   },
   {
@@ -270,50 +243,38 @@
    "key": "mochakk",
    "performers": [
     "mochakk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:nicola-gavino",
-   "name": "Nicola Gavino",
-   "key": "nicola-gavino",
+   "id": "kappa-futurfestival-2026:solomun",
+   "name": "Solomun",
+   "key": "solomun",
    "performers": [
-    "nicola-gavino"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "solomun"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:objekt",
-   "name": "Objekt",
-   "key": "objekt",
+   "id": "kappa-futurfestival-2026:reply-contest",
+   "name": "Reply Contest",
+   "key": "reply-contest",
    "performers": [
-    "objekt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "reply-contest"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:onlynumbers",
-   "name": "Onlynumbers",
-   "key": "onlynumbers",
+   "id": "kappa-futurfestival-2026:lucas-rude",
+   "name": "Lucas Rude",
+   "key": "lucas-rude",
    "performers": [
-    "onlynumbers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "lucas-rude"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:avalan-rokston",
+   "name": "Avalan Rokston",
+   "key": "avalan-rokston",
+   "performers": [
+    "avalan-rokston"
    ]
   },
   {
@@ -322,52 +283,87 @@
    "key": "olympe",
    "performers": [
     "olympe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:paco-osuna-b2b-nicole-moudaber",
-   "name": "Paco Osuna B2B Nicole Moudaber",
-   "key": "paco-osuna-b2b-nicole-moudaber",
+   "id": "kappa-futurfestival-2026:massano",
+   "name": "Massano",
+   "key": "massano",
    "performers": [
-    "paco-osuna",
-    "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "massano"
    ]
   },
   {
    "id": "kappa-futurfestival-2026:redrago-dj-tennis-and-red-axes",
-   "name": "Redrago (Dj Tennis & Red Axes)",
+   "name": "Redrago [DJ Tennis & Red Axes]",
    "key": "redrago-dj-tennis-and-red-axes",
    "performers": [
     "redrago-dj-tennis-and-red-axes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:serafina-b2b-fumi",
-   "name": "Serafina B2B Fumi",
-   "key": "serafina-b2b-fumi",
+   "id": "kappa-futurfestival-2026:max-cooper-live-av",
+   "name": "Max Cooper (Live/AV)",
+   "key": "max-cooper-live-av",
    "performers": [
-    "serafina",
-    "fumi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "max-cooper-live-av"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:pheerb",
+   "name": "Pheerb",
+   "key": "pheerb",
+   "performers": [
+    "pheerb"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:dean-bryce",
+   "name": "Dean Bryce",
+   "key": "dean-bryce",
+   "performers": [
+    "dean-bryce"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:beatrice-m",
+   "name": "Beatrice M.",
+   "key": "beatrice-m",
+   "performers": [
+    "beatrice-m"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:floating-points-b2b-palms-trax",
+   "name": "Floating Points B2B Palms Trax",
+   "key": "floating-points-b2b-palms-trax",
+   "performers": [
+    "floating-points",
+    "palms-trax"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:john-talabot",
+   "name": "John Talabot",
+   "key": "john-talabot",
+   "performers": [
+    "john-talabot"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:enrico-sanguiliano-archivio",
+   "name": "Enrico Sanguiliano (Archivio)",
+   "key": "enrico-sanguiliano-archivio",
+   "performers": [
+    "enrico-sanguiliano-archivio"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:wah-wah-wino",
+   "name": "Wah Wah Wino",
+   "key": "wah-wah-wino",
+   "performers": [
+    "wah-wah-wino"
    ]
   },
   {
@@ -377,262 +373,30 @@
    "performers": [
     "shkedul",
     "enrico-vivaldi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:skream-b2b-fleur-shore",
-   "name": "Skream B2B Fleur Shore",
-   "key": "skream-b2b-fleur-shore",
+   "id": "kappa-futurfestival-2026:objekt",
+   "name": "Objekt",
+   "key": "objekt",
    "performers": [
-    "skream",
-    "fleur-shore"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "objekt"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:solomun",
-   "name": "Solomun",
-   "key": "solomun",
+   "id": "kappa-futurfestival-2026:stoor-live-chris-liebing-sterac-speedy-j",
+   "name": "STOOR Live [Chris Liebing + Sterac + Speedy J]",
+   "key": "stoor-live-chris-liebing-sterac-speedy-j",
    "performers": [
-    "solomun"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "stoor-live-chris-liebing-sterac-speedy-j"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:stoor-live-chris-liebing-speedy-j-sterac",
-   "name": "STOOR Live [Chris Liebing, Speedy J, Sterac]",
-   "key": "stoor-live-chris-liebing-speedy-j-sterac",
+   "id": "kappa-futurfestival-2026:nachito",
+   "name": "Nachito",
+   "key": "nachito",
    "performers": [
-    "stoor-live-chris-liebing-speedy-j-sterac"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:tini-gessler",
-   "name": "Tini Gessler",
-   "key": "tini-gessler",
-   "performers": [
-    "tini-gessler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:vieze-asbak",
-   "name": "Vieze Asbak",
-   "key": "vieze-asbak",
-   "performers": [
-    "vieze-asbak"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:wade",
-   "name": "Wade",
-   "key": "wade",
-   "performers": [
-    "wade"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:wah-wah-wino",
-   "name": "Wah Wah Wino",
-   "key": "wah-wah-wino",
-   "performers": [
-    "wah-wah-wino"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:agoria",
-   "name": "Agoria",
-   "key": "agoria",
-   "performers": [
-    "agoria"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:alignment-b2b-fatima-hajji",
-   "name": "Alignment B2B Fatima Hajji",
-   "key": "alignment-b2b-fatima-hajji",
-   "performers": [
-    "alignment",
-    "fatima-hajji"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:anthea",
-   "name": "Anthea",
-   "key": "anthea",
-   "performers": [
-    "anthea"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:anxhela",
-   "name": "Anxhela",
-   "key": "anxhela",
-   "performers": [
-    "anxhela"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:argy",
-   "name": "Argy",
-   "key": "argy",
-   "performers": [
-    "argy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:avalon-emerson",
-   "name": "Avalon Emerson",
-   "key": "avalon-emerson",
-   "performers": [
-    "avalon-emerson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:batu",
-   "name": "Batu",
-   "key": "batu",
-   "performers": [
-    "batu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:ben-klock-b2b-marcel-dettmann",
-   "name": "Ben Klock B2B Marcel Dettmann",
-   "key": "ben-klock-b2b-marcel-dettmann",
-   "performers": [
-    "ben-klock",
-    "marcel-dettmann"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:carl-craig-feat-mike-banks-live",
-   "name": "Carl Craig feat. Mike Banks Live",
-   "key": "carl-craig-feat-mike-banks-live",
-   "performers": [
-    "carl-craig-feat-mike-banks-live"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:dawn-patrol",
-   "name": "Dawn Patrol",
-   "key": "dawn-patrol",
-   "performers": [
-    "dawn-patrol"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:djrum",
-   "name": "DjRum",
-   "key": "djrum",
-   "performers": [
-    "djrum"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:erol-alkan-b2b-confidence-man-djs",
-   "name": "Erol Alkan B2B Confidence Man DJs",
-   "key": "erol-alkan-b2b-confidence-man-djs",
-   "performers": [
-    "erol-alkan",
-    "confidence-man-djs"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "nachito"
    ]
   },
   {
@@ -641,11 +405,38 @@
    "key": "fiorella",
    "performers": [
     "fiorella"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:solomun-extended-set",
+   "name": "Solomun (Extended Set)",
+   "key": "solomun-extended-set",
+   "performers": [
+    "solomun-extended-set"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:agoria",
+   "name": "Agoria",
+   "key": "agoria",
+   "performers": [
+    "agoria"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:sebastian-ingrosso",
+   "name": "Sebastian Ingrosso",
+   "key": "sebastian-ingrosso",
+   "performers": [
+    "sebastian-ingrosso"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:dawn-patrol",
+   "name": "Dawn Patrol",
+   "key": "dawn-patrol",
+   "performers": [
+    "dawn-patrol"
    ]
   },
   {
@@ -655,11 +446,14 @@
    "performers": [
     "four-tet",
     "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:mirko-motta",
+   "name": "Mirko Motta",
+   "key": "mirko-motta",
+   "performers": [
+    "mirko-motta"
    ]
   },
   {
@@ -669,64 +463,6 @@
    "performers": [
     "greg-willen",
     "sizing"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:interplanetary-criminal",
-   "name": "Interplanetary Criminal",
-   "key": "interplanetary-criminal",
-   "performers": [
-    "interplanetary-criminal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:jane-fitz",
-   "name": "Jane Fitz",
-   "key": "jane-fitz",
-   "performers": [
-    "jane-fitz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:konduku-b2b-marco-shuttle",
-   "name": "Konduku B2B Marco Shuttle",
-   "key": "konduku-b2b-marco-shuttle",
-   "performers": [
-    "konduku",
-    "marco-shuttle"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:maceo-plex",
-   "name": "Maceo Plex",
-   "key": "maceo-plex",
-   "performers": [
-    "maceo-plex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -735,24 +471,47 @@
    "key": "mad-dog",
    "performers": [
     "mad-dog"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:mala",
-   "name": "Mala",
-   "key": "mala",
+   "id": "kappa-futurfestival-2026:anxxhela",
+   "name": "Anxxhela",
+   "key": "anxxhela",
    "performers": [
-    "mala"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anxxhela"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:novah",
+   "name": "Novah",
+   "key": "novah",
+   "performers": [
+    "novah"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:alignment-b2b-fatima-hajji",
+   "name": "Alignment B2B Fatima Hajji",
+   "key": "alignment-b2b-fatima-hajji",
+   "performers": [
+    "alignment",
+    "fatima-hajji"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:restricted",
+   "name": "Restricted",
+   "key": "restricted",
+   "performers": [
+    "restricted"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:patta",
+   "name": "Patta",
+   "key": "patta",
+   "performers": [
+    "patta"
    ]
   },
   {
@@ -762,11 +521,15 @@
    "performers": [
     "manda-moor",
     "cuartero"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:prunk-b2b-youniverse",
+   "name": "Prunk B2B Youniverse",
+   "key": "prunk-b2b-youniverse",
+   "performers": [
+    "prunk",
+    "youniverse"
    ]
   },
   {
@@ -775,64 +538,104 @@
    "key": "miss-monique",
    "performers": [
     "miss-monique"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:nosedrip",
-   "name": "Nosedrip",
-   "key": "nosedrip",
+   "id": "kappa-futurfestival-2026:argy",
+   "name": "Argy",
+   "key": "argy",
    "performers": [
-    "nosedrip"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "argy"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:novah",
-   "name": "Novah",
-   "key": "novah",
+   "id": "kappa-futurfestival-2026:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
    "performers": [
-    "novah"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "maceo-plex"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:prunk-b2b-youniverse",
-   "name": "Prunk B2B YOUniverse",
-   "key": "prunk-b2b-youniverse",
+   "id": "kappa-futurfestival-2026:carl-craig-ft-mike-banks",
+   "name": "Carl Craig ft. Mike Banks",
+   "key": "carl-craig-ft-mike-banks",
    "performers": [
-    "prunk",
-    "youniverse"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "carl-craig-ft-mike-banks"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:restricted",
-   "name": "Restricted",
-   "key": "restricted",
+   "id": "kappa-futurfestival-2026:riverside",
+   "name": "Riverside",
+   "key": "riverside",
    "performers": [
-    "restricted"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "riverside"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:interplanetary-criminal",
+   "name": "Interplanetary Criminal",
+   "key": "interplanetary-criminal",
+   "performers": [
+    "interplanetary-criminal"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:erol-alkan-b2b-confidence-man-djs",
+   "name": "Erol Alkan B2B Confidence Man DJs",
+   "key": "erol-alkan-b2b-confidence-man-djs",
+   "performers": [
+    "erol-alkan",
+    "confidence-man-djs"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:avalon-emerson",
+   "name": "Avalon Emerson",
+   "key": "avalon-emerson",
+   "performers": [
+    "avalon-emerson"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:ben-klock-b2b-marcel-dettmann",
+   "name": "Ben Klock B2B Marcel Dettmann",
+   "key": "ben-klock-b2b-marcel-dettmann",
+   "performers": [
+    "ben-klock",
+    "marcel-dettmann"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:richie-hawtin-def-efx-x0x",
+   "name": "Richie Hawtin DEF EFX X0X",
+   "key": "richie-hawtin-def-efx-x0x",
+   "performers": [
+    "richie-hawtin-def-efx-x0x"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:the-taste",
+   "name": "The Taste",
+   "key": "the-taste",
+   "performers": [
+    "the-taste"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:anthea",
+   "name": "Anthea",
+   "key": "anthea",
+   "performers": [
+    "anthea"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:xiaolin-live",
+   "name": "Xiaolin (Live)",
+   "key": "xiaolin-live",
+   "performers": [
+    "xiaolin-live"
    ]
   },
   {
@@ -841,339 +644,79 @@
    "key": "rhadoo",
    "performers": [
     "rhadoo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:richie-hawtin-def-efx-xox",
-   "name": "Richie Hawtin - Def Efx Xox",
-   "key": "richie-hawtin-def-efx-xox",
+   "id": "kappa-futurfestival-2026:batu",
+   "name": "Batu",
+   "key": "batu",
    "performers": [
-    "richie-hawtin-def-efx-xox"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "batu"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:sebastian-ingrosso",
-   "name": "Sebastian Ingrosso",
-   "key": "sebastian-ingrosso",
+   "id": "kappa-futurfestival-2026:konduku-b2b-marco-shuttle",
+   "name": "Konduku B2B Marco Shuttle",
+   "key": "konduku-b2b-marco-shuttle",
    "performers": [
-    "sebastian-ingrosso"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "konduku",
+    "marco-shuttle"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:solomun-extended-set",
-   "name": "Solomun Extended Set",
-   "key": "solomun-extended-set",
+   "id": "kappa-futurfestival-2026:jane-fitz",
+   "name": "Jane Fitz",
+   "key": "jane-fitz",
    "performers": [
-    "solomun-extended-set"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jane-fitz"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:nosedrip",
+   "name": "Nosedrip",
+   "key": "nosedrip",
+   "performers": [
+    "nosedrip"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:djrum",
+   "name": "Djrum",
+   "key": "djrum",
+   "performers": [
+    "djrum"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:mala",
+   "name": "Mala",
+   "key": "mala",
+   "performers": [
+    "mala"
    ]
   },
   {
    "id": "kappa-futurfestival-2026:stoor-live-colin-benders-lady-starlight-speedy-j",
-   "name": "Stoor Live [Colin Benders, Lady Starlight, Speedy J]",
+   "name": "STOOR Live [Colin Benders + Lady Starlight + Speedy J]",
    "key": "stoor-live-colin-benders-lady-starlight-speedy-j",
    "performers": [
     "stoor-live-colin-benders-lady-starlight-speedy-j"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:xiaolin-live",
-   "name": "Xiaolin Live",
-   "key": "xiaolin-live",
+   "id": "kappa-futurfestival-2026:enrico-sanguiliano-journey-of-sound",
+   "name": "Enrico Sanguiliano (Journey of Sound)",
+   "key": "enrico-sanguiliano-journey-of-sound",
    "performers": [
-    "xiaolin-live"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "enrico-sanguiliano-journey-of-sound"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:adiel-b2b-quest",
-   "name": "Adiel B2B Quest",
-   "key": "adiel-b2b-quest",
+   "id": "kappa-futurfestival-2026:viviana-casanova",
+   "name": "Viviana Casanova",
+   "key": "viviana-casanova",
    "performers": [
-    "adiel",
-    "quest"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:adrian-mills",
-   "name": "Adrián Mills",
-   "key": "adrian-mills",
-   "performers": [
-    "adrian-mills"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:amelie-lens",
-   "name": "Amelie Lens",
-   "key": "amelie-lens",
-   "performers": [
-    "amelie-lens"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:boys-noize",
-   "name": "Boys Noize",
-   "key": "boys-noize",
-   "performers": [
-    "boys-noize"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:charlotte-de-witte",
-   "name": "Charlotte de Witte",
-   "key": "charlotte-de-witte",
-   "performers": [
-    "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:chez-damier",
-   "name": "Chez Damier",
-   "key": "chez-damier",
-   "performers": [
-    "chez-damier"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:chloe-caillet-b2b-luke-alessi",
-   "name": "Chloé Caillet B2B Luke Alessi",
-   "key": "chloe-caillet-b2b-luke-alessi",
-   "performers": [
-    "chloe-caillet",
-    "luke-alessi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:chris-lake",
-   "name": "Chris Lake",
-   "key": "chris-lake",
-   "performers": [
-    "chris-lake"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:clara-cuve",
-   "name": "Clara Cuvé",
-   "key": "clara-cuve",
-   "performers": [
-    "clara-cuve"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:cloudy",
-   "name": "Cloudy",
-   "key": "cloudy",
-   "performers": [
-    "cloudy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:d-leria-pres-kongas",
-   "name": "D-Leria Pres. Kongas",
-   "key": "d-leria-pres-kongas",
-   "performers": [
-    "d-leria-pres-kongas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:daphni",
-   "name": "Daphni",
-   "key": "daphni",
-   "performers": [
-    "daphni"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:dj-rush",
-   "name": "DJ Rush",
-   "key": "dj-rush",
-   "performers": [
-    "dj-rush"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:fireground-live",
-   "name": "Fireground Live",
-   "key": "fireground-live",
-   "performers": [
-    "fireground-live"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:floating-points",
-   "name": "Floating Points",
-   "key": "floating-points",
-   "performers": [
-    "floating-points"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:gandalf",
-   "name": "Gandalf",
-   "key": "gandalf",
-   "performers": [
-    "gandalf"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:jane-fitz-b2b-rhadoo",
-   "name": "Jane Fitz B2B Rhadoo",
-   "key": "jane-fitz-b2b-rhadoo",
-   "performers": [
-    "jane-fitz",
-    "rhadoo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:joe-claussell",
-   "name": "Joe Claussell",
-   "key": "joe-claussell",
-   "performers": [
-    "joe-claussell"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:ki-ki",
-   "name": "KI/KI",
-   "key": "ki-ki",
-   "performers": [
-    "ki-ki"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:lil-louis",
-   "name": "Lil Louis",
-   "key": "lil-louis",
-   "performers": [
-    "lil-louis"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "viviana-casanova"
    ]
   },
   {
@@ -1183,63 +726,6 @@
    "performers": [
     "max-dean",
     "luke-dean"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:mia-koden",
-   "name": "Mia Koden",
-   "key": "mia-koden",
-   "performers": [
-    "mia-koden"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:nikolina",
-   "name": "Nikolina",
-   "key": "nikolina",
-   "performers": [
-    "nikolina"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:peggy-gou",
-   "name": "Peggy Gou",
-   "key": "peggy-gou",
-   "performers": [
-    "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:riverside",
-   "name": "Riverside",
-   "key": "riverside",
-   "performers": [
-    "riverside"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -1248,50 +734,22 @@
    "key": "sammy-virji",
    "performers": [
     "sammy-virji"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:seth-troxler",
-   "name": "Seth Troxler",
-   "key": "seth-troxler",
+   "id": "kappa-futurfestival-2026:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
    "performers": [
-    "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "chris-lake"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:simone-de-kunovich",
-   "name": "Simone de Kunovich",
-   "key": "simone-de-kunovich",
+   "id": "kappa-futurfestival-2026:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
    "performers": [
-    "simone-de-kunovich"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2026:stoor-live-dasha-rush-speedy-j",
-   "name": "Stoor Live [Dasha Rush, Speedy J]",
-   "key": "stoor-live-dasha-rush-speedy-j",
-   "performers": [
-    "stoor-live-dasha-rush-speedy-j"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "boys-noize"
    ]
   },
   {
@@ -1300,37 +758,30 @@
    "key": "sven-vath",
    "performers": [
     "sven-vath"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:tal-fussman",
-   "name": "Tal Fussman",
-   "key": "tal-fussman",
+   "id": "kappa-futurfestival-2026:sizing",
+   "name": "Sizing",
+   "key": "sizing",
    "performers": [
-    "tal-fussman"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sizing"
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:the-robinson",
-   "name": "The Robinson",
-   "key": "the-robinson",
+   "id": "kappa-futurfestival-2026:adrian-mills",
+   "name": "Adrián Mills",
+   "key": "adrian-mills",
    "performers": [
-    "the-robinson"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "adrian-mills"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:cloudy",
+   "name": "Cloudy",
+   "key": "cloudy",
+   "performers": [
+    "cloudy"
    ]
   },
   {
@@ -1339,50 +790,1238 @@
    "key": "vendex",
    "performers": [
     "vendex"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2026:viviana-casanova",
-   "name": "Viviana Casanova",
-   "key": "viviana-casanova",
+   "id": "kappa-futurfestival-2026:nikolina",
+   "name": "Nikolina",
+   "key": "nikolina",
    "performers": [
-    "viviana-casanova"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "nikolina"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:clara-cuve",
+   "name": "Clara Cuvé",
+   "key": "clara-cuve",
+   "performers": [
+    "clara-cuve"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:toxic-machinery",
+   "name": "Toxic Machinery",
+   "key": "toxic-machinery",
+   "performers": [
+    "toxic-machinery"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:luca-sottil-b2b-nachito",
+   "name": "Luca Sottil B2B Nachito",
+   "key": "luca-sottil-b2b-nachito",
+   "performers": [
+    "luca-sottil",
+    "nachito"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:simone-de-kunovich",
+   "name": "Simone De Kunovich",
+   "key": "simone-de-kunovich",
+   "performers": [
+    "simone-de-kunovich"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:adiel-b2b-quest",
+   "name": "Adiel B2B Quest",
+   "key": "adiel-b2b-quest",
+   "performers": [
+    "adiel",
+    "quest"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:ki-ki",
+   "name": "KI/KI",
+   "key": "ki-ki",
+   "performers": [
+    "ki-ki"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:charlotte-de-witte",
+   "name": "Charlotte De Witte",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:dj-rush",
+   "name": "DJ Rush",
+   "key": "dj-rush",
+   "performers": [
+    "dj-rush"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:youniverse",
+   "name": "Youniverse",
+   "key": "youniverse",
+   "performers": [
+    "youniverse"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:chloe-caillet-b2b-luke-alessi",
+   "name": "Chloé Caillet B2B Luke Alessi",
+   "key": "chloe-caillet-b2b-luke-alessi",
+   "performers": [
+    "chloe-caillet",
+    "luke-alessi"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:daphni",
+   "name": "Daphni",
+   "key": "daphni",
+   "performers": [
+    "daphni"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:floating-points",
+   "name": "Floating Points",
+   "key": "floating-points",
+   "performers": [
+    "floating-points"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:groovycat-b2b-patta",
+   "name": "Groovycat B2B Patta",
+   "key": "groovycat-b2b-patta",
+   "performers": [
+    "groovycat",
+    "patta"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:the-robinson",
+   "name": "The Robinson",
+   "key": "the-robinson",
+   "performers": [
+    "the-robinson"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:d-leria-pres-kongas",
+   "name": "D-Leria pres. Kongas",
+   "key": "d-leria-pres-kongas",
+   "performers": [
+    "d-leria-pres-kongas"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:chez-damier",
+   "name": "Chez Damier",
+   "key": "chez-damier",
+   "performers": [
+    "chez-damier"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:joe-claussell",
+   "name": "Joe Claussell",
+   "key": "joe-claussell",
+   "performers": [
+    "joe-claussell"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:lil-louis",
+   "name": "Lil Louis",
+   "key": "lil-louis",
+   "performers": [
+    "lil-louis"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:tal-fussman",
+   "name": "Tal Fussman",
+   "key": "tal-fussman",
+   "performers": [
+    "tal-fussman"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:fireground-live-expanded",
+   "name": "Fireground (Live/Expanded)",
+   "key": "fireground-live-expanded",
+   "performers": [
+    "fireground-live-expanded"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:mia-koden",
+   "name": "Mia Koden",
+   "key": "mia-koden",
+   "performers": [
+    "mia-koden"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:jane-fitz-b2b-rhadoo",
+   "name": "Jane Fitz B2B Rhadoo",
+   "key": "jane-fitz-b2b-rhadoo",
+   "performers": [
+    "jane-fitz",
+    "rhadoo"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2026:stoor-live-dasha-rush-r-dhad-speedy-j",
+   "name": "STOOR Live [Dasha Rush + Rødhåd + Speedy J]",
+   "key": "stoor-live-dasha-rush-r-dhad-speedy-j",
+   "performers": [
+    "stoor-live-dasha-rush-r-dhad-speedy-j"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "kappa-futurfestival-2026:d1:futur:1200:luca-sottil",
+   "artistId": "kappa-futurfestival-2026:luca-sottil",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:futur:1300:tini-gessler",
+   "artistId": "kappa-futurfestival-2026:tini-gessler",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:futur:1430:wade",
+   "artistId": "kappa-futurfestival-2026:wade",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:futur:1600:paco-osuna-b2b-nicole-moudaber",
+   "artistId": "kappa-futurfestival-2026:paco-osuna-b2b-nicole-moudaber",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:futur:1730:diplo-b2b-busy-p-b2b-tatyana-jane",
+   "artistId": "kappa-futurfestival-2026:diplo-b2b-busy-p-b2b-tatyana-jane",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "17:30",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:futur:1930:micheal-bibi",
+   "artistId": "kappa-futurfestival-2026:micheal-bibi",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:futur:2100:disclosure-dj-set",
+   "artistId": "kappa-futurfestival-2026:disclosure-dj-set",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:futur:2230:armin-van-buuren",
+   "artistId": "kappa-futurfestival-2026:armin-van-buuren",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:solar:1200:rebhell",
+   "artistId": "kappa-futurfestival-2026:rebhell",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:solar:1330:gandalf",
+   "artistId": "kappa-futurfestival-2026:gandalf",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:solar:1500:jazzy",
+   "artistId": "kappa-futurfestival-2026:jazzy",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:solar:1630:vieze-asbak",
+   "artistId": "kappa-futurfestival-2026:vieze-asbak",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:solar:1800:kuko",
+   "artistId": "kappa-futurfestival-2026:kuko",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:solar:1930:serafina-b2b-fumi",
+   "artistId": "kappa-futurfestival-2026:serafina-b2b-fumi",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:solar:2100:dyen",
+   "artistId": "kappa-futurfestival-2026:dyen",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:solar:2230:onlynumbers",
+   "artistId": "kappa-futurfestival-2026:onlynumbers",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:1200:groovycat",
+   "artistId": "kappa-futurfestival-2026:groovycat",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:voyager-takeover-by-shout",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:1330:nicola-gavino",
+   "artistId": "kappa-futurfestival-2026:nicola-gavino",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:voyager-takeover-by-shout",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:1500:skream-b2b-fleur-shore",
+   "artistId": "kappa-futurfestival-2026:skream-b2b-fleur-shore",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:voyager-takeover-by-shout",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:1630:jamie-jones-b2b-joseph-capriati-b2b-seth-troxler",
+   "artistId": "kappa-futurfestival-2026:jamie-jones-b2b-joseph-capriati-b2b-seth-troxler",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:voyager-takeover-by-shout",
+   "start": "16:30",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:1930:four-tet",
+   "artistId": "kappa-futurfestival-2026:four-tet",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:voyager-takeover-by-shout",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:2100:mochakk",
+   "artistId": "kappa-futurfestival-2026:mochakk",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:voyager-takeover-by-shout",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:2230:solomun",
+   "artistId": "kappa-futurfestival-2026:solomun",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:voyager-takeover-by-shout",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:nova:1200:reply-contest",
+   "artistId": "kappa-futurfestival-2026:reply-contest",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:nova",
+   "start": "12:00",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:nova:1500:lucas-rude",
+   "artistId": "kappa-futurfestival-2026:lucas-rude",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:nova",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:nova:1630:avalan-rokston",
+   "artistId": "kappa-futurfestival-2026:avalan-rokston",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:nova",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:nova:1800:olympe",
+   "artistId": "kappa-futurfestival-2026:olympe",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:nova",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:nova:1930:massano",
+   "artistId": "kappa-futurfestival-2026:massano",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:nova",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:nova:2100:redrago-dj-tennis-and-red-axes",
+   "artistId": "kappa-futurfestival-2026:redrago-dj-tennis-and-red-axes",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:nova",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:nova:2230:max-cooper-live-av",
+   "artistId": "kappa-futurfestival-2026:max-cooper-live-av",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:nova",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:kosmo:1200:pheerb",
+   "artistId": "kappa-futurfestival-2026:pheerb",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:kosmo:1330:dean-bryce",
+   "artistId": "kappa-futurfestival-2026:dean-bryce",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:kosmo:1500:beatrice-m",
+   "artistId": "kappa-futurfestival-2026:beatrice-m",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:kosmo:1630:floating-points-b2b-palms-trax",
+   "artistId": "kappa-futurfestival-2026:floating-points-b2b-palms-trax",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "16:30",
+   "end": "20:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:kosmo:2030:john-talabot",
+   "artistId": "kappa-futurfestival-2026:john-talabot",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "20:30",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:kosmo:2230:enrico-sanguiliano-archivio",
+   "artistId": "kappa-futurfestival-2026:enrico-sanguiliano-archivio",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:lab:1500:wah-wah-wino",
+   "artistId": "kappa-futurfestival-2026:wah-wah-wino",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:lab:1700:shkedul-b2b-enrico-vivaldi",
+   "artistId": "kappa-futurfestival-2026:shkedul-b2b-enrico-vivaldi",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:lab:1900:objekt",
+   "artistId": "kappa-futurfestival-2026:objekt",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d1:lab:2100:stoor-live-chris-liebing-sterac-speedy-j",
+   "artistId": "kappa-futurfestival-2026:stoor-live-chris-liebing-sterac-speedy-j",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "21:00",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:futur:1200:nachito",
+   "artistId": "kappa-futurfestival-2026:nachito",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:futur:1330:fiorella",
+   "artistId": "kappa-futurfestival-2026:fiorella",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:futur:1500:solomun-extended-set",
+   "artistId": "kappa-futurfestival-2026:solomun-extended-set",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "15:00",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:futur:1800:agoria",
+   "artistId": "kappa-futurfestival-2026:agoria",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:futur:1930:sebastian-ingrosso",
+   "artistId": "kappa-futurfestival-2026:sebastian-ingrosso",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:futur:2100:dawn-patrol",
+   "artistId": "kappa-futurfestival-2026:dawn-patrol",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:futur:2230:four-tet-b2b-skrillex",
+   "artistId": "kappa-futurfestival-2026:four-tet-b2b-skrillex",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:solar:1200:gandalf",
+   "artistId": "kappa-futurfestival-2026:gandalf",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:solar:1330:mirko-motta",
+   "artistId": "kappa-futurfestival-2026:mirko-motta",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:solar:1500:greg-willen-b2b-sizing",
+   "artistId": "kappa-futurfestival-2026:greg-willen-b2b-sizing",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:solar:1630:mad-dog",
+   "artistId": "kappa-futurfestival-2026:mad-dog",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:solar:1800:anxxhela",
+   "artistId": "kappa-futurfestival-2026:anxxhela",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:solar:1930:novah",
+   "artistId": "kappa-futurfestival-2026:novah",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:solar:2100:alignment-b2b-fatima-hajji",
+   "artistId": "kappa-futurfestival-2026:alignment-b2b-fatima-hajji",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:solar:2230:restricted",
+   "artistId": "kappa-futurfestival-2026:restricted",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:voyager:1200:patta",
+   "artistId": "kappa-futurfestival-2026:patta",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:voyager:1330:nicola-gavino",
+   "artistId": "kappa-futurfestival-2026:nicola-gavino",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:voyager:1500:manda-moor-b2b-cuartero",
+   "artistId": "kappa-futurfestival-2026:manda-moor-b2b-cuartero",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:voyager:1630:prunk-b2b-youniverse",
+   "artistId": "kappa-futurfestival-2026:prunk-b2b-youniverse",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:voyager:1800:miss-monique",
+   "artistId": "kappa-futurfestival-2026:miss-monique",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:voyager:1930:argy",
+   "artistId": "kappa-futurfestival-2026:argy",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:voyager:2100:maceo-plex",
+   "artistId": "kappa-futurfestival-2026:maceo-plex",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:voyager:2230:carl-craig-ft-mike-banks",
+   "artistId": "kappa-futurfestival-2026:carl-craig-ft-mike-banks",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:1200:reply-contest",
+   "artistId": "kappa-futurfestival-2026:reply-contest",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-ear-wax",
+   "start": "12:00",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:1500:riverside",
+   "artistId": "kappa-futurfestival-2026:riverside",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-ear-wax",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:1600:interplanetary-criminal",
+   "artistId": "kappa-futurfestival-2026:interplanetary-criminal",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-ear-wax",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:1730:erol-alkan-b2b-confidence-man-djs",
+   "artistId": "kappa-futurfestival-2026:erol-alkan-b2b-confidence-man-djs",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-ear-wax",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:1900:avalon-emerson",
+   "artistId": "kappa-futurfestival-2026:avalon-emerson",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-ear-wax",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:2030:ben-klock-b2b-marcel-dettmann",
+   "artistId": "kappa-futurfestival-2026:ben-klock-b2b-marcel-dettmann",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-ear-wax",
+   "start": "20:30",
+   "end": "22:15"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:2230:richie-hawtin-def-efx-x0x",
+   "artistId": "kappa-futurfestival-2026:richie-hawtin-def-efx-x0x",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-ear-wax",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:kosmo:1200:the-taste",
+   "artistId": "kappa-futurfestival-2026:the-taste",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:kosmo:1430:anthea",
+   "artistId": "kappa-futurfestival-2026:anthea",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:kosmo:1600:xiaolin-live",
+   "artistId": "kappa-futurfestival-2026:xiaolin-live",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:kosmo:1700:rhadoo",
+   "artistId": "kappa-futurfestival-2026:rhadoo",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:kosmo:1830:batu",
+   "artistId": "kappa-futurfestival-2026:batu",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:kosmo:2000:konduku-b2b-marco-shuttle",
+   "artistId": "kappa-futurfestival-2026:konduku-b2b-marco-shuttle",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:kosmo:2200:jane-fitz",
+   "artistId": "kappa-futurfestival-2026:jane-fitz",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:lab:1500:nosedrip",
+   "artistId": "kappa-futurfestival-2026:nosedrip",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:lab:1700:djrum",
+   "artistId": "kappa-futurfestival-2026:djrum",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:lab:1830:mala",
+   "artistId": "kappa-futurfestival-2026:mala",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d2:lab:2000:stoor-live-colin-benders-lady-starlight-speedy-j",
+   "artistId": "kappa-futurfestival-2026:stoor-live-colin-benders-lady-starlight-speedy-j",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "20:00",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:futur:1200:enrico-sanguiliano-journey-of-sound",
+   "artistId": "kappa-futurfestival-2026:enrico-sanguiliano-journey-of-sound",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "12:00",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:futur:1500:viviana-casanova",
+   "artistId": "kappa-futurfestival-2026:viviana-casanova",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:futur:1630:max-dean-b2b-luke-dean",
+   "artistId": "kappa-futurfestival-2026:max-dean-b2b-luke-dean",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:futur:1800:sammy-virji",
+   "artistId": "kappa-futurfestival-2026:sammy-virji",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:futur:1930:chris-lake",
+   "artistId": "kappa-futurfestival-2026:chris-lake",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:futur:2100:boys-noize",
+   "artistId": "kappa-futurfestival-2026:boys-noize",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:futur:2230:sven-vath",
+   "artistId": "kappa-futurfestival-2026:sven-vath",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:futur",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:solar:1200:sizing",
+   "artistId": "kappa-futurfestival-2026:sizing",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:solar:1330:gandalf",
+   "artistId": "kappa-futurfestival-2026:gandalf",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:solar:1500:adrian-mills",
+   "artistId": "kappa-futurfestival-2026:adrian-mills",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:solar:1630:cloudy",
+   "artistId": "kappa-futurfestival-2026:cloudy",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:solar:1800:vendex",
+   "artistId": "kappa-futurfestival-2026:vendex",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:solar:1930:nikolina",
+   "artistId": "kappa-futurfestival-2026:nikolina",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:solar:2100:clara-cuve",
+   "artistId": "kappa-futurfestival-2026:clara-cuve",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:solar:2230:toxic-machinery",
+   "artistId": "kappa-futurfestival-2026:toxic-machinery",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:solar",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:voyager:1200:luca-sottil-b2b-nachito",
+   "artistId": "kappa-futurfestival-2026:luca-sottil-b2b-nachito",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:voyager:1330:riverside",
+   "artistId": "kappa-futurfestival-2026:riverside",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:voyager:1500:simone-de-kunovich",
+   "artistId": "kappa-futurfestival-2026:simone-de-kunovich",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:voyager:1630:adiel-b2b-quest",
+   "artistId": "kappa-futurfestival-2026:adiel-b2b-quest",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:voyager:1800:ki-ki",
+   "artistId": "kappa-futurfestival-2026:ki-ki",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:voyager:1930:charlotte-de-witte",
+   "artistId": "kappa-futurfestival-2026:charlotte-de-witte",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:voyager:2100:amelie-lens",
+   "artistId": "kappa-futurfestival-2026:amelie-lens",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:voyager:2230:dj-rush",
+   "artistId": "kappa-futurfestival-2026:dj-rush",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:voyager",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:1200:pheerb",
+   "artistId": "kappa-futurfestival-2026:pheerb",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:1330:the-taste",
+   "artistId": "kappa-futurfestival-2026:the-taste",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:1500:youniverse",
+   "artistId": "kappa-futurfestival-2026:youniverse",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:1630:chloe-caillet-b2b-luke-alessi",
+   "artistId": "kappa-futurfestival-2026:chloe-caillet-b2b-luke-alessi",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:1800:daphni",
+   "artistId": "kappa-futurfestival-2026:daphni",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:1930:seth-troxler",
+   "artistId": "kappa-futurfestival-2026:seth-troxler",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:2100:peggy-gou",
+   "artistId": "kappa-futurfestival-2026:peggy-gou",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:2230:floating-points",
+   "artistId": "kappa-futurfestival-2026:floating-points",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:nova-hosted-by-gou-talk-by-peggy-gou",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:kosmo:1200:groovycat-b2b-patta",
+   "artistId": "kappa-futurfestival-2026:groovycat-b2b-patta",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:kosmo:1400:the-robinson",
+   "artistId": "kappa-futurfestival-2026:the-robinson",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:kosmo:1530:d-leria-pres-kongas",
+   "artistId": "kappa-futurfestival-2026:d-leria-pres-kongas",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:kosmo:1700:chez-damier",
+   "artistId": "kappa-futurfestival-2026:chez-damier",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:kosmo:1830:joe-claussell",
+   "artistId": "kappa-futurfestival-2026:joe-claussell",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:kosmo:2000:lil-louis",
+   "artistId": "kappa-futurfestival-2026:lil-louis",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:kosmo:2130:tal-fussman",
+   "artistId": "kappa-futurfestival-2026:tal-fussman",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:kosmo:2300:fireground-live-expanded",
+   "artistId": "kappa-futurfestival-2026:fireground-live-expanded",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:kosmo",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:lab:1500:mia-koden",
+   "artistId": "kappa-futurfestival-2026:mia-koden",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:lab:1630:jane-fitz-b2b-rhadoo",
+   "artistId": "kappa-futurfestival-2026:jane-fitz-b2b-rhadoo",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "16:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2026:d3:lab:2100:stoor-live-dasha-rush-r-dhad-speedy-j",
+   "artistId": "kappa-futurfestival-2026:stoor-live-dasha-rush-r-dhad-speedy-j",
+   "day": 3,
+   "stageId": "kappa-futurfestival-2026:lab",
+   "start": "21:00",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "torinotoday.it",
-   "url": "https://www.torinotoday.it/eventi/guida-kappa-futurfestival-2026-parco-dora-mezzi-lineup-mangiare.html",
-   "title": "Via al Kappa FuturFestival 2026 fino al 5 luglio: da Skrillex a Charlotte De Witte, oltre 100 artisti per tre giorni di musica elettronica | La guida",
-   "publisher": "TorinoToday",
-   "published": "2026-07-03",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/kappafuturfestival2026/",
+   "title": "Kappa Futur Festival 2026 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2026-06-18",
+   "fetchedAt": "2026-12-04",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "1647cd4fcbc82e8aea61c2d1a26845f8b7ade71ceed3090ca934079f533a19df",
-   "bytes": 3365
+   "sha256": "0a244745f622a68459c5b74f9168df23ad17191ff3401dca56d0fce9276688ab",
+   "bytes": 7124
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.torinotoday.it/eventi/guida-kappa-futurfestival-2026-parco-dora-mezzi-lineup-mangiare.html",
-    "fetchedAt": "2026-12-03",
-    "sha256": "1647cd4fcbc82e8aea61c2d1a26845f8b7ade71ceed3090ca934079f533a19df"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/kappafuturfestival2026/",
+    "fetchedAt": "2026-12-04",
+    "sha256": "0a244745f622a68459c5b74f9168df23ad17191ff3401dca56d0fce9276688ab"
    }
   ]
  }

@@ -5,8 +5,7 @@
  "year": 2026,
  "timezone": "Europe/Berlin",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -24,16 +23,358 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "world-club-dome-2026:360-mainstage",
+   "name": "360° Mainstage"
+  },
+  {
+   "id": "world-club-dome-2026:outdoor-mainstage",
+   "name": "Outdoor Mainstage"
+  },
+  {
+   "id": "world-club-dome-2026:secret-stage",
+   "name": "Secret Stage"
+  },
+  {
+   "id": "world-club-dome-2026:bass-kiosk",
+   "name": "Bass Kiosk"
+  },
+  {
+   "id": "world-club-dome-2026:bembel-stage",
+   "name": "Bembel Stage"
+  },
+  {
+   "id": "world-club-dome-2026:pik-dame-stage",
+   "name": "Pik Dame Stage"
+  },
+  {
+   "id": "world-club-dome-2026:techno-bus",
+   "name": "Techno Bus"
+  },
+  {
+   "id": "world-club-dome-2026:summer-stage",
+   "name": "Summer Stage"
+  },
+  {
+   "id": "world-club-dome-2026:le-shuuk-merch",
+   "name": "Le Shuuk Merch"
+  },
+  {
+   "id": "world-club-dome-2026:unreal-stage",
+   "name": "Unreal Stage"
+  },
+  {
+   "id": "world-club-dome-2026:schranz-kiosk",
+   "name": "Schranz Kiosk"
+  },
+  {
+   "id": "world-club-dome-2026:forest-stage",
+   "name": "Forest Stage"
+  },
+  {
+   "id": "world-club-dome-2026:water-stage",
+   "name": "Water Stage"
+  },
+  {
+   "id": "world-club-dome-2026:pool-stage",
+   "name": "Pool Stage"
+  },
+  {
+   "id": "world-club-dome-2026:dixi-stage",
+   "name": "Dixi Stage"
+  },
+  {
+   "id": "world-club-dome-2026:vip-floor",
+   "name": "VIP Floor"
+  },
+  {
+   "id": "world-club-dome-2026:entreluz-kiosk",
+   "name": "Entreluz Kiosk"
+  }
+ ],
  "artists": [
   {
-   "id": "world-club-dome-2026:10am",
-   "name": "10am",
-   "key": "10am",
+   "id": "world-club-dome-2026:chany-dakota",
+   "name": "Chany Dakota",
+   "key": "chany-dakota",
    "performers": [
-    "10am"
-   ],
-   "appearances": []
+    "chany-dakota"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:wasback",
+   "name": "Wasback",
+   "key": "wasback",
+   "performers": [
+    "wasback"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:big-tim",
+   "name": "Big Tim",
+   "key": "big-tim",
+   "performers": [
+    "big-tim"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:stvw-presents-live",
+   "name": "STVW presents: Live",
+   "key": "stvw-presents-live",
+   "performers": [
+    "stvw-presents-live"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:holy-priest",
+   "name": "Holy Priest",
+   "key": "holy-priest",
+   "performers": [
+    "holy-priest"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:kheli",
+   "name": "Kheli",
+   "key": "kheli",
+   "performers": [
+    "kheli"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:gregor-tresher",
+   "name": "Gregor Tresher",
+   "key": "gregor-tresher",
+   "performers": [
+    "gregor-tresher"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:anna-reusch-b2b-a-d-h-s",
+   "name": "Anna Reusch B2B A.D.H.S.",
+   "key": "anna-reusch-b2b-a-d-h-s",
+   "performers": [
+    "anna-reusch",
+    "a-d-h-s"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:schrotthagen",
+   "name": "Schrotthagen",
+   "key": "schrotthagen",
+   "performers": [
+    "schrotthagen"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:ann-stable",
+   "name": "Ann Stable",
+   "key": "ann-stable",
+   "performers": [
+    "ann-stable"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:toby-romeo",
+   "name": "Toby Romeo",
+   "key": "toby-romeo",
+   "performers": [
+    "toby-romeo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:noel-holler",
+   "name": "Noel Holler",
+   "key": "noel-holler",
+   "performers": [
+    "noel-holler"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:neptunica",
+   "name": "Neptunica",
+   "key": "neptunica",
+   "performers": [
+    "neptunica"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:axmo",
+   "name": "Axmo",
+   "key": "axmo",
+   "performers": [
+    "axmo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:different-mp3",
+   "name": "Different.mp3",
+   "key": "different-mp3",
+   "performers": [
+    "different-mp3"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:lunas",
+   "name": "Lunas!",
+   "key": "lunas",
+   "performers": [
+    "lunas"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:choppaz",
+   "name": "CHOPPAZ",
+   "key": "choppaz",
+   "performers": [
+    "choppaz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:ainex-b2b-lora",
+   "name": "Ainex B2B Lora",
+   "key": "ainex-b2b-lora",
+   "performers": [
+    "ainex",
+    "lora"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:tmls",
+   "name": "TMLS",
+   "key": "tmls",
+   "performers": [
+    "tmls"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:timo-scheppert",
+   "name": "Timo Scheppert",
+   "key": "timo-scheppert",
+   "performers": [
+    "timo-scheppert"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:dj-robin",
+   "name": "DJ Robin",
+   "key": "dj-robin",
+   "performers": [
+    "dj-robin"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:fabio",
+   "name": "Fabio",
+   "key": "fabio",
+   "performers": [
+    "fabio"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:le-shuuk",
+   "name": "Le Shuuk",
+   "key": "le-shuuk",
+   "performers": [
+    "le-shuuk"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:naeleck",
+   "name": "Naeleck",
+   "key": "naeleck",
+   "performers": [
+    "naeleck"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:jerome",
+   "name": "Jerome",
+   "key": "jerome",
+   "performers": [
+    "jerome"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:luca",
+   "name": "Luca",
+   "key": "luca",
+   "performers": [
+    "luca"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:novem",
+   "name": "Novem",
+   "key": "novem",
+   "performers": [
+    "novem"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:buyo",
+   "name": "Buyo",
+   "key": "buyo",
+   "performers": [
+    "buyo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:ego",
+   "name": "Ego",
+   "key": "ego",
+   "performers": [
+    "ego"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:bevale",
+   "name": "BEVALE",
+   "key": "bevale",
+   "performers": [
+    "bevale"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:tomy-z",
+   "name": "ToMy-Z",
+   "key": "tomy-z",
+   "performers": [
+    "tomy-z"
+   ]
   },
   {
    "id": "world-club-dome-2026:4given",
@@ -41,1538 +382,792 @@
    "key": "4given",
    "performers": [
     "4given"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "world-club-dome-2026:99prblmz",
-   "name": "99prblmz",
-   "key": "99prblmz",
+   "id": "world-club-dome-2026:eddytude-b2b-ausser-betrieb",
+   "name": "Eddytude B2B Ausser Betrieb",
+   "key": "eddytude-b2b-ausser-betrieb",
    "performers": [
-    "99prblmz"
-   ],
-   "appearances": []
+    "eddytude",
+    "ausser-betrieb"
+   ]
   },
   {
-   "id": "world-club-dome-2026:a-d-h-s",
-   "name": "a.d.h.s.",
-   "key": "a-d-h-s",
+   "id": "world-club-dome-2026:penelope",
+   "name": "Penelope",
+   "key": "penelope",
    "performers": [
-    "a-d-h-s"
-   ],
-   "appearances": []
+    "penelope"
+   ]
   },
   {
-   "id": "world-club-dome-2026:a-n-i",
-   "name": "a.n.i.",
-   "key": "a-n-i",
+   "id": "world-club-dome-2026:cardiosession",
+   "name": "Cardiosession",
+   "key": "cardiosession",
    "performers": [
-    "a-n-i"
-   ],
-   "appearances": []
+    "cardiosession"
+   ]
   },
   {
-   "id": "world-club-dome-2026:abraham",
-   "name": "abraham",
-   "key": "abraham",
+   "id": "world-club-dome-2026:clumsy-b2b-dj-satisfyer",
+   "name": "Clumsy B2B DJ Satisfyer",
+   "key": "clumsy-b2b-dj-satisfyer",
    "performers": [
-    "abraham"
-   ],
-   "appearances": []
+    "clumsy",
+    "dj-satisfyer"
+   ]
   },
   {
-   "id": "world-club-dome-2026:afem-syko",
-   "name": "afem syko",
-   "key": "afem-syko",
+   "id": "world-club-dome-2026:otis-xo",
+   "name": "Otis XO",
+   "key": "otis-xo",
    "performers": [
-    "afem-syko"
-   ],
-   "appearances": []
+    "otis-xo"
+   ]
   },
   {
-   "id": "world-club-dome-2026:ainex",
-   "name": "ainex",
-   "key": "ainex",
+   "id": "world-club-dome-2026:dj-textor",
+   "name": "DJ Textor",
+   "key": "dj-textor",
    "performers": [
-    "ainex"
-   ],
-   "appearances": []
+    "dj-textor"
+   ]
   },
   {
-   "id": "world-club-dome-2026:alba-franch",
-   "name": "alba franch",
-   "key": "alba-franch",
+   "id": "world-club-dome-2026:nikush",
+   "name": "Nikush",
+   "key": "nikush",
    "performers": [
-    "alba-franch"
-   ],
-   "appearances": []
+    "nikush"
+   ]
   },
   {
-   "id": "world-club-dome-2026:alex-schmoll",
-   "name": "alex schmoll",
-   "key": "alex-schmoll",
+   "id": "world-club-dome-2026:toni-beck",
+   "name": "Toni Beck",
+   "key": "toni-beck",
    "performers": [
-    "alex-schmoll"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:alice-dimar",
-   "name": "alice dimar",
-   "key": "alice-dimar",
-   "performers": [
-    "alice-dimar"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:alok",
-   "name": "alok",
-   "key": "alok",
-   "performers": [
-    "alok"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:anna-reusch",
-   "name": "anna reusch",
-   "key": "anna-reusch",
-   "performers": [
-    "anna-reusch"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:anna-tur",
-   "name": "anna tur",
-   "key": "anna-tur",
-   "performers": [
-    "anna-tur"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:armando",
-   "name": "armando",
-   "key": "armando",
-   "performers": [
-    "armando"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:askme",
-   "name": "askme",
-   "key": "askme",
-   "performers": [
-    "askme"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:axmo",
-   "name": "axmo",
-   "key": "axmo",
-   "performers": [
-    "axmo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:aymen",
-   "name": "aymen",
-   "key": "aymen",
-   "performers": [
-    "aymen"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:azyr",
-   "name": "azyr",
-   "key": "azyr",
-   "performers": [
-    "azyr"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:bachi",
-   "name": "bachi",
-   "key": "bachi",
-   "performers": [
-    "bachi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:beauty-and-the-beats",
-   "name": "beauty & the beats",
-   "key": "beauty-and-the-beats",
-   "performers": [
-    "beauty-and-the-beats"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:bebe-rexha",
-   "name": "bebe rexha",
-   "key": "bebe-rexha",
-   "performers": [
-    "bebe-rexha"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:ben-tenner",
-   "name": "ben tenner",
-   "key": "ben-tenner",
-   "performers": [
-    "ben-tenner"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:bevale",
-   "name": "bevale",
-   "key": "bevale",
-   "performers": [
-    "bevale"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:biagio-sibilla",
-   "name": "biagio sibilla",
-   "key": "biagio-sibilla",
-   "performers": [
-    "biagio-sibilla"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:big-tim",
-   "name": "big tim",
-   "key": "big-tim",
-   "performers": [
-    "big-tim"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:bitschu-batschu",
-   "name": "bitschu batschu",
-   "key": "bitschu-batschu",
-   "performers": [
-    "bitschu-batschu"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:black-circle",
-   "name": "black circle",
-   "key": "black-circle",
-   "performers": [
-    "black-circle"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:blk",
-   "name": "blk",
-   "key": "blk",
-   "performers": [
-    "blk"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:blvckfire",
-   "name": "blvckfire",
-   "key": "blvckfire",
-   "performers": [
-    "blvckfire"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:bovski",
-   "name": "bovski",
-   "key": "bovski",
-   "performers": [
-    "bovski"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:brandon",
-   "name": "brandon",
-   "key": "brandon",
-   "performers": [
-    "brandon"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:buyo",
-   "name": "buyo",
-   "key": "buyo",
-   "performers": [
-    "buyo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:casso",
-   "name": "cassö",
-   "key": "casso",
-   "performers": [
-    "casso"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:cay",
-   "name": "cay",
-   "key": "cay",
-   "performers": [
-    "cay"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:cera-khin",
-   "name": "cera khin",
-   "key": "cera-khin",
-   "performers": [
-    "cera-khin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:chany-dakota",
-   "name": "chany dakota",
-   "key": "chany-dakota",
-   "performers": [
-    "chany-dakota"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:chapo102",
-   "name": "chapo102",
-   "key": "chapo102",
-   "performers": [
-    "chapo102"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:choppaz",
-   "name": "choppaz",
-   "key": "choppaz",
-   "performers": [
-    "choppaz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:chris-avantgarde",
-   "name": "chris avantgarde",
-   "key": "chris-avantgarde",
-   "performers": [
-    "chris-avantgarde"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:claessens",
-   "name": "claessens",
-   "key": "claessens",
-   "performers": [
-    "claessens"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:claudius",
-   "name": "claudius",
-   "key": "claudius",
-   "performers": [
-    "claudius"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:cloudy",
-   "name": "cloudy",
-   "key": "cloudy",
-   "performers": [
-    "cloudy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:cvni",
-   "name": "cvni",
-   "key": "cvni",
-   "performers": [
-    "cvni"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:davyboi",
-   "name": "davyboi",
-   "key": "davyboi",
-   "performers": [
-    "davyboi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:dessic",
-   "name": "dessic",
-   "key": "dessic",
-   "performers": [
-    "dessic"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:different-mp3",
-   "name": "different.mp3",
-   "key": "different-mp3",
-   "performers": [
-    "different-mp3"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:directa",
-   "name": "directa",
-   "key": "directa",
-   "performers": [
-    "directa"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:dj-dreckisch-live",
-   "name": "dj dreckisch (live)",
-   "key": "dj-dreckisch-live",
-   "performers": [
-    "dj-dreckisch-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:dj-lok",
-   "name": "dj lok",
-   "key": "dj-lok",
-   "performers": [
-    "dj-lok"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:dj-robin",
-   "name": "dj robin",
-   "key": "dj-robin",
-   "performers": [
-    "dj-robin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:dj-snake",
-   "name": "dj snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:domiziana",
-   "name": "domiziana",
-   "key": "domiziana",
-   "performers": [
-    "domiziana"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:domy-berger",
-   "name": "domy berger",
-   "key": "domy-berger",
-   "performers": [
-    "domy-berger"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:dustin-langer",
-   "name": "dustin langer",
-   "key": "dustin-langer",
-   "performers": [
-    "dustin-langer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:eric-prydz",
-   "name": "eric prydz",
-   "key": "eric-prydz",
-   "performers": [
-    "eric-prydz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:etienne",
-   "name": "étienne",
-   "key": "etienne",
-   "performers": [
-    "etienne"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:fablo",
-   "name": "fablo",
-   "key": "fablo",
-   "performers": [
-    "fablo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:feelja",
-   "name": "feelja",
-   "key": "feelja",
-   "performers": [
-    "feelja"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:felix-krocher",
-   "name": "felix kröcher",
-   "key": "felix-krocher",
-   "performers": [
-    "felix-krocher"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:felix-kruell",
-   "name": "felix kruell",
-   "key": "felix-kruell",
-   "performers": [
-    "felix-kruell"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:freego",
-   "name": "freego",
-   "key": "freego",
-   "performers": [
-    "freego"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:frizzo",
-   "name": "frizzo",
-   "key": "frizzo",
-   "performers": [
-    "frizzo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:george-radsport",
-   "name": "george radsport",
-   "key": "george-radsport",
-   "performers": [
-    "george-radsport"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:gregor-tresher",
-   "name": "gregor tresher",
-   "key": "gregor-tresher",
-   "performers": [
-    "gregor-tresher"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:groozin",
-   "name": "groozin",
-   "key": "groozin",
-   "performers": [
-    "groozin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:guaved",
-   "name": "guaved",
-   "key": "guaved",
-   "performers": [
-    "guaved"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:h-dude",
-   "name": "h! dude",
-   "key": "h-dude",
-   "performers": [
-    "h-dude"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:haftbefehl",
-   "name": "haftbefehl",
-   "key": "haftbefehl",
-   "performers": [
-    "haftbefehl"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:hector-romero",
-   "name": "hector romero",
-   "key": "hector-romero",
-   "performers": [
-    "hector-romero"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:holy-priest",
-   "name": "holy priest",
-   "key": "holy-priest",
-   "performers": [
-    "holy-priest"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:honeyluv",
-   "name": "honeyluv",
-   "key": "honeyluv",
-   "performers": [
-    "honeyluv"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:hyper-hyper",
-   "name": "hyper hyper",
-   "key": "hyper-hyper",
-   "performers": [
-    "hyper-hyper"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:inan-batman",
-   "name": "inan batman",
-   "key": "inan-batman",
-   "performers": [
-    "inan-batman"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:jakob-lesch",
-   "name": "jakob lesch",
-   "key": "jakob-lesch",
-   "performers": [
-    "jakob-lesch"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:james-hype",
-   "name": "james hype",
-   "key": "james-hype",
-   "performers": [
-    "james-hype"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:jana-nova",
-   "name": "jana nova",
-   "key": "jana-nova",
-   "performers": [
-    "jana-nova"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:jaxomy",
-   "name": "jaxomy",
-   "key": "jaxomy",
-   "performers": [
-    "jaxomy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:jerome",
-   "name": "jerome",
-   "key": "jerome",
-   "performers": [
-    "jerome"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:jetset-jourdain",
-   "name": "jetset jourdain",
-   "key": "jetset-jourdain",
-   "performers": [
-    "jetset-jourdain"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:johannes-schuster",
-   "name": "johannes schuster",
-   "key": "johannes-schuster",
-   "performers": [
-    "johannes-schuster"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:jojee",
-   "name": "jojee",
-   "key": "jojee",
-   "performers": [
-    "jojee"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:jozh",
-   "name": "jozh",
-   "key": "jozh",
-   "performers": [
-    "jozh"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:julian-ulm",
-   "name": "julian ulm",
-   "key": "julian-ulm",
-   "performers": [
-    "julian-ulm"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:julien-b",
-   "name": "julien‑b",
-   "key": "julien-b",
-   "performers": [
-    "julien-b"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:juls-nivo",
-   "name": "juls nivo",
-   "key": "juls-nivo",
-   "performers": [
-    "juls-nivo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:kasia",
-   "name": "kasia",
-   "key": "kasia",
-   "performers": [
-    "kasia"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:keev",
-   "name": "keev",
-   "key": "keev",
-   "performers": [
-    "keev"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:kheli",
-   "name": "kheli",
-   "key": "kheli",
-   "performers": [
-    "kheli"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:komel",
-   "name": "komël",
-   "key": "komel",
-   "performers": [
-    "komel"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:kotorri",
-   "name": "kotorri",
-   "key": "kotorri",
-   "performers": [
-    "kotorri"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:kurd-maverick",
-   "name": "kurd maverick",
-   "key": "kurd-maverick",
-   "performers": [
-    "kurd-maverick"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:le-shuuk",
-   "name": "le shuuk",
-   "key": "le-shuuk",
-   "performers": [
-    "le-shuuk"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:leeu",
-   "name": "leeu",
-   "key": "leeu",
-   "performers": [
-    "leeu"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:leonaeiou",
-   "name": "leonaeiou",
-   "key": "leonaeiou",
-   "performers": [
-    "leonaeiou"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:lexer",
-   "name": "lexer",
-   "key": "lexer",
-   "performers": [
-    "lexer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:lexxy-chainz",
-   "name": "lexxy chainz",
-   "key": "lexxy-chainz",
-   "performers": [
-    "lexxy-chainz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:lilly-palmer",
-   "name": "lilly palmer",
-   "key": "lilly-palmer",
-   "performers": [
-    "lilly-palmer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:lora",
-   "name": "lora",
-   "key": "lora",
-   "performers": [
-    "lora"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:loru",
-   "name": "loru",
-   "key": "loru",
-   "performers": [
-    "loru"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:lovra",
-   "name": "lovra",
-   "key": "lovra",
-   "performers": [
-    "lovra"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:luca",
-   "name": "luca",
-   "key": "luca",
-   "performers": [
-    "luca"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:lunas",
-   "name": "lunas",
-   "key": "lunas",
-   "performers": [
-    "lunas"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:malyar",
-   "name": "malyar",
-   "key": "malyar",
-   "performers": [
-    "malyar"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:masilla",
-   "name": "masilla",
-   "key": "masilla",
-   "performers": [
-    "masilla"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:mela",
-   "name": "mela",
-   "key": "mela",
-   "performers": [
-    "mela"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:melanie-ribbe",
-   "name": "melanie ribbe",
-   "key": "melanie-ribbe",
-   "performers": [
-    "melanie-ribbe"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:mema",
-   "name": "mema",
-   "key": "mema",
-   "performers": [
-    "mema"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:mika-heggemann",
-   "name": "mika heggemann",
-   "key": "mika-heggemann",
-   "performers": [
-    "mika-heggemann"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:milly",
-   "name": "milly",
-   "key": "milly",
-   "performers": [
-    "milly"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:miss-k8",
-   "name": "miss k8",
-   "key": "miss-k8",
-   "performers": [
-    "miss-k8"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:miss-monique",
-   "name": "miss monique",
-   "key": "miss-monique",
-   "performers": [
-    "miss-monique"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:musti-nero",
-   "name": "musti nero",
-   "key": "musti-nero",
-   "performers": [
-    "musti-nero"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:nachtigaller",
-   "name": "nachtigaller",
-   "key": "nachtigaller",
-   "performers": [
-    "nachtigaller"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:naeleck",
-   "name": "naeleck",
-   "key": "naeleck",
-   "performers": [
-    "naeleck"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:namara",
-   "name": "namara",
-   "key": "namara",
-   "performers": [
-    "namara"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:naxx",
-   "name": "naxx",
-   "key": "naxx",
-   "performers": [
-    "naxx"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:negativ",
-   "name": "negativ",
-   "key": "negativ",
-   "performers": [
-    "negativ"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:nell",
-   "name": "nell",
-   "key": "nell",
-   "performers": [
-    "nell"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:neptune",
-   "name": "neptune",
-   "key": "neptune",
-   "performers": [
-    "neptune"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:neptunica",
-   "name": "neptunica",
-   "key": "neptunica",
-   "performers": [
-    "neptunica"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:nici-naiya",
-   "name": "nici naiya",
-   "key": "nici-naiya",
-   "performers": [
-    "nici-naiya"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:niklas-dee",
-   "name": "niklas dee",
-   "key": "niklas-dee",
-   "performers": [
-    "niklas-dee"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:noel-holler",
-   "name": "noel holler",
-   "key": "noel-holler",
-   "performers": [
-    "noel-holler"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:novem",
-   "name": "novem",
-   "key": "novem",
-   "performers": [
-    "novem"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:octacore",
-   "name": "octacore",
-   "key": "octacore",
-   "performers": [
-    "octacore"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:olympe",
-   "name": "olympe",
-   "key": "olympe",
-   "performers": [
-    "olympe"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:omed",
-   "name": "omed",
-   "key": "omed",
-   "performers": [
-    "omed"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:oswald",
-   "name": "oswald",
-   "key": "oswald",
-   "performers": [
-    "oswald"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:paracek",
-   "name": "paracek",
-   "key": "paracek",
-   "performers": [
-    "paracek"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:peed",
-   "name": "peed",
-   "key": "peed",
-   "performers": [
-    "peed"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:r3ckless",
-   "name": "r3ckless",
-   "key": "r3ckless",
-   "performers": [
-    "r3ckless"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:rachel-intervention",
-   "name": "rachel intervention",
-   "key": "rachel-intervention",
-   "performers": [
-    "rachel-intervention"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:radian",
-   "name": "radian",
-   "key": "radian",
-   "performers": [
-    "radian"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:ran-d",
-   "name": "ran‑d",
-   "key": "ran-d",
-   "performers": [
-    "ran-d"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:robin-schulz",
-   "name": "robin schulz",
-   "key": "robin-schulz",
-   "performers": [
-    "robin-schulz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:romy-janssen",
-   "name": "romy janssen",
-   "key": "romy-janssen",
-   "performers": [
-    "romy-janssen"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:russian-village-boys",
-   "name": "russian village boys",
-   "key": "russian-village-boys",
-   "performers": [
-    "russian-village-boys"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:sami-hugo",
-   "name": "sami hugo",
-   "key": "sami-hugo",
-   "performers": [
-    "sami-hugo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:schrotthagen",
-   "name": "schrotthagen",
-   "key": "schrotthagen",
-   "performers": [
-    "schrotthagen"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:simenga",
-   "name": "simenga",
-   "key": "simenga",
-   "performers": [
-    "simenga"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:sistek",
-   "name": "sistek",
-   "key": "sistek",
-   "performers": [
-    "sistek"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:ssio",
-   "name": "ssio",
-   "key": "ssio",
-   "performers": [
-    "ssio"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:stahli",
-   "name": "stahli",
-   "key": "stahli",
-   "performers": [
-    "stahli"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:stefano-filipelli",
-   "name": "stefano filipelli",
-   "key": "stefano-filipelli",
-   "performers": [
-    "stefano-filipelli"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:steve-angello",
-   "name": "steve angello",
-   "key": "steve-angello",
-   "performers": [
-    "steve-angello"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:steve-aoki",
-   "name": "steve aoki",
-   "key": "steve-aoki",
-   "performers": [
-    "steve-aoki"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:stvw-live",
-   "name": "stvw (live)",
-   "key": "stvw-live",
-   "performers": [
-    "stvw-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:swimming-paul",
-   "name": "swimming Paul",
-   "key": "swimming-paul",
-   "performers": [
-    "swimming-paul"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:switch-off",
-   "name": "switch off",
-   "key": "switch-off",
-   "performers": [
-    "switch-off"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:tezz",
-   "name": "tezz",
-   "key": "tezz",
-   "performers": [
-    "tezz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:tg592",
-   "name": "tg592",
-   "key": "tg592",
-   "performers": [
-    "tg592"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:the-sixth-sense",
-   "name": "the sixth sense",
-   "key": "the-sixth-sense",
-   "performers": [
-    "the-sixth-sense"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:timo-scheppert",
-   "name": "timo scheppert",
-   "key": "timo-scheppert",
-   "performers": [
-    "timo-scheppert"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:tmls",
-   "name": "tmls",
-   "key": "tmls",
-   "performers": [
-    "tmls"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:toby-romeo",
-   "name": "toby romeo",
-   "key": "toby-romeo",
-   "performers": [
-    "toby-romeo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:topic",
-   "name": "topic",
-   "key": "topic",
-   "performers": [
-    "topic"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:tosz",
-   "name": "tosz",
-   "key": "tosz",
-   "performers": [
-    "tosz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:toxsyck",
-   "name": "toxsyck",
-   "key": "toxsyck",
-   "performers": [
-    "toxsyck"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:uberkikz",
-   "name": "überkikz",
-   "key": "uberkikz",
-   "performers": [
-    "uberkikz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:valenzuela",
-   "name": "valenzuela",
-   "key": "valenzuela",
-   "performers": [
-    "valenzuela"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:vandenick",
-   "name": "vandenick",
-   "key": "vandenick",
-   "performers": [
-    "vandenick"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:vatoz-locoz-sector",
-   "name": "vatoz locoz (sector)",
-   "key": "vatoz-locoz-sector",
-   "performers": [
-    "vatoz-locoz-sector"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:vega",
-   "name": "vega",
-   "key": "vega",
-   "performers": [
-    "vega"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "world-club-dome-2026:vicky",
-   "name": "vicky",
-   "key": "vicky",
-   "performers": [
-    "vicky"
-   ],
-   "appearances": []
+    "toni-beck"
+   ]
   },
   {
    "id": "world-club-dome-2026:walls",
-   "name": "walls",
+   "name": "Walls",
    "key": "walls",
    "performers": [
     "walls"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "world-club-dome-2026:wasback",
-   "name": "wasback",
-   "key": "wasback",
+   "id": "world-club-dome-2026:loru",
+   "name": "Loru",
+   "key": "loru",
    "performers": [
-    "wasback"
-   ],
-   "appearances": []
+    "loru"
+   ]
   },
   {
-   "id": "world-club-dome-2026:winson",
-   "name": "winson",
-   "key": "winson",
+   "id": "world-club-dome-2026:keev",
+   "name": "Keev",
+   "key": "keev",
    "performers": [
-    "winson"
-   ],
-   "appearances": []
+    "keev"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:juls-nivo",
+   "name": "Juls Nivo",
+   "key": "juls-nivo",
+   "performers": [
+    "juls-nivo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:blvckfire",
+   "name": "BLVCKFIRE",
+   "key": "blvckfire",
+   "performers": [
+    "blvckfire"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:vandenick",
+   "name": "Vandenick",
+   "key": "vandenick",
+   "performers": [
+    "vandenick"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:sahara",
+   "name": "Sahara",
+   "key": "sahara",
+   "performers": [
+    "sahara"
+   ]
   },
   {
    "id": "world-club-dome-2026:yann-hendriksen",
-   "name": "yann hendriksen",
+   "name": "Yann Hendriksen",
    "key": "yann-hendriksen",
    "performers": [
     "yann-hendriksen"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "world-club-dome-2026:yannick-mobius",
-   "name": "yannick möbius",
-   "key": "yannick-mobius",
+   "id": "world-club-dome-2026:olympe",
+   "name": "Olympe",
+   "key": "olympe",
    "performers": [
-    "yannick-mobius"
-   ],
-   "appearances": []
+    "olympe"
+   ]
   },
   {
-   "id": "world-club-dome-2026:ylai",
-   "name": "ylai",
-   "key": "ylai",
+   "id": "world-club-dome-2026:kasia",
+   "name": "KASIA",
+   "key": "kasia",
    "performers": [
-    "ylai"
-   ],
-   "appearances": []
+    "kasia"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:mgun",
+   "name": "MGUN",
+   "key": "mgun",
+   "performers": [
+    "mgun"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:cay",
+   "name": "CAY",
+   "key": "cay",
+   "performers": [
+    "cay"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:oswald",
+   "name": "Oswald",
+   "key": "oswald",
+   "performers": [
+    "oswald"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:chris-avantgarde",
+   "name": "Chris Avantgarde",
+   "key": "chris-avantgarde",
+   "performers": [
+    "chris-avantgarde"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:kotorri",
+   "name": "Kotorri",
+   "key": "kotorri",
+   "performers": [
+    "kotorri"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:afem-syko",
+   "name": "Afem Syko",
+   "key": "afem-syko",
+   "performers": [
+    "afem-syko"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:negitiv",
+   "name": "Negitiv",
+   "key": "negitiv",
+   "performers": [
+    "negitiv"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:cloudy",
+   "name": "Cloudy",
+   "key": "cloudy",
+   "performers": [
+    "cloudy"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:johannes-schuster-b2b-davyboi",
+   "name": "Johannes Schuster B2B Davyboi",
+   "key": "johannes-schuster-b2b-davyboi",
+   "performers": [
+    "johannes-schuster",
+    "davyboi"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:azyr",
+   "name": "AZYR",
+   "key": "azyr",
+   "performers": [
+    "azyr"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:zyzou",
+   "name": "Zyzou",
+   "key": "zyzou",
+   "performers": [
+    "zyzou"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:beauty-in-black",
+   "name": "Beauty In Black",
+   "key": "beauty-in-black",
+   "performers": [
+    "beauty-in-black"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:chapo102",
+   "name": "Chapo102",
+   "key": "chapo102",
+   "performers": [
+    "chapo102"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:skuth",
+   "name": "Skuth",
+   "key": "skuth",
+   "performers": [
+    "skuth"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:tezz",
+   "name": "Tezz",
+   "key": "tezz",
+   "performers": [
+    "tezz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:kotorri-b2b-nachtigaller",
+   "name": "Kotorri B2B Nachtigaller",
+   "key": "kotorri-b2b-nachtigaller",
+   "performers": [
+    "kotorri",
+    "nachtigaller"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:domy-berger",
+   "name": "Domy Berger",
+   "key": "domy-berger",
+   "performers": [
+    "domy-berger"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:jenice",
+   "name": "Jenice",
+   "key": "jenice",
+   "performers": [
+    "jenice"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:alex-schmoll",
+   "name": "Alex Schmoll",
+   "key": "alex-schmoll",
+   "performers": [
+    "alex-schmoll"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:alice-dimar",
+   "name": "Alice Dimar",
+   "key": "alice-dimar",
+   "performers": [
+    "alice-dimar"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:kurd-maverick",
+   "name": "Kurd Maverick",
+   "key": "kurd-maverick",
+   "performers": [
+    "kurd-maverick"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:musti-nero-b2b-stefano-filipelli",
+   "name": "Musti Nero B2B Stefano Filipelli",
+   "key": "musti-nero-b2b-stefano-filipelli",
+   "performers": [
+    "musti-nero",
+    "stefano-filipelli"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:bachi",
+   "name": "Bachi",
+   "key": "bachi",
+   "performers": [
+    "bachi"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:stahli",
+   "name": "Stahli",
+   "key": "stahli",
+   "performers": [
+    "stahli"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:dustin-langer",
+   "name": "Dustin Langer",
+   "key": "dustin-langer",
+   "performers": [
+    "dustin-langer"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:the-sixth-sense",
+   "name": "The Sixth Sense",
+   "key": "the-sixth-sense",
+   "performers": [
+    "the-sixth-sense"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:tg592",
+   "name": "TG592",
+   "key": "tg592",
+   "performers": [
+    "tg592"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:ultimotion",
+   "name": "Ultimotion",
+   "key": "ultimotion",
+   "performers": [
+    "ultimotion"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:octacore",
+   "name": "Octacore",
+   "key": "octacore",
+   "performers": [
+    "octacore"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:peed",
+   "name": "Peed",
+   "key": "peed",
+   "performers": [
+    "peed"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:lexxy-chainz",
+   "name": "Lexxy Chainz",
+   "key": "lexxy-chainz",
+   "performers": [
+    "lexxy-chainz"
+   ]
   },
   {
    "id": "world-club-dome-2026:yoshiko",
-   "name": "yoshiko",
+   "name": "Yoshiko",
    "key": "yoshiko",
    "performers": [
     "yoshiko"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:miss-k8",
+   "name": "Miss K8",
+   "key": "miss-k8",
+   "performers": [
+    "miss-k8"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:namara-b2b-99prblmz",
+   "name": "Namara B2B 99PRBLMZ",
+   "key": "namara-b2b-99prblmz",
+   "performers": [
+    "namara",
+    "99prblmz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:russian-village-boys",
+   "name": "Russian Village Boys",
+   "key": "russian-village-boys",
+   "performers": [
+    "russian-village-boys"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:ran-d",
+   "name": "Ran-D",
+   "key": "ran-d",
+   "performers": [
+    "ran-d"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:toxsyck-b2b-h-dude",
+   "name": "Toxsyck B2B H! Dude",
+   "key": "toxsyck-b2b-h-dude",
+   "performers": [
+    "toxsyck",
+    "h-dude"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:biagio-sibilla",
+   "name": "Biagio Sibilla",
+   "key": "biagio-sibilla",
+   "performers": [
+    "biagio-sibilla"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:radian-b2b-jana-nova",
+   "name": "Radian B2B Jana Nova",
+   "key": "radian-b2b-jana-nova",
+   "performers": [
+    "radian",
+    "jana-nova"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:inan-batman",
+   "name": "Inan Batman",
+   "key": "inan-batman",
+   "performers": [
+    "inan-batman"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:black-circle",
+   "name": "Black Circle",
+   "key": "black-circle",
+   "performers": [
+    "black-circle"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:claudius",
+   "name": "Claudius",
+   "key": "claudius",
+   "performers": [
+    "claudius"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:malyar",
+   "name": "MalYar",
+   "key": "malyar",
+   "performers": [
+    "malyar"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:masilla",
+   "name": "Masilla",
+   "key": "masilla",
+   "performers": [
+    "masilla"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:romy-janssen",
+   "name": "Romy Janssen",
+   "key": "romy-janssen",
+   "performers": [
+    "romy-janssen"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:sistek",
+   "name": "Sistek",
+   "key": "sistek",
+   "performers": [
+    "sistek"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:omed",
+   "name": "Omed",
+   "key": "omed",
+   "performers": [
+    "omed"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:claessens",
+   "name": "Claessens",
+   "key": "claessens",
+   "performers": [
+    "claessens"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:bitschu-batschu",
+   "name": "Bitschu Batschu",
+   "key": "bitschu-batschu",
+   "performers": [
+    "bitschu-batschu"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:santi",
+   "name": "Santi",
+   "key": "santi",
+   "performers": [
+    "santi"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:diagnose-disco-b2b-leatham-cook",
+   "name": "Diagnose Disco B2B Leatham Cook",
+   "key": "diagnose-disco-b2b-leatham-cook",
+   "performers": [
+    "diagnose-disco",
+    "leatham-cook"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:juneberry",
+   "name": "Juneberry",
+   "key": "juneberry",
+   "performers": [
+    "juneberry"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:kfm",
+   "name": "KFM",
+   "key": "kfm",
+   "performers": [
+    "kfm"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:dj-bling",
+   "name": "DJ Bling",
+   "key": "dj-bling",
+   "performers": [
+    "dj-bling"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:kakuzi",
+   "name": "Kakuzi",
+   "key": "kakuzi",
+   "performers": [
+    "kakuzi"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:cravings320",
+   "name": "Cravings320",
+   "key": "cravings320",
+   "performers": [
+    "cravings320"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:unruh",
+   "name": "Unruh",
+   "key": "unruh",
+   "performers": [
+    "unruh"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:ylai",
+   "name": "YLAI",
+   "key": "ylai",
+   "performers": [
+    "ylai"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:nell",
+   "name": "NELL",
+   "key": "nell",
+   "performers": [
+    "nell"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:julian-ulm",
+   "name": "Julian Ulm",
+   "key": "julian-ulm",
+   "performers": [
+    "julian-ulm"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:feelja",
+   "name": "Feelja",
+   "key": "feelja",
+   "performers": [
+    "feelja"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:ben-tenner",
+   "name": "Ben Tenner",
+   "key": "ben-tenner",
+   "performers": [
+    "ben-tenner"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:milly",
+   "name": "Milly",
+   "key": "milly",
+   "performers": [
+    "milly"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:jojee",
+   "name": "Jojee",
+   "key": "jojee",
+   "performers": [
+    "jojee"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:yunoh",
+   "name": "Yunoh",
+   "key": "yunoh",
+   "performers": [
+    "yunoh"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:r3ckless",
+   "name": "R3ckless",
+   "key": "r3ckless",
+   "performers": [
+    "r3ckless"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:zoe-zett",
+   "name": "Zoe Zett",
+   "key": "zoe-zett",
+   "performers": [
+    "zoe-zett"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:lovra",
+   "name": "LOVRA",
+   "key": "lovra",
+   "performers": [
+    "lovra"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:swimming-paul",
+   "name": "Swimming Paul",
+   "key": "swimming-paul",
+   "performers": [
+    "swimming-paul"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:bebe-rexha",
+   "name": "Bebe Rexha",
+   "key": "bebe-rexha",
+   "performers": [
+    "bebe-rexha"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:frizzo",
+   "name": "FRIZZO",
+   "key": "frizzo",
+   "performers": [
+    "frizzo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:beauty-and-the-beats",
+   "name": "Beauty & The Beats",
+   "key": "beauty-and-the-beats",
+   "performers": [
+    "beauty-and-the-beats"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:vicky",
+   "name": "Vicky",
+   "key": "vicky",
+   "performers": [
+    "vicky"
+   ]
   },
   {
    "id": "world-club-dome-2026:yung-yury",
@@ -1580,69 +1175,2321 @@
    "key": "yung-yury",
    "performers": [
     "yung-yury"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "world-club-dome-2026:yunoh",
-   "name": "yunoh",
-   "key": "yunoh",
+   "id": "world-club-dome-2026:domiziana",
+   "name": "Domiziana",
+   "key": "domiziana",
    "performers": [
-    "yunoh"
-   ],
-   "appearances": []
+    "domiziana"
+   ]
   },
   {
-   "id": "world-club-dome-2026:zoe",
-   "name": "zoe",
-   "key": "zoe",
+   "id": "world-club-dome-2026:vega",
+   "name": "Vega",
+   "key": "vega",
    "performers": [
-    "zoe"
-   ],
-   "appearances": []
+    "vega"
+   ]
   },
   {
-   "id": "world-club-dome-2026:zett",
-   "name": "zett",
-   "key": "zett",
+   "id": "world-club-dome-2026:haftbefehl",
+   "name": "Haftbefehl",
+   "key": "haftbefehl",
    "performers": [
-    "zett"
-   ],
-   "appearances": []
+    "haftbefehl"
+   ]
   },
   {
-   "id": "world-club-dome-2026:zyzou",
-   "name": "zyzou",
-   "key": "zyzou",
+   "id": "world-club-dome-2026:ssio",
+   "name": "SSIO",
+   "key": "ssio",
    "performers": [
-    "zyzou"
-   ],
-   "appearances": []
+    "ssio"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:alba-franch",
+   "name": "Alba Franch",
+   "key": "alba-franch",
+   "performers": [
+    "alba-franch"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:mika-heggemann",
+   "name": "Mika Heggemann",
+   "key": "mika-heggemann",
+   "performers": [
+    "mika-heggemann"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:winson",
+   "name": "WINSON",
+   "key": "winson",
+   "performers": [
+    "winson"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:blk",
+   "name": "blk.",
+   "key": "blk",
+   "performers": [
+    "blk"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:cera-khin",
+   "name": "Cera Khin",
+   "key": "cera-khin",
+   "performers": [
+    "cera-khin"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:a-n-i",
+   "name": "A.N.I.",
+   "key": "a-n-i",
+   "performers": [
+    "a-n-i"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:rachel-intervention",
+   "name": "Rachel Intervention",
+   "key": "rachel-intervention",
+   "performers": [
+    "rachel-intervention"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:brandon",
+   "name": "Brandon",
+   "key": "brandon",
+   "performers": [
+    "brandon"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:niklas-dee",
+   "name": "Niklas Dee",
+   "key": "niklas-dee",
+   "performers": [
+    "niklas-dee"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:jaxomy",
+   "name": "Jaxomy",
+   "key": "jaxomy",
+   "performers": [
+    "jaxomy"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:casso",
+   "name": "Cassö",
+   "key": "casso",
+   "performers": [
+    "casso"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:george-radsport",
+   "name": "George Radsport",
+   "key": "george-radsport",
+   "performers": [
+    "george-radsport"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:vidici-b2b-tom",
+   "name": "Vidici B2B Tom",
+   "key": "vidici-b2b-tom",
+   "performers": [
+    "vidici",
+    "tom"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:kornel",
+   "name": "Kornël",
+   "key": "kornel",
+   "performers": [
+    "kornel"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:abraham",
+   "name": "Abraham",
+   "key": "abraham",
+   "performers": [
+    "abraham"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:ask-me",
+   "name": "ASK:ME",
+   "key": "ask-me",
+   "performers": [
+    "ask-me"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:anna-tur",
+   "name": "Anna Tur",
+   "key": "anna-tur",
+   "performers": [
+    "anna-tur"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:groozin",
+   "name": "Groozin",
+   "key": "groozin",
+   "performers": [
+    "groozin"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:lasra-b2b-bruno",
+   "name": "LASRA B2B Brüno",
+   "key": "lasra-b2b-bruno",
+   "performers": [
+    "lasra",
+    "bruno"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:borkeone",
+   "name": "Borkeone",
+   "key": "borkeone",
+   "performers": [
+    "borkeone"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:macer",
+   "name": "Macer",
+   "key": "macer",
+   "performers": [
+    "macer"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:groovefiet-b2b-acruel",
+   "name": "Groovefiet B2B Acruel",
+   "key": "groovefiet-b2b-acruel",
+   "performers": [
+    "groovefiet",
+    "acruel"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:unforgett",
+   "name": "Unforgett",
+   "key": "unforgett",
+   "performers": [
+    "unforgett"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:felix-kruell",
+   "name": "Felix Kruell",
+   "key": "felix-kruell",
+   "performers": [
+    "felix-kruell"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:jozh",
+   "name": "Jozh",
+   "key": "jozh",
+   "performers": [
+    "jozh"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:uberkikz",
+   "name": "ÜBERKIKZ",
+   "key": "uberkikz",
+   "performers": [
+    "uberkikz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:bovski",
+   "name": "BOVSKI",
+   "key": "bovski",
+   "performers": [
+    "bovski"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:vatoz-locoz",
+   "name": "Vatoz Locoz",
+   "key": "vatoz-locoz",
+   "performers": [
+    "vatoz-locoz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:paracek",
+   "name": "PARAÇEK",
+   "key": "paracek",
+   "performers": [
+    "paracek"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:dj-dreckisch-presents-live",
+   "name": "DJ Dreckisch presents: Live",
+   "key": "dj-dreckisch-presents-live",
+   "performers": [
+    "dj-dreckisch-presents-live"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:cvni-b2b-hector-romero",
+   "name": "CVNI B2B Hector Romero",
+   "key": "cvni-b2b-hector-romero",
+   "performers": [
+    "cvni",
+    "hector-romero"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:etienne",
+   "name": "ÉTIENNE",
+   "key": "etienne",
+   "performers": [
+    "etienne"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:yulia-niko",
+   "name": "Yulia Niko",
+   "key": "yulia-niko",
+   "performers": [
+    "yulia-niko"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:lexer",
+   "name": "Lexer",
+   "key": "lexer",
+   "performers": [
+    "lexer"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:sami-hugo",
+   "name": "Sami Hugo",
+   "key": "sami-hugo",
+   "performers": [
+    "sami-hugo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:guaved",
+   "name": "Guaved",
+   "key": "guaved",
+   "performers": [
+    "guaved"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:melanie-ribbe",
+   "name": "Melanie Ribbe",
+   "key": "melanie-ribbe",
+   "performers": [
+    "melanie-ribbe"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:honeyluv",
+   "name": "HoneyLuv",
+   "key": "honeyluv",
+   "performers": [
+    "honeyluv"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:jetset-jourdain",
+   "name": "Jetset Jourdain",
+   "key": "jetset-jourdain",
+   "performers": [
+    "jetset-jourdain"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:hyper-hyper-dj-team",
+   "name": "Hyper Hyper DJ Team",
+   "key": "hyper-hyper-dj-team",
+   "performers": [
+    "hyper-hyper-dj-team"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:lonni",
+   "name": "Lönni",
+   "key": "lonni",
+   "performers": [
+    "lonni"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:pau-b2b-dj-mey",
+   "name": "Pau B2B DJ Mey",
+   "key": "pau-b2b-dj-mey",
+   "performers": [
+    "pau",
+    "dj-mey"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:d-mina-b2b-kinematic",
+   "name": "DØMINA B2B Kinematic",
+   "key": "d-mina-b2b-kinematic",
+   "performers": [
+    "d-mina",
+    "kinematic"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:la-medica",
+   "name": "La Medica",
+   "key": "la-medica",
+   "performers": [
+    "la-medica"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:acha-ben",
+   "name": "Acha Ben",
+   "key": "acha-ben",
+   "performers": [
+    "acha-ben"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:maxic-b2b-calamity",
+   "name": "Maxic B2B Calamity",
+   "key": "maxic-b2b-calamity",
+   "performers": [
+    "maxic",
+    "calamity"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:eddytude",
+   "name": "Eddytude",
+   "key": "eddytude",
+   "performers": [
+    "eddytude"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:clumsy",
+   "name": "Clumsy",
+   "key": "clumsy",
+   "performers": [
+    "clumsy"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:10am-b2b-leeu",
+   "name": "10AM B2B Leeu",
+   "key": "10am-b2b-leeu",
+   "performers": [
+    "10am",
+    "leeu"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:leonaeiou",
+   "name": "Leonaeiou",
+   "key": "leonaeiou",
+   "performers": [
+    "leonaeiou"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:armando",
+   "name": "Armando",
+   "key": "armando",
+   "performers": [
+    "armando"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:switch-off",
+   "name": "Switch Off",
+   "key": "switch-off",
+   "performers": [
+    "switch-off"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:naxx",
+   "name": "Naxx",
+   "key": "naxx",
+   "performers": [
+    "naxx"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:dj-lok",
+   "name": "DJ Lok",
+   "key": "dj-lok",
+   "performers": [
+    "dj-lok"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:yannick-mobius",
+   "name": "Yannick Möbius",
+   "key": "yannick-mobius",
+   "performers": [
+    "yannick-mobius"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:jakob-lesch",
+   "name": "Jakob Lesch",
+   "key": "jakob-lesch",
+   "performers": [
+    "jakob-lesch"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:dessic",
+   "name": "Dessic",
+   "key": "dessic",
+   "performers": [
+    "dessic"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:directa",
+   "name": "Directa",
+   "key": "directa",
+   "performers": [
+    "directa"
+   ]
+  },
+  {
+   "id": "world-club-dome-2026:neptune",
+   "name": "Neptune",
+   "key": "neptune",
+   "performers": [
+    "neptune"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "world-club-dome-2026:d1:360-mainstage:1500:chany-dakota",
+   "artistId": "world-club-dome-2026:chany-dakota",
+   "day": 1,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:360-mainstage:1600:wasback",
+   "artistId": "world-club-dome-2026:wasback",
+   "day": 1,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:360-mainstage:1700:big-tim",
+   "artistId": "world-club-dome-2026:big-tim",
+   "day": 1,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "17:00",
+   "end": "18:10"
+  },
+  {
+   "id": "world-club-dome-2026:d1:360-mainstage:1815:stvw-presents-live",
+   "artistId": "world-club-dome-2026:stvw-presents-live",
+   "day": 1,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:360-mainstage:1935:robin-schulz",
+   "artistId": "world-club-dome-2026:robin-schulz",
+   "day": 1,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "19:35",
+   "end": "20:50"
+  },
+  {
+   "id": "world-club-dome-2026:d1:360-mainstage:2100:dj-snake",
+   "artistId": "world-club-dome-2026:dj-snake",
+   "day": 1,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "21:00",
+   "end": "22:20"
+  },
+  {
+   "id": "world-club-dome-2026:d1:360-mainstage:2230:holy-priest",
+   "artistId": "world-club-dome-2026:holy-priest",
+   "day": 1,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:outdoor-mainstage:1500:kheli",
+   "artistId": "world-club-dome-2026:kheli",
+   "day": 1,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:outdoor-mainstage:1600:gregor-tresher",
+   "artistId": "world-club-dome-2026:gregor-tresher",
+   "day": 1,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:outdoor-mainstage:1700:felix-krocher",
+   "artistId": "world-club-dome-2026:felix-krocher",
+   "day": 1,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:outdoor-mainstage:1800:anna-reusch-b2b-a-d-h-s",
+   "artistId": "world-club-dome-2026:anna-reusch-b2b-a-d-h-s",
+   "day": 1,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:outdoor-mainstage:1930:schrotthagen",
+   "artistId": "world-club-dome-2026:schrotthagen",
+   "day": 1,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "world-club-dome-2026:d1:outdoor-mainstage:2045:lilly-palmer",
+   "artistId": "world-club-dome-2026:lilly-palmer",
+   "day": 1,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:secret-stage:1500:ann-stable",
+   "artistId": "world-club-dome-2026:ann-stable",
+   "day": 1,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:secret-stage:1630:toby-romeo",
+   "artistId": "world-club-dome-2026:toby-romeo",
+   "day": 1,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:secret-stage:1730:noel-holler",
+   "artistId": "world-club-dome-2026:noel-holler",
+   "day": 1,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:secret-stage:1830:neptunica",
+   "artistId": "world-club-dome-2026:neptunica",
+   "day": 1,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:secret-stage:1930:axmo",
+   "artistId": "world-club-dome-2026:axmo",
+   "day": 1,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:bass-kiosk:1700:different-mp3",
+   "artistId": "world-club-dome-2026:different-mp3",
+   "day": 1,
+   "stageId": "world-club-dome-2026:bass-kiosk",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "world-club-dome-2026:d1:bass-kiosk:1745:lunas",
+   "artistId": "world-club-dome-2026:lunas",
+   "day": 1,
+   "stageId": "world-club-dome-2026:bass-kiosk",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:bass-kiosk:1830:choppaz",
+   "artistId": "world-club-dome-2026:choppaz",
+   "day": 1,
+   "stageId": "world-club-dome-2026:bass-kiosk",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:bass-kiosk:1930:ainex-b2b-lora",
+   "artistId": "world-club-dome-2026:ainex-b2b-lora",
+   "day": 1,
+   "stageId": "world-club-dome-2026:bass-kiosk",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "world-club-dome-2026:d1:bass-kiosk:2015:tmls",
+   "artistId": "world-club-dome-2026:tmls",
+   "day": 1,
+   "stageId": "world-club-dome-2026:bass-kiosk",
+   "start": "20:15",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:bembel-stage:1700:timo-scheppert",
+   "artistId": "world-club-dome-2026:timo-scheppert",
+   "day": 1,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:bembel-stage:1900:dj-robin",
+   "artistId": "world-club-dome-2026:dj-robin",
+   "day": 1,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:bembel-stage:2030:timo-scheppert",
+   "artistId": "world-club-dome-2026:timo-scheppert",
+   "day": 1,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "20:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:pik-dame-stage:1600:fabio",
+   "artistId": "world-club-dome-2026:fabio",
+   "day": 1,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:pik-dame-stage:1700:le-shuuk",
+   "artistId": "world-club-dome-2026:le-shuuk",
+   "day": 1,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:pik-dame-stage:1800:naeleck",
+   "artistId": "world-club-dome-2026:naeleck",
+   "day": 1,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:pik-dame-stage:1900:jerome",
+   "artistId": "world-club-dome-2026:jerome",
+   "day": 1,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:pik-dame-stage:2000:luca",
+   "artistId": "world-club-dome-2026:luca",
+   "day": 1,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:techno-bus:1500:novem",
+   "artistId": "world-club-dome-2026:novem",
+   "day": 1,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:techno-bus:1600:buyo",
+   "artistId": "world-club-dome-2026:buyo",
+   "day": 1,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:techno-bus:1700:ego",
+   "artistId": "world-club-dome-2026:ego",
+   "day": 1,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:techno-bus:1800:bevale",
+   "artistId": "world-club-dome-2026:bevale",
+   "day": 1,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:techno-bus:1900:tomy-z",
+   "artistId": "world-club-dome-2026:tomy-z",
+   "day": 1,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:techno-bus:2000:4given",
+   "artistId": "world-club-dome-2026:4given",
+   "day": 1,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:summer-stage:1500:eddytude-b2b-ausser-betrieb",
+   "artistId": "world-club-dome-2026:eddytude-b2b-ausser-betrieb",
+   "day": 1,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:summer-stage:1600:penelope",
+   "artistId": "world-club-dome-2026:penelope",
+   "day": 1,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:summer-stage:1700:cardiosession",
+   "artistId": "world-club-dome-2026:cardiosession",
+   "day": 1,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:summer-stage:1800:clumsy-b2b-dj-satisfyer",
+   "artistId": "world-club-dome-2026:clumsy-b2b-dj-satisfyer",
+   "day": 1,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:summer-stage:1900:otis-xo",
+   "artistId": "world-club-dome-2026:otis-xo",
+   "day": 1,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:summer-stage:2000:dj-textor",
+   "artistId": "world-club-dome-2026:dj-textor",
+   "day": 1,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:summer-stage:2100:nikush",
+   "artistId": "world-club-dome-2026:nikush",
+   "day": 1,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:le-shuuk-merch:1545:toni-beck",
+   "artistId": "world-club-dome-2026:toni-beck",
+   "day": 1,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:le-shuuk-merch:1630:walls",
+   "artistId": "world-club-dome-2026:walls",
+   "day": 1,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "world-club-dome-2026:d1:le-shuuk-merch:1715:loru",
+   "artistId": "world-club-dome-2026:loru",
+   "day": 1,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d1:le-shuuk-merch:1800:keev",
+   "artistId": "world-club-dome-2026:keev",
+   "day": 1,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "world-club-dome-2026:d1:le-shuuk-merch:1845:juls-nivo",
+   "artistId": "world-club-dome-2026:juls-nivo",
+   "day": 1,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d1:le-shuuk-merch:1930:blvckfire",
+   "artistId": "world-club-dome-2026:blvckfire",
+   "day": 1,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "world-club-dome-2026:d1:le-shuuk-merch:2015:vandenick",
+   "artistId": "world-club-dome-2026:vandenick",
+   "day": 1,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "20:15",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:360-mainstage:1500:sahara",
+   "artistId": "world-club-dome-2026:sahara",
+   "day": 2,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:360-mainstage:1600:yann-hendriksen",
+   "artistId": "world-club-dome-2026:yann-hendriksen",
+   "day": 2,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:360-mainstage:1700:olympe",
+   "artistId": "world-club-dome-2026:olympe",
+   "day": 2,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "world-club-dome-2026:d2:360-mainstage:1820:kasia",
+   "artistId": "world-club-dome-2026:kasia",
+   "day": 2,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "18:20",
+   "end": "19:35"
+  },
+  {
+   "id": "world-club-dome-2026:d2:360-mainstage:1945:le-shuuk",
+   "artistId": "world-club-dome-2026:le-shuuk",
+   "day": 2,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:360-mainstage:2115:james-hype",
+   "artistId": "world-club-dome-2026:james-hype",
+   "day": 2,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:360-mainstage:2245:alok",
+   "artistId": "world-club-dome-2026:alok",
+   "day": 2,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:outdoor-mainstage:1300:mgun",
+   "artistId": "world-club-dome-2026:mgun",
+   "day": 2,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "13:00",
+   "end": "14:15"
+  },
+  {
+   "id": "world-club-dome-2026:d2:outdoor-mainstage:1415:cay",
+   "artistId": "world-club-dome-2026:cay",
+   "day": 2,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "world-club-dome-2026:d2:outdoor-mainstage:1520:oswald",
+   "artistId": "world-club-dome-2026:oswald",
+   "day": 2,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "15:20",
+   "end": "16:35"
+  },
+  {
+   "id": "world-club-dome-2026:d2:outdoor-mainstage:1640:miss-monique",
+   "artistId": "world-club-dome-2026:miss-monique",
+   "day": 2,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "16:40",
+   "end": "18:05"
+  },
+  {
+   "id": "world-club-dome-2026:d2:outdoor-mainstage:1810:eric-prydz",
+   "artistId": "world-club-dome-2026:eric-prydz",
+   "day": 2,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "18:10",
+   "end": "19:40"
+  },
+  {
+   "id": "world-club-dome-2026:d2:outdoor-mainstage:1945:chris-avantgarde",
+   "artistId": "world-club-dome-2026:chris-avantgarde",
+   "day": 2,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:unreal-stage:1230:kotorri",
+   "artistId": "world-club-dome-2026:kotorri",
+   "day": 2,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "12:30",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:unreal-stage:1400:afem-syko",
+   "artistId": "world-club-dome-2026:afem-syko",
+   "day": 2,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:unreal-stage:1600:negitiv",
+   "artistId": "world-club-dome-2026:negitiv",
+   "day": 2,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:unreal-stage:1730:cloudy",
+   "artistId": "world-club-dome-2026:cloudy",
+   "day": 2,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:unreal-stage:1830:johannes-schuster-b2b-davyboi",
+   "artistId": "world-club-dome-2026:johannes-schuster-b2b-davyboi",
+   "day": 2,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "18:30",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:unreal-stage:2030:azyr",
+   "artistId": "world-club-dome-2026:azyr",
+   "day": 2,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:secret-stage:1300:zyzou",
+   "artistId": "world-club-dome-2026:zyzou",
+   "day": 2,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:secret-stage:1500:beauty-in-black",
+   "artistId": "world-club-dome-2026:beauty-in-black",
+   "day": 2,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:secret-stage:1630:chapo102",
+   "artistId": "world-club-dome-2026:chapo102",
+   "day": 2,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:secret-stage:1715:skuth",
+   "artistId": "world-club-dome-2026:skuth",
+   "day": 2,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "17:15",
+   "end": "17:50"
+  },
+  {
+   "id": "world-club-dome-2026:d2:secret-stage:1800:oswald",
+   "artistId": "world-club-dome-2026:oswald",
+   "day": 2,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "world-club-dome-2026:d2:secret-stage:1920:tezz",
+   "artistId": "world-club-dome-2026:tezz",
+   "day": 2,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "19:20",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:schranz-kiosk:1600:kotorri-b2b-nachtigaller",
+   "artistId": "world-club-dome-2026:kotorri-b2b-nachtigaller",
+   "day": 2,
+   "stageId": "world-club-dome-2026:schranz-kiosk",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:schranz-kiosk:1700:felix-krocher",
+   "artistId": "world-club-dome-2026:felix-krocher",
+   "day": 2,
+   "stageId": "world-club-dome-2026:schranz-kiosk",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:bembel-stage:1500:domy-berger",
+   "artistId": "world-club-dome-2026:domy-berger",
+   "day": 2,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:bembel-stage:1700:big-tim",
+   "artistId": "world-club-dome-2026:big-tim",
+   "day": 2,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:bembel-stage:1900:jenice",
+   "artistId": "world-club-dome-2026:jenice",
+   "day": 2,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pik-dame-stage:1300:alex-schmoll",
+   "artistId": "world-club-dome-2026:alex-schmoll",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pik-dame-stage:1500:alice-dimar",
+   "artistId": "world-club-dome-2026:alice-dimar",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pik-dame-stage:1630:kurd-maverick",
+   "artistId": "world-club-dome-2026:kurd-maverick",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pik-dame-stage:1800:musti-nero-b2b-stefano-filipelli",
+   "artistId": "world-club-dome-2026:musti-nero-b2b-stefano-filipelli",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pik-dame-stage:1930:bachi",
+   "artistId": "world-club-dome-2026:bachi",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:techno-bus:1300:kheli",
+   "artistId": "world-club-dome-2026:kheli",
+   "day": 2,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:techno-bus:1400:stahli",
+   "artistId": "world-club-dome-2026:stahli",
+   "day": 2,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:techno-bus:1500:dustin-langer",
+   "artistId": "world-club-dome-2026:dustin-langer",
+   "day": 2,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:techno-bus:1600:the-sixth-sense",
+   "artistId": "world-club-dome-2026:the-sixth-sense",
+   "day": 2,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:techno-bus:1700:tg592",
+   "artistId": "world-club-dome-2026:tg592",
+   "day": 2,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:techno-bus:1800:ultimotion",
+   "artistId": "world-club-dome-2026:ultimotion",
+   "day": 2,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:techno-bus:1900:octacore",
+   "artistId": "world-club-dome-2026:octacore",
+   "day": 2,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:techno-bus:2000:peed",
+   "artistId": "world-club-dome-2026:peed",
+   "day": 2,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:forest-stage:1300:lexxy-chainz",
+   "artistId": "world-club-dome-2026:lexxy-chainz",
+   "day": 2,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:forest-stage:1430:yoshiko",
+   "artistId": "world-club-dome-2026:yoshiko",
+   "day": 2,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:forest-stage:1530:miss-k8",
+   "artistId": "world-club-dome-2026:miss-k8",
+   "day": 2,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:forest-stage:1630:namara-b2b-99prblmz",
+   "artistId": "world-club-dome-2026:namara-b2b-99prblmz",
+   "day": 2,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "world-club-dome-2026:d2:forest-stage:1745:russian-village-boys",
+   "artistId": "world-club-dome-2026:russian-village-boys",
+   "day": 2,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "world-club-dome-2026:d2:forest-stage:1845:ran-d",
+   "artistId": "world-club-dome-2026:ran-d",
+   "day": 2,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:forest-stage:2000:toxsyck-b2b-h-dude",
+   "artistId": "world-club-dome-2026:toxsyck-b2b-h-dude",
+   "day": 2,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:water-stage:1300:biagio-sibilla",
+   "artistId": "world-club-dome-2026:biagio-sibilla",
+   "day": 2,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:water-stage:1500:radian-b2b-jana-nova",
+   "artistId": "world-club-dome-2026:radian-b2b-jana-nova",
+   "day": 2,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:water-stage:1630:inan-batman",
+   "artistId": "world-club-dome-2026:inan-batman",
+   "day": 2,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:water-stage:1800:black-circle",
+   "artistId": "world-club-dome-2026:black-circle",
+   "day": 2,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:water-stage:1930:claudius",
+   "artistId": "world-club-dome-2026:claudius",
+   "day": 2,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pool-stage:1400:malyar",
+   "artistId": "world-club-dome-2026:malyar",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "14:00",
+   "end": "15:15"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pool-stage:1515:masilla",
+   "artistId": "world-club-dome-2026:masilla",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "15:15",
+   "end": "16:45"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pool-stage:1645:romy-janssen",
+   "artistId": "world-club-dome-2026:romy-janssen",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "16:45",
+   "end": "18:15"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pool-stage:1815:sistek",
+   "artistId": "world-club-dome-2026:sistek",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "18:15",
+   "end": "19:45"
+  },
+  {
+   "id": "world-club-dome-2026:d2:pool-stage:1945:omed",
+   "artistId": "world-club-dome-2026:omed",
+   "day": 2,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:dixi-stage:1600:claessens",
+   "artistId": "world-club-dome-2026:claessens",
+   "day": 2,
+   "stageId": "world-club-dome-2026:dixi-stage",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:dixi-stage:1800:bitschu-batschu",
+   "artistId": "world-club-dome-2026:bitschu-batschu",
+   "day": 2,
+   "stageId": "world-club-dome-2026:dixi-stage",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:summer-stage:1230:santi",
+   "artistId": "world-club-dome-2026:santi",
+   "day": 2,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "12:30",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:summer-stage:1400:diagnose-disco-b2b-leatham-cook",
+   "artistId": "world-club-dome-2026:diagnose-disco-b2b-leatham-cook",
+   "day": 2,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:summer-stage:1500:juneberry",
+   "artistId": "world-club-dome-2026:juneberry",
+   "day": 2,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:summer-stage:1600:kfm",
+   "artistId": "world-club-dome-2026:kfm",
+   "day": 2,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:summer-stage:1700:dj-bling",
+   "artistId": "world-club-dome-2026:dj-bling",
+   "day": 2,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:summer-stage:1800:kakuzi",
+   "artistId": "world-club-dome-2026:kakuzi",
+   "day": 2,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:summer-stage:1900:cravings320",
+   "artistId": "world-club-dome-2026:cravings320",
+   "day": 2,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:summer-stage:2000:unruh",
+   "artistId": "world-club-dome-2026:unruh",
+   "day": 2,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:vip-floor:1300:ylai",
+   "artistId": "world-club-dome-2026:ylai",
+   "day": 2,
+   "stageId": "world-club-dome-2026:vip-floor",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:vip-floor:1430:nell",
+   "artistId": "world-club-dome-2026:nell",
+   "day": 2,
+   "stageId": "world-club-dome-2026:vip-floor",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1200:julian-ulm",
+   "artistId": "world-club-dome-2026:julian-ulm",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1245:feelja",
+   "artistId": "world-club-dome-2026:feelja",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1430:ben-tenner",
+   "artistId": "world-club-dome-2026:ben-tenner",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1530:milly",
+   "artistId": "world-club-dome-2026:milly",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1630:bevale",
+   "artistId": "world-club-dome-2026:bevale",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1715:jojee",
+   "artistId": "world-club-dome-2026:jojee",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1800:yunoh",
+   "artistId": "world-club-dome-2026:yunoh",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1845:r3ckless",
+   "artistId": "world-club-dome-2026:r3ckless",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:1930:zoe-zett",
+   "artistId": "world-club-dome-2026:zoe-zett",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "world-club-dome-2026:d2:le-shuuk-merch:2015:luca",
+   "artistId": "world-club-dome-2026:luca",
+   "day": 2,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "20:15",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:360-mainstage:1500:masilla",
+   "artistId": "world-club-dome-2026:masilla",
+   "day": 3,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:360-mainstage:1545:lovra",
+   "artistId": "world-club-dome-2026:lovra",
+   "day": 3,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:360-mainstage:1645:swimming-paul",
+   "artistId": "world-club-dome-2026:swimming-paul",
+   "day": 3,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:360-mainstage:1800:steve-angello",
+   "artistId": "world-club-dome-2026:steve-angello",
+   "day": 3,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "world-club-dome-2026:d3:360-mainstage:1930:bebe-rexha",
+   "artistId": "world-club-dome-2026:bebe-rexha",
+   "day": 3,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:360-mainstage:2045:steve-aoki",
+   "artistId": "world-club-dome-2026:steve-aoki",
+   "day": 3,
+   "stageId": "world-club-dome-2026:360-mainstage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:outdoor-mainstage:1300:frizzo",
+   "artistId": "world-club-dome-2026:frizzo",
+   "day": 3,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:outdoor-mainstage:1400:beauty-and-the-beats",
+   "artistId": "world-club-dome-2026:beauty-and-the-beats",
+   "day": 3,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:outdoor-mainstage:1500:vicky",
+   "artistId": "world-club-dome-2026:vicky",
+   "day": 3,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "15:00",
+   "end": "15:35"
+  },
+  {
+   "id": "world-club-dome-2026:d3:outdoor-mainstage:1535:yung-yury",
+   "artistId": "world-club-dome-2026:yung-yury",
+   "day": 3,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "15:35",
+   "end": "16:20"
+  },
+  {
+   "id": "world-club-dome-2026:d3:outdoor-mainstage:1630:domiziana",
+   "artistId": "world-club-dome-2026:domiziana",
+   "day": 3,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:outdoor-mainstage:1745:vega",
+   "artistId": "world-club-dome-2026:vega",
+   "day": 3,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:outdoor-mainstage:1915:haftbefehl",
+   "artistId": "world-club-dome-2026:haftbefehl",
+   "day": 3,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:outdoor-mainstage:2000:ssio",
+   "artistId": "world-club-dome-2026:ssio",
+   "day": 3,
+   "stageId": "world-club-dome-2026:outdoor-mainstage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:unreal-stage:1230:alba-franch",
+   "artistId": "world-club-dome-2026:alba-franch",
+   "day": 3,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "12:30",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:unreal-stage:1400:mika-heggemann",
+   "artistId": "world-club-dome-2026:mika-heggemann",
+   "day": 3,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:unreal-stage:1530:winson",
+   "artistId": "world-club-dome-2026:winson",
+   "day": 3,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:unreal-stage:1700:blk",
+   "artistId": "world-club-dome-2026:blk",
+   "day": 3,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:unreal-stage:1830:cera-khin",
+   "artistId": "world-club-dome-2026:cera-khin",
+   "day": 3,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "18:30",
+   "end": "20:15"
+  },
+  {
+   "id": "world-club-dome-2026:d3:unreal-stage:2015:a-n-i",
+   "artistId": "world-club-dome-2026:a-n-i",
+   "day": 3,
+   "stageId": "world-club-dome-2026:unreal-stage",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:secret-stage:1300:tezz",
+   "artistId": "world-club-dome-2026:tezz",
+   "day": 3,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:secret-stage:1430:rachel-intervention",
+   "artistId": "world-club-dome-2026:rachel-intervention",
+   "day": 3,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:secret-stage:1530:brandon",
+   "artistId": "world-club-dome-2026:brandon",
+   "day": 3,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:secret-stage:1630:niklas-dee",
+   "artistId": "world-club-dome-2026:niklas-dee",
+   "day": 3,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:secret-stage:1745:jaxomy",
+   "artistId": "world-club-dome-2026:jaxomy",
+   "day": 3,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:secret-stage:1845:casso",
+   "artistId": "world-club-dome-2026:casso",
+   "day": 3,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:secret-stage:2000:george-radsport",
+   "artistId": "world-club-dome-2026:george-radsport",
+   "day": 3,
+   "stageId": "world-club-dome-2026:secret-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:entreluz-kiosk:1600:nell",
+   "artistId": "world-club-dome-2026:nell",
+   "day": 3,
+   "stageId": "world-club-dome-2026:entreluz-kiosk",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:entreluz-kiosk:1700:yann-hendriksen",
+   "artistId": "world-club-dome-2026:yann-hendriksen",
+   "day": 3,
+   "stageId": "world-club-dome-2026:entreluz-kiosk",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:entreluz-kiosk:1800:vidici-b2b-tom",
+   "artistId": "world-club-dome-2026:vidici-b2b-tom",
+   "day": 3,
+   "stageId": "world-club-dome-2026:entreluz-kiosk",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:bembel-stage:1500:timo-scheppert",
+   "artistId": "world-club-dome-2026:timo-scheppert",
+   "day": 3,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:bembel-stage:1700:le-shuuk",
+   "artistId": "world-club-dome-2026:le-shuuk",
+   "day": 3,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:bembel-stage:1800:domy-berger",
+   "artistId": "world-club-dome-2026:domy-berger",
+   "day": 3,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:bembel-stage:2000:felix-krocher",
+   "artistId": "world-club-dome-2026:felix-krocher",
+   "day": 3,
+   "stageId": "world-club-dome-2026:bembel-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pik-dame-stage:1300:kornel",
+   "artistId": "world-club-dome-2026:kornel",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pik-dame-stage:1500:abraham",
+   "artistId": "world-club-dome-2026:abraham",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pik-dame-stage:1630:ask-me",
+   "artistId": "world-club-dome-2026:ask-me",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pik-dame-stage:1800:anna-tur",
+   "artistId": "world-club-dome-2026:anna-tur",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pik-dame-stage:1930:groozin",
+   "artistId": "world-club-dome-2026:groozin",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pik-dame-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:techno-bus:1300:lasra-b2b-bruno",
+   "artistId": "world-club-dome-2026:lasra-b2b-bruno",
+   "day": 3,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:techno-bus:1400:borkeone",
+   "artistId": "world-club-dome-2026:borkeone",
+   "day": 3,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:techno-bus:1500:macer",
+   "artistId": "world-club-dome-2026:macer",
+   "day": 3,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:techno-bus:1600:groovefiet-b2b-acruel",
+   "artistId": "world-club-dome-2026:groovefiet-b2b-acruel",
+   "day": 3,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:techno-bus:1700:felix-krocher",
+   "artistId": "world-club-dome-2026:felix-krocher",
+   "day": 3,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:techno-bus:1800:unforgett",
+   "artistId": "world-club-dome-2026:unforgett",
+   "day": 3,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:techno-bus:1900:tg592",
+   "artistId": "world-club-dome-2026:tg592",
+   "day": 3,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:techno-bus:2000:felix-kruell",
+   "artistId": "world-club-dome-2026:felix-kruell",
+   "day": 3,
+   "stageId": "world-club-dome-2026:techno-bus",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:forest-stage:1300:jozh",
+   "artistId": "world-club-dome-2026:jozh",
+   "day": 3,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:forest-stage:1400:uberkikz",
+   "artistId": "world-club-dome-2026:uberkikz",
+   "day": 3,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:forest-stage:1500:claessens",
+   "artistId": "world-club-dome-2026:claessens",
+   "day": 3,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:forest-stage:1545:george-radsport",
+   "artistId": "world-club-dome-2026:george-radsport",
+   "day": 3,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:forest-stage:1645:bovski",
+   "artistId": "world-club-dome-2026:bovski",
+   "day": 3,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:forest-stage:1745:vatoz-locoz",
+   "artistId": "world-club-dome-2026:vatoz-locoz",
+   "day": 3,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:forest-stage:1845:paracek",
+   "artistId": "world-club-dome-2026:paracek",
+   "day": 3,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:forest-stage:2000:dj-dreckisch-presents-live",
+   "artistId": "world-club-dome-2026:dj-dreckisch-presents-live",
+   "day": 3,
+   "stageId": "world-club-dome-2026:forest-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:water-stage:1300:nell",
+   "artistId": "world-club-dome-2026:nell",
+   "day": 3,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:water-stage:1500:cvni-b2b-hector-romero",
+   "artistId": "world-club-dome-2026:cvni-b2b-hector-romero",
+   "day": 3,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:water-stage:1630:etienne",
+   "artistId": "world-club-dome-2026:etienne",
+   "day": 3,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:water-stage:1800:yulia-niko",
+   "artistId": "world-club-dome-2026:yulia-niko",
+   "day": 3,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:water-stage:1930:lexer",
+   "artistId": "world-club-dome-2026:lexer",
+   "day": 3,
+   "stageId": "world-club-dome-2026:water-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pool-stage:1400:sami-hugo",
+   "artistId": "world-club-dome-2026:sami-hugo",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pool-stage:1500:guaved",
+   "artistId": "world-club-dome-2026:guaved",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pool-stage:1630:melanie-ribbe",
+   "artistId": "world-club-dome-2026:melanie-ribbe",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pool-stage:1800:honeyluv",
+   "artistId": "world-club-dome-2026:honeyluv",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:pool-stage:1930:masilla",
+   "artistId": "world-club-dome-2026:masilla",
+   "day": 3,
+   "stageId": "world-club-dome-2026:pool-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:dixi-stage:1600:jetset-jourdain",
+   "artistId": "world-club-dome-2026:jetset-jourdain",
+   "day": 3,
+   "stageId": "world-club-dome-2026:dixi-stage",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:dixi-stage:1800:hyper-hyper-dj-team",
+   "artistId": "world-club-dome-2026:hyper-hyper-dj-team",
+   "day": 3,
+   "stageId": "world-club-dome-2026:dixi-stage",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:summer-stage:1230:lonni",
+   "artistId": "world-club-dome-2026:lonni",
+   "day": 3,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "12:30",
+   "end": "13:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:summer-stage:1330:pau-b2b-dj-mey",
+   "artistId": "world-club-dome-2026:pau-b2b-dj-mey",
+   "day": 3,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "13:30",
+   "end": "14:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:summer-stage:1445:d-mina-b2b-kinematic",
+   "artistId": "world-club-dome-2026:d-mina-b2b-kinematic",
+   "day": 3,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "14:45",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:summer-stage:1600:la-medica",
+   "artistId": "world-club-dome-2026:la-medica",
+   "day": 3,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:summer-stage:1700:acha-ben",
+   "artistId": "world-club-dome-2026:acha-ben",
+   "day": 3,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:summer-stage:1800:maxic-b2b-calamity",
+   "artistId": "world-club-dome-2026:maxic-b2b-calamity",
+   "day": 3,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:summer-stage:1900:eddytude",
+   "artistId": "world-club-dome-2026:eddytude",
+   "day": 3,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:summer-stage:2000:clumsy",
+   "artistId": "world-club-dome-2026:clumsy",
+   "day": 3,
+   "stageId": "world-club-dome-2026:summer-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:vip-floor:1300:10am-b2b-leeu",
+   "artistId": "world-club-dome-2026:10am-b2b-leeu",
+   "day": 3,
+   "stageId": "world-club-dome-2026:vip-floor",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:vip-floor:1400:leonaeiou",
+   "artistId": "world-club-dome-2026:leonaeiou",
+   "day": 3,
+   "stageId": "world-club-dome-2026:vip-floor",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1200:penelope",
+   "artistId": "world-club-dome-2026:penelope",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1245:armando",
+   "artistId": "world-club-dome-2026:armando",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1330:fabio",
+   "artistId": "world-club-dome-2026:fabio",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1415:switch-off",
+   "artistId": "world-club-dome-2026:switch-off",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1500:le-shuuk",
+   "artistId": "world-club-dome-2026:le-shuuk",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1545:naxx",
+   "artistId": "world-club-dome-2026:naxx",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1630:dj-lok",
+   "artistId": "world-club-dome-2026:dj-lok",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1715:yannick-mobius",
+   "artistId": "world-club-dome-2026:yannick-mobius",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1800:jakob-lesch",
+   "artistId": "world-club-dome-2026:jakob-lesch",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1845:dessic",
+   "artistId": "world-club-dome-2026:dessic",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:1930:directa",
+   "artistId": "world-club-dome-2026:directa",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "world-club-dome-2026:d3:le-shuuk-merch:2015:neptune",
+   "artistId": "world-club-dome-2026:neptune",
+   "day": 3,
+   "stageId": "world-club-dome-2026:le-shuuk-merch",
+   "start": "20:15",
+   "end": "21:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "tonspion.de",
-   "url": "https://www.tonspion.de/news/world-club-dome-festival-2026-full-line-up-mit-ueber-170-acts",
-   "title": "WORLD CLUB DOME Festival 2026 – Full Line‑Up mit über 170 Acts",
-   "publisher": "Tonspion",
-   "published": "2026-06-02",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/world-club-dome-2026",
+   "title": "World Club Dome 2026 Set Times & Lineup — June 5 - 7, 2026 • Humble",
+   "publisher": "Humble (tryhumble.com, third-party festival app listing)",
+   "published": "2026-06-09",
+   "fetchedAt": "2026-12-04",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "2275387726d32179bafe43fe7a0415be0136b1799c374edea88205d27bdd7638",
-   "bytes": 4546
+   "sha256": "aeffdadc258ce33154075f5ceb54edeede5e5e23fc11cc436a7d1a1d8ae080f5",
+   "bytes": 68097
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.tonspion.de/news/world-club-dome-festival-2026-full-line-up-mit-ueber-170-acts",
-    "fetchedAt": "2026-12-03",
-    "sha256": "2275387726d32179bafe43fe7a0415be0136b1799c374edea88205d27bdd7638"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/world-club-dome-2026",
+    "fetchedAt": "2026-12-04",
+    "sha256": "aeffdadc258ce33154075f5ceb54edeede5e5e23fc11cc436a7d1a1d8ae080f5"
    }
   ]
  }

@@ -5,7 +5,7 @@
  "year": 2026,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,162 +18,27 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bumbershoot-2026:fisher",
+   "name": "Fisher"
+  },
+  {
+   "id": "bumbershoot-2026:mural",
+   "name": "Mural"
+  },
+  {
+   "id": "bumbershoot-2026:upper-courtyard",
+   "name": "Upper Courtyard"
+  }
+ ],
  "artists": [
   {
-   "id": "bumbershoot-2026:turnstile",
-   "name": "Turnstile",
-   "key": "turnstile",
+   "id": "bumbershoot-2026:hard-maybe",
+   "name": "Hard Maybe",
+   "key": "hard-maybe",
    "performers": [
-    "turnstile"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:japanese-breakfast",
-   "name": "Japanese Breakfast",
-   "key": "japanese-breakfast",
-   "performers": [
-    "japanese-breakfast"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:blood-orange",
-   "name": "Blood Orange",
-   "key": "blood-orange",
-   "performers": [
-    "blood-orange"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:chase-and-status",
-   "name": "Chase & Status",
-   "key": "chase-and-status",
-   "performers": [
-    "chase-and-status"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:bikini-kill",
-   "name": "Bikini Kill",
-   "key": "bikini-kill",
-   "performers": [
-    "bikini-kill"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:molchat-doma",
-   "name": "Molchat Doma",
-   "key": "molchat-doma",
-   "performers": [
-    "molchat-doma"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:joey-valence-and-brae",
-   "name": "Joey Valence & Brae",
-   "key": "joey-valence-and-brae",
-   "performers": [
-    "joey-valence-and-brae"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:peaches",
-   "name": "Peaches",
-   "key": "peaches",
-   "performers": [
-    "peaches"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:die-spitz",
-   "name": "Die Spitz",
-   "key": "die-spitz",
-   "performers": [
-    "die-spitz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:silvana-estrada",
-   "name": "Silvana Estrada",
-   "key": "silvana-estrada",
-   "performers": [
-    "silvana-estrada"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:pixel-grip",
-   "name": "Pixel Grip",
-   "key": "pixel-grip",
-   "performers": [
-    "pixel-grip"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:cain-culto",
-   "name": "Cain Culto",
-   "key": "cain-culto",
-   "performers": [
-    "cain-culto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "hard-maybe"
    ]
   },
   {
@@ -182,24 +47,54 @@
    "key": "travis-thompson",
    "performers": [
     "travis-thompson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2026:oble-reed",
-   "name": "Oblé Reed",
-   "key": "oble-reed",
+   "id": "bumbershoot-2026:pixel-grip",
+   "name": "Pixel Grip",
+   "key": "pixel-grip",
    "performers": [
-    "oble-reed"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "pixel-grip"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:die-spitz",
+   "name": "Die Spitz",
+   "key": "die-spitz",
+   "performers": [
+    "die-spitz"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:joey-valence-and-brae",
+   "name": "Joey Valence & Brae",
+   "key": "joey-valence-and-brae",
+   "performers": [
+    "joey-valence-and-brae"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:lucy-dacus",
+   "name": "Lucy Dacus",
+   "key": "lucy-dacus",
+   "performers": [
+    "lucy-dacus"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:blood-orange",
+   "name": "Blood Orange",
+   "key": "blood-orange",
+   "performers": [
+    "blood-orange"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:turnstile",
+   "name": "Turnstile",
+   "key": "turnstile",
+   "performers": [
+    "turnstile"
    ]
   },
   {
@@ -208,50 +103,70 @@
    "key": "xcomm",
    "performers": [
     "xcomm"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2026:anthers",
-   "name": "Anthers",
-   "key": "anthers",
+   "id": "bumbershoot-2026:cain-culto",
+   "name": "Cain Culto",
+   "key": "cain-culto",
    "performers": [
-    "anthers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "cain-culto"
    ]
   },
   {
-   "id": "bumbershoot-2026:juliet-daniel",
-   "name": "Juliet Daniel",
-   "key": "juliet-daniel",
+   "id": "bumbershoot-2026:silvana-estrada",
+   "name": "Silvana Estrada",
+   "key": "silvana-estrada",
    "performers": [
-    "juliet-daniel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "silvana-estrada"
    ]
   },
   {
-   "id": "bumbershoot-2026:aryana-leon",
-   "name": "Aryana León",
-   "key": "aryana-leon",
+   "id": "bumbershoot-2026:peaches",
+   "name": "Peaches",
+   "key": "peaches",
    "performers": [
-    "aryana-leon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "peaches"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:bikini-kill",
+   "name": "Bikini Kill",
+   "key": "bikini-kill",
+   "performers": [
+    "bikini-kill"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:molchat-doma",
+   "name": "Molchat Doma",
+   "key": "molchat-doma",
+   "performers": [
+    "molchat-doma"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:mofiyah",
+   "name": "Mofiyah",
+   "key": "mofiyah",
+   "performers": [
+    "mofiyah"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:meat-hair",
+   "name": "Meat Hair",
+   "key": "meat-hair",
+   "performers": [
+    "meat-hair"
    ]
   },
   {
@@ -260,154 +175,54 @@
    "key": "bexley",
    "performers": [
     "bexley"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2026:death-cab-for-cutie",
-   "name": "Death Cab for Cutie",
-   "key": "death-cab-for-cutie",
+   "id": "bumbershoot-2026:aryana-leon",
+   "name": "Aryana Leon",
+   "key": "aryana-leon",
    "performers": [
-    "death-cab-for-cutie"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "aryana-leon"
    ]
   },
   {
-   "id": "bumbershoot-2026:orville-peck",
-   "name": "Orville Peck",
-   "key": "orville-peck",
+   "id": "bumbershoot-2026:juliet-daniel",
+   "name": "Juliet Daniel",
+   "key": "juliet-daniel",
    "performers": [
-    "orville-peck"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "juliet-daniel"
    ]
   },
   {
-   "id": "bumbershoot-2026:de-la-soul",
-   "name": "De La Soul",
-   "key": "de-la-soul",
+   "id": "bumbershoot-2026:anthers",
+   "name": "Anthers",
+   "key": "anthers",
    "performers": [
-    "de-la-soul"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anthers"
    ]
   },
   {
-   "id": "bumbershoot-2026:yves-tumor",
-   "name": "Yves Tumor",
-   "key": "yves-tumor",
+   "id": "bumbershoot-2026:sera-cahoone",
+   "name": "Sera Cahoone",
+   "key": "sera-cahoone",
    "performers": [
-    "yves-tumor"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sera-cahoone"
    ]
   },
   {
-   "id": "bumbershoot-2026:atarashii-gakko",
-   "name": "ATARASHII GAKKO!",
-   "key": "atarashii-gakko",
+   "id": "bumbershoot-2026:oble-reed",
+   "name": "Oble Reed",
+   "key": "oble-reed",
    "performers": [
-    "atarashii-gakko"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "oble-reed"
    ]
   },
   {
-   "id": "bumbershoot-2026:sudan-archives",
-   "name": "Sudan Archives",
-   "key": "sudan-archives",
+   "id": "bumbershoot-2026:noire-svlon",
+   "name": "Noire Svlon",
+   "key": "noire-svlon",
    "performers": [
-    "sudan-archives"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:tokimonsta",
-   "name": "Tokimonsta",
-   "key": "tokimonsta",
-   "performers": [
-    "tokimonsta"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:goldie-boutilier",
-   "name": "Goldie Boutilier",
-   "key": "goldie-boutilier",
-   "performers": [
-    "goldie-boutilier"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:noname-10th-anniversary-of-telefone",
-   "name": "Noname - 10th Anniversary of “Telefone”",
-   "key": "noname-10th-anniversary-of-telefone",
-   "performers": [
-    "noname-10th-anniversary-of-telefone"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:54-ultra",
-   "name": "54 Ultra",
-   "key": "54-ultra",
-   "performers": [
-    "54-ultra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2026:sextile",
-   "name": "Sextile",
-   "key": "sextile",
-   "performers": [
-    "sextile"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "noire-svlon"
    ]
   },
   {
@@ -416,24 +231,62 @@
    "key": "pawpaw-rod",
    "performers": [
     "pawpaw-rod"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "bumbershoot-2026:w-i-t-c-h",
-   "name": "W.I.T.C.H.",
-   "key": "w-i-t-c-h",
+   "id": "bumbershoot-2026:sextile",
+   "name": "Sextile",
+   "key": "sextile",
    "performers": [
-    "w-i-t-c-h"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sextile"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:muckleshoot-canoe-family",
+   "name": "Muckleshoot Canoe Family",
+   "key": "muckleshoot-canoe-family",
+   "performers": [
+    "muckleshoot-canoe-family"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:racing-mount-pleasant",
+   "name": "Racing Mount Pleasant",
+   "key": "racing-mount-pleasant",
+   "performers": [
+    "racing-mount-pleasant"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:atarashii-gakko",
+   "name": "Atarashii Gakko!",
+   "key": "atarashii-gakko",
+   "performers": [
+    "atarashii-gakko"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:de-la-soul",
+   "name": "De La Soul",
+   "key": "de-la-soul",
+   "performers": [
+    "de-la-soul"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:orville-peck",
+   "name": "Orville Peck",
+   "key": "orville-peck",
+   "performers": [
+    "orville-peck"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:death-cab-for-cutie",
+   "name": "Death Cab for Cutie",
+   "key": "death-cab-for-cutie",
+   "performers": [
+    "death-cab-for-cutie"
    ]
   },
   {
@@ -442,63 +295,46 @@
    "key": "takuya-nakamura",
    "performers": [
     "takuya-nakamura"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "bumbershoot-2026:daughters-of-venus",
-   "name": "Daughters of Venus",
-   "key": "daughters-of-venus",
+   "id": "bumbershoot-2026:w-i-t-c-h",
+   "name": "W.I.T.C.H.",
+   "key": "w-i-t-c-h",
    "performers": [
-    "daughters-of-venus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "w-i-t-c-h"
    ]
   },
   {
-   "id": "bumbershoot-2026:lucha-luna",
-   "name": "Lucha Luna",
-   "key": "lucha-luna",
+   "id": "bumbershoot-2026:goldie-boutilier",
+   "name": "Goldie Boutilier",
+   "key": "goldie-boutilier",
    "performers": [
-    "lucha-luna"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "goldie-boutilier"
    ]
   },
   {
-   "id": "bumbershoot-2026:hannah-duckworth",
-   "name": "Hannah Duckworth",
-   "key": "hannah-duckworth",
+   "id": "bumbershoot-2026:noname",
+   "name": "Noname",
+   "key": "noname",
    "performers": [
-    "hannah-duckworth"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "noname"
    ]
   },
   {
-   "id": "bumbershoot-2026:morgan-paris-lanza",
-   "name": "Morgan Paris Lanza",
-   "key": "morgan-paris-lanza",
+   "id": "bumbershoot-2026:sudan-archives",
+   "name": "Sudan Archives",
+   "key": "sudan-archives",
    "performers": [
-    "morgan-paris-lanza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sudan-archives"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:tokimonsta",
+   "name": "TOKiMONSTA",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
    ]
   },
   {
@@ -507,37 +343,441 @@
    "key": "american-flats",
    "performers": [
     "american-flats"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:midpak",
+   "name": "Midpak",
+   "key": "midpak",
+   "performers": [
+    "midpak"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:hannah-duckworth",
+   "name": "Hannah Duckworth",
+   "key": "hannah-duckworth",
+   "performers": [
+    "hannah-duckworth"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:morgan-paris-lanza",
+   "name": "Morgan Paris Lanza",
+   "key": "morgan-paris-lanza",
+   "performers": [
+    "morgan-paris-lanza"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:lucha-luna",
+   "name": "Lucha Luna",
+   "key": "lucha-luna",
+   "performers": [
+    "lucha-luna"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:daughters-of-venus",
+   "name": "Daughters of Venus",
+   "key": "daughters-of-venus",
+   "performers": [
+    "daughters-of-venus"
+   ]
+  },
+  {
+   "id": "bumbershoot-2026:suzzallo",
+   "name": "Suzzallo",
+   "key": "suzzallo",
+   "performers": [
+    "suzzallo"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bumbershoot-2026:d1:fisher:1320:hard-maybe",
+   "artistId": "bumbershoot-2026:hard-maybe",
+   "day": 1,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "13:20",
+   "end": "13:50"
+  },
+  {
+   "id": "bumbershoot-2026:d1:fisher:1420:travis-thompson",
+   "artistId": "bumbershoot-2026:travis-thompson",
+   "day": 1,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "14:20",
+   "end": "14:50"
+  },
+  {
+   "id": "bumbershoot-2026:d1:fisher:1515:pixel-grip",
+   "artistId": "bumbershoot-2026:pixel-grip",
+   "day": 1,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "bumbershoot-2026:d1:fisher:1615:die-spitz",
+   "artistId": "bumbershoot-2026:die-spitz",
+   "day": 1,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2026:d1:fisher:1730:joey-valence-and-brae",
+   "artistId": "bumbershoot-2026:joey-valence-and-brae",
+   "day": 1,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "bumbershoot-2026:d1:fisher:1845:lucy-dacus",
+   "artistId": "bumbershoot-2026:lucy-dacus",
+   "day": 1,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "bumbershoot-2026:d1:fisher:2015:blood-orange",
+   "artistId": "bumbershoot-2026:blood-orange",
+   "day": 1,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "bumbershoot-2026:d1:fisher:2215:turnstile",
+   "artistId": "bumbershoot-2026:turnstile",
+   "day": 1,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "bumbershoot-2026:d1:mural:1400:xcomm",
+   "artistId": "bumbershoot-2026:xcomm",
+   "day": 1,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "14:00",
+   "end": "14:30"
+  },
+  {
+   "id": "bumbershoot-2026:d1:mural:1450:cain-culto",
+   "artistId": "bumbershoot-2026:cain-culto",
+   "day": 1,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "14:50",
+   "end": "15:20"
+  },
+  {
+   "id": "bumbershoot-2026:d1:mural:1550:silvana-estrada",
+   "artistId": "bumbershoot-2026:silvana-estrada",
+   "day": 1,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "15:50",
+   "end": "16:35"
+  },
+  {
+   "id": "bumbershoot-2026:d1:mural:1700:peaches",
+   "artistId": "bumbershoot-2026:peaches",
+   "day": 1,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "bumbershoot-2026:d1:mural:1815:bikini-kill",
+   "artistId": "bumbershoot-2026:bikini-kill",
+   "day": 1,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "bumbershoot-2026:d1:mural:1945:molchat-doma",
+   "artistId": "bumbershoot-2026:molchat-doma",
+   "day": 1,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "bumbershoot-2026:d1:mural:2130:mofiyah",
+   "artistId": "bumbershoot-2026:mofiyah",
+   "day": 1,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "21:30",
+   "end": "21:55"
+  },
+  {
+   "id": "bumbershoot-2026:d1:mural:2200:chase-and-status",
+   "artistId": "bumbershoot-2026:chase-and-status",
+   "day": 1,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "bumbershoot-2026:d1:upper-courtyard:1430:meat-hair",
+   "artistId": "bumbershoot-2026:meat-hair",
+   "day": 1,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "bumbershoot-2026:d1:upper-courtyard:1530:bexley",
+   "artistId": "bumbershoot-2026:bexley",
+   "day": 1,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "bumbershoot-2026:d1:upper-courtyard:1630:aryana-leon",
+   "artistId": "bumbershoot-2026:aryana-leon",
+   "day": 1,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2026:d1:upper-courtyard:1740:juliet-daniel",
+   "artistId": "bumbershoot-2026:juliet-daniel",
+   "day": 1,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "17:40",
+   "end": "18:10"
+  },
+  {
+   "id": "bumbershoot-2026:d1:upper-courtyard:1850:anthers",
+   "artistId": "bumbershoot-2026:anthers",
+   "day": 1,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "18:50",
+   "end": "19:20"
+  },
+  {
+   "id": "bumbershoot-2026:d1:upper-courtyard:1955:sera-cahoone",
+   "artistId": "bumbershoot-2026:sera-cahoone",
+   "day": 1,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "19:55",
+   "end": "20:40"
+  },
+  {
+   "id": "bumbershoot-2026:d1:upper-courtyard:2140:oble-reed",
+   "artistId": "bumbershoot-2026:oble-reed",
+   "day": 1,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:1320:noire-svlon",
+   "artistId": "bumbershoot-2026:noire-svlon",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "13:20",
+   "end": "13:50"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:1420:pawpaw-rod",
+   "artistId": "bumbershoot-2026:pawpaw-rod",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "14:20",
+   "end": "14:50"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:1515:sextile",
+   "artistId": "bumbershoot-2026:sextile",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:1610:muckleshoot-canoe-family",
+   "artistId": "bumbershoot-2026:muckleshoot-canoe-family",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "16:10",
+   "end": "16:20"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:1625:racing-mount-pleasant",
+   "artistId": "bumbershoot-2026:racing-mount-pleasant",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "16:25",
+   "end": "17:05"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:1735:atarashii-gakko",
+   "artistId": "bumbershoot-2026:atarashii-gakko",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "17:35",
+   "end": "18:15"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:1845:de-la-soul",
+   "artistId": "bumbershoot-2026:de-la-soul",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:2015:orville-peck",
+   "artistId": "bumbershoot-2026:orville-peck",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "bumbershoot-2026:d2:fisher:2215:death-cab-for-cutie",
+   "artistId": "bumbershoot-2026:death-cab-for-cutie",
+   "day": 2,
+   "stageId": "bumbershoot-2026:fisher",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "bumbershoot-2026:d2:mural:1400:takuya-nakamura",
+   "artistId": "bumbershoot-2026:takuya-nakamura",
+   "day": 2,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "14:00",
+   "end": "15:15"
+  },
+  {
+   "id": "bumbershoot-2026:d2:mural:1545:w-i-t-c-h",
+   "artistId": "bumbershoot-2026:w-i-t-c-h",
+   "day": 2,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "bumbershoot-2026:d2:mural:1700:goldie-boutilier",
+   "artistId": "bumbershoot-2026:goldie-boutilier",
+   "day": 2,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "bumbershoot-2026:d2:mural:1815:noname",
+   "artistId": "bumbershoot-2026:noname",
+   "day": 2,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "bumbershoot-2026:d2:mural:1945:sudan-archives",
+   "artistId": "bumbershoot-2026:sudan-archives",
+   "day": 2,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "bumbershoot-2026:d2:mural:2130:tokimonsta",
+   "artistId": "bumbershoot-2026:tokimonsta",
+   "day": 2,
+   "stageId": "bumbershoot-2026:mural",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "bumbershoot-2026:d2:upper-courtyard:1430:american-flats",
+   "artistId": "bumbershoot-2026:american-flats",
+   "day": 2,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "bumbershoot-2026:d2:upper-courtyard:1530:midpak",
+   "artistId": "bumbershoot-2026:midpak",
+   "day": 2,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "bumbershoot-2026:d2:upper-courtyard:1630:hannah-duckworth",
+   "artistId": "bumbershoot-2026:hannah-duckworth",
+   "day": 2,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2026:d2:upper-courtyard:1740:morgan-paris-lanza",
+   "artistId": "bumbershoot-2026:morgan-paris-lanza",
+   "day": 2,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "17:40",
+   "end": "18:10"
+  },
+  {
+   "id": "bumbershoot-2026:d2:upper-courtyard:1850:lucha-luna",
+   "artistId": "bumbershoot-2026:lucha-luna",
+   "day": 2,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "18:50",
+   "end": "19:20"
+  },
+  {
+   "id": "bumbershoot-2026:d2:upper-courtyard:1955:daughters-of-venus",
+   "artistId": "bumbershoot-2026:daughters-of-venus",
+   "day": 2,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "19:55",
+   "end": "20:40"
+  },
+  {
+   "id": "bumbershoot-2026:d2:upper-courtyard:2140:suzzallo",
+   "artistId": "bumbershoot-2026:suzzallo",
+   "day": 2,
+   "stageId": "bumbershoot-2026:upper-courtyard",
+   "start": "21:40",
+   "end": "22:40"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "kiro7.com",
-   "url": "https://www.kiro7.com/news/local/bumbershoot-announces-2026-music-lineup/6DOE7QFBINDHLEYUS72E2KWBOY/",
-   "title": "Bumbershoot announces 2026 music lineup",
-   "publisher": "KIRO 7 News",
-   "published": "2026-03-31",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/bumbershoot26/",
+   "title": "Bumbershoot 2026 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2026-09-01",
+   "fetchedAt": "2026-12-04",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "d4e6a9cb066ccc25825914866c63f6482423d9c6e5a15323ceb6e1a323b64d6b",
-   "bytes": 1629
+   "sha256": "f3f8b3e1bb2146e45f1a1130f91b52486fe4170b8869ff30be4d19e7cf0b692d",
+   "bytes": 8076
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.kiro7.com/news/local/bumbershoot-announces-2026-music-lineup/6DOE7QFBINDHLEYUS72E2KWBOY/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "d4e6a9cb066ccc25825914866c63f6482423d9c6e5a15323ceb6e1a323b64d6b"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/bumbershoot26/",
+    "fetchedAt": "2026-12-04",
+    "sha256": "f3f8b3e1bb2146e45f1a1130f91b52486fe4170b8869ff30be4d19e7cf0b692d"
    }
   ]
  }

@@ -151,12 +151,20 @@
     "year": 2026,
     "timezone": "Africa/Johannesburg",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-04-25",
         "Saturday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Sunday 26th April",
+          "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+        }
+      ]
+    }
   }
 }

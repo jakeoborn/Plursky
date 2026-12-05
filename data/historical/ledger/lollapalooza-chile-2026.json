@@ -1,25 +1,24 @@
 {
   "id": "lollapalooza-chile-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "t13.cl",
-    "url": "https://www.t13.cl/noticia/espectaculos/los-horarios-del-lollapalooza-chile-2026-dia-fecha-todos-conciertos-21-2-2026",
-    "title": "Los horarios del Lollapalooza Chile 2026: Día y fecha de TODOS los conciertos",
-    "publisher": "T13",
-    "published": "2026-03-14",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "be00dd3beba4c30a46c47b566a4834a9a3164f4b5783114432528a44d205b6f9",
-    "bytes": 4159
+    "site": "festtimetable.com",
+    "url": "https://festtimetable.com/es-ES/events/lollapalooza-chile-2026",
+    "title": "Lollapalooza Chile 2026｜Cartel, Horario y Mapa",
+    "publisher": "FestTimetable (festtimetable.com)",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "b87e64da19b7d9c528683c1d9e320895f8b3b819c21297a62bc1ae60bb8117e3",
+    "bytes": 36773
   },
   "printed": {
     "days": {
-      "1": "Viernes 13 de marzo",
-      "2": "Sábado 14 de marzo",
-      "3": "Domingo 15 de marzo"
+      "1": "vie., 13 de mar",
+      "2": "sáb., 14 de mar",
+      "3": "dom., 15 de mar"
     }
   },
   "datesFrom": {
@@ -31,11 +30,19 @@
     "evidence": "https://www.latercera.com/culto/noticia/un-balance-de-lollapalooza-2026-entre-shows-memorables-y-caoticos-accesos/",
     "published": "2026-03-16"
   },
-  "note": "A Chilean TV network's day-by-day list of the set times released on 18 February 2026, printed without stages; despite its title it misses several billed acts (for example Doechii on Friday and Turnstile, Djo and Katseye on Saturday), and it includes the Kidzapalooza children's stage.",
+  "note": "No Clashfinder for Lollapalooza Chile 2026 (list searches 'lollapalooza', 'lolla', 'chile'); the official site lollapaloozacl.com now shows 2027 and its 2026 timetable was published as images. Press articles split the schedule per day (LOS40, MusicArtes) or give no stages (T13), so this third-party timetable listing was used: one page with all 99 sets, stage and start time, over 3 days and 6 stages (incl. Kidzapalooza). It prints start times only, so end is blank. It reflects the official schedule of 18 Feb; LOS40 reported that on Sunday 15 March 14 sets on Perry's and Alternative were moved 15-30 minutes on the day, which this listing does not show. One name is cut short as printed ('Face' = Facebrooklyn).",
   "verified": {
-    "billings": 89,
-    "inSourceText": true
+    "billings": 98,
+    "inSourceText": true,
+    "sets": 99
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "CENCO MALLS STAGE",
+    "PERRY'S BY CENCO MALLS STAGE",
+    "ALTERNATIVE STAGE",
+    "LOTUS STAGE",
+    "BANCO DE CHILE STAGE",
+    "KIDZAPALOOZA STAGE"
+  ],
   "dropped": []
 }

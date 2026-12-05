@@ -1,23 +1,31 @@
 {
   "id": "time-warp-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mannheim24.de",
-    "url": "https://www.mannheim24.de/mannheim/maimarkthalle-gelaende-time-warp-techno-house-besucher-rnv-infos-termin-floors-94210139.html",
-    "title": "Time Warp 2026 in Mannheim – alle Infos zum Mega-Event",
-    "publisher": "MANNHEIM24",
-    "published": "2026-03-19",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/timewarpgermany2026/",
+    "title": "Timewarp Germany 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-04-13",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "fec565955bc19bfa170c0d512089d63c3cccee9d80cafcf7131cb0128e1d4d25",
-    "bytes": 2514
+    "sha256": "216b92e86567005d5e3a7b74892608b240e6194fe6decebe899dc5e05b089250",
+    "bytes": 3897
   },
   "printed": {
-    "days": {
-      "1": "Samstag (21. März)"
+    "title": "Timewarp Germany 2026",
+    "days": [
+      "Saturday 21st March"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "843203fe814d90bd41e50dd9f307e563a24081c512d9e89c8dac019904caea7b",
+      "sets": 37,
+      "timezone": "Europe/Berlin"
     }
   },
   "datesFrom": {
@@ -29,13 +37,14 @@
     "evidence": "https://www.presseportal.de/blaulicht/pm/14915/6241830",
     "published": "2026-03-23"
   },
-  "note": "A Mannheim local news site listing the lineup floor by floor two days before the one-night event (Saturday evening into Sunday afternoon); later changes are not shown, and some names are spelled as the site printed them (Marron, Ogazon, Cloe Caillet).",
+  "note": "37 sets on 5 floors (Floor 1-5), all under 'Saturday 21st March'. WARNING: this Clashfinder uses 12-hour times (its timefmt is g:ia) and the am/pm suffix does not survive in the markdown, so source.txt prints e.g. '11:30 - 1:30Vintage Culture'. Each floor's list is chronological from the evening: per the page's raw HTML timestamps the first set starts 19:30 CET Saturday 21 March and the night runs through Sunday morning, last set starting 11:00 and ending 14:00 CET Sunday 22 March. A parser must add 12 h to evening times and roll past midnight; after-midnight sets belong to the edition's one night (day 1). Only 2026 Clashfinder found; edit date 2026-04-13 is after the event. Name typos as printed (e.g. 'Nina Kravitz').",
   "emptyDays": [
     "2026-03-22"
   ],
   "verified": {
     "billings": 37,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 37
   },
   "stageOrder": [
     "Floor 1",

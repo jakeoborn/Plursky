@@ -1,25 +1,33 @@
 {
   "id": "edc-mexico-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "marca.com",
-    "url": "https://www.marca.com/mx/trending/musica/2026/02/19/6997296646163fce2e8b45bc.html",
-    "title": "EDC México 2026 Lineup: Esta será la cartelera completa por día para el Electric Daisy Carnival en CDMX",
-    "publisher": "MARCA MX",
-    "published": "2026-02-19",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "4d03e9c61972d96b8924139b95953e96f88caab51c03ada3440b0c61f43e1ce0",
-    "bytes": 4143
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/edcmx26/",
+    "title": "EDC Mexico 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-06-17",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "4e6646fc8e5378c1978fbc6dc134970989c5dfa079d585e511cc932134329a77",
+    "bytes": 10048
   },
   "printed": {
-    "days": {
-      "1": "Viernes 20 de febrero 2026",
-      "2": "Sábado 21 de febrero 2026",
-      "3": "Domingo 22 de febrero 2026"
+    "title": "EDC Mexico 2026",
+    "days": [
+      "Friday 20th February",
+      "Saturday 21st February",
+      "Sunday 22nd February"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "c44f8581a14f2f40ba28740539fc6a11d6c38ac9d33d2b646615f6759947a6b3",
+      "sets": 255,
+      "timezone": "America/Mexico_City"
     }
   },
   "datesFrom": {
@@ -31,11 +39,25 @@
     "evidence": "https://www.facebook.com/EDMIdentity/posts/following-its-largest-edition-to-date-edc-mexico-will-return-to-aut%C3%B3dromo-herman/1572467824879823/",
     "published": ""
   },
-  "note": "MARCA MX article published the day before the festival that prints the official lineup by day; its Friday and Saturday lists look complete, but its Sunday list stops alphabetically at Infected Mushroom, so the later Sunday acts are missing and the edition is marked partial; later changes are not shown.",
+  "note": "Only EDC Mexico 2026 Clashfinder found (edcmx26, by O4O8, edited after the festival). 255 sets over 3 days. Clashfinder lists 12 stage rows: NeonGARDEN and StereoBLOOM are split by host (Time Warp / Factory 93; Interstellar / Insomniac Records / Dreamstates), so the physical stages are fewer (about 9), plus BoomboxARTCAR.",
   "verified": {
-    "billings": 167,
-    "inSourceText": true
+    "billings": 252,
+    "inSourceText": true,
+    "sets": 255
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "KineticFIELD (Hosted by Dos Equis)",
+    "CircuitGROUNDS (Hosted by Dos Equis)",
+    "NeonGARDEN (Hosted by Time Warp)",
+    "WasteLAND (Hosted by Basscon & Bassrush)",
+    "StereoBLOOM (Hosted by Interstellar)",
+    "BionicJUNGLE",
+    "Dos Equis STAGE",
+    "Buho Stage",
+    "BoomboxARTCAR",
+    "NeonGARDEN (Hosted by Factory 93)",
+    "StereoBLOOM (Hosted by Insomniac Records)",
+    "StereoBLOOM (Hosted by Dreamstates)"
+  ],
   "dropped": []
 }

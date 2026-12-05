@@ -1,26 +1,28 @@
 {
   "id": "bottlerock-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "pressdemocrat.com",
-    "url": "https://www.pressdemocrat.com/2026/01/15/bottlerock-music-fest-announces-daily-lineup-single-ticket-sales/",
-    "title": "BottleRock Napa Valley announces daily lineup, single ticket sales",
-    "publisher": "The Press Democrat",
-    "published": "2026-01-15",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/br2026/",
+    "title": "BottleRock 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-05-22",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "abd136b6b7da71a0ad9ecac84225684bc367e05f6fbb2a15e25a4ac1a8bbc623",
-    "bytes": 3188
+    "sha256": "c2da6cf20f59b9831159381c1e0d454a9cf9198c6d11d070e8aa6bd4d375f23c",
+    "bytes": 8169
   },
   "printed": {
-    "days": {
-      "1": "Friday, May 22",
-      "2": "Saturday, May 23",
-      "3": "Sunday, May 24"
-    }
+    "title": "BottleRock 2026",
+    "days": [
+      "Friday 22nd May",
+      "Saturday 23rd May",
+      "Sunday 24th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,414 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-04T05:11:56Z rev 1383690942"
   },
-  "note": "A Santa Rosa newspaper printing the daily lineup as announced on 15 January 2026, without stages; later changes are not shown, the three Silent Disco DJ billings are left out, and the culinary stage is not included.",
+  "note": "Only Clashfinder version for 2026 (br2026, by mtlapointe, made and last edited on day 1, 22 May). 154 sets on 9 stages over 3 days, including non-music stages (Williams Sonoma Culinary Stage, Silent Disco by Allianz, Roller Rink, VIP Village Stage, Backstage by United) that a reviewer may want to exclude.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "DJ Umami",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "14:30",
+      "end": "15:00",
+      "billing": "The Pasta Queen, George Kittle, Kyle Juszczyk, George Kontos, Jacoby Shaddix",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Chef Aaron May, Teddy Swims, Jimmy Butler, Jon Bellion",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "17:30",
+      "end": "18:00",
+      "billing": "Chef Emeril Lagasse, Chef EJ Lagasse, Lil Wayne, Chelsea Handler",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "19:30",
+      "end": "20:00",
+      "billing": "Chef Andrew Zimmern, Rev Run, Ken Griffey Jr., Justine Simmons",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "DJ Umami",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "14:15",
+      "end": "14:45",
+      "billing": "Chef Morimoto, Chef Philip Tessier, Chef Eddie Chavez, Phil Rosenthal, Fred Armisen, John Stamos, Adam Devine",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "15:45",
+      "end": "16:15",
+      "billing": "Chef Nyesha Arrington, Busta Rhymes",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "17:15",
+      "end": "17:45",
+      "billing": "Chef José Andrés, Dave Grohl",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "19:00",
+      "end": "19:30",
+      "billing": "Chef QCP, DJ Pauly D, Gary Dell'Abate, Brock Bowers",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "DJ Umami",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "14:30",
+      "end": "15:00",
+      "billing": "Antoni Porowski, Gavin Rossdale, Hilary Knight",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Chef Evan Funke, Ashley Graham, BigXthaPlug",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "17:45",
+      "end": "18:15",
+      "billing": "Chef Bryan Voltaggio, Chef Michael Voltaggio, Vanessa Hudgens, The Backstreet Boys",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Williams Sonoma Culinary Stage",
+      "start": "19:15",
+      "end": "19:45",
+      "billing": "Chef Curtis Stone, Ludacris",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    }
+  ],
   "verified": {
-    "billings": 78,
-    "inSourceText": true
+    "billings": 108,
+    "inSourceText": true,
+    "sets": 139
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Prudential Stage",
+    "T-Mobile Stage",
+    "HelloFresh Stage",
+    "NorthBay Health Stage",
+    "VIP Village Stage",
+    "Backstage by United",
+    "Silent Disco by Allianz",
+    "Roller Rink"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "DJ Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "12:30",
+      "end": "14:00",
+      "billing": "DJ ELDE",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "14:15",
+      "end": "16:00",
+      "billing": "Gary Gold",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "DJ Ajax",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "ECTO",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "DJ Jason Lede",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "17:30",
+      "end": "19:00",
+      "billing": "MPHD",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Crackerjack DJs",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco by Allianz",
+      "start": "19:00",
+      "end": "20:30",
+      "billing": "DJ Tyme",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Puma Thurman",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "12:30",
+      "end": "14:15",
+      "billing": "Deckard",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "14:15",
+      "end": "16:00",
+      "billing": "8Ball",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "Zack Darling",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "ShOOey",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "DJ Icon",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "17:30",
+      "end": "19:00",
+      "billing": "Yuka Yu",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Corrine",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco by Allianz",
+      "start": "19:00",
+      "end": "20:30",
+      "billing": "EVA",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Puma Thurman",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "12:30",
+      "end": "14:15",
+      "billing": "America Rose",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "14:15",
+      "end": "16:00",
+      "billing": "Zeb Tek",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "Jesse Cruz",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Melodic Napa Valley",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Don Gordo",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "17:30",
+      "end": "19:00",
+      "billing": "GMZ",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "DJ Logic",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco by Allianz",
+      "start": "19:00",
+      "end": "20:30",
+      "billing": "Kevvy Kev",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

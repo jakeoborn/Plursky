@@ -28,15 +28,24 @@
 // An act printed two ways that read as one name (Sven Väth / Sven Vath) is
 // kept under its first spelling; the ledger lists the other (`spellings`).
 //
-// Writes data/historical/sheets/<id>.lineup.tsv and data/historical/ledger/<id>.json.
+// A set-time edition (method unofficial_schedule, unofficial.mjs) is read the
+// same way from <cache>/schedule/<id>/, keeping each set's printed start and
+// end: Clashfinder's times as printed, or rows.tsv's `start` and `end`
+// columns (24-hour, festival-local; a set after midnight keeps the night it
+// belongs to, as the source lists it). A blank end is a set printed with only
+// a start (openEnd), never an invented one.
+//
+// Writes data/historical/sheets/<id>.lineup.tsv (a lineup) or
+// data/historical/sheets/<id>.tsv (a schedule, plus its line in
+// expected-counts.json), and data/historical/ledger/<id>.json.
 
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { EDITIONS } from "./editions.mjs";
+import { EDITIONS, dropReason } from "./editions.mjs";
 import { sha256 } from "./wayback.mjs";
 import { censusRow, CENSUS } from "./extract-creamfields.mjs";
-import { METHOD, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, censusRun } from "./unofficial.mjs";
+import { METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, clashfinderTimes, localHHMM, censusRun } from "./unofficial.mjs";
 import { slug } from "./lib.mjs";
 
 const readSheet = file => {
@@ -59,7 +68,7 @@ function cancelledDays(id, ed, run) {
     if (!/^https:\/\/[^/\s]+\/\S*$/.test(s.url || "") || !s.title || !s.publisher || !/^\d{4}-\d{2}-\d{2}$/.test(s.published || "") || !/^\d{4}-\d{2}-\d{2}$/.test(s.fetchedAt || ""))
       throw new Error(`${id}: cancelled day ${c.date} needs a source with an https url, title, publisher, published and fetchedAt`);
     if (s.published < c.date) throw new Error(`${id}: cancelled day ${c.date}: the source was published ${s.published}, before the day`);
-    const file = join(readSource(id).dir, `cancelled-${c.date}.txt`);
+    const file = join(readSource(id, ed.method).dir, `cancelled-${c.date}.txt`);
     if (!existsSync(file)) throw new Error(`${id}: cancelled day ${c.date} needs the article saved as ${file}`);
     const text = readFileSync(file, "utf8");
     if (!c.quote || !billedIn(text, c.quote)) throw new Error(`${id}: cancelled day ${c.date}: the quote is not in the saved article`);
@@ -83,8 +92,9 @@ function everyDay(id, rows, run, cancelled, kept) {
 export function extract(id) {
   const ed = EDITIONS[id];
   if (!ed) throw new Error(`unknown edition ${id}`);
-  if (ed.method !== METHOD) throw new Error(`${id} is registered as ${ed.method}, not ${METHOD}`);
-  const { meta, text, dir } = readSource(id);
+  if (!UNOFFICIAL_METHODS.includes(ed.method)) throw new Error(`${id} is registered as ${ed.method}, not ${UNOFFICIAL_METHODS.join(" or ")}`);
+  const timed = ed.method === SCHEDULE_METHOD;
+  const { meta, text, dir } = readSource(id, ed.method);
   const cen = censusRow(ed.festivalId, ed.year);
   if (!cen || !["occurred", "scheduled_unverified", "partly_canceled"].includes(cen.lifecycle) || !cen.dates) throw new Error(`${id}: the census has no dated ${ed.year} run for ${ed.festivalId}`);
   const { dates: run, labels, weekends } = censusRun(cen);
@@ -103,44 +113,128 @@ export function extract(id) {
   if (weekends > 1 && JSON.stringify(ed.dayLabels || []) !== JSON.stringify(want)) throw new Error(`${id}: the census run has ${weekends} weekends, so the registry's dayLabels must be ${JSON.stringify(want)}`);
   if (weekends <= 1 && ed.dayLabels) throw new Error(`${id}: dayLabels are only for a festival held over several weekends`);
   const source = { kind: meta.kind, site: hostOf(meta.url), url: meta.url, title: meta.title, ...(meta.publisher && { publisher: meta.publisher }),
-    ...(meta.published && { published: meta.published }), fetchedAt: meta.fetchedAt, fetchedVia: meta.fetchedVia, scope: meta.scope,
+    ...(meta.published && { published: meta.published }), ...(timed && meta.editDate && { edited: meta.editDate }), fetchedAt: meta.fetchedAt, fetchedVia: meta.fetchedVia, scope: meta.scope,
     sha256: sha256(Buffer.from(text, "utf8")), bytes: Buffer.byteLength(text, "utf8") };
   const bad = sourceProblems(source, id);
+  // A timetable that misses stages or days the festival had would claim a
+  // complete schedule it does not have.
+  if (timed && source.scope !== "full") bad.push(`${id}: a ${source.scope} timetable cannot make a schedule; keep its lineup`);
+  if (!timed && source.kind === "festival_site") bad.push(`${id}: the festival's own site is read for a lineup from its archived captures, not as an unofficial source`);
+  if (timed && !SCHEDULE_KINDS.includes(source.kind)) bad.push(`${id}: a ${source.kind} source is not trusted for set times (${SCHEDULE_KINDS.join(", ")} only)`);
   if (bad.length) throw new Error(bad.join("\n"));
+  const HHMM = /^([01]\d|2[0-3]):[0-5]\d$/;
+  // A timetable prints a set's time against its billing, stage or day
+  // ("18:00 - 18:30Niva", "sáb., 14 de mar13:00"): the checks read them apart.
+  const readable = timed || meta.format === "clashfinder" ? text.replace(/(\d{1,2}:\d{2})/g, " $1 ") : text;
+  // A listing app prints a tag against the name ("KygoHeadliner",
+  // "PADRE GUILHERMEElectronic"); a schedule's billing may also be read with
+  // such a join split, never instead of the text as printed.
+  const unjoined = timed && meta.format === "rows" ? readable.replace(/(\p{Ll})(\p{Lu})/gu, "$1 $2").replace(/(\p{Lu})(\p{Lu}\p{Ll})/gu, "$1 $2") : readable;
+  const inText = s => billedIn(readable, s) || billedIn(unjoined, s);
 
   let rows, stageOrder = [], printed;
+  const outside = [];
   if (meta.format === "clashfinder") {
     if (source.site !== "clashfinder.com" || !/^https:\/\/clashfinder\.com\/m\/[\w-]+\/$/.test(source.url)) throw new Error(`${id}: a Clashfinder source must be a line-up view (clashfinder.com/m/<event>/)`);
     const page = parseClashfinder(text);
     if (!page.title.includes(String(ed.year)) && !page.title.includes(`'${String(ed.year).slice(2)}`)) throw new Error(`${id}: the timetable's title "${page.title}" does not name ${ed.year}`);
     rows = [];
     printed = { title: page.title, days: page.days.map(d => d.heading) };
+    // A 12-hour view: each set's time is its own timestamp in the saved page
+    // (source.html, the same fetch), read in the festival's time zone. It is
+    // matched by its printed time and name, must fall on the night of the
+    // day it is printed under, and must agree with the printed hour and minute.
+    let clock = null, times = null;
+    if (page.twelveHour) {
+      if (!timed) throw new Error(`${id}: a 12-hour timetable is only read for its set times`);
+      const hf = join(dir, "source.html");
+      if (!existsSync(hf)) throw new Error(`${id}: the timetable prints 12-hour times with no am or pm; save the page's HTML from the same fetch as ${hf}`);
+      times = clashfinderTimes(readFileSync(hf, "utf8"));
+      const n = page.days.reduce((x, d) => x + d.stages.reduce((y, st) => y + st.acts.length, 0), 0);
+      if (times.length !== n) throw new Error(`${id}: source.html has ${times.length} timed sets, the text ${n}`);
+      clock = { file: "source.html", sha256: sha256(readFileSync(hf)), sets: n, timezone: ed.timezone };
+    }
+    const hm = t => { const [h, m] = t.split(":").map(Number); return `${h % 12}:${m}`; };
+    // A set belongs to a day's night when it starts that day, or the next
+    // morning before the edition's rollover hour (the hour the build and the
+    // validator use to place a set after midnight on the night before).
+    const dateIn = ms => new Intl.DateTimeFormat("en-CA", { timeZone: ed.timezone }).format(new Date(ms));
+    const nextDay = d => new Date(Date.parse(d + "T12:00:00Z") + 864e5).toISOString().slice(0, 10);
+    const onNight = (ms, d) => dateIn(ms) === d || (dateIn(ms) === nextDay(d) && +localHHMM(ms, ed.timezone).slice(0, 2) < (ed.rolloverHour ?? 6));
+    const toClock = (a, day) => {
+      const hits = times.filter(t => !t.used && t.printed === `${a.start} - ${a.end}` && slug(t.act) === slug(a.act) && onNight(t.start, dates[day - 1]));
+      if (hits.length !== 1) throw new Error(`${id}: "${a.start} - ${a.end} ${a.act}" on ${dates[day - 1]} matches ${hits.length} timestamps in source.html`);
+      const t = hits[0]; t.used = true;
+      const start = localHHMM(t.start, ed.timezone), end = localHHMM(t.end, ed.timezone);
+      if (hm(start) !== hm(a.start) || hm(end) !== hm(a.end)) throw new Error(`${id}: ${a.act}: the page's timestamp reads ${start}-${end}, not ${a.start}-${a.end} on a 12-hour clock`);
+      return { start, end };
+    };
+    printed.clock = clock ? "12-hour, times read from the page's own timestamps" : "24-hour";
+    if (clock) printed.timesFrom = clock;
+    // A day printed outside the edition's dates (a warm-up night, a city
+    // party before the site opens, a second weekend kept on its own page) is
+    // left out only when the registry's exclude.days names its heading and
+    // why; every set on it is listed in the ledger.
+    const offDays = timed ? (ed.exclude?.days || []) : [];
+    for (const o of offDays) {
+      if (!o.heading || !o.why) throw new Error(`${id}: each exclude.days entry needs a heading and a why`);
+      if (!page.days.some(d => d.heading === o.heading)) throw new Error(`${id}: excluded day "${o.heading}" is not printed in the timetable`);
+      if (clashfinderDay(o.heading, dates)) throw new Error(`${id}: excluded day "${o.heading}" is one of the edition's dates`);
+    }
     for (const d of page.days) {
       const day = clashfinderDay(d.heading, dates);
+      const off = offDays.find(o => o.heading === d.heading);
+      if (off) { for (const s of d.stages) for (const a of s.acts) outside.push({ day: d.heading, stage: s.name, start: a.start, end: a.end, billing: a.act, why: off.why }); continue; }
       if (!day) { if (d.stages.some(s => s.acts.length)) throw new Error(`${id}: day "${d.heading}" is not one of the edition's dates (${dates.join(", ")})`); continue; }
       for (const s of d.stages) {
         if (s.acts.length && !stageOrder.includes(s.name)) stageOrder.push(s.name);
-        for (const a of s.acts) rows.push({ artist: a.act, day, stage: s.name });
+        for (const a of s.acts) rows.push({ artist: a.act, day, stage: s.name, ...(timed && (times ? toClock(a, day) : { start: a.start, end: a.end })) });
       }
     }
     everyDay(id, rows, dates, cancelled, kept);
   } else if (meta.format === "rows") {
     const file = join(dir, "rows.tsv");
     if (!existsSync(file)) throw new Error(`${id}: format rows needs ${file}`);
-    rows = readSheet(file).map(r => ({ artist: (r.artist || "").trim(), day: r.day ? +r.day : "", stage: (r.stage || "").trim() }));
+    rows = readSheet(file).map(r => ({ artist: (r.artist || "").trim(), day: r.day ? +r.day : "", stage: (r.stage || "").trim(),
+      ...(timed && { start: (r.start || "").trim(), end: (r.end || "").trim() }) }));
     for (const r of rows) {
       if (!r.artist) throw new Error(`${id}: a row has no artist`);
+      if (timed) {
+        if (r.day === "" || !r.stage) throw new Error(`${id}: ${r.artist}: a set needs its day and stage`);
+        if (!HHMM.test(r.start)) throw new Error(`${id}: ${r.artist}: start "${r.start}" is not a 24-hour HH:MM`);
+        if (r.end && !HHMM.test(r.end)) throw new Error(`${id}: ${r.artist}: end "${r.end}" is not a 24-hour HH:MM`);
+      }
       if (r.day !== "" && !(Number.isInteger(r.day) && r.day >= 1 && r.day <= dates.length)) throw new Error(`${id}: ${r.artist} is on day ${r.day}, the edition has ${dates.length}`);
-      if (r.day !== "" && !billedIn(text, meta.days?.[r.day] || "\u0000")) throw new Error(`${id}: day ${r.day} has no printed name in the source (source.json days)`);
-      if (r.stage && !billedIn(text, r.stage)) throw new Error(`${id}: stage "${r.stage}" is not in the source text`);
+      if (r.day !== "" && !billedIn(readable, meta.days?.[r.day] || "\u0000")) throw new Error(`${id}: day ${r.day} has no printed name in the source (source.json days)`);
+      if (r.stage && !inText(r.stage)) throw new Error(`${id}: stage "${r.stage}" is not in the source text`);
       if (r.stage && !stageOrder.includes(r.stage)) stageOrder.push(r.stage);
     }
     printed = { days: meta.days || null };
     if (!ed.undated) everyDay(id, rows, dates, cancelled, kept);
     if (ed.undated && rows.some(r => r.day !== "")) throw new Error(`${id}: undated, but a row carries a day`);
   } else throw new Error(`${id}: unknown source format "${meta.format}"`);
+  if (timed && ed.undated) throw new Error(`${id}: a schedule cannot be undated`);
+  // A fan timetable lists more than the music: classes, games, a silent
+  // disco's channels, a stage of activities. The registry's `exclude` names
+  // each such stage and billing, with why; each must be printed in the
+  // source, and every row it removes is listed in the ledger. A row whose
+  // billing has no letter or digit ("." on an empty slot) is no billing, and
+  // "[TBA]" names no performer.
+  const excluded = [...outside];
+  if (timed) {
+    const ex = ed.exclude || {};
+    if ((ex.stages?.length || ex.billings?.length) && !ex.why) throw new Error(`${id}: exclude needs a why`);
+    for (const st of ex.stages || []) if (!rows.some(r => r.stage === st)) throw new Error(`${id}: excluded stage "${st}" is not in the source`);
+    for (const b of ex.billings || []) if (!rows.some(r => r.artist === b)) throw new Error(`${id}: excluded billing "${b}" is not in the source`);
+    rows = rows.filter(r => {
+      const why = !/[\p{L}\p{N}]/u.test(r.artist) ? "no billing printed" : /^\W*(tba|tbc|tbd)\W*$/i.test(r.artist) ? "no performer was billed" : (ex.stages || []).includes(r.stage) || (ex.billings || []).includes(r.artist) ? ex.why : null;
+      if (why) excluded.push({ day: r.day, stage: r.stage, start: r.start, end: r.end || null, billing: r.artist, why });
+      return !why;
+    });
+  }
 
-  const missing = rows.filter(r => !billedIn(text, r.artist));
+  if (timed) everyDay(id, rows, dates, cancelled, kept);
+  const missing = rows.filter(r => !inText(r.artist));
   if (missing.length) throw new Error(`${id}: not in the source text: ${[...new Set(missing.map(r => r.artist))].join("; ")}`);
   if (!rows.length) throw new Error(`${id}: no rows`);
   // One spelling per name: the first the source prints.
@@ -161,28 +255,65 @@ export function extract(id) {
   const emptyDays = ed.undated ? [] : run.filter(d => !kept.includes(d) && !cancelled.some(c => c.date === d));
   // One row per billing, day and stage, in source order.
   const seen = new Set();
-  rows = rows.filter(r => { const k = `${r.day}|${r.stage}|${r.artist}`; return !seen.has(k) && seen.add(k); });
+  rows = rows.filter(r => { const k = `${r.day}|${r.stage}|${timed ? r.start + "|" : ""}${r.artist}`; return !seen.has(k) && seen.add(k); });
   // A stage that played only on a cancelled day is not part of the edition.
   stageOrder = stageOrder.filter(s => rows.some(r => r.stage === s));
 
-  const ledger = { id, method: METHOD, format: meta.format, source, printed,
+  const ledger = { id, method: ed.method, format: meta.format, source, printed,
     datesFrom: { census: CENSUS, family: cen.family, year: ed.year, lifecycle: cen.lifecycle, dates: cen.dates, evidence: cen.evidence_url, published: cen.published },
     ...(meta.note && { note: meta.note }),
     ...(cancelled.length && { cancelledDays: cancelled }),
     ...(emptyDays.length && { emptyDays }),
     ...(Object.keys(spellings).length && { spellings }),
-    verified: { billings: new Set(rows.map(r => r.artist)).size, inSourceText: true },
+    ...(excluded.length && { excluded }),
+    verified: { billings: new Set(rows.map(r => r.artist)).size, inSourceText: true, ...(timed && { sets: rows.length }) },
     stageOrder };
   return { ledger, rows };
 }
 
+// The expected-counts line of a schedule: stages kept, sets kept and printed
+// rows dropped per day (editions.mjs drop rules), as build-editions keeps them.
+export function scheduleCounts(rows, days) {
+  const kept = rows.filter(r => !dropReason(r.artist, r.stage));
+  return { stages: new Set(kept.map(r => r.stage)).size,
+    setsPerDay: Array.from({ length: days }, (_, i) => kept.filter(r => r.day === i + 1).length),
+    droppedPerDay: Array.from({ length: days }, (_, i) => rows.filter(r => r.day === i + 1 && dropReason(r.artist, r.stage)).length) };
+}
+
+function lockCounts(file, id, c, relock) {
+  const line = ` ${JSON.stringify(id)}: { "stages": ${c.stages}, "setsPerDay": [${c.setsPerDay.join(", ")}], "droppedPerDay": [${c.droppedPerDay.join(", ")}] }`;
+  const lines = readFileSync(file, "utf8").replace(/\n$/, "").split("\n");
+  const at = lines.findIndex(l => l.startsWith(` ${JSON.stringify(id)}:`));
+  // A locked line changes only on --relock, after the source was re-reviewed:
+  // a re-fetched timetable that lost sets must fail here, not relock quietly.
+  if (at >= 0 && lines[at].trim().replace(/,$/, "") !== line.trim() && !relock) throw new Error(`${id}: the counts differ from expected-counts.json (${lines[at].trim()} → ${line.trim()}); re-review the source, then rerun with --relock`);
+  if (at >= 0) lines[at] = line + (lines[at].trimEnd().endsWith(",") ? "," : "");
+  else {
+    const close = lines.length - 1;
+    if (lines[close] !== "}") throw new Error("expected-counts.json does not end with a closing brace");
+    lines[close - 1] = lines[close - 1].replace(/,?$/, ",");
+    lines.splice(close, 0, line);
+  }
+  const out = lines.join("\n") + "\n";
+  JSON.parse(out);
+  writeFileSync(file, out);
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const id = process.argv[2];
-  if (!id) { console.error("usage: extract-unofficial-lineup.mjs <edition-id>"); process.exit(2); }
+  if (!id || id.startsWith("-")) { console.error("usage: extract-unofficial-lineup.mjs <edition-id> [--relock]"); process.exit(2); }
   const { ledger, rows } = extract(id);
   const H = p => join(ROOT, "data/historical", p);
   mkdirSync(H("sheets"), { recursive: true }); mkdirSync(H("ledger"), { recursive: true });
-  writeFileSync(H(`sheets/${id}.lineup.tsv`), ["artist\tday\tstage", ...rows.map(r => `${r.artist}\t${r.day}\t${r.stage}`)].join("\n") + "\n");
-  writeFileSync(H(`ledger/${id}.json`), JSON.stringify(ledger, null, 2) + "\n");
-  console.log(`${id}: ${ledger.verified.billings} acts, ${rows.length} billings, ${ledger.stageOrder.length} stages, from ${ledger.source.site}`);
+  if (EDITIONS[id].method === SCHEDULE_METHOD) {
+    writeFileSync(H(`sheets/${id}.tsv`), ["day\tstage\tstart\tend\tartist\topenEnd", ...rows.map(r => `${r.day}\t${r.stage}\t${r.start}\t${r.end}\t${r.artist}\t${r.end ? "" : "1"}`)].join("\n") + "\n");
+    const c = scheduleCounts(rows, EDITIONS[id].dates.length);
+    lockCounts(H("expected-counts.json"), id, c, process.argv.includes("--relock"));
+    writeFileSync(H(`ledger/${id}.json`), JSON.stringify(ledger, null, 2) + "\n");
+    console.log(`${id}: ${ledger.verified.billings} acts, ${rows.length} sets, ${ledger.stageOrder.length} stages, from ${ledger.source.site} · sets/day ${c.setsPerDay.join(",")} · dropped/day ${c.droppedPerDay.join(",")}`);
+  } else {
+    writeFileSync(H(`sheets/${id}.lineup.tsv`), ["artist\tday\tstage", ...rows.map(r => `${r.artist}\t${r.day}\t${r.stage}`)].join("\n") + "\n");
+    writeFileSync(H(`ledger/${id}.json`), JSON.stringify(ledger, null, 2) + "\n");
+    console.log(`${id}: ${ledger.verified.billings} acts, ${rows.length} billings, ${ledger.stageOrder.length} stages, from ${ledger.source.site}`);
+  }
 }

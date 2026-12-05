@@ -1,25 +1,24 @@
 {
   "id": "bass-canyon-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "thefestivalbabes.com",
-    "url": "https://thefestivalbabes.com/bass-canyon-2026-three-days-of-bass-community-gorge-magic/",
-    "title": "Bass Canyon 2026: Three Days of Bass, Community & Gorge Magic",
-    "publisher": "The Festival Babes",
-    "published": "2026-08-21",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "187119fe9f5a3cf97a932b34a9d64212f670ddb214283e63c2e4ea6fe0cb9b1d",
-    "bytes": 1248
+    "site": "lineupscout.com",
+    "url": "https://lineupscout.com/bass-canyon/2026",
+    "title": "Bass Canyon 2026 Lineup: who played, all 88 acts",
+    "publisher": "LineupScout",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "037735a5aa406dc3840b4389234f249c9b0aafeb471bf81875cd297f9a1439c6",
+    "bytes": 67908
   },
   "printed": {
     "days": {
-      "1": "Friday",
-      "2": "Saturday",
-      "3": "Sunday"
+      "1": "Friday, August 14",
+      "2": "Saturday, August 15",
+      "3": "Sunday, August 16"
     }
   },
   "datesFrom": {
@@ -31,11 +30,16 @@
     "evidence": "https://www.gcj.news/drug-death-arrests-bus-collision-linked-to-concert-weekend/",
     "published": "2026-08-17"
   },
-  "note": "The Festival Babes' recap, published the week after the festival, names only the headline sets of each day; the rest of the lineup is not shown.",
+  "note": "No Clashfinder for 2026 (only basscanyon2021). Official basscanyon.com/lineup prints no times (set times were only in the festival app). LineupScout is a third-party listing (page says updated 2026-12-01): 88 sets, 3 stages (Canyon, Hilltop, Starlight), start times only, no end times. CAUTION: Festival Dust (festivaldust.com/festivals/bass-canyon-2026-georgewa/set-times) prints Day 1 only and disagrees on several Friday times (e.g. Vaski, Capochino); headliner times agree (Excision 11:40 PM, NGHTMRE 9:30, Sullivan King 10:30, Virtual Riot 8:30). Treat times as unverified. In rows.tsv, artist names have markdown link syntax removed, so 9 names (e.g. Brainrack B2B Wiley, Excision B2B Slander, Mersiv (Sunset Set)) appear in source.txt only with [..](url) link markup inside them.",
   "verified": {
-    "billings": 10,
-    "inSourceText": true
+    "billings": 88,
+    "inSourceText": true,
+    "sets": 88
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Hilltop",
+    "Canyon",
+    "Starlight"
+  ],
   "dropped": []
 }

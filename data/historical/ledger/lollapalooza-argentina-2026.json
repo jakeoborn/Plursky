@@ -1,25 +1,25 @@
 {
   "id": "lollapalooza-argentina-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "infobae.com",
-    "url": "https://www.infobae.com/teleshow/2026/02/19/todo-el-line-up-de-lollapalooza-argentina-2026-cuando-tocan-sabrina-carpenter-tyler-the-creator-y-chappell-roan/",
-    "title": "Todo el line up de Lollapalooza Argentina 2026: cuándo tocan Sabrina Carpenter, Tyler, The Creator y Chappell Roan",
-    "publisher": "Infobae",
+    "site": "clarin.com",
+    "url": "https://www.clarin.com/espectaculos/lollapalooza-argentina-2026-confirmaron-horarios-grilla-completa-13-14-15-marzo_0_vgNyERDy15.html",
+    "title": "Lollapalooza 2026: se confirmaron los horarios y la grilla del 13, 14 Y 15 de marzo",
+    "publisher": "Clarín",
     "published": "2026-02-19",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "3e4240054a8b9ac932a48f0139cd4aaf87e9858e4b7acff38e10225e6a4a829b",
-    "bytes": 9066
+    "sha256": "7753a9625d8b8833c6e97b517a45c0fa5dbd5669a4cf1a7fa26099c7eb91cb20",
+    "bytes": 30104
   },
   "printed": {
     "days": {
-      "1": "Viernes",
-      "2": "Sábado",
-      "3": "Domingo"
+      "1": "Viernes 13 de marzo - día 1",
+      "2": "Sábado 14 de marzo - día 2",
+      "3": "Domingo 15 de marzo - día 3"
     }
   },
   "datesFrom": {
@@ -31,16 +31,18 @@
     "evidence": "https://billboard.ar/shows/lollapalooza-argentina-de-sabrina-carpenter-y-chappell-roan-a-tyler-the-creator-y-turnstile/",
     "published": "2026-03-16"
   },
-  "note": "Infobae's stage-by-stage grid of the lineup by day as released on 19 February 2026; later changes are not shown, a few names are spelled as Infobae printed them (Hamid for Hamdi), and the Kidzapalooza children's stage is left out.",
+  "note": "No Clashfinder for Lollapalooza Argentina 2026 (list searches 'lollapalooza', 'lolla', 'argentina'). Clarín printed the official grid announced 19 Feb (pre-festival): 91 sets on 5 stages (FLOW, Samsung, Alternative, Perry’s, Kidzapalooza) over 3 days, with start and end. Names kept as printed, e.g. 'Rize' (RIIZE), 'Timó' (TIMØ), 'Zell' (Zeil per other outlets). Ámbito's prose puts Peggy Gou at 22:30; Clarín's grid says 23:30-01:00. Day-of changes, if any, are not reflected.",
   "verified": {
-    "billings": 72,
-    "inSourceText": true
+    "billings": 89,
+    "inSourceText": true,
+    "sets": 91
   },
   "stageOrder": [
-    "Flow Stage",
-    "Samsung Stage",
-    "Alternative Stage",
-    "Perry’s Stage"
+    "Escenario FLOW",
+    "Escenario Samsung",
+    "Escenario Alternative",
+    "Escenario Perry’s",
+    "Kidzapalooza"
   ],
   "dropped": []
 }

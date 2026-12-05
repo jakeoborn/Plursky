@@ -1,25 +1,27 @@
 {
   "id": "lollapalooza-india-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "firstpost.com",
-    "url": "https://www.firstpost.com/entertainment/lollapalooza-india-2026-dates-artists-venue-tickets-travel-info-and-all-details-13970504.html",
-    "title": "Lollapalooza India 2026: Dates, artists, venue, tickets, travel info and all details",
-    "publisher": "Firstpost",
-    "published": "2026-01-20",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lollaindia26/",
+    "title": "Lollapalooza India 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-01-12",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d74c88272d335bb129083cc6fe8285fc582aeffe972d4f26641c664f37ecd470",
-    "bytes": 2214
+    "sha256": "1ab2c0b8b9deaa62ca36441bc24b7ab4bc999db0d7984e646b75894752ae2063",
+    "bytes": 4184
   },
   "printed": {
-    "days": {
-      "1": "Day 1 lineup:",
-      "2": "Day 2 lineup:"
-    }
+    "title": "Lollapalooza India 2026",
+    "days": [
+      "Saturday 24th January",
+      "Sunday 25th January"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,17 @@
     "evidence": "https://www.reflectionsofdarkness.com/festivals/24236-live-review-lollapalooza-india-mumbai-2026",
     "published": "2026-01-29"
   },
-  "note": "Firstpost's festival guide printing the day-wise lineup four days before the festival, without stages; later changes are not shown, and the act it prints split as Sunflower, Tape Machine (elsewhere billed as one act) is left out rather than listed as two.",
+  "note": "Only Lollapalooza India 2026 Clashfinder (lollaindia26, by Mondo-kun). Last edited 2026-01-12, twelve days before the festival, so later changes would not show. 41 sets on 4 stages over 2 days (Sat 24 and Sun 25 January).",
   "verified": {
-    "billings": 40,
-    "inSourceText": true
+    "billings": 41,
+    "inSourceText": true,
+    "sets": 41
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Corona Sunsets Stage",
+    "Keep Walking Stage",
+    "NEXA Stage",
+    "Perry's x H&M Stage"
+  ],
   "dropped": []
 }

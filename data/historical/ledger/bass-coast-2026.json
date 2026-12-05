@@ -1,25 +1,29 @@
 {
   "id": "bass-coast-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/bass-coast-2026",
-    "title": "Bass Coast 2026 Lineup - Jul 10 - 12, 2026",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/bc26/",
+    "title": "Bass Coast 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-07-08",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "bd18f381d5cc33e52854b5afe7b45960f8c83b6642e05bec2ea81168a2dffaf2",
-    "bytes": 2321
+    "sha256": "4e04c40581a48544a8080fae6ebc879f64b0ae726a665d7a27641326b919e70b",
+    "bytes": 9925
   },
   "printed": {
-    "days": {
-      "1": "Jul 10, 2026",
-      "2": "Jul 11, 2026",
-      "3": "Jul 12, 2026"
-    }
+    "title": "Bass Coast 2026",
+    "days": [
+      "Friday 10th July",
+      "Saturday 11th July",
+      "Sunday 12th July",
+      "Thursday 9th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,14 +34,137 @@
     "evidence": "https://exclaim.ca/music/article/special-request-bass-coast-concert-review",
     "published": "2026-07-14"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date (none under the closing Monday, July 13); the page carries no publication date, its lineup matches the full roster announced on 2 April 2026, and later changes are not shown.",
+  "note": "Only Clashfinder found for Bass Coast 2026 (bc26). Last edited 2026-07-08, two days before the festival, with full times (likely entered from the published schedule); not updated during or after, so late changes may be missing. 213 sets on 7 stages, Thu 9 (early arrival, 14 sets) to Sun 12 July.",
   "emptyDays": [
     "2026-07-13"
   ],
+  "excluded": [
+    {
+      "day": "Thursday 9th July",
+      "stage": "SLOWTEMPO",
+      "start": "10:00",
+      "end": "11:15",
+      "billing": "Movement Healing",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SLOWTEMPO",
+      "start": "11:15",
+      "end": "12:45",
+      "billing": "ConfiDance",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SLOWTEMPO",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "The Power of Observation: Discover Nature with iNaturalist 1",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SLOWTEMPO",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "Seed Stewardship & Sharing",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SLOWTEMPO",
+      "start": "15:30",
+      "end": "16:30",
+      "billing": "Drug Noise",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SLOWTEMPO",
+      "start": "16:45",
+      "end": "18:15",
+      "billing": "Creative Neuroplasticity: Rewiring the Brain",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SLOWTEMPO",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "To Strike the Heart and Stay: Poetics for Integration",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SOMEWHERE",
+      "start": "15:00",
+      "end": "16:30",
+      "billing": "Xtine",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SOMEWHERE",
+      "start": "16:30",
+      "end": "18:00",
+      "billing": "The JROD Annual Arm Wrestling Championship",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SOMEWHERE",
+      "start": "18:00",
+      "end": "18:30",
+      "billing": "Crystal Precious (Host)",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SOMEWHERE",
+      "start": "18:00",
+      "end": "20:00",
+      "billing": "Jon Delerious",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SOMEWHERE",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Donna Dada",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SOMEWHERE",
+      "start": "21:00",
+      "end": "22:30",
+      "billing": "Mat The Alien",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 9th July",
+      "stage": "SOMEWHERE",
+      "start": "22:30",
+      "end": "00:00",
+      "billing": "Bakey",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    }
+  ],
   "verified": {
-    "billings": 136,
-    "inSourceText": true
+    "billings": 180,
+    "inSourceText": true,
+    "sets": 199
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "GROUNDS",
+    "NOWHERE",
+    "PERFORMANCE",
+    "SLAY BAY",
+    "SLOWTEMPO",
+    "SOMEWHERE",
+    "THE CABIN"
+  ],
   "dropped": []
 }

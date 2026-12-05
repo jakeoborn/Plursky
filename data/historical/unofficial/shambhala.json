@@ -165,8 +165,7 @@
     "year": 2026,
     "timezone": "America/Vancouver",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-07-24",
@@ -184,6 +183,30 @@
         "2026-07-27",
         "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Tuesday 21st July",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Wednesday 22nd July",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Thursday 23rd July",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        }
+      ],
+      "stages": [
+        "Circle Garden Theatre",
+        "Culture Canopy",
+        "Sunburst Canopy",
+        "Nook's Hideaway",
+        "Live Creation"
+      ],
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    }
   }
 }

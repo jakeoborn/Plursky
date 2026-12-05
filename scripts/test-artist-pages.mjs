@@ -70,7 +70,7 @@ function checkPage(k, html) {
     if (/"sameAs"/.test(s)) out.push(`${k}: sameAs with no links ledger`);
     if (/"offers"/.test(s)) out.push(`${k}: offers in JSON-LD`);
   }
-  if (/people saw|you've seen|attended|clips?\b/i.test(text)) out.push(`${k}: personal or popularity copy`);
+  if (/people saw|you've seen|attended|\bclips?\b/i.test(text)) out.push(`${k}: personal or popularity copy`);
   // The intro's edition count is a claim: it must equal the data's distinct past editions.
   const m = text.match(/is billed at (\d+) past festival editions? in Plursky's records/);
   if (m) {

@@ -1,26 +1,28 @@
 {
   "id": "awakenings-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "festivalinfo.nl",
-    "url": "https://www.festivalinfo.nl/news/58132/Awakenings-kondigt-volledige-lineup-aan-met-o-a-I-Hate-Models-Dax-J-en-Nico-Moreno/",
-    "title": "Awakenings kondigt volledige lineup aan met o.a I Hate Models, Dax J en Nico Moreno",
-    "publisher": "Festivalinfo",
-    "published": "2026-01-27",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "8178f84fc3e4211b1b4305b7455e4ec61edb5a7a06f8b0b1243b4ca9a7afdd53",
-    "bytes": 3066
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/awakenings26/",
+    "title": "Awakenings Summer Festival 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-07-08",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "94b9389551b654b2ba6145c31ea6ca143aa8f753340e4c6e4d5a5de5adaffc3e",
+    "bytes": 7738
   },
   "printed": {
-    "days": {
-      "1": "Vrijdag",
-      "2": "Zaterdag",
-      "3": "Zondag"
-    }
+    "title": "Awakenings Summer Festival 2026",
+    "days": [
+      "Friday 10th July",
+      "Saturday 11th July",
+      "Sunday 12th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,25 @@
     "evidence": "https://www.ad.nl/show/awakenings-beleeft-grootste-editie-ooit-met-119-000-bezoekers~aaa419f42/",
     "published": "2026-07-13"
   },
-  "note": "A Dutch festival-site news item listing the lineup by day as announced on 27 January 2026; it prints back-to-back pairs as separate names, leaves out some acts that later appeared on the festival's timetable (for example most of Friday's Area C), and its separately printed camping night program is not included.",
+  "note": "158 sets on 12 stage headings over Fri 10 (41), Sat 11 (62), Sun 12 (55) July. Area S appears under two headings (hosted by Ubuntu / hosted by Collective Riot); 'Area N (Camping After)', 'Stëlz Boat' and 'Area Bar Le Duc' are side areas. Only Clashfinder version of the summer festival found (Upclose and ADE 2026 are separate events). Last edited 2026-07-08, two days before the festival.",
   "verified": {
-    "billings": 130,
-    "inSourceText": true
+    "billings": 153,
+    "inSourceText": true,
+    "sets": 158
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Area V",
+    "Area B",
+    "Area A",
+    "Area X",
+    "Area C",
+    "Area H",
+    "Area Bar Le Duc",
+    "Area N (Camping After)",
+    "Area Y",
+    "Area S (Hosted By Ubuntu)",
+    "Stëlz Boat",
+    "Area S (Hosted By Collective Riot)"
+  ],
   "dropped": []
 }

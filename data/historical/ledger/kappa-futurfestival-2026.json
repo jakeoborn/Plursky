@@ -1,26 +1,28 @@
 {
   "id": "kappa-futurfestival-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "torinotoday.it",
-    "url": "https://www.torinotoday.it/eventi/guida-kappa-futurfestival-2026-parco-dora-mezzi-lineup-mangiare.html",
-    "title": "Via al Kappa FuturFestival 2026 fino al 5 luglio: da Skrillex a Charlotte De Witte, oltre 100 artisti per tre giorni di musica elettronica | La guida",
-    "publisher": "TorinoToday",
-    "published": "2026-07-03",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/kappafuturfestival2026/",
+    "title": "Kappa Futur Festival 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-06-18",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "1647cd4fcbc82e8aea61c2d1a26845f8b7ade71ceed3090ca934079f533a19df",
-    "bytes": 3365
+    "sha256": "0a244745f622a68459c5b74f9168df23ad17191ff3401dca56d0fce9276688ab",
+    "bytes": 7124
   },
   "printed": {
-    "days": {
-      "1": "Venerdì 3 luglio",
-      "2": "Sabato 4 luglio",
-      "3": "Domenica 5 luglio"
-    }
+    "title": "Kappa Futur Festival 2026",
+    "days": [
+      "Friday 3rd July",
+      "Saturday 4th July",
+      "Sunday 5th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,22 @@
     "evidence": "https://askanews.it/2026/07/06/si-e-chiuso-con-successo-a-torino-il-kappa-futurfestival/",
     "published": "2026-07-06"
   },
-  "note": "TorinoToday's festival-day guide printing the complete lineup split by day, published on the opening day (3 July 2026); later changes are not shown. Text saved from the article's intro and lineup section.",
+  "note": "Only Kappa FuturFestival 2026 Clashfinder (kappafuturfestival2026, by O4O8). Last edited 2026-06-18, two weeks before the festival, so day-of changes would not show. 123 sets over 3 days (3-5 July). Clashfinder lists 9 stage rows; Voyager and Nova are split by host (Shout!; Ear\\Wax; Gou Talk by Peggy Gou), so the physical stages are 6 (Futur, Solar, Voyager, Nova, Kosmo, Lab).",
   "verified": {
-    "billings": 101,
-    "inSourceText": true
+    "billings": 116,
+    "inSourceText": true,
+    "sets": 123
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Futur",
+    "Solar",
+    "Voyager (Takeover by Shout!)",
+    "Nova",
+    "Kosmo",
+    "Lab",
+    "Voyager",
+    "Nova (Hosted By Ear\\Wax)",
+    "Nova (Hosted By Gou Talk by Peggy Gou)"
+  ],
   "dropped": []
 }

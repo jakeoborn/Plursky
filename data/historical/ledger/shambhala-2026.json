@@ -1,22 +1,32 @@
 {
   "id": "shambhala-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmmaniac.com",
-    "url": "https://edmmaniac.com/festival-report-card-shambhala-music-festival-2026/",
-    "title": "Festival Report Card: Shambhala Music Festival 2026",
-    "publisher": "EDM Maniac",
-    "published": "2026-08-07",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "cde920c7a6ba26aa6142bd2dca1468f7413a8045966358997083e5e1ef0a759c",
-    "bytes": 7690
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/smf2026/",
+    "title": "Shambhala Music Festival 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-08-05",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "28d0ede89350de41fc06ac35adc4379fea5a33a3b194c6bed7706e6612aa848b",
+    "bytes": 16312
   },
   "printed": {
-    "days": null
+    "title": "Shambhala Music Festival 2026",
+    "days": [
+      "Thursday 23rd July",
+      "Friday 24th July",
+      "Saturday 25th July",
+      "Sunday 26th July",
+      "Tuesday 21st July",
+      "Wednesday 22nd July",
+      "Monday 27th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,18 +37,1252 @@
     "evidence": "https://rcmp.ca/en/bc/bchp/news/2026/08/4355598",
     "published": "2026-08-04"
   },
-  "note": "EDM Maniac's review, published two weeks after the festival, names the sets it describes stage by stage but gives a day for only a few, so the edition is undated; Shambhala's resident DJs it names without a stage are listed with none, and a B2B it prints with a misspelt name (\"The Brother’s Macklovitch\") is left out. The rest of the lineup is not shown.",
+  "note": "Only Clashfinder found for Shambhala 2026 (smf2026). 412 sets on 13 stages. Grid runs Tue 21 to Mon 27 July: Tue/Wed are early workshops at Circle Garden Theatre etc.; music sets mostly Thu 23 to Sun 26 night. Edition dates given were 07-24..27, but the grid shows a full Thursday 23 July (AMP and other stages) - check edition start date.",
+  "excluded": [
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "VCTRE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Boynothome",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "S2",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Two Girls One Laptop",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "SkiiTour",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "AHEE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "AMP Live",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Comisar",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "20:30",
+      "end": "21:00",
+      "billing": "DEFIED",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Richard Finger",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "EAZYBAKED",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Wicked Lester",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Craze",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "AMP",
+      "start": "01:00",
+      "end": "02:30",
+      "billing": "Longwalkshortdock",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Circle Garden Theatre",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Scavenger Hunt with SMF Games Hosts",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Circle Garden Theatre",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Stranger Squad Games",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Circle Garden Theatre",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Ash Bubblez",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Circle Garden Theatre",
+      "start": "23:15",
+      "end": "01:15",
+      "billing": "Salty Circus LED Stage Performance",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Culture Canopy",
+      "start": "14:30",
+      "end": "16:30",
+      "billing": "Wook Will Clothing Swap Meetup",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Culture Canopy",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Kandi Meetup",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Live Creation",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Paint By number",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Live Creation",
+      "start": "15:00",
+      "end": "19:00",
+      "billing": "Mini Memory book making at the Wishing Tree",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Live Creation",
+      "start": "21:00",
+      "end": "05:00",
+      "billing": "Andrew Hatlen Project",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Live Creation",
+      "start": "21:30",
+      "end": "05:00",
+      "billing": "Lumen Drift",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Jaq & Sasaki",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "13:00",
+      "end": "14:30",
+      "billing": "Hoola",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "HA HA",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "Bitchin’",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Foxy Moron",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Flipout & Junk",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "SonReal",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "21:30",
+      "end": "23:00",
+      "billing": "Shawna (KMLN)",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Galen",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Living Room",
+      "start": "00:30",
+      "end": "02:30",
+      "billing": "Phil Hartnoll (Orbital)",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Nook's Hideaway",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Tibetan Bowl Sound Journey",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Nook's Hideaway",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "The Embodied Raver",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Nook's Hideaway",
+      "start": "22:00",
+      "end": "00:00",
+      "billing": "Cymatics - Live Analog Projection",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Nook's Hideaway",
+      "start": "23:55",
+      "end": "02:00",
+      "billing": "Light Pirate - Projection",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Chris Corkal",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Edward Lane",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "KÖL",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Cerdin",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "LAW",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "17:00",
+      "end": "18:15",
+      "billing": "Average Citizens",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "18:15",
+      "end": "19:30",
+      "billing": "Prayer Handz",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Case of the Mondays",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "20:30",
+      "end": "21:30",
+      "billing": "Ben Fox",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "21:30",
+      "end": "22:45",
+      "billing": "N2N",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "22:45",
+      "end": "00:00",
+      "billing": "Soup",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "00:00",
+      "end": "01:15",
+      "billing": "Jon Casey",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Pagoda",
+      "start": "01:15",
+      "end": "02:30",
+      "billing": "Crankdat",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "5 Elements Yoga",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Parachute Games",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Paint Night With Kelsie",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Mare Bear",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "Darren Regan",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Casmalia",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Raine",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "20:30",
+      "end": "21:30",
+      "billing": "LuxuryUS",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "MVPZ",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "22:30",
+      "end": "23:30",
+      "billing": "INC.LINE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "23:30",
+      "end": "00:30",
+      "billing": "K+Lab",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "00:30",
+      "end": "01:30",
+      "billing": "El Papachango",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Riverside",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Coka Cobra",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Sunburst Canopy",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Morning Yoga",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Sunburst Canopy",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Unlock Your Shine",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Sunburst Canopy",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Foundations of Acroyoga (Beginner)",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Sunburst Canopy",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Evening Laughter Yoga with Raquel",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 23rd July",
+      "stage": "Sunburst Canopy",
+      "start": "21:00",
+      "end": "00:00",
+      "billing": "LED Flow Jam station",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Circle Garden Theatre",
+      "start": "16:00",
+      "end": "20:00",
+      "billing": "Karaoke Roulette",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Circle Garden Theatre",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Wordplay Workshop",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Culture Canopy",
+      "start": "14:00",
+      "end": "17:00",
+      "billing": "Wire Wrapping with Wizards",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Culture Canopy",
+      "start": "18:00",
+      "end": "19:30",
+      "billing": "Kandi Meetup",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Culture Canopy",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Paint Night with Kelsie",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Live Creation",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Paint-By-Number",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Live Creation",
+      "start": "15:00",
+      "end": "19:00",
+      "billing": "Mini Memory Book Making at the Wishing Tree",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Nook's Hideaway",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Tibetan Bowl Sound Journey",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Sunburst Canopy",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Morning Yoga",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Sunburst Canopy",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Unlock Your Shine",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Sunburst Canopy",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Dance-Off with SMF Games Hosts",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Sunburst Canopy",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Giant Twister",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 21st July",
+      "stage": "Sunburst Canopy",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Evening Yoga with Raquel",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Circle Garden Theatre",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Ridiculous Party Games",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Circle Garden Theatre",
+      "start": "15:00",
+      "end": "17:00",
+      "billing": "Farmily Feud",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Circle Garden Theatre",
+      "start": "17:30",
+      "end": "21:00",
+      "billing": "Farmily Open Mic",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Culture Canopy",
+      "start": "14:00",
+      "end": "17:00",
+      "billing": "Wire Wrapping with Wizards",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Culture Canopy",
+      "start": "17:30",
+      "end": "19:30",
+      "billing": "Make Juggling balls and Learn to Juggle them",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Live Creation",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Paint By Number",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Live Creation",
+      "start": "15:00",
+      "end": "19:00",
+      "billing": "Mini Memory book making at the Wishing Tree",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Live Creation",
+      "start": "16:30",
+      "end": "20:30",
+      "billing": "Salty Circus",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Live Creation",
+      "start": "21:15",
+      "end": "00:30",
+      "billing": "Psychedelic Selfie",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Nook's Hideaway",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Tibetan Bowl Sound Journey",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Nook's Hideaway",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "The Embodied Raver - Breathwork",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Nook's Hideaway",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Festie Bestie Communication",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Nook's Hideaway",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Chris Devious - Projection",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Sunburst Canopy",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "5 Elements Yoga",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Sunburst Canopy",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "Parachute Games",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Sunburst Canopy",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "String Theory Somatics",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Sunburst Canopy",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "Sunglasses Glow-up",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Sunburst Canopy",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "The Absurd Olympics",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 22nd July",
+      "stage": "Sunburst Canopy",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Plate Spinning",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": 1,
+      "stage": "Circle Garden Theatre",
+      "start": "11:30",
+      "end": "13:30",
+      "billing": "Art Walk - Meet at 11:30",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Circle Garden Theatre",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Giant Snakes & Ladders",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Circle Garden Theatre",
+      "start": "16:00",
+      "end": "18:00",
+      "billing": "Farmily Feud",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Culture Canopy",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "GIANT UNO Tournament",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Live Creation",
+      "start": "21:00",
+      "end": "05:00",
+      "billing": "Andrew Hatlen Project",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Live Creation",
+      "start": "21:30",
+      "end": "05:00",
+      "billing": "Lumen Drift",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Live Creation",
+      "start": "23:55",
+      "end": "03:00",
+      "billing": "Cymatics - Live Analog Projection",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Nook's Hideaway",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Chakra Sound Meditations",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Nook's Hideaway",
+      "start": "21:00",
+      "end": "23:55",
+      "billing": "Light Pirate From lo-fi to Ai, history of Psychedelic visuals",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Nook's Hideaway",
+      "start": "21:00",
+      "end": "00:00",
+      "billing": "Light Pirate, Projection",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Sunburst Canopy",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Restore For Ragers Yoga",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Sunburst Canopy",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Unlock Your Shine",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Sunburst Canopy",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Acro Yoga Elemental Flow (Intermediate)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Sunburst Canopy",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Contact Dance Jam",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Sunburst Canopy",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Sundown Yoga Flow with Georgia",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Circle Garden Theatre",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "Pride Parade Meetup at 1pm",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Circle Garden Theatre",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "Heifers & High Heels: A Barnyard Ball",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Circle Garden Theatre",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "Giant Twister",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Circle Garden Theatre",
+      "start": "18:30",
+      "end": "20:30",
+      "billing": "Salty Circus Sunset Stage Performance",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Circle Garden Theatre",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Ash Bubblez",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Culture Canopy",
+      "start": "14:30",
+      "end": "16:30",
+      "billing": "Wire Wrapping with Wizards",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Culture Canopy",
+      "start": "17:00",
+      "end": "19:00",
+      "billing": "Kandi Meetup",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Live Creation",
+      "start": "15:00",
+      "end": "19:00",
+      "billing": "Mini Memory Book Making at the Wishing Tree",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Live Creation",
+      "start": "21:00",
+      "end": "05:00",
+      "billing": "Lumen Drift",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Nook's Hideaway",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Chakra Sound Meditations",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Nook's Hideaway",
+      "start": "23:55",
+      "end": "04:00",
+      "billing": "Cymatics - Live Analog Projection",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Sunburst Canopy",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Morning Yoga Flow",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Sunburst Canopy",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Unlock Your Shine",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Sunburst Canopy",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Advance Acro (Circus-style)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Sunburst Canopy",
+      "start": "21:00",
+      "end": "00:00",
+      "billing": "LED Flow Jam Station",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Circle Garden Theatre",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Parachute Games",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Circle Garden Theatre",
+      "start": "15:30",
+      "end": "16:30",
+      "billing": "Scavenger Hunt",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Circle Garden Theatre",
+      "start": "16:30",
+      "end": "17:30",
+      "billing": "Plate Spinning",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Culture Canopy",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Morning Yoga",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Culture Canopy",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Intuitive Painting with Kelsie",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Culture Canopy",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Bingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Culture Canopy",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Kandi Meetup",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Culture Canopy",
+      "start": "17:00",
+      "end": "19:00",
+      "billing": "Kandi Meetup",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Live Creation",
+      "start": "09:00",
+      "end": "05:00",
+      "billing": "Lumen Drift",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Live Creation",
+      "start": "15:00",
+      "end": "18:00",
+      "billing": "Ash Bubblez",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Nook's Hideaway",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Chakra Sound Meditations",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Nook's Hideaway",
+      "start": "15:00",
+      "end": "16:30",
+      "billing": "Somatic Resourcing Meditation and Reiki",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Nook's Hideaway",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Light Pirate, Projection",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Nook's Hideaway",
+      "start": "23:00",
+      "end": "04:00",
+      "billing": "Cymatics - Live Analog Projection",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Sunburst Canopy",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Guided Acroyoga Jam",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Sunburst Canopy",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Bubble Party",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Sunburst Canopy",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Sundown Yoga Flow with Georgia",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Sunburst Canopy",
+      "start": "20:00",
+      "end": "00:00",
+      "billing": "LED Flow Jam Station",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    }
+  ],
   "verified": {
-    "billings": 87,
-    "inSourceText": true
+    "billings": 255,
+    "inSourceText": true,
+    "sets": 263
   },
   "stageOrder": [
     "AMP",
+    "Fractal Forest",
+    "Grove",
     "Living Room",
     "Pagoda",
-    "Fractal Forest",
+    "Riverside",
     "Village",
-    "Grove"
+    "Secret Garden"
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Village",
+      "start": "15:00",
+      "end": "20:30",
+      "billing": "Village Rinse Out Hosted by John Rolodex",
+      "category": "event-block",
+      "reason": "a curated event printed as one block (an event title with several acts and extras), not one billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Secret Garden",
+      "start": "11:00",
+      "end": "12:30",
+      "billing": "Mindful Moon Sound Healing",
+      "category": "activity",
+      "reason": "non-music programming (a class, workshop, talk, showcase or brand experience), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Grove",
+      "start": "22:00",
+      "end": "22:15",
+      "billing": "Circus Acts Insomniacs",
+      "category": "activity",
+      "reason": "non-music programming (a class, workshop, talk, showcase or brand experience), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Village",
+      "start": "17:00",
+      "end": "20:00",
+      "billing": "DNB Girls Takeover Hosted By Crystal Fresh",
+      "category": "event-block",
+      "reason": "a curated event printed as one block (an event title with several acts and extras), not one billed performance"
+    }
+  ]
 }
