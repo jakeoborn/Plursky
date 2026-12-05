@@ -33,7 +33,8 @@
   :root { color-scheme:dark;
           --paper:#151C1D; --paper-2:#1E2829; --paper-3:#273334; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF;
           --line:rgba(242,243,235,.15); --line-2:rgba(242,243,235,.25); --signal:#88D7C8; --on-signal:#152624;
-          --flare:#FFC545; --live:#3DF5A0; --fest:#e85d2e;
+          --flare:#FFC545; --live:#3DF5A0; --fest:#e85d2e; --coral:#FF6B4A;
+          --cream:#F1E8D6; --cream-ink:#1A1814; --cream-2:#4A453B;
           --bg:var(--paper); --panel:var(--paper-2); --muted:var(--text-2); --ember:var(--signal);
           --acc:var(--signal); --on-acc:var(--on-signal); --target:rgba(136,215,200,.14);
           --f-ui:Sora,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
@@ -51,13 +52,57 @@
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
   .top nav a.lnk:hover { color:var(--ink); }
-  .rule { height:3px; background:var(--fest); }
+  .rule { height:4px; background:linear-gradient(90deg, var(--fest) 0 46%, var(--flare) 46% 64%, var(--coral) 64% 82%, var(--signal) 82%); }
   .btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 16px; border-radius:4px; border:1px solid var(--line-2);
          color:var(--ink); text-decoration:none; font-weight:600; font-size:13px; white-space:nowrap; }
   .btn.primary { background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
   .btn.primary:hover { background:#A3E2D6; border-color:#A3E2D6; }
   /* hero */
-  .hero { position:relative; padding:28px 0 26px; background:radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--fest) 26%, transparent), transparent 60%); border-bottom:1px solid var(--line); }
+  .hero { position:relative; padding:20px 0 28px; border-bottom:1px solid var(--line); }
+  /* The poster: 1980s Japanese print, as Jake asked (2026-12-04). Cream
+     stock on a fine grid, a striped sun in the festival's colour, four
+     bands, the year set huge, the name run vertically, halftone in the
+     corner. Decoration only (aria-hidden); the words sit beside it. */
+  .poster { display:grid; grid-template-columns:1fr; background:var(--cream); color:var(--cream-ink); border-radius:6px; overflow:hidden;
+            background-image:linear-gradient(rgba(26,24,20,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(26,24,20,.07) 1px, transparent 1px);
+            background-size:24px 24px; box-shadow:6px 6px 0 var(--fest); margin-right:6px; }
+  .poster-art { position:relative; min-height:220px; overflow:hidden; border-bottom:2px solid var(--cream-ink); }
+  .poster-art .sun { position:absolute; width:190px; height:190px; right:18%; top:18px; border-radius:50%;
+                     background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 50%, var(--coral)));
+                     -webkit-mask:linear-gradient(#000 52%, transparent 52% 57%, #000 57% 65%, transparent 65% 71%, #000 71% 80%, transparent 80% 87%, #000 87%);
+                     mask:linear-gradient(#000 52%, transparent 52% 57%, #000 57% 65%, transparent 65% 71%, #000 71% 80%, transparent 80% 87%, #000 87%); }
+  .poster-art .bands { position:absolute; left:0; right:0; bottom:58px; display:grid; gap:4px; }
+  .poster-art .bands i { display:block; height:7px; }
+  .poster-art .bands i:nth-child(1) { background:var(--fest); }
+  .poster-art .bands i:nth-child(2) { background:var(--flare); }
+  .poster-art .bands i:nth-child(3) { background:var(--coral); }
+  .poster-art .bands i:nth-child(4) { background:#2F6F86; }
+  .poster-art .bigyear { position:absolute; left:14px; bottom:-10px; font-size:96px; font-weight:600; line-height:1; letter-spacing:-.05em;
+                         color:var(--cream-ink); text-shadow:4px 4px 0 var(--fest); font-variant-numeric:tabular-nums; }
+  .poster-art .vert { position:absolute; right:12px; top:14px; bottom:14px; writing-mode:vertical-rl; font-size:11px; font-weight:600; letter-spacing:.28em;
+                      text-transform:uppercase; color:var(--cream-ink); white-space:nowrap; overflow:hidden; }
+  .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
+                       background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
+                       -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  .poster-copy { padding:20px 18px 22px; }
+  .poster h1 { color:var(--cream-ink); }
+  .poster .meta, .poster .checked { color:var(--cream-2); }
+  .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
+  .poster .chip-live { background:var(--cream-ink); color:var(--cream); }
+  .poster .tag { color:var(--cream-ink); }
+  .poster .btn { border-color:var(--cream-ink); color:var(--cream-ink); }
+  .poster .btn.primary { background:var(--cream-ink); border-color:var(--cream-ink); color:var(--cream); }
+  .poster .btn.primary:hover { background:#3A352C; border-color:#3A352C; }
+  .poster a:focus-visible { outline-color:var(--cream-ink); }
+  .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
+  .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
+  @media (min-width:760px) {
+    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
+    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
+    .poster-art .bigyear { font-size:120px; }
+    .poster-copy { padding:30px 28px 28px; align-self:center; }
+  }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
   h1 { font-size:clamp(32px,6.4vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.02em; margin:0 0 14px; text-wrap:balance; }
@@ -81,7 +126,9 @@
   main { padding-bottom:64px; }
   main > section, main > nav.other { scroll-margin-top:128px; }
   h2 { font-size:clamp(21px,3vw,26px); font-weight:600; letter-spacing:-.01em; line-height:1.2; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
-  h2::before { content:""; display:block; width:28px; height:3px; background:var(--flare); margin:0 0 14px; }
+  main > .wrap { counter-reset:sec; }
+  h2::before { content:counter(sec, decimal-leading-zero); counter-increment:sec; display:table; font-size:11px; font-weight:600; letter-spacing:.18em;
+               color:#1A1814; background:var(--flare); padding:2px 8px; border-radius:2px; margin:0 0 12px; }
   h3 { font-size:19px; font-weight:600; letter-spacing:-.01em; margin:36px 0 6px; }
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
@@ -127,17 +174,72 @@
   figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
   figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
   @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
-  section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
-  section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
-  section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
-  section[aria-labelledby="past-h"] > ul li a:hover { color:var(--signal); }
-  section[aria-labelledby="past-h"] > ul li .sep { display:none; }
-  section.lookback { background:var(--paper-2); }
+  /* The year ribbon: a poster tile per year. A row to swipe on a phone, a
+     wall of tiles on a computer. */
+  ul.ribbon { list-style:none; padding:0 0 10px; margin:16px 0 0; display:grid; grid-auto-flow:column; grid-auto-columns:minmax(196px,64%);
+              gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; }
+  ul.ribbon li { scroll-snap-align:start; position:relative; background:var(--paper-2); border:1px solid var(--line); border-top:4px solid var(--fest);
+                 border-radius:6px; padding:12px 14px 14px; font-size:13px; color:var(--text-2); min-height:150px; overflow:hidden; }
+  ul.ribbon li .yr { display:block; font-size:44px; font-weight:600; line-height:1; letter-spacing:-.03em; color:transparent;
+                     -webkit-text-stroke:1.5px var(--ink); margin:2px 0 10px; font-variant-numeric:tabular-nums; }
+  ul.ribbon li a, ul.ribbon li strong { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
+  ul.ribbon li a:hover { color:var(--signal); }
+  ul.ribbon li .sep { display:none; }
+  ul.ribbon li.now { background:var(--cream); border-color:var(--cream); border-top-color:var(--fest); color:var(--cream-2); }
+  ul.ribbon li.now .yr { color:var(--cream-ink); -webkit-text-stroke:0; text-shadow:3px 3px 0 var(--fest); }
+  ul.ribbon li.now a, ul.ribbon li.now strong { color:var(--cream-ink); }
+  ul.ribbon li.now .chip { border-color:var(--cream-ink); color:var(--cream-ink); margin:4px 0 6px; }
+  ul.ribbon li.gap { border-top-color:var(--line-2); background:repeating-linear-gradient(135deg, var(--paper-2) 0 10px, var(--paper) 10px 20px); }
+  ul.ribbon li.gap .yr { -webkit-text-stroke-color:var(--text-3); text-decoration:line-through; text-decoration-color:var(--coral); text-decoration-thickness:3px; }
+  ul.ribbon li.gap .stamp { display:inline-block; border:2px solid var(--coral); color:var(--coral); font-weight:600; font-size:12px; letter-spacing:.14em;
+                            text-transform:uppercase; padding:2px 8px; transform:rotate(-6deg); margin:0 0 8px; background:var(--paper); }
+  ul.ribbon li.gap .what { display:block; color:var(--ink); font-weight:600; font-size:15px; }
+  ul.ribbon li.gap a.src { display:inline; font-size:13px; font-weight:500; color:var(--signal); text-decoration:underline; }
+  @media (min-width:720px) { ul.ribbon { grid-auto-flow:row; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); overflow:visible; } }
+  /* What we know: a grid of facts, each a label over its value. */
+  dl.facts { margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  dl.facts > div { background:var(--paper); padding:12px 14px 14px; }
+  dl.facts dt { font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--flare); margin:0 0 4px; }
+  dl.facts dd { margin:0; font-size:15px; color:var(--ink); overflow-wrap:anywhere; }
+  dl.facts dd .sub { display:block; color:var(--text-2); font-size:13px; }
+  /* The regulars: a numbered bill, each with a dot per year on record. */
+  ol.regulars { list-style:none; padding:0; margin:14px 0 0; }
+  ol.regulars li { display:grid; grid-template-columns:52px 1fr; grid-template-rows:auto auto; gap:2px 12px; padding:12px 0; border-bottom:1px solid var(--line); }
+  ol.regulars .rank { grid-row:1 / span 2; font-size:34px; font-weight:600; line-height:1; color:transparent; -webkit-text-stroke:1.2px var(--fest); font-variant-numeric:tabular-nums; }
+  ol.regulars .who { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; font-weight:600; font-size:16px; }
+  ol.regulars .who a { color:var(--ink); text-decoration-color:var(--line-2); }
+  ol.regulars .who a:hover { color:var(--signal); }
+  ol.regulars .yrs { color:var(--text-2); font-size:13px; font-weight:500; }
+  ol.regulars .dots { display:flex; flex-wrap:wrap; gap:3px; }
+  ol.regulars .dots i { width:9px; height:9px; border-radius:50%; border:1px solid var(--line-2); }
+  ol.regulars .dots i.on { background:var(--fest); border-color:var(--fest); }
+  /* In numbers: big figures, then acts per year as bars. */
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:16px 0 0; }
+  .stats p { margin:0; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:4px; padding:12px 14px; }
+  .stats b { display:block; font-size:36px; line-height:1.05; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+  .stats span { color:var(--text-2); font-size:13px; }
+  ol.bars { list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
+  ol.bars li { flex:1 0 24px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; color:var(--text-2); }
+  ol.bars li > a { flex:1; align-self:stretch; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-decoration:none; color:var(--text-2); }
+  ol.bars .b { width:100%; height:calc(150px * var(--p, 0)); background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 55%, var(--coral))); border-radius:2px 2px 0 0; }
+  ol.bars a:hover .b { background:var(--signal); }
+  ol.bars li.gap .b { height:6px; background:var(--coral); }
+  ol.bars li.none .b { height:2px; background:var(--line-2); }
+  ol.bars .v { font-size:11px; font-variant-numeric:tabular-nums; margin-bottom:3px; color:var(--ink); }
+  ol.bars li.gap .v { color:var(--coral); font-weight:600; }
+  ol.bars .y { font-size:11px; margin-top:4px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  section.lookback { background:var(--paper-2); border-left:4px solid var(--fest) !important; }
   section.lookback h2 { border-top:0; padding-top:0; }
   nav.other { margin-top:48px; }
-  nav.other ul { padding-left:0; list-style:none; columns:2 240px; column-gap:24px; }
-  nav.other li { padding:6px 0; break-inside:avoid; color:var(--text-2); font-size:14px; }
-  nav.other a { color:var(--ink); font-weight:600; }
+  nav.other h3 { font-size:12px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--text-2); margin:22px 0 10px; }
+  ul.cards { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+  ul.cards li { position:relative; background:var(--paper-2); border:1px solid var(--line); border-radius:6px; padding:12px 14px 12px 18px; font-size:13px; color:var(--text-2); overflow:hidden; }
+  ul.cards li::before { content:""; position:absolute; left:0; top:0; bottom:0; width:5px; background:var(--c); }
+  ul.cards li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; }
+  ul.cards li a::after { content:""; position:absolute; inset:0; }
+  ul.cards li:hover { border-color:var(--line-2); }
+  ul.cards li span { display:block; }
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
@@ -1455,15 +1557,34 @@
 <div class="hero">
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">EDC Las Vegas 2026</span></nav>
+  <div class="poster">
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">EDC Las Vegas · Las Vegas Motor Speedway</span></div>
+   <div class="poster-copy">
   <h1>EDC Las Vegas 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>May 15–17, 2026 · Las Vegas Motor Speedway · Nevada</p>
   <p class="tag">Three nights under the electric sky</p>
   <p class="checked">Sources last checked on <time datetime="2026-09-24">2026-09-24</time>.</p>
   <p class="go"><a class="btn primary" href="/?f=edc-lv-2026&amp;tab=memories">Relive it in Plursky</a><a class="btn" href="#schedule-h">See the set times</a></p>
+   </div>
+  </div>
  </div>
 </div>
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#stages-h">Stages</a><a href="#map-h">Map</a><a href="#watch-h">Watch</a><a href="#plan-h">Plan</a><a href="#eat-h">Eat</a><a href="#past-h">Past years</a></div></nav>
+
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
+
+  <section class="facts" aria-labelledby="facts-h">
+    <h2 id="facts-h">At a glance</h2>
+    <dl class="facts">
+      <div><dt>When</dt><dd>May 15–17, 2026</dd></div>
+      <div><dt>Where</dt><dd>Las Vegas Motor Speedway · Nevada</dd></div>
+      <div><dt>Lineup</dt><dd><a href="#lineup-h">241 acts</a></dd></div>
+      <div><dt>Set times</dt><dd><a href="#schedule-h">On this page</a></dd></div>
+      <div><dt>Map</dt><dd><a href="#map-h">The festival's map</a></dd></div>
+      <div><dt>Past years</dt><dd><a href="#past-h">14 years on Plursky</a></dd></div>
+      <div><dt>Official site</dt><dd><a href="https://lasvegas.edc.com/" rel="noopener">lasvegas.edc.com</a></dd></div>
+    </dl>
+  </section>
 
 
   <section aria-labelledby="answers-h">
@@ -2126,6 +2247,22 @@
       </ul>
     </details>
   </section>
+  <section class="regulars" aria-labelledby="regulars-h">
+    <h2 id="regulars-h">The regulars</h2>
+    <p class="note">The acts billed at EDC Las Vegas in the most years Plursky has, 2011 to 2025. These are past performers. A tag marks the ones on this year's lineup.</p>
+    <ol class="regulars">
+      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/tiesto/">Tiësto</a><span class="yrs">14 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/excision/">Excision</a><span class="yrs">13 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/lady-faith/">Lady Faith</a><span class="yrs">13 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="yrs">12 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/alesso/">Alesso</a><span class="yrs">11 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2014, 2015, 2016, 2017, 2019, 2021, 2022, 2024, 2025"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/darksiderz/">Darksiderz</a><span class="yrs">11 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2024"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/afrojack/">Afrojack</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2021, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/bones/">Bones</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2014, 2015, 2016, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="yrs">10 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2013, 2015, 2017, 2018, 2019, 2021, 2022, 2023, 2025"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/da-tweekaz/">Da Tweekaz</a><span class="yrs">10 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+    </ol>
+  </section>
 
   <section aria-labelledby="stages-h">
     <h2 id="stages-h">EDC Las Vegas 2026 stages</h2>
@@ -2143,6 +2280,57 @@
     </ul>
   </section>
 
+  <section aria-labelledby="past-h">
+    <h2 id="past-h">EDC Las Vegas through the years</h2>
+    <p class="note">14 years on Plursky, back to 2011. Pick a year to open its lineup in Past Festivals.</p>
+    <ul class="ribbon">
+      <li class="now"><span class="yr" aria-hidden="true">2027</span><a href="/f/edc-lv-2027/">EDC Las Vegas 2027</a> <span class="chip">Next</span> May 14–16 &amp; 21–23, 2027</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/?tab=past&amp;edition=edc-las-vegas-2025">EDC Las Vegas 2025</a><span class="sep"> — </span>May 16–18, 2025, 378 acts, 392 sets</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/?tab=past&amp;edition=edc-las-vegas-2024">EDC Las Vegas 2024</a><span class="sep"> — </span>May 17–19, 2024, 371 acts, 394 sets</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/?tab=past&amp;edition=edc-las-vegas-2023">EDC Las Vegas 2023</a><span class="sep"> — </span>May 19–21, 2023, 317 acts, 339 sets</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/?tab=past&amp;edition=edc-las-vegas-2022">EDC Las Vegas 2022</a><span class="sep"> — </span>May 20–22, 2022, 395 acts, 429 sets</li>
+      <li><span class="yr" aria-hidden="true">2021</span><a href="/?tab=past&amp;edition=edc-las-vegas-2021">EDC Las Vegas 2021</a><span class="sep"> — </span>Oct 22–24, 2021, 333 acts, set times not verified</li>
+      <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">EDC Las Vegas 2020</span> <a class="src" href="https://www.billboard.com/culture/events/edc-2020-canceled-2021-dates-announced-9428267/" rel="noopener">Source</a></li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/?tab=past&amp;edition=edc-las-vegas-2019">EDC Las Vegas 2019</a><span class="sep"> — </span>May 17–19, 2019, 340 acts, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/?tab=past&amp;edition=edc-las-vegas-2018">EDC Las Vegas 2018</a><span class="sep"> — </span>May 18–20, 2018, 228 acts, unofficial lineup from orangecountyedm.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/?tab=past&amp;edition=edc-las-vegas-2017">EDC Las Vegas 2017</a><span class="sep"> — </span>Jun 16–18, 2017, 292 acts, 299 sets</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/?tab=past&amp;edition=edc-las-vegas-2016">EDC Las Vegas 2016</a><span class="sep"> — </span>Jun 17–19, 2016, 279 acts, 306 sets</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/?tab=past&amp;edition=edc-las-vegas-2015">EDC Las Vegas 2015</a><span class="sep"> — </span>Jun 19–21, 2015, 202 acts, unofficial lineup from neon.reviewjournal.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/?tab=past&amp;edition=edc-las-vegas-2014">EDC Las Vegas 2014</a><span class="sep"> — </span>Jun 20–22, 2014, 179 acts, unofficial lineup from electronic.vegas, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2013</span><a href="/?tab=past&amp;edition=edc-las-vegas-2013">EDC Las Vegas 2013</a><span class="sep"> — </span>Jun 21–23, 2013, 228 acts, 234 sets</li>
+      <li><span class="yr" aria-hidden="true">2012</span><a href="/?tab=past&amp;edition=edc-las-vegas-2012">EDC Las Vegas 2012</a><span class="sep"> — </span>Jun 8–10, 2012, 223 acts, 242 sets</li>
+      <li><span class="yr" aria-hidden="true">2011</span><a href="/?tab=past&amp;edition=edc-las-vegas-2011">EDC Las Vegas 2011</a><span class="sep"> — </span>Jun 24–26, 2011, 120 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
+    </ul>
+    <p class="note">Each link opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
+  </section>
+  <section class="numbers" aria-labelledby="numbers-h">
+    <h2 id="numbers-h">EDC Las Vegas in numbers</h2>
+    <div class="stats">
+      <p><b>14</b><span>years on Plursky, 2011 to 2025</span></p>
+      <p><b>2,176</b><span>different acts billed</span></p>
+      <p><b>395</b><span>acts in 2022, the biggest lineup</span></p>
+      <p><b>14</b><span>years for Tiësto, the most of any act</span></p>
+    </div>
+    <h3>Acts on the lineup, year by year</h3>
+    <ol class="bars">
+      <li style="--p:0.304"><a href="/?tab=past&amp;edition=edc-las-vegas-2011" aria-label="EDC Las Vegas 2011: 120 acts"><span class="v">120</span><span class="b"></span><span class="y">’11</span></a></li>
+      <li style="--p:0.565"><a href="/?tab=past&amp;edition=edc-las-vegas-2012" aria-label="EDC Las Vegas 2012: 223 acts"><span class="v">223</span><span class="b"></span><span class="y">’12</span></a></li>
+      <li style="--p:0.577"><a href="/?tab=past&amp;edition=edc-las-vegas-2013" aria-label="EDC Las Vegas 2013: 228 acts"><span class="v">228</span><span class="b"></span><span class="y">’13</span></a></li>
+      <li style="--p:0.453"><a href="/?tab=past&amp;edition=edc-las-vegas-2014" aria-label="EDC Las Vegas 2014: 179 acts"><span class="v">179</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.511"><a href="/?tab=past&amp;edition=edc-las-vegas-2015" aria-label="EDC Las Vegas 2015: 202 acts"><span class="v">202</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.706"><a href="/?tab=past&amp;edition=edc-las-vegas-2016" aria-label="EDC Las Vegas 2016: 279 acts"><span class="v">279</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.739"><a href="/?tab=past&amp;edition=edc-las-vegas-2017" aria-label="EDC Las Vegas 2017: 292 acts"><span class="v">292</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.577"><a href="/?tab=past&amp;edition=edc-las-vegas-2018" aria-label="EDC Las Vegas 2018: 228 acts"><span class="v">228</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.861"><a href="/?tab=past&amp;edition=edc-las-vegas-2019" aria-label="EDC Las Vegas 2019: 340 acts"><span class="v">340</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
+      <li style="--p:0.843"><a href="/?tab=past&amp;edition=edc-las-vegas-2021" aria-label="EDC Las Vegas 2021: 333 acts"><span class="v">333</span><span class="b"></span><span class="y">’21</span></a></li>
+      <li style="--p:1.000"><a href="/?tab=past&amp;edition=edc-las-vegas-2022" aria-label="EDC Las Vegas 2022: 395 acts"><span class="v">395</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.803"><a href="/?tab=past&amp;edition=edc-las-vegas-2023" aria-label="EDC Las Vegas 2023: 317 acts"><span class="v">317</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.939"><a href="/?tab=past&amp;edition=edc-las-vegas-2024" aria-label="EDC Las Vegas 2024: 371 acts"><span class="v">371</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.957"><a href="/?tab=past&amp;edition=edc-las-vegas-2025" aria-label="EDC Las Vegas 2025: 378 acts"><span class="v">378</span><span class="b"></span><span class="y">’25</span></a></li>
+    </ol>
+  </section>
+
   <section aria-labelledby="plan-h">
     <h2 id="plan-h">Plan your day at EDC Las Vegas 2026</h2>
     <p>Amenities Plursky lists for EDC Las Vegas 2026: Water (8) · Restrooms (6) · Medical (4) · Charging (3) · Info (2) · Food (1) · Lockers (1).</p>
@@ -2150,27 +2338,6 @@
   <section aria-labelledby="eat-h">
     <h2 id="eat-h">Where to eat in Las Vegas</h2>
     <p>Before the gates open or after the last set, <a href="https://dimhour.com/las-vegas/">Dim Hour's Las Vegas guide</a> lists the restaurants and bars worth your time, chosen rather than crowdsourced, each with a 0–100 score.</p>
-  </section>
-
-  <section aria-labelledby="past-h">
-    <h2 id="past-h">Past editions of EDC</h2>
-    <ul>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2025">EDC Las Vegas 2025</a><span class="sep"> — </span>May 16–18, 2025, 378 acts, 392 sets</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2024">EDC Las Vegas 2024</a><span class="sep"> — </span>May 17–19, 2024, 371 acts, 394 sets</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2023">EDC Las Vegas 2023</a><span class="sep"> — </span>May 19–21, 2023, 317 acts, 339 sets</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2022">EDC Las Vegas 2022</a><span class="sep"> — </span>May 20–22, 2022, 395 acts, 429 sets</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2021">EDC Las Vegas 2021</a><span class="sep"> — </span>Oct 22–24, 2021, 333 acts, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2019">EDC Las Vegas 2019</a><span class="sep"> — </span>May 17–19, 2019, 340 acts, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2018">EDC Las Vegas 2018</a><span class="sep"> — </span>May 18–20, 2018, 228 acts, unofficial lineup from orangecountyedm.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2017">EDC Las Vegas 2017</a><span class="sep"> — </span>Jun 16–18, 2017, 292 acts, 299 sets</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2016">EDC Las Vegas 2016</a><span class="sep"> — </span>Jun 17–19, 2016, 279 acts, 306 sets</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2015">EDC Las Vegas 2015</a><span class="sep"> — </span>Jun 19–21, 2015, 202 acts, unofficial lineup from neon.reviewjournal.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2014">EDC Las Vegas 2014</a><span class="sep"> — </span>Jun 20–22, 2014, 179 acts, unofficial lineup from electronic.vegas, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2013">EDC Las Vegas 2013</a><span class="sep"> — </span>Jun 21–23, 2013, 228 acts, 234 sets</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2012">EDC Las Vegas 2012</a><span class="sep"> — </span>Jun 8–10, 2012, 223 acts, 242 sets</li>
-      <li><a href="/?tab=past&amp;edition=edc-las-vegas-2011">EDC Las Vegas 2011</a><span class="sep"> — </span>Jun 24–26, 2011, 120 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
-    </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
   </section>
 
   <section aria-labelledby="app-h">
@@ -2185,23 +2352,28 @@
   </section>
 
   <nav class="other" aria-labelledby="other-h">
-    <h2 id="other-h">Other festivals on Plursky</h2>
-    <ul>
-      <li><a href="/f/governors-ball-2026/">Governors Ball 2026</a> — Jun 5–7, 2026</li>
-      <li><a href="/f/summerfest-2026/">Summerfest 2026</a> — Jun 18–20, Jun 25–27 &amp; Jul 2–4, 2026</li>
-      <li><a href="/f/ultra-miami-2026/">Ultra Miami 2026</a> — Mar 27–29, 2026</li>
-      <li><a href="/f/lollapalooza-2026/">Lollapalooza 2026</a> — Jul 30 – Aug 2, 2026</li>
+    <h2 id="other-h">Explore more festivals</h2>
+    <h3>Around the same time</h3>
+    <ul class="cards">
+      <li style="--c:#ec4899"><a href="/f/governors-ball-2026/">Governors Ball 2026</a><span>Jun 5–7, 2026</span><span>Flushing Meadows</span></li>
+      <li style="--c:#fbbf24"><a href="/f/summerfest-2026/">Summerfest 2026</a><span>Jun 18–20, Jun 25–27 &amp; Jul 2–4, 2026</span><span>Henry Maier Festival Park</span></li>
+      <li style="--c:#38bdf8"><a href="/f/ultra-miami-2026/">Ultra Miami 2026</a><span>Mar 27–29, 2026</span><span>Bayfront Park</span></li>
+      <li style="--c:#f472b6"><a href="/f/lollapalooza-2026/">Lollapalooza 2026</a><span>Jul 30 – Aug 2, 2026</span><span>Grant Park</span></li>
+      <li style="--c:#E51D1D"><a href="/f/hard-summer-2026/">HARD Summer 2026</a><span>Aug 1–2, 2026</span><span>Hollywood Park</span></li>
+      <li style="--c:#22c55e"><a href="/f/outside-lands-2026/">Outside Lands 2026</a><span>Aug 7–9, 2026</span><span>Golden Gate Park</span></li>
+      <li style="--c:#C4F82A"><a href="/f/arc-2026/">ARC Music Festival 2026</a><span>Sep 4–7, 2026</span><span>Union Park</span></li>
+      <li style="--c:#84cc16"><a href="/f/lost-lands-2026/">Lost Lands 2026</a><span>Sep 18–20, 2026</span><span>Legend Valley</span></li>
     </ul>
-    <details class="more">
-      <summary>Show 4 more</summary>
-      <ul>
-        <li><a href="/f/hard-summer-2026/">HARD Summer 2026</a> — Aug 1–2, 2026</li>
-        <li><a href="/f/outside-lands-2026/">Outside Lands 2026</a> — Aug 7–9, 2026</li>
-        <li><a href="/f/arc-2026/">ARC Music Festival 2026</a> — Sep 4–7, 2026</li>
-        <li><a href="/f/lost-lands-2026/">Lost Lands 2026</a> — Sep 18–20, 2026</li>
-      </ul>
-    </details>
-
+    <h3>Also in North America</h3>
+    <ul class="cards">
+      <li style="--c:#a855f7"><a href="/f/nocturnal-wonderland-2026/">Nocturnal Wonderland 2026</a><span>Sep 19–20, 2026</span><span>Glen Helen Regional Park</span></li>
+      <li style="--c:#56fbf1"><a href="/f/crssd-fall-2026/">CRSSD Fest Fall 2026</a><span>Sep 26–27, 2026</span><span>Waterfront Park</span></li>
+      <li style="--c:#2C4096"><a href="/f/portola-2026/">Portola 2026</a><span>Sep 26–27, 2026</span><span>Pier 80</span></li>
+      <li style="--c:#e85d2e"><a href="/f/acl-2026/">Austin City Limits 2026</a><span>Oct 2–4 &amp; 9–11, 2026</span><span>Zilker Park</span></li>
+      <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
+      <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
+    </ul>
+    <p class="note"><a href="/welcome/#festivals">See every festival on Plursky</a></p>
   </nav>
 
   <section class="sources" aria-labelledby="sources-h">
@@ -2211,7 +2383,7 @@
       <li>Set times: <a href="https://festivaldust.com/" rel="noopener">https://festivaldust.com/</a> (community source, checked 2026-05)</li>
       <li>Map: <a href="https://lasvegas.edc.com/festival-map/" rel="noopener">https://lasvegas.edc.com/festival-map/</a> (official, checked 2026-09-24)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-03">2026-12-03</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-05">2026-12-05</time>.</p>
   </section>
 
   <footer>

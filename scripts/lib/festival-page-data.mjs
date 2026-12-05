@@ -3,7 +3,7 @@
 // gen-festival-pages.mjs (to render) and sitemap-fingerprint.mjs (to hash), so
 // a page section can never change without its <lastmod> seeing it.
 
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -261,4 +261,76 @@ export function stageProgrammingFor(id, root = ROOT) {
   if (id !== 'iii-points-2026') return null;
   const file = path.join(root, 'data', 'programming', `${id}.json`);
   return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+}
+
+// ── A festival's story across its years ──────────────────────────────
+// What the page's poster sections read: the year ribbon (every year from the
+// first one on record to the page's own, with the census saying which years
+// were canceled or skipped), the festival in numbers (acts per year), and the
+// regulars (performers billed in the most years). Everything comes from the
+// Past Festivals library (data/historical/editions) and the census
+// (data/historical/census), never written by hand, and only years BEFORE the
+// page's own, the same rule pastEditionsFor follows.
+const _editionsByFamily = new Map();
+function libraryEditions(root) {
+  if (_editionsByFamily.has(root)) return _editionsByFamily.get(root);
+  const dir = path.join(root, 'data', 'historical', 'editions');
+  const out = new Map();
+  if (existsSync(dir)) for (const f of readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
+    const e = JSON.parse(readFileSync(path.join(dir, f), 'utf8'));
+    if (!e.festivalId || !Number.isInteger(e.year)) continue;
+    if (!out.has(e.festivalId)) out.set(e.festivalId, []);
+    out.get(e.festivalId).push({ id: e.id, year: e.year, acts: (e.artists || []).map(a => ({ name: a.name, performers: a.performers?.length ? a.performers : a.key ? [a.key] : [] })) });
+  }
+  _editionsByFamily.set(root, out);
+  return out;
+}
+const _census = new Map();
+function censusRows(root) {
+  if (_census.has(root)) return _census.get(root);
+  const file = path.join(root, 'data', 'historical', 'census', 'coverage-2010-2026.tsv');
+  const out = new Map();
+  if (existsSync(file)) {
+    const [head, ...rows] = readFileSync(file, 'utf8').split('\n').filter(Boolean);
+    const cols = head.split('\t');
+    for (const r of rows) {
+      const v = Object.fromEntries(r.split('\t').map((x, i) => [cols[i], x]));
+      if (!out.has(v.family)) out.set(v.family, new Map());
+      out.get(v.family).set(+v.year, { lifecycle: v.lifecycle, evidence: /^https:\/\/[^\s"<>]+$/.test(v.evidence_url || '') ? v.evidence_url : null });
+    }
+  }
+  _census.set(root, out);
+  return out;
+}
+// Years the census says no edition happened. A year with a library edition
+// is never one of these, whatever the census row says.
+const GAP_LABEL = { canceled: 'Canceled', hiatus: 'No edition that year' };
+
+export function festivalStory(id, root = ROOT) {
+  const m = /^(.*)-(\d{4})$/.exec(String(id));
+  const base = m ? m[1] : String(id), pageYear = m ? +m[2] : Infinity;
+  const eds = (libraryEditions(root).get(base) || []).filter(e => e.year < pageYear).sort((a, b) => a.year - b.year);
+  // Performer -> the years billed. A b2b counts for each performer in it.
+  const per = new Map();
+  for (const e of eds) for (const a of e.acts) for (const k of a.performers) {
+    if (!per.has(k)) per.set(k, { key: k, name: null, years: new Set() });
+    const p = per.get(k);
+    if (a.performers.length === 1 && !p.name) p.name = a.name;
+    p.years.add(e.year);
+  }
+  const regulars = [...per.values()].filter(p => p.years.size >= 2)
+    .map(p => ({ key: p.key, name: p.name, years: [...p.years].sort((a, b) => a - b) }))
+    .sort((a, b) => b.years.length - a.years.length || b.years[b.years.length - 1] - a.years[a.years.length - 1] || String(a.name || a.key).localeCompare(String(b.name || b.key)));
+  const census = censusRows(root).get(base) || new Map();
+  const held = new Set(eds.map(e => e.year));
+  const gaps = [...census.entries()]
+    .filter(([y, c]) => y < pageYear && !held.has(y) && GAP_LABEL[c.lifecycle])
+    .map(([y, c]) => ({ year: y, label: GAP_LABEL[c.lifecycle], evidence: c.evidence }))
+    .sort((a, b) => b.year - a.year);
+  return {
+    perYear: eds.map(e => ({ id: e.id, year: e.year, acts: e.acts.length })),
+    performers: per.size,
+    regulars: regulars.slice(0, 10),
+    gaps,
+  };
 }
