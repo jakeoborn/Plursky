@@ -31,6 +31,7 @@ function useHistorical(path) {
   const [attempt, setAttempt] = React.useState(0);
   React.useEffect(() => {
     let live = true;
+    if (!path) { setRes({ status: "error" }); return () => { live = false; }; }
     setRes({ status: "loading" });
     _histFetch(path).then(data => { if (live) setRes({ status: "ready", data }); })
       .catch(() => { if (live) setRes({ status: "error" }); });
@@ -73,9 +74,9 @@ function _histBack(state, setState) {
   // Opened straight from a festival (its Home, or its switcher row): back
   // returns there, not to the library the user never saw.
   if (state.pastEdition && state.pastDirect && window._popNav) {
-    setState(s => ({ ...s, pastEdition: null, pastDirect: false }));
+    setState(s => ({ ...s, pastEdition: null, pastDirect: false, pastBefore: null }));
     window._popNav();
-  } else if (state.pastEdition) setState(s => ({ ...s, pastEdition: null }));
+  } else if (state.pastEdition) setState(s => ({ ...s, pastEdition: null, pastBefore: null }));
   else if (window._popNav) window._popNav();
   else setState(s => ({ ...s, tab: "home" }));
 }
@@ -136,8 +137,11 @@ function usePastEditionIndex() {
   return res.status === "ready" ? res.data : null;
 }
 
-function openPastEdition(id) {
-  (window._pushNav || (() => {}))({ tab: "past", pastEdition: id, pastDirect: true, artist: null });
+// before: the year of the festival it was opened from, when it was opened as
+// that festival's look-back. The page then never offers that year or a later
+// one in its year ribbon, just as the look-back itself never does.
+function openPastEdition(id, before) {
+  (window._pushNav || (() => {}))({ tab: "past", pastEdition: id, pastDirect: true, pastBefore: before || null, artist: null });
 }
 
 // The one-line summary a past edition row carries: dates, then what the
@@ -161,12 +165,13 @@ function pastEditionLine(e) {
 // no empty year card pretends an edition exists.
 function PastEditionsSection({ festivalId }) {
   const { editions } = usePastEditions(festivalId);
+  const before = +((/-(\d{4})$/.exec(festivalId || "") || [])[1]) || null;
   if (!editions.length) return null;
   return (
     <section aria-labelledby="past-editions-h" style={{ padding: "0 20px" }}>
       <h2 id="past-editions-h" className="duo-sect" style={{ marginBottom: 4 }}>Past editions</h2>
       {editions.map(e => (
-        <button key={e.id} onClick={() => openPastEdition(e.id)} style={{
+        <button key={e.id} onClick={() => openPastEdition(e.id, before)} style={{
           width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 64, padding: "10px 0",
           background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
           color: "var(--ink)", textAlign: "left", fontFamily: "inherit", cursor: "pointer",
@@ -430,7 +435,17 @@ function HistoricalEditionView({ state, setState }) {
   const back = () => _histBack(state, setState);
   if (idx.status !== "ready") return <Screen><_HistHeader title="Past festivals" onBack={back} /><_HistStatus res={idx} retry={retryIdx} what="past festivals" /></Screen>;
   if (!meta) return <_HistCalendarYear id={state.pastEdition} back={back} />;
-  return <_HistEdition meta={meta} back={back} />;
+  const listed = _histListedEditions(idx.data);
+  // The festival's other years in the library, newest first: the cover's
+  // year ribbon switches between them in place (Back still leaves the page).
+  // Opened as a festival's look-back, the ribbon stops short of that
+  // festival's own year: a look-back never offers its year or a later one.
+  const cap = state.pastBefore;
+  const years = listed.filter(e => e.festivalId === meta.festivalId && (e.id === meta.id || !cap || e.year < cap)).sort((a, b) => b.year - a.year);
+  // A ribbon switch replaces the address rather than adding an entry, so
+  // Back still leaves the page in one step.
+  const go = id => { if (window._navReplaceNext) window._navReplaceNext(); setState(s => ({ ...s, pastEdition: id })); };
+  return <_HistEdition key={meta.id} meta={meta} back={back} years={years} go={go} archiveSize={listed.length} cap={cap} />;
 }
 
 // A festival year the photo scan knows (data/historical/scan-calendar.json:
@@ -467,9 +482,145 @@ function _HistCalendarYear({ id, back }) {
   );
 }
 
-function _HistEdition({ meta, back }) {
+// ── The year cover (2026-12-03) ──────────────────────────────────────
+// Each past edition opens as a poster in the Home print's language (paper,
+// ink rules, Sora display caps, the stamp and the fold), so a year reads as
+// an event, not a spreadsheet. Everything on it is a count of what the
+// library holds: the dates and totals from the edition, the bill sized by
+// how many festival years in the whole archive list each act (history/
+// <festivalId>.json, built by scripts/historical/build-artist-history.mjs),
+// and the ribbon of this festival's years. Nothing claims a headline slot or
+// a debut: many years are partial lineups, so the caption says what the
+// sizing is. If the history file cannot load, the cover keeps everything
+// but the bill and "Also here" lines.
+
+// An act's performer keys: a B2B billing is one row with several performers.
+const _histKeys = a => (a && a.performers && a.performers.length ? a.performers : a && a.key ? [a.key] : []);
+
+// How often the archive lists the act (its best-booked performer), and the
+// years at THIS festival, for a solo act only: a pairing's years would be
+// one performer's, read as the pair's.
+function _histReach(hist, a) {
+  if (!hist || !a) return { n: 0, years: null };
+  const keys = _histKeys(a);
+  const n = Math.max(0, ...keys.map(k => (hist.artists[k] && hist.artists[k].n) || 0));
+  const years = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].y : null;
+  return { n, years };
+}
+
+// "Also here 2013 · 2015 · 2019", or past four years "Also here 11 other
+// years · 2011–2026". Only years the library holds; null when there are none.
+function _histAlsoLine(years, year) {
+  const other = (years || []).filter(y => y !== year);
+  if (!other.length) return null;
+  if (other.length <= 4) return `Also here ${[...other].sort((a, b) => a - b).join(" · ")}`;
+  return `Also here ${other.length} other years · ${Math.min(...other)}–${Math.max(...other)}`;
+}
+
+// The bill: up to 21 solo acts in three sizes (3, 6, 12), most-booked first, ties
+// by years at this festival, then name. A thin lineup keeps every act.
+function _histBill(edition, hist) {
+  if (!edition || !hist) return null;
+  // Solo acts only: a pairing ("A B2B B") would be sized by its bigger name
+  // and print that name twice. Pairings stay in the full list below.
+  const ranked = edition.artists.filter(a => _histKeys(a).length === 1).map(a => {
+    const r = _histReach(hist, a);
+    return { a, n: r.n, here: (r.years || []).length };
+  }).filter(x => x.n > 0)
+    .sort((x, y) => y.n - x.n || y.here - x.here || x.a.name.localeCompare(y.a.name));
+  if (!ranked.length) return null;
+  const top = ranked.slice(0, 21);
+  const most = ranked.reduce((m, x) => (x.here > (m ? m.here : 0) ? x : m), null);
+  return { xl: top.slice(0, 3), l: top.slice(3, 9), m: top.slice(9, 21), more: edition.artists.length - top.length, most };
+}
+
+function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
+  const lineupOnly = meta.completeness === "lineup_only";
+  const order = [...years].sort((a, b) => a.year - b.year);
+  const no = order.findIndex(e => e.id === meta.id) + 1;
+  const range = _histDateRange(meta.days);
+  const stats = [
+    meta.days.length > 1 && [meta.days.length, "Days"],
+    meta.counts.stages > 0 && [meta.counts.stages, meta.counts.stages === 1 ? "Stage" : "Stages"],
+    lineupOnly || !meta.counts.sets ? [meta.counts.artists, "Acts"] : [meta.counts.sets, "Sets"],
+  ].filter(Boolean);
+  const bill = _histBill(edition, hist);
+  const name = a => a.name;
+  const barcode = typeof npBarcode === "function" ? npBarcode(meta.id) : undefined;
+  return (
+    <div className="np-poster hist-cover" data-edition-cover={meta.id}>
+      <div className="np-meta">
+        <div>
+          <div className="np-mono">Plursky archive</div>
+          {no > 0 && <div className="np-mono" style={{ marginTop: 2 }}>No. {String(no).padStart(2, "0")} of {String(order.length).padStart(2, "0")}</div>}
+        </div>
+        <div className="np-stamp" data-edition-stamp aria-label={lineupOnly ? "Lineup" : "Set times"}>{lineupOnly ? "Lineup" : <>Set<br />times</>}</div>
+      </div>
+      <div className="hist-titlebox">
+        <div className="hist-year" aria-hidden="true">{meta.year}</div>
+        <h1 className="hist-fname">{meta.festivalName}<span className="hist-sr"> {meta.year}</span></h1>
+        {range && <div className="np-mono-m hist-dates">{range}</div>}
+      </div>
+      <dl className="hist-stats" data-edition-stats>
+        {stats.map(([v, l]) => (
+          <div key={l}><dt className="np-mono">{l}</dt><dd>{v.toLocaleString("en-US")}</dd></div>
+        ))}
+      </dl>
+      {bill && (
+        <>
+          <div className="np-cut"><b>The bill</b><span>{meta.counts.artists.toLocaleString("en-US")} acts</span></div>
+          <div className="hist-bill" data-edition-bill>
+            {bill.xl.length > 0 && <p className="hist-bill-xl">{bill.xl.map(x => <span key={x.a.id}>{name(x.a)}</span>)}</p>}
+            {bill.l.length > 0 && <p className="hist-bill-l">{bill.l.map((x, i) => <React.Fragment key={x.a.id}>{i > 0 && <i aria-hidden="true"> / </i>}<span>{name(x.a)}</span></React.Fragment>)}</p>}
+            {bill.m.length > 0 && <p className="hist-bill-m">{bill.m.map((x, i) => <React.Fragment key={x.a.id}>{i > 0 && <i aria-hidden="true"> · </i>}<span>{name(x.a)}</span></React.Fragment>)}</p>}
+            {bill.more > 0 && <p className="np-mono hist-bill-more">+ {bill.more.toLocaleString("en-US")} more below</p>}
+            <p className="hist-bill-note">Sized by how many of the {archiveSize.toLocaleString("en-US")} festival years in Plursky list each act.</p>
+            {bill.most && bill.most.here >= 3 && years.length >= 3 && (
+              <p className="hist-bill-most" data-edition-most>
+                <span className="np-mono">Most years here</span>
+                <b>{bill.most.a.name}</b> <span>{bill.most.here} of the {years.length} years in Plursky</span>
+              </p>
+            )}
+          </div>
+        </>
+      )}
+      {years.length > 1 && (
+        <div className="hist-years" data-edition-years>
+          <div className="np-mono"><span id={`hist-years-${meta.id}`}>{meta.festivalName} in Plursky</span><span aria-hidden="true"> · ■ set times</span></div>
+          <div className="hist-yrow" role="group" aria-labelledby={`hist-years-${meta.id}`}>
+            {years.map(e => {
+              const label = `${e.year}, ${e.completeness === "lineup_only" ? "lineup" : "set times"}`;
+              return e.id === meta.id
+                ? <span key={e.id} className="hist-y" aria-current="page" aria-label={label}>{e.completeness !== "lineup_only" && <i aria-hidden="true">■</i>}{e.year}</span>
+                : <button key={e.id} type="button" className="hist-y" aria-label={label} onClick={() => go(e.id)}>{e.completeness !== "lineup_only" && <i aria-hidden="true">■</i>}{e.year}</button>;
+            })}
+          </div>
+        </div>
+      )}
+      <div className="np-foot hist-foot">
+        <div className="np-barcode" aria-hidden="true" style={barcode ? { background: barcode } : undefined} />
+        <div className="np-mono">{meta.id.toUpperCase()}</div>
+      </div>
+    </div>
+  );
+}
+
+function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, cap = null }) {
   const [res, retry] = useHistorical(`editions/${meta.id}.json`);
+  // Only an id the index lists is fetched (meta came from it), so the path
+  // can never be arbitrary; a failed history just leaves the extras off.
+  const [histRes] = useHistorical(/^[a-z0-9-]+$/.test(meta.festivalId || "") ? `history/${meta.festivalId}.json` : null);
+  const rawHist = histRes.status === "ready" && histRes.data && histRes.data.artists ? histRes.data : null;
+  // As a look-back (cap), the "Also here" years stop short of the festival's
+  // own year too, like the ribbon.
+  const hist = React.useMemo(() => {
+    if (!rawHist || !cap) return rawHist;
+    const artists = {};
+    for (const [k, v] of Object.entries(rawHist.artists)) artists[k] = { ...v, y: v.y.filter(y => y < cap || y === meta.year) };
+    return { ...rawHist, artists };
+  }, [rawHist, cap, meta.year]);
   const [day, setDay] = React.useState(meta.days[0]?.day);
+  const toolbar = React.useRef(null), pin = React.useRef(null);
   const [q, setQ] = React.useState("");
   const [about, setAbout] = React.useState(false);
   const scroller = React.useRef(null);
@@ -520,6 +671,11 @@ function _HistEdition({ meta, back }) {
       ))}
     </div>
   );
+  // The act's other years at this festival, from the library (solo acts).
+  const also = a => {
+    const line = hist && _histAlsoLine(_histReach(hist, a).years, meta.year);
+    return line ? <div data-also-here className="np-mono hist-also">{line}</div> : null;
+  };
   const setRow = (s, sub) => (
     <li key={s.id} style={{ display: "flex", gap: 12, padding: "10px 0", borderBottom: "1px solid var(--line)", alignItems: "baseline" }}>
       <div style={{ width: 140, flexShrink: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>
@@ -528,6 +684,7 @@ function _HistEdition({ meta, back }) {
       <div style={{ flex: 1, minWidth: 0 }}>
         <div style={{ fontSize: 16, lineHeight: "21px", fontWeight: 600, overflowWrap: "anywhere" }}>{s.billing || view.artist[s.artistId]?.name}</div>
         {sub && <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{sub}</div>}
+        {also(view.artist[s.artistId])}
       </div>
     </li>
   );
@@ -541,6 +698,7 @@ function _HistEdition({ meta, back }) {
     <li key={a.id} style={{ padding: "10px 0", borderBottom: "1px solid var(--line)" }}>
       <div style={{ fontSize: 16, lineHeight: "21px", fontWeight: 600, overflowWrap: "anywhere" }}>{a.name}</div>
       {sub && <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{sub}</div>}
+      {also(a)}
     </li>
   );
   const byName = (a, b) => a.name.localeCompare(b.name);
@@ -599,7 +757,7 @@ function _HistEdition({ meta, back }) {
     const stages = e.stages.filter(st => daySets.some(s => s.stageId === st.id));
     const jump = id => {
       const el = scroller.current?.querySelector(`[data-stage="${CSS.escape(id)}"]`);
-      if (el && scroller.current) scroller.current.scrollTo({ top: el.offsetTop - 8, behavior: "smooth" });
+      if (el && scroller.current) scroller.current.scrollTo({ top: el.offsetTop - (toolbar.current?.offsetHeight || 0) - 8, behavior: "smooth" });
     };
     body = (
       <>
@@ -632,40 +790,66 @@ function _HistEdition({ meta, back }) {
     g.days.push({ ...d, short: p.name });
   });
 
+  // A new day or tab keeps the cover out of the way: if the list is already
+  // scrolled past it, the list restarts just under the sticky toolbar.
+  const toTools = () => {
+    // Measured at a marker just above the toolbar: a stuck sticky element
+    // reports where it is stuck, not where it sits in the page.
+    const sc = scroller.current, at = pin.current;
+    if (sc && at && sc.scrollTop > at.offsetTop) sc.scrollTo({ top: at.offsetTop });
+  };
+  // The page is the Home print (.np): paper, ink and Sora. The cover leads
+  // and scrolls away; days and search stay pinned while the list scrolls.
   return (
     <Screen>
-      <_HistHeader title={meta.festivalName} sub={frozen} onBack={back} right={infoBtn} />
-      <div style={{ padding: "8px 20px 8px", display: "grid", gap: 8, borderBottom: "1px solid var(--line)" }}>
-        {/* What this is, and how old the record is: a past edition, its own
-            dates, and the date its official source was archived (or, for a
-            re-hosted graphic, published). */}
-        <p data-edition-status style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
-          <span style={{ fontWeight: 600, color: "var(--ink)" }}>Past edition</span> · {_histDateRange(meta.days)}
-          {checked && <> · {e?.provenance?.unofficial || e?.provenance?.extractionMethod === "live_dataset" ? "source read" : e?.provenance?.extractionMethod === "official_sources" ? "latest source" : "source archived"} {checked}</>}
-        </p>
-        <_HistYourPhotos editionId={meta.id} artistName={id => view?.artist[id]?.name || null} />
-        {(!lineupOnly || lineupDays) && !query && groups.map(g => (
-          <div key={g.name || "days"} role="group" aria-label={g.name || "Days"} style={{ display: "flex", flexWrap: "wrap", alignItems: "center", columnGap: 6 }}>
-            {g.name && <span style={{ width: 84, font: "600 13px/1.3 var(--f-ui)", color: "var(--ink-2)" }}>{g.name}</span>}
-            {g.days.map(d => (
-              <_HistChip key={d.day} on={d.day === day} label={`${d.label}, ${_histDate(d.date, { month: "long", day: "numeric" })}`}
-                onClick={() => { setDay(d.day); scroller.current?.scrollTo({ top: 0 }); }}>
-                {d.short.slice(0, 3)} {+d.date.slice(8)}
-              </_HistChip>
-            ))}
-            {lineupOnly && <_HistChip on={day === "all"} label="The whole lineup" onClick={() => { setDay("all"); scroller.current?.scrollTo({ top: 0 }); }}>All</_HistChip>}
+      <div className="np hist-page" data-past-edition={meta.id}>
+        <div className="hist-bar">
+          <button onClick={back} aria-label="Back" style={fieldIconBtn}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6 L9 12 L15 18"/></svg>
+          </button>
+          <div className="np-mono hist-bar-sub">{frozen}</div>
+          {infoBtn}
+        </div>
+        <ScrollBody ref={scroller} style={{ position: "relative", padding: "0 0 94px" }}>
+          <div className="hist-sheet">
+            <_HistCover meta={meta} edition={e} hist={hist} years={years} go={go} archiveSize={archiveSize} />
+            <div style={{ padding: "14px 20px 0", display: "grid", gap: 8 }}>
+              {/* What this is, and how old the record is: a past edition, its own
+                  dates, and the date its official source was archived (or, for a
+                  re-hosted graphic, published). */}
+              <p data-edition-status style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
+                <span style={{ fontWeight: 600, color: "var(--ink)" }}>Past edition</span> · {_histDateRange(meta.days)}
+                {checked && <> · {e?.provenance?.unofficial || e?.provenance?.extractionMethod === "live_dataset" ? "source read" : e?.provenance?.extractionMethod === "official_sources" ? "latest source" : "source archived"} {checked}</>}
+              </p>
+              <_HistYourPhotos editionId={meta.id} artistName={id => view?.artist[id]?.name || null} />
+            </div>
+            <div ref={pin} aria-hidden="true" />
+            <div ref={toolbar} className="hist-tools">
+              {(!lineupOnly || lineupDays) && !query && groups.map(g => (
+                <div key={g.name || "days"} role="group" aria-label={g.name || "Days"} style={{ display: "flex", flexWrap: "wrap", alignItems: "center", columnGap: 6 }}>
+                  {g.name && <span style={{ width: 84, font: "600 13px/1.3 var(--f-ui)", color: "var(--ink-2)" }}>{g.name}</span>}
+                  {g.days.map(d => (
+                    <_HistChip key={d.day} on={d.day === day} label={`${d.label}, ${_histDate(d.date, { month: "long", day: "numeric" })}`}
+                      onClick={() => { setDay(d.day); toTools(); }}>
+                      {d.short.slice(0, 3)} {+d.date.slice(8)}
+                    </_HistChip>
+                  ))}
+                  {lineupOnly && <_HistChip on={day === "all"} label="The whole lineup" onClick={() => { setDay("all"); toTools(); }}>All</_HistChip>}
+                </div>
+              ))}
+              <input type="search" value={q} onChange={ev => setQ(ev.target.value)} placeholder={lineupOnly ? "Search the lineup" : "Search every day"}
+                aria-label="Search artists" style={{
+                  width: "100%", boxSizing: "border-box", minHeight: 40, padding: "0 12px", borderRadius: 4,
+                  border: "1px solid var(--line-2)", background: "var(--paper-2)", color: "var(--ink)", fontFamily: "inherit", fontSize: 16,
+                }} />
+            </div>
+            <div style={{ padding: "8px 20px 0" }}>
+              {res.status !== "ready" ? <_HistStatus res={res} retry={retry} what={meta.name} /> : <>{noteBlock}{body}</>}
+            </div>
           </div>
-        ))}
-        <input type="search" value={q} onChange={ev => setQ(ev.target.value)} placeholder={lineupOnly ? "Search the lineup" : "Search every day"}
-          aria-label="Search artists" style={{
-            width: "100%", boxSizing: "border-box", minHeight: 40, padding: "0 12px", borderRadius: 10,
-            border: "1px solid var(--line-2)", background: "var(--paper-2)", color: "var(--ink)", fontFamily: "inherit", fontSize: 16,
-          }} />
+        </ScrollBody>
+        {about && e && <_HistProvenance edition={e} onClose={() => setAbout(false)} />}
       </div>
-      <ScrollBody ref={scroller} style={{ position: "relative", padding: "8px 20px 94px" }}>
-        {res.status !== "ready" ? <_HistStatus res={res} retry={retry} what={meta.name} /> : <>{noteBlock}{body}</>}
-      </ScrollBody>
-      {about && e && <_HistProvenance edition={e} onClose={() => setAbout(false)} />}
     </Screen>
   );
 }

@@ -2575,7 +2575,7 @@ function FestivalSwitcher({ onClose }) {
     else if (f.scheduleTBA) parts.push(<span key="tba">Set times TBA</span>);
     else if (st.saved && !st.conflicts) parts.push(<span key="r" style={{ color: "var(--acc-ink)", fontWeight: 650 }}>Ready</span>);
     return (
-      <button key={f.config.id} onClick={() => lookBack ? (onClose(), openPastEdition(lookBack.id)) : onPick(f.config.id, f)} disabled={locked}
+      <button key={f.config.id} onClick={() => lookBack ? (onClose(), openPastEdition(lookBack.id, +f.config.id.slice(-4))) : onPick(f.config.id, f)} disabled={locked}
         aria-current={isActive ? "true" : undefined}
         style={{ ...rowStyle(locked), cursor: locked ? "default" : "pointer" }}>
         <FestivalThumb entry={f} editorial={viewMode === "grid"} />
@@ -2628,7 +2628,7 @@ function FestivalSwitcher({ onClose }) {
       </>)}
       {/* The public library of past editions (historical.jsx). Not a switch:
           it opens a read-only screen and never changes the active festival. */}
-      <button onClick={() => { onClose(); (window._pushNav || (() => {}))({ tab: "past", pastEdition: null, artist: null }); }} style={{ ...rowStyle(false), cursor: "pointer", marginTop: 8 }}>
+      <button onClick={() => { onClose(); (window._pushNav || (() => {}))({ tab: "past", pastEdition: null, pastBefore: null, artist: null }); }} style={{ ...rowStyle(false), cursor: "pointer", marginTop: 8 }}>
         <div aria-hidden="true" style={{ width: 44, height: 44, flexShrink: 0, borderRadius: 12, background: "var(--paper-3)", display: "flex", alignItems: "center", justifyContent: "center" }}>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10 H20 M8 3 V7 M16 3 V7"/></svg>
         </div>

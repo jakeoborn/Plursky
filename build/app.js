@@ -1756,6 +1756,9 @@ function App() {
   React.useEffect(() => {
     window._pushNav = _pushNav;
     window._popNav = _popNav;
+    window._navReplaceNext = () => {
+      _navFollowRef.current = true;
+    };
   }, [_pushNav, _popNav]);
   var _navStateRef = React.useRef(state);
   _navStateRef.current = state;
@@ -1802,7 +1805,8 @@ function App() {
         tab: nextTab,
         artist: nextArtist,
         ...(nextTab === "past" ? {
-          pastEdition: nextEdition
+          pastEdition: nextEdition,
+          pastBefore: nextEdition && p.pastEdition && nextEdition.replace(/-\d{4}$/, "") === p.pastEdition.replace(/-\d{4}$/, "") ? p.pastBefore : null
         } : {})
       }));
     };

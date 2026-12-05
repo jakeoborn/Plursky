@@ -3292,7 +3292,7 @@ function FestivalSwitcher({
     }, "Ready"));
     return React.createElement("button", {
       key: f.config.id,
-      onClick: () => lookBack ? (onClose(), openPastEdition(lookBack.id)) : onPick(f.config.id, f),
+      onClick: () => lookBack ? (onClose(), openPastEdition(lookBack.id, +f.config.id.slice(-4))) : onPick(f.config.id, f),
       disabled: locked,
       "aria-current": isActive ? "true" : undefined,
       style: {
@@ -3433,6 +3433,7 @@ function FestivalSwitcher({
       (window._pushNav || (() => {}))({
         tab: "past",
         pastEdition: null,
+        pastBefore: null,
         artist: null
       });
     },

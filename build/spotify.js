@@ -11132,6 +11132,7 @@ function MemoriesScreen({
           tab: "past",
           pastEdition: e.id,
           pastDirect: true,
+          pastBefore: null,
           artist: null
         })
       }, e.name, " · ", e.count)), pm.retry && React.createElement("button", {
