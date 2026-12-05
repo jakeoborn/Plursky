@@ -303,7 +303,7 @@ function PastFestivalsScreen({
     setState: setState
   });
 }
-var _histNameKey = n => _histFold(n).replace(/[^a-z0-9]+/g, "");
+var _histNameKey = n => _histFold(n).replace(/[^a-z0-9]+/g, "") || _histFold(n).replace(/[\s\p{P}]+/gu, "");
 function _histLiveSets() {
   try {
     if (typeof _DATA_SETS !== "undefined" && _DATA_SETS) return _DATA_SETS;
@@ -368,6 +368,7 @@ function _fanCareer(src, {
     }
     var start = out && (out.start || out.days[0] && out.days[0].date || `${out.year}-01-01`);
     if (out && start > todayYmd) out = null;
+    if (out) out.start = start;
     return resolved[fid] = out;
   };
   var years = new Map();
@@ -421,7 +422,7 @@ function _fanCareer(src, {
       years: [],
       photos: 0
     };
-    t.years.push(_y2.year);
+    if (!t.years.includes(_y2.year)) t.years.push(_y2.year);
     t.photos += a.photos;
     acts.set(k, t);
   }
@@ -439,7 +440,7 @@ function _fanCareer(src, {
     acts: acts.size,
     top: top.slice(0, 6),
     repeat: top.length > 0 && top[0].years.length > 1,
-    first: list.length ? list[list.length - 1] : null,
+    first: list.reduce((f, y) => !f || y.start < f.start ? y : f, null),
     home: home && home.years.length > 1 ? home : null
   };
 }
@@ -453,8 +454,8 @@ function _useFanCareer(editions, calendar, ready) {
   }, []);
   var need = React.useMemo(() => {
     if (!ready || !src) return [];
-    var ids = new Set(editions.map(e => e.id));
-    return [...new Set(src.moments.filter(m => m.past && m.artistId && !m.guess && ids.has(m.festivalId)).map(m => m.festivalId))].sort().slice(0, 24);
+    var yearOf = new Map(editions.map(e => [e.id, e.year]));
+    return [...new Set(src.moments.filter(m => m.past && m.artistId && !m.guess && yearOf.has(m.festivalId)).map(m => m.festivalId))].sort((a, b) => yearOf.get(b) - yearOf.get(a) || a.localeCompare(b)).slice(0, 24);
   }, [ready, src, editions]);
   var [names, setNames] = React.useState({});
   var needKey = need.join("|");
@@ -562,9 +563,9 @@ function _HistCareer({
     "aria-hidden": "true"
   }, String(c.years.length).padStart(2, "0")), React.createElement("p", {
     className: "hist-pass-claim"
-  }, c.years.length === 1 ? "festival year" : "festival years", since && c.years.length > 1 ? `, ${since} to ${c.years[0].year}` : "", React.createElement("span", {
+  }, React.createElement("span", {
     className: "hist-sr"
-  }, " ", c.years.length))), React.createElement("dl", {
+  }, c.years.length, " "), c.years.length === 1 ? "festival year" : "festival years", since && since !== c.years[0].year ? `, ${since} to ${c.years[0].year}` : "")), React.createElement("dl", {
     className: "hist-stats hist-pass-stats",
     "data-career-stats": true
   }, React.createElement("div", null, React.createElement("dt", {
@@ -602,7 +603,6 @@ function _HistCareer({
     }, body) : React.createElement("span", {
       className: "hist-stamp",
       "data-career-year": y.key,
-      "aria-label": label,
       style: {
         "--tilt": `${_histTilt(y.key)}deg`
       }
@@ -672,7 +672,10 @@ function _HistLibrary({
   }));
   var jump = y => {
     var el = document.getElementById(`hist-y-${y}`);
-    if (el) el.scrollIntoView({
+    if (!el) return;
+    var bar = document.querySelector(".hist-libtools");
+    if (bar) el.style.scrollMarginTop = `${bar.offsetHeight + 4}px`;
+    el.scrollIntoView({
       block: "start"
     });
   };
@@ -788,7 +791,7 @@ function _HistLibrary({
     id: "hist-week-h"
   }, "This week in festival history"), React.createElement("span", {
     className: "np-mono"
-  }, _histDate(new Date().toISOString().slice(0, 10), {
+  }, new Date().toLocaleDateString("en-US", {
     month: "short",
     day: "numeric"
   }), " · ±3 days")), React.createElement("div", {
@@ -844,7 +847,7 @@ function _HistLibrary({
       padding: "24px 0",
       color: "var(--np-ink-2)"
     }
-  }, "No festival years match “", q.trim(), "”."), years.map(y => {
+  }, q.trim() ? React.createElement(React.Fragment, null, "No festival years match “", q.trim(), "”.") : "No festival years in this filter."), years.map(y => {
     var row = shown.filter(e => e.year === y).sort((a, b) => a.festivalName.localeCompare(b.festivalName));
     return React.createElement("section", {
       key: y,

@@ -46,7 +46,7 @@ const code = [
   ...["_histFold", "_histNameKey", "_histTileLine"].map(n => lift(H, n)),
   ...["_histDate", "_histDateRange", "_histShortRange", "_histThisWeek", "_fanCareer"].map(n => lift(H, n)),
   lift(P, "_histCareerSource"),
-  "Object.assign(globalThis, { _fanCareer, _histThisWeek, _histShortRange, _histTileLine, _histCareerSource });",
+  "Object.assign(globalThis, { _fanCareer, _histThisWeek, _histShortRange, _histTileLine, _histCareerSource, _histNameKey });",
 ].join("\n");
 
 const store = {};
@@ -56,7 +56,7 @@ const sandbox = {
 };
 vm.createContext(sandbox);
 vm.runInContext(code, sandbox);
-const { _fanCareer, _histThisWeek, _histShortRange, _histTileLine, _histCareerSource } = sandbox;
+const { _fanCareer, _histThisWeek, _histShortRange, _histTileLine, _histCareerSource, _histNameKey } = sandbox;
 
 // ── fixtures: two EDC Las Vegas years in the library, one calendar-only
 // year, and a live festival whose own data set names its acts ──
@@ -110,10 +110,13 @@ ok(!c.years.some(y => y.festivalId === "acl"), "a photo not placed at the festiv
 const ubbi = c.years.find(y => y.key === "ubbi-dubbi-2026");
 ok(ubbi && ubbi.editionId === null && ubbi.festivalName === "Ubbi Dubbi", `a live-only year: ${ubbi && ubbi.festivalName}`);
 ok(c.top[0] && c.top[0].name.toLowerCase() === "fisher" && c.top[0].years.length === 2 && c.repeat, `top act: ${c.top[0] && c.top[0].name} in ${c.top[0] && c.top[0].years.join(",")}`);
-ok(c.top.some(a => a.name === "Kaskade" && a.years.length === 2), "Kaskade at Ubbi Dubbi and EDC is not one act across two years");
+const kas = c.top.find(a => a.name === "Kaskade");
+ok(kas && JSON.stringify(kas.years) === "[2026]", `Kaskade at Ubbi Dubbi and EDC in 2026 is one year, not two: ${kas && kas.years.join(",")}`);
+ok(c.top[0] && c.top[0].name.toLowerCase() === "fisher", "an act at two festivals in one year outranks one caught across two years");
 ok(c.festivals === 3 && c.photos === 5 && c.first && c.first.key === "das-energi-2018", `totals: ${c.festivals} festivals, ${c.photos} photos, first ${c.first && c.first.key}`);
 ok(c.home && c.home.name === "EDC Las Vegas" && c.home.years.length === 2, "the home festival is not EDC Las Vegas, 2 years");
 
+ok(_histNameKey("Rüfüs Du Sol") === _histNameKey("RUFUS DU SOL") && _histNameKey("きゃりーぱみゅぱみゅ") !== "", "an act's key folds accents and keeps a name in another script");
 const empty = _fanCareer({ moments: [], attended: {} }, { editions: EDITIONS, today });
 ok(empty.years.length === 0 && empty.top.length === 0 && !empty.first && !empty.home, "an empty source makes a career");
 

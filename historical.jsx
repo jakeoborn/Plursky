@@ -201,7 +201,8 @@ function PastFestivalsScreen({ state, setState }) {
 // search, a set-times filter and a year jump. Nothing here writes anything.
 
 // One act across years: "Rüfüs Du Sol" and "RUFUS DU SOL" are the same key.
-const _histNameKey = n => _histFold(n).replace(/[^a-z0-9]+/g, "");
+// A name in another script (Japanese, Cyrillic) keeps its own letters.
+const _histNameKey = n => _histFold(n).replace(/[^a-z0-9]+/g, "") || _histFold(n).replace(/[\s\p{P}]+/gu, "");
 
 function _histLiveSets() {
   try { if (typeof _DATA_SETS !== "undefined" && _DATA_SETS) return _DATA_SETS; } catch {}
@@ -245,6 +246,7 @@ function _fanCareer(src, { editions = [], calendar = null, dataSets = {}, names 
     }
     const start = out && (out.start || (out.days[0] && out.days[0].date) || `${out.year}-01-01`);
     if (out && start > todayYmd) out = null;
+    if (out) out.start = start;
     return (resolved[fid] = out);
   };
   const years = new Map();
@@ -281,7 +283,9 @@ function _fanCareer(src, { editions = [], calendar = null, dataSets = {}, names 
   const acts = new Map();
   for (const y of list) for (const [k, a] of y.acts) {
     const t = acts.get(k) || { name: a.name, years: [], photos: 0 };
-    t.years.push(y.year); t.photos += a.photos;
+    // Two festivals in one summer are one year, not two.
+    if (!t.years.includes(y.year)) t.years.push(y.year);
+    t.photos += a.photos;
     acts.set(k, t);
   }
   const top = [...acts.values()].sort((a, b) => b.years.length - a.years.length || b.photos - a.photos || a.name.localeCompare(b.name));
@@ -295,7 +299,8 @@ function _fanCareer(src, { editions = [], calendar = null, dataSets = {}, names 
     acts: acts.size,
     top: top.slice(0, 6),
     repeat: top.length > 0 && top[0].years.length > 1,
-    first: list.length ? list[list.length - 1] : null,
+    // The earliest by date, not by name, when one year holds several.
+    first: list.reduce((f, y) => (!f || y.start < f.start ? y : f), null),
     home: home && home.years.length > 1 ? home : null,
   };
 }
@@ -308,8 +313,10 @@ function _useFanCareer(editions, calendar, ready) {
   }, []);
   const need = React.useMemo(() => {
     if (!ready || !src) return [];
-    const ids = new Set(editions.map(e => e.id));
-    return [...new Set(src.moments.filter(m => m.past && m.artistId && !m.guess && ids.has(m.festivalId)).map(m => m.festivalId))].sort().slice(0, 24);
+    const yearOf = new Map(editions.map(e => [e.id, e.year]));
+    // The newest 24 years, so a long career names its recent acts first.
+    return [...new Set(src.moments.filter(m => m.past && m.artistId && !m.guess && yearOf.has(m.festivalId)).map(m => m.festivalId))]
+      .sort((a, b) => yearOf.get(b) - yearOf.get(a) || a.localeCompare(b)).slice(0, 24);
   }, [ready, src, editions]);
   const [names, setNames] = React.useState({});
   const needKey = need.join("|");
@@ -376,7 +383,7 @@ function _HistCareer({ career, scanNative, open }) {
       <div className="np-cut"><b id="hist-career-h">Your festival career</b><span>{since ? `Since ${since}` : "Passport"}</span></div>
       <div className="hist-pass-head">
         <div className="hist-pass-n" aria-hidden="true">{String(c.years.length).padStart(2, "0")}</div>
-        <p className="hist-pass-claim">{c.years.length === 1 ? "festival year" : "festival years"}{since && c.years.length > 1 ? `, ${since} to ${c.years[0].year}` : ""}<span className="hist-sr"> {c.years.length}</span></p>
+        <p className="hist-pass-claim"><span className="hist-sr">{c.years.length} </span>{c.years.length === 1 ? "festival year" : "festival years"}{since && since !== c.years[0].year ? `, ${since} to ${c.years[0].year}` : ""}</p>
       </div>
       <dl className="hist-stats hist-pass-stats" data-career-stats>
         <div><dt className="np-mono">{c.festivals === 1 ? "Festival" : "Festivals"}</dt><dd>{n(c.festivals)}</dd></div>
@@ -397,7 +404,7 @@ function _HistCareer({ career, scanNative, open }) {
             <div key={y.key} role="listitem" className="hist-stamp-cell">
               {y.editionId
                 ? <button type="button" className="hist-stamp" data-career-year={y.key} aria-label={label} style={{ "--tilt": `${_histTilt(y.key)}deg` }} onClick={() => open(y.editionId)}>{body}</button>
-                : <span className="hist-stamp" data-career-year={y.key} aria-label={label} style={{ "--tilt": `${_histTilt(y.key)}deg` }}>{body}</span>}
+                : <span className="hist-stamp" data-career-year={y.key} style={{ "--tilt": `${_histTilt(y.key)}deg` }}>{body}</span>}
             </div>
           );
         })}
@@ -459,7 +466,11 @@ function _HistLibrary({ state, setState }) {
   const open = id => setState(s => ({ ...s, pastEdition: id }));
   const jump = y => {
     const el = document.getElementById(`hist-y-${y}`);
-    if (el) el.scrollIntoView({ block: "start" });
+    if (!el) return;
+    // Clear the sticky search bar, however tall it wraps on a narrow screen.
+    const bar = document.querySelector(".hist-libtools");
+    if (bar) el.style.scrollMarginTop = `${bar.offsetHeight + 4}px`;
+    el.scrollIntoView({ block: "start" });
   };
   const barcode = typeof npBarcode === "function" ? npBarcode("plursky-archive") : undefined;
   const n = v => v.toLocaleString("en-US");
@@ -520,7 +531,7 @@ function _HistLibrary({ state, setState }) {
               <section className="hist-week" data-this-week aria-labelledby="hist-week-h">
                 <div className="hist-week-h">
                   <h2 id="hist-week-h">This week in festival history</h2>
-                  <span className="np-mono">{_histDate(new Date().toISOString().slice(0, 10), { month: "short", day: "numeric" })} · ±3 days</span>
+                  <span className="np-mono">{new Date().toLocaleDateString("en-US", { month: "short", day: "numeric" })} · ±3 days</span>
                 </div>
                 <div className="hist-week-row">
                   {week.map(e => (
@@ -552,7 +563,7 @@ function _HistLibrary({ state, setState }) {
                   )}
                 </div>
                 <div className="hist-browse">
-                  {!shown.length && <p className="np-body" style={{ padding: "24px 0", color: "var(--np-ink-2)" }}>No festival years match “{q.trim()}”.</p>}
+                  {!shown.length && <p className="np-body" style={{ padding: "24px 0", color: "var(--np-ink-2)" }}>{q.trim() ? <>No festival years match “{q.trim()}”.</> : "No festival years in this filter."}</p>}
                   {years.map(y => {
                     const row = shown.filter(e => e.year === y).sort((a, b) => a.festivalName.localeCompare(b.festivalName));
                     return (
