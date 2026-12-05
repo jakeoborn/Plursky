@@ -78,13 +78,17 @@ const festivalArtFiles = existsSync(path.join(root, 'festival-art'))
   : [];
 
 // Past Festivals library (historical.jsx fetches these on demand; never
-// precached). Only the index, the edition files and the scan calendar (every
+// precached). Only the index, the edition files, each festival's artist history and the scan calendar (every
 // festival year's dates and venue, for the past-photo scan) ship: sheets,
 // ledgers, review manifests and the calendar's TSV sources are build inputs
 // and provenance, not runtime data.
 const historicalFiles = existsSync(path.join(root, 'data', 'historical', 'editions'))
   ? ['data/historical/index.json', 'data/historical/scan-calendar.json', ...(await readdir(path.join(root, 'data', 'historical', 'editions')))
-      .filter(f => f.endsWith('.json')).map(f => path.join('data', 'historical', 'editions', f))]
+      .filter(f => f.endsWith('.json')).map(f => path.join('data', 'historical', 'editions', f)),
+    // each festival's artist history (the poster bill and "Also here" years)
+    ...(existsSync(path.join(root, 'data', 'historical', 'history'))
+      ? (await readdir(path.join(root, 'data', 'historical', 'history'))).filter(f => f.endsWith('.json')).map(f => path.join('data', 'historical', 'history', f))
+      : [])]
   : [];
 
 // Self-hosted type (Michroma labels, Martian Mono data; SIL OFL, licences

@@ -523,6 +523,7 @@ function _artOpenBilling(f, liveId, setState) {
     tab: "past",
     pastEdition: f.id,
     pastDirect: true,
+    pastBefore: null,
     artist: null
   });
 }

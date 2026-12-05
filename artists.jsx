@@ -277,7 +277,7 @@ function _ArtistsWindow({ items, fests, today, onOpen }) {
 function _artOpenBilling(f, liveId, setState) {
   const go = window._pushNav || (n => setState(s => ({ ...s, ...n })));
   if (liveId && f.id === (window.FESTIVAL_CONFIG && FESTIVAL_CONFIG.id)) go({ artist: liveId });
-  else if (!liveId) go({ tab: "past", pastEdition: f.id, pastDirect: true, artist: null });
+  else if (!liveId) go({ tab: "past", pastEdition: f.id, pastDirect: true, pastBefore: null, artist: null });
 }
 
 function _ArtistBillingsSheet({ a, fests, today, onClose, onOpenBilling }) {
