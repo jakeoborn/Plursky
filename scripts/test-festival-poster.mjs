@@ -43,7 +43,7 @@ const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  
 const AT = '2026-12-04T20:00:00Z';
 const PAGES = [
   { id: 'edc-lv-2027', days: 161, ribbon: true, gap: 2020, regulars: true, numbers: true },
-  { id: 'edc-mexico-2027', days: null, ribbon: true, lineup: true },
+  { id: 'edc-mexico-2027', days: null, ribbon: true, lineup: true, regulars: true, numbers: true },
   { id: 'edc-lv-2026', past: true, ribbon: true, regulars: true, numbers: true },
   { id: 'fvded-2027', ribbon: false, regulars: false, numbers: false },
 ];

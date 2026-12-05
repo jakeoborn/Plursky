@@ -1200,7 +1200,7 @@ ${appBannerMeta(festivalCt(id))}
   .poster .meta, .poster .checked { color:var(--cream-2); }
   .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
   .poster .chip-live { background:var(--cream-ink); color:var(--cream); }
-  .poster .tag { color:var(--cream-ink); }
+  .hero .poster .tag { color:var(--cream-ink); }
   .poster .btn { border-color:var(--cream-ink); color:var(--cream-ink); }
   .poster .btn.primary { background:var(--cream-ink); border-color:var(--cream-ink); color:var(--cream); }
   .poster .btn.primary:hover { background:#3A352C; border-color:#3A352C; }
