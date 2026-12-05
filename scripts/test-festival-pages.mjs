@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { loadBrowser } from './lib/load-browser.mjs';
 import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
-import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable } from './lib/festival-page-data.mjs';
+import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable, festivalFacts } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const F_DIR = join(ROOT, 'f');
@@ -286,7 +286,9 @@ function checkPage(entry, html, { verified }) {
     // offers: only the festival's own ticket link, no claimed price or stock,
     // printed on the page, and only before the edition ends. Days within one
     // of the end date are not judged here (time zones).
-    const tix = cfg.officialEvent && cfg.officialEvent.tickets;
+    // The festival's own ticket link, else the one read off its official
+    // site into data/festival-facts.json.
+    const tix = (cfg.officialEvent && cfg.officialEvent.tickets) || festivalFacts(cfg.id)?.tickets;
     const end = d && d.end ? Date.parse(d.end.slice(0, 10) + 'T00:00:00Z') : NaN;
     const daysLeft = (end - Date.now()) / 864e5;
     if (ev.offers) {
