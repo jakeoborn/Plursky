@@ -3808,6 +3808,21 @@ for (const [label, file] of [
   }
 }
 
+// ── 1z-b5e5. Festival page data links ─────────────────────────────────────
+// Every /f/ page links each year Plursky holds for its festival (the page's
+// own finished year included) and its artist links land on real pages.
+{
+  console.log("▸ Festival data links gate — every /f/ page links its years");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-festival-data-links.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`festival data links failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-b5f. Memories v2 / Landing accessibility + large text ──────────────
 // Target size, accessible names, heading structure, horizontal pan, clipping,
 // text-over-text and reduced motion, at 393 and 320 CSS px and again with

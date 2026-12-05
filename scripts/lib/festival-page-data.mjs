@@ -327,7 +327,11 @@ export function festivalStory(id, root = ROOT) {
     .filter(([y, c]) => y < pageYear && !held.has(y) && GAP_LABEL[c.lifecycle])
     .map(([y, c]) => ({ year: y, label: GAP_LABEL[c.lifecycle], evidence: c.evidence }))
     .sort((a, b) => b.year - a.year);
+  // The page's own year, when the library already holds it (a finished
+  // edition's page): its lineup and set times open in Past Festivals.
+  const own = (libraryEditions(root).get(base) || []).find(e => e.year === pageYear);
   return {
+    ...(own && { own: { id: own.id, year: own.year, acts: own.acts.length } }),
     perYear: eds.map(e => ({ id: e.id, year: e.year, acts: e.acts.length })),
     performers: per.size,
     regulars: regulars.slice(0, 10),

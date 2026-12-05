@@ -672,6 +672,10 @@ function pastSection(entry, editions, story, { isPast, next }) {
   const lead = isPast
     ? next && `      <li class="now">${yr(next.config.year || next.config.id.slice(-4))}<a href="/f/${esc(next.config.id)}/">${esc(next.config.name)}</a> <span class="chip">Next</span> ${esc(next.config.dates)}</li>`
     : `      <li class="now">${yr(cfg.year || cfg.id.slice(-4))}<strong>${esc(cfg.name)}</strong> <span class="chip">This page</span> ${esc(cfg.dates)}</li>`;
+  // A finished edition the library holds: its own tile opens it in Past
+  // Festivals, so the page's own lineup and set times are a tap away (Jake,
+  // 2026-12-05: "make sure our data is linked to each festival page").
+  const own = story.own && `      <li class="now">${yr(story.own.year)}<a href="${editionHref(story.own)}">${esc(cfg.name)}</a> <span class="chip">This page</span> ${esc(cfg.dates)}, ${actsN(story.own.acts)}</li>`;
   const tiles = [
     ...editions.map(e => ({ year: e.year, html: e.datesOnly
       ? `      <li>${yr(e.year)}<a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.venue ? `, ${esc(e.venue)}` : ''}, lineup coming</li>`
@@ -685,7 +689,7 @@ function pastSection(entry, editions, story, { isPast, next }) {
     <h2 id="past-h">${esc(nameNoYear(cfg))} through the years</h2>
     <p class="note">${yearsN(editions.length)} on Plursky, back to ${first}. Pick a year to open its lineup${datesOnly ? ' or dates' : ''} in Past Festivals.</p>
     <ul class="ribbon">
-${[lead, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
+${[lead, own, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
     </ul>
     <p class="note">Each link opens that edition in Past Festivals in Plursky.${datesOnly ? ' A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.' : ''}${story.gaps.length ? ' A stamped year is one the festival did not hold, with the source that says so.' : ''}</p>
   </section>`;
