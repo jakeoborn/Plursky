@@ -103,7 +103,7 @@ try {
   await page.getByText(INDEX.editions[0].festivalName, { exact: true }).first().waitFor({ timeout: 10000 });
   for (const e of INDEX.editions) {
     // An unofficial edition must SAY so on its row (Jake 2026-11-27: labelled unofficial ok).
-    const want = e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only${e.unofficialSource ? " · unofficial" : ""}` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`;
+    const want = (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`) + (e.unofficialSource || (e.liveSource && !e.liveSource.official) ? " · unofficial" : "");
     ok(await page.getByText(want, { exact: true }).count() >= 1, `library row for ${e.id} does not read "${want}"`);
   }
   ok(await page.getByText("3 acts · lineup only", { exact: true }).count() === 1, "the lineup_only row does not say it is lineup only");

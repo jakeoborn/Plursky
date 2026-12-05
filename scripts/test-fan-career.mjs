@@ -43,7 +43,7 @@ function lift(src, name) {
 
 const H = read("historical.jsx"), P = read("photo-tag.jsx");
 const code = [
-  ...["_histFold", "_histNameKey", "_histTileLine"].map(n => lift(H, n)),
+  ...["_histFold", "_histNameKey", "_histUnofficial", "_histTileLine"].map(n => lift(H, n)),
   ...["_histDate", "_histDateRange", "_histShortRange", "_histThisWeek", "_fanCareer"].map(n => lift(H, n)),
   lift(P, "_histCareerSource"),
   "Object.assign(globalThis, { _fanCareer, _histThisWeek, _histShortRange, _histTileLine, _histCareerSource, _histNameKey });",
@@ -131,6 +131,8 @@ ok(_histShortRange([day(1, "2019-05-31"), day(2, "2019-06-02")]) === "May 31 –
 ok(_histTileLine(EDITIONS[2]) === "120 acts · lineup only", `tile line: ${_histTileLine(EDITIONS[2])}`);
 ok(_histTileLine({ ...EDITIONS[2], unofficialSource: { name: "jambase.com" } }) === "120 acts · lineup only · unofficial", "an unofficial year's tile does not say unofficial");
 ok(_histTileLine(EDITIONS[0]) === "2 days · 240 sets", `tile line: ${_histTileLine(EDITIONS[0])}`);
+ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: false, site: "fan.example" } }) === "2 days · 240 sets · unofficial", "a year scheduled from a fan site does not say unofficial");
+ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival.example" } }) === "2 days · 240 sets", "a year from the festival's own schedule says unofficial");
 
 // ── a tile's big names are the top of its year poster's bill ──
 // The index's top acts (build-editions.mjs topActs) and the cover's bill
@@ -144,8 +146,8 @@ ok(_histTileLine(EDITIONS[0]) === "2 days · 240 sets", `tile line: ${_histTileL
   const index = JSON.parse(read("data/historical/index.json")).editions;
   ok(index.every(e => !e.top || (e.top.length >= 1 && e.top.length <= 3)), "a tile names more than three acts");
   ok(index.filter(e => e.top).length / index.length > 0.95, "most tiles name no acts");
-  const pick = index.filter((e, i) => i % 23 === 0 || e.id === "edc-las-vegas-2019");
-  for (const m of pick) {
+  // Every row, so a tile can never drift from its poster.
+  for (const m of index) {
     if (!existsSync(D(`editions/${m.id}.json`)) || !existsSync(D(`history/${m.festivalId}.json`))) continue;
     const bill = hist._histBill(JSON.parse(readFileSync(D(`editions/${m.id}.json`), "utf8")), JSON.parse(readFileSync(D(`history/${m.festivalId}.json`), "utf8")));
     const want = bill ? bill.xl.map(x => x.a.name) : [];

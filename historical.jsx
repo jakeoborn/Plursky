@@ -347,13 +347,17 @@ function _histShortRange(days) {
   return _histDateRange(days).replace(/,\s*\d{4}$/, "").replace(/,\s*\d{4}\s*–/, " –");
 }
 
+// A year whose lineup or schedule came from a source that is not the festival.
+const _histUnofficial = e => !!(e.unofficialSource || (e.liveSource && !e.liveSource.official));
+
 // A tile's foot line, short so the act names carry the tile: "3 days · 240
 // sets" or "120 acts · lineup only", and "unofficial" whenever the year came
 // from a source that is not the festival (Jake 2026-11-27: labelled
 // unofficial is fine). The source itself is named inside the year.
-const _histTileLine = e => e.completeness === "lineup_only"
-  ? `${e.counts.artists} acts · lineup only${e.unofficialSource ? " · unofficial" : ""}`
-  : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`;
+const _histTileLine = e => (e.completeness === "lineup_only"
+  ? `${e.counts.artists} acts · lineup only`
+  : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`)
+  + (_histUnofficial(e) ? " · unofficial" : "");
 
 // A stamp's tilt, the same for the same year every time.
 function _histTilt(id) {
@@ -601,7 +605,7 @@ function _HistLibrary({ state, setState }) {
                             const lineupOnly = e.completeness === "lineup_only";
                             return (
                               <button key={e.id} type="button" className={`hist-tile${mine.has(e.id) ? " is-mine" : ""}`} data-library-edition={e.id}
-                                aria-label={`${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${e.unofficialSource ? ", unofficial" : ""}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`}
+                                aria-label={`${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${_histUnofficial(e) ? ", unofficial" : ""}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`}
                                 onClick={() => open(e.id)}>
                                 <span className="hist-tile-top np-mono"><span>{_histShortRange(e.days)}</span><i aria-hidden="true">{lineupOnly ? "□" : "■"}</i></span>
                                 <span className="hist-tile-name">{e.festivalName}</span>

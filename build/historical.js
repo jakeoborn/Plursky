@@ -493,7 +493,8 @@ function _histThisWeek(editions, today = new Date()) {
 function _histShortRange(days) {
   return _histDateRange(days).replace(/,\s*\d{4}$/, "").replace(/,\s*\d{4}\s*–/, " –");
 }
-var _histTileLine = e => e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only${e.unofficialSource ? " · unofficial" : ""}` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`;
+var _histUnofficial = e => !!(e.unofficialSource || e.liveSource && !e.liveSource.official);
+var _histTileLine = e => (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`) + (_histUnofficial(e) ? " · unofficial" : "");
 function _histTilt(id) {
   var h = 0;
   for (var ch of String(id)) h = h * 31 + ch.charCodeAt(0) | 0;
@@ -892,7 +893,7 @@ function _HistLibrary({
         type: "button",
         className: `hist-tile${mine.has(e.id) ? " is-mine" : ""}`,
         "data-library-edition": e.id,
-        "aria-label": `${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${e.unofficialSource ? ", unofficial" : ""}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`,
+        "aria-label": `${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${_histUnofficial(e) ? ", unofficial" : ""}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`,
         onClick: () => open(e.id)
       }, React.createElement("span", {
         className: "hist-tile-top np-mono"
