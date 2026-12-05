@@ -33,7 +33,8 @@
   :root { color-scheme:dark;
           --paper:#151C1D; --paper-2:#1E2829; --paper-3:#273334; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF;
           --line:rgba(242,243,235,.15); --line-2:rgba(242,243,235,.25); --signal:#88D7C8; --on-signal:#152624;
-          --flare:#FFC545; --live:#3DF5A0; --fest:#a3e635;
+          --flare:#FFC545; --live:#3DF5A0; --fest:#a3e635; --coral:#FF6B4A;
+          --cream:#F1E8D6; --cream-ink:#1A1814; --cream-2:#4A453B;
           --bg:var(--paper); --panel:var(--paper-2); --muted:var(--text-2); --ember:var(--signal);
           --acc:var(--signal); --on-acc:var(--on-signal); --target:rgba(136,215,200,.14);
           --f-ui:Sora,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
@@ -51,13 +52,59 @@
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
   .top nav a.lnk:hover { color:var(--ink); }
-  .rule { height:3px; background:var(--fest); }
+  .rule { height:4px; background:linear-gradient(90deg, var(--fest) 0 46%, var(--flare) 46% 64%, var(--coral) 64% 82%, var(--signal) 82%); }
   .btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 16px; border-radius:4px; border:1px solid var(--line-2);
          color:var(--ink); text-decoration:none; font-weight:600; font-size:13px; white-space:nowrap; }
   .btn.primary { background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
   .btn.primary:hover { background:#A3E2D6; border-color:#A3E2D6; }
   /* hero */
-  .hero { position:relative; padding:28px 0 26px; background:radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--fest) 26%, transparent), transparent 60%); border-bottom:1px solid var(--line); }
+  .hero { position:relative; padding:20px 0 28px; border-bottom:1px solid var(--line); }
+  /* The poster: 1980s Japanese print, as Jake asked (2026-12-04). Cream
+     stock on a fine grid, a striped sun in the festival's colour, four
+     bands, the year set huge, the name run vertically, halftone in the
+     corner. Decoration only (aria-hidden); the words sit beside it. */
+  .poster { display:grid; grid-template-columns:1fr; background:var(--cream); color:var(--cream-ink); border-radius:6px; overflow:hidden;
+            background-image:linear-gradient(rgba(26,24,20,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(26,24,20,.07) 1px, transparent 1px);
+            background-size:24px 24px; box-shadow:6px 6px 0 var(--fest); margin-right:6px; }
+  .poster-art { position:relative; min-height:220px; overflow:hidden; border-bottom:2px solid var(--cream-ink); }
+  .poster-art .sun { position:absolute; width:190px; height:190px; right:18%; top:18px; border-radius:50%;
+                     background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 50%, var(--coral)));
+                     -webkit-mask:linear-gradient(#000 52%, transparent 52% 57%, #000 57% 65%, transparent 65% 71%, #000 71% 80%, transparent 80% 87%, #000 87%);
+                     mask:linear-gradient(#000 52%, transparent 52% 57%, #000 57% 65%, transparent 65% 71%, #000 71% 80%, transparent 80% 87%, #000 87%); }
+  .poster-art .bands { position:absolute; left:0; right:0; bottom:58px; display:grid; gap:4px; }
+  .poster-art .bands i { display:block; height:7px; }
+  .poster-art .bands i:nth-child(1) { background:var(--fest); }
+  .poster-art .bands i:nth-child(2) { background:var(--flare); }
+  .poster-art .bands i:nth-child(3) { background:var(--coral); }
+  .poster-art .bands i:nth-child(4) { background:#2F6F86; }
+  .poster-art .bigyear { position:absolute; left:14px; bottom:-10px; font-size:96px; font-weight:600; line-height:1; letter-spacing:-.05em;
+                         color:var(--cream-ink); text-shadow:4px 4px 0 var(--fest); font-variant-numeric:tabular-nums; }
+  .poster-art .vert .loc { display:none; }
+  @media (min-width:760px) { .poster-art .vert .loc { display:inline; } }
+  .poster-art .vert { position:absolute; right:12px; top:14px; bottom:14px; writing-mode:vertical-rl; font-size:11px; font-weight:600; letter-spacing:.28em;
+                      text-transform:uppercase; color:var(--cream-ink); white-space:nowrap; overflow:hidden; }
+  .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
+                       background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
+                       -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  .poster-copy { padding:20px 18px 22px; }
+  .poster h1 { color:var(--cream-ink); }
+  .poster .meta, .poster .checked { color:var(--cream-2); }
+  .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
+  .poster .chip-live { background:var(--cream-ink); color:var(--cream); }
+  .hero .poster .tag { color:var(--cream-ink); }
+  .poster .btn { border-color:var(--cream-ink); color:var(--cream-ink); }
+  .poster .btn.primary { background:var(--cream-ink); border-color:var(--cream-ink); color:var(--cream); }
+  .poster .btn.primary:hover { background:#3A352C; border-color:#3A352C; }
+  .poster a:focus-visible { outline-color:var(--cream-ink); }
+  .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
+  .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
+  @media (min-width:760px) {
+    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
+    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
+    .poster-art .bigyear { font-size:120px; }
+    .poster-copy { padding:30px 28px 28px; align-self:center; }
+  }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
   h1 { font-size:clamp(32px,6.4vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.02em; margin:0 0 14px; text-wrap:balance; }
@@ -81,7 +128,9 @@
   main { padding-bottom:64px; }
   main > section, main > nav.other { scroll-margin-top:128px; }
   h2 { font-size:clamp(21px,3vw,26px); font-weight:600; letter-spacing:-.01em; line-height:1.2; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
-  h2::before { content:""; display:block; width:28px; height:3px; background:var(--flare); margin:0 0 14px; }
+  main > .wrap { counter-reset:sec; }
+  h2::before { content:counter(sec, decimal-leading-zero); counter-increment:sec; display:table; font-size:11px; font-weight:600; letter-spacing:.18em;
+               color:#1A1814; background:var(--flare); padding:2px 8px; border-radius:2px; margin:0 0 12px; }
   h3 { font-size:19px; font-weight:600; letter-spacing:-.01em; margin:36px 0 6px; }
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
@@ -127,17 +176,72 @@
   figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
   figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
   @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
-  section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
-  section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
-  section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
-  section[aria-labelledby="past-h"] > ul li a:hover { color:var(--signal); }
-  section[aria-labelledby="past-h"] > ul li .sep { display:none; }
-  section.lookback { background:var(--paper-2); }
+  /* The year ribbon: a poster tile per year. A row to swipe on a phone, a
+     wall of tiles on a computer. */
+  ul.ribbon { list-style:none; padding:0 0 10px; margin:16px 0 0; display:grid; grid-auto-flow:column; grid-auto-columns:minmax(196px,64%);
+              gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; }
+  ul.ribbon li { scroll-snap-align:start; position:relative; background:var(--paper-2); border:1px solid var(--line); border-top:4px solid var(--fest);
+                 border-radius:6px; padding:12px 14px 14px; font-size:13px; color:var(--text-2); min-height:150px; overflow:hidden; }
+  ul.ribbon li .yr { display:block; font-size:44px; font-weight:600; line-height:1; letter-spacing:-.03em; color:transparent;
+                     -webkit-text-stroke:1.5px var(--ink); margin:2px 0 10px; font-variant-numeric:tabular-nums; }
+  ul.ribbon li a, ul.ribbon li strong { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
+  ul.ribbon li a:hover { color:var(--signal); }
+  ul.ribbon li .sep { display:none; }
+  ul.ribbon li.now { background:var(--cream); border-color:var(--cream); border-top-color:var(--fest); color:var(--cream-2); }
+  ul.ribbon li.now .yr { color:var(--cream-ink); -webkit-text-stroke:0; text-shadow:3px 3px 0 var(--fest); }
+  ul.ribbon li.now a, ul.ribbon li.now strong { color:var(--cream-ink); }
+  ul.ribbon li.now .chip { border-color:var(--cream-ink); color:var(--cream-ink); margin:4px 0 6px; }
+  ul.ribbon li.gap { border-top-color:var(--line-2); background:repeating-linear-gradient(135deg, var(--paper-2) 0 10px, var(--paper) 10px 20px); }
+  ul.ribbon li.gap .yr { -webkit-text-stroke-color:var(--text-3); text-decoration:line-through; text-decoration-color:var(--coral); text-decoration-thickness:3px; }
+  ul.ribbon li.gap .stamp { display:inline-block; border:2px solid var(--coral); color:var(--coral); font-weight:600; font-size:12px; letter-spacing:.14em;
+                            text-transform:uppercase; padding:2px 8px; transform:rotate(-6deg); margin:0 0 8px; background:var(--paper); }
+  ul.ribbon li.gap .what { display:block; color:var(--ink); font-weight:600; font-size:15px; }
+  ul.ribbon li.gap a.src { display:inline; font-size:13px; font-weight:500; color:var(--signal); text-decoration:underline; }
+  @media (min-width:720px) { ul.ribbon { grid-auto-flow:row; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); overflow:visible; } }
+  /* What we know: a grid of facts, each a label over its value. */
+  dl.facts { margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  dl.facts > div { background:var(--paper); padding:12px 14px 14px; }
+  dl.facts dt { font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--flare); margin:0 0 4px; }
+  dl.facts dd { margin:0; font-size:15px; color:var(--ink); overflow-wrap:anywhere; }
+  dl.facts dd .sub { display:block; color:var(--text-2); font-size:13px; }
+  /* The regulars: a numbered bill, each with a dot per year on record. */
+  ol.regulars { list-style:none; padding:0; margin:14px 0 0; }
+  ol.regulars li { display:grid; grid-template-columns:52px 1fr; grid-template-rows:auto auto; gap:2px 12px; padding:12px 0; border-bottom:1px solid var(--line); }
+  ol.regulars .rank { grid-row:1 / span 2; font-size:34px; font-weight:600; line-height:1; color:transparent; -webkit-text-stroke:1.2px var(--fest); font-variant-numeric:tabular-nums; }
+  ol.regulars .who { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; font-weight:600; font-size:16px; }
+  ol.regulars .who a { color:var(--ink); text-decoration-color:var(--line-2); }
+  ol.regulars .who a:hover { color:var(--signal); }
+  ol.regulars .yrs { color:var(--text-2); font-size:13px; font-weight:500; }
+  ol.regulars .dots { display:flex; flex-wrap:wrap; gap:3px; }
+  ol.regulars .dots i { width:9px; height:9px; border-radius:50%; border:1px solid var(--line-2); }
+  ol.regulars .dots i.on { background:var(--fest); border-color:var(--fest); }
+  /* In numbers: big figures, then acts per year as bars. */
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:16px 0 0; }
+  .stats p { margin:0; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:4px; padding:12px 14px; }
+  .stats b { display:block; font-size:36px; line-height:1.05; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+  .stats span { color:var(--text-2); font-size:13px; }
+  ol.bars { list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
+  ol.bars li { flex:1 0 24px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; color:var(--text-2); }
+  ol.bars li > a { flex:1; align-self:stretch; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-decoration:none; color:var(--text-2); }
+  ol.bars .b { width:100%; height:calc(150px * var(--p, 0)); background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 55%, var(--coral))); border-radius:2px 2px 0 0; }
+  ol.bars a:hover .b { background:var(--signal); }
+  ol.bars li.gap .b { height:6px; background:var(--coral); }
+  ol.bars li.none .b { height:2px; background:var(--line-2); }
+  ol.bars .v { font-size:11px; font-variant-numeric:tabular-nums; margin-bottom:3px; color:var(--ink); }
+  ol.bars li.gap .v { color:var(--coral); font-weight:600; }
+  ol.bars .y { font-size:11px; margin-top:4px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  section.lookback { background:var(--paper-2); border-left:4px solid var(--fest) !important; }
   section.lookback h2 { border-top:0; padding-top:0; }
   nav.other { margin-top:48px; }
-  nav.other ul { padding-left:0; list-style:none; columns:2 240px; column-gap:24px; }
-  nav.other li { padding:6px 0; break-inside:avoid; color:var(--text-2); font-size:14px; }
-  nav.other a { color:var(--ink); font-weight:600; }
+  nav.other h3 { font-size:12px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--text-2); margin:22px 0 10px; }
+  ul.cards { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+  ul.cards li { position:relative; background:var(--paper-2); border:1px solid var(--line); border-radius:6px; padding:12px 14px 12px 18px; font-size:13px; color:var(--text-2); overflow:hidden; }
+  ul.cards li::before { content:""; position:absolute; left:0; top:0; bottom:0; width:5px; background:var(--c); }
+  ul.cards li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; }
+  ul.cards li a::after { content:""; position:absolute; inset:0; }
+  ul.cards li:hover { border-color:var(--line-2); }
+  ul.cards li span { display:block; }
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
@@ -815,15 +919,35 @@ two.parentNode.insertBefore(twenty, two);
 <div class="hero">
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Forbidden Kingdom 2027</span></nav>
+  <div class="poster">
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Forbidden Kingdom<span class="loc"> · Central Florida Fairgrounds</span></span></div>
+   <div class="poster-copy">
   <h1>Forbidden Kingdom 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Apr 23–25, 2027 · Central Florida Fairgrounds · Orlando, FL</p>
   <p class="tag">Three days, five stages in Orlando</p>
+  <p class="countdown" data-start="2027-04-23" hidden></p>
   <p class="checked">Sources last checked on <time datetime="2026-11-23">2026-11-23</time>.</p>
   <p class="go"><a class="btn primary" href="/?f=forbidden-kingdom-2027">Plan it in Plursky</a><a class="btn" href="#lineup-h">See the lineup</a></p>
+   </div>
+  </div>
  </div>
 </div>
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#stay-h">Stay</a><a href="#past-h">Past years</a></div></nav>
+<script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
+
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
+
+  <section class="facts" aria-labelledby="facts-h">
+    <h2 id="facts-h">What we know so far</h2>
+    <dl class="facts">
+      <div><dt>When</dt><dd>Apr 23–25, 2027</dd></div>
+      <div><dt>Where</dt><dd>Central Florida Fairgrounds · Orlando, FL</dd></div>
+      <div><dt>Lineup</dt><dd><a href="#lineup-h">117 acts</a></dd></div>
+      <div><dt>Set times</dt><dd>Not on Plursky yet</dd></div>
+      <div><dt>Past years</dt><dd><a href="#past-h">8 years on Plursky</a></dd></div>
+      <div><dt>Official site</dt><dd><a href="https://www.forbiddenkingdomfestival.com/" rel="noopener">www.forbiddenkingdomfestival.com</a></dd></div>
+    </dl>
+  </section>
 
 
   <section aria-labelledby="answers-h">
@@ -969,26 +1093,64 @@ two.parentNode.insertBefore(twenty, two);
       </ul>
     </details>
   </section>
+  <section class="regulars" aria-labelledby="regulars-h">
+    <h2 id="regulars-h">The regulars</h2>
+    <p class="note">The acts billed at Forbidden Kingdom in the most years Plursky has, 2019 to 2026. These are past performers. A tag marks the ones on this year's lineup.</p>
+    <ol class="regulars">
+      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/excision/">Excision</a><span class="yrs">7 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2019, 2020, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/midnight-tyrannosaurus/">Midnight Tyrannosaurus</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2019, 2020, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">03</span><span class="who">YDG<span class="yrs">6 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/funtcase/">FuntCase</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2019, 2020, 2021, 2022, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">05</span><span class="who">Goon<span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2020, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/atliens/">ATLiens</a><span class="yrs">5 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2020, 2021, 2023, 2024, 2026"><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/dream-takers/">Dream Takers</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2021, 2022, 2023, 2024, 2026"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">08</span><span class="who">HE$H<span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2019, 2021, 2024, 2025, 2026"><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/svdden-death/">Svdden Death</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2020, 2022, 2024, 2025, 2026"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/og-nixin/">OG Nixin</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2020, 2021, 2022, 2023, 2025"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
+    </ol>
+  </section>
 
+
+  <section aria-labelledby="past-h">
+    <h2 id="past-h">Forbidden Kingdom through the years</h2>
+    <p class="note">8 years on Plursky, back to 2019. Pick a year to open its lineup in Past Festivals.</p>
+    <ul class="ribbon">
+      <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Forbidden Kingdom 2027</strong> <span class="chip">This page</span> Apr 23–25, 2027</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/?tab=past&amp;edition=forbidden-kingdom-2026">Forbidden Kingdom 2026</a><span class="sep"> — </span>Apr 25–26, 2026, 64 acts, unofficial lineup from orlandoshine.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/?tab=past&amp;edition=forbidden-kingdom-2025">Forbidden Kingdom 2025</a><span class="sep"> — </span>May 30–31, 2025, 89 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/?tab=past&amp;edition=forbidden-kingdom-2024">Forbidden Kingdom 2024</a><span class="sep"> — </span>Jun 7–8, 2024, 101 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/?tab=past&amp;edition=forbidden-kingdom-2023">Forbidden Kingdom 2023</a><span class="sep"> — </span>Jun 9–10, 2023, 107 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/?tab=past&amp;edition=forbidden-kingdom-2022">Forbidden Kingdom 2022</a><span class="sep"> — </span>May 6–7, 2022, 131 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2021</span><a href="/?tab=past&amp;edition=forbidden-kingdom-2021">Forbidden Kingdom 2021</a><span class="sep"> — </span>Jun 11–12, 2021, 67 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2020</span><a href="/?tab=past&amp;edition=forbidden-kingdom-2020">Forbidden Kingdom 2020</a><span class="sep"> — </span>Feb 15–16, 2020, 73 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/?tab=past&amp;edition=forbidden-kingdom-2019">Forbidden Kingdom 2019</a><span class="sep"> — </span>Feb 16–17, 2019, 20 acts, unofficial lineup from exronmusic.com, set times not verified</li>
+    </ul>
+    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
+  </section>
+  <section class="numbers" aria-labelledby="numbers-h">
+    <h2 id="numbers-h">Forbidden Kingdom in numbers</h2>
+    <div class="stats">
+      <p><b>8</b><span>years on Plursky, 2019 to 2026</span></p>
+      <p><b>409</b><span>different artists billed</span></p>
+      <p><b>131</b><span>acts in 2022, the biggest lineup</span></p>
+      <p><b>7</b><span>years for Excision, the most of any act</span></p>
+    </div>
+    <h3>Acts on the lineup, year by year</h3>
+    <ol class="bars">
+      <li style="--p:0.153"><a href="/?tab=past&amp;edition=forbidden-kingdom-2019" aria-label="Forbidden Kingdom 2019: 20 acts"><span class="v">20</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:0.557"><a href="/?tab=past&amp;edition=forbidden-kingdom-2020" aria-label="Forbidden Kingdom 2020: 73 acts"><span class="v">73</span><span class="b"></span><span class="y">’20</span></a></li>
+      <li style="--p:0.511"><a href="/?tab=past&amp;edition=forbidden-kingdom-2021" aria-label="Forbidden Kingdom 2021: 67 acts"><span class="v">67</span><span class="b"></span><span class="y">’21</span></a></li>
+      <li style="--p:1.000"><a href="/?tab=past&amp;edition=forbidden-kingdom-2022" aria-label="Forbidden Kingdom 2022: 131 acts"><span class="v">131</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.817"><a href="/?tab=past&amp;edition=forbidden-kingdom-2023" aria-label="Forbidden Kingdom 2023: 107 acts"><span class="v">107</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.771"><a href="/?tab=past&amp;edition=forbidden-kingdom-2024" aria-label="Forbidden Kingdom 2024: 101 acts"><span class="v">101</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.679"><a href="/?tab=past&amp;edition=forbidden-kingdom-2025" aria-label="Forbidden Kingdom 2025: 89 acts"><span class="v">89</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:0.489"><a href="/?tab=past&amp;edition=forbidden-kingdom-2026" aria-label="Forbidden Kingdom 2026: 64 acts"><span class="v">64</span><span class="b"></span><span class="y">’26</span></a></li>
+    </ol>
+  </section>
 
   <section aria-labelledby="stay-h">
     <h2 id="stay-h">Where to stay</h2>
     <p><a href="https://www.stay22.com/allez/roam?aid=dimhour&amp;address=Central+Florida+Fairgrounds%2C+Orlando%2C+FL&amp;checkin=2027-04-23&amp;checkout=2027-04-26&amp;campaign=plursky_forbidden_kingdom_2027" rel="sponsored noopener">See hotels and rentals near Central Florida Fairgrounds</a> for the festival dates. Plursky earns a commission if you book through this link, at no extra cost to you.</p>
-  </section>
-
-  <section aria-labelledby="past-h">
-    <h2 id="past-h">Past editions of Forbidden Kingdom</h2>
-    <ul>
-      <li><a href="/?tab=past&amp;edition=forbidden-kingdom-2026">Forbidden Kingdom 2026</a><span class="sep"> — </span>Apr 25–26, 2026, 64 acts, unofficial lineup from orlandoshine.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=forbidden-kingdom-2025">Forbidden Kingdom 2025</a><span class="sep"> — </span>May 30–31, 2025, 89 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=forbidden-kingdom-2024">Forbidden Kingdom 2024</a><span class="sep"> — </span>Jun 7–8, 2024, 101 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=forbidden-kingdom-2023">Forbidden Kingdom 2023</a><span class="sep"> — </span>Jun 9–10, 2023, 107 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=forbidden-kingdom-2022">Forbidden Kingdom 2022</a><span class="sep"> — </span>May 6–7, 2022, 131 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=forbidden-kingdom-2021">Forbidden Kingdom 2021</a><span class="sep"> — </span>Jun 11–12, 2021, 67 acts, unofficial lineup from EDM Identity, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=forbidden-kingdom-2020">Forbidden Kingdom 2020</a><span class="sep"> — </span>Feb 15–16, 2020, 73 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=forbidden-kingdom-2019">Forbidden Kingdom 2019</a><span class="sep"> — </span>Feb 16–17, 2019, 20 acts, unofficial lineup from exronmusic.com, set times not verified</li>
-    </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
   </section>
 
   <section aria-labelledby="app-h">
@@ -1003,23 +1165,28 @@ two.parentNode.insertBefore(twenty, two);
   </section>
 
   <nav class="other" aria-labelledby="other-h">
-    <h2 id="other-h">Other festivals on Plursky</h2>
-    <ul>
-      <li><a href="/f/ubbi-dubbi-2027/">Ubbi Dubbi 2027</a> — Apr 23–24, 2027</li>
-      <li><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027</a> — Apr 30, 2027 – May 2, 2027</li>
-      <li><a href="/f/ultra-south-africa-2027/">Ultra South Africa 2027</a> — Apr 30, 2027 – May 1, 2027</li>
-      <li><a href="/f/coachella-2027/">Coachella 2027</a> — Apr 9–11 &amp; 16–18, 2027</li>
+    <h2 id="other-h">Explore more festivals</h2>
+    <h3>Around the same time</h3>
+    <ul class="cards">
+      <li style="--c:#f472b6"><a href="/f/ubbi-dubbi-2027/">Ubbi Dubbi 2027</a><span>Apr 23–24, 2027</span><span>Panther Island Pavilion</span></li>
+      <li style="--c:#22c55e"><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027</a><span>Apr 30, 2027 – May 2, 2027</span><span>Itu</span></li>
+      <li style="--c:#a855f7"><a href="/f/ultra-south-africa-2027/">Ultra South Africa 2027</a><span>Apr 30, 2027 – May 1, 2027</span><span>South Africa</span></li>
+      <li style="--c:#ec4899"><a href="/f/coachella-2027/">Coachella 2027</a><span>Apr 9–11 &amp; 16–18, 2027</span><span>Indio</span></li>
+      <li style="--c:#3b82f6"><a href="/f/time-warp-2027/">Time Warp Germany 2027</a><span>Apr 3, 2027</span><span>Maimarkthalle</span></li>
+      <li style="--c:#ec4899"><a href="/f/edc-lv-2027/">EDC Las Vegas 2027</a><span>May 14–16 &amp; 21–23, 2027</span><span>Las Vegas Motor Speedway</span></li>
+      <li style="--c:#c084fc"><a href="/f/beyond-wonderland-socal-2027/">Beyond Wonderland SoCal 2027</a><span>Mar 26–27, 2027</span><span>NOS Events Center</span></li>
+      <li style="--c:#2CD0D6"><a href="/f/ultra-miami-2027/">Ultra Miami 2027</a><span>Mar 26–28, 2027</span><span>Bayfront Park</span></li>
     </ul>
-    <details class="more">
-      <summary>Show 4 more</summary>
-      <ul>
-        <li><a href="/f/time-warp-2027/">Time Warp Germany 2027</a> — Apr 3, 2027</li>
-        <li><a href="/f/edc-lv-2027/">EDC Las Vegas 2027</a> — May 14–16 &amp; 21–23, 2027</li>
-        <li><a href="/f/beyond-wonderland-socal-2027/">Beyond Wonderland SoCal 2027</a> — Mar 26–27, 2027</li>
-        <li><a href="/f/ultra-miami-2027/">Ultra Miami 2027</a> — Mar 26–28, 2027</li>
-      </ul>
-    </details>
-
+    <h3>Also in North America</h3>
+    <ul class="cards">
+      <li style="--c:#f59e0b"><a href="/f/lightning-in-a-bottle-2027/">Lightning in a Bottle 2027</a><span>May 26–30, 2027</span><span>Buena Vista Lake</span></li>
+      <li style="--c:#dc2626"><a href="/f/bottlerock-2027/">BottleRock Napa Valley 2027</a><span>May 28–30, 2027</span><span>Napa Valley Expo</span></li>
+      <li style="--c:#94a3b8"><a href="/f/movement-2027/">Movement 2027</a><span>May 29–31, 2027</span><span>Hart Plaza</span></li>
+      <li style="--c:#ec4899"><a href="/f/suenos-2027/">Sueños Music Festival 2027</a><span>May 29–30, 2027</span><span>Grant Park</span></li>
+      <li style="--c:#a855f7"><a href="/f/project-glow-2027/">Project GLOW 2027</a><span>Jun 5–6, 2027</span><span>RFK Festival Grounds</span></li>
+      <li style="--c:#ec4899"><a href="/f/beyond-wonderland-midwest-2027/">Beyond Wonderland Midwest 2027</a><span>Jun 10–13, 2027</span><span>Chicagoland Speedway</span></li>
+    </ul>
+    <p class="note"><a href="/welcome/#festivals">See every festival on Plursky</a></p>
   </nav>
 
   <section class="sources" aria-labelledby="sources-h">
@@ -1028,7 +1195,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.forbiddenkingdomfestival.com/" rel="noopener">https://www.forbiddenkingdomfestival.com/</a> (read 2026-11-23)</li>
       <li>Lineup: <a href="https://www.forbiddenkingdomfestival.com/lineup/" rel="noopener">https://www.forbiddenkingdomfestival.com/lineup/</a> (official, read 2026-11-23)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-03">2026-12-03</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-05">2026-12-05</time>.</p>
   </section>
 
   <footer>
