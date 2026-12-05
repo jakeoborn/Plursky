@@ -31,6 +31,7 @@ function useHistorical(path) {
   const [attempt, setAttempt] = React.useState(0);
   React.useEffect(() => {
     let live = true;
+    if (!path) { setRes({ status: "error" }); return () => { live = false; }; }
     setRes({ status: "loading" });
     _histFetch(path).then(data => { if (live) setRes({ status: "ready", data }); })
       .catch(() => { if (live) setRes({ status: "error" }); });
@@ -441,7 +442,9 @@ function HistoricalEditionView({ state, setState }) {
   // festival's own year: a look-back never offers its year or a later one.
   const cap = state.pastBefore;
   const years = listed.filter(e => e.festivalId === meta.festivalId && (e.id === meta.id || !cap || e.year < cap)).sort((a, b) => b.year - a.year);
-  const go = id => setState(s => ({ ...s, pastEdition: id }));
+  // A ribbon switch replaces the address rather than adding an entry, so
+  // Back still leaves the page in one step.
+  const go = id => { if (window._navReplaceNext) window._navReplaceNext(); setState(s => ({ ...s, pastEdition: id })); };
   return <_HistEdition key={meta.id} meta={meta} back={back} years={years} go={go} archiveSize={listed.length} cap={cap} />;
 }
 
@@ -606,7 +609,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   const [res, retry] = useHistorical(`editions/${meta.id}.json`);
   // Only an id the index lists is fetched (meta came from it), so the path
   // can never be arbitrary; a failed history just leaves the extras off.
-  const [histRes] = useHistorical(`history/${/^[a-z0-9-]+$/.test(meta.festivalId || "") ? meta.festivalId : "none"}.json`);
+  const [histRes] = useHistorical(/^[a-z0-9-]+$/.test(meta.festivalId || "") ? `history/${meta.festivalId}.json` : null);
   const rawHist = histRes.status === "ready" && histRes.data && histRes.data.artists ? histRes.data : null;
   // As a look-back (cap), the "Also here" years stop short of the festival's
   // own year too, like the ribbon.

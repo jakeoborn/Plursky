@@ -18,7 +18,7 @@
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, unlinkSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -27,6 +27,7 @@ export function buildHistory(editions) {
   const total = new Map();                    // performer key → editions listing it, archive-wide
   const byFest = new Map();                   // festivalId → { years:Set, keys: Map<key, Set<year>> }
   for (const e of editions) {
+    if (e.status === "canceled") continue;    // never ran: not a year the library lists
     const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
     if (!byFest.has(fid)) byFest.set(fid, { years: new Set(), keys: new Map() });
     const f = byFest.get(fid);
@@ -60,7 +61,7 @@ export function readEditions() {
 export function writeHistory({ check = false, log = console.log } = {}) {
   const built = buildHistory(readEditions());
   const dir = H("history");
-  mkdirSync(dir, { recursive: true });
+  if (!check) mkdirSync(dir, { recursive: true });
   let bad = 0;
   const want = new Set();
   for (const [fid, h] of Object.entries(built)) {
@@ -70,7 +71,7 @@ export function writeHistory({ check = false, log = console.log } = {}) {
       if (!existsSync(file) || readFileSync(file, "utf8") !== body) { bad++; console.error(`  ✗ history/${fid}.json is not what the editions build — rerun build-artist-history.mjs`); }
     } else writeFileSync(file, body);
   }
-  for (const f of readdirSync(dir).filter(f => f.endsWith(".json") && !want.has(f))) {
+  for (const f of (existsSync(dir) ? readdirSync(dir) : []).filter(f => f.endsWith(".json") && !want.has(f))) {
     if (check) { bad++; console.error(`  ✗ history/${f} has no edition — rerun build-artist-history.mjs`); }
     else unlinkSync(join(dir, f));
   }
@@ -78,6 +79,6 @@ export function writeHistory({ check = false, log = console.log } = {}) {
   return bad;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   process.exit(writeHistory({ check: process.argv.includes("--check") }) ? 1 : 0);
 }

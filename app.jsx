@@ -1196,6 +1196,7 @@ function App() {
   React.useEffect(() => {
     window._pushNav = _pushNav;
     window._popNav = _popNav;
+    window._navReplaceNext = () => { _navFollowRef.current = true; };
   }, [_pushNav, _popNav]);
 
   // Screen links: the address follows the screen, and browser Back follows
@@ -1248,7 +1249,9 @@ function App() {
       _navFollowRef.current = true;
       setState(p => ({
         ...p, tab: nextTab, artist: nextArtist,
-        ...(nextTab === "past" ? { pastEdition: nextEdition, pastBefore: null } : {}),
+        // A look-back's cap holds while Back/Forward stays on that festival.
+        ...(nextTab === "past" ? { pastEdition: nextEdition, pastBefore: nextEdition && p.pastEdition
+          && nextEdition.replace(/-\d{4}$/, "") === p.pastEdition.replace(/-\d{4}$/, "") ? p.pastBefore : null } : {}),
       }));
     };
     // A page restored from the back/forward cache after a festival switch is

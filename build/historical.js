@@ -19,6 +19,14 @@ function useHistorical(path) {
   var [attempt, setAttempt] = React.useState(0);
   React.useEffect(() => {
     var live = true;
+    if (!path) {
+      setRes({
+        status: "error"
+      });
+      return () => {
+        live = false;
+      };
+    }
     setRes({
       status: "loading"
     });
@@ -775,10 +783,13 @@ function HistoricalEditionView({
   var listed = _histListedEditions(idx.data);
   var cap = state.pastBefore;
   var years = listed.filter(e => e.festivalId === meta.festivalId && (e.id === meta.id || !cap || e.year < cap)).sort((a, b) => b.year - a.year);
-  var go = id => setState(s => ({
-    ...s,
-    pastEdition: id
-  }));
+  var go = id => {
+    if (window._navReplaceNext) window._navReplaceNext();
+    setState(s => ({
+      ...s,
+      pastEdition: id
+    }));
+  };
   return React.createElement(_HistEdition, {
     key: meta.id,
     meta: meta,
@@ -1034,7 +1045,7 @@ function _HistEdition({
   cap = null
 }) {
   var [res, retry] = useHistorical(`editions/${meta.id}.json`);
-  var [histRes] = useHistorical(`history/${/^[a-z0-9-]+$/.test(meta.festivalId || "") ? meta.festivalId : "none"}.json`);
+  var [histRes] = useHistorical(/^[a-z0-9-]+$/.test(meta.festivalId || "") ? `history/${meta.festivalId}.json` : null);
   var rawHist = histRes.status === "ready" && histRes.data && histRes.data.artists ? histRes.data : null;
   var hist = React.useMemo(() => {
     if (!rawHist || !cap) return rawHist;
