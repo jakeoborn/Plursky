@@ -102,7 +102,7 @@ for (const [p, m, l] of MUST_ACCEPT) {
 // ── THE REAL SCAN ─────────────────────────────────────────────────────────
 // git ls-files -s gives mode and path together, so the exec bit comes from the
 // INDEX (what CI checks out) and not from this laptop's working tree.
-const rows = execFileSync('git', ['ls-files', '-s'], { cwd: ROOT, encoding: 'utf8' })
+const rows = execFileSync('git', ['ls-files', '-s'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 })
   .split('\n').filter(Boolean)
   .map(l => {
     const m = l.match(/^(\d{6})\s+[0-9a-f]+\s+\d+\t(.*)$/);

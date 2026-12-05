@@ -62,7 +62,7 @@ ok(acl?.config?.id === "acl-2026", "could not load the acl-2026 data set");
 const swSrc = readFileSync(join(ROOT, "sw.js"), "utf8");
 const localBlock = (swSrc.match(/const LOCAL = \[([\s\S]*?)\n\];/) || [, ""])[1];
 const LOCAL = new Set([...localBlock.matchAll(/['"`]\.\/([^'"`?]*)(?:\?[^'"`]*)?['"`]/g)].map(m => m[1]));
-const tracked = new Set(execFileSync("git", ["ls-files"], { cwd: ROOT, encoding: "utf8" }).split("\n").filter(Boolean));
+const tracked = new Set(execFileSync("git", ["ls-files"], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 << 20 }).split("\n").filter(Boolean));
 
 const grid = v => Math.round(1000 * v / M.derivativeSize[0]) / 10;
 
