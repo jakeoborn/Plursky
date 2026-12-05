@@ -4263,6 +4263,20 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── 1z-c5b. Festival career model ────────────────────────────────────────
+// The Past Festivals passport, in Node: which photos and seen sets make a
+// festival year, which name an act, and the "this week" pick.
+{
+  console.log("▸ Festival career gate — only photos placed at a festival and sets marked seen make your festival years");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-fan-career.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Festival career failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-c6. Past Festivals UI ─────────────────────────────────────────────
 // The library screens at 393pt, driven through the switcher: every count and
 // row comes from data/historical, a lineup_only edition renders names with no
