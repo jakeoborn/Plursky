@@ -1,22 +1,32 @@
 {
   "id": "tomorrowland-winter-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "djmag.com",
-    "url": "https://djmag.com/news/tomorrowland-winter-2026-full-line-announced",
-    "title": "Tomorrowland Winter 2026 full line-up announced",
-    "publisher": "DJ Mag",
-    "published": "2025-11-14",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "9d30e15001e805fc5dc54376aafc024605ed93aa189a5515a129f3b121389110",
-    "bytes": 1077
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tmlwinter26/",
+    "title": "Tomorrowland Winter 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-07-14",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "1964b5d174b0f18ad79001f3b9c11cd816dde9bafd4e8f9ebc112875ece44996",
+    "bytes": 8777
   },
   "printed": {
-    "days": null
+    "title": "Tomorrowland Winter 2026",
+    "days": [
+      "Tuesday 24th Mar",
+      "Wednesday 25th Mar",
+      "Thursday 26th Mar",
+      "Friday 27th Mar",
+      "Saturday 21st Mar",
+      "Sunday 22nd Mar",
+      "Monday 23rd Mar"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +37,24 @@
     "evidence": "https://press.winter.tomorrowland.com/this-was-tomorrowland-winter-2026",
     "published": "2026-03-29"
   },
-  "note": "DJ Mag's news of the full-lineup announcement, which names only the headliners and a few other acts in its text (the full lineup is an embedded graphic, not included) and prints no days or stages; more than a hundred artists played over the week.",
+  "note": "Only full-festival Clashfinder for Tomorrowland Winter 2026 (list shows 7 days / 8 stages / 130 acts; 180 timed sets across Sat 21 to Fri 27 Mar, none on Sat 28, the departure day). Moose Bar appears as two stage rows (by day / by night). Skipped tomorrowlandwinter2026livestream (livestream grid, 2 stages). Edited after the festival.",
+  "emptyDays": [
+    "2026-03-28"
+  ],
   "verified": {
-    "billings": 16,
-    "inSourceText": true
+    "billings": 130,
+    "inSourceText": true,
+    "sets": 180
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "MAINSTAGE",
+    "CAGE",
+    "CORE",
+    "MOOSE BAR by night",
+    "MOOSE BAR by day",
+    "ORBYZ",
+    "FROZEN LOTUS",
+    "REFLECTION OF LOVE"
+  ],
   "dropped": []
 }

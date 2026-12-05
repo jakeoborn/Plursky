@@ -55,7 +55,7 @@ import { parseAwakeningsLineup, awakeningsRows, printedDate as awPrintedDate } f
 import { parseCreamfieldsArtists, creamfieldsRows } from "./historical/creamfields-artists.mjs";
 import { parseEfLineup, printedRun as efPrintedRun } from "./historical/ef-lineup.mjs";
 import { censusRow, runDates, CENSUS as CREAMFIELDS_CENSUS } from "./historical/extract-creamfields.mjs";
-import { METHOD as UNOFFICIAL_METHOD, billedIn, censusRun, clashfinderDay, parseClashfinder, sourceProblems } from "./historical/unofficial.mjs";
+import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, billedIn, censusRun, clashfinderDay, parseClashfinder, sourceProblems } from "./historical/unofficial.mjs";
 import { parseCreamfieldsLineup, creamfieldsLineupRows, printedDate } from "./historical/creamfields-lineup.mjs";
 import { RESPELLED as CREAMFIELDS_RESPELLED } from "./historical/extract-creamfields-lineup.mjs";
 import { parseUltraEuropeArtists, countdownDate as ueCountdownDate } from "./historical/ultra-europe-artists.mjs";
@@ -1503,7 +1503,7 @@ if (base && edc) {
     ok(untoldRows(utp, ["2024-08-09", "2024-08-10", "2024-08-11", "2024-08-12"]) === null, "an UNTOLD page printing another run proves nothing");
     ok(untoldRows(parseUntoldArtists(utPage({ entries: utEntries.slice(0, 4) }), { year: 2024 }), UT24) === null, "an UNTOLD page missing a day of the run proves nothing");
     ok(untoldRows(parseUntoldArtists(utPage({ entries: [...utEntries, utEntry("X", "Day 5", "2024-08-12", "Main")] }), { year: 2024 }), UT24) === null, "an UNTOLD page with a day past the run proves nothing");
-    ok(Object.keys(EDITIONS).filter(k => k.startsWith("untold-") && EDITIONS[k].method !== "unofficial_lineup").every(k => UNTOLD_EDITIONS.includes(k)), "every official UNTOLD edition is one the extractor reads");
+    ok(Object.keys(EDITIONS).filter(k => k.startsWith("untold-") && !UNOFFICIAL_METHODS.includes(EDITIONS[k].method)).every(k => UNTOLD_EDITIONS.includes(k)), "every official UNTOLD edition is one the extractor reads");
     const utMust = (what, html, year = 2024) => { let bad = false; try { parseUntoldArtists(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
     utMust("an UNTOLD 2024 page read as another year's", utPage(), 2025);
     utMust("an UNTOLD page with another title", utPage({ title: "Stages - Untold Festival" }));
@@ -2034,7 +2034,7 @@ const MONTH = ["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST"
 for (const [id, e] of Object.entries(editions)) {
   const led = JSON.parse(readFileSync(H(`ledger/${id}.json`), "utf8")), rev = reviewFor(id);
   for (const d of e.days) {
-    if (led.method === "unofficial_lineup") {
+    if (UNOFFICIAL_METHODS.includes(led.method)) {
       // An unofficial lineup's dates are the census's dated run for the year,
       // which the ledger's datesFrom must quote; a Clashfinder day heading
       // must also name this date (its weekday, day and month).
@@ -2324,7 +2324,9 @@ for (const [id, e] of Object.entries(editions)) {
   // names its press source, so it has no official page to check against.
   for (const id of Object.keys(EDITIONS).filter(id => EDITIONS[id].year >= 2026 && UNOFFICIAL_IDS.includes(id) && existsSync(H(`editions/${id}.json`)))) {
     const ed = JSON.parse(readFileSync(H(`editions/${id}.json`), "utf8"));
-    ok(ed.completeness === "lineup_only" && ed.provenance?.unofficial === true && !!ed.provenance?.source?.url, `${id}: a 2026 unofficial lineup must be lineup-only and name its source`);
+    const timed = EDITIONS[id].method === SCHEDULE_METHOD;
+    ok((timed ? ed.completeness !== "lineup_only" && ed.sets.length > 0 : ed.completeness === "lineup_only") && ed.provenance?.unofficial === true && !!ed.provenance?.source?.url,
+      `${id}: a 2026 unofficial ${timed ? "schedule must carry its sets" : "lineup must be lineup-only"} and name its source`);
   }
   // A 2026 edition read from the app's own finished dataset has no archived
   // lineup page to check against: it must instead re-derive exactly from that
@@ -2562,22 +2564,32 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     const x = { ...good }; mut(x);
     ok(sourceProblems(x, "t").some(m => by.test(m)), `an unofficial source with ${label} is caught`);
   }
-  for (const id of UNOFFICIAL_IDS) ok(EDITIONS[id]?.method === UNOFFICIAL_METHOD, `${id}: an unofficial entry is also registered as ${EDITIONS[id]?.method}`);
+  for (const id of UNOFFICIAL_IDS) ok(UNOFFICIAL_METHODS.includes(EDITIONS[id]?.method), `${id}: an unofficial entry is also registered as ${EDITIONS[id]?.method}`);
   const INDEX_ROW = id => JSON.parse(readFileSync(H("index.json"), "utf8")).editions.find(x => x.id === id);
   const unofficial = Object.values(editions).filter(e => e.provenance?.unofficial);
   for (const e of unofficial) {
-    ok(e.completeness === "lineup_only" && !e.sets.length && !("official" in e.provenance), `${e.id}: an unofficial source must make a lineup_only edition with no official source`);
+    if (e.provenance.extractionMethod === SCHEDULE_METHOD) ok(e.completeness !== "lineup_only" && e.sets.length > 0 && !("official" in e.provenance), `${e.id}: an unofficial schedule must carry its sets and no official source`);
+    else ok(e.completeness === "lineup_only" && !e.sets.length && !("official" in e.provenance), `${e.id}: an unofficial source must make a lineup_only edition with no official source`);
     ok(INDEX_ROW(e.id)?.unofficialSource?.name, `${e.id}: the Past Festivals list does not name its unofficial source`);
   }
-  const u = unofficial[0];
+  const u = unofficial.find(e => e.provenance.extractionMethod === UNOFFICIAL_METHOD);
   if (u) {
     mustFail("an unofficial lineup gains a set", m => { m.sets.push({ id: `${m.id}:d1:x:2000:y`, artistId: m.artists[0].id, day: 1, stageId: m.stages[0]?.id, start: "20:00", end: "21:00" }); }, u, undefined, /no sets/);
-    mustFail("an unofficial lineup promoted to a complete schedule", m => { m.completeness = "complete_schedule"; }, u, undefined, /never trusted for set times/);
+    mustFail("an unofficial lineup promoted to a complete schedule", m => { m.completeness = "complete_schedule"; }, u, undefined, /has no times, so it cannot make/);
     mustFail("an unofficial lineup stops saying so", m => { delete m.provenance.unofficial; }, u, undefined, /not marked unofficial/);
     mustFail("an unofficial lineup claims an official source", m => { m.provenance.official = "https://example.com/"; }, u, undefined, /names an official source/);
     mustFail("an unofficial source loses its hash", m => { m.provenance.source.sha256 = ""; }, u, undefined, /hash missing/);
     mustFail("an unofficial capture is not its source", m => { m.provenance.captures[0].url = "https://example.com/other"; }, u, undefined, /capture is not its source/);
     mustFail("an official extraction carries an unofficial source", m => { m.provenance.extractionMethod = "official_lineup_html"; }, u, undefined, /registered as unofficial_lineup|carries an unofficial source/);
+  }
+  // An unofficial schedule keeps its sets, says so, and names a timetable source.
+  const us = unofficial.find(e => e.provenance.extractionMethod === SCHEDULE_METHOD);
+  ok(!!us, "no unofficial schedule edition was built (Creamfields 2026 should be one)");
+  if (us) {
+    mustFail("an unofficial schedule loses its sets", m => { m.completeness = "lineup_only"; m.sets = []; }, us, undefined, /must carry its sets|carry no sets/);
+    mustFail("an unofficial schedule stops saying so", m => { delete m.provenance.unofficial; }, us, undefined, /not marked unofficial/);
+    mustFail("an unofficial schedule claims an official source", m => { m.provenance.official = "https://example.com/"; }, us, undefined, /names an official source/);
+    mustFail("an unofficial schedule names a lineup-only source", m => { m.provenance.source.kind = "poster"; }, us, undefined, /not trusted for set times/);
   }
   // A day the festival cancelled is left out, with the saved article's proof.
   const uc = unofficial.find(e => e.provenance.cancelledDays?.length);

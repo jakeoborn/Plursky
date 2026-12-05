@@ -1,25 +1,25 @@
 {
   "id": "movement-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "5mag.net",
-    "url": "https://5mag.net/calendar/festivals/daily-lineups-movement-2026-detroit/",
-    "title": "Daily Lineups for Movement Detroit 2026",
-    "publisher": "5 Magazine",
-    "published": "2026-02-18",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "djmag.com",
+    "url": "https://djmag.com/news/movement-detroit-2026-set-times-announced",
+    "title": "Movement Detroit 2026 set times announced | DJ Mag",
+    "publisher": "DJ Mag",
+    "published": "2026-05-14",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "010e8ee3af9f7a5cee10d79b5edabfc0125feee314e6cab49a9a3603b5b20235",
-    "bytes": 2460
+    "sha256": "92b2caa347a8ea160bfc54ef4cf59cf371792aced01a09ef576b2976173b9435",
+    "bytes": 10816
   },
   "printed": {
     "days": {
-      "1": "Saturday, May 23 2026",
-      "2": "Sunday, May 24 2026",
-      "3": "Monday, May 25 2026"
+      "1": "Saturday, May 23",
+      "2": "Sunday, May 24",
+      "3": "Monday, May 25"
     }
   },
   "datesFrom": {
@@ -31,14 +31,20 @@
     "evidence": "https://edmmaniac.com/festival-report-card-movement-music-festival-2026/",
     "published": "2026-06-04"
   },
-  "note": "The daily lineups as announced on 18 February 2026, printed alphabetically as one run of names per day (split into acts by hand); later changes are not shown.",
-  "spellings": {
-    "jessica care moore": "Jessica Care Moore"
-  },
+  "note": "No Clashfinder for Movement 2026 (clashfinder.com list search for 'movement' and 'detroit' shows nothing after 2025). Set times announced pre-festival (14 May); 118 sets on 6 stages over 3 days. The Waterfront Stage is printed as 'Waterfront Stage presented by JARS' on Sat/Sun and 'Waterfront Stage' on Mon (stage kept as printed). Showcase labels (Detroit Love, KMS Records, UMA, House Your Life) are host lines, not sets. One end time printed without am/pm ('8:25pm-9:20 69 (Carl Craig)') read as 21:20. Sets ending '12am' have end 00:00.",
   "verified": {
-    "billings": 116,
-    "inSourceText": true
+    "billings": 117,
+    "inSourceText": true,
+    "sets": 118
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Movement Stage",
+    "Waterfront Stage presented by JARS",
+    "Stargate Stage",
+    "Underground Stage",
+    "Pyramid Stage",
+    "Detroit Stage",
+    "Waterfront Stage"
+  ],
   "dropped": []
 }

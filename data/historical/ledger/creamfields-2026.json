@@ -1,26 +1,29 @@
 {
   "id": "creamfields-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/creamfields-2026",
-    "title": "Creamfields 2026 Lineup - Aug 27 - 30, 2026",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/creamfields26/",
+    "title": "Creamfields 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-08-28",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c1ecaeb0c161ed483a06e91ce0079cf8ba70780fb1b38d7421f565e76db0e432",
-    "bytes": 4016
+    "sha256": "dea1fc1eaed8ed7c1e2fc4bf0bf9bf07af879ca30ec498d814465ba5164ac629",
+    "bytes": 15079
   },
   "printed": {
-    "days": {
-      "1": "Aug 27, 2026",
-      "2": "Aug 28, 2026",
-      "3": "Aug 29, 2026",
-      "4": "Aug 30, 2026"
-    }
+    "title": "Creamfields 2026",
+    "days": [
+      "Friday 28th August",
+      "Saturday 29th August",
+      "Sunday 30th August",
+      "Thursday 27th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +34,708 @@
     "evidence": "https://en.wikipedia.org/w/index.php?title=Creamfields&oldid=1383678897",
     "published": "2026-11-04T03:20:05Z rev 1383678897"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names the partners of back-to-back and featured sets as separate names; three stage names it lists among the acts (Arc, Apex, The Steel Yard) are left out. The page carries no publication date, and no dated article printing the whole lineup by day was found.",
+  "note": "361 timed entries on 29 stage headings over Thu 27 - Sun 30 Aug (Thu 43, Fri 88, Sat 121, Sun 109). Several headings are non-music activity areas (Electric Avenue arcade/church/pavillion, The Ball Park football/padel/mini golf, Sunrise Strip gym activities) whose entries are games, quizzes or workouts, not DJ sets: a reviewer may want to drop them. Edit date 2026-08-28 is day 2 of the festival; Sunday entries are present. Other version seen: https://clashfinder.com/m/cream2026/ (86 sets, 4 stages Fri-Sun, edit date 2026-09-02) - far less complete.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "09:00",
+      "end": "11:00",
+      "billing": "Creamfields Quiz",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "11:00",
+      "end": "13:00",
+      "billing": "Darts",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "13:00",
+      "end": "14:30",
+      "billing": "Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Darts",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - Inflatable Church",
+      "start": "11:00",
+      "end": "18:00",
+      "billing": "Open (Weddings Every 30 Mins)",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - Inflatable Church",
+      "start": "18:00",
+      "end": "22:00",
+      "billing": "Open (Church Disco)",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Arcade",
+      "start": "09:00",
+      "end": "00:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "11:30",
+      "end": "12:00",
+      "billing": "Mass Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:45",
+      "end": "13:30",
+      "billing": "Mass Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "13:30",
+      "end": "14:15",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "14:15",
+      "end": "16:15",
+      "billing": "Day Disco",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "The Boulevard - Tattoo Parlour",
+      "start": "10:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - The Gym (Activities)",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Run Club",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Sunset Strip - The Studio",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Glutes & Glow",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Sunset Strip - The Studio",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "90's Baby Pilates",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Sunset Strip - The Studio",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Cream Classics Pilates",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Sunset Strip - The Studio",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Disco PIlates",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "The Ball Park - Football Arena",
+      "start": "10:00",
+      "end": "17:00",
+      "billing": "5-a-Side Football",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "The Ball Park - Mini Golf",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "The Ball Park - Padel Courts",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Bossman by ZYN",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Bossman by ZYN",
+      "start": "21:00",
+      "end": "21:30",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "09:00",
+      "end": "11:00",
+      "billing": "Creamfields Quiz",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "11:00",
+      "end": "13:00",
+      "billing": "Darts",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "13:00",
+      "end": "14:30",
+      "billing": "Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Darts",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - Inflatable Church",
+      "start": "12:00",
+      "end": "18:00",
+      "billing": "Open (Weddings Every 30 Mins)",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - Inflatable Church",
+      "start": "18:00",
+      "end": "22:00",
+      "billing": "Open (Church Disco)",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Arcade",
+      "start": "09:00",
+      "end": "00:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "11:30",
+      "end": "12:00",
+      "billing": "Mass Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:45",
+      "end": "13:30",
+      "billing": "Mass Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "13:30",
+      "end": "14:15",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "14:15",
+      "end": "16:15",
+      "billing": "Day Disco",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "The Boulevard - Tattoo Parlour",
+      "start": "10:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "10:00",
+      "end": "17:00",
+      "billing": ".",
+      "why": "no billing printed"
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - The Gym (Activities)",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Run Club",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Sunset Strip - The Studio",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Pilates HIIT",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Sunset Strip - The Studio",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Abs & Ass",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Sunset Strip - The Studio",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Disco Pilates",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Sunset Strip - The Studio",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Cream Classics Pilates",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "The Ball Park - Football Arena",
+      "start": "10:00",
+      "end": "17:00",
+      "billing": "5-a-Side Football",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "The Ball Park - Mini Golf",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "The Ball Park - Padel Courts",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "PayPal+ presents Hospitality hosted by The Garden Party",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "09:00",
+      "end": "11:00",
+      "billing": "Creamfields Quiz",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "11:00",
+      "end": "13:00",
+      "billing": "Darts League",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "13:00",
+      "end": "14:30",
+      "billing": "Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Darts League",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - Inflatable Church",
+      "start": "12:00",
+      "end": "18:00",
+      "billing": "Open (Weddings Every 30 Mins)",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - Inflatable Church",
+      "start": "18:00",
+      "end": "22:00",
+      "billing": "Open (Church Disco)",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Arcade",
+      "start": "09:00",
+      "end": "00:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "11:30",
+      "end": "12:00",
+      "billing": "Mass Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:45",
+      "end": "13:30",
+      "billing": "Mass Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "13:30",
+      "end": "14:15",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "14:15",
+      "end": "16:15",
+      "billing": "Day Disco",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "The Boulevard - Tattoo Parlour",
+      "start": "10:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "10:00",
+      "end": "17:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - The Gym (Activities)",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Run Club",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Sunset Strip - The Studio",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Sunset Session Stretch",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Sunset Strip - The Studio",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Hot Curl Pilates",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Sunset Strip - The Studio",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Soundbath",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "The Ball Park - Football Arena",
+      "start": "10:00",
+      "end": "17:00",
+      "billing": "5-a-Side Football",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "The Ball Park - Mini Golf",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "The Ball Park - Padel Courts",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Electric Avenue - Inflatable Church",
+      "start": "18:00",
+      "end": "22:00",
+      "billing": "Open (Church Disco)",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Electric Avenue - The Arcade",
+      "start": "13:00",
+      "end": "00:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Electric Avenue - The Grid",
+      "start": "16:00",
+      "end": "16:25",
+      "billing": "Karaoke",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Electric Avenue - The Grid",
+      "start": "16:25",
+      "end": "17:25",
+      "billing": "Bingo Bango",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "The Boulevard - Tattoo Parlour",
+      "start": "11:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Sunset Strip - The Studio",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Disco Fever Pilates",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Sunset Strip - The Studio",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Sunset Session Stretch",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Sunset Strip - The Studio",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Pilates & Prosecco",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "The Ball Park - Football Arena",
+      "start": "15:00",
+      "end": "18:00",
+      "billing": "The Pepsi Cup",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "The Ball Park - Mini Golf",
+      "start": "15:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "The Ball Park - Padel Courts",
+      "start": "15:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    }
+  ],
   "verified": {
-    "billings": 242,
-    "inSourceText": true
+    "billings": 260,
+    "inSourceText": true,
+    "sets": 278
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Arc",
+    "APEX",
+    "Steel Yard",
+    "HALO",
+    "The Forest",
+    "neXup",
+    "Pepsi Max presents Full On",
+    "Nation",
+    "Bossman by ZYN",
+    "PayPal+ presents Hospitality hosted by The Garden Party",
+    "Electric Avenue - The Den hosted by Creamfields Recordings",
+    "Electric Avenue - The Grid",
+    "Teletech Arena",
+    "Pepsi Max presents Rong & Goodgreef Xtra-Hard",
+    "Sub_Aural",
+    "Fatboy Slim Loves",
+    "Cream Terrace (Steel Yard)",
+    "Pepsi Max presents Rong",
+    "Cream"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Electric Avenue - The Grid",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Silent Disco",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

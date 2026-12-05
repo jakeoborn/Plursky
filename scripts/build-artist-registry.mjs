@@ -258,6 +258,13 @@ export function build(root = ROOT, overrides = null) {
       const on = c.kind === 'graphic' ? c.published : publishedOn(c.captureTimestamp || c.imageCapture, ed.timezone);
       if (on && !(published.get(c.day) > on)) published.set(c.day, on);
     }
+    // An unofficial schedule is one page for every day: its date is the one
+    // the source prints (an article's, a fan timetable's last edit), or the
+    // day it was read when it prints none.
+    if (ed.provenance?.unofficial && ed.sets.length) {
+      const src = ed.provenance.source || {}, on = src.published || src.edited || ed.provenance.captures?.[0]?.fetchedAt || null;
+      for (const d of ed.days || []) if (on) published.set(d.day, on);
+    }
     for (const s of ed.sets) {
       const a = art.get(s.artistId);
       rows.push({ id: s.id, source: 'edition', festivalId: ed.id, festivalBrand: brandOf(ed.festivalId || ed.id), year: ed.year,

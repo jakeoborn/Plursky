@@ -1,26 +1,34 @@
 {
   "id": "electric-forest-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mlive.com",
-    "url": "https://www.mlive.com/life/2026/05/electric-forest-releases-day-by-day-lineup-for-2026-festival-in-rothbury.html",
-    "title": "Electric Forest releases day-by-day lineup for 2026 festival in Rothbury",
-    "publisher": "MLive",
-    "published": "2026-05-13",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/ef26alt/",
+    "title": "Electric Forest 2026 (Alt Stage Layout) Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-06-23",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0583d9e0ff14c7b6643c60c5901d15066ea91d73a5361712e7ecb0b8d1439748",
-    "bytes": 3344
+    "sha256": "4319a36da9ac4cb6bc90f1f4e5780b741a4bd2f86f7bb09be5243f177d82eeae",
+    "bytes": 8582
   },
   "printed": {
-    "days": {
-      "1": "Thursday, June 25",
-      "2": "Friday, June 26",
-      "3": "Saturday, June 27",
-      "4": "Sunday, June 28"
+    "title": "Electric Forest 2026 (Alt Stage Layout)",
+    "days": [
+      "Thursday Jun 25th",
+      "Friday Jun 26th",
+      "Saturday Jun 27th",
+      "Sunday Jun 28th"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "5856966df423315513821ce7adf22f1dcbd470f5a9bcc805229792962e6d1564",
+      "sets": 195,
+      "timezone": "America/Detroit"
     }
   },
   "datesFrom": {
@@ -32,11 +40,60 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
     "published": "2026-11-04T04:09:15Z rev 1383684089"
   },
-  "note": "Michigan's statewide news site printing the day-by-day lineup as released on 13 May 2026, without stages; later changes are not shown, and the curated stage events it names separately (Bassrush, Pride, Silent Disco and others) are not acts and are left out.",
-  "verified": {
-    "billings": 118,
-    "inSourceText": true
+  "note": "Two fan versions seen: ef26alt (this one, by jwizard, edited 2026-06-23, 7 edits, 195 sets) and ef2026 (by wallflowerkat12, edited 2026-06-20, 4 edits, 198 sets). Neither was edited during or after the festival; chose the latest. Their music sets are identical; ef2026 only adds 3 yoga sessions (Yoga with Hannah Muse). 7 stages over 4 days (Thu 25 to Sun 28 June). Times print as 12-hour clock without am/pm.",
+  "spellings": {
+    "LSD Clownsystem": "LSD CLOWNSYSTEM",
+    "Jojo Abot": "JOJO ABOT",
+    "RED GIANT PROJECT": "Red Giant Project",
+    "FUTURE JOY": "Future Joy",
+    "BOB MOSES CLUB SET": "Bob Moses (Club Set)",
+    "VINCENT ANTONE": "Vincent Antone",
+    "CRY QUEEN": "Cry Queen",
+    "SHANE HALL": "Shane Hall",
+    "Detroit Party Marching Band": "DETROIT PARTY MARCHING BAND"
   },
-  "stageOrder": [],
-  "dropped": []
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "The Observatory",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "????",
+      "why": "no billing printed"
+    }
+  ],
+  "verified": {
+    "billings": 174,
+    "inSourceText": true,
+    "sets": 194
+  },
+  "stageOrder": [
+    "Tripolee",
+    "Ranch Arena",
+    "The Observatory",
+    "Honeycomb",
+    "Sherwood Court",
+    "Center Stage",
+    "The Grand Artique"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Center Stage",
+      "start": "17:00",
+      "end": "17:30",
+      "billing": "OPENING CEREMONY",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Tripolee",
+      "start": "15:45",
+      "end": "16:45",
+      "billing": "DISCOVERY PROJECT",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

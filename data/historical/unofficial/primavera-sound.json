@@ -201,7 +201,7 @@
     "year": 2026,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-06-04",
@@ -215,6 +215,26 @@
         "2026-06-06",
         "Saturday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Monday 1st June",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Tuesday 2nd June",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Wednesday 3rd June",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Sunday 7th June",
+          "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+        }
+      ]
+    }
   }
 }

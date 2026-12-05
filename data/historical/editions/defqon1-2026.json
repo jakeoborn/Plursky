@@ -5,7 +5,7 @@
  "year": 2026,
  "timezone": "Europe/Amsterdam",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,51 +23,33 @@
    "name": "BLACK"
   },
   {
+   "id": "defqon1-2026:uv",
+   "name": "UV"
+  },
+  {
+   "id": "defqon1-2026:magenta",
+   "name": "MAGENTA"
+  },
+  {
    "id": "defqon1-2026:indigo",
    "name": "INDIGO"
+  },
+  {
+   "id": "defqon1-2026:brown",
+   "name": "BROWN"
+  },
+  {
+   "id": "defqon1-2026:stampkroeg",
+   "name": "StampKroeg"
   }
  ],
  "artists": [
-  {
-   "id": "defqon1-2026:coone",
-   "name": "Coone",
-   "key": "coone",
-   "performers": [
-    "coone"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2026:d-block-and-s-te-fan",
-   "name": "D-Block & S-te-Fan",
-   "key": "d-block-and-s-te-fan",
-   "performers": [
-    "d-block-and-s-te-fan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:blue"
-    }
-   ]
-  },
   {
    "id": "defqon1-2026:d-sturb",
    "name": "D-Sturb",
    "key": "d-sturb",
    "performers": [
     "d-sturb"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:blue"
-    }
    ]
   },
   {
@@ -76,12 +58,14 @@
    "key": "dj-isaac",
    "performers": [
     "dj-isaac"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:blue"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
    ]
   },
   {
@@ -90,54 +74,14 @@
    "key": "ran-d-and-adaro",
    "performers": [
     "ran-d-and-adaro"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:blue"
-    }
    ]
   },
   {
-   "id": "defqon1-2026:anime",
-   "name": "Anime",
-   "key": "anime",
+   "id": "defqon1-2026:d-block-and-s-te-fan",
+   "name": "D-Block & S-te-Fan",
+   "key": "d-block-and-s-te-fan",
    "performers": [
-    "anime"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2026:evil-activities",
-   "name": "Evil Activities",
-   "key": "evil-activities",
-   "performers": [
-    "evil-activities"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2026:gezellige-uptempo",
-   "name": "Gezellige Uptempo",
-   "key": "gezellige-uptempo",
-   "performers": [
-    "gezellige-uptempo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:black"
-    }
+    "d-block-and-s-te-fan"
    ]
   },
   {
@@ -146,12 +90,30 @@
    "key": "miss-k8",
    "performers": [
     "miss-k8"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:black"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:evil-activites",
+   "name": "Evil Activites",
+   "key": "evil-activites",
+   "performers": [
+    "evil-activites"
+   ]
+  },
+  {
+   "id": "defqon1-2026:anime",
+   "name": "Anime",
+   "key": "anime",
+   "performers": [
+    "anime"
+   ]
+  },
+  {
+   "id": "defqon1-2026:gezellige-uptempo",
+   "name": "Gezellige Uptempo",
+   "key": "gezellige-uptempo",
+   "performers": [
+    "gezellige-uptempo"
    ]
   },
   {
@@ -160,12 +122,6 @@
    "key": "noxiouz",
    "performers": [
     "noxiouz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:black"
-    }
    ]
   },
   {
@@ -174,12 +130,62 @@
    "key": "the-spotlight-with-hysta",
    "performers": [
     "the-spotlight-with-hysta"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:black"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:the-tribute",
+   "name": "The Tribute",
+   "key": "the-tribute",
+   "performers": [
+    "the-tribute"
+   ]
+  },
+  {
+   "id": "defqon1-2026:andy-svge",
+   "name": "Andy Svge",
+   "key": "andy-svge",
+   "performers": [
+    "andy-svge"
+   ]
+  },
+  {
+   "id": "defqon1-2026:larstig-and-gasdrop",
+   "name": "Larstig & Gasdrop",
+   "key": "larstig-and-gasdrop",
+   "performers": [
+    "larstig-and-gasdrop"
+   ]
+  },
+  {
+   "id": "defqon1-2026:dr-rude-jump-classics",
+   "name": "Dr. Rude ''Jump Classics''",
+   "key": "dr-rude-jump-classics",
+   "performers": [
+    "dr-rude-jump-classics"
+   ]
+  },
+  {
+   "id": "defqon1-2026:act-of-rage-and-adrenalize",
+   "name": "Act Of Rage & Adrenalize",
+   "key": "act-of-rage-and-adrenalize",
+   "performers": [
+    "act-of-rage-and-adrenalize"
+   ]
+  },
+  {
+   "id": "defqon1-2026:deepack",
+   "name": "Deepack",
+   "key": "deepack",
+   "performers": [
+    "deepack"
+   ]
+  },
+  {
+   "id": "defqon1-2026:goldschool-with-friends",
+   "name": "Goldschool with Friends",
+   "key": "goldschool-with-friends",
+   "performers": [
+    "goldschool-with-friends"
    ]
   },
   {
@@ -188,12 +194,6 @@
    "key": "cryex",
    "performers": [
     "cryex"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:indigo"
-    }
    ]
   },
   {
@@ -202,40 +202,6 @@
    "key": "deluzion",
    "performers": [
     "deluzion"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2026:faceless-sanctuary-and-dark-entities",
-   "name": "Faceless, Sanctuary & Dark Entities",
-   "key": "faceless-sanctuary-and-dark-entities",
-   "performers": [
-    "faceless-sanctuary-and-dark-entities"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2026:mutilator-and-adjuzt",
-   "name": "Mutilator & Adjuzt",
-   "key": "mutilator-and-adjuzt",
-   "performers": [
-    "mutilator-and-adjuzt"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:indigo"
-    }
    ]
   },
   {
@@ -244,12 +210,22 @@
    "key": "rejecta",
    "performers": [
     "rejecta"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:indigo"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:mutilator-and-adjuzt",
+   "name": "Mutilator & Adjuzt",
+   "key": "mutilator-and-adjuzt",
+   "performers": [
+    "mutilator-and-adjuzt"
+   ]
+  },
+  {
+   "id": "defqon1-2026:faceless-sanctuary-and-dark-entities",
+   "name": "Faceless, Sanctuary & Dark Entities",
+   "key": "faceless-sanctuary-and-dark-entities",
+   "performers": [
+    "faceless-sanctuary-and-dark-entities"
    ]
   },
   {
@@ -258,38 +234,401 @@
    "key": "spitnoise-and-unlocked",
    "performers": [
     "spitnoise-and-unlocked"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2026:indigo"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2026:ransom",
+   "name": "Ransom",
+   "key": "ransom",
+   "performers": [
+    "ransom"
+   ]
+  },
+  {
+   "id": "defqon1-2026:ricardo-moreno",
+   "name": "Ricardo Moreno",
+   "key": "ricardo-moreno",
+   "performers": [
+    "ricardo-moreno"
+   ]
+  },
+  {
+   "id": "defqon1-2026:plug-n-play",
+   "name": "Plug 'N Play",
+   "key": "plug-n-play",
+   "performers": [
+    "plug-n-play"
+   ]
+  },
+  {
+   "id": "defqon1-2026:the-raver",
+   "name": "The Raver",
+   "key": "the-raver",
+   "performers": [
+    "the-raver"
+   ]
+  },
+  {
+   "id": "defqon1-2026:cro-and-steenwolk",
+   "name": "Cro & Steenwolk",
+   "key": "cro-and-steenwolk",
+   "performers": [
+    "cro-and-steenwolk"
+   ]
+  },
+  {
+   "id": "defqon1-2026:runescape-rave",
+   "name": "Runescape Rave",
+   "key": "runescape-rave",
+   "performers": [
+    "runescape-rave"
+   ]
+  },
+  {
+   "id": "defqon1-2026:peygan",
+   "name": "Peygan",
+   "key": "peygan",
+   "performers": [
+    "peygan"
+   ]
+  },
+  {
+   "id": "defqon1-2026:wheel-of-madness-lost-shepherds",
+   "name": "Wheel of Madness: Lost Shepherds",
+   "key": "wheel-of-madness-lost-shepherds",
+   "performers": [
+    "wheel-of-madness-lost-shepherds"
+   ]
+  },
+  {
+   "id": "defqon1-2026:no-feest-no-glory-alaafrobros",
+   "name": "No Feest, No Glory: Alaafrobros",
+   "key": "no-feest-no-glory-alaafrobros",
+   "performers": [
+    "no-feest-no-glory-alaafrobros"
+   ]
+  },
+  {
+   "id": "defqon1-2026:freddy-chaserz",
+   "name": "Freddy Chaserz",
+   "key": "freddy-chaserz",
+   "performers": [
+    "freddy-chaserz"
+   ]
+  },
+  {
+   "id": "defqon1-2026:wasted-melodies-special-krew",
+   "name": "Wasted Melodies: Special Krew",
+   "key": "wasted-melodies-special-krew",
+   "performers": [
+    "wasted-melodies-special-krew"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "defqon1-2026:d1:blue:1800:d-sturb",
+   "artistId": "defqon1-2026:d-sturb",
+   "day": 1,
+   "stageId": "defqon1-2026:blue",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2026:d1:blue:1900:dj-isaac",
+   "artistId": "defqon1-2026:dj-isaac",
+   "day": 1,
+   "stageId": "defqon1-2026:blue",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2026:d1:blue:2000:coone",
+   "artistId": "defqon1-2026:coone",
+   "day": 1,
+   "stageId": "defqon1-2026:blue",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2026:d1:blue:2100:ran-d-and-adaro",
+   "artistId": "defqon1-2026:ran-d-and-adaro",
+   "day": 1,
+   "stageId": "defqon1-2026:blue",
+   "start": "21:00",
+   "end": "21:50"
+  },
+  {
+   "id": "defqon1-2026:d1:blue:2150:d-block-and-s-te-fan",
+   "artistId": "defqon1-2026:d-block-and-s-te-fan",
+   "day": 1,
+   "stageId": "defqon1-2026:blue",
+   "start": "21:50",
+   "end": "22:55"
+  },
+  {
+   "id": "defqon1-2026:d1:black:1800:miss-k8",
+   "artistId": "defqon1-2026:miss-k8",
+   "day": 1,
+   "stageId": "defqon1-2026:black",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2026:d1:black:1900:evil-activites",
+   "artistId": "defqon1-2026:evil-activites",
+   "day": 1,
+   "stageId": "defqon1-2026:black",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2026:d1:black:2000:anime",
+   "artistId": "defqon1-2026:anime",
+   "day": 1,
+   "stageId": "defqon1-2026:black",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2026:d1:black:2100:gezellige-uptempo",
+   "artistId": "defqon1-2026:gezellige-uptempo",
+   "day": 1,
+   "stageId": "defqon1-2026:black",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "defqon1-2026:d1:black:2145:noxiouz",
+   "artistId": "defqon1-2026:noxiouz",
+   "day": 1,
+   "stageId": "defqon1-2026:black",
+   "start": "21:45",
+   "end": "22:30"
+  },
+  {
+   "id": "defqon1-2026:d1:black:2230:the-spotlight-with-hysta",
+   "artistId": "defqon1-2026:the-spotlight-with-hysta",
+   "day": 1,
+   "stageId": "defqon1-2026:black",
+   "start": "22:30",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2026:d1:uv:2250:the-tribute",
+   "artistId": "defqon1-2026:the-tribute",
+   "day": 1,
+   "stageId": "defqon1-2026:uv",
+   "start": "22:50",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2026:d1:magenta:1800:andy-svge",
+   "artistId": "defqon1-2026:andy-svge",
+   "day": 1,
+   "stageId": "defqon1-2026:magenta",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "defqon1-2026:d1:magenta:1930:larstig-and-gasdrop",
+   "artistId": "defqon1-2026:larstig-and-gasdrop",
+   "day": 1,
+   "stageId": "defqon1-2026:magenta",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2026:d1:magenta:2100:dr-rude-jump-classics",
+   "artistId": "defqon1-2026:dr-rude-jump-classics",
+   "day": 1,
+   "stageId": "defqon1-2026:magenta",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "defqon1-2026:d1:magenta:2215:act-of-rage-and-adrenalize",
+   "artistId": "defqon1-2026:act-of-rage-and-adrenalize",
+   "day": 1,
+   "stageId": "defqon1-2026:magenta",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "defqon1-2026:d1:magenta:2315:deepack",
+   "artistId": "defqon1-2026:deepack",
+   "day": 1,
+   "stageId": "defqon1-2026:magenta",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "defqon1-2026:d1:magenta:0030:goldschool-with-friends",
+   "artistId": "defqon1-2026:goldschool-with-friends",
+   "day": 1,
+   "stageId": "defqon1-2026:magenta",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "defqon1-2026:d1:indigo:1800:cryex",
+   "artistId": "defqon1-2026:cryex",
+   "day": 1,
+   "stageId": "defqon1-2026:indigo",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "defqon1-2026:d1:indigo:1845:deluzion",
+   "artistId": "defqon1-2026:deluzion",
+   "day": 1,
+   "stageId": "defqon1-2026:indigo",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "defqon1-2026:d1:indigo:1930:rejecta",
+   "artistId": "defqon1-2026:rejecta",
+   "day": 1,
+   "stageId": "defqon1-2026:indigo",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "defqon1-2026:d1:indigo:2015:mutilator-and-adjuzt",
+   "artistId": "defqon1-2026:mutilator-and-adjuzt",
+   "day": 1,
+   "stageId": "defqon1-2026:indigo",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "defqon1-2026:d1:indigo:2115:faceless-sanctuary-and-dark-entities",
+   "artistId": "defqon1-2026:faceless-sanctuary-and-dark-entities",
+   "day": 1,
+   "stageId": "defqon1-2026:indigo",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2026:d1:indigo:2200:spitnoise-and-unlocked",
+   "artistId": "defqon1-2026:spitnoise-and-unlocked",
+   "day": 1,
+   "stageId": "defqon1-2026:indigo",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2026:d1:brown:1800:ransom",
+   "artistId": "defqon1-2026:ransom",
+   "day": 1,
+   "stageId": "defqon1-2026:brown",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "defqon1-2026:d1:brown:1930:ricardo-moreno",
+   "artistId": "defqon1-2026:ricardo-moreno",
+   "day": 1,
+   "stageId": "defqon1-2026:brown",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2026:d1:brown:2100:plug-n-play",
+   "artistId": "defqon1-2026:plug-n-play",
+   "day": 1,
+   "stageId": "defqon1-2026:brown",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2026:d1:brown:2200:the-raver",
+   "artistId": "defqon1-2026:the-raver",
+   "day": 1,
+   "stageId": "defqon1-2026:brown",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2026:d1:stampkroeg:1800:cro-and-steenwolk",
+   "artistId": "defqon1-2026:cro-and-steenwolk",
+   "day": 1,
+   "stageId": "defqon1-2026:stampkroeg",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "defqon1-2026:d1:stampkroeg:1930:runescape-rave",
+   "artistId": "defqon1-2026:runescape-rave",
+   "day": 1,
+   "stageId": "defqon1-2026:stampkroeg",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2026:d1:stampkroeg:2100:peygan",
+   "artistId": "defqon1-2026:peygan",
+   "day": 1,
+   "stageId": "defqon1-2026:stampkroeg",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2026:d1:stampkroeg:2300:wheel-of-madness-lost-shepherds",
+   "artistId": "defqon1-2026:wheel-of-madness-lost-shepherds",
+   "day": 1,
+   "stageId": "defqon1-2026:stampkroeg",
+   "start": "23:00",
+   "end": "23:45"
+  },
+  {
+   "id": "defqon1-2026:d1:stampkroeg:2345:no-feest-no-glory-alaafrobros",
+   "artistId": "defqon1-2026:no-feest-no-glory-alaafrobros",
+   "day": 1,
+   "stageId": "defqon1-2026:stampkroeg",
+   "start": "23:45",
+   "end": "00:30"
+  },
+  {
+   "id": "defqon1-2026:d1:stampkroeg:0030:freddy-chaserz",
+   "artistId": "defqon1-2026:freddy-chaserz",
+   "day": 1,
+   "stageId": "defqon1-2026:stampkroeg",
+   "start": "00:30",
+   "end": "01:15"
+  },
+  {
+   "id": "defqon1-2026:d1:stampkroeg:0115:wasted-melodies-special-krew",
+   "artistId": "defqon1-2026:wasted-melodies-special-krew",
+   "day": 1,
+   "stageId": "defqon1-2026:stampkroeg",
+   "start": "01:15",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "hardstyle.com",
-   "url": "https://hardstyle.com/en/news/defqon-1-line-up-2026jfiejfijVHJGLHFW",
-   "title": "This is the full Defqon.1 2026 weekend line-up",
-   "publisher": "Hardstyle.com",
-   "published": "2026-03-26",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/defqon12026/",
+   "title": "Defqon.1 Festival 2026 - Sacred Oath 2026 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2026-06-24",
+   "fetchedAt": "2026-12-04",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "6aeda6bfc3836cfa737efce72abcc3fd352db5b6bb0795ba28ebb560716b2cd8",
-   "bytes": 8423
+   "sha256": "454d5827312b530ad35e6f31db76cbc59d977160d6d2c534c9a1ec27789ee5b0",
+   "bytes": 17517
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://hardstyle.com/en/news/defqon-1-line-up-2026jfiejfijVHJGLHFW",
-    "fetchedAt": "2026-11-27",
-    "sha256": "6aeda6bfc3836cfa737efce72abcc3fd352db5b6bb0795ba28ebb560716b2cd8"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/defqon12026/",
+    "fetchedAt": "2026-12-04",
+    "sha256": "454d5827312b530ad35e6f31db76cbc59d977160d6d2c534c9a1ec27789ee5b0"
    }
   ],
   "cancelledDays": [
@@ -307,7 +646,7 @@
      "fetchedAt": "2026-12-03",
      "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
     },
-    "dropped": 116
+    "dropped": 143
    },
    {
     "date": "2026-06-27",
@@ -323,7 +662,7 @@
      "fetchedAt": "2026-12-03",
      "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
     },
-    "dropped": 116
+    "dropped": 149
    },
    {
     "date": "2026-06-28",
@@ -339,7 +678,7 @@
      "fetchedAt": "2026-12-03",
      "sha256": "aeb9ddae5f7e08a89d57ea98a9c5f27e64897b58115a13d0d8024636bd1bbc3d"
     },
-    "dropped": 92
+    "dropped": 106
    }
   ]
  }

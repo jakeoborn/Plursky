@@ -59,7 +59,7 @@ export function sourceDate(edition) {
   const latest = pv.extractionMethod === 'official_sources';
   // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
   return { date: `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`,
-    label: pv.unofficial ? 'Unofficial source read' : latest ? 'Latest official source' : 'Official source archived' };
+    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'Festival timetable read' : 'Unofficial source read') : latest ? 'Latest official source' : 'Official source archived' };
 }
 
 function emptyDaysOf(id, root) {
@@ -84,7 +84,7 @@ export function pastEditionsFor(id, root = ROOT) {
         // Only such an edition adds the key, so every other page keeps its fp.
         ...(e.missingStages && { missingStages: e.missingStages }),
         // An unofficial lineup names its source; only such an edition adds the key.
-        ...(e.unofficialSource && { unofficial: e.unofficialSource.name }),
+        ...(e.unofficialSource && { unofficial: e.unofficialSource.name, ...(e.unofficialSource.kind === 'festival_site' && { ownSite: true }) }),
         // A 2026 edition kept from the app's own live schedule; only such an
         // edition adds the key.
         ...(e.liveSource && { liveSource: e.liveSource }),

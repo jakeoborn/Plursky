@@ -5,7 +5,7 @@
     "year": 2026,
     "timezone": "Europe/Berlin",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-06-05",
@@ -19,8 +19,7 @@
         "2026-06-07",
         "Sunday"
       ]
-    ],
-    "undated": true
+    ]
   },
   "world-club-dome-2025": {
     "festivalId": "world-club-dome",

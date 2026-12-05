@@ -1,24 +1,26 @@
 {
   "id": "day-zero-tulum-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmhousenetwork.com",
-    "url": "https://edmhousenetwork.com/day-zero-tulum-2026-damian-lazarus-and-marco-carola-deliver-historic-jungle-ritual/",
-    "title": "Day Zero Tulum 2026: Damian Lazarus and Marco Carola Deliver Historic Jungle Ritual",
-    "publisher": "EDM House Network",
-    "published": "2026-01-20",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "e6817be655cd3b126617aa6b3e476fbe147c5cb25c8dbcbd6ff50f5cdd356751",
-    "bytes": 4005
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dayzerotulum2026/",
+    "title": "Day Zero 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-01-10",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "ca2dd7a5e6dd2319265db6779afe1ef8ab0393171d3ad05436005c159810c399",
+    "bytes": 3561
   },
   "printed": {
-    "days": {
-      "1": "January 10, 2026"
-    }
+    "title": "Day Zero 2026",
+    "days": [
+      "Saturday 10th January 2026"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,18 +31,19 @@
     "evidence": "https://tulumtimes.com/day-zero-tulum-2026-2",
     "published": "2026-01-21"
   },
-  "note": "EDM House Network's review, published ten days after the festival, names only the sets it describes, with the stage where it gives one; Damian Lazarus and Marco Carola closed the night together back to back, and are listed separately because the review does not print a joint billing or their stage. The rest of the lineup is not shown.",
+  "note": "Only Clashfinder found. Title says Day Zero 2026 (no city) but the event slug is dayzerotulum2026 and the bill (Damian Lazarus, Marco Carola, Mau P B2B Seth Troxler) matches Day Zero Tulum. 29 sets on 3 stages (Main Stage, Club Stage, El Teatro), one day Saturday 10 January 2026 running from 17:00 into the morning of 11 January (last sets end 13:00).",
   "emptyDays": [
     "2026-01-11"
   ],
   "verified": {
-    "billings": 7,
-    "inSourceText": true
+    "billings": 29,
+    "inSourceText": true,
+    "sets": 29
   },
   "stageOrder": [
+    "Main Stage",
     "Club Stage",
-    "El Teatro",
-    "Main Stage"
+    "El Teatro"
   ],
   "dropped": []
 }

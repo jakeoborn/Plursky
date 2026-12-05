@@ -1,22 +1,31 @@
 {
   "id": "lightning-in-a-bottle-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "electronicgroove.com",
-    "url": "https://electronicgroove.com/lightning-in-a-bottle-returns-to-buena-vista-lake-with-expanded-lineup/",
-    "title": "Lightning in a Bottle returns to Buena Vista Lake with expanded lineup",
-    "publisher": "Electronic Groove",
-    "published": "2026-05-13",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "11dbc296a846fd5624ab9a4ad6982db4820bb8cc7b793725186021296476f22b",
-    "bytes": 1662
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lib26/",
+    "title": "Lightning in a Bottle 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-05-19",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "d1f960641fa02086318d37e606941bc1556a7077e504bc5318812a02bf37e848",
+    "bytes": 27730
   },
   "printed": {
-    "days": null
+    "title": "Lightning in a Bottle 2026",
+    "days": [
+      "Thursday 21st May",
+      "Friday 22nd May",
+      "Saturday 23rd May",
+      "Sunday 24th May",
+      "Wednesday 20th May",
+      "Monday 25th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +36,2483 @@
     "evidence": "https://en.wikipedia.org/wiki/Lightning_in_a_Bottle",
     "published": "2026-11-12T22:29:09Z rev 1385346618"
   },
-  "note": "Electronic Groove's report on the full lineup, published a week before the festival, names only its headliners and a selection of other acts, without days or stages; the rest of the lineup is not shown.",
+  "note": "Six Clashfinders seen, all last edited before the festival: lib26 (602 sets, 30 stages, 2026-05-19), lib2026master (485 sets, 22 stages, 2026-05-19), lib2026 (260 sets, 9 stages, 2026-05-14), lib2026music (181 sets, 5 music stages, 2026-05-15), plus side-stage-only grids libsidestages and lib2026sidequests (skipped). Chose lib26: most sets and stages, latest edit. Includes non-music programming (Family Zone, Learning Kitchen, Yoga Sol, workshops) as separate stages; Wed 20 to Mon 25 May.",
+  "excluded": [
+    {
+      "day": "Monday 25th May",
+      "stage": "Crossroads",
+      "start": "23:45",
+      "end": "12:45",
+      "billing": "Danni G",
+      "why": "printed after the festival's own dates, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 25th May",
+      "stage": "Yoga Sol",
+      "start": "09:00",
+      "end": "10:15",
+      "billing": "Root & Reflect: Closing Flow",
+      "why": "printed after the festival's own dates, so it is not counted as part of this edition"
+    },
+    {
+      "day": 2,
+      "stage": "Artclave",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Design Your Alter Ego: Sound Visualization",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Artclave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Intuitive Drawing & Painting: Bring Your Inner World to Life",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Artclave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Create Your Own Pet Rock: Tap Into Your Inner Child",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Artclave",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Sacred Silly Creation: Let Go and Get In The Flow",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Big Leroy’s",
+      "start": "21:00",
+      "end": "03:00",
+      "billing": "Black Rock Observatory",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Big Leroy’s",
+      "start": "22:00",
+      "end": "05:00",
+      "billing": "Big Leroy's",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "11:15",
+      "end": "12:15",
+      "billing": "Shuffle Dance Workshop with Van Seco",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "12:30",
+      "end": "14:00",
+      "billing": "Community Divination with the Oracle Divination Board",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Revamp Your Camp: Building a Functional & Sustainable Festival Camp",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "16:15",
+      "end": "17:15",
+      "billing": "Normalizing Stigmas: Community Tools for Sexual & Relational Health",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "Tangled Feelings: Rope Workshop",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "18:45",
+      "end": "20:15",
+      "billing": "Practices for Radiance: A Kundalini Yoga Experience",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Chrysalis",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "NANOOS",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Armana Khan",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Zack Fox",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Dj Nico",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "CQUESTT",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Family Zone – All Ages",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "KTown RC Bashers GO FLOW ARENA!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Bali Cacao Creation And Ceremony",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Elixir Alchemy: Nourish Your Body to Party",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Shake & Take: Flavor Lab",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Heart Healing Foods, Music & Ikigai",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "18:00",
+      "end": "19:30",
+      "billing": "Pizza DNA: Sourdough Mythology",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Regular OLD Bingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "00:00",
+      "end": "02:00",
+      "billing": "Regular OLD Bingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Lighthouse",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Harm Reduction & Psychedelic Safety: Holding Safe Space for Everyone",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Lighthouse",
+      "start": "11:45",
+      "end": "12:45",
+      "billing": "From Museum Shelves to Sacred Soils: A Journey Home",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Lighthouse",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Sacred, Not For Sale: Navigating Indigenous Wisdom in Modern Culture",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Lighthouse",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "At the Threshold: Ancient Wisdom and the Future of Transformational Gatherings",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Lighthouse",
+      "start": "15:30",
+      "end": "16:30",
+      "billing": "Psychedelic State of the Union",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Lighthouse",
+      "start": "16:45",
+      "end": "17:45",
+      "billing": "Do LaB Unfiltered: Two Decades of Independence",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Lighthouse",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Elemental Exchange",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Cauldron",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "SuperNatural Intelligence 2.0",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Cauldron",
+      "start": "11:00",
+      "end": "12:15",
+      "billing": "Fragmented Threads: Hands On Upcycling Workshop",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Cauldron",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Spring Water Revival: Restoring Personal & Ecological Health",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Cauldron",
+      "start": "13:45",
+      "end": "14:45",
+      "billing": "The Well-Worshipped Union",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Cauldron",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Womb Wisdom: A Ritual Journey",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Cauldron",
+      "start": "16:00",
+      "end": "17:15",
+      "billing": "Breathe, Diva: Queer Embodiment + LIBeration",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Gong Sanctuary",
+      "start": "10:00",
+      "end": "12:00",
+      "billing": "The Gong Sanctuary",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Hearth",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Hearth Opening Ceremony - Danza Azteca",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "The Mixtape",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Mixtape 80's Prom",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "08:00",
+      "end": "09:00",
+      "billing": "RECLAMATION: A Return to Self",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "09:15",
+      "end": "10:15",
+      "billing": "Spiral Medicine: Unwind Your BodyMind",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Nervous System Reset",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "11:45",
+      "end": "12:45",
+      "billing": "The Luscious Unwind: Unlock your Fluid Spine",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "[Self-]Contact Improv",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "REWILD: Invoking Your Inner Spirit Animal with Somatic Yoga & a Live Soundscape",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "15:30",
+      "end": "16:30",
+      "billing": "Re-Mind YourSelf",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "16:45",
+      "end": "17:45",
+      "billing": "Ecstatic Shuffle Dance: Intro to Shuffling",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Cloud Painting: A Cloudscape Painting Workshop",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Sketchplorations: Artistic Musical Chairs",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Cyanotype 101: Solar Printmaking Magic",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Unlocking the Geometry Within: Paper Folding with Jeff Morrical",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Big Leroy’s",
+      "start": "21:00",
+      "end": "03:00",
+      "billing": "Black Rock Observatory",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Big Leroy’s",
+      "start": "22:00",
+      "end": "05:00",
+      "billing": "Big Leroy's",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "11:15",
+      "end": "12:15",
+      "billing": "Drop the Substance, Keep the Bass",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "12:30",
+      "end": "14:45",
+      "billing": "Amenti MoveMeant Workshop",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Reclaim the Dancefloor: Protect Queer Culture",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "16:15",
+      "end": "18:00",
+      "billing": "Kundalini Tantra: Ignite Your Inner Luminosity",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "21:00",
+      "end": "21:45",
+      "billing": "DJ Clutch",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "21:00",
+      "end": "04:00",
+      "billing": "MC Woes",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "21:45",
+      "end": "22:30",
+      "billing": "Drone",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "22:30",
+      "end": "23:15",
+      "billing": "Scooba",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "23:15",
+      "end": "00:15",
+      "billing": "MACHETE",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "00:15",
+      "end": "01:00",
+      "billing": "WHYS",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Justin Hawkes",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Bachelors of Science",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Club'n (Clutch b2b Gdub'n)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "Facepaint",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Magic Wands",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "Mama Glam Station",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Tie Dye Creations",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Build a Racer Workshop",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Gratitude Hands",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Hula Mana",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Flower Crowns",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "My 2026 LIB Magic Journal",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Freestyle Rapping",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Loom-a-Pet",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "PLUR Bracelets",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Pet Rock Party",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Family Love Yoga - PRIMAL KIDS",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "12:00",
+      "end": "12:00",
+      "billing": "Family Love Circus",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "KTown RC Bashers",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "MJ Noble",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "The Art Of Juggling",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Dials Mavis",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Synthesizer 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "DJ Ajile",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Hooping Flow Arts 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Enrico",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Snap & Frame It",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "DJ Christopher Charles",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – All Ages",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Slackline 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Parent Portal",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Sound Bath Alchemy: A 3-Day Quantum Reset",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Parent Portal",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "The Art of Self-Love: Reparenting for Emotional Resilience",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Parent Portal",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Reiki Mini Sessions",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Parent Portal",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Happy Black People",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Parent Portal",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Alternatives to Time Outs, Bribes and 'Good Jobs' That Are More Effective!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Parent Portal",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Homeschool 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Parent Portal",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Snuggles & Support: Baby Talk Hour",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Airbrush 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Ableton 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Mexican Huichol Folk Art",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "GeoSketch: Drawing People Made Simple",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "The Voice DOLab",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Mandala Pendants",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Heart Healing Foods, Music & Ikigai",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Chai Demystified: The Art & Ritual of Masala Chai",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Get High!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Ayurveda & the Wisdom of the Ancients",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Food of the Gods: Nourishing Body, Mind & Gut",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "18:00",
+      "end": "19:30",
+      "billing": "Soba So Good it Slaps",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Regular OLD Bingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "00:00",
+      "end": "02:00",
+      "billing": "Regular OLD Bingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Lighthouse",
+      "start": "10:00",
+      "end": "23:00",
+      "billing": "Who's Telling the Story Now? AI & Evolving Culture",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Lighthouse",
+      "start": "11:45",
+      "end": "12:45",
+      "billing": "Radical Psychedelic Ecology",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Lighthouse",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Building Systems Worth Belonging To: A New Framework for Measuring Growth",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Lighthouse",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "Source Code: A Cellular Coherence Story",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Lighthouse",
+      "start": "15:30",
+      "end": "16:30",
+      "billing": "Iranian Dignity & Resilience: Persian Origins Of Human Rights In Times Of War",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Lighthouse",
+      "start": "16:45",
+      "end": "17:45",
+      "billing": "Return to Center: Breath & Sound Activation",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Lighthouse",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Rites of the Rose Ceremony",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "The Cauldron",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "WILD WITHIN: A Meditation to Access Your Innate Wisdom",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "The Cauldron",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Resilient by Design: How Taking Action Rewires Our Brain to Heal",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "The Cauldron",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "Stones of the Cosmos: A Gemstone Astrology Masterclass",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "The Cauldron",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "Kabbalah & the Tree of Life: Following the Blueprint to Manifest Your Own Miracles",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "The Cauldron",
+      "start": "14:45",
+      "end": "15:45",
+      "billing": "Moon Alchemy: Manifesting Through the Lunar Cycles",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "The Cauldron",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Broken Time: The Great Timeline Split and the Choice of Humanity",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "The Gong Sanctuary",
+      "start": "10:00",
+      "end": "12:00",
+      "billing": "The Gong Sanctuary",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "The Hearth",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Sunset Gratitude Ceremony",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "08:00",
+      "end": "09:00",
+      "billing": "Reset & Rise",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "09:15",
+      "end": "10:45",
+      "billing": "Breathe and Flow Yoga",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Feel Groovy Vinyasa Flow",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "Liberating Yoga Flow + music by drippngold",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "13:30",
+      "end": "15:00",
+      "billing": "Lift Off! An AcroYoga Adventure",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "15:15",
+      "end": "16:15",
+      "billing": "CONTRAST (yang/yin yoga)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "16:30",
+      "end": "17:30",
+      "billing": "THE KURE",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "17:45",
+      "end": "18:45",
+      "billing": "Belly up: Pre party flow",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Process Based Abstraction: Understanding and Navigating the Abstract Process",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Drawing Portraiture: Using the Hands Measurement",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "Art of Basquiat",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "16:00",
+      "end": "18:00",
+      "billing": "Fusion Burns with Kemo: Rope Movement, and Connection",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Beach",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Beach Party Hosted by TOWER 69",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Big Leroy’s",
+      "start": "21:00",
+      "end": "03:00",
+      "billing": "Black Rock Observatory",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Big Leroy’s",
+      "start": "22:00",
+      "end": "05:00",
+      "billing": "Big Leroy's",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "11:15",
+      "end": "12:15",
+      "billing": "Artist Activation Panel: Release Your Music & Get Booked",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "From Heroes to Villains and Back: Big Tech to Climate Tech",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "13:45",
+      "end": "14:45",
+      "billing": "The Roots of Raving: Rave Etiquette in 2026",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Grow Through Play: Guided Improv Experience w/ Joshua Draper & Brent Pella",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "16:15",
+      "end": "17:15",
+      "billing": "Artifact Guardians: Ancient Intelligence - New Earth Wisdom",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "Lotus Flower Ceremony",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "22:00",
+      "end": "23:30",
+      "billing": "goddollars b2b Paradise",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "23:30",
+      "end": "00:30",
+      "billing": "Kerri Colby (dj)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "00:30",
+      "end": "01:30",
+      "billing": "FIFI",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Madam X",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "02:30",
+      "end": "04:00",
+      "billing": "Ariel Zetina",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "Facepaint",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Friendship Bracelets",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "Mama Glam Station",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Yarn Stick People",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Magical Fairy Houses and Dragon Lairs",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Primal Moves",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Vinyl Spin Art",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "15:00",
+      "end": "17:00",
+      "billing": "Pokemon Time",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "PLUR Bracelets",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – All Ages",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Family Love Yoga - Yoga and Qigong with Flo Mingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – All Ages",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Family Love Circus",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "DJ Rando",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "KTown RC Bashers",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Poi Flow Arts 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – All Ages",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "EVeryman",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – All Ages",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Clown 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – All Ages",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Talent Show",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Parent Portal",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Sound Bath Alchemy: A 3-Day Quantum Reset",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Parent Portal",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Mindful Families: Breath, Sound & Connection",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Parent Portal",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Reiki Mini Sessions",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Parent Portal",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Men's Zen Circle",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Parent Portal",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "How to Talk So Teens Will Listen & Listen So Teens Will Talk",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Parent Portal",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Little Habits, Big Life",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Tipi Night Lights",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Layered Mandala Wall Art",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Abelton 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Snap & Frame It!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Drip & Dazzle Paint Creations",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Improv DOLab",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Manifestation Tin",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "GeoSketch: Drawing Cartoons Made Simple",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Tarot 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Cashew Elixirs for Vitality",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Drink Your Way to Strong Teeth",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Savor: Embodied Tasting Experience",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Herbs for the Dance Floor",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "18:00",
+      "end": "18:30",
+      "billing": "Nasi Goreng: Rice Done Right",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Regular OLD Bingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "00:00",
+      "end": "02:00",
+      "billing": "Regular OLD Bingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Lighthouse",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Reimagining Power: Leadership Beyond Hierarchy",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Lighthouse",
+      "start": "11:15",
+      "end": "12:15",
+      "billing": "Who's afraid of Post-Patriarchy?",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Lighthouse",
+      "start": "12:30",
+      "end": "14:00",
+      "billing": "Owaken Breathwork with Lukis Mac & Hella Omega",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Lighthouse",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "Defending the Sacred:Finding Your Power in Crisis",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Lighthouse",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "House Music Is Black Music: The Black & Queer Origins That Changed Everything",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Lighthouse",
+      "start": "16:45",
+      "end": "17:45",
+      "billing": "Comedy Amidst the Chaos with Brent Pella (in conversation)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Lighthouse",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "The Medicine Sessions: Live",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Other",
+      "start": "18:00",
+      "end": "20:00",
+      "billing": "Lightning Information Bureau Quest Complete Party",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Cauldron",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "Loving-Kindness Meditation: Awakening the Heart",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Cauldron",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Rewilding Health: The Ecology of Healing",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Cauldron",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "Push & Pull Me: The Art of Power Play",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Cauldron",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "2026: The Year of the Thundering Gates — Prophecy of the Turning World",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Cauldron",
+      "start": "14:45",
+      "end": "15:45",
+      "billing": "Codex Hermetica: Reading the Ciphered Language of Alchemical Art",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Cauldron",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "The Healing Power of Tarot",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Gong Sanctuary",
+      "start": "10:00",
+      "end": "12:00",
+      "billing": "The Gong Sanctuary",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Hearth",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Sunset Gratitude Ceremony",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Hideout",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Jive Joint: Hidden at the Hideout",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "The Hideout",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Jive Joint: Hidden at the Hideout",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "08:00",
+      "end": "09:00",
+      "billing": "BREATH & SOUND",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "09:15",
+      "end": "10:15",
+      "billing": "Primal Moves",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "10:30",
+      "end": "12:00",
+      "billing": "Deep Exhale: A Yoga Dance Experience",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "Bloom into You w/ Live Music by Torkom Ji",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "Get Lifted: A Kundalini Yoga Experience",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "14:45",
+      "end": "15:45",
+      "billing": "Deep House Yoga with Jill McDonald, Sage Farris and Jef Stott",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Contact Improvisation: Relating Through Gravity",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "17:15",
+      "end": "18:15",
+      "billing": "Soulmovement",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Somatic Laughter Playshop",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Artclave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Weaving The Stress Away: Therapeutic Circular Loom Weaving",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Artclave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Down to ClownBalloon: Twisting and The Art of Clownery",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Artclave",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Finding Your Way With Crochet: Fun With Fiber Arts",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Artclave",
+      "start": "15:00",
+      "end": "22:00",
+      "billing": "Live Painting Artwalk",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Big Leroy’s",
+      "start": "14:00",
+      "end": "01:00",
+      "billing": "Big Leroy's",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Big Leroy’s",
+      "start": "21:00",
+      "end": "03:00",
+      "billing": "Black Rock Observatory",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "11:15",
+      "end": "12:15",
+      "billing": "Songs of the Earth: Shipibo Plant Wisdom and Creative Expression",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Take the Leap: Purpose Driven Entrepreneurship",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "13:45",
+      "end": "14:45",
+      "billing": "Dropping the BS: Men Redefining Themselves",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "15:00",
+      "end": "17:30",
+      "billing": "Tender Riots",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "20:00",
+      "end": "20:55",
+      "billing": "Amira",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "20:55",
+      "end": "21:50",
+      "billing": "Cocoa Crescendo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "21:50",
+      "end": "22:45",
+      "billing": "One Lovell",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "22:45",
+      "end": "23:45",
+      "billing": "AndreasOne",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "23:45",
+      "end": "12:45",
+      "billing": "Danni G",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "00:45",
+      "end": "01:00",
+      "billing": "BLVK H3RO, Amalyn, Davix",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Blaq Pages",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Full Crate",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Dr. Chaii",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "Facepaint",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "17:00",
+      "billing": "Mama Glam Station",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "PLUR Bracelets",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Slime Time",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Primal Moves",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Vinyl Spin Art",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone - Kidz Korner",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Rainsticks",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Family Love Yoga",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Family Love Circus",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "16:00",
+      "billing": "KTown RC Bashers",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Kozik",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Yoyo YOUniverse DOLab",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Jesse Brooks",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Snap & Frame It!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Parade Prep Party",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Talent Show",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Clown 102",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Kindermix",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – All Ages",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Family Love Parade",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Parent Portal",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Sound Bath Alchemy: A 3-Day Quantum Reset",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Parent Portal",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Women's Zen Circle",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Parent Portal",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Reiki Mini Sessions",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Parent Portal",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "A Grounded Family",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Parent Portal",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Reigniting the Marrow of Your Voice: Sacred Word Medicine for Radical Self-Expression",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Parent Portal",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Raise Them Into Who They Already Are",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Mosaic Creations",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Chakra Charm Bangle Bar",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "DJ Class",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Franken-Stitch-A-Stein",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Abelton 101",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "GeoSketch: Drawing Made SimpleGeoSketch: Drawing Made Simple",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Family Zone – Teen Lounge",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Japanese Rock Wrapping",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Lightning Energy In A Ball",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Primal Durian Elixir",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Nourishment for Festival Alchemy",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "18:00",
+      "end": "19:30",
+      "billing": "Mead - Honey Libation Magic",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "21:00",
+      "end": "01:00",
+      "billing": "Regular OLD Bingo",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Lighthouse",
+      "start": "11:45",
+      "end": "13:45",
+      "billing": "Zero Gravity: A Kundalini Yoga Experience",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Lighthouse",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "Sexplained: Science Without Shame",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Lighthouse",
+      "start": "15:30",
+      "end": "16:30",
+      "billing": "Rewiring the Brain: The Neuroscience of Meditation & Music",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Lighthouse",
+      "start": "16:45",
+      "end": "17:45",
+      "billing": "JeoParody: A Weird Comedy Game Show",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Lighthouse",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Ode: The Whole Inside",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Cauldron",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "The Loving-Kindness Lab: The Art of Wishing Well",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Cauldron",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Values at Play: An Interactive Game of Politics, Body & Meaning",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Cauldron",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "The Current State of Water: The Shift is Here",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Cauldron",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "We Are Nature: Using Science & Ritual to Reconnect",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Cauldron",
+      "start": "14:45",
+      "end": "15:45",
+      "billing": "The Power of a Clear Mind and Open Heart",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Cauldron",
+      "start": "14:45",
+      "end": "15:45",
+      "billing": "Walking in Nature to Heal",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Cauldron",
+      "start": "16:00",
+      "end": "18:00",
+      "billing": "Mambieomos: Weaving the basic instructions of Mambé and Ambil",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Gong Sanctuary",
+      "start": "10:00",
+      "end": "12:00",
+      "billing": "The Gong Sanctuary",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "The Hearth",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Sunset Gratitude Ceremony",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "08:00",
+      "end": "09:00",
+      "billing": "Ritual Recovery: a downtempo movement exploration with Light On Lotus founder",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "09:15",
+      "end": "10:15",
+      "billing": "Lightning In A Bottle Rocket Yoga",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "10:30",
+      "end": "12:00",
+      "billing": "Dragonfly Ecstatic Sunday Stomp",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "AMPLIFIED YOGA",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "Somatic Ecstatic Journey",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "14:45",
+      "end": "15:45",
+      "billing": "This Is Spinal Map — Finding Space Between the Lines",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Float & Flow: AcroYoga Massage",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "17:45",
+      "end": "19:00",
+      "billing": "Awaken the Senses: Prepare to Receive",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Empowered Sensual Dance",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Atlaswyld",
+      "start": "19:00",
+      "end": "23:00",
+      "billing": "VIP x Atlaswyld Opening Party",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Lighthouse",
+      "start": "19:30",
+      "end": "22:00",
+      "billing": "Cacao Circle",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Yoga Sol",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "DJ DZ - Ecstatic Dance",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    }
+  ],
   "verified": {
-    "billings": 16,
-    "inSourceText": true
+    "billings": 255,
+    "inSourceText": true,
+    "sets": 295
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Grand Artique",
+    "Lightning VIP",
+    "The Junkyard",
+    "The Moon Room",
+    "The Stacks",
+    "Unicorn Palace",
+    "Woogie",
+    "Woogie VIP",
+    "Lightning",
+    "Petite Artique",
+    "Thunder",
+    "Thunder VIP"
+  ],
   "dropped": []
 }

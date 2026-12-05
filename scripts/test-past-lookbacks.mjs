@@ -40,7 +40,7 @@ const H = p => JSON.parse(readFileSync(join(ROOT, "data/historical", p), "utf8")
 // the generator: a Wayback capture is "archived"; an official_sources edition
 // can date from a re-hosted graphic's publish date, so it says "latest source".
 // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
-const wording = ed => ed.provenance?.unofficial ? { page: "Unofficial source read", app: "source read" }
+const wording = ed => ed.provenance?.unofficial ? { page: ed.provenance.source?.kind === "festival_site" ? "Festival timetable read" : "Unofficial source read", app: "source read" }
   : ed.provenance?.extractionMethod === "official_sources"
   ? { page: "Latest official source", app: "latest source" } : { page: "Official source archived", app: "source archived" };
 // A live_dataset edition is the schedule the app itself showed during the

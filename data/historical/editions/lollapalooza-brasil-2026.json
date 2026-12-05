@@ -5,7 +5,7 @@
  "year": 2026,
  "timezone": "America/Sao_Paulo",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,20 +25,20 @@
  ],
  "stages": [
   {
-   "id": "lollapalooza-brasil-2026:palco-budweiser",
-   "name": "Palco Budweiser"
+   "id": "lollapalooza-brasil-2026:budweiser",
+   "name": "Budweiser"
   },
   {
-   "id": "lollapalooza-brasil-2026:palco-samsung-galaxy",
-   "name": "Palco Samsung Galaxy"
+   "id": "lollapalooza-brasil-2026:samsung-galaxy",
+   "name": "Samsung Galaxy"
   },
   {
-   "id": "lollapalooza-brasil-2026:palco-flying-fish",
-   "name": "Palco Flying Fish"
+   "id": "lollapalooza-brasil-2026:flying-fish",
+   "name": "Flying Fish"
   },
   {
-   "id": "lollapalooza-brasil-2026:palco-perry-s-by-fiat",
-   "name": "Palco Perry’s by Fiat"
+   "id": "lollapalooza-brasil-2026:perry-s",
+   "name": "Perry´s"
   }
  ],
  "artists": [
@@ -48,12 +48,6 @@
    "key": "stefanie",
    "performers": [
     "stefanie"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -62,12 +56,6 @@
    "key": "negra-li",
    "performers": [
     "negra-li"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -76,12 +64,6 @@
    "key": "blood-orange",
    "performers": [
     "blood-orange"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -90,12 +72,6 @@
    "key": "doechii",
    "performers": [
     "doechii"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -104,12 +80,6 @@
    "key": "sabrina-carpenter",
    "performers": [
     "sabrina-carpenter"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -118,12 +88,6 @@
    "key": "terraplana",
    "performers": [
     "terraplana"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -132,12 +96,6 @@
    "key": "viagra-boys",
    "performers": [
     "viagra-boys"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -146,12 +104,6 @@
    "key": "interpol",
    "performers": [
     "interpol"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -160,26 +112,14 @@
    "key": "deftones",
    "performers": [
     "deftones"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2026:w-rst",
-   "name": "WØRST",
-   "key": "w-rst",
+   "id": "lollapalooza-brasil-2026:worst",
+   "name": "Worst",
+   "key": "worst",
    "performers": [
-    "w-rst"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
+    "worst"
    ]
   },
   {
@@ -188,12 +128,6 @@
    "key": "scalene",
    "performers": [
     "scalene"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -202,12 +136,6 @@
    "key": "ruel",
    "performers": [
     "ruel"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -216,12 +144,6 @@
    "key": "men-i-trust",
    "performers": [
     "men-i-trust"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -230,12 +152,6 @@
    "key": "edson-gomes",
    "performers": [
     "edson-gomes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -244,12 +160,6 @@
    "key": "camila-jun",
    "performers": [
     "camila-jun"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -258,26 +168,14 @@
    "key": "bruna-strait",
    "performers": [
     "bruna-strait"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:atko",
-   "name": "ATKÖ",
+   "name": "Atko",
    "key": "atko",
    "performers": [
     "atko"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -286,12 +184,6 @@
    "key": "aline-rocha",
    "performers": [
     "aline-rocha"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -300,54 +192,30 @@
    "key": "horsegiirl",
    "performers": [
     "horsegiirl"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2026:dj-diesel-aka-shaq",
-   "name": "DJ Diesel (aka Shaq)",
-   "key": "dj-diesel-aka-shaq",
+   "id": "lollapalooza-brasil-2026:dj-diesel",
+   "name": "DJ Diesel",
+   "key": "dj-diesel",
    "performers": [
-    "dj-diesel-aka-shaq"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
+    "dj-diesel"
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:bunt",
-   "name": "BUNT.",
+   "name": "Bunt.",
    "key": "bunt",
    "performers": [
     "bunt"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:ben-bohmer",
-   "name": "Ben Böhmer",
+   "name": "Ben Bohmer",
    "key": "ben-bohmer",
    "performers": [
     "ben-bohmer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -356,26 +224,14 @@
    "key": "kygo",
    "performers": [
     "kygo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:jadsa",
-   "name": "JADSA",
+   "name": "Jadsa",
    "key": "jadsa",
    "performers": [
     "jadsa"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -384,12 +240,6 @@
    "key": "agnes-nunes",
    "performers": [
     "agnes-nunes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -398,12 +248,6 @@
    "key": "marina",
    "performers": [
     "marina"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -412,12 +256,6 @@
    "key": "lewis-capaldi",
    "performers": [
     "lewis-capaldi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -426,12 +264,6 @@
    "key": "chappell-roan",
    "performers": [
     "chappell-roan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -440,12 +272,6 @@
    "key": "hurricanes",
    "performers": [
     "hurricanes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -454,12 +280,6 @@
    "key": "varanda",
    "performers": [
     "varanda"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -468,12 +288,6 @@
    "key": "foto-em-grupo",
    "performers": [
     "foto-em-grupo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -482,12 +296,6 @@
    "key": "cypress-hill",
    "performers": [
     "cypress-hill"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -496,12 +304,6 @@
    "key": "skrillex",
    "performers": [
     "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -510,12 +312,6 @@
    "key": "artur-menezes",
    "performers": [
     "artur-menezes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -524,12 +320,6 @@
    "key": "cidade-dormitorio",
    "performers": [
     "cidade-dormitorio"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -538,12 +328,6 @@
    "key": "the-warning",
    "performers": [
     "the-warning"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -552,26 +336,14 @@
    "key": "tv-girl",
    "performers": [
     "tv-girl"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:riize",
-   "name": "RIIZE",
+   "name": "Riize",
    "key": "riize",
    "performers": [
     "riize"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -580,40 +352,22 @@
    "key": "blackat",
    "performers": [
     "blackat"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:marcelin-o-brabo",
-   "name": "Marcelin O Brabo",
+   "name": "Marcelin o Brabo",
    "key": "marcelin-o-brabo",
    "performers": [
     "marcelin-o-brabo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2026:crizin-da-z-o",
-   "name": "Crizin da Z.O.",
-   "key": "crizin-da-z-o",
+   "id": "lollapalooza-brasil-2026:crizin-da-zo",
+   "name": "Crizin da ZO",
+   "key": "crizin-da-zo",
    "performers": [
-    "crizin-da-z-o"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
+    "crizin-da-zo"
    ]
   },
   {
@@ -622,12 +376,6 @@
    "key": "febre90s",
    "performers": [
     "febre90s"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -636,12 +384,6 @@
    "key": "n-i-n-a",
    "performers": [
     "n-i-n-a"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -650,40 +392,22 @@
    "key": "hamdi",
    "performers": [
     "hamdi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2026:2hollis-rommulas",
-   "name": "2Hollis (Rommulas)",
-   "key": "2hollis-rommulas",
+   "id": "lollapalooza-brasil-2026:2hollis",
+   "name": "2Hollis",
+   "key": "2hollis",
    "performers": [
-    "2hollis-rommulas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
+    "2hollis"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2026:mu540",
-   "name": "MU540",
-   "key": "mu540",
+   "id": "lollapalooza-brasil-2026:mu54o",
+   "name": "MU54O",
+   "key": "mu54o",
    "performers": [
-    "mu540"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
+    "mu54o"
    ]
   },
   {
@@ -692,12 +416,6 @@
    "key": "brutalismus-3000",
    "performers": [
     "brutalismus-3000"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -706,12 +424,6 @@
    "key": "papisa",
    "performers": [
     "papisa"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -720,26 +432,14 @@
    "key": "mundo-livre-s-a",
    "performers": [
     "mundo-livre-s-a"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:djo",
-   "name": "Djo",
+   "name": "DJO",
    "key": "djo",
    "performers": [
     "djo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -748,26 +448,14 @@
    "key": "turnstile",
    "performers": [
     "turnstile"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:tyler-the-creator",
-   "name": "Tyler, The Creator",
+   "name": "Tyler, the Creator",
    "key": "tyler-the-creator",
    "performers": [
     "tyler-the-creator"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-budweiser"
-    }
    ]
   },
   {
@@ -776,12 +464,6 @@
    "key": "jonabug",
    "performers": [
     "jonabug"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -790,12 +472,6 @@
    "key": "nina-maia",
    "performers": [
     "nina-maia"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -804,12 +480,6 @@
    "key": "royel-otis",
    "performers": [
     "royel-otis"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -818,12 +488,6 @@
    "key": "addison-rae",
    "performers": [
     "addison-rae"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -832,12 +496,6 @@
    "key": "lorde",
    "performers": [
     "lorde"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -846,26 +504,6 @@
    "key": "papangu",
    "performers": [
     "papangu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2026:orua",
-   "name": "Orúã",
-   "key": "orua",
-   "performers": [
-    "orua"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -874,12 +512,14 @@
    "key": "balu-brigada",
    "performers": [
     "balu-brigada"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2026:orua",
+   "name": "Oruã",
+   "key": "orua",
+   "performers": [
+    "orua"
    ]
   },
   {
@@ -888,12 +528,6 @@
    "key": "fbc",
    "performers": [
     "fbc"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
    ]
   },
   {
@@ -902,26 +536,6 @@
    "key": "katseye",
    "performers": [
     "katseye"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-flying-fish"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2026:flavia-durante",
-   "name": "Flávia Durante",
-   "key": "flavia-durante",
-   "performers": [
-    "flavia-durante"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -930,12 +544,6 @@
    "key": "entropia",
    "performers": [
     "entropia"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -944,40 +552,22 @@
    "key": "analu",
    "performers": [
     "analu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2026:alirio",
-   "name": "Alírio",
+   "name": "Alirio",
    "key": "alirio",
    "performers": [
     "alirio"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2026:ildibra",
-   "name": "Ildibra",
-   "key": "ildibra",
+   "id": "lollapalooza-brasil-2026:idlibra",
+   "name": "Idlibra",
+   "key": "idlibra",
    "performers": [
-    "ildibra"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
+    "idlibra"
    ]
   },
   {
@@ -986,40 +576,22 @@
    "key": "zopelar",
    "performers": [
     "zopelar"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2026:r-z",
-   "name": "RØZ",
-   "key": "r-z",
+   "id": "lollapalooza-brasil-2026:roz",
+   "name": "Roz",
+   "key": "roz",
    "performers": [
-    "r-z"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
+    "roz"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2026:u-uke-uk1mat-u",
-   "name": "¥ØU$UKE ¥UK1MAT$U",
-   "key": "u-uke-uk1mat-u",
+   "id": "lollapalooza-brasil-2026:yousuke-youk1matsu",
+   "name": "Yousuke Youk1matsu",
+   "key": "yousuke-youk1matsu",
    "performers": [
-    "u-uke-uk1mat-u"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
+    "yousuke-youk1matsu"
    ]
   },
   {
@@ -1028,38 +600,593 @@
    "key": "peggy-gou",
    "performers": [
     "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2026:palco-perry-s-by-fiat"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-brasil-2026:d1:budweiser:1245:stefanie",
+   "artistId": "lollapalooza-brasil-2026:stefanie",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "12:45",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:budweiser:1445:negra-li",
+   "artistId": "lollapalooza-brasil-2026:negra-li",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:budweiser:1655:blood-orange",
+   "artistId": "lollapalooza-brasil-2026:blood-orange",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:budweiser:1905:doechii",
+   "artistId": "lollapalooza-brasil-2026:doechii",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:budweiser:2130:sabrina-carpenter",
+   "artistId": "lollapalooza-brasil-2026:sabrina-carpenter",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:samsung-galaxy:1340:terraplana",
+   "artistId": "lollapalooza-brasil-2026:terraplana",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "13:40",
+   "end": "14:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:samsung-galaxy:1550:viagra-boys",
+   "artistId": "lollapalooza-brasil-2026:viagra-boys",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "15:50",
+   "end": "16:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:samsung-galaxy:1800:interpol",
+   "artistId": "lollapalooza-brasil-2026:interpol",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:samsung-galaxy:2010:deftones",
+   "artistId": "lollapalooza-brasil-2026:deftones",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "20:10",
+   "end": "21:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:flying-fish:1245:worst",
+   "artistId": "lollapalooza-brasil-2026:worst",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "12:45",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:flying-fish:1445:scalene",
+   "artistId": "lollapalooza-brasil-2026:scalene",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:flying-fish:1655:ruel",
+   "artistId": "lollapalooza-brasil-2026:ruel",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:flying-fish:1905:men-i-trust",
+   "artistId": "lollapalooza-brasil-2026:men-i-trust",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:flying-fish:2130:edson-gomes",
+   "artistId": "lollapalooza-brasil-2026:edson-gomes",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:1200:camila-jun",
+   "artistId": "lollapalooza-brasil-2026:camila-jun",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:1300:bruna-strait",
+   "artistId": "lollapalooza-brasil-2026:bruna-strait",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:1415:atko",
+   "artistId": "lollapalooza-brasil-2026:atko",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:1530:aline-rocha",
+   "artistId": "lollapalooza-brasil-2026:aline-rocha",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:1645:horsegiirl",
+   "artistId": "lollapalooza-brasil-2026:horsegiirl",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:1800:dj-diesel",
+   "artistId": "lollapalooza-brasil-2026:dj-diesel",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:1915:bunt",
+   "artistId": "lollapalooza-brasil-2026:bunt",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:2030:ben-bohmer",
+   "artistId": "lollapalooza-brasil-2026:ben-bohmer",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d1:perry-s:2215:kygo",
+   "artistId": "lollapalooza-brasil-2026:kygo",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:budweiser:1245:jadsa",
+   "artistId": "lollapalooza-brasil-2026:jadsa",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "12:45",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:budweiser:1445:agnes-nunes",
+   "artistId": "lollapalooza-brasil-2026:agnes-nunes",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:budweiser:1655:marina",
+   "artistId": "lollapalooza-brasil-2026:marina",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:budweiser:1905:lewis-capaldi",
+   "artistId": "lollapalooza-brasil-2026:lewis-capaldi",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:budweiser:2130:chappell-roan",
+   "artistId": "lollapalooza-brasil-2026:chappell-roan",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:samsung-galaxy:1200:hurricanes",
+   "artistId": "lollapalooza-brasil-2026:hurricanes",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:samsung-galaxy:1345:varanda",
+   "artistId": "lollapalooza-brasil-2026:varanda",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "13:45",
+   "end": "14:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:samsung-galaxy:1550:foto-em-grupo",
+   "artistId": "lollapalooza-brasil-2026:foto-em-grupo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "15:50",
+   "end": "16:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:samsung-galaxy:1800:cypress-hill",
+   "artistId": "lollapalooza-brasil-2026:cypress-hill",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:samsung-galaxy:2010:skrillex",
+   "artistId": "lollapalooza-brasil-2026:skrillex",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "20:10",
+   "end": "21:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:flying-fish:1245:artur-menezes",
+   "artistId": "lollapalooza-brasil-2026:artur-menezes",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "12:45",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:flying-fish:1445:cidade-dormitorio",
+   "artistId": "lollapalooza-brasil-2026:cidade-dormitorio",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:flying-fish:1655:the-warning",
+   "artistId": "lollapalooza-brasil-2026:the-warning",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:flying-fish:1905:tv-girl",
+   "artistId": "lollapalooza-brasil-2026:tv-girl",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:flying-fish:2130:riize",
+   "artistId": "lollapalooza-brasil-2026:riize",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:1200:blackat",
+   "artistId": "lollapalooza-brasil-2026:blackat",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:1300:marcelin-o-brabo",
+   "artistId": "lollapalooza-brasil-2026:marcelin-o-brabo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:1415:crizin-da-zo",
+   "artistId": "lollapalooza-brasil-2026:crizin-da-zo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:1515:febre90s",
+   "artistId": "lollapalooza-brasil-2026:febre90s",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:1630:n-i-n-a",
+   "artistId": "lollapalooza-brasil-2026:n-i-n-a",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:1740:hamdi",
+   "artistId": "lollapalooza-brasil-2026:hamdi",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:1900:2hollis",
+   "artistId": "lollapalooza-brasil-2026:2hollis",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:2015:mu54o",
+   "artistId": "lollapalooza-brasil-2026:mu54o",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d2:perry-s:2130:brutalismus-3000",
+   "artistId": "lollapalooza-brasil-2026:brutalismus-3000",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:budweiser:1245:papisa",
+   "artistId": "lollapalooza-brasil-2026:papisa",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "12:45",
+   "end": "13:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:budweiser:1440:mundo-livre-s-a",
+   "artistId": "lollapalooza-brasil-2026:mundo-livre-s-a",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "14:40",
+   "end": "15:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:budweiser:1655:djo",
+   "artistId": "lollapalooza-brasil-2026:djo",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:budweiser:1905:turnstile",
+   "artistId": "lollapalooza-brasil-2026:turnstile",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:budweiser:2130:tyler-the-creator",
+   "artistId": "lollapalooza-brasil-2026:tyler-the-creator",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:budweiser",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:samsung-galaxy:1200:jonabug",
+   "artistId": "lollapalooza-brasil-2026:jonabug",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "12:00",
+   "end": "12:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:samsung-galaxy:1340:nina-maia",
+   "artistId": "lollapalooza-brasil-2026:nina-maia",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "13:40",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:samsung-galaxy:1550:royel-otis",
+   "artistId": "lollapalooza-brasil-2026:royel-otis",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "15:50",
+   "end": "16:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:samsung-galaxy:1800:addison-rae",
+   "artistId": "lollapalooza-brasil-2026:addison-rae",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:samsung-galaxy:2010:lorde",
+   "artistId": "lollapalooza-brasil-2026:lorde",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:samsung-galaxy",
+   "start": "20:10",
+   "end": "21:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:flying-fish:1245:papangu",
+   "artistId": "lollapalooza-brasil-2026:papangu",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "12:45",
+   "end": "13:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:flying-fish:1440:balu-brigada",
+   "artistId": "lollapalooza-brasil-2026:balu-brigada",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "14:40",
+   "end": "15:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:flying-fish:1655:orua",
+   "artistId": "lollapalooza-brasil-2026:orua",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:flying-fish:1905:fbc",
+   "artistId": "lollapalooza-brasil-2026:fbc",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:flying-fish:2130:katseye",
+   "artistId": "lollapalooza-brasil-2026:katseye",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:flying-fish",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:perry-s:1300:entropia",
+   "artistId": "lollapalooza-brasil-2026:entropia",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:perry-s:1400:analu",
+   "artistId": "lollapalooza-brasil-2026:analu",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:perry-s:1515:alirio",
+   "artistId": "lollapalooza-brasil-2026:alirio",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:perry-s:1640:idlibra",
+   "artistId": "lollapalooza-brasil-2026:idlibra",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "16:40",
+   "end": "17:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:perry-s:1745:zopelar",
+   "artistId": "lollapalooza-brasil-2026:zopelar",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:perry-s:1900:roz",
+   "artistId": "lollapalooza-brasil-2026:roz",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:perry-s:2015:yousuke-youk1matsu",
+   "artistId": "lollapalooza-brasil-2026:yousuke-youk1matsu",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2026:d3:perry-s:2145:peggy-gou",
+   "artistId": "lollapalooza-brasil-2026:peggy-gou",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2026:perry-s",
+   "start": "21:45",
+   "end": "22:45"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "gshow.globo.com",
-   "url": "https://gshow.globo.com/festivais/lollapalooza/2026/noticia/lollapalooza-2026-veja-o-line-up-completo-e-os-horarios-de-todos-os-shows-por-dia.ghtml",
-   "title": "Lollapalooza 2026: veja o line-up completo e os horários de todos os shows por dia",
-   "publisher": "Gshow",
-   "published": "2026-03-05",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/lollabr26/",
+   "title": "Lollapalooza Brasil 2026 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2026-03-08",
+   "fetchedAt": "2026-12-04",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "0258c9f3790da424aec6984c1990154fda0081055c87fbba34390902f2054a46",
-   "bytes": 4637
+   "sha256": "7d9cb786fa90f0f033ad0412b7d483b0141c71ec49055679ece7183d92b50133",
+   "bytes": 4896
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://gshow.globo.com/festivais/lollapalooza/2026/noticia/lollapalooza-2026-veja-o-line-up-completo-e-os-horarios-de-todos-os-shows-por-dia.ghtml",
-    "fetchedAt": "2026-12-03",
-    "sha256": "0258c9f3790da424aec6984c1990154fda0081055c87fbba34390902f2054a46"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/lollabr26/",
+    "fetchedAt": "2026-12-04",
+    "sha256": "7d9cb786fa90f0f033ad0412b7d483b0141c71ec49055679ece7183d92b50133"
    }
   ]
  }

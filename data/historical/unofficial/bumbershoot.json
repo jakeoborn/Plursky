@@ -281,7 +281,7 @@
     "year": 2026,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-09-05",
@@ -291,6 +291,19 @@
         "2026-09-06",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Videorama",
+        "Comedy Coop",
+        "Geodesic Domes (Magic)",
+        "Geodesic Domes",
+        "Bumbermania",
+        "Fashion District",
+        "Gravity Park",
+        "Juxt Stage"
+      ],
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    }
   }
 }

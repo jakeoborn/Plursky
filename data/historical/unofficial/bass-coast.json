@@ -362,8 +362,8 @@
     "name": "Bass Coast 2026",
     "year": 2026,
     "timezone": "America/Vancouver",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 8,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-07-10",
@@ -377,6 +377,14 @@
         "2026-07-12",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 9th July",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        }
+      ]
+    }
   }
 }

@@ -180,7 +180,7 @@
     "year": 2026,
     "timezone": "Europe/London",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-08-27",
@@ -198,6 +198,29 @@
         "2026-08-30",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Electric Avenue - Inflatable Church",
+        "Electric Avenue - The Arcade",
+        "The Boulevard - Tattoo Parlour",
+        "Sunrise Strip - The Gym",
+        "Sunrise Strip - The Gym (Activities)",
+        "Sunset Strip - The Studio",
+        "The Ball Park - Football Arena",
+        "The Ball Park - Mini Golf",
+        "The Ball Park - Padel Courts"
+      ],
+      "billings": [
+        "Creamfields Quiz",
+        "Darts",
+        "Darts League",
+        "Karaoke",
+        "Mass Karaoke",
+        "Bingo Bango",
+        "Day Disco"
+      ],
+      "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
+    }
   }
 }

@@ -917,11 +917,11 @@
    "name": "Awakenings Festival 2026",
    "year": 2026,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "festivalinfo.nl",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -941,9 +941,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 130,
-    "sets": 0
+    "stages": 12,
+    "artists": 153,
+    "sets": 158
    }
   },
   {
@@ -1367,11 +1367,11 @@
    "name": "Bass Canyon 2026",
    "year": 2026,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "thefestivalbabes.com",
-    "scope": "partial"
+    "name": "lineupscout.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -1391,9 +1391,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 10,
-    "sets": 0
+    "stages": 3,
+    "artists": 88,
+    "sets": 88
    }
   },
   {
@@ -1650,10 +1650,10 @@
    "name": "Bass Coast 2026",
    "year": 2026,
    "timezone": "America/Vancouver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -1674,9 +1674,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 136,
-    "sets": 0
+    "stages": 7,
+    "artists": 180,
+    "sets": 199
    }
   },
   {
@@ -3252,10 +3252,10 @@
    "name": "BottleRock Napa Valley 2026",
    "year": 2026,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "pressdemocrat.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -3276,9 +3276,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 78,
-    "sets": 0
+    "stages": 7,
+    "artists": 81,
+    "sets": 109
    }
   },
   {
@@ -3710,10 +3710,10 @@
    "name": "Bumbershoot 2026",
    "year": 2026,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "kiro7.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -3729,9 +3729,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 38,
-    "sets": 0
+    "stages": 3,
+    "artists": 45,
+    "sets": 45
    }
   },
   {
@@ -5172,10 +5172,10 @@
    "name": "Creamfields 2026",
    "year": 2026,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -5201,9 +5201,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 242,
-    "sets": 0
+    "stages": 18,
+    "artists": 259,
+    "sets": 277
    }
   },
   {
@@ -6073,11 +6073,11 @@
    "name": "Das Energi 2026",
    "year": 2026,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "cityweekly.net",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -6097,9 +6097,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 16,
-    "sets": 0
+    "stages": 4,
+    "artists": 92,
+    "sets": 92
    }
   },
   {
@@ -6492,11 +6492,11 @@
    "name": "Day Zero Tulum 2026",
    "year": 2026,
    "timezone": "America/Cancun",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "edmhousenetwork.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -6507,8 +6507,8 @@
    ],
    "counts": {
     "stages": 3,
-    "artists": 7,
-    "sets": 0
+    "artists": 29,
+    "sets": 29
    }
   },
   {
@@ -7574,10 +7574,10 @@
    "name": "Defqon.1 2026",
    "year": 2026,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "hardstyle.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -7588,9 +7588,9 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 17,
-    "sets": 0
+    "stages": 7,
+    "artists": 35,
+    "sets": 35
    }
   },
   {
@@ -9349,11 +9349,11 @@
    "name": "EDC Mexico 2026",
    "year": 2026,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "marca.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -9373,9 +9373,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 167,
-    "sets": 0
+    "stages": 12,
+    "artists": 252,
+    "sets": 255
    }
   },
   {
@@ -10231,10 +10231,10 @@
    "name": "Electric Forest 2026",
    "year": 2026,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mlive.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -10260,9 +10260,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 118,
-    "sets": 0
+    "stages": 7,
+    "artists": 172,
+    "sets": 192
    }
   },
   {
@@ -13967,10 +13967,10 @@
    "name": "Kappa FuturFestival 2026",
    "year": 2026,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "torinotoday.it",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -13991,9 +13991,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 101,
-    "sets": 0
+    "stages": 9,
+    "artists": 116,
+    "sets": 123
    }
   },
   {
@@ -14395,11 +14395,11 @@
    "name": "Lightning in a Bottle 2026",
    "year": 2026,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "electronicgroove.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -14429,9 +14429,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 16,
-    "sets": 0
+    "stages": 12,
+    "artists": 255,
+    "sets": 295
    }
   },
   {
@@ -16105,10 +16105,10 @@
    "name": "Lollapalooza Argentina 2026",
    "year": 2026,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "infobae.com",
+    "name": "clarin.com",
     "scope": "full"
    },
    "days": [
@@ -16129,9 +16129,9 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 72,
-    "sets": 0
+    "stages": 5,
+    "artists": 89,
+    "sets": 91
    }
   },
   {
@@ -16466,10 +16466,10 @@
    "name": "Lollapalooza Brasil 2026",
    "year": 2026,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "gshow.globo.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -16491,8 +16491,8 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 71,
-    "sets": 0
+    "artists": 70,
+    "sets": 70
    }
   },
   {
@@ -16879,11 +16879,11 @@
    "name": "Lollapalooza Chile 2026",
    "year": 2026,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "t13.cl",
-    "scope": "partial"
+    "name": "festtimetable.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -16903,9 +16903,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 89,
-    "sets": 0
+    "stages": 6,
+    "artists": 98,
+    "sets": 99
    }
   },
   {
@@ -17333,10 +17333,10 @@
    "name": "Lollapalooza India 2026",
    "year": 2026,
    "timezone": "Asia/Kolkata",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "firstpost.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -17352,9 +17352,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 40,
-    "sets": 0
+    "stages": 4,
+    "artists": 41,
+    "sets": 41
    }
   },
   {
@@ -18171,10 +18171,10 @@
    "name": "Movement 2026",
    "year": 2026,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "5mag.net",
+    "name": "DJ Mag",
     "scope": "full"
    },
    "days": [
@@ -18195,9 +18195,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 116,
-    "sets": 0
+    "stages": 7,
+    "artists": 117,
+    "sets": 118
    }
   },
   {
@@ -20505,10 +20505,10 @@
    "name": "Parookaville 2026",
    "year": 2026,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "dance-charts.de",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20529,9 +20529,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 222,
-    "sets": 0
+    "stages": 10,
+    "artists": 210,
+    "sets": 244
    }
   },
   {
@@ -21009,10 +21009,10 @@
    "name": "Primavera Sound 2026",
    "year": 2026,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Pitchfork",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -21033,9 +21033,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 213,
-    "sets": 0
+    "stages": 18,
+    "artists": 231,
+    "sets": 234
    }
   },
   {
@@ -21559,11 +21559,11 @@
    "name": "Shambhala 2026",
    "year": 2026,
    "timezone": "America/Vancouver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Maniac",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -21588,9 +21588,9 @@
     }
    ],
    "counts": {
-    "stages": 6,
-    "artists": 87,
-    "sets": 0
+    "stages": 8,
+    "artists": 251,
+    "sets": 259
    }
   },
   {
@@ -22134,10 +22134,10 @@
    "name": "Sónar Barcelona 2026",
    "year": 2026,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "lahiguera.net",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -22158,9 +22158,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 100,
-    "sets": 0
+    "stages": 6,
+    "artists": 102,
+    "sets": 102
    }
   },
   {
@@ -24355,11 +24355,11 @@
    "name": "Sziget 2026",
    "year": 2026,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "timeout.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -24389,9 +24389,9 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 46,
-    "sets": 0
+    "stages": 16,
+    "artists": 397,
+    "sets": 446
    }
   },
   {
@@ -25157,10 +25157,10 @@
    "name": "Time Warp Germany 2026",
    "year": 2026,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mannheim24.de",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -25173,7 +25173,7 @@
    "counts": {
     "stages": 5,
     "artists": 37,
-    "sets": 0
+    "sets": 37
    }
   },
   {
@@ -26318,11 +26318,11 @@
    "name": "Tomorrowland Winter 2026",
    "year": 2026,
    "timezone": "Europe/Paris",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "DJ Mag",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -26359,17 +26359,12 @@
      "day": 7,
      "date": "2026-03-27",
      "label": "Friday"
-    },
-    {
-     "day": 8,
-     "date": "2026-03-28",
-     "label": "Saturday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 16,
-    "sets": 0
+    "stages": 8,
+    "artists": 130,
+    "sets": 180
    }
   },
   {
@@ -26659,7 +26654,7 @@
    "name": "Ubbi Dubbi 2026",
    "year": 2026,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "dallasobserver.com",
@@ -26675,7 +26670,7 @@
    "counts": {
     "stages": 3,
     "artists": 22,
-    "sets": 0
+    "sets": 22
    }
   },
   {
@@ -26866,10 +26861,10 @@
    "name": "Ultra Europe 2026",
    "year": 2026,
    "timezone": "Europe/Zagreb",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "croatiaunscripted.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -26892,7 +26887,7 @@
    "counts": {
     "stages": 4,
     "artists": 85,
-    "sets": 0
+    "sets": 85
    }
   },
   {
@@ -27797,10 +27792,10 @@
    "name": "Ultra South Africa 2026",
    "year": 2026,
    "timezone": "Africa/Johannesburg",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "anythinggoes.co.za",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -27811,9 +27806,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 42,
-    "sets": 0
+    "stages": 4,
+    "artists": 39,
+    "sets": 39
    }
   },
   {
@@ -28088,10 +28083,10 @@
    "name": "Untold 2026",
    "year": 2026,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "infomusic.ro",
+    "name": "festivalpilot.app",
     "scope": "full"
    },
    "days": [
@@ -28118,8 +28113,8 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 246,
-    "sets": 0
+    "artists": 269,
+    "sets": 286
    }
   },
   {
@@ -28529,10 +28524,10 @@
    "name": "World Club Dome 2026",
    "year": 2026,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "tonspion.de",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -28553,9 +28548,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 177,
-    "sets": 0
+    "stages": 17,
+    "artists": 197,
+    "sets": 222
    }
   },
   {
