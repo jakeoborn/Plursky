@@ -493,7 +493,8 @@ function _histThisWeek(editions, today = new Date()) {
 function _histShortRange(days) {
   return _histDateRange(days).replace(/,\s*\d{4}$/, "").replace(/,\s*\d{4}\s*–/, " –");
 }
-var _histTileLine = e => e.completeness === "lineup_only" ? `${e.counts.artists} artists · lineup only${e.unofficialSource ? ` · unofficial, from ${e.unofficialSource.name}` : ""}` : `${e.days.length} days · ${e.counts.stages} stages · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · selected stages" : ""}`;
+var _histUnofficial = e => !!(e.unofficialSource || e.liveSource && !e.liveSource.official);
+var _histTileLine = e => (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`) + (_histUnofficial(e) ? " · unofficial" : "");
 function _histTilt(id) {
   var h = 0;
   for (var ch of String(id)) h = h * 31 + ch.charCodeAt(0) | 0;
@@ -514,17 +515,38 @@ function _HistCareer({
       className: "np-cut"
     }, React.createElement("b", {
       id: "hist-career-h"
-    }, "Your festival career"), React.createElement("span", null, "Passport · empty")), React.createElement("div", {
+    }, "Your festival career"), React.createElement("span", null, "Passport · sample")), React.createElement("div", {
       className: "hist-pass-empty"
     }, React.createElement("div", {
-      className: "hist-pass-ghost",
+      className: "hist-pass-sample",
       "aria-hidden": "true"
-    }, ["EDC", "ACL", "ULTRA"].map((t, i) => React.createElement("span", {
-      key: t,
+    }, React.createElement("div", {
+      className: "hist-pass-head"
+    }, React.createElement("div", {
+      className: "hist-pass-n"
+    }, "06"), React.createElement("p", {
+      className: "hist-pass-claim"
+    }, "festival years, 2016 to 2025")), React.createElement("div", {
+      className: "hist-stamps"
+    }, [["EDC Las Vegas", 2019, "212 photos · 9 acts"], ["Ultra Miami", 2016, "48 photos"], ["Tomorrowland", 2025, "130 photos · 6 acts"]].map(([f, y, c]) => React.createElement("div", {
+      key: y,
+      className: "hist-stamp-cell"
+    }, React.createElement("span", {
+      className: "hist-stamp",
       style: {
-        transform: `rotate(${[-7, 5, -3][i]}deg)`
+        "--tilt": `${_histTilt(f + y)}deg`
       }
-    }, t, React.createElement("b", null, "20··")))), React.createElement("p", {
+    }, React.createElement("span", {
+      className: "hist-stamp-f"
+    }, f), React.createElement("span", {
+      className: "hist-stamp-y"
+    }, y), React.createElement("span", {
+      className: "hist-stamp-c np-mono"
+    }, c))))), React.createElement("span", {
+      className: "hist-pass-specimen np-mono"
+    }, "Sample")), React.createElement("p", {
+      className: "np-mono hist-pass-samplecap"
+    }, "A sample. Yours fills in from your own photos."), React.createElement("p", {
       className: "np-body"
     }, "Every festival you've been to, stamped here with the acts you caught. Plursky finds them in your camera roll by date and place, back to 2010, and adds the sets you mark seen."), scanNative ? React.createElement("button", {
       type: "button",
@@ -841,7 +863,9 @@ function _HistLibrary({
     onClick: () => jump(y)
   }, y)))), React.createElement("div", {
     className: "hist-browse"
-  }, !shown.length && React.createElement("p", {
+  }, shown.length > 0 && React.createElement("p", {
+    className: "np-mono hist-browse-note"
+  }, "Big names: each year's three most-booked acts in Plursky"), !shown.length && React.createElement("p", {
     className: "np-body",
     style: {
       padding: "24px 0",
@@ -869,7 +893,7 @@ function _HistLibrary({
         type: "button",
         className: `hist-tile${mine.has(e.id) ? " is-mine" : ""}`,
         "data-library-edition": e.id,
-        "aria-label": `${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${mine.has(e.id) ? ", you were here" : ""}`,
+        "aria-label": `${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${_histUnofficial(e) ? ", unofficial" : ""}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`,
         onClick: () => open(e.id)
       }, React.createElement("span", {
         className: "hist-tile-top np-mono"
@@ -877,7 +901,10 @@ function _HistLibrary({
         "aria-hidden": "true"
       }, lineupOnly ? "□" : "■")), React.createElement("span", {
         className: "hist-tile-name"
-      }, e.festivalName), React.createElement("span", {
+      }, e.festivalName), e.top && e.top.length > 0 && React.createElement("span", {
+        className: "hist-tile-bill",
+        "data-tile-bill": true
+      }, React.createElement("b", null, e.top[0]), e.top.length > 1 && React.createElement("span", null, e.top.slice(1).join(" / "))), React.createElement("span", {
         className: "hist-tile-line"
       }, _histTileLine(e)), mine.has(e.id) && React.createElement("span", {
         className: "hist-tile-mine np-mono",

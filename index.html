@@ -624,10 +624,16 @@
   .hist-pass-fact .np-mono{display:block;margin-bottom:3px}
   .hist-pass-fact b{font:600 17px/1.25 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
   .hist-pass-empty{padding:22px 0 4px}
-  .hist-pass-ghost{display:flex;gap:14px;margin:0 0 18px 4px;color:var(--np-ink-3)}
-  .hist-pass-ghost>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:76px;height:76px;border:2px dashed currentColor;border-radius:50%;font:600 12px/1.1 var(--np-display);text-transform:uppercase}
-  .hist-pass-ghost>span:nth-child(2){border-radius:6px}
-  .hist-pass-ghost b{font:600 19px/1 var(--np-display);letter-spacing:-.04em}
+  .hist-pass-sample{position:relative;overflow:hidden;margin:0 0 10px;padding:0 12px 6px;border:1.5px dashed var(--np-line-2);color:var(--np-ink-2)}
+  .hist-pass-sample .hist-pass-head{padding:16px 76px 4px 0}
+  .hist-pass-sample .hist-pass-n{font-size:clamp(64px,19vw,96px)}
+  .hist-pass-sample .hist-stamps{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 6px;padding:14px 0 10px}
+  .hist-pass-sample .hist-stamp{width:100%;padding:8px;color:var(--np-ink-2);cursor:default}
+  .hist-pass-sample .hist-stamp-f{font-size:9.5px}
+  .hist-pass-sample .hist-stamp-y{font-size:clamp(20px,6vw,28px)}
+  .hist-pass-sample .hist-stamp-c{font-size:8.5px;letter-spacing:.02em}
+  .hist-pass-specimen{position:absolute;top:18px;right:10px;padding:4px 10px;border:2px solid var(--np-ink);color:var(--np-ink);background:var(--np-paper);font-weight:700;letter-spacing:.18em;transform:rotate(8deg)}
+  .hist-pass-samplecap{margin:0 0 14px;color:var(--np-ink-2)}
   .hist-pass-empty .np-body{max-width:46ch;color:var(--np-ink-2)}
   a.np-act{text-decoration:none}
   .hist-photoonly{padding:18px 18px 8px;border-bottom:1px solid var(--np-ink)}
@@ -658,13 +664,19 @@
   .hist-yh h2{margin:0;font:600 clamp(58px,17vw,92px)/.8 var(--np-display);letter-spacing:-.07em;font-variant-numeric:tabular-nums}
   .hist-yh .np-mono{padding-bottom:3px;color:var(--np-ink-2);text-align:right}
   .hist-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hist-tile{display:flex;flex-direction:column;gap:6px;min-width:0;min-height:128px;padding:12px 12px 14px;border:0;background:none;color:var(--np-ink);text-align:left;font:inherit;cursor:pointer;box-shadow:inset 0 -1px 0 var(--np-line-2)}
+  .hist-tile{display:flex;flex-direction:column;gap:6px;min-width:0;min-height:150px;padding:12px 12px 14px;border:0;background:none;color:var(--np-ink);text-align:left;font:inherit;cursor:pointer;box-shadow:inset 0 -1px 0 var(--np-line-2)}
   .hist-tile:nth-child(2n+1){box-shadow:inset -1px -1px 0 var(--np-line-2)}
   .hist-tile:hover{background:var(--np-well)}
   .hist-tile-top{display:flex;justify-content:space-between;gap:8px;color:var(--np-ink-2)}
   .hist-tile-top>i{font-style:normal}
-  .hist-tile-name{flex:1;font:600 16px/1.12 var(--np-display);letter-spacing:-.025em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-tile-name{font:600 13px/1.15 var(--np-display);letter-spacing:-.01em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-tile-name:has(+ .hist-tile-line){flex:1}
+  .hist-tile-bill{flex:1;display:flex;flex-direction:column;gap:3px;margin-top:2px;padding-top:7px;border-top:2px solid currentColor}
+  .hist-tile-bill>b{font:700 19px/1.08 var(--np-display);letter-spacing:-.035em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-tile-bill>span{font:600 11px/1.25 var(--np-display);letter-spacing:.01em;text-transform:uppercase;color:var(--np-ink-2);overflow-wrap:anywhere}
+  .hist-tile.is-mine .hist-tile-bill>span{color:inherit}
   .hist-tile-line{font:400 11px/1.4 var(--f-ui);color:var(--np-ink-2);overflow-wrap:anywhere}
+  .hist-browse-note{margin:0;padding:12px 0 2px;color:var(--np-ink-2)}
   .hist-tile.is-mine{background:var(--np-ink);color:var(--np-paper)}
   .hist-tile.is-mine .hist-tile-top,.hist-tile.is-mine .hist-tile-line{color:inherit}
   .hist-tile-mine{align-self:flex-start;margin-top:2px;padding:2px 6px;border:1px solid currentColor;transform:rotate(-4deg)}
