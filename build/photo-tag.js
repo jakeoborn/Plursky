@@ -2414,6 +2414,47 @@ function _histMomentEditionIds() {
   }
   return ids;
 }
+function _histCareerSource() {
+  var read = (k, d) => {
+    try {
+      return JSON.parse(localStorage.getItem(k) || "null") || d;
+    } catch {
+      return d;
+    }
+  };
+  var yearId = id => typeof id === "string" && /^[a-z0-9-]+-\d{4}$/.test(id);
+  var all = read("plursky_moments_v1", {});
+  var moments = [];
+  for (var night of Object.keys(all)) for (var m of Array.isArray(all[night]) ? all[night] : []) {
+    if (!m || !yearId(m.festivalId)) continue;
+    if (m.festivalStampSource === "active-fallback" || m.festivalReview || m.tagSource === "off_venue") continue;
+    moments.push({
+      festivalId: m.festivalId,
+      artistId: typeof m.artistId === "string" ? m.artistId : null,
+      guess: !!(m.tagAmbiguous || m.tagSuggested || m.tagSource === "fallback" || m.tagSource === "unknown"),
+      past: m.festivalStampSource === "past-edition"
+    });
+  }
+  var attended = {};
+  var add = (fid, nights) => {
+    if (!yearId(fid) || !nights || typeof nights !== "object") return;
+    var set = attended[fid] || (attended[fid] = new Set());
+    for (var ids of Object.values(nights)) for (var id of Array.isArray(ids) ? ids : []) if (typeof id === "string") set.add(id);
+  };
+  var store = {};
+  try {
+    store = typeof getAttendedStore === "function" ? getAttendedStore() : {};
+  } catch {}
+  for (var fid of Object.keys(store || {})) add(fid, store[fid]);
+  var archive = read("plursky_festival_archive_v1", {});
+  for (var _fid of Object.keys(archive || {})) add(_fid, archive[_fid] && archive[_fid].attended);
+  var seen = {};
+  for (var _fid2 of Object.keys(attended)) if (attended[_fid2].size) seen[_fid2] = [...attended[_fid2]];
+  return {
+    moments,
+    attended: seen
+  };
+}
 function _histDataSet(edition, cfg) {
   return {
     id: cfg.id,

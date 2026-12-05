@@ -192,15 +192,245 @@ function PastFestivalsScreen({ state, setState }) {
   return <_HistLibrary state={state} setState={setState} />;
 }
 
+// ── The library: the archive's cover, your festival career, and every
+// festival year Plursky holds (2026-12-05) ──────────────────────────
+// The same print as an edition's page (.np): a cover with the archive's own
+// counts, then the user's "festival passport" (the years they were there, from
+// the photo scan and the sets they marked seen), the festivals that ran this
+// week in earlier years, and the whole archive as a grid of year tiles with
+// search, a set-times filter and a year jump. Nothing here writes anything.
+
+// One act across years: "Rüfüs Du Sol" and "RUFUS DU SOL" are the same key.
+const _histNameKey = n => _histFold(n).replace(/[^a-z0-9]+/g, "");
+
+function _histLiveSets() {
+  try { if (typeof _DATA_SETS !== "undefined" && _DATA_SETS) return _DATA_SETS; } catch {}
+  return window._DATA_SETS || {};
+}
+
+// The user's festival career, from what _histCareerSource read: one entry per
+// festival year they have a photo from or marked a set seen at, newest first,
+// and the acts they caught across those years. A guess the matcher was unsure
+// of names no act. names: edition id → Map(artist id → printed name), for the
+// editions whose files are loaded; a live festival names its acts from its
+// own data set. Pure, so the tests can feed it directly.
+function _fanCareer(src, { editions = [], calendar = null, dataSets = {}, names = {}, today = new Date() } = {}) {
+  // A year that has not started yet is never a year you were there, however
+  // early a set was marked seen.
+  const todayYmd = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+  const lib = new Map(editions.map(e => [e.id, e]));
+  const cal = new Map(((calendar && calendar.editions) || []).map(e => [e.id, e]));
+  const byFestYear = new Map(editions.map(e => [`${e.festivalId}|${e.year}`, e]));
+  const liveNames = {};
+  const liveName = (fid, id) => {
+    if (!liveNames[fid]) liveNames[fid] = new Map(((dataSets[fid] && dataSets[fid].artists) || []).map(a => [a.id, a.name]));
+    return liveNames[fid].get(id) || null;
+  };
+  const resolved = {};
+  const resolve = fid => {
+    if (fid in resolved) return resolved[fid];
+    let out = null;
+    const e = lib.get(fid) || cal.get(fid);
+    const m = /^(.*)-(\d{4})$/.exec(fid);
+    if (e) out = { festivalId: e.festivalId, festivalName: e.festivalName, year: e.year, editionId: e.id, days: e.days || [], liveId: null };
+    else if (m) {
+      const base = m[1], year = +m[2], ds = dataSets[fid], ed = byFestYear.get(`${base}|${year}`);
+      if (ed) out = { festivalId: ed.festivalId, festivalName: ed.festivalName, year, editionId: ed.id, days: ed.days || [], liveId: fid };
+      else if (ds) {
+        const c = ds.config || {};
+        const nm = String(c.name || c.brand || "").replace(/\s+\d{4}$/, "").trim();
+        const starts = Object.values(c.dayDates || {}).filter(d => d && d.y).map(d => `${d.y}-${String(d.m + 1).padStart(2, "0")}-${String(d.d).padStart(2, "0")}`).sort();
+        out = { festivalId: base, festivalName: nm || base, year, editionId: null, days: [], liveId: fid, start: starts[0] || `${year}-01-01` };
+      }
+    }
+    const start = out && (out.start || (out.days[0] && out.days[0].date) || `${out.year}-01-01`);
+    if (out && start > todayYmd) out = null;
+    return (resolved[fid] = out);
+  };
+  const years = new Map();
+  const yearOf = fid => {
+    const r = resolve(fid);
+    if (!r) return null;
+    const key = `${r.festivalId}-${r.year}`;
+    if (!years.has(key)) years.set(key, { key, ...r, photos: 0, seen: 0, acts: new Map() });
+    const y = years.get(key);
+    if (!y.liveId && r.liveId) y.liveId = r.liveId;
+    return y;
+  };
+  const act = (y, name, how) => {
+    if (!name) return;
+    const k = _histNameKey(name);
+    if (!k) return;
+    const a = y.acts.get(k) || { name, photos: 0, seen: false };
+    if (how === "photo") a.photos++; else a.seen = true;
+    y.acts.set(k, a);
+  };
+  for (const m of (src && src.moments) || []) {
+    const y = yearOf(m.festivalId);
+    if (!y) continue;
+    y.photos++;
+    if (!m.artistId || m.guess) continue;
+    act(y, (names[m.festivalId] && names[m.festivalId].get(m.artistId)) || liveName(m.festivalId, m.artistId), "photo");
+  }
+  for (const [fid, ids] of Object.entries((src && src.attended) || {})) {
+    const y = yearOf(fid);
+    if (!y) continue;
+    for (const id of ids) { y.seen++; act(y, liveName(fid, id) || (names[fid] && names[fid].get(id)), "seen"); }
+  }
+  const list = [...years.values()].sort((a, b) => b.year - a.year || a.festivalName.localeCompare(b.festivalName));
+  const acts = new Map();
+  for (const y of list) for (const [k, a] of y.acts) {
+    const t = acts.get(k) || { name: a.name, years: [], photos: 0 };
+    t.years.push(y.year); t.photos += a.photos;
+    acts.set(k, t);
+  }
+  const top = [...acts.values()].sort((a, b) => b.years.length - a.years.length || b.photos - a.photos || a.name.localeCompare(b.name));
+  const perFest = {};
+  for (const y of list) (perFest[y.festivalId] = perFest[y.festivalId] || { name: y.festivalName, years: [] }).years.push(y.year);
+  const home = Object.values(perFest).sort((a, b) => b.years.length - a.years.length || a.name.localeCompare(b.name))[0] || null;
+  return {
+    years: list,
+    festivals: Object.keys(perFest).length,
+    photos: list.reduce((n, y) => n + y.photos, 0),
+    acts: acts.size,
+    top: top.slice(0, 6),
+    repeat: top.length > 0 && top[0].years.length > 1,
+    first: list.length ? list[list.length - 1] : null,
+    home: home && home.years.length > 1 ? home : null,
+  };
+}
+
+// Loads what the career needs and builds it. The source is read once per
+// visit; edition files load only for years with a photo matched to an act.
+function _useFanCareer(editions, calendar, ready) {
+  const src = React.useMemo(() => {
+    try { return typeof _histCareerSource === "function" ? _histCareerSource() : null; } catch { return null; }
+  }, []);
+  const need = React.useMemo(() => {
+    if (!ready || !src) return [];
+    const ids = new Set(editions.map(e => e.id));
+    return [...new Set(src.moments.filter(m => m.past && m.artistId && !m.guess && ids.has(m.festivalId)).map(m => m.festivalId))].sort().slice(0, 24);
+  }, [ready, src, editions]);
+  const [names, setNames] = React.useState({});
+  const needKey = need.join("|");
+  React.useEffect(() => {
+    if (!need.length) return;
+    let live = true;
+    Promise.all(need.map(id => _histFetch(`editions/${id}.json`)
+      .then(d => [id, new Map((d.artists || []).map(a => [a.id, a.name]))]).catch(() => null)))
+      .then(rows => { if (live) setNames(Object.fromEntries(rows.filter(Boolean))); });
+    return () => { live = false; };
+  }, [needKey]);
+  const career = React.useMemo(() => (src && ready ? _fanCareer(src, { editions, calendar, dataSets: _histLiveSets(), names }) : null), [src, ready, editions, calendar, names]);
+  return { src, career };
+}
+
+// Festivals whose dates fall in this week of the year, in earlier years:
+// within three days either side of today, by month and day.
+function _histThisWeek(editions, today = new Date()) {
+  const doy = (mo, d) => Math.round((Date.UTC(2001, mo, d) - Date.UTC(2001, 0, 1)) / 864e5);
+  const t = doy(today.getMonth(), today.getDate());
+  const near = ymd => { const n = doy(+ymd.slice(5, 7) - 1, +ymd.slice(8, 10)); const d = Math.abs(n - t); return Math.min(d, 365 - d) <= 3; };
+  return editions.filter(e => e.year < today.getFullYear() && (e.days || []).some(d => d.date && near(d.date)))
+    .sort((a, b) => b.year - a.year || a.festivalName.localeCompare(b.festivalName)).slice(0, 12);
+}
+
+// A tile's date: "Oct 4–13" with the year left to its section.
+function _histShortRange(days) {
+  return _histDateRange(days).replace(/,\s*\d{4}$/, "").replace(/,\s*\d{4}\s*–/, " –");
+}
+
+const _histTileLine = e => e.completeness === "lineup_only"
+  ? `${e.counts.artists} artists · lineup only${e.unofficialSource ? ` · unofficial, from ${e.unofficialSource.name}` : ""}`
+  : `${e.days.length} days · ${e.counts.stages} stages · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · selected stages" : ""}`;
+
+// A stamp's tilt, the same for the same year every time.
+function _histTilt(id) {
+  let h = 0;
+  for (const ch of String(id)) h = (h * 31 + ch.charCodeAt(0)) | 0;
+  return ((Math.abs(h) % 13) - 6) * 0.9;
+}
+
+function _HistCareer({ career, scanNative, open }) {
+  const n = v => v.toLocaleString("en-US");
+  if (!career || !career.years.length) {
+    return (
+      <section className="hist-career" data-career="empty" aria-labelledby="hist-career-h">
+        <div className="np-cut"><b id="hist-career-h">Your festival career</b><span>Passport · empty</span></div>
+        <div className="hist-pass-empty">
+          <div className="hist-pass-ghost" aria-hidden="true">
+            {["EDC", "ACL", "ULTRA"].map((t, i) => <span key={t} style={{ transform: `rotate(${[-7, 5, -3][i]}deg)` }}>{t}<b>20··</b></span>)}
+          </div>
+          <p className="np-body">Every festival you've been to, stamped here with the acts you caught. Plursky finds them in your camera roll by date and place, back to 2010, and adds the sets you mark seen.</p>
+          {scanNative
+            ? <button type="button" className="np-act" data-career-scan onClick={() => (window._pushNav || (() => {}))({ tab: "memories", artist: null })}><span>Scan your camera roll</span><span aria-hidden="true">→</span></button>
+            : <a className="np-act" data-career-app href={typeof PLURSKY_APP_STORE_URL === "string" ? PLURSKY_APP_STORE_URL : "https://apps.apple.com/us/app/plursky-live/id6768888507"} target="_blank" rel="noopener"><span>Scan your photos in the iPhone app</span><span aria-hidden="true">→</span></a>}
+        </div>
+      </section>
+    );
+  }
+  const c = career;
+  const since = c.first ? c.first.year : null;
+  return (
+    <section className="hist-career" data-career={c.years.length} aria-labelledby="hist-career-h">
+      <div className="np-cut"><b id="hist-career-h">Your festival career</b><span>{since ? `Since ${since}` : "Passport"}</span></div>
+      <div className="hist-pass-head">
+        <div className="hist-pass-n" aria-hidden="true">{String(c.years.length).padStart(2, "0")}</div>
+        <p className="hist-pass-claim">{c.years.length === 1 ? "festival year" : "festival years"}{since && c.years.length > 1 ? `, ${since} to ${c.years[0].year}` : ""}<span className="hist-sr"> {c.years.length}</span></p>
+      </div>
+      <dl className="hist-stats hist-pass-stats" data-career-stats>
+        <div><dt className="np-mono">{c.festivals === 1 ? "Festival" : "Festivals"}</dt><dd>{n(c.festivals)}</dd></div>
+        <div><dt className="np-mono">Photos</dt><dd>{n(c.photos)}</dd></div>
+        <div><dt className="np-mono">Acts caught</dt><dd>{n(c.acts)}</dd></div>
+      </dl>
+      <div className="hist-stamps" role="list" aria-label="Your festival years">
+        {c.years.map(y => {
+          const body = (
+            <>
+              <span className="hist-stamp-f">{y.festivalName}</span>
+              <span className="hist-stamp-y">{y.year}</span>
+              <span className="hist-stamp-c np-mono">{[y.photos ? `${n(y.photos)} ${y.photos === 1 ? "photo" : "photos"}` : null, y.acts.size ? `${n(y.acts.size)} ${y.acts.size === 1 ? "act" : "acts"}` : null].filter(Boolean).join(" · ") || "Marked seen"}</span>
+            </>
+          );
+          const label = `You were at ${y.festivalName} ${y.year}`;
+          return (
+            <div key={y.key} role="listitem" className="hist-stamp-cell">
+              {y.editionId
+                ? <button type="button" className="hist-stamp" data-career-year={y.key} aria-label={label} style={{ "--tilt": `${_histTilt(y.key)}deg` }} onClick={() => open(y.editionId)}>{body}</button>
+                : <span className="hist-stamp" data-career-year={y.key} aria-label={label} style={{ "--tilt": `${_histTilt(y.key)}deg` }}>{body}</span>}
+            </div>
+          );
+        })}
+      </div>
+      {(c.top.length > 0 || c.first || c.home) && (
+        <div className="hist-pass-facts">
+          {c.top.length > 0 && (
+            <div className="hist-pass-acts" data-career-acts>
+              <div className="np-mono">{c.repeat ? "Caught across the most years" : "Caught most"}</div>
+              <ol>
+                {c.top.map((a, i) => (
+                  <li key={a.name}><span className="np-idx">{String(i + 1).padStart(2, "0")}</span><b>{a.name}</b>
+                    <span className="np-mono">{a.years.length > 1 ? [...new Set(a.years)].sort().join(" · ") : `${a.years[0]}${a.photos ? ` · ${a.photos} ${a.photos === 1 ? "photo" : "photos"}` : ""}`}</span></li>
+                ))}
+              </ol>
+            </div>
+          )}
+          {c.home && <p className="hist-pass-fact"><span className="np-mono">Your home festival</span><b>{c.home.name}</b> {c.home.years.length} years</p>}
+          {c.first && <p className="hist-pass-fact"><span className="np-mono">First in Plursky</span><b>{c.first.festivalName} {c.first.year}</b></p>}
+        </div>
+      )}
+    </section>
+  );
+}
+
 function _HistLibrary({ state, setState }) {
   const [res, retry] = useHistorical("index.json");
-  const editions = res.status === "ready" ? _histListedEditions(res.data) : [];
-  const years = [...new Set(editions.map(e => e.year))].sort((a, b) => b - a);
-  // Years the photo scan filed photos under whose lineup is not in the
-  // library yet (EDC Las Vegas 2019, Das Energi): listed so those photos have
-  // a home. The calendar is only fetched when there is such a year.
+  const editions = React.useMemo(() => (res.status === "ready" ? _histListedEditions(res.data) : []), [res]);
+  const listed = React.useMemo(() => new Set(editions.map(e => e.id)), [editions]);
+  // A year the photo scan filed photos under whose lineup is not in the
+  // library yet (EDC Las Vegas 2019, Das Energi) is named by the scan
+  // calendar, fetched only when there is such a year.
   const photoYears = React.useMemo(() => [..._histMomentEditionIds()], []);
-  const listed = new Set(editions.map(e => e.id));
   const needCal = res.status === "ready" && photoYears.some(id => !listed.has(id));
   const [cal, setCal] = React.useState(null);
   React.useEffect(() => {
@@ -209,58 +439,152 @@ function _HistLibrary({ state, setState }) {
     _histFetch("scan-calendar.json").then(d => { if (live) setCal(d); }).catch(() => {});
     return () => { live = false; };
   }, [needCal]);
+  const { career } = _useFanCareer(editions, cal, res.status === "ready");
   const photoOnly = ((cal && cal.editions) || []).filter(e => photoYears.includes(e.id) && !listed.has(e.id))
     .sort((a, b) => b.year - a.year || a.festivalName.localeCompare(b.festivalName));
+  const mine = React.useMemo(() => new Set(((career && career.years) || []).map(y => y.editionId).filter(Boolean)), [career]);
+
+  const [q, setQ] = React.useState("");
+  const [kind, setKind] = React.useState("all");
+  const query = _histFold(q.trim());
+  const shown = editions.filter(e => (kind === "all" || (kind === "times") === (e.completeness !== "lineup_only"))
+    && (!query || _histFold(`${e.festivalName} ${e.name} ${e.year}`).includes(query)));
+  const years = [...new Set(shown.map(e => e.year))].sort((a, b) => b - a);
+  const allYears = [...new Set(editions.map(e => e.year))].sort((a, b) => b - a);
+  const festivals = new Set(editions.map(e => e.festivalId)).size;
+  const timed = editions.filter(e => e.completeness !== "lineup_only").length;
+  const first = allYears.length ? allYears[allYears.length - 1] : null;
+  const week = React.useMemo(() => _histThisWeek(editions), [editions]);
+  const scanNative = typeof onbScanAvailable === "function" && onbScanAvailable();
+  const open = id => setState(s => ({ ...s, pastEdition: id }));
+  const jump = y => {
+    const el = document.getElementById(`hist-y-${y}`);
+    if (el) el.scrollIntoView({ block: "start" });
+  };
+  const barcode = typeof npBarcode === "function" ? npBarcode("plursky-archive") : undefined;
+  const n = v => v.toLocaleString("en-US");
   return (
     <Screen>
-      <_HistHeader title="Past festivals" sub="Past schedules · every source named" onBack={() => _histBack(state, setState)} />
-      <ScrollBody style={{ padding: "8px 20px 94px" }}>
-        <p style={{ margin: "0 0 8px", fontSize: 15, lineHeight: "21px", color: "var(--text-2)", maxWidth: "60ch" }}>
-          Every lineup and set time as each festival printed it. Where we have no official lineup, a year may come from a fan-made timetable or an article, and says so. Read-only; nothing here changes your plan.
-        </p>
-        {res.status !== "ready" && <_HistStatus res={res} retry={retry} what="past festivals" />}
-        {photoOnly.length > 0 && (
-          <section data-photo-only-years style={{ marginTop: 16 }}>
-            <h2 className="duo-sect" style={{ margin: "0 0 4px" }}>Your photos from other years</h2>
-            {photoOnly.map(e => (
-              <button key={e.id} onClick={() => setState(s => ({ ...s, pastEdition: e.id }))} style={{
-                width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 64, padding: "10px 0",
-                background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
-                color: "var(--ink)", textAlign: "left", fontFamily: "inherit", cursor: "pointer",
-              }}>
-                <div style={{ flex: 1, minWidth: 0 }}>
-                  <div className="duo-headline">{e.name}</div>
-                  <div style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{_histDateRange(e.days)} · lineup not added yet</div>
+      <div className="np hist-page" data-past-library>
+        <div className="hist-bar">
+          <button onClick={() => _histBack(state, setState)} aria-label="Back" style={fieldIconBtn}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6 L9 12 L15 18"/></svg>
+          </button>
+          <div className="np-mono hist-bar-sub">Past schedules · every source named</div>
+        </div>
+        <ScrollBody style={{ position: "relative", padding: "0 0 94px" }}>
+          <div className="hist-sheet">
+            <div className="np-poster hist-cover hist-libcover" data-library-cover>
+              <div className="np-meta">
+                <div>
+                  <div className="np-mono">Plursky archive</div>
+                  {first && <div className="np-mono" style={{ marginTop: 2 }}>{first}–{allYears[0]}</div>}
                 </div>
-                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 6 L15 12 L9 18"/></svg>
-              </button>
-            ))}
-          </section>
-        )}
-        {years.map(y => (
-          <section key={y} style={{ marginTop: 16 }}>
-            <h2 className="duo-sect" style={{ margin: "0 0 4px" }}>{y}</h2>
-            {editions.filter(e => e.year === y).map(e => (
-              <button key={e.id} onClick={() => setState(s => ({ ...s, pastEdition: e.id }))} style={{
-                width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 72, padding: "10px 0",
-                background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
-                color: "var(--ink)", textAlign: "left", fontFamily: "inherit", cursor: "pointer",
-              }}>
-                <div style={{ flex: 1, minWidth: 0 }}>
-                  <div className="duo-headline">{e.festivalName}</div>
-                  <div style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{_histDateRange(e.days)}</div>
-                  <div className="duo-data-s duo-ink2" style={{ marginTop: 3 }}>
-                    {e.completeness === "lineup_only"
-                      ? `${e.counts.artists} artists · lineup only${e.unofficialSource ? ` · unofficial, from ${e.unofficialSource.name}` : ""}`
-                      : `${e.days.length} days · ${e.counts.stages} stages · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · selected stages" : ""}`}
+                <div className="np-stamp" aria-hidden="true">Every<br />source<br />named</div>
+              </div>
+              <div className="hist-titlebox">
+                <div className="hist-year hist-libyear" aria-hidden="true">{first ? `’${String(first).slice(2)}` : "’10"}</div>
+                <h1 className="hist-fname hist-libname">Past festivals</h1>
+                <p className="hist-libintro">Every lineup and set time as each festival printed it. Where we have no official lineup, a year may come from a fan-made timetable or an article, and says so. Read-only; nothing here changes your plan.</p>
+              </div>
+              {res.status === "ready" && (
+                <dl className="hist-stats" data-library-stats>
+                  <div><dt className="np-mono">Festival years</dt><dd>{n(editions.length)}</dd></div>
+                  <div><dt className="np-mono">Festivals</dt><dd>{n(festivals)}</dd></div>
+                  <div><dt className="np-mono">With set times</dt><dd>{n(timed)}</dd></div>
+                </dl>
+              )}
+              <div className="np-foot hist-foot">
+                <div className="np-barcode" aria-hidden="true" style={barcode ? { background: barcode } : undefined} />
+                <div className="np-mono">■ set times · □ lineup</div>
+              </div>
+            </div>
+
+            {res.status !== "ready" && <div style={{ padding: "0 20px" }}><_HistStatus res={res} retry={retry} what="past festivals" /></div>}
+
+            {res.status === "ready" && <_HistCareer career={career} scanNative={scanNative} open={open} />}
+
+            {photoOnly.length > 0 && (
+              <section data-photo-only-years className="hist-photoonly" aria-labelledby="hist-photoonly-h">
+                <h2 id="hist-photoonly-h" className="np-mono">Your photos from other years · lineup not added yet</h2>
+                {photoOnly.map(e => (
+                  <button key={e.id} type="button" className="hist-orow" onClick={() => open(e.id)}>
+                    <span><b>{e.name}</b><span className="np-mono">{_histDateRange(e.days)}</span></span>
+                    <span aria-hidden="true">→</span>
+                  </button>
+                ))}
+              </section>
+            )}
+
+            {week.length > 0 && (
+              <section className="hist-week" data-this-week aria-labelledby="hist-week-h">
+                <div className="hist-week-h">
+                  <h2 id="hist-week-h">This week in festival history</h2>
+                  <span className="np-mono">{_histDate(new Date().toISOString().slice(0, 10), { month: "short", day: "numeric" })} · ±3 days</span>
+                </div>
+                <div className="hist-week-row">
+                  {week.map(e => (
+                    <button key={e.id} type="button" className="hist-ticket" data-week-edition={e.id}
+                      aria-label={`This week in ${e.year}: ${e.festivalName}`} onClick={() => open(e.id)}>
+                      <span className="hist-ticket-y">{e.year}</span>
+                      <span className="hist-ticket-n">{e.festivalName}</span>
+                      <span className="np-mono">{_histShortRange(e.days)}</span>
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {res.status === "ready" && (
+              <>
+                <div className="hist-tools hist-libtools">
+                  <input type="search" value={q} onChange={ev => setQ(ev.target.value)} placeholder="Search festivals or years"
+                    aria-label="Search past festivals" className="hist-search" />
+                  <div className="hist-libfilter" role="group" aria-label="Show">
+                    <_HistChip on={kind === "all"} onClick={() => setKind("all")}>All {n(editions.length)}</_HistChip>
+                    <_HistChip on={kind === "times"} onClick={() => setKind("times")}>■ Set times</_HistChip>
+                    <_HistChip on={kind === "lineup"} onClick={() => setKind("lineup")}>□ Lineup only</_HistChip>
                   </div>
+                  {years.length > 1 && (
+                    <div className="hist-jump" role="group" aria-label="Jump to a year">
+                      {years.map(y => <button key={y} type="button" onClick={() => jump(y)}>{y}</button>)}
+                    </div>
+                  )}
                 </div>
-                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 6 L15 12 L9 18"/></svg>
-              </button>
-            ))}
-          </section>
-        ))}
-      </ScrollBody>
+                <div className="hist-browse">
+                  {!shown.length && <p className="np-body" style={{ padding: "24px 0", color: "var(--np-ink-2)" }}>No festival years match “{q.trim()}”.</p>}
+                  {years.map(y => {
+                    const row = shown.filter(e => e.year === y).sort((a, b) => a.festivalName.localeCompare(b.festivalName));
+                    return (
+                      <section key={y} id={`hist-y-${y}`} className="hist-ysec" aria-labelledby={`hist-yh-${y}`}>
+                        <div className="hist-yh">
+                          <h2 id={`hist-yh-${y}`}>{y}</h2>
+                          <span className="np-mono">{row.length} {row.length === 1 ? "festival" : "festivals"}{y === 2020 ? " · the year most were canceled" : ""}</span>
+                        </div>
+                        <div className="hist-grid">
+                          {row.map(e => {
+                            const lineupOnly = e.completeness === "lineup_only";
+                            return (
+                              <button key={e.id} type="button" className={`hist-tile${mine.has(e.id) ? " is-mine" : ""}`} data-library-edition={e.id}
+                                aria-label={`${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${mine.has(e.id) ? ", you were here" : ""}`}
+                                onClick={() => open(e.id)}>
+                                <span className="hist-tile-top np-mono"><span>{_histShortRange(e.days)}</span><i aria-hidden="true">{lineupOnly ? "□" : "■"}</i></span>
+                                <span className="hist-tile-name">{e.festivalName}</span>
+                                <span className="hist-tile-line">{_histTileLine(e)}</span>
+                                {mine.has(e.id) && <span className="hist-tile-mine np-mono" aria-hidden="true">You were here</span>}
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </section>
+                    );
+                  })}
+                </div>
+              </>
+            )}
+          </div>
+        </ScrollBody>
+      </div>
     </Screen>
   );
 }

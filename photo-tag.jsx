@@ -2139,6 +2139,42 @@ function _histMomentEditionIds() {
   return ids;
 }
 
+// Everything the Past Festivals "festival career" is built from, read once:
+// every moment that names a festival year (a past-edition scan's edition id,
+// or a live festival's config id), the sets the user marked seen per
+// festival, and the attendance kept in the auto-archive snapshots. Only ids,
+// flags and counts leave here; the photos themselves stay in Memories.
+function _histCareerSource() {
+  const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") || d; } catch { return d; } };
+  const yearId = id => typeof id === "string" && /^[a-z0-9-]+-\d{4}$/.test(id);
+  const all = read("plursky_moments_v1", {});
+  const moments = [];
+  for (const night of Object.keys(all)) for (const m of (Array.isArray(all[night]) ? all[night] : [])) {
+    if (!m || !yearId(m.festivalId)) continue;
+    // Only a photo placed AT a festival counts: not one stamped with the
+    // festival on screen for want of anything better, one held for review,
+    // or one the GPS put outside the venue.
+    if (m.festivalStampSource === "active-fallback" || m.festivalReview || m.tagSource === "off_venue") continue;
+    moments.push({ festivalId: m.festivalId, artistId: typeof m.artistId === "string" ? m.artistId : null,
+                   guess: !!(m.tagAmbiguous || m.tagSuggested || m.tagSource === "fallback" || m.tagSource === "unknown"),
+                   past: m.festivalStampSource === "past-edition" });
+  }
+  const attended = {};
+  const add = (fid, nights) => {
+    if (!yearId(fid) || !nights || typeof nights !== "object") return;
+    const set = attended[fid] || (attended[fid] = new Set());
+    for (const ids of Object.values(nights)) for (const id of (Array.isArray(ids) ? ids : [])) if (typeof id === "string") set.add(id);
+  };
+  let store = {};
+  try { store = typeof getAttendedStore === "function" ? getAttendedStore() : {}; } catch {}
+  for (const fid of Object.keys(store || {})) add(fid, store[fid]);
+  const archive = read("plursky_festival_archive_v1", {});
+  for (const fid of Object.keys(archive || {})) add(fid, archive[fid] && archive[fid].attended);
+  const seen = {};
+  for (const fid of Object.keys(attended)) if (attended[fid].size) seen[fid] = [...attended[fid]];
+  return { moments, attended: seen };
+}
+
 // A calendar-only year has no edition file: no sets, so every night is
 // scanned in full and the matcher tags the festival year, not an artist.
 function _histDataSet(edition, cfg) {

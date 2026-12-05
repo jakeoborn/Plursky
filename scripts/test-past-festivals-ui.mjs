@@ -110,6 +110,24 @@ try {
   await noSideScroll("library");
   await shot("1-library");
 
+  // ── the archive's cover counts what the library holds; an empty career
+  // invites a scan in the app (this is the web, with no photo bridge) ──
+  {
+    const listed = [...INDEX.editions.filter(e => e.status !== "canceled"), FIXTURE_META];
+    const want = [listed.length, new Set(listed.map(e => e.festivalId)).size, listed.filter(e => e.completeness !== "lineup_only").length].map(n => n.toLocaleString("en-US"));
+    const got = await page.locator("[data-library-stats] dd").allTextContents();
+    ok(JSON.stringify(got) === JSON.stringify(want), `the archive cover counts ${got.join(", ")}, the library holds ${want.join(", ")}`);
+    ok(await page.locator('[data-career="empty"] [data-career-app]').count() === 1, "with no photos or seen sets, the career does not invite a scan in the app");
+    ok(await page.locator(".hist-tile.is-mine").count() === 0, "a tile says you were there with no career");
+    // search narrows the grid to matching festivals, and clears back to all
+    const search = page.getByRole("searchbox", { name: "Search past festivals" });
+    await search.fill("austin city");
+    const acls = INDEX.editions.filter(e => e.festivalId === "acl" && e.status !== "canceled").length;
+    ok(await page.locator("[data-library-edition]").count() === acls, `searching "austin city" shows ${await page.locator("[data-library-edition]").count()} tiles, ACL has ${acls} years`);
+    await search.fill("");
+    ok(await page.locator("[data-library-edition]").count() === listed.length, "clearing the search does not bring every year back");
+  }
+
   // ── ACL: two weekends of day tabs, day 1 in full ──
   const acl = ED["acl-2025"];
   // ACL has several past editions now; each row names its year.
@@ -424,6 +442,40 @@ try {
   const after = await page.evaluate(() => ({ fest: FESTIVAL_CONFIG.id, active: localStorage.getItem("active_festival_id"), saved: localStorage.getItem("edc-lv-2026_saved_v1") }));
   ok(JSON.stringify(after) === JSON.stringify(before), `browsing the library changed the live app: ${JSON.stringify(before)} → ${JSON.stringify(after)}`);
   ok(await page.getByRole("heading", { name: "Past festivals", level: 1 }).count() === 0, "Back from the library did not return to the app");
+
+  // ── your festival career: two photos from a past-edition scan, an unsure
+  // one, and a set marked seen at the live festival ──
+  {
+    const lv = INDEX.editions.filter(e => e.festivalId === "edc-lv" && e.status !== "canceled" && e.completeness !== "lineup_only" && e.year < 2026).sort((a, b) => a.year - b.year)[0];
+    const arts = ED[lv.id].artists.slice(0, 2);
+    const live = await page.evaluate(() => { const a = _DATA_SETS["edc-lv-2026"].artists.find(x => x.id && x.name); return { id: a.id, name: a.name }; });
+    const lv26 = INDEX.editions.find(e => e.festivalId === "edc-lv" && e.year === 2026);
+    await page.evaluate(({ ed, a, live, at }) => {
+      const m = (id, artistId, extra) => ({ id, kind: "photo", festivalId: ed, artistId, festivalStampSource: "past-edition", tagSource: "time", takenAt: at, ...extra });
+      localStorage.setItem("plursky_moments_v1", JSON.stringify({ "1": [m("career-1", a[0]), m("career-2", a[0]), m("career-3", a[1], { tagAmbiguous: true })] }));
+      const att = JSON.parse(localStorage.getItem("plursky_attended_v2") || "{}");
+      att["edc-lv-2026"] = { "1": [live.id] };
+      localStorage.setItem("plursky_attended_v2", JSON.stringify(att));
+    }, { ed: lv.id, a: arts.map(x => x.id), live, at: `${lv.days[0].date}T22:00:00` });
+    await page.goto(`http://127.0.0.1:${PORT}/?tab=past`, { waitUntil: "domcontentloaded" });
+    const career = page.locator("[data-career]");
+    await career.waitFor({ timeout: 30000 });
+    await page.locator("[data-career-year]").first().waitFor({ timeout: 15000 }).catch(() => {});
+    const yrs = await page.locator("[data-career-year]").evaluateAll(els => els.map(e => e.getAttribute("data-career-year")));
+    ok(JSON.stringify(yrs) === JSON.stringify(["edc-lv-2026", `edc-lv-${lv.year}`]), `the passport stamps ${yrs.join(", ")}, want EDC Las Vegas 2026 and ${lv.year}`);
+    await page.locator("[data-career-acts] li").first().waitFor({ timeout: 15000 }).catch(() => {});
+    const acts = await page.locator("[data-career-acts] li b").allTextContents();
+    ok(acts.includes(arts[0].name) && acts.includes(live.name), `caught most lists ${acts.join(", ")}, want ${arts[0].name} and ${live.name}`);
+    ok(!acts.includes(arts[1].name) || arts[1].name === live.name, `the unsure photo of ${arts[1].name} names an act`);
+    ok(await page.locator(`[data-library-edition="${lv.id}"].is-mine`).count() === 1, `the ${lv.year} tile does not say you were there`);
+    if (lv26) ok(await page.locator(`[data-library-edition="${lv26.id}"].is-mine`).count() === 1, "the 2026 tile does not say you were there (a set marked seen)");
+    ok(await page.locator("[data-career-stats] dd").first().textContent() === "1", "the career does not count one festival");
+    await noSideScroll("career");
+    await shot("2-career");
+    await page.getByRole("button", { name: `You were at EDC Las Vegas ${lv.year}` }).click();
+    await page.getByRole("heading", { level: 1, name: `EDC Las Vegas ${lv.year}` }).waitFor({ timeout: 15000 }).catch(() => {});
+    ok(await page.getByRole("heading", { level: 1, name: `EDC Las Vegas ${lv.year}` }).count() === 1, `the ${lv.year} stamp does not open that year`);
+  }
   ok(!errors.length, `page errors: ${errors.join(" | ")}`);
 } finally {
   await browser?.close();
