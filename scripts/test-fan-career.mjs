@@ -128,8 +128,30 @@ const ny = [{ ...EDITIONS[0], id: "nye-2019", year: 2019, days: [day(1, "2019-12
 ok(_histThisWeek(ny, new Date(2026, 0, 2)).length === 1, "this week does not wrap across New Year");
 ok(_histShortRange(EDITIONS[0].days) === "May 17–18", `short range: ${_histShortRange(EDITIONS[0].days)}`);
 ok(_histShortRange([day(1, "2019-05-31"), day(2, "2019-06-02")]) === "May 31 – Jun 2", `short range across months: ${_histShortRange([day(1, "2019-05-31"), day(2, "2019-06-02")])}`);
-ok(_histTileLine(EDITIONS[2]) === "120 artists · lineup only", `tile line: ${_histTileLine(EDITIONS[2])}`);
-ok(_histTileLine(EDITIONS[0]) === "2 days · 8 stages · 240 sets", `tile line: ${_histTileLine(EDITIONS[0])}`);
+ok(_histTileLine(EDITIONS[2]) === "120 acts · lineup only", `tile line: ${_histTileLine(EDITIONS[2])}`);
+ok(_histTileLine({ ...EDITIONS[2], unofficialSource: { name: "jambase.com" } }) === "120 acts · lineup only · unofficial", "an unofficial year's tile does not say unofficial");
+ok(_histTileLine(EDITIONS[0]) === "2 days · 240 sets", `tile line: ${_histTileLine(EDITIONS[0])}`);
+
+// ── a tile's big names are the top of its year poster's bill ──
+// The index's top acts (build-editions.mjs topActs) and the cover's bill
+// (historical.jsx _histBill) rank the same way, so the tile and the poster
+// it opens never disagree on who leads.
+{
+  const { existsSync } = await import("node:fs");
+  const hist = vm.createContext({});
+  vm.runInContext([...["_histKeys", "_histReach", "_histBill"].map(n => lift(H, n)), "Object.assign(globalThis, { _histBill });"].join("\n"), hist);
+  const D = f => new URL(`../data/historical/${f}`, import.meta.url);
+  const index = JSON.parse(read("data/historical/index.json")).editions;
+  ok(index.every(e => !e.top || (e.top.length >= 1 && e.top.length <= 3)), "a tile names more than three acts");
+  ok(index.filter(e => e.top).length / index.length > 0.95, "most tiles name no acts");
+  const pick = index.filter((e, i) => i % 23 === 0 || e.id === "edc-las-vegas-2019");
+  for (const m of pick) {
+    if (!existsSync(D(`editions/${m.id}.json`)) || !existsSync(D(`history/${m.festivalId}.json`))) continue;
+    const bill = hist._histBill(JSON.parse(readFileSync(D(`editions/${m.id}.json`), "utf8")), JSON.parse(readFileSync(D(`history/${m.festivalId}.json`), "utf8")));
+    const want = bill ? bill.xl.map(x => x.a.name) : [];
+    ok(JSON.stringify(m.top || []) === JSON.stringify(want), `${m.id}: the tile names ${JSON.stringify(m.top)}, its poster leads with ${JSON.stringify(want)}`);
+  }
+}
 
 if (fails.length) {
   console.error(`✗ fan career: ${fails.length} of ${checks} checks failed`);

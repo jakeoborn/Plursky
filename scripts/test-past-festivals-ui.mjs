@@ -103,10 +103,17 @@ try {
   await page.getByText(INDEX.editions[0].festivalName, { exact: true }).first().waitFor({ timeout: 10000 });
   for (const e of INDEX.editions) {
     // An unofficial edition must SAY so on its row (Jake 2026-11-27: labelled unofficial ok).
-    const want = e.completeness === "lineup_only" ? `${e.counts.artists} artists · lineup only${e.unofficialSource ? ` · unofficial, from ${e.unofficialSource.name}` : ""}` : `${e.days.length} days · ${e.counts.stages} stages · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · selected stages" : ""}`;
+    const want = e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only${e.unofficialSource ? " · unofficial" : ""}` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`;
     ok(await page.getByText(want, { exact: true }).count() >= 1, `library row for ${e.id} does not read "${want}"`);
   }
-  ok(await page.getByText("3 artists · lineup only", { exact: true }).count() === 1, "the lineup_only row does not say it is lineup only");
+  ok(await page.getByText("3 acts · lineup only", { exact: true }).count() === 1, "the lineup_only row does not say it is lineup only");
+  // Each tile leads with its year's biggest names, in the order its poster does.
+  {
+    const e = INDEX.editions.find(x => x.top && x.top.length >= 2);
+    const bill = page.locator(`[data-library-edition="${e.id}"] [data-tile-bill]`);
+    ok(await bill.locator("b").textContent() === e.top[0] && (await bill.textContent()).includes(e.top.slice(1).join(" / ")), `the ${e.id} tile does not lead with ${e.top.join(", ")}`);
+    ok((await page.locator(`[data-library-edition="${e.id}"]`).getAttribute("aria-label")).includes(`with ${e.top.join(", ")}`), `the ${e.id} tile's name leaves out its acts`);
+  }
   await noSideScroll("library");
   await shot("1-library");
 
@@ -118,6 +125,11 @@ try {
     const got = await page.locator("[data-library-stats] dd").allTextContents();
     ok(JSON.stringify(got) === JSON.stringify(want), `the archive cover counts ${got.join(", ")}, the library holds ${want.join(", ")}`);
     ok(await page.locator('[data-career="empty"] [data-career-app]').count() === 1, "with no photos or seen sets, the career does not invite a scan in the app");
+    // The empty passport shows a sample of what it becomes, marked as one and
+    // hidden from screen readers, and never as the user's own years.
+    ok(await page.locator('[data-career="empty"] .hist-pass-sample[aria-hidden="true"] .hist-stamp').count() === 3, "the empty passport shows no sample stamps");
+    ok(await page.locator('[data-career="empty"]').getByText("A sample. Yours fills in from your own photos.", { exact: true }).count() === 1, "the sample passport is not captioned as a sample");
+    ok(await page.locator('[data-career="empty"] button.hist-stamp, [data-career="empty"] [data-career-year]').count() === 0, "a sample stamp reads as one of the user's years");
     ok(await page.locator(".hist-tile.is-mine").count() === 0, "a tile says you were there with no career");
     // search narrows the grid to matching festivals, and clears back to all
     const search = page.getByRole("searchbox", { name: "Search past festivals" });

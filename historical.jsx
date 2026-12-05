@@ -347,9 +347,13 @@ function _histShortRange(days) {
   return _histDateRange(days).replace(/,\s*\d{4}$/, "").replace(/,\s*\d{4}\s*–/, " –");
 }
 
+// A tile's foot line, short so the act names carry the tile: "3 days · 240
+// sets" or "120 acts · lineup only", and "unofficial" whenever the year came
+// from a source that is not the festival (Jake 2026-11-27: labelled
+// unofficial is fine). The source itself is named inside the year.
 const _histTileLine = e => e.completeness === "lineup_only"
-  ? `${e.counts.artists} artists · lineup only${e.unofficialSource ? ` · unofficial, from ${e.unofficialSource.name}` : ""}`
-  : `${e.days.length} days · ${e.counts.stages} stages · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · selected stages" : ""}`;
+  ? `${e.counts.artists} acts · lineup only${e.unofficialSource ? " · unofficial" : ""}`
+  : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`;
 
 // A stamp's tilt, the same for the same year every time.
 function _histTilt(id) {
@@ -363,11 +367,30 @@ function _HistCareer({ career, scanNative, open }) {
   if (!career || !career.years.length) {
     return (
       <section className="hist-career" data-career="empty" aria-labelledby="hist-career-h">
-        <div className="np-cut"><b id="hist-career-h">Your festival career</b><span>Passport · empty</span></div>
+        <div className="np-cut"><b id="hist-career-h">Your festival career</b><span>Passport · sample</span></div>
         <div className="hist-pass-empty">
-          <div className="hist-pass-ghost" aria-hidden="true">
-            {["EDC", "ACL", "ULTRA"].map((t, i) => <span key={t} style={{ transform: `rotate(${[-7, 5, -3][i]}deg)` }}>{t}<b>20··</b></span>)}
+          {/* A sample passport, so an empty one shows what it becomes. Marked
+              as a sample on the cut, the overprint and the caption; nothing
+              in it is read from the user's photos. */}
+          <div className="hist-pass-sample" aria-hidden="true">
+            <div className="hist-pass-head">
+              <div className="hist-pass-n">06</div>
+              <p className="hist-pass-claim">festival years, 2016 to 2025</p>
+            </div>
+            <div className="hist-stamps">
+              {[["EDC Las Vegas", 2019, "212 photos · 9 acts"], ["Ultra Miami", 2016, "48 photos"], ["Tomorrowland", 2025, "130 photos · 6 acts"]].map(([f, y, c]) => (
+                <div key={y} className="hist-stamp-cell">
+                  <span className="hist-stamp" style={{ "--tilt": `${_histTilt(f + y)}deg` }}>
+                    <span className="hist-stamp-f">{f}</span>
+                    <span className="hist-stamp-y">{y}</span>
+                    <span className="hist-stamp-c np-mono">{c}</span>
+                  </span>
+                </div>
+              ))}
+            </div>
+            <span className="hist-pass-specimen np-mono">Sample</span>
           </div>
+          <p className="np-mono hist-pass-samplecap">A sample. Yours fills in from your own photos.</p>
           <p className="np-body">Every festival you've been to, stamped here with the acts you caught. Plursky finds them in your camera roll by date and place, back to 2010, and adds the sets you mark seen.</p>
           {scanNative
             ? <button type="button" className="np-act" data-career-scan onClick={() => (window._pushNav || (() => {}))({ tab: "memories", artist: null })}><span>Scan your camera roll</span><span aria-hidden="true">→</span></button>
@@ -563,6 +586,7 @@ function _HistLibrary({ state, setState }) {
                   )}
                 </div>
                 <div className="hist-browse">
+                  {shown.length > 0 && <p className="np-mono hist-browse-note">Big names: each year's three most-booked acts in Plursky</p>}
                   {!shown.length && <p className="np-body" style={{ padding: "24px 0", color: "var(--np-ink-2)" }}>{q.trim() ? <>No festival years match “{q.trim()}”.</> : "No festival years in this filter."}</p>}
                   {years.map(y => {
                     const row = shown.filter(e => e.year === y).sort((a, b) => a.festivalName.localeCompare(b.festivalName));
@@ -577,10 +601,16 @@ function _HistLibrary({ state, setState }) {
                             const lineupOnly = e.completeness === "lineup_only";
                             return (
                               <button key={e.id} type="button" className={`hist-tile${mine.has(e.id) ? " is-mine" : ""}`} data-library-edition={e.id}
-                                aria-label={`${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${mine.has(e.id) ? ", you were here" : ""}`}
+                                aria-label={`${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${e.unofficialSource ? ", unofficial" : ""}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`}
                                 onClick={() => open(e.id)}>
                                 <span className="hist-tile-top np-mono"><span>{_histShortRange(e.days)}</span><i aria-hidden="true">{lineupOnly ? "□" : "■"}</i></span>
                                 <span className="hist-tile-name">{e.festivalName}</span>
+                                {e.top && e.top.length > 0 && (
+                                  <span className="hist-tile-bill" data-tile-bill>
+                                    <b>{e.top[0]}</b>
+                                    {e.top.length > 1 && <span>{e.top.slice(1).join(" / ")}</span>}
+                                  </span>
+                                )}
                                 <span className="hist-tile-line">{_histTileLine(e)}</span>
                                 {mine.has(e.id) && <span className="hist-tile-mine np-mono" aria-hidden="true">You were here</span>}
                               </button>
