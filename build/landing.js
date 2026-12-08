@@ -185,15 +185,313 @@ function _landingFestivalState(entry, now, plus) {
     chip: "accent"
   };
   if (entry.scheduleTBA) return {
-    label: "Lineup in · set times TBA",
+    label: "Lineup out",
     tone: "muted",
     chip: "accent"
   };
   return {
-    label: "Open",
+    label: "Set times out",
     tone: "muted",
     chip: "fill"
   };
+}
+var _LANDING_REGIONS = [{
+  id: "na",
+  label: "North America",
+  x: 78,
+  y: 40
+}, {
+  id: "latam",
+  label: "Latin America",
+  x: 118,
+  y: 95
+}, {
+  id: "europe",
+  label: "Europe",
+  x: 192,
+  y: 28
+}, {
+  id: "africa",
+  label: "Africa",
+  x: 200,
+  y: 88
+}, {
+  id: "apac",
+  label: "Asia & Pacific",
+  x: 290,
+  y: 66
+}, {
+  id: "other",
+  label: "Elsewhere",
+  x: null,
+  y: null
+}];
+var _NA_CODES = new Set(("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC " + "AB BC MB NB NL NS ON PE QC SK").split(" "));
+var _REGION_OF_PLACE = {
+  "united states": "na",
+  usa: "na",
+  us: "na",
+  canada: "na",
+  nevada: "na",
+  orlando: "na",
+  california: "na",
+  florida: "na",
+  mexico: "latam",
+  argentina: "latam",
+  brazil: "latam",
+  chile: "latam",
+  colombia: "latam",
+  peru: "latam",
+  "costa rica": "latam",
+  "puerto rico": "latam",
+  "dominican republic": "latam",
+  uk: "europe",
+  "united kingdom": "europe",
+  england: "europe",
+  scotland: "europe",
+  ireland: "europe",
+  france: "europe",
+  germany: "europe",
+  spain: "europe",
+  portugal: "europe",
+  italy: "europe",
+  netherlands: "europe",
+  belgium: "europe",
+  austria: "europe",
+  switzerland: "europe",
+  croatia: "europe",
+  hungary: "europe",
+  romania: "europe",
+  poland: "europe",
+  "czech republic": "europe",
+  czechia: "europe",
+  serbia: "europe",
+  greece: "europe",
+  sweden: "europe",
+  norway: "europe",
+  denmark: "europe",
+  finland: "europe",
+  malta: "europe",
+  "south africa": "africa",
+  morocco: "africa",
+  egypt: "africa",
+  kenya: "africa",
+  nigeria: "africa",
+  india: "apac",
+  indonesia: "apac",
+  thailand: "apac",
+  japan: "apac",
+  "south korea": "apac",
+  korea: "apac",
+  china: "apac",
+  philippines: "apac",
+  singapore: "apac",
+  malaysia: "apac",
+  vietnam: "apac",
+  australia: "apac",
+  "new zealand": "apac",
+  taiwan: "apac",
+  "hong kong": "apac",
+  uae: "apac",
+  "united arab emirates": "apac"
+};
+var _REGION_OF_FIELD = {
+  "north america": "na",
+  "latin america": "latam",
+  "south america": "latam",
+  europe: "europe",
+  africa: "africa",
+  asia: "apac",
+  "asia & pacific": "apac",
+  oceania: "apac",
+  australia: "apac"
+};
+function _festivalRegion(entry) {
+  var field = String(entry?.region || entry?.config?.region || "").toLowerCase();
+  if (_REGION_OF_FIELD[field]) return _REGION_OF_FIELD[field];
+  var loc = String(entry?.config?.location || "");
+  var tail = loc.split("·").pop().split(",").pop().trim();
+  if (_NA_CODES.has(tail)) return "na";
+  return _REGION_OF_PLACE[tail.toLowerCase()] || "other";
+}
+function _festivalMonthKey(entry) {
+  var w = typeof _festivalWindow === "function" ? _festivalWindow(entry?.config) : null;
+  var s = w && w.startMs || entry?.config?.startMs;
+  if (!s) return null;
+  var d = new Date(s);
+  return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+}
+var _MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function LandingFinder({
+  upcoming,
+  region,
+  setRegion,
+  month,
+  setMonth,
+  now
+}) {
+  var dots = typeof PLURSKY_WORLD_DOTS !== "undefined" ? PLURSKY_WORLD_DOTS : null;
+  var byRegion = {};
+  for (var f of upcoming) {
+    var r = _festivalRegion(f);
+    byRegion[r] = (byRegion[r] || 0) + 1;
+  }
+  var regions = _LANDING_REGIONS.filter(r => byRegion[r.id]);
+  var months = [];
+  var start = new Date(now);
+  var _loop = function () {
+    var d = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth() + i, 1));
+    var key = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+    var n = upcoming.filter(f => _festivalMonthKey(f) === key && (region === "all" || _festivalRegion(f) === region)).length;
+    if (n) months.push({
+      key,
+      label: _MONTH_SHORT[d.getUTCMonth()] + (d.getUTCFullYear() !== start.getUTCFullYear() ? ` ’${String(d.getUTCFullYear()).slice(2)}` : ""),
+      n
+    });
+  };
+  for (var i = 0; i < 12; i++) {
+    _loop();
+  }
+  var chip = on => ({
+    flex: "0 0 auto",
+    minHeight: 36,
+    padding: "0 14px",
+    borderRadius: 999,
+    cursor: "pointer",
+    fontFamily: "inherit",
+    fontSize: 14,
+    fontWeight: 600,
+    whiteSpace: "nowrap",
+    border: on ? "1px solid var(--signal)" : "1px solid var(--line)",
+    background: on ? "var(--signal)" : "transparent",
+    color: on ? "var(--on-signal)" : "var(--ink)"
+  });
+  var max = Math.max(1, ...Object.values(byRegion));
+  return React.createElement("section", {
+    "data-landing-finder": true,
+    "aria-label": "Find a festival by place and month",
+    style: {
+      marginTop: 10
+    }
+  }, dots && React.createElement("div", {
+    style: {
+      position: "relative",
+      borderRadius: 18,
+      overflow: "hidden",
+      background: "var(--paper-2)",
+      padding: "10px 6px 4px"
+    }
+  }, React.createElement("svg", {
+    "data-landing-world": true,
+    viewBox: `0 0 ${dots.w} ${dots.h}`,
+    role: "img",
+    "aria-label": `Festivals coming up: ${regions.map(r => `${r.label} ${byRegion[r.id]}`).join(", ")}`,
+    style: {
+      display: "block",
+      width: "100%",
+      height: "auto"
+    }
+  }, React.createElement("path", {
+    d: dots.d,
+    stroke: "var(--text-3)",
+    strokeWidth: "1.5",
+    strokeLinecap: "round",
+    opacity: "0.55"
+  }), regions.filter(r => r.x != null).map(r => {
+    var on = region === r.id,
+      n = byRegion[r.id],
+      rad = 7 + 7 * Math.sqrt(n / max);
+    return React.createElement("g", {
+      key: r.id,
+      "data-landing-pin": r.id,
+      role: "button",
+      tabIndex: 0,
+      "aria-label": `${r.label}: ${n} ${n === 1 ? "festival" : "festivals"}`,
+      "aria-pressed": on,
+      onClick: () => {
+        setRegion(on ? "all" : r.id);
+        setMonth("any");
+      },
+      onKeyDown: e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          setRegion(on ? "all" : r.id);
+          setMonth("any");
+        }
+      },
+      style: {
+        cursor: "pointer"
+      }
+    }, React.createElement("circle", {
+      cx: r.x,
+      cy: r.y,
+      r: rad + 6,
+      fill: "var(--signal)",
+      opacity: on ? 0.28 : 0.12
+    }), React.createElement("circle", {
+      cx: r.x,
+      cy: r.y,
+      r: rad,
+      fill: on ? "var(--signal)" : "var(--paper)",
+      stroke: "var(--signal)",
+      strokeWidth: "1.5"
+    }), React.createElement("text", {
+      x: r.x,
+      y: r.y,
+      textAnchor: "middle",
+      dominantBaseline: "central",
+      style: {
+        font: `700 ${rad > 11 ? 11 : 9}px var(--f-ui, system-ui)`,
+        fill: on ? "var(--on-signal)" : "var(--ink)"
+      }
+    }, n));
+  }))), React.createElement("div", {
+    role: "group",
+    "aria-label": "Region",
+    style: {
+      display: "flex",
+      gap: 8,
+      overflowX: "auto",
+      padding: "10px 0 2px",
+      scrollbarWidth: "none"
+    }
+  }, React.createElement("button", {
+    style: chip(region === "all"),
+    "aria-pressed": region === "all",
+    onClick: () => {
+      setRegion("all");
+      setMonth("any");
+    }
+  }, "Everywhere · ", upcoming.length), regions.map(r => React.createElement("button", {
+    key: r.id,
+    "data-landing-region": r.id,
+    style: chip(region === r.id),
+    "aria-pressed": region === r.id,
+    onClick: () => {
+      setRegion(region === r.id ? "all" : r.id);
+      setMonth("any");
+    }
+  }, r.label, " · ", byRegion[r.id]))), React.createElement("div", {
+    role: "group",
+    "aria-label": "Month",
+    style: {
+      display: "flex",
+      gap: 8,
+      overflowX: "auto",
+      padding: "8px 0 2px",
+      scrollbarWidth: "none"
+    }
+  }, React.createElement("button", {
+    style: chip(month === "any"),
+    "aria-pressed": month === "any",
+    onClick: () => setMonth("any")
+  }, "Any month"), months.map(m => React.createElement("button", {
+    key: m.key,
+    "data-landing-month": m.key,
+    style: chip(month === m.key),
+    "aria-pressed": month === m.key,
+    onClick: () => setMonth(month === m.key ? "any" : m.key)
+  }, m.label, " · ", m.n))));
 }
 function landingCanEnter(entry, now, plus) {
   if (!entry || !entry.config) return false;
@@ -599,6 +897,8 @@ function GeneralLandingScreen({
 }) {
   var [savedIds, setSavedIds] = React.useState(readSavedFestivals);
   var [q, setQ] = React.useState("");
+  var [region, setRegion] = React.useState("all");
+  var [month, setMonth] = React.useState("any");
   var [searchPlaceholder, searchRef] = useFittedPlaceholder("Search festivals", "Search");
   var [plusOpen, setPlusOpen] = React.useState(false);
   var [plus, setPlus] = React.useState(() => !!window._isPlusSub?.());
@@ -696,9 +996,16 @@ function GeneralLandingScreen({
   }, [moments, activeId, setState]);
   var saved = ordered.filter(f => savedIds.includes(f.config.id));
   var term = q.trim().toLowerCase();
-  var matches = f => !term || `${f.config.name} ${f.config.location || ""}`.toLowerCase().includes(term);
+  var matches = f => (!term || `${f.config.name} ${f.config.location || ""}`.toLowerCase().includes(term)) && (region === "all" || _festivalRegion(f) === region) && (month === "any" || _festivalMonthKey(f) === month);
   var browse = ordered.filter(matches);
   var phaseOf = f => typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming";
+  var comingUp = ordered.filter(f => {
+    var ph = phaseOf(f);
+    return ph === "live" || ph === "upcoming";
+  });
+  var filtered = region !== "all" || month !== "any";
+  var regionLabel = (_LANDING_REGIONS.find(r => r.id === region) || {}).label;
+  var monthLabel = month === "any" ? "" : `${_MONTH_SHORT[+month.slice(5) - 1]} ${month.slice(0, 4)}`;
   var groups = [{
     label: "Happening now",
     fests: browse.filter(f => phaseOf(f) === "live")
@@ -830,7 +1137,46 @@ function GeneralLandingScreen({
   }, "⚑ ", orphanCount, " ", orphanCount === 1 ? "memory is" : "memories are", " not confirmed to a festival · Review"), React.createElement("h2", {
     className: "duo-sect",
     style: eyebrow
-  }, "Browse festivals"), React.createElement("input", {
+  }, "Browse festivals"), !term && React.createElement(LandingFinder, {
+    upcoming: comingUp,
+    region: region,
+    setRegion: setRegion,
+    month: month,
+    setMonth: setMonth,
+    now: now
+  }), filtered && React.createElement("div", {
+    "data-landing-filter-summary": true,
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: 10,
+      marginTop: 10
+    }
+  }, React.createElement("span", {
+    style: {
+      flex: 1,
+      fontSize: 15,
+      lineHeight: 1.33,
+      color: "var(--text-2)"
+    }
+  }, browse.length, " ", browse.length === 1 ? "festival" : "festivals", region !== "all" ? ` in ${regionLabel}` : "", monthLabel ? ` · ${monthLabel}` : ""), React.createElement("button", {
+    onClick: () => {
+      setRegion("all");
+      setMonth("any");
+    },
+    style: {
+      minHeight: 36,
+      padding: "0 12px",
+      borderRadius: 999,
+      border: "1px solid var(--line)",
+      background: "transparent",
+      color: "var(--ink)",
+      fontFamily: "inherit",
+      fontSize: 14,
+      fontWeight: 600,
+      cursor: "pointer"
+    }
+  }, "Show all")), React.createElement("input", {
     ref: searchRef,
     "data-landing-search": true,
     value: q,
@@ -860,7 +1206,7 @@ function GeneralLandingScreen({
       lineHeight: 1.4,
       color: "var(--text-2)"
     }
-  }, "No festival matches “", q.trim(), "”.") : groups.map(g => React.createElement("section", {
+  }, term ? React.createElement(React.Fragment, null, "No festival matches “", q.trim(), "”.") : "No festival listed there yet.") : groups.map(g => React.createElement("section", {
     key: g.label
   }, React.createElement("h3", {
     className: "duo-sect",

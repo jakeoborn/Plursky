@@ -3094,6 +3094,16 @@ for (const [script, label] of [
     const detail = gateDetail(e);
     fail(`landing state failed${detail ? ` — ${detail}` : ""}`);
   }
+
+  console.log("▸ Landing finder gate — regions and months add up, every region filters to itself");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-landing-finder.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`landing finder failed${detail ? ` — ${detail}` : ""}`);
+  }
 }
 
 // Item 6: festival list rows carry official art from the festival-art ledger
