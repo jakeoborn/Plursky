@@ -33,7 +33,8 @@
   :root { color-scheme:dark;
           --paper:#151C1D; --paper-2:#1E2829; --paper-3:#273334; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF;
           --line:rgba(242,243,235,.15); --line-2:rgba(242,243,235,.25); --signal:#88D7C8; --on-signal:#152624;
-          --flare:#FFC545; --live:#3DF5A0; --fest:#60a5fa;
+          --flare:#FFC545; --live:#3DF5A0; --fest:#60a5fa; --coral:#FF6B4A;
+          --cream:#F1E8D6; --cream-ink:#1A1814; --cream-2:#4A453B;
           --bg:var(--paper); --panel:var(--paper-2); --muted:var(--text-2); --ember:var(--signal);
           --acc:var(--signal); --on-acc:var(--on-signal); --target:rgba(136,215,200,.14);
           --f-ui:Sora,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
@@ -51,13 +52,59 @@
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
   .top nav a.lnk:hover { color:var(--ink); }
-  .rule { height:3px; background:var(--fest); }
+  .rule { height:4px; background:linear-gradient(90deg, var(--fest) 0 46%, var(--flare) 46% 64%, var(--coral) 64% 82%, var(--signal) 82%); }
   .btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 16px; border-radius:4px; border:1px solid var(--line-2);
          color:var(--ink); text-decoration:none; font-weight:600; font-size:13px; white-space:nowrap; }
   .btn.primary { background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
   .btn.primary:hover { background:#A3E2D6; border-color:#A3E2D6; }
   /* hero */
-  .hero { position:relative; padding:28px 0 26px; background:radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--fest) 26%, transparent), transparent 60%); border-bottom:1px solid var(--line); }
+  .hero { position:relative; padding:20px 0 28px; border-bottom:1px solid var(--line); }
+  /* The poster: 1980s Japanese print, as Jake asked (2026-12-04). Cream
+     stock on a fine grid, a striped sun in the festival's colour, four
+     bands, the year set huge, the name run vertically, halftone in the
+     corner. Decoration only (aria-hidden); the words sit beside it. */
+  .poster { display:grid; grid-template-columns:1fr; background:var(--cream); color:var(--cream-ink); border-radius:6px; overflow:hidden;
+            background-image:linear-gradient(rgba(26,24,20,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(26,24,20,.07) 1px, transparent 1px);
+            background-size:24px 24px; box-shadow:6px 6px 0 var(--fest); margin-right:6px; }
+  .poster-art { position:relative; min-height:220px; overflow:hidden; border-bottom:2px solid var(--cream-ink); }
+  .poster-art .sun { position:absolute; width:190px; height:190px; right:18%; top:18px; border-radius:50%;
+                     background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 50%, var(--coral)));
+                     -webkit-mask:linear-gradient(#000 52%, transparent 52% 57%, #000 57% 65%, transparent 65% 71%, #000 71% 80%, transparent 80% 87%, #000 87%);
+                     mask:linear-gradient(#000 52%, transparent 52% 57%, #000 57% 65%, transparent 65% 71%, #000 71% 80%, transparent 80% 87%, #000 87%); }
+  .poster-art .bands { position:absolute; left:0; right:0; bottom:58px; display:grid; gap:4px; }
+  .poster-art .bands i { display:block; height:7px; }
+  .poster-art .bands i:nth-child(1) { background:var(--fest); }
+  .poster-art .bands i:nth-child(2) { background:var(--flare); }
+  .poster-art .bands i:nth-child(3) { background:var(--coral); }
+  .poster-art .bands i:nth-child(4) { background:#2F6F86; }
+  .poster-art .bigyear { position:absolute; left:14px; bottom:-10px; font-size:96px; font-weight:600; line-height:1; letter-spacing:-.05em;
+                         color:var(--cream-ink); text-shadow:4px 4px 0 var(--fest); font-variant-numeric:tabular-nums; }
+  .poster-art .vert .loc { display:none; }
+  @media (min-width:760px) { .poster-art .vert .loc { display:inline; } }
+  .poster-art .vert { position:absolute; right:12px; top:14px; bottom:14px; writing-mode:vertical-rl; font-size:11px; font-weight:600; letter-spacing:.28em;
+                      text-transform:uppercase; color:var(--cream-ink); white-space:nowrap; overflow:hidden; }
+  .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
+                       background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
+                       -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  .poster-copy { padding:20px 18px 22px; }
+  .poster h1 { color:var(--cream-ink); }
+  .poster .meta, .poster .checked { color:var(--cream-2); }
+  .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
+  .poster .chip-live { background:var(--cream-ink); color:var(--cream); }
+  .hero .poster .tag { color:var(--cream-ink); }
+  .poster .btn { border-color:var(--cream-ink); color:var(--cream-ink); }
+  .poster .btn.primary { background:var(--cream-ink); border-color:var(--cream-ink); color:var(--cream); }
+  .poster .btn.primary:hover { background:#3A352C; border-color:#3A352C; }
+  .poster a:focus-visible { outline-color:var(--cream-ink); }
+  .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
+  .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
+  @media (min-width:760px) {
+    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
+    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
+    .poster-art .bigyear { font-size:120px; }
+    .poster-copy { padding:30px 28px 28px; align-self:center; }
+  }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
   h1 { font-size:clamp(32px,6.4vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.02em; margin:0 0 14px; text-wrap:balance; }
@@ -81,7 +128,9 @@
   main { padding-bottom:64px; }
   main > section, main > nav.other { scroll-margin-top:128px; }
   h2 { font-size:clamp(21px,3vw,26px); font-weight:600; letter-spacing:-.01em; line-height:1.2; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
-  h2::before { content:""; display:block; width:28px; height:3px; background:var(--flare); margin:0 0 14px; }
+  main > .wrap { counter-reset:sec; }
+  h2::before { content:counter(sec, decimal-leading-zero); counter-increment:sec; display:table; font-size:11px; font-weight:600; letter-spacing:.18em;
+               color:#1A1814; background:var(--flare); padding:2px 8px; border-radius:2px; margin:0 0 12px; }
   h3 { font-size:19px; font-weight:600; letter-spacing:-.01em; margin:36px 0 6px; }
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
@@ -127,17 +176,72 @@
   figure.appqr img { width:112px; height:112px; border-radius:6px; background:#fff; padding:6px; flex:none; }
   figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
   @media (hover:hover) and (pointer:fine) and (min-width:720px) { figure.appqr { display:flex; } }
-  section[aria-labelledby="past-h"] > ul { list-style:none; padding:0; margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:10px; }
-  section[aria-labelledby="past-h"] > ul li { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:13px; color:var(--text-2); }
-  section[aria-labelledby="past-h"] > ul li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
-  section[aria-labelledby="past-h"] > ul li a:hover { color:var(--signal); }
-  section[aria-labelledby="past-h"] > ul li .sep { display:none; }
-  section.lookback { background:var(--paper-2); }
+  /* The year ribbon: a poster tile per year. A row to swipe on a phone, a
+     wall of tiles on a computer. */
+  ul.ribbon { list-style:none; padding:0 0 10px; margin:16px 0 0; display:grid; grid-auto-flow:column; grid-auto-columns:minmax(196px,64%);
+              gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; }
+  ul.ribbon li { scroll-snap-align:start; position:relative; background:var(--paper-2); border:1px solid var(--line); border-top:4px solid var(--fest);
+                 border-radius:6px; padding:12px 14px 14px; font-size:13px; color:var(--text-2); min-height:150px; overflow:hidden; }
+  ul.ribbon li .yr { display:block; font-size:44px; font-weight:600; line-height:1; letter-spacing:-.03em; color:transparent;
+                     -webkit-text-stroke:1.5px var(--ink); margin:2px 0 10px; font-variant-numeric:tabular-nums; }
+  ul.ribbon li a, ul.ribbon li strong { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; margin-bottom:2px; }
+  ul.ribbon li a:hover { color:var(--signal); }
+  ul.ribbon li .sep { display:none; }
+  ul.ribbon li.now { background:var(--cream); border-color:var(--cream); border-top-color:var(--fest); color:var(--cream-2); }
+  ul.ribbon li.now .yr { color:var(--cream-ink); -webkit-text-stroke:0; text-shadow:3px 3px 0 var(--fest); }
+  ul.ribbon li.now a, ul.ribbon li.now strong { color:var(--cream-ink); }
+  ul.ribbon li.now .chip { border-color:var(--cream-ink); color:var(--cream-ink); margin:4px 0 6px; }
+  ul.ribbon li.gap { border-top-color:var(--line-2); background:repeating-linear-gradient(135deg, var(--paper-2) 0 10px, var(--paper) 10px 20px); }
+  ul.ribbon li.gap .yr { -webkit-text-stroke-color:var(--text-3); text-decoration:line-through; text-decoration-color:var(--coral); text-decoration-thickness:3px; }
+  ul.ribbon li.gap .stamp { display:inline-block; border:2px solid var(--coral); color:var(--coral); font-weight:600; font-size:12px; letter-spacing:.14em;
+                            text-transform:uppercase; padding:2px 8px; transform:rotate(-6deg); margin:0 0 8px; background:var(--paper); }
+  ul.ribbon li.gap .what { display:block; color:var(--ink); font-weight:600; font-size:15px; }
+  ul.ribbon li.gap a.src { display:inline; font-size:13px; font-weight:500; color:var(--signal); text-decoration:underline; }
+  @media (min-width:720px) { ul.ribbon { grid-auto-flow:row; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); overflow:visible; } }
+  /* What we know: a grid of facts, each a label over its value. */
+  dl.facts { margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  dl.facts > div { background:var(--paper); padding:12px 14px 14px; }
+  dl.facts dt { font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--flare); margin:0 0 4px; }
+  dl.facts dd { margin:0; font-size:15px; color:var(--ink); overflow-wrap:anywhere; }
+  dl.facts dd .sub { display:block; color:var(--text-2); font-size:13px; }
+  /* The regulars: a numbered bill, each with a dot per year on record. */
+  ol.regulars { list-style:none; padding:0; margin:14px 0 0; }
+  ol.regulars li { display:grid; grid-template-columns:52px 1fr; grid-template-rows:auto auto; gap:2px 12px; padding:12px 0; border-bottom:1px solid var(--line); }
+  ol.regulars .rank { grid-row:1 / span 2; font-size:34px; font-weight:600; line-height:1; color:transparent; -webkit-text-stroke:1.2px var(--fest); font-variant-numeric:tabular-nums; }
+  ol.regulars .who { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; font-weight:600; font-size:16px; }
+  ol.regulars .who a { color:var(--ink); text-decoration-color:var(--line-2); }
+  ol.regulars .who a:hover { color:var(--signal); }
+  ol.regulars .yrs { color:var(--text-2); font-size:13px; font-weight:500; }
+  ol.regulars .dots { display:flex; flex-wrap:wrap; gap:3px; }
+  ol.regulars .dots i { width:9px; height:9px; border-radius:50%; border:1px solid var(--line-2); }
+  ol.regulars .dots i.on { background:var(--fest); border-color:var(--fest); }
+  /* In numbers: big figures, then acts per year as bars. */
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:16px 0 0; }
+  .stats p { margin:0; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:4px; padding:12px 14px; }
+  .stats b { display:block; font-size:36px; line-height:1.05; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+  .stats span { color:var(--text-2); font-size:13px; }
+  ol.bars { list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
+  ol.bars li { flex:1 0 24px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; color:var(--text-2); }
+  ol.bars li > a { flex:1; align-self:stretch; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-decoration:none; color:var(--text-2); }
+  ol.bars .b { width:100%; height:calc(150px * var(--p, 0)); background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 55%, var(--coral))); border-radius:2px 2px 0 0; }
+  ol.bars a:hover .b { background:var(--signal); }
+  ol.bars li.gap .b { height:6px; background:var(--coral); }
+  ol.bars li.none .b { height:2px; background:var(--line-2); }
+  ol.bars .v { font-size:11px; font-variant-numeric:tabular-nums; margin-bottom:3px; color:var(--ink); }
+  ol.bars li.gap .v { color:var(--coral); font-weight:600; }
+  ol.bars .y { font-size:11px; margin-top:4px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  section.lookback { background:var(--paper-2); border-left:4px solid var(--fest) !important; }
   section.lookback h2 { border-top:0; padding-top:0; }
   nav.other { margin-top:48px; }
-  nav.other ul { padding-left:0; list-style:none; columns:2 240px; column-gap:24px; }
-  nav.other li { padding:6px 0; break-inside:avoid; color:var(--text-2); font-size:14px; }
-  nav.other a { color:var(--ink); font-weight:600; }
+  nav.other h3 { font-size:12px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--text-2); margin:22px 0 10px; }
+  ul.cards { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+  ul.cards li { position:relative; background:var(--paper-2); border:1px solid var(--line); border-radius:6px; padding:12px 14px 12px 18px; font-size:13px; color:var(--text-2); overflow:hidden; }
+  ul.cards li::before { content:""; position:absolute; left:0; top:0; bottom:0; width:5px; background:var(--c); }
+  ul.cards li a { display:block; color:var(--ink); font-weight:600; font-size:15px; text-decoration:none; }
+  ul.cards li a::after { content:""; position:absolute; inset:0; }
+  ul.cards li:hover { border-color:var(--line-2); }
+  ul.cards li span { display:block; }
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
@@ -624,15 +728,36 @@ two.parentNode.insertBefore(twenty, two);
 <div class="hero">
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Countdown NYE 2026</span></nav>
+  <div class="poster">
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Countdown NYE<span class="loc"> · NOS Events Center</span></span></div>
+   <div class="poster-copy">
   <h1>Countdown NYE 2026</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Dec 31, 2026 – Jan 1, 2027 · NOS Events Center · San Bernardino, CA</p>
   <p class="tag">Five stages into the new year</p>
+  <p class="countdown" data-start="2026-12-31" hidden></p>
   <p class="checked">Sources last checked on <time datetime="2026-11-08">2026-11-08</time>.</p>
   <p class="go"><a class="btn primary" href="/?f=countdown-nye-2026">Plan it in Plursky</a><a class="btn" href="#lineup-h">See the lineup</a></p>
+   </div>
+  </div>
  </div>
 </div>
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#watch-h">Watch</a><a href="#stay-h">Stay</a><a href="#past-h">Past years</a></div></nav>
+<script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
+
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
+
+  <section class="facts" aria-labelledby="facts-h">
+    <h2 id="facts-h">What we know so far</h2>
+    <dl class="facts">
+      <div><dt>When</dt><dd>Dec 31, 2026 – Jan 1, 2027</dd></div>
+      <div><dt>Where</dt><dd>NOS Events Center · San Bernardino, CA</dd></div>
+      <div><dt>Lineup</dt><dd><a href="#lineup-h">70 acts</a></dd></div>
+      <div><dt>Set times</dt><dd>Not on Plursky yet</dd></div>
+      <div><dt>Tickets</dt><dd><a href="https://countdownnye.frontgatetickets.com/" rel="noopener">Official tickets</a></dd></div>
+      <div><dt>Past years</dt><dd><a href="#past-h">11 years on Plursky</a></dd></div>
+      <div><dt>Official site</dt><dd><a href="https://countdownnye.com/" rel="noopener">countdownnye.com</a></dd></div>
+    </dl>
+  </section>
 
 
   <section aria-labelledby="answers-h">
@@ -769,29 +894,72 @@ two.parentNode.insertBefore(twenty, two);
       </ul>
     </details>
   </section>
+  <section class="regulars" aria-labelledby="regulars-h">
+    <h2 id="regulars-h">The regulars</h2>
+    <p class="note">The acts billed at Countdown NYE in the most years Plursky has, 2014 to 2025. These are past performers. A tag marks the ones on this year's lineup.</p>
+    <ol class="regulars">
+      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/diplo/">Diplo</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2021, 2024"><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/galantis/">Galantis</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2019, 2022, 2024"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/joyryde/">Joyryde</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2023, 2024"><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/zedd/">Zedd</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2018, 2022, 2024"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/alison-wonderland/">Alison Wonderland</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2017, 2018, 2023"><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/borgore/">Borgore</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2019, 2021, 2023"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/deadmau5/">Deadmau5</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2021, 2022, 2023"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/g-jones/">G Jones</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2017, 2021, 2023"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/habstrakt/">Habstrakt</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2017, 2022, 2023"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/matroda/">Matroda</a><span class="yrs">4 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2021, 2022, 2023"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+    </ol>
+  </section>
 
+
+  <section aria-labelledby="past-h">
+    <h2 id="past-h">Countdown NYE through the years</h2>
+    <p class="note">11 years on Plursky, back to 2014. Pick a year to open its lineup in Past Festivals.</p>
+    <ul class="ribbon">
+      <li class="now"><span class="yr" aria-hidden="true">2026</span><strong>Countdown NYE 2026</strong> <span class="chip">This page</span> Dec 31, 2026 – Jan 1, 2027</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/?tab=past&amp;edition=countdown-nye-2025">Countdown NYE 2025</a><span class="sep"> — </span>Dec 31, 2025, 24 acts, unofficial lineup from EDMTunes, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/?tab=past&amp;edition=countdown-nye-2024">Countdown NYE 2024</a><span class="sep"> — </span>Dec 31, 2024, 57 acts, 57 sets</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/?tab=past&amp;edition=countdown-nye-2023">Countdown NYE 2023</a><span class="sep"> — </span>Dec 30–31, 2023, 88 acts, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/?tab=past&amp;edition=countdown-nye-2022">Countdown NYE 2022</a><span class="sep"> — </span>Dec 30–31, 2022, 76 acts, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2021</span><a href="/?tab=past&amp;edition=countdown-nye-2021">Countdown NYE 2021</a><span class="sep"> — </span>Dec 31, 2021 – Jan 1, 2022, 78 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">No edition that year</span> <span class="what">Countdown NYE 2020</span> <a class="src" href="https://www.insomniac.com/events/our-world/countdown/" rel="noopener">Source</a></li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/?tab=past&amp;edition=countdown-nye-2019">Countdown NYE 2019</a><span class="sep"> — </span>Dec 31, 2019, 48 acts, 49 sets</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/?tab=past&amp;edition=countdown-nye-2018">Countdown NYE 2018</a><span class="sep"> — </span>Dec 31, 2018, 36 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/?tab=past&amp;edition=countdown-nye-2017">Countdown NYE 2017</a><span class="sep"> — </span>Dec 30–31, 2017, 58 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/?tab=past&amp;edition=countdown-nye-2016">Countdown NYE 2016</a><span class="sep"> — </span>Dec 30–31, 2016, 52 acts, 52 sets</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/?tab=past&amp;edition=countdown-nye-2015">Countdown NYE 2015</a><span class="sep"> — </span>Dec 31, 2015, 26 acts, 26 sets</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/?tab=past&amp;edition=countdown-nye-2014">Countdown NYE 2014</a><span class="sep"> — </span>Dec 31, 2014, 6 acts, unofficial lineup from thissongslaps.com, set times not verified</li>
+    </ul>
+    <p class="note">Each link opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
+  </section>
+  <section class="numbers" aria-labelledby="numbers-h">
+    <h2 id="numbers-h">Countdown NYE in numbers</h2>
+    <div class="stats">
+      <p><b>11</b><span>years on Plursky, 2014 to 2025</span></p>
+      <p><b>416</b><span>different artists billed</span></p>
+      <p><b>88</b><span>acts in 2023, the biggest lineup</span></p>
+      <p><b>4</b><span>years for Diplo, the most of any act</span></p>
+    </div>
+    <h3>Acts on the lineup, year by year</h3>
+    <ol class="bars">
+      <li style="--p:0.068"><a href="/?tab=past&amp;edition=countdown-nye-2014" aria-label="Countdown NYE 2014: 6 acts"><span class="v">6</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.295"><a href="/?tab=past&amp;edition=countdown-nye-2015" aria-label="Countdown NYE 2015: 26 acts"><span class="v">26</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.591"><a href="/?tab=past&amp;edition=countdown-nye-2016" aria-label="Countdown NYE 2016: 52 acts"><span class="v">52</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.659"><a href="/?tab=past&amp;edition=countdown-nye-2017" aria-label="Countdown NYE 2017: 58 acts"><span class="v">58</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.409"><a href="/?tab=past&amp;edition=countdown-nye-2018" aria-label="Countdown NYE 2018: 36 acts"><span class="v">36</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.545"><a href="/?tab=past&amp;edition=countdown-nye-2019" aria-label="Countdown NYE 2019: 48 acts"><span class="v">48</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: No edition that year</span></li>
+      <li style="--p:0.886"><a href="/?tab=past&amp;edition=countdown-nye-2021" aria-label="Countdown NYE 2021: 78 acts"><span class="v">78</span><span class="b"></span><span class="y">’21</span></a></li>
+      <li style="--p:0.864"><a href="/?tab=past&amp;edition=countdown-nye-2022" aria-label="Countdown NYE 2022: 76 acts"><span class="v">76</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:1.000"><a href="/?tab=past&amp;edition=countdown-nye-2023" aria-label="Countdown NYE 2023: 88 acts"><span class="v">88</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.648"><a href="/?tab=past&amp;edition=countdown-nye-2024" aria-label="Countdown NYE 2024: 57 acts"><span class="v">57</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.273"><a href="/?tab=past&amp;edition=countdown-nye-2025" aria-label="Countdown NYE 2025: 24 acts"><span class="v">24</span><span class="b"></span><span class="y">’25</span></a></li>
+    </ol>
+  </section>
 
   <section aria-labelledby="stay-h">
     <h2 id="stay-h">Where to stay</h2>
     <p><a href="https://www.stay22.com/allez/roam?aid=dimhour&amp;address=NOS+Events+Center%2C+San+Bernardino%2C+CA&amp;checkin=2026-12-31&amp;checkout=2027-01-02&amp;campaign=plursky_countdown_nye_2026" rel="sponsored noopener">See hotels and rentals near NOS Events Center</a> for the festival dates. Plursky earns a commission if you book through this link, at no extra cost to you.</p>
-  </section>
-
-  <section aria-labelledby="past-h">
-    <h2 id="past-h">Past editions of Countdown</h2>
-    <ul>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2025">Countdown NYE 2025</a><span class="sep"> — </span>Dec 31, 2025, 24 acts, unofficial lineup from EDMTunes, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2024">Countdown NYE 2024</a><span class="sep"> — </span>Dec 31, 2024, 57 acts, 57 sets</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2023">Countdown NYE 2023</a><span class="sep"> — </span>Dec 30–31, 2023, 88 acts, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2022">Countdown NYE 2022</a><span class="sep"> — </span>Dec 30–31, 2022, 76 acts, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2021">Countdown NYE 2021</a><span class="sep"> — </span>Dec 31, 2021 – Jan 1, 2022, 78 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2019">Countdown NYE 2019</a><span class="sep"> — </span>Dec 31, 2019, 48 acts, 49 sets</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2018">Countdown NYE 2018</a><span class="sep"> — </span>Dec 31, 2018, 36 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2017">Countdown NYE 2017</a><span class="sep"> — </span>Dec 30–31, 2017, 58 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2016">Countdown NYE 2016</a><span class="sep"> — </span>Dec 30–31, 2016, 52 acts, 52 sets</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2015">Countdown NYE 2015</a><span class="sep"> — </span>Dec 31, 2015, 26 acts, 26 sets</li>
-      <li><a href="/?tab=past&amp;edition=countdown-nye-2014">Countdown NYE 2014</a><span class="sep"> — </span>Dec 31, 2014, 6 acts, unofficial lineup from thissongslaps.com, set times not verified</li>
-    </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky.</p>
   </section>
 
   <section aria-labelledby="app-h">
@@ -806,23 +974,28 @@ two.parentNode.insertBefore(twenty, two);
   </section>
 
   <nav class="other" aria-labelledby="other-h">
-    <h2 id="other-h">Other festivals on Plursky</h2>
-    <ul>
-      <li><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026</a> — Dec 30–31, 2026</li>
-      <li><a href="/f/decadence-colorado-2026/">Decadence Colorado 2026</a> — Dec 30–31, 2026</li>
-      <li><a href="/f/lights-all-night-2026/">Lights All Night 2026</a> — Dec 30–31, 2026</li>
-      <li><a href="/f/day-zero-tulum-2027/">Day Zero Tulum 2027</a> — Jan 9, 2027</li>
+    <h2 id="other-h">Explore more festivals</h2>
+    <h3>Around the same time</h3>
+    <ul class="cards">
+      <li style="--c:#e879f9"><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026</a><span>Dec 30–31, 2026</span><span>Phoenix Raceway</span></li>
+      <li style="--c:#d946ef"><a href="/f/decadence-colorado-2026/">Decadence Colorado 2026</a><span>Dec 30–31, 2026</span><span>Colorado Convention Center</span></li>
+      <li style="--c:#f59e0b"><a href="/f/lights-all-night-2026/">Lights All Night 2026</a><span>Dec 30–31, 2026</span><span>Fair Park</span></li>
+      <li style="--c:#d4a373"><a href="/f/day-zero-tulum-2027/">Day Zero Tulum 2027</a><span>Jan 9, 2027</span><span>Tulum</span></li>
+      <li style="--c:#2dd4bf"><a href="/f/edc-thailand-2026/">EDC Thailand 2026</a><span>Dec 18–20, 2026</span><span>Rhythm Park</span></li>
+      <li style="--c:#22d3ee"><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026</a><span>Dec 11–13, 2026</span><span>JIExpo Kemayoran</span></li>
+      <li style="--c:#f59e0b"><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026</a><span>Dec 11–13, 2026</span><span>Wisdom Valley</span></li>
+      <li style="--c:#38bdf8"><a href="/f/groove-cruise-2027/">Groove Cruise Miami 2027</a><span>Jan 21–25, 2027</span><span>Allure of the Seas</span></li>
     </ul>
-    <details class="more">
-      <summary>Show 4 more</summary>
-      <ul>
-        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026</a> — Dec 18–20, 2026</li>
-        <li><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026</a> — Dec 11–13, 2026</li>
-        <li><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026</a> — Dec 11–13, 2026</li>
-        <li><a href="/f/groove-cruise-2027/">Groove Cruise Miami 2027</a> — Jan 21–25, 2027</li>
-      </ul>
-    </details>
-
+    <h3>Also in North America</h3>
+    <ul class="cards">
+      <li style="--c:#6366f1"><a href="/f/dreamstate-socal-2026/">Dreamstate SoCal 2026</a><span>Nov 20–21, 2026</span><span>Queen Mary Waterfront</span></li>
+      <li style="--c:#fb923c"><a href="/f/sunset-on-the-river-2027/">Sunset On The River 2027</a><span>Feb 20–21, 2027</span><span>Julian B. Lane Riverfront Park</span></li>
+      <li style="--c:#22c55e"><a href="/f/edc-orlando-2026/">EDC Orlando 2026</a><span>Nov 6–8, 2026</span><span>Tinker Field</span></li>
+      <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
+      <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
+      <li style="--c:#c084fc"><a href="/f/beyond-wonderland-socal-2027/">Beyond Wonderland SoCal 2027</a><span>Mar 26–27, 2027</span><span>NOS Events Center</span></li>
+    </ul>
+    <p class="note"><a href="/welcome/#festivals">See every festival on Plursky</a></p>
   </nav>
 
   <section class="sources" aria-labelledby="sources-h">
@@ -832,7 +1005,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Tickets: <a href="https://countdownnye.frontgatetickets.com/" rel="noopener">https://countdownnye.frontgatetickets.com/</a> (official)</li>
       <li>Lineup: <a href="https://countdownnye.com/lineup/" rel="noopener">https://countdownnye.com/lineup/</a> (official, read 2026-11-08)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-05">2026-12-05</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-08">2026-12-08</time>.</p>
   </section>
 
   <footer>

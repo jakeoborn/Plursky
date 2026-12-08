@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { loadBrowser } from './lib/load-browser.mjs';
 import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
-import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable } from './lib/festival-page-data.mjs';
+import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable, festivalFacts } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const F_DIR = join(ROOT, 'f');
@@ -286,7 +286,9 @@ function checkPage(entry, html, { verified }) {
     // offers: only the festival's own ticket link, no claimed price or stock,
     // printed on the page, and only before the edition ends. Days within one
     // of the end date are not judged here (time zones).
-    const tix = cfg.officialEvent && cfg.officialEvent.tickets;
+    // The festival's own ticket link, else the one read off its official
+    // site into data/festival-facts.json.
+    const tix = (cfg.officialEvent && cfg.officialEvent.tickets) || festivalFacts(cfg.id)?.tickets;
     const end = d && d.end ? Date.parse(d.end.slice(0, 10) + 'T00:00:00Z') : NaN;
     const daysLeft = (end - Date.now()) / 864e5;
     if (ev.offers) {
@@ -352,7 +354,8 @@ for (const [what, n] of [['plate', plates], ['official-map link only', links], [
 // ── The mutations the spec names, and a control ──────────────────────
 const byId = (id) => REG.find(e => e.config.id === id);
 const pageOf = (id) => readFileSync(join(F_DIR, id, 'index.html'), 'utf8');
-const datesOnly = REG.find(e => /<li><a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?, lineup coming<\/li>/.test(pageOf(e.config.id)));
+// A ribbon tile opens with its year, set big and hidden from screen readers.
+const datesOnly = REG.find(e => /<li>(?:<span class="yr" aria-hidden="true">\d{4}<\/span>)?<a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?, lineup coming<\/li>/.test(pageOf(e.config.id)));
 
 // Committed collaboration fixture (lane III, #619). "A.M.C w/ Phantom": A.M.C
 // has no artist page, Phantom has one. The billed name stays text and only
@@ -402,8 +405,8 @@ const mutants = [
   // A dates-only year dropped from the list, and one given a count it has no source for.
   // The fixture is the first page that still lists a dates-only year, so it
   // follows the data as past lineups are added.
-  ['a dates-only past year dropped', byId('ultra-miami-2026'), (h) => h.replace(/\s*<li><a href="\/\?tab=past&amp;edition=ultra-miami-2025">[\s\S]*?<\/li>/, ''), false],
-  ['a dates-only past year given a count', datesOnly, (h) => h.replace(/(<li><a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?), lineup coming<\/li>/, '$1, 120 acts, lineup coming</li>'), false],
+  ['a dates-only past year dropped', byId('ultra-miami-2026'), (h) => h.replace(/\s*<li>(?:<span class="yr" aria-hidden="true">\d{4}<\/span>)?<a href="\/\?tab=past&amp;edition=ultra-miami-2025">[\s\S]*?<\/li>/, ''), false],
+  ['a dates-only past year given a count', datesOnly, (h) => h.replace(/(<li>(?:<span class="yr" aria-hidden="true">\d{4}<\/span>)?<a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?), lineup coming<\/li>/, '$1, 120 acts, lineup coming</li>'), false],
   // Control: the same sentence on VERIFIED geometry is not what the rule forbids.
   ['a walk-time sentence on verified geometry', verified, (h) => h.replace('</main>', `${WALK}\n</main>`), true],
   // GSC Events fields. Fixtures are chosen by what the data holds, so they
@@ -424,7 +427,8 @@ const mutants = [
   ['the act count off by one', withLineup, (h) => h.replace(/(\d+) acts announced/, (a, n) => `${+n + 1} acts announced`), false],
   ['"the full lineup is in" back', REG.find(e => e.available && e.scheduleTBA && /lineup announced so far/.test(pageOf(e.config.id))), (h) => h.replace(' with the lineup announced so far.', ' — the full lineup is in.'), false],
   ['"full schedule" on a page with untimed acts', REG.find(e => /set times Plursky has are/.test(pageOf(e.config.id))), (h) => h.replace(/The ([^<"]+?) set times Plursky has are/g, 'The full $1 schedule is'), false],
-  ['offers whose ticket link the page does not show', withOffers, (h) => h.replace(/\n\s*<li>Tickets: [^\n]*<\/li>/, ''), false],
+  // Both places the page prints the link: the Sources row and the facts cell.
+  ['offers whose ticket link the page does not show', withOffers, (h) => h.replace(/\n\s*<li>Tickets: [^\n]*<\/li>/, '').replace(/\n\s*<div><dt>Tickets<\/dt>[^\n]*<\/div>/, ''), false],
 ];
 for (const [label, entry, mutate, shouldPass] of mutants) {
   if (!entry) { fail(`mutation "${label}": no fixture festival — the mutation cannot run`); continue; }

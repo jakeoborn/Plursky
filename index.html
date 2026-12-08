@@ -590,6 +590,113 @@
   .hist-tools{position:sticky;top:0;z-index:2;display:grid;gap:8px;padding:10px 20px;margin-top:10px;background:var(--np-paper);border-bottom:1px solid var(--np-line-2)}
   .hist-also{margin-top:3px;color:var(--np-ink-3)}
   @media (min-width:900px){.hist-cover{padding:24px 28px 0}.hist-cover .np-cut{margin:0 -28px;padding:16px 28px}}
+  /* The library (2026-12-05): the archive's cover, the user's festival
+     passport, this week in festival history, and every year as a grid of
+     tiles. Stamps tilt a few degrees and sit inside their cells, so nothing
+     scrolls sideways at 320. */
+  .hist-page[data-past-library] .hist-sheet{max-width:1040px}
+  .hist-libyear{font-size:clamp(84px,27vw,148px);white-space:nowrap}
+  .hist-libname{font-size:clamp(34px,11vw,54px)}
+  .hist-libintro{margin:14px 0 0;font:400 14px/1.55 var(--f-ui);color:var(--np-ink-2);max-width:56ch}
+  .hist-libcover .np-stamp{transform:rotate(-8deg)}
+  .hist-career{padding:0 18px 22px;border-bottom:1px solid var(--np-ink)}
+  .hist-career>.np-cut{margin:0 -18px}
+  .hist-pass-head{display:flex;align-items:flex-end;gap:12px;padding:24px 0 16px}
+  .hist-pass-n{font:600 clamp(84px,26vw,128px)/.8 var(--np-display);letter-spacing:-.075em;font-variant-numeric:tabular-nums;margin-left:-.04em}
+  .hist-pass-claim{margin:0 0 4px;min-width:0;font:600 clamp(17px,5.2vw,24px)/1.15 var(--np-display);letter-spacing:-.03em;text-transform:uppercase}
+  .hist-pass-stats{margin-bottom:4px}
+  .hist-stamps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;padding:20px 0 10px}
+  .hist-stamp-cell{display:flex;justify-content:center;min-width:0}
+  .hist-stamp{--tilt:0deg;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:86%;max-width:160px;aspect-ratio:1;padding:12px;box-sizing:border-box;border:2px solid currentColor;border-radius:50%;box-shadow:inset 0 0 0 4px var(--np-paper),inset 0 0 0 5px currentColor;background:none;color:var(--np-ink);text-align:center;font:inherit;transform:rotate(var(--tilt));cursor:pointer}
+  .hist-stamp-cell:nth-child(3n+2)>.hist-stamp{border-radius:6px}
+  span.hist-stamp{cursor:default}
+  .hist-stamp-f{max-width:100%;font:600 11px/1.15 var(--np-display);letter-spacing:.02em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-stamp-y{font:600 clamp(26px,8vw,34px)/1 var(--np-display);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+  .hist-stamp-c{color:var(--np-ink-2)}
+  @media (prefers-reduced-motion:no-preference){.hist-stamp{transition:transform .2s ease}button.hist-stamp:hover{transform:rotate(0deg) scale(1.03)}}
+  .hist-pass-facts{display:grid;gap:16px;margin-top:8px;padding-top:16px;border-top:1px solid var(--np-line-2)}
+  .hist-pass-acts>.np-mono,.hist-pass-fact .np-mono{color:var(--np-ink-2)}
+  .hist-pass-acts ol{list-style:none;margin:6px 0 0;padding:0}
+  .hist-pass-acts li{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:8px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--np-line)}
+  .hist-pass-acts li>b{font:600 17px/1.2 var(--np-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-pass-acts li>.np-mono{grid-column:2;margin-top:3px;color:var(--np-ink-2)}
+  .hist-pass-fact{margin:0;font:400 14px/1.45 var(--f-ui)}
+  .hist-pass-fact .np-mono{display:block;margin-bottom:3px}
+  .hist-pass-fact b{font:600 17px/1.25 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
+  .hist-pass-empty{padding:22px 0 4px}
+  .hist-pass-sample{position:relative;overflow:hidden;margin:0 0 10px;padding:0 12px 6px;border:1.5px dashed var(--np-line-2);color:var(--np-ink-2)}
+  .hist-pass-sample .hist-pass-head{padding:16px 76px 4px 0}
+  .hist-pass-sample .hist-pass-n{font-size:clamp(64px,19vw,96px)}
+  .hist-pass-sample .hist-stamps{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 6px;padding:14px 0 10px}
+  .hist-pass-sample .hist-stamp{width:100%;padding:8px;color:var(--np-ink-2);cursor:default}
+  .hist-pass-sample .hist-stamp-f{font-size:9.5px}
+  .hist-pass-sample .hist-stamp-y{font-size:clamp(20px,6vw,28px)}
+  .hist-pass-sample .hist-stamp-c{font-size:8.5px;letter-spacing:.02em}
+  .hist-pass-specimen{position:absolute;top:18px;right:10px;padding:4px 10px;border:2px solid var(--np-ink);color:var(--np-ink);background:var(--np-paper);font-weight:700;letter-spacing:.18em;transform:rotate(8deg)}
+  .hist-pass-samplecap{margin:0 0 14px;color:var(--np-ink-2)}
+  .hist-pass-empty .np-body{max-width:46ch;color:var(--np-ink-2)}
+  a.np-act{text-decoration:none}
+  .hist-photoonly{padding:18px 18px 8px;border-bottom:1px solid var(--np-ink)}
+  .hist-photoonly>h2{margin:0 0 4px;color:var(--np-ink-2)}
+  .hist-orow{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;padding:10px 0;border:0;border-bottom:1px solid var(--np-line-2);background:none;color:inherit;text-align:left;font:inherit;cursor:pointer}
+  .hist-orow b{display:block;font:600 16px/1.25 var(--np-display);letter-spacing:-.02em}
+  .hist-orow .np-mono{color:var(--np-ink-2)}
+  .hist-week{padding:22px 0 18px;border-bottom:1px solid var(--np-ink)}
+  .hist-week-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 18px}
+  .hist-week-h h2{margin:0;min-width:0;font:600 20px/1.15 var(--np-display);letter-spacing:-.03em;text-transform:uppercase}
+  .hist-week-h .np-mono{flex:none;color:var(--np-ink-2)}
+  .hist-week-row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 18px;padding:14px 18px 6px;scrollbar-width:none}
+  .hist-week-row::-webkit-scrollbar{display:none}
+  .hist-ticket{flex:none;scroll-snap-align:start;width:148px;display:grid;gap:8px;align-content:start;padding:12px;border:0;border-radius:2px;background:var(--np-ink);color:var(--np-paper);text-align:left;font:inherit;cursor:pointer}
+  .hist-ticket-y{font:600 42px/.85 var(--np-display);letter-spacing:-.065em;font-variant-numeric:tabular-nums}
+  .hist-ticket-n{font:600 14px/1.2 var(--np-display);letter-spacing:-.01em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-ticket>.np-mono{padding-top:7px;border-top:1px dashed currentColor;color:inherit}
+  .hist-libtools{margin-top:0;padding:10px 18px}
+  .hist-search{width:100%;box-sizing:border-box;min-height:40px;padding:0 12px;border-radius:4px;border:1px solid var(--np-line-2);background:var(--np-paper);color:var(--np-ink);font:400 16px var(--f-ui)}
+  .hist-libfilter{display:flex;flex-wrap:wrap;gap:6px}
+  .hist-jump{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:-6px}
+  .hist-jump::-webkit-scrollbar{display:none}
+  .hist-jump>button{flex:none;min-width:44px;min-height:36px;padding:0 6px;border:0;background:none;color:var(--np-ink-2);font:500 13px/36px var(--f-data);letter-spacing:.02em;font-variant-numeric:tabular-nums;cursor:pointer}
+  .hist-jump>button:hover{color:var(--np-ink)}
+  .hist-browse{padding:0 18px}
+  .hist-ysec{padding-top:28px;scroll-margin-top:150px}
+  .hist-yh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding-bottom:6px;border-bottom:3px solid var(--np-ink)}
+  .hist-yh h2{margin:0;font:600 clamp(58px,17vw,92px)/.8 var(--np-display);letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+  .hist-yh .np-mono{padding-bottom:3px;color:var(--np-ink-2);text-align:right}
+  .hist-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hist-tile{display:flex;flex-direction:column;gap:6px;min-width:0;min-height:150px;padding:12px 12px 14px;border:0;background:none;color:var(--np-ink);text-align:left;font:inherit;cursor:pointer;box-shadow:inset 0 -1px 0 var(--np-line-2)}
+  .hist-tile:nth-child(2n+1){box-shadow:inset -1px -1px 0 var(--np-line-2)}
+  .hist-tile:hover{background:var(--np-well)}
+  .hist-tile-top{display:flex;justify-content:space-between;gap:8px;color:var(--np-ink-2)}
+  .hist-tile-top>i{font-style:normal}
+  .hist-tile-name{font:600 13px/1.15 var(--np-display);letter-spacing:-.01em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-tile-name:has(+ .hist-tile-line){flex:1}
+  .hist-tile-bill{flex:1;display:flex;flex-direction:column;gap:3px;margin-top:2px;padding-top:7px;border-top:2px solid currentColor}
+  .hist-tile-bill>b{font:700 19px/1.08 var(--np-display);letter-spacing:-.035em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-tile-bill>span{font:600 11px/1.25 var(--np-display);letter-spacing:.01em;text-transform:uppercase;color:var(--np-ink-2);overflow-wrap:anywhere}
+  .hist-tile.is-mine .hist-tile-bill>span{color:inherit}
+  .hist-tile-line{font:400 11px/1.4 var(--f-ui);color:var(--np-ink-2);overflow-wrap:anywhere}
+  .hist-browse-note{margin:0;padding:12px 0 2px;color:var(--np-ink-2)}
+  .hist-tile.is-mine{background:var(--np-ink);color:var(--np-paper)}
+  .hist-tile.is-mine .hist-tile-top,.hist-tile.is-mine .hist-tile-line{color:inherit}
+  .hist-tile-mine{align-self:flex-start;margin-top:2px;padding:2px 6px;border:1px solid currentColor;transform:rotate(-4deg)}
+  @media (min-width:600px){
+    .hist-stamps{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .hist-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .hist-tile:nth-child(2n+1){box-shadow:inset 0 -1px 0 var(--np-line-2)}
+    .hist-tile:not(:nth-child(3n)){box-shadow:inset -1px -1px 0 var(--np-line-2)}
+  }
+  @media (min-width:900px){
+    .hist-stamps{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .hist-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .hist-tile:not(:nth-child(3n)){box-shadow:inset 0 -1px 0 var(--np-line-2)}
+    .hist-tile:not(:nth-child(4n)){box-shadow:inset -1px -1px 0 var(--np-line-2)}
+    .hist-career,.hist-photoonly{padding-left:28px;padding-right:28px}
+    .hist-career>.np-cut{margin:0 -28px;padding:16px 28px}
+    .hist-week-h,.hist-browse{padding-left:28px;padding-right:28px}
+    .hist-week-row{padding-left:28px;padding-right:28px;scroll-padding:0 28px}
+    .hist-libtools{padding:10px 28px}
+  }
   /* The festival photo, full bleed between the poster's foot and the fold. */
   .np-photo{position:relative;margin:0 -18px;aspect-ratio:16/9;overflow:hidden;background:#1C1B19}
   .np-photo>img{display:block;width:100%;height:100%;object-fit:cover;animation:fadeIn .4s}

@@ -189,7 +189,39 @@ export function liveSourceOf(pv) {
   return { official: s.official === true, site };
 }
 
+// A tile's top line in the Past Festivals grid: up to three solo acts, most
+// booked across the whole archive first, ties by years at this festival,
+// then name — the same order as the top of the year poster's bill
+// (_histBill in historical.jsx), so the tile and its cover agree. A count of
+// what the archive holds, never a headline claim.
+export function topActs(editions) {
+  const keysOf = a => (a.performers && a.performers.length ? a.performers : a.key ? [a.key] : []);
+  const total = new Map(), here = new Map();      // performer key → editions listing it; festivalId|key → years
+  for (const e of editions.filter(listedEdition)) {
+    const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
+    const seen = new Set();
+    for (const a of e.artists || []) for (const k of keysOf(a)) if (k) seen.add(k);
+    for (const k of seen) {
+      total.set(k, (total.get(k) || 0) + 1);
+      const hk = `${fid}|${k}`;
+      if (!here.has(hk)) here.set(hk, new Set());
+      here.get(hk).add(e.year);
+    }
+  }
+  const out = new Map();
+  for (const e of editions.filter(listedEdition)) {
+    const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
+    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1).map(a => {
+      const k = keysOf(a)[0];
+      return { name: a.name, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
+    }).filter(x => x.n > 0).sort((x, y) => y.n - x.n || y.here - x.here || x.name.localeCompare(y.name));
+    out.set(e.id, ranked.slice(0, 3).map(x => x.name));
+  }
+  return out;
+}
+
 export function editionIndex(editions) {
+  const top = topActs(editions);
   return {
     editions: editions.filter(listedEdition).map(e => ({
       id: e.id, festivalId: e.festivalId, festivalName: e.name.replace(/\s+\d{4}$/, ""), name: e.name, year: e.year,
@@ -202,6 +234,7 @@ export function editionIndex(editions) {
       ...(e.provenance?.extractionMethod === "live_dataset" && { liveSource: liveSourceOf(e.provenance) }),
       days: e.days.map(d => ({ day: d.day, date: d.date, label: d.label })),
       counts: { stages: e.stages.length, artists: e.artists.length, sets: e.sets.length },
+      ...(top.get(e.id)?.length && { top: top.get(e.id) }),
     })).sort((a, b) => a.festivalName.localeCompare(b.festivalName) || b.year - a.year),
   };
 }
