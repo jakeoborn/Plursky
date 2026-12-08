@@ -1,7 +1,7 @@
 # CLAUDE.md — Plursky hard rules
 
 Read this first. These are the rules that cause real breakage if ignored.
-Full ship flow: **[RELEASE.md](RELEASE.md)**. Open work: **[TODO.md](TODO.md)**.
+Full ship flow: **[RELEASE.md](RELEASE.md)**. Open work: the **Master Live Board** (private sheet, `Plur Master Live Board` tab; see [TODO.md](TODO.md)).
 
 Read AGENT_LOG.md at session start; append a dated entry before ending a session. Narrowly-scoped handoffs, decisions, and open loops only.
 

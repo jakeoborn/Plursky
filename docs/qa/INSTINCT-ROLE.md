@@ -158,4 +158,4 @@ Do not burn a session trying. Established 2026-09-07:
   ultra-miami). Gated `available: false`: Lost Lands (Sep 18–20), EDC Orlando
   (Nov 6–8), Escape (late Oct), Nocturnal, III Points (Oct 16–17), CRSSD Fall,
   + others.
-- Open work: `docs/qa/INSTINCT-QUEUE.md`, then `TODO.md`.
+- Open work: `docs/qa/INSTINCT-QUEUE.md`, then the Master Live Board (`Plur Master Live Board` tab; see `TODO.md`).
