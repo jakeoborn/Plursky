@@ -18,7 +18,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { EDITIONS, dropReason, lineupDropReason } from "./editions.mjs";
 import { slug } from "./lib.mjs";
-import { METHOD as UNOFFICIAL_METHOD, sourceShort } from "./unofficial.mjs";
+import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 import { writeHistory } from "./build-artist-history.mjs";
 
@@ -77,7 +77,9 @@ export function buildEdition(id, rows, ledger) {
   // A live_dataset edition (live-dataset.mjs) names the live dataset it was
   // derived from, the hash of the derived rows, the dataset's own sources
   // and source notes verbatim, and every act left out for want of a time.
-  const provenance = ed.method === LIVE_METHOD ? {
+  // An unofficial schedule (unofficial.mjs) names its one source and the hash
+  // of the text its sets were read from, as an unofficial lineup does.
+  const provenance = ed.method === SCHEDULE_METHOD ? unofficialProvenance(ed, ledger) : ed.method === LIVE_METHOD ? {
     extractionMethod: ed.method,
     dataset: { registryId: ledger.registryId, file: ledger.file, sha256: ledger.rowsSha256 },
     sources: ledger.sources, sourceComments: ledger.sourceComments,
@@ -117,6 +119,15 @@ export function buildEdition(id, rows, ledger) {
   };
 }
 
+// An unofficial source (unofficial.mjs): no official page, the source itself
+// named, and the one text the lineup or schedule was read from.
+function unofficialProvenance(ed, ledger) {
+  return { extractionMethod: ed.method, unofficial: true, source: ledger.source,
+    captures: [{ page: ed.method === SCHEDULE_METHOD ? "schedule" : "lineup", url: ledger.source.url, fetchedAt: ledger.source.fetchedAt, sha256: ledger.source.sha256 }],
+    // A day the festival cancelled: left out of `days`, its billings dropped.
+    ...(ledger.cancelledDays && { cancelledDays: ledger.cancelledDays.map(c => ({ date: c.date, weekday: c.weekday, reason: c.reason, quote: c.quote, source: c.source, dropped: c.dropped })) }) };
+}
+
 // A lineup sheet (extract-insomniac-lineup.mjs: one row per billing and
 // appearance) → a lineup_only edition. Each artist carries the day and stage
 // its official lineup page printed, where it printed them; there are no sets
@@ -148,13 +159,7 @@ export function buildLineupEdition(id, rows, ledger) {
     ...(ed.undated && { undated: true }),
     days: ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday })),
     stages, artists, sets: [],
-    provenance: ed.method === UNOFFICIAL_METHOD
-      // An unofficial source (unofficial.mjs): no official page, the source
-      // itself named, and the one text the lineup was read from.
-      ? { extractionMethod: ed.method, unofficial: true, source: ledger.source,
-        captures: [{ page: "lineup", url: ledger.source.url, fetchedAt: ledger.source.fetchedAt, sha256: ledger.source.sha256 }],
-        // A day the festival cancelled: left out of `days`, its billings dropped.
-        ...(ledger.cancelledDays && { cancelledDays: ledger.cancelledDays.map(c => ({ date: c.date, weekday: c.weekday, reason: c.reason, quote: c.quote, source: c.source, dropped: c.dropped })) }) }
+    provenance: ed.method === UNOFFICIAL_METHOD ? unofficialProvenance(ed, ledger)
       : { extractionMethod: ed.method, official: ledger.official,
         captures: [{ page: "lineup", archivedUrl: ledger.archivedUrl, captureTimestamp: ledger.chosen, sha256: ledger.sha256 }] },
     ...(ed.notes && { notes: ed.notes }),

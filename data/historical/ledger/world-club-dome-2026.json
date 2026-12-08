@@ -1,22 +1,26 @@
 {
   "id": "world-club-dome-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "tonspion.de",
-    "url": "https://www.tonspion.de/news/world-club-dome-festival-2026-full-line-up-mit-ueber-170-acts",
-    "title": "WORLD CLUB DOME Festival 2026 – Full Line‑Up mit über 170 Acts",
-    "publisher": "Tonspion",
-    "published": "2026-06-02",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/world-club-dome-2026",
+    "title": "World Club Dome 2026 Set Times & Lineup — June 5 - 7, 2026 • Humble",
+    "publisher": "Humble (tryhumble.com, third-party festival app listing)",
+    "published": "2026-06-09",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "2275387726d32179bafe43fe7a0415be0136b1799c374edea88205d27bdd7638",
-    "bytes": 4546
+    "sha256": "aeffdadc258ce33154075f5ceb54edeede5e5e23fc11cc436a7d1a1d8ae080f5",
+    "bytes": 68097
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "World Club Dome 2026 set times, Friday, June 5",
+      "2": "World Club Dome 2026 set times, Saturday, June 6",
+      "3": "World Club Dome 2026 set times, Sunday, June 7"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +31,30 @@
     "evidence": "https://frontstage-magazine.de/2026/06/08/120-000-besucherinnen-feiern-world-club-dome-festival-in-frankfurt/",
     "published": "2026-06-08"
   },
-  "note": "A German music magazine's full lineup, printed in lower case as one alphabetical list without days or stages, published three days before the festival; later changes are not shown (DJ Mag Germany reported Haftbefehl did not play), Yung Yury is taken from the article's own capitalised mention because the list splits the name, and the list's split 'yulia, niko' is left out.",
+  "note": "222 sets on 17 stages (page says '222 sets · 17 stages', 'Updated Jun 9, 2026'; 'published' is that update date). Friday 51, Saturday 82, Sunday 89. The page prints 12-hour times with a/p suffixes (e.g. '10:30p–12:00a'); rows.tsv converts them to 24-hour local time, confirmed as Frankfurt time by the page's embedded event data (e.g. Holy Priest startDate 2026-06-05T22:30:00+02:00). Artist names are the link texts. No Clashfinder for 2026 found (only 2016 and 2022 exist); the festival's own lineup page (worldclubdome.com/en/lineup) lists artists and some stages but no times. The fetch landed on ...?day=2026-06-05, but the set-times section covers all three days. Not the festival's own page.",
   "verified": {
-    "billings": 177,
-    "inSourceText": true
+    "billings": 197,
+    "inSourceText": true,
+    "sets": 222
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "360° Mainstage",
+    "Outdoor Mainstage",
+    "Secret Stage",
+    "Bass Kiosk",
+    "Bembel Stage",
+    "Pik Dame Stage",
+    "Techno Bus",
+    "Summer Stage",
+    "Le Shuuk Merch",
+    "Unreal Stage",
+    "Schranz Kiosk",
+    "Forest Stage",
+    "Water Stage",
+    "Pool Stage",
+    "Dixi Stage",
+    "VIP Floor",
+    "Entreluz Kiosk"
+  ],
   "dropped": []
 }

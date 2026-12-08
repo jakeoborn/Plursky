@@ -1,24 +1,27 @@
 {
   "id": "ultra-south-africa-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "anythinggoes.co.za",
-    "url": "https://anythinggoes.co.za/news/ultra-south-africa-reveals-full-lineup-for-2026-edition-main-stage-headliners-include-john-summit-dj-snake-axwell-and-afrojack-b2b-r3hab-resistance-will-feature-headlining-performances-from-dennis-ferrer-shimza",
-    "title": "ULTRA South Africa reveals full lineup for 2026 edition. Main Stage headliners include John Summit, DJ Snake, Axwell and Afrojack b2b R3hab. RESISTANCE will feature headlining performances from Dennis Ferrer & Shimza.",
-    "publisher": "Anything Goes",
-    "published": "2026-03-03",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/umfsouthafrica2026/",
+    "title": "Ultra Music Festival South Africa 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-04-23",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ba76495fdfdd3b10270712c7c78092b98a90c2a55e57b4e19c79c484c80f8064",
-    "bytes": 3092
+    "sha256": "81dc76f316bd7c90cbccf0db3013ecce75a682acbcbc652ae1e6c1d32b4e5217",
+    "bytes": 4413
   },
   "printed": {
-    "days": {
-      "1": "Saturday, April 25, 2026"
-    }
+    "title": "Ultra Music Festival South Africa 2026",
+    "days": [
+      "Saturday 25th April",
+      "Sunday 26th April"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,155 @@
     "evidence": "https://www.citizen.co.za/lifestyle/ultra-south-africas-11th-edition/",
     "published": "2026-04-27"
   },
-  "note": "The festival's full-lineup press release (first issued 22 January 2026) as run by Anything Goes; its A-Z line-up covers both the Johannesburg show (25 April, the edition shown) and the Cape Town show (26 April) without saying who played which, so every act is listed on the Johannesburg day. Scorpion Kings, named only in the release's text and not in its line-up, is left out; later changes are not shown.",
+  "note": "Only Ultra South Africa 2026 Clashfinder found (others seen are Ultra Miami: umf26, ultramusicfestival2026). Last edited 2026-04-23, two days before, with full times. 56 sets on 4 stages. The grid has two days, Saturday 25 April (39 sets, all 4 stages) and Sunday 26 April (17 sets, Mainstage and RESISTANCE only); Ultra SA 2026 was Johannesburg (Expo Centre, Nasrec) on 25 April and Cape Town on 26 April, but the grid does not name the city. The edition given is 2026-04-25 only, so Sunday is likely the Cape Town show and should be excluded or split.",
+  "excluded": [
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Kurt April",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "15:00",
+      "end": "16:05",
+      "billing": "Niskerone B2B Dakota",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "16:05",
+      "end": "17:10",
+      "billing": "Headroom B2B Geometric Flux",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "17:10",
+      "end": "18:35",
+      "billing": "Kyle Watson",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "18:35",
+      "end": "20:00",
+      "billing": "Apashe",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "20:00",
+      "end": "21:40",
+      "billing": "Afrojack B2B R3HAB",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "21:40",
+      "end": "23:05",
+      "billing": "Axwell",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "23:05",
+      "end": "00:30",
+      "billing": "DJ Snake",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "ULTRA Mainstage",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "John Summit",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "RESISTANCE",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Roz",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "RESISTANCE",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Kid Fonque",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "RESISTANCE",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Dwson",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "RESISTANCE",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Major League DJz",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "RESISTANCE",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Kitty Amor",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "RESISTANCE",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Caiiro B3B Da Capo B3B Enoo Napa",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "RESISTANCE",
+      "start": "22:00",
+      "end": "00:00",
+      "billing": "Dennis Ferrer",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    },
+    {
+      "day": "Sunday 26th April",
+      "stage": "RESISTANCE",
+      "start": "00:00",
+      "end": "02:00",
+      "billing": "Shimza",
+      "why": "Ultra South Africa's Cape Town day; this edition is the Johannesburg day"
+    }
+  ],
   "verified": {
-    "billings": 42,
-    "inSourceText": true
+    "billings": 39,
+    "inSourceText": true,
+    "sets": 39
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "ULTRA Mainstage",
+    "RESISTANCE",
+    "The Groove Room",
+    "UMF Radio (Hosted by Confessions.ZA)"
+  ],
   "dropped": []
 }

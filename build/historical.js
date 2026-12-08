@@ -216,8 +216,11 @@ function _histMissingList(missing) {
   var parts = missing.map(m => `${m.stage} (${m.when})`);
   return parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
 }
+function _histUnofficialTag(u) {
+  return u.kind === "festival_site" ? `from ${u.name}` : `unofficial, from ${u.name}`;
+}
 function pastEditionLine(e) {
-  var what = e.completeness === "lineup_only" ? `${e.counts.artists} artists · ${e.unofficialSource ? `unofficial, from ${e.unofficialSource.name}` : "set times not verified"}` : `${e.counts.sets} sets · ${e.counts.stages} stages${e.completeness === "selected_stages" ? " · selected stages" : ""}`;
+  var what = e.completeness === "lineup_only" ? `${e.counts.artists} artists · ${e.unofficialSource ? _histUnofficialTag(e.unofficialSource) : "set times not verified"}` : `${e.counts.sets} sets · ${e.counts.stages} stages${e.completeness === "selected_stages" ? " · selected stages" : ""}${e.unofficialSource ? ` · ${_histUnofficialTag(e.unofficialSource)}` : ""}`;
   return `${_histDateRange(e.days)} · ${what}`;
 }
 function PastEditionsSection({
@@ -924,7 +927,8 @@ var _HIST_UNOFFICIAL = {
   press: n => `an article on ${n}`,
   wikipedia: () => "Wikipedia",
   social: n => `a post on ${n}`,
-  poster: n => `a lineup poster found on ${n}`
+  poster: n => `a lineup poster found on ${n}`,
+  festival_site: n => `the festival's own timetable on ${n}`
 };
 function _histLiveRead(p) {
   var at = p?.extractionMethod === "live_dataset" ? p.sources?.scheduleSource?.observedAt || "" : "";
@@ -1005,8 +1009,9 @@ function _HistProvenance({
       day: "numeric",
       year: "numeric"
     }) : "";
+    var timed = edition.sets?.length > 0;
     return React.createElement(FieldSheet, {
-      title: "About this lineup",
+      title: timed ? "About this schedule" : "About this lineup",
       onClose: onClose
     }, React.createElement("div", {
       style: {
@@ -1015,7 +1020,13 @@ function _HistProvenance({
         fontSize: 15,
         lineHeight: "21px"
       }
-    }, React.createElement("p", {
+    }, timed ? React.createElement("p", {
+      "data-unofficial-source": true,
+      style: {
+        margin: 0,
+        color: "var(--text-2)"
+      }
+    }, _s.kind === "festival_site" ? `From ${from}, read in ${(_s.fetchedAt || "").slice(0, 4) || "a later year"} rather than archived at the time.` : `Unofficial: set times from ${from}, not the festival's own pages. Plursky has no official ${edition.year} schedule, so this one is used instead.`, " Artist names, stages and times appear as the source printed them, and non-music activities are left out.") : React.createElement("p", {
       "data-unofficial-source": true,
       style: {
         margin: 0,
@@ -1528,7 +1539,7 @@ function _HistEdition({
     });
     return _histLiveRead(e?.provenance);
   }, [e]);
-  var frozen = meta.unofficialSource ? `${meta.year} lineup · unofficial, from ${meta.unofficialSource.name}` : meta.liveSource ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}, not the festival's own`}` : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
+  var frozen = meta.unofficialSource ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}` : meta.liveSource ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}, not the festival's own`}` : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
   var view = React.useMemo(() => {
     if (!e) return null;
     var artist = Object.fromEntries(e.artists.map(a => [a.id, a]));

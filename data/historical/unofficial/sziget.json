@@ -438,7 +438,7 @@
     "year": 2026,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-08-11",
@@ -460,6 +460,28 @@
         "2026-08-15",
         "Saturday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Sunday 9th August",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Monday 10th August",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        }
+      ],
+      "stages": [
+        "Magic Runway",
+        "CIRQUE du SZIGET",
+        "Le Grand Theatre",
+        "Sziget Changemakers",
+        "Walkabouts",
+        "Le DÔME",
+        "The Joker"
+      ],
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    }
   }
 }

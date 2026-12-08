@@ -5,7 +5,7 @@
  "year": 2026,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -15,45 +15,25 @@
  ],
  "stages": [
   {
-   "id": "ubbi-dubbi-2026:ubbi-stage",
-   "name": "Ubbi Stage"
-  },
-  {
    "id": "ubbi-dubbi-2026:dubbi-stage",
    "name": "Dubbi Stage"
   },
   {
    "id": "ubbi-dubbi-2026:zoom-room",
    "name": "Zoom Room"
+  },
+  {
+   "id": "ubbi-dubbi-2026:ubbi-stage",
+   "name": "Ubbi Stage"
   }
  ],
  "artists": [
-  {
-   "id": "ubbi-dubbi-2026:within-the-void",
-   "name": "Within the Void",
-   "key": "within-the-void",
-   "performers": [
-    "within-the-void"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
-   ]
-  },
   {
    "id": "ubbi-dubbi-2026:deluluz",
    "name": "Deluluz",
    "key": "deluluz",
    "performers": [
     "deluluz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:dubbi-stage"
-    }
    ]
   },
   {
@@ -62,26 +42,6 @@
    "key": "bakkus",
    "performers": [
     "bakkus"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:zoom-room"
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2026:rayray",
-   "name": "RayRay",
-   "key": "rayray",
-   "performers": [
-    "rayray"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
    ]
   },
   {
@@ -90,12 +50,6 @@
    "key": "dot",
    "performers": [
     "dot"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:dubbi-stage"
-    }
    ]
   },
   {
@@ -104,12 +58,6 @@
    "key": "slamm",
    "performers": [
     "slamm"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:zoom-room"
-    }
    ]
   },
   {
@@ -118,12 +66,6 @@
    "key": "gravagerz",
    "performers": [
     "gravagerz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
    ]
   },
   {
@@ -132,12 +74,6 @@
    "key": "onhell",
    "performers": [
     "onhell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:dubbi-stage"
-    }
    ]
   },
   {
@@ -146,12 +82,6 @@
    "key": "starjunk-95",
    "performers": [
     "starjunk-95"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
    ]
   },
   {
@@ -160,12 +90,6 @@
    "key": "capochino",
    "performers": [
     "capochino"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:dubbi-stage"
-    }
    ]
   },
   {
@@ -174,12 +98,6 @@
    "key": "honeyluv",
    "performers": [
     "honeyluv"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:zoom-room"
-    }
    ]
   },
   {
@@ -188,12 +106,6 @@
    "key": "omnom",
    "performers": [
     "omnom"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
    ]
   },
   {
@@ -202,12 +114,6 @@
    "key": "kaivon",
    "performers": [
     "kaivon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:dubbi-stage"
-    }
    ]
   },
   {
@@ -216,12 +122,6 @@
    "key": "omar",
    "performers": [
     "omar"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:zoom-room"
-    }
    ]
   },
   {
@@ -230,12 +130,6 @@
    "key": "alesso",
    "performers": [
     "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
    ]
   },
   {
@@ -244,12 +138,6 @@
    "key": "san-holo",
    "performers": [
     "san-holo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:dubbi-stage"
-    }
    ]
   },
   {
@@ -258,12 +146,6 @@
    "key": "troyboi",
    "performers": [
     "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
    ]
   },
   {
@@ -272,12 +154,6 @@
    "key": "whethan",
    "performers": [
     "whethan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:dubbi-stage"
-    }
    ]
   },
   {
@@ -286,12 +162,6 @@
    "key": "obskur",
    "performers": [
     "obskur"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:zoom-room"
-    }
    ]
   },
   {
@@ -300,12 +170,6 @@
    "key": "tape-b",
    "performers": [
     "tape-b"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
    ]
   },
   {
@@ -314,12 +178,6 @@
    "key": "riordan",
    "performers": [
     "riordan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:zoom-room"
-    }
    ]
   },
   {
@@ -328,38 +186,225 @@
    "key": "kx5-kaskade-deadmau5",
    "performers": [
     "kx5-kaskade-deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ubbi-dubbi-2026:ubbi-stage"
-    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:jade-cicada",
+   "name": "Jade Cicada",
+   "key": "jade-cicada",
+   "performers": [
+    "jade-cicada"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2026:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:1500:deluluz",
+   "artistId": "ubbi-dubbi-2026:deluluz",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:zoom-room:1500:bakkus",
+   "artistId": "ubbi-dubbi-2026:bakkus",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:zoom-room",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:1600:dot",
+   "artistId": "ubbi-dubbi-2026:dot",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:zoom-room:1615:slamm",
+   "artistId": "ubbi-dubbi-2026:slamm",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:zoom-room",
+   "start": "16:15",
+   "end": "17:30"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:ubbi-stage:1650:gravagerz",
+   "artistId": "ubbi-dubbi-2026:gravagerz",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:ubbi-stage",
+   "start": "16:50",
+   "end": "17:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:1650:onhell",
+   "artistId": "ubbi-dubbi-2026:onhell",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "16:50",
+   "end": "17:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:ubbi-stage:1740:starjunk-95",
+   "artistId": "ubbi-dubbi-2026:starjunk-95",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:ubbi-stage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:1740:capochino",
+   "artistId": "ubbi-dubbi-2026:capochino",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:zoom-room:1745:honeyluv",
+   "artistId": "ubbi-dubbi-2026:honeyluv",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:zoom-room",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:ubbi-stage:1840:omnom",
+   "artistId": "ubbi-dubbi-2026:omnom",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:ubbi-stage",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:1840:kaivon",
+   "artistId": "ubbi-dubbi-2026:kaivon",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:zoom-room:1930:omar",
+   "artistId": "ubbi-dubbi-2026:omar",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:zoom-room",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:ubbi-stage:1940:alesso",
+   "artistId": "ubbi-dubbi-2026:alesso",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:ubbi-stage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:1940:san-holo",
+   "artistId": "ubbi-dubbi-2026:san-holo",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:ubbi-stage:2040:troyboi",
+   "artistId": "ubbi-dubbi-2026:troyboi",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:ubbi-stage",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:2040:whethan",
+   "artistId": "ubbi-dubbi-2026:whethan",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:zoom-room:2100:obskur",
+   "artistId": "ubbi-dubbi-2026:obskur",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:zoom-room",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:ubbi-stage:2140:tape-b",
+   "artistId": "ubbi-dubbi-2026:tape-b",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:ubbi-stage",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:zoom-room:2230:riordan",
+   "artistId": "ubbi-dubbi-2026:riordan",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:zoom-room",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:ubbi-stage:2245:kx5-kaskade-deadmau5",
+   "artistId": "ubbi-dubbi-2026:kx5-kaskade-deadmau5",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:ubbi-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:2140:jade-cicada",
+   "artistId": "ubbi-dubbi-2026:jade-cicada",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "ubbi-dubbi-2026:d1:dubbi-stage:2245:of-the-trees",
+   "artistId": "ubbi-dubbi-2026:of-the-trees",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2026:dubbi-stage",
+   "start": "22:45",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
    "site": "dallasobserver.com",
    "url": "https://www.dallasobserver.com/music/all-of-the-ubbi-dubbi-set-times-for-this-weekends-rave-40664951/",
-   "title": "All of The Ubbi Dubbi Set Times For This Weekend’s Rave",
+   "title": "All of The Ubbi Dubbi Set Times For This Weekend's Rave",
    "publisher": "Dallas Observer",
    "published": "2026-04-22",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "fetchedAt": "2026-12-04",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "827c9db526d25a1c7615c1f4f887989cb5017f867fb310760d46ffbef9e39726",
-   "bytes": 3601
+   "sha256": "fae457bb1254c52eaa2e21ac91af67388d40b85b5bb4002ce5154c08ba8bce8e",
+   "bytes": 30009
   },
   "captures": [
    {
-    "page": "lineup",
+    "page": "schedule",
     "url": "https://www.dallasobserver.com/music/all-of-the-ubbi-dubbi-set-times-for-this-weekends-rave-40664951/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "827c9db526d25a1c7615c1f4f887989cb5017f867fb310760d46ffbef9e39726"
+    "fetchedAt": "2026-12-04",
+    "sha256": "fae457bb1254c52eaa2e21ac91af67388d40b85b5bb4002ce5154c08ba8bce8e"
    }
   ],
   "cancelledDays": [

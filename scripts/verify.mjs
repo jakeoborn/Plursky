@@ -85,7 +85,7 @@ execFileSync(process.execPath, ["scripts/test-get-app-banner.mjs"], { cwd: ROOT,
 // has no reason to, and a "symlinks that resolve" rule would still pass
 // locally (where the target exists) and fail on the runner, which is exactly
 // the failure being prevented.
-const symlinks = execFileSync("git", ["ls-files", "-s"], { cwd: ROOT })
+const symlinks = execFileSync("git", ["ls-files", "-s"], { cwd: ROOT, maxBuffer: 64 << 20 })
   .toString().trim().split("\n").filter(Boolean)
   .filter(l => l.startsWith("120000"))
   .map(l => l.split("\t").slice(1).join("\t"));
@@ -536,7 +536,7 @@ if (fdata.length) {
 
   // reverse: everything listed must actually be deployable
   const tracked = new Set(
-    execFileSync("git", ["ls-files"], { cwd: ROOT, encoding: "utf8" }).split("\n").filter(Boolean));
+    execFileSync("git", ["ls-files"], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 << 20 }).split("\n").filter(Boolean));
   let pbad = 0;
   for (const rel of [...listed].sort()) {
     if (rel === "") continue;                       // './' is the directory index

@@ -501,7 +501,7 @@
    "top": [
     "DIPLO",
     "ZHU",
-    "SOFI TUKKER"
+    "BIG GIGANTIC"
    ]
   },
   {
@@ -1027,11 +1027,11 @@
    "name": "Awakenings Festival 2026",
    "year": 2026,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "festivalinfo.nl",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -1051,9 +1051,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 130,
-    "sets": 0
+    "stages": 12,
+    "artists": 153,
+    "sets": 158
    },
    "top": [
     "Adam Beyer",
@@ -1287,8 +1287,8 @@
     "sets": 0
    },
    "top": [
-    "Adam Beyer",
     "Jamie Jones",
+    "Adam Beyer",
     "Loco Dice"
    ]
   },
@@ -1552,11 +1552,11 @@
    "name": "Bass Canyon 2026",
    "year": 2026,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "thefestivalbabes.com",
-    "scope": "partial"
+    "name": "lineupscout.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -1576,14 +1576,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 10,
-    "sets": 0
+    "stages": 3,
+    "artists": 88,
+    "sets": 88
    },
    "top": [
     "Excision",
-    "ATLiens",
-    "Ganja White Night"
+    "NGHTMRE",
+    "Borgore"
    ]
   },
   {
@@ -1624,7 +1624,7 @@
    "top": [
     "Excision",
     "Liquid Stranger",
-    "Sullivan King"
+    "Wooli"
    ]
   },
   {
@@ -1660,7 +1660,7 @@
    "top": [
     "Excision",
     "ATLiens",
-    "Ganja White Night"
+    "FuntCase"
    ]
   },
   {
@@ -1875,10 +1875,10 @@
    "name": "Bass Coast 2026",
    "year": 2026,
    "timezone": "America/Vancouver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -1899,9 +1899,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 136,
-    "sets": 0
+    "stages": 7,
+    "artists": 180,
+    "sets": 199
    },
    "top": [
     "The Librarian",
@@ -2028,8 +2028,8 @@
    },
    "top": [
     "Justin Martin",
-    "The Librarian",
-    "Hamdi"
+    "Hamdi",
+    "The Librarian"
    ]
   },
   {
@@ -2968,7 +2968,7 @@
    "top": [
     "Hardwell",
     "REZZ",
-    "Chris Lake"
+    "Vini Vici"
    ]
   },
   {
@@ -3687,10 +3687,10 @@
    "name": "BottleRock Napa Valley 2026",
    "year": 2026,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "pressdemocrat.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -3711,9 +3711,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 78,
-    "sets": 0
+    "stages": 7,
+    "artists": 81,
+    "sets": 109
    },
    "top": [
     "Zedd",
@@ -3877,7 +3877,7 @@
    "top": [
     "Kygo",
     "Spoon",
-    "Twenty One Pilots"
+    "Chvrches"
    ]
   },
   {
@@ -4210,10 +4210,10 @@
    "name": "Bumbershoot 2026",
    "year": 2026,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "kiro7.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -4229,13 +4229,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 38,
-    "sets": 0
+    "stages": 3,
+    "artists": 45,
+    "sets": 45
    },
    "top": [
     "Chase & Status",
-    "Tokimonsta",
+    "TOKiMONSTA",
     "Blood Orange"
    ]
   },
@@ -5872,10 +5872,10 @@
    "name": "Creamfields 2026",
    "year": 2026,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -5901,12 +5901,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 242,
-    "sets": 0
+    "stages": 18,
+    "artists": 259,
+    "sets": 277
    },
    "top": [
-    "Armin van Buuren",
+    "Armin Van Buuren",
     "Tiësto",
     "Martin Garrix"
    ]
@@ -5948,8 +5948,8 @@
    },
    "top": [
     "Martin Garrix",
-    "Adam Beyer",
-    "Jamie Jones"
+    "Jamie Jones",
+    "Adam Beyer"
    ]
   },
   {
@@ -6908,11 +6908,11 @@
    "name": "Das Energi 2026",
    "year": 2026,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "cityweekly.net",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -6932,14 +6932,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 16,
-    "sets": 0
+    "stages": 4,
+    "artists": 92,
+    "sets": 92
    },
    "top": [
     "Zedd",
-    "Liquid Stranger",
-    "Ganja White Night"
+    "Seven Lions",
+    "Liquid Stranger"
    ]
   },
   {
@@ -7397,11 +7397,11 @@
    "name": "Day Zero Tulum 2026",
    "year": 2026,
    "timezone": "America/Cancun",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "edmhousenetwork.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -7412,13 +7412,13 @@
    ],
    "counts": {
     "stages": 3,
-    "artists": 7,
-    "sets": 0
+    "artists": 29,
+    "sets": 29
    },
    "top": [
     "Marco Carola",
-    "Damian Lazarus",
-    "Mahmut Orhan"
+    "Vintage Culture",
+    "Damian Lazarus"
    ]
   },
   {
@@ -7983,8 +7983,8 @@
     "sets": 0
    },
    "top": [
-    "Adam Beyer",
     "Jamie Jones",
+    "Adam Beyer",
     "Zeds Dead"
    ]
   },
@@ -8664,10 +8664,10 @@
    "name": "Defqon.1 2026",
    "year": 2026,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "hardstyle.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8678,9 +8678,9 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 17,
-    "sets": 0
+    "stages": 7,
+    "artists": 35,
+    "sets": 35
    },
    "top": [
     "Coone",
@@ -9805,7 +9805,7 @@
    "top": [
     "Vini Vici",
     "Astrix",
-    "Enrico Sangiuliano"
+    "MaRLo"
    ]
   },
   {
@@ -10714,11 +10714,11 @@
    "name": "EDC Mexico 2026",
    "year": 2026,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "marca.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -10738,14 +10738,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 167,
-    "sets": 0
+    "stages": 12,
+    "artists": 252,
+    "sets": 255
    },
    "top": [
     "Alesso",
-    "Adam Beyer",
-    "Hardwell"
+    "Jamie Jones",
+    "Adam Beyer"
    ]
   },
   {
@@ -11736,10 +11736,10 @@
    "name": "Electric Forest 2026",
    "year": 2026,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mlive.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -11765,14 +11765,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 118,
-    "sets": 0
+    "stages": 7,
+    "artists": 172,
+    "sets": 192
    },
    "top": [
-    "Excision",
-    "Kaskade",
-    "Chris Lake"
+    "EXCISION",
+    "KASKADE",
+    "CHRIS LAKE"
    ]
   },
   {
@@ -13685,7 +13685,7 @@
    "top": [
     "Excision",
     "12th Planet",
-    "Zomboy"
+    "Sullivan King"
    ]
   },
   {
@@ -14335,8 +14335,8 @@
     "sets": 0
    },
    "top": [
-    "Nicole Moudaber",
     "Eric Prydz",
+    "Nicole Moudaber",
     "Markus Schulz"
    ]
   },
@@ -15278,7 +15278,7 @@
    "top": [
     "Marshmello",
     "Valentino Khan",
-    "Flosstradamus"
+    "Sullivan King"
    ]
   },
   {
@@ -16017,10 +16017,10 @@
    "name": "Kappa FuturFestival 2026",
    "year": 2026,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "torinotoday.it",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -16041,9 +16041,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 101,
-    "sets": 0
+    "stages": 9,
+    "artists": 116,
+    "sets": 123
    },
    "top": [
     "Armin Van Buuren",
@@ -16510,11 +16510,11 @@
    "name": "Lightning in a Bottle 2026",
    "year": 2026,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "electronicgroove.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -16544,9 +16544,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 16,
-    "sets": 0
+    "stages": 12,
+    "artists": 255,
+    "sets": 295
    },
    "top": [
     "Zeds Dead",
@@ -16968,8 +16968,8 @@
    },
    "top": [
     "Big Gigantic",
-    "Jamie xx",
-    "Tokimonsta"
+    "Tokimonsta",
+    "Jamie xx"
    ]
   },
   {
@@ -17301,7 +17301,7 @@
    "top": [
     "Illenium",
     "Green Velvet",
-    "Porter Robinson"
+    "Wooli"
    ]
   },
   {
@@ -18450,10 +18450,10 @@
    "name": "Lollapalooza Argentina 2026",
    "year": 2026,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "infobae.com",
+    "name": "clarin.com",
     "scope": "full"
    },
    "days": [
@@ -18474,9 +18474,9 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 72,
-    "sets": 0
+    "stages": 5,
+    "artists": 89,
+    "sets": 91
    },
    "top": [
     "Skrillex",
@@ -18758,7 +18758,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Don Diablo"
+    "Tchami"
    ]
   },
   {
@@ -18866,10 +18866,10 @@
    "name": "Lollapalooza Brasil 2026",
    "year": 2026,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "gshow.globo.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -18891,8 +18891,8 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 71,
-    "sets": 0
+    "artists": 70,
+    "sets": 70
    },
    "top": [
     "Skrillex",
@@ -19164,7 +19164,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Don Diablo"
+    "Tchami"
    ]
   },
   {
@@ -19257,7 +19257,7 @@
    "top": [
     "Flux Pavilion",
     "Krewella",
-    "Flume"
+    "Axwell"
    ]
   },
   {
@@ -19344,11 +19344,11 @@
    "name": "Lollapalooza Chile 2026",
    "year": 2026,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "t13.cl",
-    "scope": "partial"
+    "name": "festtimetable.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -19368,9 +19368,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 89,
-    "sets": 0
+    "stages": 6,
+    "artists": 98,
+    "sets": 99
    },
    "top": [
     "Skrillex",
@@ -19657,7 +19657,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Don Diablo"
+    "Tchami"
    ]
   },
   {
@@ -19868,10 +19868,10 @@
    "name": "Lollapalooza India 2026",
    "year": 2026,
    "timezone": "Asia/Kolkata",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "firstpost.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -19887,14 +19887,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 40,
-    "sets": 0
+    "stages": 4,
+    "artists": 41,
+    "sets": 41
    },
    "top": [
     "Hamdi",
     "Sammy Virji",
-    "Knock2"
+    "Bunt."
    ]
   },
   {
@@ -20513,7 +20513,7 @@
    "top": [
     "Steve Aoki",
     "Afrojack",
-    "Adam Beyer"
+    "Jamie Jones"
    ]
   },
   {
@@ -20826,10 +20826,10 @@
    "name": "Movement 2026",
    "year": 2026,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "5mag.net",
+    "name": "DJ Mag",
     "scope": "full"
    },
    "days": [
@@ -20850,9 +20850,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 116,
-    "sets": 0
+    "stages": 7,
+    "artists": 117,
+    "sets": 118
    },
    "top": [
     "Richie Hawtin",
@@ -21142,8 +21142,8 @@
     "sets": 0
    },
    "top": [
-    "Adam Beyer",
     "Jamie Jones",
+    "Adam Beyer",
     "Seth Troxler"
    ]
   },
@@ -23465,10 +23465,10 @@
    "name": "Parookaville 2026",
    "year": 2026,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "dance-charts.de",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -23489,12 +23489,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 222,
-    "sets": 0
+    "stages": 10,
+    "artists": 210,
+    "sets": 244
    },
    "top": [
-    "Armin van Buuren",
+    "Armin Van Buuren",
     "Steve Aoki",
     "Hardwell"
    ]
@@ -24044,10 +24044,10 @@
    "name": "Primavera Sound 2026",
    "year": 2026,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Pitchfork",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24068,9 +24068,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 213,
-    "sets": 0
+    "stages": 18,
+    "artists": 231,
+    "sets": 234
    },
    "top": [
     "Skrillex",
@@ -24499,8 +24499,8 @@
    },
    "top": [
     "Jamie xx",
-    "Disclosure",
-    "Chromeo"
+    "Chromeo",
+    "Disclosure"
    ]
   },
   {
@@ -24539,8 +24539,8 @@
     "sets": 0
    },
    "top": [
-    "Disclosure",
     "Four Tet",
+    "Disclosure",
     "Tame Impala"
    ]
   },
@@ -24669,11 +24669,11 @@
    "name": "Shambhala 2026",
    "year": 2026,
    "timezone": "America/Vancouver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Maniac",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -24698,14 +24698,14 @@
     }
    ],
    "counts": {
-    "stages": 6,
-    "artists": 87,
-    "sets": 0
+    "stages": 8,
+    "artists": 251,
+    "sets": 259
    },
    "top": [
     "Excision",
-    "Justin Martin",
-    "Seven Lions"
+    "Seven Lions",
+    "Justin Martin"
    ]
   },
   {
@@ -25319,10 +25319,10 @@
    "name": "Sónar Barcelona 2026",
    "year": 2026,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "lahiguera.net",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -25343,14 +25343,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 100,
-    "sets": 0
+    "stages": 6,
+    "artists": 102,
+    "sets": 102
    },
    "top": [
     "Charlotte de Witte",
-    "Boys Noize",
-    "Dom Dolla"
+    "Dom Dolla",
+    "Boys Noize"
    ]
   },
   {
@@ -25635,8 +25635,8 @@
     "sets": 141
    },
    "top": [
-    "Nina Kraviz",
     "Eric Prydz",
+    "Nina Kraviz",
     "Marco Carola"
    ]
   },
@@ -25712,8 +25712,8 @@
     "sets": 0
    },
    "top": [
-    "adam beyer",
     "jamie jones",
+    "adam beyer",
     "seth troxler"
    ]
   },
@@ -27775,11 +27775,11 @@
    "name": "Sziget 2026",
    "year": 2026,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "timeout.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -27809,9 +27809,9 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 46,
-    "sets": 0
+    "stages": 16,
+    "artists": 397,
+    "sets": 446
    },
    "top": [
     "Richie Hawtin",
@@ -27872,7 +27872,7 @@
    "top": [
     "Armin van Buuren",
     "Nicole Moudaber",
-    "Don Diablo"
+    "Vini Vici"
    ]
   },
   {
@@ -28579,8 +28579,8 @@
    },
    "top": [
     "Subscribe",
-    "Tankcsapda",
-    "Žagar"
+    "Žagar",
+    "Kerekes Band"
    ]
   },
   {
@@ -28652,10 +28652,10 @@
    "name": "Time Warp Germany 2026",
    "year": 2026,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mannheim24.de",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -28668,7 +28668,7 @@
    "counts": {
     "stages": 5,
     "artists": 37,
-    "sets": 0
+    "sets": 37
    },
    "top": [
     "Adam Beyer",
@@ -29993,11 +29993,11 @@
    "name": "Tomorrowland Winter 2026",
    "year": 2026,
    "timezone": "Europe/Paris",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "DJ Mag",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -30034,22 +30034,17 @@
      "day": 7,
      "date": "2026-03-27",
      "label": "Friday"
-    },
-    {
-     "day": 8,
-     "date": "2026-03-28",
-     "label": "Saturday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 16,
-    "sets": 0
+    "stages": 8,
+    "artists": 130,
+    "sets": 180
    },
    "top": [
     "Steve Aoki",
-    "Nina Kraviz",
-    "Charlotte de Witte"
+    "Afrojack",
+    "Oliver Heldens"
    ]
   },
   {
@@ -30364,7 +30359,7 @@
    "name": "Ubbi Dubbi 2026",
    "year": 2026,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "dallasobserver.com",
@@ -30380,7 +30375,7 @@
    "counts": {
     "stages": 3,
     "artists": 22,
-    "sets": 0
+    "sets": 22
    },
    "top": [
     "Alesso",
@@ -30606,10 +30601,10 @@
    "name": "Ultra Europe 2026",
    "year": 2026,
    "timezone": "Europe/Zagreb",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "croatiaunscripted.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -30632,11 +30627,11 @@
    "counts": {
     "stages": 4,
     "artists": 85,
-    "sets": 0
+    "sets": 85
    },
    "top": [
-    "Armin van Buuren",
-    "AFROJACK",
+    "Armin Van Buuren",
+    "Afrojack",
     "Martin Garrix"
    ]
   },
@@ -30841,8 +30836,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Adam Beyer",
-    "Jamie Jones"
+    "Jamie Jones",
+    "Adam Beyer"
    ]
   },
   {
@@ -31073,7 +31068,7 @@
    "top": [
     "Armin van Buuren",
     "Afrojack",
-    "Adam Beyer"
+    "Jamie Jones"
    ]
   },
   {
@@ -31672,10 +31667,10 @@
    "name": "Ultra South Africa 2026",
    "year": 2026,
    "timezone": "Africa/Johannesburg",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "anythinggoes.co.za",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -31686,14 +31681,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 42,
-    "sets": 0
+    "stages": 4,
+    "artists": 39,
+    "sets": 39
    },
    "top": [
-    "DJ SNAKE",
-    "JOHN SUMMIT",
-    "AXWELL"
+    "DJ Snake",
+    "John Summit",
+    "Axwell"
    ]
   },
   {
@@ -32018,10 +32013,10 @@
    "name": "Untold 2026",
    "year": 2026,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "infomusic.ro",
+    "name": "festivalpilot.app",
     "scope": "full"
    },
    "days": [
@@ -32048,8 +32043,8 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 246,
-    "sets": 0
+    "artists": 269,
+    "sets": 286
    },
    "top": [
     "Steve Aoki",
@@ -32514,10 +32509,10 @@
    "name": "World Club Dome 2026",
    "year": 2026,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "tonspion.de",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -32538,14 +32533,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 177,
-    "sets": 0
+    "stages": 17,
+    "artists": 197,
+    "sets": 222
    },
    "top": [
-    "steve aoki",
-    "dj snake",
-    "eric prydz"
+    "Steve Aoki",
+    "DJ Snake",
+    "Eric Prydz"
    ]
   },
   {

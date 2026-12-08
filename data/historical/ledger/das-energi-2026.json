@@ -1,26 +1,28 @@
 {
   "id": "das-energi-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "cityweekly.net",
-    "url": "https://www.cityweekly.net/music/salt-lake-city-weeklys-live-music-picks-for-august-6-to-august-12-fc6506ae",
-    "title": "Salt Lake City Weekly's live music picks for August 6 to August 12",
-    "publisher": "Salt Lake City Weekly",
-    "published": "2026-08-05",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "b89930a34304f173027740590328b89a795c9a148c8025306eb3f4e33b276d75",
-    "bytes": 1660
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dasenergi2026/",
+    "title": "Das Energi Festival 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-08-07",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "e37acdf6c3d2fcc11c9fbe1e0f36bc0bc267aaf3e823d0b685074e112861ad0b",
+    "bytes": 5491
   },
   "printed": {
-    "days": {
-      "1": "Friday",
-      "2": "Saturday",
-      "3": "Sunday"
-    }
+    "title": "Das Energi Festival 2026",
+    "days": [
+      "Friday 7th August",
+      "Saturday 8th August",
+      "Sunday 9th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,27 @@
     "evidence": "https://www.edmtunes.com/2026/08/12/das-energi-festival-climbs-to-new-heights/",
     "published": "2026-08-12"
   },
-  "note": "City Weekly's preview, published two days before the festival, names the headliners and main supporting acts for each of the three nights; only its Das Energi entry is kept. The rest of the lineup is not shown.",
+  "note": "Only Clashfinder found for Das Energi 2026. 93 sets on 4 stages (Galactic Awakening, Energi Field, Synergy Station, Boomba Sound Car), Fri 7 to Sun 9 August; last edited on opening day.",
   "verified": {
-    "billings": 16,
-    "inSourceText": true
+    "billings": 93,
+    "inSourceText": true,
+    "sets": 93
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Galactic Awakening",
+    "Energi Field",
+    "Synergy Station",
+    "Boomba Sound Car"
+  ],
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "Boomba Sound Car",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

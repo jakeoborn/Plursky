@@ -1000,9 +1000,10 @@ Then, for any path:
 For years where no official page or graphic survives, a lineup may come from
 somewhere else: a fan-made Clashfinder timetable, a news article, Wikipedia, a
 social post or a poster. Jake approved this on 2026-11-27, provided every such
-year says where its lineup came from. These editions are always `lineup_only`
-(method `unofficial_lineup`): no unofficial source is trusted for set times,
-and the gate refuses one that tries to make a schedule.
+year says where its lineup came from. An unofficial lineup
+(method `unofficial_lineup`) is always `lineup_only`: an article, a poster or
+a post is not trusted for set times, and the gate refuses one that tries to
+make a schedule.
 
 Register the edition in `unofficial/<family>.json` (official entries in
 `editions.mjs` win on a clash), save the source once into the research cache as
@@ -1031,6 +1032,43 @@ source prints two ways that read as one name keeps its first spelling (the
 ledger's `spellings`). The ledger keeps the text's hash,
 and the app shows "unofficial, from <source>" wherever the year appears, with
 a link to the source.
+
+## Unofficial schedules (method `unofficial_schedule`)
+
+On 2026-12-04 Jake asked for set times and stages wherever they can be found,
+for the artist career look-back, starting with 2026 and working back. A year
+with no official schedule may take its sets from a timetable that prints them:
+a fan-made Clashfinder timetable (`fan_timetable`), a press article or listing
+that prints the times (`press`), or the festival's own timetable read after
+the fact (`festival_site`, which must be on the festival's own site). Register
+the edition in `unofficial/<family>.json` with method `unofficial_schedule`,
+and save its source under `<cache>/schedule/<edition-id>/` (kept apart from
+lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
+`sheets/<id>.tsv`, the ledger and the expected counts; the edition is a
+`complete_schedule` that says it is unofficial wherever it appears, with
+"set times from <source>".
+
+- The source's `scope` must be `full`: a timetable that misses stages or days
+  the festival had keeps its lineup instead.
+- `rows.tsv` adds `start` and `end` (24-hour `HH:MM`; `end` may be blank when
+  the source prints only start times). A set after midnight keeps the day of
+  its night.
+- A Clashfinder view set to a 12-hour clock prints "1:45" with no am or pm.
+  Its times are then read from the saved page's own timestamps: save the HTML
+  of the same fetch as `source.html` beside `source.txt`. Each set is matched
+  by its printed time and name, must start on its day or the next morning
+  before the edition's `rolloverHour`, and must agree with the printed hour and minute; the ledger
+  records the file's hash.
+- A timetable lists more than music. The registry's `exclude` names the
+  stages and billings that are not music sets (`stages`, `billings`, one
+  `why`), and the days printed outside the edition's dates (`days`, each a
+  printed `heading` and its `why`): a warm-up night, a city concert, another
+  city's day. Each must be printed in the source; every set it removes is
+  listed in the ledger's `excluded`. A billing with no letter or digit is no
+  billing and is dropped the same way.
+- A listing app may print a tag against a name ("KygoHeadliner"); for a
+  `rows` schedule a name may also be found with such a join split, never
+  instead of the text as printed.
 
 ## Live 2026 datasets (method `live_dataset`)
 

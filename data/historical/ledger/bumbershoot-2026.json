@@ -1,25 +1,27 @@
 {
   "id": "bumbershoot-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "kiro7.com",
-    "url": "https://www.kiro7.com/news/local/bumbershoot-announces-2026-music-lineup/6DOE7QFBINDHLEYUS72E2KWBOY/",
-    "title": "Bumbershoot announces 2026 music lineup",
-    "publisher": "KIRO 7 News",
-    "published": "2026-03-31",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/bumbershoot26/",
+    "title": "Bumbershoot 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-09-01",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d4e6a9cb066ccc25825914866c63f6482423d9c6e5a15323ceb6e1a323b64d6b",
-    "bytes": 1629
+    "sha256": "f3f8b3e1bb2146e45f1a1130f91b52486fe4170b8869ff30be4d19e7cf0b692d",
+    "bytes": 8076
   },
   "printed": {
-    "days": {
-      "1": "Saturday, September 5",
-      "2": "Sunday, September 6"
-    }
+    "title": "Bumbershoot 2026",
+    "days": [
+      "Saturday September 5th",
+      "Sunday September 6th"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,666 @@
     "evidence": "https://www.seattletimes.com/entertainment/music/bumbershoot-2026-proves-seattles-signature-festival-is-in-a-really-good-place/",
     "published": "2026-09-07"
   },
-  "note": "A Seattle TV station's report of the music lineup by day as announced on 31 March 2026, without stages; later changes are not shown, and the arts, comedy and other non-music programming is not included.",
+  "note": "Only Clashfinder found for Bumbershoot 2026. Last edited 2026-09-01, four days before the festival (full times present); not updated during or after, so late changes may be missing. 126 entries on 11 stages, Sat 5 and Sun 6 September; includes non-music programming (Comedy Coop, Videorama, Bumbermania, Geodesic Domes (Magic)).",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Fashion District",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "High Fashion High \"Dreams\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Fashion District",
+      "start": "15:00",
+      "end": "15:30",
+      "billing": "New Affection \"Nightshade\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Fashion District",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Alter Ego \"Unframed\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Fashion District",
+      "start": "17:05",
+      "end": "17:35",
+      "billing": "Vancouver Indigenous Fashion Week \"Earth\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Fashion District",
+      "start": "18:15",
+      "end": "18:45",
+      "billing": "\"Synthesized\" by Tech Couture",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Fashion District",
+      "start": "19:25",
+      "end": "19:55",
+      "billing": "Prairie Underground \"Resistance Show\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Fashion District",
+      "start": "20:40",
+      "end": "21:40",
+      "billing": "Nobi and the Force",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Juxt Stage",
+      "start": "14:55",
+      "end": "15:10",
+      "billing": "K.Overdraft",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Juxt Stage",
+      "start": "15:50",
+      "end": "16:10",
+      "billing": "Karin Stevens Dance and Michael Owcharuk",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Juxt Stage",
+      "start": "17:05",
+      "end": "17:25",
+      "billing": "Cypher Queenz BGirls and Julie Slick",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Juxt Stage",
+      "start": "18:20",
+      "end": "18:40",
+      "billing": "Marissa Rae Niederhauser and Crystal Beth",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Gravity Park",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Skate Like a Girl",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Gravity Park",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Ride and Glide",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Gravity Park",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Dope Planet",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Gravity Park",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "Ride and Glide",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Gravity Park",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "35th North Ramp Riot",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Gravity Park",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Dope Planet Late Night Special",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Bumbermania",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "SOS Pro Wrestling Bumbermania!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Bumbermania",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "SOS Pro Wrestling Bumbermania!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes",
+      "start": "14:00",
+      "end": "14:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes",
+      "start": "15:00",
+      "end": "15:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes",
+      "start": "17:00",
+      "end": "17:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes",
+      "start": "18:00",
+      "end": "18:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes",
+      "start": "19:00",
+      "end": "19:30",
+      "billing": "Bellingham Buddies (PG-13)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes",
+      "start": "20:00",
+      "end": "20:30",
+      "billing": "Bellingham Buddies (PG-13)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes",
+      "start": "21:30",
+      "end": "22:00",
+      "billing": "Bellingham Buddies (R-Rated)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes (Magic)",
+      "start": "13:00",
+      "end": "16:00",
+      "billing": "Taylor Kyle the American Mystifier",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Geodesic Domes (Magic)",
+      "start": "17:00",
+      "end": "20:00",
+      "billing": "The Maritess Zurbano Magical Experience",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Comedy Coop",
+      "start": "13:00",
+      "end": "13:50",
+      "billing": "Laff-A-Ball",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Comedy Coop",
+      "start": "14:00",
+      "end": "14:50",
+      "billing": "The Disabled List",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Comedy Coop",
+      "start": "15:00",
+      "end": "15:50",
+      "billing": "One Man Show",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Comedy Coop",
+      "start": "16:00",
+      "end": "16:50",
+      "billing": "#TheBlackout",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Comedy Coop",
+      "start": "17:30",
+      "end": "19:00",
+      "billing": "Best of Seattle Showcase",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Comedy Coop",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Monica Nevi",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Videorama",
+      "start": "12:45",
+      "end": "13:45",
+      "billing": "Seattle Asian American Film Festival",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Videorama",
+      "start": "13:55",
+      "end": "15:10",
+      "billing": "Three Dollar Bill Cinema + Q&A",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Videorama",
+      "start": "15:20",
+      "end": "16:40",
+      "billing": "Seattle Film Society",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Videorama",
+      "start": "16:50",
+      "end": "18:15",
+      "billing": "Seattle Black Film Festival Presents: Becoming + Q&A",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Videorama",
+      "start": "18:25",
+      "end": "19:30",
+      "billing": "Seattle 48 Hour Film Festival Showcase",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 1,
+      "stage": "Videorama",
+      "start": "19:40",
+      "end": "21:00",
+      "billing": "Scope Screenings Live Underground Film Festival + Q&A",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Fashion District",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "High Fashion High \"Dreams\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Fashion District",
+      "start": "15:00",
+      "end": "15:30",
+      "billing": "New Affection \"Nightshade\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Fashion District",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Alter Ego \"Unframed\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Fashion District",
+      "start": "17:05",
+      "end": "17:35",
+      "billing": "Vancouver Indigenous Fashion Week \"Earth\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Fashion District",
+      "start": "18:15",
+      "end": "18:45",
+      "billing": "\"Synthesized\" by Tech Couture",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Fashion District",
+      "start": "19:25",
+      "end": "19:55",
+      "billing": "Prairie Underground \"Resistance Show\"",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Fashion District",
+      "start": "20:40",
+      "end": "21:40",
+      "billing": "Nobi and the Force",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Juxt Stage",
+      "start": "14:55",
+      "end": "15:10",
+      "billing": "K.Overdraft",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Juxt Stage",
+      "start": "15:50",
+      "end": "16:10",
+      "billing": "Karin Stevens Dance and Michael Owcharuk",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Juxt Stage",
+      "start": "17:05",
+      "end": "17:25",
+      "billing": "Cypher Queenz BGirls and Julie Slick",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Juxt Stage",
+      "start": "18:20",
+      "end": "18:40",
+      "billing": "Marissa Rae Niederhauser and Crystal Beth",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Gravity Park",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Skate Like a Girl",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Gravity Park",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Ride and Glide",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Gravity Park",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Alchemy Indoor Skate Park & Education Center",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Gravity Park",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "Ride and Glide",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Gravity Park",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "35th North Ramp Riot",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Bumbermania",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "SOS Pro Wrestling Bumbermania!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Bumbermania",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "SOS Pro Wrestling Bumbermania!",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes",
+      "start": "14:00",
+      "end": "14:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes",
+      "start": "15:00",
+      "end": "15:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes",
+      "start": "17:00",
+      "end": "17:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes",
+      "start": "18:00",
+      "end": "18:30",
+      "billing": "Bellingham Buddies",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes",
+      "start": "19:00",
+      "end": "19:30",
+      "billing": "Bellingham Buddies (PG-13)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes",
+      "start": "20:00",
+      "end": "20:30",
+      "billing": "Bellingham Buddies (PG-13)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes",
+      "start": "21:30",
+      "end": "22:00",
+      "billing": "Bellingham Buddies (R-Rated)",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes (Magic)",
+      "start": "13:30",
+      "end": "16:30",
+      "billing": "Ruben Barron Comedy Magic",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Geodesic Domes (Magic)",
+      "start": "17:30",
+      "end": "20:30",
+      "billing": "Magician Travis Kim",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Comedy Coop",
+      "start": "13:00",
+      "end": "13:50",
+      "billing": "The Pacific Northwest Weirdos",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Comedy Coop",
+      "start": "14:00",
+      "end": "14:50",
+      "billing": "The Disabled List",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Comedy Coop",
+      "start": "15:00",
+      "end": "15:50",
+      "billing": "Seattle Expats",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Comedy Coop",
+      "start": "16:00",
+      "end": "16:50",
+      "billing": "#TheBlackout",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Comedy Coop",
+      "start": "17:30",
+      "end": "19:00",
+      "billing": "Best of Seattle Showcase",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Comedy Coop",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Awarding Seattle's Top Comedian! Laughs Comedy Coop Showdown Finale",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Videorama",
+      "start": "12:45",
+      "end": "13:50",
+      "billing": "Seattle Black Film Festival Presents: Becoming",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Videorama",
+      "start": "14:00",
+      "end": "15:35",
+      "billing": "Seattle 48 Hour Film Festival Showcase + Q&A",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Videorama",
+      "start": "15:45",
+      "end": "16:45",
+      "billing": "Scope Screenings Live Underground Film Festival",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Videorama",
+      "start": "16:55",
+      "end": "18:15",
+      "billing": "Seattle Asian American Film Festival + Q&A",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Videorama",
+      "start": "18:25",
+      "end": "19:20",
+      "billing": "Three Dollar Bill Cinema",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Videorama",
+      "start": "19:30",
+      "end": "21:00",
+      "billing": "Seattle Film Society + Q&A",
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    }
+  ],
   "verified": {
-    "billings": 38,
-    "inSourceText": true
+    "billings": 45,
+    "inSourceText": true,
+    "sets": 45
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Fisher",
+    "Mural",
+    "Upper Courtyard"
+  ],
   "dropped": []
 }

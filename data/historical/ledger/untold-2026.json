@@ -1,26 +1,25 @@
 {
   "id": "untold-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "infomusic.ro",
-    "url": "https://www.infomusic.ro/2026/07/untold-2026-programul-complet-pe-scene-si-ore/",
-    "title": "UNTOLD 2026 - Programul complet pe scene și ore",
-    "publisher": "InfoMusic",
-    "published": "2026-07-29",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "festivalpilot.app",
+    "url": "https://festivalpilot.app/en/festivals/untold-festival-2026/",
+    "title": "Untold Festival 2026 2026 — Lineup, Set Times & Timetable | festivalpilot",
+    "publisher": "festivalpilot (third-party festival app listing)",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "11429645b5da56495efc39f7c5e89719f266678e4e462bab8d45a1533508ff43",
-    "bytes": 11330
+    "sha256": "58039e44c201abbd469adafd6adb0414bff4308a5cee845fdc1a9dfc2b93042a",
+    "bytes": 21564
   },
   "printed": {
     "days": {
-      "1": "Joi, 6 august",
-      "2": "Vineri, 7 august",
-      "3": "Sâmbătă, 8 august",
-      "4": "Duminică, 9 august"
+      "1": "Do Day 1",
+      "2": "Fr Day 2",
+      "3": "Sa Day 3",
+      "4": "So Day 4"
     }
   },
   "datesFrom": {
@@ -32,19 +31,20 @@
     "evidence": "https://news.pollstar.com/2026/08/10/untold-festival-romania-counts-more-than-500000-visitors-across-four-days/",
     "published": "2026-08-10"
   },
-  "note": "InfoMusic's full stage-by-stage programme as published on 29 July 2026, a week before the festival; later changes are not shown. Sets after midnight stay on the night they began; blocks the saved text prints without a stage heading carry no stage, and talks, meditation and workshop sessions are left out.",
+  "note": "286 sets on 8 stages (Main, Galaxy, Daydreaming, Alchemy, Time, Tram, Retro, Soul Circle) over Thu 6 - Sun 9 Aug; the page says Aug 6-9 and labels days in German (Do/Fr/Sa/So). Not the festival's own page and not dated. Chosen over the only Clashfinder found, https://clashfinder.com/m/untoldone/ (66 sets on just Main Stage and Galaxy Stage, edit date 2026-08-09, 5 edits), because that covers 2 of 8 stages. The two agree on running order but some early-evening times differ by 10-15 minutes. In rows.tsv the trailing 'Headliner' badge the page appends to 10 headliner names (e.g. 'MaddixHeadliner') was stripped. Sets after midnight are listed under the night they belong to. untold.com/timetable returns 404. Șatra B.E.N.Z. is printed 23:00–12:15, an end that cannot be right, so its end is left blank.",
   "verified": {
-    "billings": 246,
-    "inSourceText": true
+    "billings": 269,
+    "inSourceText": true,
+    "sets": 286
   },
   "stageOrder": [
-    "Main Stage",
-    "Daydreaming Stage",
-    "Time Stage",
-    "Tramvai Stage",
-    "Galaxy Stage",
-    "Alchemy Stage",
-    "Retro Fantesia Stage",
+    "Main",
+    "Galaxy",
+    "Daydreaming",
+    "Alchemy",
+    "Time",
+    "Tram",
+    "Retro",
     "Soul Circle"
   ],
   "dropped": []

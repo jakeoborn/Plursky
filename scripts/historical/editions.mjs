@@ -19,8 +19,9 @@ const ACL_WEEKEND_LABELS = ["Weekend 1 · Friday", "Weekend 1 · Saturday", "Wee
 // Editions whose lineup comes from an unofficial source (unofficial.mjs):
 // one JSON file per festival in data/historical/unofficial/, mapping each
 // edition id to its entry. Their dates are the census's dated run for the
-// year (the ledger's datesFrom); method is always "unofficial_lineup". An id
-// may not also be registered above.
+// year (the ledger's datesFrom); method is "unofficial_lineup" (a lineup) or
+// "unofficial_schedule" (set times, from <cache>/schedule/<id>/). An id may
+// not also be registered below.
 const UNOFFICIAL_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "data", "historical", "unofficial");
 const UNOFFICIAL = Object.assign({}, ...(existsSync(UNOFFICIAL_DIR) ? readdirSync(UNOFFICIAL_DIR).filter(f => f.endsWith(".json")).sort() : [])
   .map(f => JSON.parse(readFileSync(join(UNOFFICIAL_DIR, f), "utf8"))));
@@ -1273,6 +1274,8 @@ export const PRINTED_LONG_SETS = {
 // the archived page; the look-alike rule in validate.mjs still applies to
 // every other billing and stage.
 export const PRINTED_NON_LATIN = {
+  // The Cyrillic Я is the act's own styling, as the fan timetable printed it.
+  "primavera-sound-2026": ["GЯEG"],
   "beyond-wonderland-socal-2026": ["Cntrl Alt DΞLΞTΞ"],
   // Read by eye on the official graphic (review/escape-halloween-2024.json).
   "escape-halloween-2024": ["DAKЯΣD"],

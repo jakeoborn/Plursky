@@ -33,6 +33,7 @@ import { serverReady } from "./lib/server-ready.mjs";
 import { wireVendor } from "./lib/vendor-cdn.mjs";
 import { pastEditionsFor, sourceDate } from "./lib/festival-page-data.mjs";
 import { loadRegistry } from "./lib/load-registry.mjs";
+import { sourceShort } from "./historical/unofficial.mjs";
 
 const ROOT = process.cwd();
 const H = p => JSON.parse(readFileSync(join(ROOT, "data/historical", p), "utf8"));
@@ -40,7 +41,7 @@ const H = p => JSON.parse(readFileSync(join(ROOT, "data/historical", p), "utf8")
 // the generator: a Wayback capture is "archived"; an official_sources edition
 // can date from a re-hosted graphic's publish date, so it says "latest source".
 // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
-const wording = ed => ed.provenance?.unofficial ? { page: "Unofficial source read", app: "source read" }
+const wording = ed => ed.provenance?.unofficial ? { page: ed.provenance.source?.kind === "festival_site" ? "Festival timetable read" : "Unofficial source read", app: "source read" }
   : ed.provenance?.extractionMethod === "official_sources"
   ? { page: "Latest official source", app: "latest source" } : { page: "Official source archived", app: "source archived" };
 // A live_dataset edition is the schedule the app itself showed during the
@@ -53,7 +54,9 @@ const live = ed => ed.provenance?.extractionMethod === "live_dataset" ? (() => {
   const read = /^\d{4}-\d{2}-\d{2}$/.test(at) ? `${MON[m - 1]} ${d}, ${y}` : /^\d{4}-\d{2}$/.test(at) ? `${MON[m - 1]} ${y}` : "";
   return { official: s.official === true, site, read };
 })() : null;
-const frozenLabel = (ed, year) => { const l = live(ed); return l ? `${year} schedule · ${l.official ? "from the festival's own schedule" : `from ${l.site}, not the festival's own`}` : `Official ${year} schedule · archived`; };
+// An unofficial schedule names its source (historical.jsx _histUnofficialTag).
+const unofficialTag = src => src.kind === "festival_site" ? `from ${sourceShort(src)}` : `unofficial, from ${sourceShort(src)}`;
+const frozenLabel = (ed, year) => { const l = live(ed); return ed.provenance?.unofficial ? `${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"} · ${unofficialTag(ed.provenance.source)}` : l ? `${year} schedule · ${l.official ? "from the festival's own schedule" : `from ${l.site}, not the festival's own`}` : `Official ${year} schedule · archived`; };
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const dateLabel = iso => { const [y, m, d] = iso.split("-").map(Number); return `${MON[m - 1]} ${d}, ${y}`; };
 const INDEX = H("index.json");

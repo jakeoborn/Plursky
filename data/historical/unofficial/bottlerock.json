@@ -207,7 +207,7 @@
     "year": 2026,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-05-22",
@@ -221,6 +221,12 @@
         "2026-05-24",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Williams Sonoma Culinary Stage"
+      ],
+      "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
+    }
   }
 }

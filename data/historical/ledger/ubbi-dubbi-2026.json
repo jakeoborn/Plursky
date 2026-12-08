@@ -1,19 +1,19 @@
 {
   "id": "ubbi-dubbi-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
     "site": "dallasobserver.com",
     "url": "https://www.dallasobserver.com/music/all-of-the-ubbi-dubbi-set-times-for-this-weekends-rave-40664951/",
-    "title": "All of The Ubbi Dubbi Set Times For This Weekend’s Rave",
+    "title": "All of The Ubbi Dubbi Set Times For This Weekend's Rave",
     "publisher": "Dallas Observer",
     "published": "2026-04-22",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "827c9db526d25a1c7615c1f4f887989cb5017f867fb310760d46ffbef9e39726",
-    "bytes": 3601
+    "sha256": "fae457bb1254c52eaa2e21ac91af67388d40b85b5bb4002ce5154c08ba8bce8e",
+    "bytes": 30009
   },
   "printed": {
     "days": {
@@ -30,7 +30,7 @@
     "evidence": "https://www.dallasobserver.com/music/ubbi-dubbi-edm-fest-day-2-was-good-while-it-lasted-40667993/",
     "published": "2026-04-27"
   },
-  "note": "The Dallas Observer's full set list by day and stage, published two days before the festival; set times are not used. Saturday is registered as cancelled: it opened and its early sets played, but the storm evacuation during the sunset sets ended the festival, so none of Saturday's billings are shown. One Saturday Zoom Room billing the article prints garbled (\"Dø denver Westworld fes mina\") is left out.",
+  "note": "No Clashfinder for 2026; official ubbidubbifestival.com now shows 2027 and set times were app-only. The festival ran two days, Fri 24 and Sat 25 April 2026 (edition dates given were only 2026-04-24): day 2 is Saturday 25 April, outside the given range. 46 sets on 3 stages (Ubbi Stage, Dubbi Stage, Zoom Room), published two days before the festival. The article's set list omits Friday's last two Dubbi Stage sets; Jade Cicada and Of The Trees were added to rows.tsv from the article's own prose. One Saturday Zoom Room set (6:00-7:15 p.m.) is left out: the artist name is garbled by an inline link in the fetched text (printed as Dø ... mina), so its name does not appear intact.",
   "cancelledDays": [
     {
       "date": "2026-04-25",
@@ -51,12 +51,13 @@
   ],
   "verified": {
     "billings": 22,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 22
   },
   "stageOrder": [
-    "Ubbi Stage",
     "Dubbi Stage",
-    "Zoom Room"
+    "Zoom Room",
+    "Ubbi Stage"
   ],
   "dropped": []
 }

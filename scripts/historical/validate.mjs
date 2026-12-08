@@ -16,7 +16,7 @@ import { printedDate as tmlCmsDate } from "./tml-cms-schedule.mjs";
 import { readRun as hardRun } from "./hard-wp-schedule.mjs";
 import { datesFromPost as shambhalaRun } from "./shambhala-webflow-schedule.mjs";
 import { embedPageOk, EMBED_PAGES } from "./dostuff-embed-schedule.mjs";
-import { METHOD as UNOFFICIAL_METHOD, sourceProblems } from "./unofficial.mjs";
+import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, sourceProblems } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD, ROLLOVER_HOUR as LIVE_ROLLOVER } from "./live-dataset.mjs";
 import { citeToken, datedLabel, dayMinutes, graphicPrints, receiptGaps, sameGraphic, undatedOwnPost, weekdayOf } from "./lib.mjs";
 
@@ -275,7 +275,7 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   } else if (meta.canceled) p.push(`${e.id}: carries cancellation evidence but is not canceled`);
   for (const c of meta.cancelledDays || []) {
     if (meta.dates.some(([x]) => x === c.date)) p.push(`${e.id}: cancelled day ${c.date} is still an edition day`);
-    if (meta.method === UNOFFICIAL_METHOD) {
+    if (UNOFFICIAL_METHODS.includes(meta.method)) {
       // An unofficial edition proves the day with a saved article quoting it.
       const x = (e.provenance?.cancelledDays || []).find(x => x.date === c.date);
       if (!x || x.reason !== c.reason || x.quote !== c.quote || !/^[0-9a-f]{64}$/.test(x.source?.sha256 || "") || !(x.dropped >= 0) || x.source?.url !== c.source?.url)
@@ -289,15 +289,24 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   // Provenance: every capture official, archived, and of the right year.
   if (!e.provenance?.captures?.length) p.push(`${e.id}: no provenance captures`);
   if (meta.method !== e.provenance?.extractionMethod) p.push(`${e.id}: extracted as ${e.provenance?.extractionMethod}, registered as ${meta.method}`);
-  if (e.provenance?.extractionMethod === UNOFFICIAL_METHOD) {
-    // An unofficial lineup names its source and keeps the hash of the one
-    // text it was read from; it never claims an official page.
+  if (UNOFFICIAL_METHODS.includes(e.provenance?.extractionMethod)) {
+    // An unofficial lineup or schedule names its source and keeps the hash of
+    // the one text it was read from; it never claims an archived official page.
     const src = e.provenance.source, c = e.provenance.captures || [];
+    const timed = e.provenance.extractionMethod === SCHEDULE_METHOD;
+    if (timed && !SCHEDULE_KINDS.includes(src?.kind)) p.push(`${e.id}: a ${src?.kind} source is not trusted for set times`);
+    if (!timed && src?.kind === "festival_site") p.push(`${e.id}: a festival_site source is set times only`);
+    if (c[0]?.page !== (timed ? "schedule" : "lineup")) p.push(`${e.id}: its capture is not named ${timed ? "schedule" : "lineup"}`);
     p.push(...sourceProblems(src, `${e.id} source`));
     if (e.provenance.unofficial !== true) p.push(`${e.id}: an unofficial source not marked unofficial`);
     if ("official" in e.provenance) p.push(`${e.id}: an unofficial lineup names an official source`);
     if (c.length !== 1 || c[0].url !== src?.url || c[0].sha256 !== src?.sha256 || c[0].fetchedAt !== src?.fetchedAt) p.push(`${e.id}: its capture is not its source`);
-    if (hostIn(OFFICIAL_HOSTS[e.festivalId], hostOf(src?.url || ""))) p.push(`${e.id}: ${hostOf(src?.url || "")} is the festival's own site; read it as an official page`);
+    // The festival's own page, read live, is only ever a festival_site source;
+    // any other kind is somewhere else.
+    const own = hostIn(OFFICIAL_HOSTS[e.festivalId], hostOf(src?.url || ""));
+    if (src?.kind === "festival_site" ? !own : own) p.push(src?.kind === "festival_site"
+      ? `${e.id}: a festival_site source on ${hostOf(src?.url || "")}, which is not the festival's own site`
+      : `${e.id}: ${hostOf(src?.url || "")} is the festival's own site; read it as an official page`);
   } else if (e.provenance?.unofficial || e.provenance?.source) p.push(`${e.id}: an official extraction carries an unofficial source`);
   else if (e.provenance?.extractionMethod === LIVE_METHOD) liveDataset(e, meta, p);
   else if (meta.dataset) p.push(`${e.id}: names a live dataset but is registered as ${meta.method}`);
@@ -339,7 +348,9 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   if (lineupOnly && (e.sets?.length || ![ "official_lineup_html", UNOFFICIAL_METHOD].includes(e.provenance?.extractionMethod)))
     p.push(`${e.id}: lineup_only must carry no sets (no placeholder times) and come from an official lineup page or a named unofficial source`);
   if (!lineupOnly && e.provenance?.extractionMethod === UNOFFICIAL_METHOD)
-    return p.concat(`${e.id}: an unofficial source is never trusted for set times, so it cannot make a ${e.completeness}`);
+    return p.concat(`${e.id}: an unofficial lineup has no times, so it cannot make a ${e.completeness}`);
+  if (lineupOnly && e.provenance?.extractionMethod === SCHEDULE_METHOD)
+    p.push(`${e.id}: an unofficial schedule must carry its sets`);
   if (!lineupOnly && e.provenance?.extractionMethod === "official_lineup_html")
     return p.concat(`${e.id}: a lineup page has no times, so it cannot make a complete_schedule`);
   if (lineupOnly && !e.artists?.length) p.push(`${e.id}: lineup_only with no artists`);

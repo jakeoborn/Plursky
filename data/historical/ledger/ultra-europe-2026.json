@@ -1,26 +1,28 @@
 {
   "id": "ultra-europe-2026",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "croatiaunscripted.com",
-    "url": "https://croatiaunscripted.com/ultra-europe-2026-lineup/",
-    "title": "Ultra Europe 2026 Lineup: Running Order, Set Times and Timetable",
-    "publisher": "Croatia Unscripted",
-    "published": "2026-07-05",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/umfeu26/",
+    "title": "Ultra Music Festival Europe 2026 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-07-11",
+    "fetchedAt": "2026-12-04",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "687cedd62ce48c610018dc508d682ff1d587f9459b72edc01766e6ecf0f96095",
-    "bytes": 5741
+    "sha256": "15e398c3fc87dcced3b3a67ef6eaa31857b284e7bd6e99ca05c6d8ec15a7ad8a",
+    "bytes": 5132
   },
   "printed": {
-    "days": {
-      "1": "Friday, July 10",
-      "2": "Saturday, July 11",
-      "3": "Sunday, July 12"
-    }
+    "title": "Ultra Music Festival Europe 2026",
+    "days": [
+      "Friday 10th July",
+      "Saturday 11th July",
+      "Sunday 12th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,14 +33,15 @@
     "evidence": "https://croatiaunscripted.com/ultra-europe-2026-split-festival-report/",
     "published": "2026-07-13"
   },
-  "note": "A Croatian travel and news site's listing of the running order as released on 5 July 2026, by stage and day; later changes are not shown.",
+  "note": "85 sets on 4 stages (ULTRA Mainstage, RESISTANCE, Oasis, UMF Radio) over Fri 10 - Sun 12 July; sets run 20:00 to about 05:00, so after-midnight sets belong to the night they start in. Only Clashfinder version found. Edit date 2026-07-11 is during the festival; not cross-checked against the official stage list.",
   "verified": {
     "billings": 85,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 85
   },
   "stageOrder": [
-    "Main Stage",
-    "Resistance",
+    "ULTRA Mainstage",
+    "RESISTANCE",
     "UMF Radio",
     "Oasis"
   ],
