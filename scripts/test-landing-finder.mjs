@@ -14,6 +14,7 @@ import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
 import { join, dirname } from "node:path";
+import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { serverReady } from "./lib/server-ready.mjs";
 import { wireVendor } from "./lib/vendor-cdn.mjs";
@@ -28,7 +29,10 @@ const BASE = `http://127.0.0.1:${port}/index.html`;
 const AT = "2026-12-08T18:00:00Z";
 try {
   await serverReady(BASE);
-  const browser = await chromium.launch({ headless: true });
+  // CI has no Playwright browser download; use the runner's Chrome, as every
+  // other browser gate does.
+  const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
+  const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
   const open = async (w, h, init) => {
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, serviceWorkers: "block" });
     await wireVendor(ctx);
