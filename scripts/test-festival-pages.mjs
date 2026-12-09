@@ -405,7 +405,7 @@ const mutants = [
   // A dates-only year dropped from the list, and one given a count it has no source for.
   // The fixture is the first page that still lists a dates-only year, so it
   // follows the data as past lineups are added.
-  ['a dates-only past year dropped', byId('ultra-miami-2026'), (h) => h.replace(/\s*<li>(?:<span class="yr" aria-hidden="true">\d{4}<\/span>)?<a href="\/\?tab=past&amp;edition=ultra-miami-2025">[\s\S]*?<\/li>/, ''), false],
+  ['a dates-only past year dropped', byId('ultra-miami-2026'), (h) => h.replace(/\s*<li>(?:<span class="yr" aria-hidden="true">\d{4}<\/span>)?<a href="(?:\/\?tab=past&amp;edition=ultra-miami-2025|\/past\/ultra-miami-2025\/)">[\s\S]*?<\/li>/, ''), false],
   ['a dates-only past year given a count', datesOnly, (h) => h.replace(/(<li>(?:<span class="yr" aria-hidden="true">\d{4}<\/span>)?<a href="\/\?tab=past&amp;edition=[^"]+">[^\n]*?), lineup coming<\/li>/, '$1, 120 acts, lineup coming</li>'), false],
   // Control: the same sentence on VERIFIED geometry is not what the rule forbids.
   ['a walk-time sentence on verified geometry', verified, (h) => h.replace('</main>', `${WALK}\n</main>`), true],
