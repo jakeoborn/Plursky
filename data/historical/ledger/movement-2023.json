@@ -1,26 +1,28 @@
 {
   "id": "movement-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmtunes.com",
-    "url": "https://www.edmtunes.com/2023/04/11/check-out-the-movement-festival-2023-lineup-in-detail/",
-    "title": "Check Out The Movement Festival 2023 Lineup In Detail",
-    "publisher": "EDMTunes",
-    "published": "2023-04-11",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/movement2023/",
+    "title": "Detroit Movement 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-05-24",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "54fd3f6cef2fd2f559d5a61e533152c0610227820c659e1a49eec2af822b7255",
-    "bytes": 3528
+    "sha256": "e17f08dd3d01136f59b931410dd7f98d62031d7e93a2f084747ecde01c2fa72a",
+    "bytes": 6468
   },
   "printed": {
-    "days": {
-      "1": "DAY 1 (Saturday, May 27)",
-      "2": "DAY 2 (Sunday, May 28)",
-      "3": "DAY 3 (Monday, May 29)"
-    }
+    "title": "Detroit Movement 2023",
+    "days": [
+      "Saturday 27th May",
+      "Sunday 28th May",
+      "Monday 29th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,19 +33,45 @@
     "evidence": "https://www.hourdetroit.com/music-topics/a-recap-of-movement-2023/",
     "published": "2023-06-02"
   },
-  "note": "The lineup by day and stage as published on 11 April 2023, printed as one run of names per stage (split into acts by hand); later changes are not shown. Showcase titles are left out; the VIP pop-up stage keeps the acts it names.",
+  "note": "116 sets on 7 rows (Movement, Waterfront, Stargate, Underground, Pyramid, Detroit stages plus a small VIP row with 3 sets) over Sat 27 to Mon 29 May, 24-hour times. Last edited 2023-05-24, three days before. Other version seen: demf2023 (6 stages, 114 sets, last edited 2023-04-13), not used as older and one stage short.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "VIP",
+      "start": "18:00",
+      "end": "21:00",
+      "billing": "SOULCLAP HOUSE EFUNK",
+      "why": "The VIP row lists pop-up parties by a crew or label, not billed sets."
+    },
+    {
+      "day": 2,
+      "stage": "VIP",
+      "start": "18:00",
+      "end": "21:00",
+      "billing": "DETROIT TECHNO MILITIA",
+      "why": "The VIP row lists pop-up parties by a crew or label, not billed sets."
+    },
+    {
+      "day": 3,
+      "stage": "VIP",
+      "start": "18:00",
+      "end": "21:00",
+      "billing": "MIJA",
+      "why": "The VIP row lists pop-up parties by a crew or label, not billed sets."
+    }
+  ],
   "verified": {
-    "billings": 120,
-    "inSourceText": true
+    "billings": 113,
+    "inSourceText": true,
+    "sets": 113
   },
   "stageOrder": [
-    "Movement Stage",
-    "Waterfront Stage presented by JARS",
-    "Stargate Stage",
-    "Pyramid Stage",
-    "Underground Stage",
-    "Detroit Stage",
-    "VIP Area Pop-Up Stage"
+    "Movement",
+    "Waterfront",
+    "Stargate",
+    "Underground",
+    "Pyramid",
+    "Detroit"
   ],
   "dropped": []
 }

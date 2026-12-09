@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Argentina/Buenos_Aires",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -48,12 +48,6 @@
    "key": "nani",
    "performers": [
     "nani"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -62,12 +56,6 @@
    "key": "an-espil",
    "performers": [
     "an-espil"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -76,12 +64,14 @@
    "key": "silvestre-y-la-naranja",
    "performers": [
     "silvestre-y-la-naranja"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2023:dante",
+   "name": "DANTE",
+   "key": "dante",
+   "performers": [
+    "dante"
    ]
   },
   {
@@ -90,12 +80,6 @@
    "key": "tove-lo",
    "performers": [
     "tove-lo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -104,12 +88,6 @@
    "key": "chano",
    "performers": [
     "chano"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -118,12 +96,6 @@
    "key": "drake",
    "performers": [
     "drake"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -132,12 +104,6 @@
    "key": "plastilina",
    "performers": [
     "plastilina"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -146,12 +112,6 @@
    "key": "the-change",
    "performers": [
     "the-change"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -160,12 +120,6 @@
    "key": "suki-waterhouse",
    "performers": [
     "suki-waterhouse"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -174,12 +128,6 @@
    "key": "aurora",
    "performers": [
     "aurora"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -188,12 +136,6 @@
    "key": "trueno",
    "performers": [
     "trueno"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -202,12 +144,6 @@
    "key": "rosalia",
    "performers": [
     "rosalia"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -216,12 +152,6 @@
    "key": "armin-van-buuren",
    "performers": [
     "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -230,12 +160,6 @@
    "key": "guillermo-beresnak",
    "performers": [
     "guillermo-beresnak"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -244,12 +168,6 @@
    "key": "paz-carrara",
    "performers": [
     "paz-carrara"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -258,12 +176,6 @@
    "key": "guitarricadelafuente",
    "performers": [
     "guitarricadelafuente"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -272,12 +184,6 @@
    "key": "dante-espinetta",
    "performers": [
     "dante-espinetta"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -286,12 +192,6 @@
    "key": "the-rose",
    "performers": [
     "the-rose"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -300,12 +200,6 @@
    "key": "marilina-bertoldi",
    "performers": [
     "marilina-bertoldi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -314,12 +208,6 @@
    "key": "cigarettes-after-sex",
    "performers": [
     "cigarettes-after-sex"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -328,12 +216,6 @@
    "key": "panther",
    "performers": [
     "panther"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -342,12 +224,6 @@
    "key": "flaca",
    "performers": [
     "flaca"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -356,12 +232,6 @@
    "key": "oscu",
    "performers": [
     "oscu"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -370,12 +240,6 @@
    "key": "villano-antillano",
    "performers": [
     "villano-antillano"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -384,12 +248,6 @@
    "key": "young-miko",
    "performers": [
     "young-miko"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -398,12 +256,6 @@
    "key": "alvaro-diaz",
    "performers": [
     "alvaro-diaz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -412,12 +264,6 @@
    "key": "danny-ocean",
    "performers": [
     "danny-ocean"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -426,12 +272,6 @@
    "key": "john-summit",
    "performers": [
     "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -440,12 +280,6 @@
    "key": "alison-wonderland",
    "performers": [
     "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -454,12 +288,6 @@
    "key": "florian",
    "performers": [
     "florian"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -468,12 +296,6 @@
    "key": "1915",
    "performers": [
     "1915"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -482,12 +304,6 @@
    "key": "yungblud",
    "performers": [
     "yungblud"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -496,12 +312,6 @@
    "key": "usted-senalemelo",
    "performers": [
     "usted-senalemelo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -510,12 +320,6 @@
    "key": "the-1975",
    "performers": [
     "the-1975"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -524,12 +328,6 @@
    "key": "twenty-one-piltos",
    "performers": [
     "twenty-one-piltos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -538,12 +336,6 @@
    "key": "melanie-williams",
    "performers": [
     "melanie-williams"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -552,12 +344,6 @@
    "key": "friolento",
    "performers": [
     "friolento"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -566,12 +352,6 @@
    "key": "nafta",
    "performers": [
     "nafta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -580,12 +360,6 @@
    "key": "wallows",
    "performers": [
     "wallows"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -594,12 +368,6 @@
    "key": "jane-s-addiction",
    "performers": [
     "jane-s-addiction"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -608,12 +376,6 @@
    "key": "tame-impala",
    "performers": [
     "tame-impala"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -622,12 +384,6 @@
    "key": "jamie-xx",
    "performers": [
     "jamie-xx"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -636,12 +392,6 @@
    "key": "delfina-campos",
    "performers": [
     "delfina-campos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -650,12 +400,6 @@
    "key": "kchiporros",
    "performers": [
     "kchiporros"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -664,12 +408,6 @@
    "key": "elsa-y-elmar",
    "performers": [
     "elsa-y-elmar"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -678,12 +416,6 @@
    "key": "sofi-tukker",
    "performers": [
     "sofi-tukker"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -692,12 +424,6 @@
    "key": "catupecu-machu",
    "performers": [
     "catupecu-machu"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -706,12 +432,6 @@
    "key": "melanie-martinez",
    "performers": [
     "melanie-martinez"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -720,12 +440,6 @@
    "key": "sassygirl",
    "performers": [
     "sassygirl"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -734,12 +448,6 @@
    "key": "brole-carrey",
    "performers": [
     "brole-carrey"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -748,12 +456,6 @@
    "key": "papichamp",
    "performers": [
     "papichamp"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -762,40 +464,14 @@
    "key": "ryan-castr0",
    "performers": [
     "ryan-castr0"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2023:rusowsky",
-   "name": "RUSOWSKY",
-   "key": "rusowsky",
+   "id": "lollapalooza-argentina-2023:rusowsky-raplhie-choo",
+   "name": "RUSOWSKY, RAPLHIE CHOO",
+   "key": "rusowsky-raplhie-choo",
    "performers": [
-    "rusowsky"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2023:raplhie-choo",
-   "name": "RAPLHIE CHOO",
-   "key": "raplhie-choo",
-   "performers": [
-    "raplhie-choo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
+    "rusowsky-raplhie-choo"
    ]
   },
   {
@@ -804,12 +480,6 @@
    "key": "nora-en-pure",
    "performers": [
     "nora-en-pure"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -818,12 +488,6 @@
    "key": "mora",
    "performers": [
     "mora"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -832,12 +496,6 @@
    "key": "fred-again",
    "performers": [
     "fred-again"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -846,12 +504,6 @@
    "key": "purple-disco-machine",
    "performers": [
     "purple-disco-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -860,12 +512,6 @@
    "key": "bresh",
    "performers": [
     "bresh"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -874,12 +520,6 @@
    "key": "mora-navarro",
    "performers": [
     "mora-navarro"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -888,12 +528,6 @@
    "key": "odd-mami",
    "performers": [
     "odd-mami"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -902,12 +536,6 @@
    "key": "gauchito-club",
    "performers": [
     "gauchito-club"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -916,12 +544,6 @@
    "key": "cami",
    "performers": [
     "cami"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -930,12 +552,6 @@
    "key": "diego-torres",
    "performers": [
     "diego-torres"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -944,12 +560,6 @@
    "key": "maria-becerra",
    "performers": [
     "maria-becerra"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -958,12 +568,6 @@
    "key": "billie-eilish",
    "performers": [
     "billie-eilish"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-flow"
-    }
    ]
   },
   {
@@ -972,12 +576,6 @@
    "key": "camilu",
    "performers": [
     "camilu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -986,12 +584,6 @@
    "key": "leon-cordero",
    "performers": [
     "leon-cordero"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -1000,12 +592,6 @@
    "key": "mother-mother",
    "performers": [
     "mother-mother"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -1014,12 +600,6 @@
    "key": "conan-gray",
    "performers": [
     "conan-gray"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -1028,12 +608,6 @@
    "key": "kali-uchis",
    "performers": [
     "kali-uchis"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -1042,12 +616,6 @@
    "key": "lil-nas-x",
    "performers": [
     "lil-nas-x"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -1056,12 +624,6 @@
    "key": "skrillex",
    "performers": [
     "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-samsung"
-    }
    ]
   },
   {
@@ -1070,12 +632,6 @@
    "key": "mia-zeta",
    "performers": [
     "mia-zeta"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -1084,12 +640,6 @@
    "key": "connie-isla",
    "performers": [
     "connie-isla"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -1098,12 +648,6 @@
    "key": "judeline",
    "performers": [
     "judeline"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -1112,12 +656,6 @@
    "key": "hot-milk",
    "performers": [
     "hot-milk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -1126,12 +664,6 @@
    "key": "modest-mouse",
    "performers": [
     "modest-mouse"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -1140,12 +672,6 @@
    "key": "polo-and-pan",
    "performers": [
     "polo-and-pan"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -1154,12 +680,6 @@
    "key": "rise-against",
    "performers": [
     "rise-against"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-alternative"
-    }
    ]
   },
   {
@@ -1168,12 +688,6 @@
    "key": "soui-uno",
    "performers": [
     "soui-uno"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -1182,12 +696,6 @@
    "key": "oh-dulceari",
    "performers": [
     "oh-dulceari"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -1196,12 +704,6 @@
    "key": "muerejoven",
    "performers": [
     "muerejoven"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -1210,12 +712,6 @@
    "key": "rojuu",
    "performers": [
     "rojuu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -1224,12 +720,6 @@
    "key": "rei",
    "performers": [
     "rei"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -1238,12 +728,6 @@
    "key": "callejero-fino",
    "performers": [
     "callejero-fino"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -1252,12 +736,6 @@
    "key": "tockischa",
    "performers": [
     "tockischa"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -1266,12 +744,6 @@
    "key": "gorgon-city",
    "performers": [
     "gorgon-city"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   },
   {
@@ -1280,38 +752,745 @@
    "key": "claptone",
    "performers": [
     "claptone"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-argentina-2023:escenario-perry-s"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-flow:1215:nani",
+   "artistId": "lollapalooza-argentina-2023:nani",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "12:15",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-flow:1315:an-espil",
+   "artistId": "lollapalooza-argentina-2023:an-espil",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-flow:1430:silvestre-y-la-naranja",
+   "artistId": "lollapalooza-argentina-2023:silvestre-y-la-naranja",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-flow:1600:dante",
+   "artistId": "lollapalooza-argentina-2023:dante",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-flow:1800:tove-lo",
+   "artistId": "lollapalooza-argentina-2023:tove-lo",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-flow:2000:chano",
+   "artistId": "lollapalooza-argentina-2023:chano",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-flow:2215:drake",
+   "artistId": "lollapalooza-argentina-2023:drake",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "22:15",
+   "end": "23:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-samsung:1245:plastilina",
+   "artistId": "lollapalooza-argentina-2023:plastilina",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-samsung:1345:the-change",
+   "artistId": "lollapalooza-argentina-2023:the-change",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-samsung:1515:suki-waterhouse",
+   "artistId": "lollapalooza-argentina-2023:suki-waterhouse",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-samsung:1700:aurora",
+   "artistId": "lollapalooza-argentina-2023:aurora",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-samsung:1900:trueno",
+   "artistId": "lollapalooza-argentina-2023:trueno",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-samsung:2100:rosalia",
+   "artistId": "lollapalooza-argentina-2023:rosalia",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-samsung:2345:armin-van-buuren",
+   "artistId": "lollapalooza-argentina-2023:armin-van-buuren",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-alternative:1215:guillermo-beresnak",
+   "artistId": "lollapalooza-argentina-2023:guillermo-beresnak",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "12:15",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-alternative:1315:paz-carrara",
+   "artistId": "lollapalooza-argentina-2023:paz-carrara",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-alternative:1430:guitarricadelafuente",
+   "artistId": "lollapalooza-argentina-2023:guitarricadelafuente",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-alternative:1600:dante-espinetta",
+   "artistId": "lollapalooza-argentina-2023:dante-espinetta",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-alternative:1800:the-rose",
+   "artistId": "lollapalooza-argentina-2023:the-rose",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-alternative:2000:marilina-bertoldi",
+   "artistId": "lollapalooza-argentina-2023:marilina-bertoldi",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-alternative:2215:cigarettes-after-sex",
+   "artistId": "lollapalooza-argentina-2023:cigarettes-after-sex",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:1315:panther",
+   "artistId": "lollapalooza-argentina-2023:panther",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:1415:flaca",
+   "artistId": "lollapalooza-argentina-2023:flaca",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:1530:oscu",
+   "artistId": "lollapalooza-argentina-2023:oscu",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:1630:villano-antillano",
+   "artistId": "lollapalooza-argentina-2023:villano-antillano",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:1730:young-miko",
+   "artistId": "lollapalooza-argentina-2023:young-miko",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:1845:alvaro-diaz",
+   "artistId": "lollapalooza-argentina-2023:alvaro-diaz",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "18:45",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:2000:danny-ocean",
+   "artistId": "lollapalooza-argentina-2023:danny-ocean",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:2100:john-summit",
+   "artistId": "lollapalooza-argentina-2023:john-summit",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d1:escenario-perry-s:2230:alison-wonderland",
+   "artistId": "lollapalooza-argentina-2023:alison-wonderland",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-flow:1300:florian",
+   "artistId": "lollapalooza-argentina-2023:florian",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-flow:1415:1915",
+   "artistId": "lollapalooza-argentina-2023:1915",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-flow:1545:yungblud",
+   "artistId": "lollapalooza-argentina-2023:yungblud",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-flow:1745:usted-senalemelo",
+   "artistId": "lollapalooza-argentina-2023:usted-senalemelo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-flow:1945:the-1975",
+   "artistId": "lollapalooza-argentina-2023:the-1975",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-flow:2215:twenty-one-piltos",
+   "artistId": "lollapalooza-argentina-2023:twenty-one-piltos",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "22:15",
+   "end": "23:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-samsung:1230:melanie-williams",
+   "artistId": "lollapalooza-argentina-2023:melanie-williams",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-samsung:1330:friolento",
+   "artistId": "lollapalooza-argentina-2023:friolento",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-samsung:1500:nafta",
+   "artistId": "lollapalooza-argentina-2023:nafta",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-samsung:1645:wallows",
+   "artistId": "lollapalooza-argentina-2023:wallows",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-samsung:1845:jane-s-addiction",
+   "artistId": "lollapalooza-argentina-2023:jane-s-addiction",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-samsung:2045:tame-impala",
+   "artistId": "lollapalooza-argentina-2023:tame-impala",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "20:45",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-samsung:2345:jamie-xx",
+   "artistId": "lollapalooza-argentina-2023:jamie-xx",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-alternative:1300:delfina-campos",
+   "artistId": "lollapalooza-argentina-2023:delfina-campos",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-alternative:1415:kchiporros",
+   "artistId": "lollapalooza-argentina-2023:kchiporros",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-alternative:1600:elsa-y-elmar",
+   "artistId": "lollapalooza-argentina-2023:elsa-y-elmar",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-alternative:1745:sofi-tukker",
+   "artistId": "lollapalooza-argentina-2023:sofi-tukker",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-alternative:1945:catupecu-machu",
+   "artistId": "lollapalooza-argentina-2023:catupecu-machu",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-alternative:2215:melanie-martinez",
+   "artistId": "lollapalooza-argentina-2023:melanie-martinez",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:1230:sassygirl",
+   "artistId": "lollapalooza-argentina-2023:sassygirl",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:1315:brole-carrey",
+   "artistId": "lollapalooza-argentina-2023:brole-carrey",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:1400:papichamp",
+   "artistId": "lollapalooza-argentina-2023:papichamp",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:1500:ryan-castr0",
+   "artistId": "lollapalooza-argentina-2023:ryan-castr0",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:1600:rusowsky-raplhie-choo",
+   "artistId": "lollapalooza-argentina-2023:rusowsky-raplhie-choo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:1715:nora-en-pure",
+   "artistId": "lollapalooza-argentina-2023:nora-en-pure",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:1830:mora",
+   "artistId": "lollapalooza-argentina-2023:mora",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:1945:fred-again",
+   "artistId": "lollapalooza-argentina-2023:fred-again",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:2100:purple-disco-machine",
+   "artistId": "lollapalooza-argentina-2023:purple-disco-machine",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d2:escenario-perry-s:2215:bresh",
+   "artistId": "lollapalooza-argentina-2023:bresh",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "22:15",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-flow:1200:mora-navarro",
+   "artistId": "lollapalooza-argentina-2023:mora-navarro",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-flow:1300:odd-mami",
+   "artistId": "lollapalooza-argentina-2023:odd-mami",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-flow:1415:gauchito-club",
+   "artistId": "lollapalooza-argentina-2023:gauchito-club",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-flow:1545:cami",
+   "artistId": "lollapalooza-argentina-2023:cami",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-flow:1745:diego-torres",
+   "artistId": "lollapalooza-argentina-2023:diego-torres",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-flow:1945:maria-becerra",
+   "artistId": "lollapalooza-argentina-2023:maria-becerra",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-flow:2200:billie-eilish",
+   "artistId": "lollapalooza-argentina-2023:billie-eilish",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-flow",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-samsung:1230:camilu",
+   "artistId": "lollapalooza-argentina-2023:camilu",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-samsung:1330:leon-cordero",
+   "artistId": "lollapalooza-argentina-2023:leon-cordero",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-samsung:1500:mother-mother",
+   "artistId": "lollapalooza-argentina-2023:mother-mother",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-samsung:1645:conan-gray",
+   "artistId": "lollapalooza-argentina-2023:conan-gray",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-samsung:1845:kali-uchis",
+   "artistId": "lollapalooza-argentina-2023:kali-uchis",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-samsung:2100:lil-nas-x",
+   "artistId": "lollapalooza-argentina-2023:lil-nas-x",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-samsung:2330:skrillex",
+   "artistId": "lollapalooza-argentina-2023:skrillex",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-samsung",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-alternative:1200:mia-zeta",
+   "artistId": "lollapalooza-argentina-2023:mia-zeta",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-alternative:1300:connie-isla",
+   "artistId": "lollapalooza-argentina-2023:connie-isla",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-alternative:1415:judeline",
+   "artistId": "lollapalooza-argentina-2023:judeline",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-alternative:1545:hot-milk",
+   "artistId": "lollapalooza-argentina-2023:hot-milk",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-alternative:1745:modest-mouse",
+   "artistId": "lollapalooza-argentina-2023:modest-mouse",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-alternative:1945:polo-and-pan",
+   "artistId": "lollapalooza-argentina-2023:polo-and-pan",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-alternative:2200:rise-against",
+   "artistId": "lollapalooza-argentina-2023:rise-against",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-alternative",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:1245:soui-uno",
+   "artistId": "lollapalooza-argentina-2023:soui-uno",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:1345:oh-dulceari",
+   "artistId": "lollapalooza-argentina-2023:oh-dulceari",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:1445:muerejoven",
+   "artistId": "lollapalooza-argentina-2023:muerejoven",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:1545:rojuu",
+   "artistId": "lollapalooza-argentina-2023:rojuu",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:1645:rei",
+   "artistId": "lollapalooza-argentina-2023:rei",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:1845:callejero-fino",
+   "artistId": "lollapalooza-argentina-2023:callejero-fino",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:2000:tockischa",
+   "artistId": "lollapalooza-argentina-2023:tockischa",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:2115:gorgon-city",
+   "artistId": "lollapalooza-argentina-2023:gorgon-city",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2023:d3:escenario-perry-s:2230:claptone",
+   "artistId": "lollapalooza-argentina-2023:claptone",
+   "day": 3,
+   "stageId": "lollapalooza-argentina-2023:escenario-perry-s",
+   "start": "22:30",
+   "end": "23:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
    "site": "es.rollingstone.com",
    "url": "https://es.rollingstone.com/arg-lollapalooza-argentina-2023-horarios/",
-   "title": "Lollapalooza Argentina 2023: esta es la grilla con todos los horarios del festival",
+   "title": "Lollapalooza Argentina 2023: esta es la grilla con todos los horarios del festival - Rolling Stone en Español",
    "publisher": "Rolling Stone en Español",
    "published": "2023-03-09",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "e82329c7ef5a90a87ce45e41e400230fce84de2ec2139e49118c1b658fcb1e9b",
-   "bytes": 3483
+   "sha256": "eca9a7f2f00f5db15e0ffd103d284445daf5f573bba0d4c03ed168cfc3cf4c33",
+   "bytes": 13245
   },
   "captures": [
    {
-    "page": "lineup",
+    "page": "schedule",
     "url": "https://es.rollingstone.com/arg-lollapalooza-argentina-2023-horarios/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "e82329c7ef5a90a87ce45e41e400230fce84de2ec2139e49118c1b658fcb1e9b"
+    "fetchedAt": "2026-12-09",
+    "sha256": "eca9a7f2f00f5db15e0ffd103d284445daf5f573bba0d4c03ed168cfc3cf4c33"
    }
   ]
  }

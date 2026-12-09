@@ -249,7 +249,7 @@
     "year": 2023,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-05-27",
@@ -263,7 +263,13 @@
         "2023-05-29",
         "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "VIP"
+      ],
+      "why": "The VIP row lists pop-up parties by a crew or label, not billed sets."
+    }
   },
   "movement-2024": {
     "festivalId": "movement",

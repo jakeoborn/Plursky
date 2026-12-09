@@ -1,26 +1,28 @@
 {
   "id": "tomorrowland-brasil-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "g1.globo.com",
-    "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/10/12/tomorrowland-brasil-comeca-nesta-quinta-feira-com-apresentacoes-de-tiesto-afrojack-e-martin-garrix-confira-o-line-up-completo.ghtml",
-    "title": "Tomorrowland Brasil começa nesta quinta-feira com apresentações de Tiësto, Afrojack e Martin Garrix; confira o line-up completo",
-    "publisher": "G1",
-    "published": "2023-10-12",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tomorrowlandbrazil2023/",
+    "title": "Tomorrowland Brasil 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-09-19",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "3fea9af4e6bcfff27847b7ad45153de76a1b50649f61916da73c1e338a4fae96",
-    "bytes": 4712
+    "sha256": "e9a0b5b84e8b9245b8df6d1558591eefbbb244f37f820424b1afb6f45b98bc9c",
+    "bytes": 6476
   },
   "printed": {
-    "days": {
-      "1": "12 de outubro",
-      "2": "13 de outubro",
-      "3": "14 de outubro"
-    }
+    "title": "Tomorrowland Brasil 2023",
+    "days": [
+      "12/10/2023",
+      "13/10/2023",
+      "14/10/2023"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,7 +33,7 @@
     "evidence": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/10/16/3a-edicao-do-tomorrowland-no-brasil-reune-milhares-de-pessoas-veja-os-principais-momentos.ghtml",
     "published": "2023-10-16"
   },
-  "note": "G1's timetable for the five stages, published on the opening morning; only the acts are kept, without their times. The text is the article body as Exa's search returned it. The article heads the first day \"Quarta-feira\" although 12 October 2023 was a Thursday. Friday 13 October was called off for rain, so its billings are not counted (see cancelledDays). G1's own spellings Vicotr Lou and Steve Agnello are kept as printed, since the source check needs the printed name. G1 reported afterwards that Amber Broos could not reach the site on the Thursday and Netsky played in that slot; the listing is kept as billed. b2b sets are kept as one billing each.",
+  "note": "129 sets on 5 stages (Mainstage, Tulip, Youphoria, CORE, Essence by Beck's); day headings print as dates: 12/10/2023 (41), 13/10/2023 (46), 14/10/2023 (42). The edition's dates on record are 12 and 14 Oct only: the 13/10/2023 day in this view did not take place as scheduled and its 46 sets should be dropped. Edited 2023-09-19, before the festival (it is the planned timetable, not a record of the weekend); the only 2023 version in the full Clashfinder list.",
   "cancelledDays": [
     {
       "date": "2023-10-13",
@@ -50,9 +52,13 @@
       "dropped": 46
     }
   ],
+  "spellings": {
+    "Öwnboss": "Ownboss"
+  },
   "verified": {
     "billings": 83,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 83
   },
   "stageOrder": [
     "Mainstage",

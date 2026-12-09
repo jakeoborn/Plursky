@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,217 +23,43 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bass-canyon-2023:canyon-stage",
+   "name": "Canyon Stage"
+  },
+  {
+   "id": "bass-canyon-2023:hilltop-stage",
+   "name": "Hilltop Stage"
+  },
+  {
+   "id": "bass-canyon-2023:starlight-stage",
+   "name": "Starlight Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "bass-canyon-2023:excision",
-   "name": "Excision",
-   "key": "excision",
+   "id": "bass-canyon-2023:whales",
+   "name": "WHALES",
+   "key": "whales",
    "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 3
-    }
+    "whales"
    ]
   },
   {
-   "id": "bass-canyon-2023:blaize",
-   "name": "Blaize",
-   "key": "blaize",
+   "id": "bass-canyon-2023:stoned-level",
+   "name": "STONED LEVEL",
+   "key": "stoned-level",
    "performers": [
-    "blaize"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "stoned-level"
    ]
   },
   {
-   "id": "bass-canyon-2023:buku",
-   "name": "Buku",
-   "key": "buku",
+   "id": "bass-canyon-2023:yookie",
+   "name": "Yookie",
+   "key": "yookie",
    "performers": [
-    "buku"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:champagne-drip",
-   "name": "Champagne Drip",
-   "key": "champagne-drip",
-   "performers": [
-    "champagne-drip"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:crystal-skies",
-   "name": "Crystal Skies",
-   "key": "crystal-skies",
-   "performers": [
-    "crystal-skies"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:cyclops",
-   "name": "Cyclops",
-   "key": "cyclops",
-   "performers": [
-    "cyclops"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:dog-eat-dog",
-   "name": "Dog Eat Dog",
-   "key": "dog-eat-dog",
-   "performers": [
-    "dog-eat-dog"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:fairlane",
-   "name": "Fairlane",
-   "key": "fairlane",
-   "performers": [
-    "fairlane"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:fransis-derelle",
-   "name": "Fransis Derelle",
-   "key": "fransis-derelle",
-   "performers": [
-    "fransis-derelle"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:funtcase",
-   "name": "FuntCase",
-   "key": "funtcase",
-   "performers": [
-    "funtcase"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:haliene",
-   "name": "HALIENE",
-   "key": "haliene",
-   "performers": [
-    "haliene"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:inzo",
-   "name": "INZO",
-   "key": "inzo",
-   "performers": [
-    "inzo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:kill-the-noise",
-   "name": "Kill The Noise",
-   "key": "kill-the-noise",
-   "performers": [
-    "kill-the-noise"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:trivecta",
-   "name": "Trivecta",
-   "key": "trivecta",
-   "performers": [
-    "trivecta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:louiejayxx",
-   "name": "LOUIEJAYXX",
-   "key": "louiejayxx",
-   "performers": [
-    "louiejayxx"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:point-blank",
-   "name": "Point.Blank",
-   "key": "point-blank",
-   "performers": [
-    "point-blank"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "yookie"
    ]
   },
   {
@@ -242,141 +68,39 @@
    "key": "ray-volpe",
    "performers": [
     "ray-volpe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bass-canyon-2023:riot",
-   "name": "Riot",
-   "key": "riot",
+   "id": "bass-canyon-2023:funtcase",
+   "name": "FUNTCASE",
+   "key": "funtcase",
    "performers": [
-    "riot"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "funtcase"
    ]
   },
   {
-   "id": "bass-canyon-2023:rzrkt",
-   "name": "RZRKT",
-   "key": "rzrkt",
+   "id": "bass-canyon-2023:champagne-drip",
+   "name": "Champagne Drip",
+   "key": "champagne-drip",
    "performers": [
-    "rzrkt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "champagne-drip"
    ]
   },
   {
-   "id": "bass-canyon-2023:sippy",
-   "name": "SIPPY",
-   "key": "sippy",
+   "id": "bass-canyon-2023:dog-eat-dog",
+   "name": "Dog Eat Dog",
+   "key": "dog-eat-dog",
    "performers": [
-    "sippy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dog-eat-dog"
    ]
   },
   {
-   "id": "bass-canyon-2023:sodown",
-   "name": "SoDown",
-   "key": "sodown",
+   "id": "bass-canyon-2023:kill-the-noise-b2b-trivecta",
+   "name": "KILL THE NOISE B2B Trivecta",
+   "key": "kill-the-noise-b2b-trivecta",
    "performers": [
-    "sodown"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:stoned-level",
-   "name": "Stoned Level",
-   "key": "stoned-level",
-   "performers": [
-    "stoned-level"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:subchvrge",
-   "name": "Subchvrge",
-   "key": "subchvrge",
-   "performers": [
-    "subchvrge"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:svdden-death",
-   "name": "SVDDEN DEATH",
-   "key": "svdden-death",
-   "performers": [
-    "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:the-widdler",
-   "name": "The Widdler",
-   "key": "the-widdler",
-   "performers": [
-    "the-widdler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:years-of-war",
-   "name": "Years Of War",
-   "key": "years-of-war",
-   "performers": [
-    "years-of-war"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:the-whales",
-   "name": "The Whales",
-   "key": "the-whales",
-   "performers": [
-    "the-whales"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kill-the-noise",
+    "trivecta"
    ]
   },
   {
@@ -385,24 +109,30 @@
    "key": "wooli",
    "performers": [
     "wooli"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bass-canyon-2023:yookie",
-   "name": "YOOKiE",
-   "key": "yookie",
+   "id": "bass-canyon-2023:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
    "performers": [
-    "yookie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "svdden-death"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:years-of-war",
+   "name": "Years of War",
+   "key": "years-of-war",
+   "performers": [
+    "years-of-war"
    ]
   },
   {
@@ -411,24 +141,70 @@
    "key": "yula",
    "performers": [
     "yula"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:fairlane",
+   "name": "Fairlane",
+   "key": "fairlane",
+   "performers": [
+    "fairlane"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:crystal-skies",
+   "name": "Crystal Skies",
+   "key": "crystal-skies",
+   "performers": [
+    "crystal-skies"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:haliene",
+   "name": "HALIENE",
+   "key": "haliene",
+   "performers": [
+    "haliene"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:sodown",
+   "name": "SoDown",
+   "key": "sodown",
+   "performers": [
+    "sodown"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:the-widdler",
+   "name": "The Widdler",
+   "key": "the-widdler",
+   "performers": [
+    "the-widdler"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:buku",
+   "name": "Buku",
+   "key": "buku",
+   "performers": [
+    "buku"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:inzo",
+   "name": "Inzo",
+   "key": "inzo",
+   "performers": [
+    "inzo"
    ]
   },
   {
    "id": "bass-canyon-2023:zeke-beats",
-   "name": "Zeke Beats",
+   "name": "ZEKE BEATS",
    "key": "zeke-beats",
    "performers": [
     "zeke-beats"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -437,11 +213,78 @@
    "key": "luzcid",
    "performers": [
     "luzcid"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:subchvrge",
+   "name": "Subchvrge",
+   "key": "subchvrge",
+   "performers": [
+    "subchvrge"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:blaize",
+   "name": "Blaize",
+   "key": "blaize",
+   "performers": [
+    "blaize"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:fransis-derelle",
+   "name": "Fransis Derelle",
+   "key": "fransis-derelle",
+   "performers": [
+    "fransis-derelle"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:riot",
+   "name": "Riot",
+   "key": "riot",
+   "performers": [
+    "riot"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:point-blank",
+   "name": "Point.Blank",
+   "key": "point-blank",
+   "performers": [
+    "point-blank"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:rzrkt",
+   "name": "RZRKT",
+   "key": "rzrkt",
+   "performers": [
+    "rzrkt"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:louiejayxx",
+   "name": "LOUIEJAYXX",
+   "key": "louiejayxx",
+   "performers": [
+    "louiejayxx"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:sippy",
+   "name": "Sippy",
+   "key": "sippy",
+   "performers": [
+    "sippy"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:cyclops",
+   "name": "Cyclops",
+   "key": "cyclops",
+   "performers": [
+    "cyclops"
    ]
   },
   {
@@ -450,128 +293,6 @@
    "key": "vlcn",
    "performers": [
     "vlcn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:griz",
-   "name": "GRiZ",
-   "key": "griz",
-   "performers": [
-    "griz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:alleycvt",
-   "name": "ALLEYCVT",
-   "key": "alleycvt",
-   "performers": [
-    "alleycvt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:atliens",
-   "name": "ATLiens",
-   "key": "atliens",
-   "performers": [
-    "atliens"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:automhate",
-   "name": "Automhate",
-   "key": "automhate",
-   "performers": [
-    "automhate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:bernzikial",
-   "name": "Bernzikial",
-   "key": "bernzikial",
-   "performers": [
-    "bernzikial"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:blvckjesus",
-   "name": "Blvckjesus",
-   "key": "blvckjesus",
-   "performers": [
-    "blvckjesus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:dion-timmer",
-   "name": "Dion Timmer",
-   "key": "dion-timmer",
-   "performers": [
-    "dion-timmer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:dr-ushuu",
-   "name": "Dr. Ushūu",
-   "key": "dr-ushuu",
-   "performers": [
-    "dr-ushuu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:dubscribe",
-   "name": "Dubscribe",
-   "key": "dubscribe",
-   "performers": [
-    "dubscribe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -580,24 +301,6 @@
    "key": "emorfik",
    "performers": [
     "emorfik"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:ghost-in-real-life",
-   "name": "Ghost in Real Life",
-   "key": "ghost-in-real-life",
-   "performers": [
-    "ghost-in-real-life"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -606,219 +309,6 @@
    "key": "grabbitz",
    "performers": [
     "grabbitz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:kompany",
-   "name": "Kompany",
-   "key": "kompany",
-   "performers": [
-    "kompany"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:calcium",
-   "name": "Calcium",
-   "key": "calcium",
-   "performers": [
-    "calcium"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:koven",
-   "name": "Koven",
-   "key": "koven",
-   "performers": [
-    "koven"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:liquid-stranger",
-   "name": "Liquid Stranger",
-   "key": "liquid-stranger",
-   "performers": [
-    "liquid-stranger"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:lyny",
-   "name": "LYNY",
-   "key": "lyny",
-   "performers": [
-    "lyny"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:mt-eden",
-   "name": "MT EDEN",
-   "key": "mt-eden",
-   "performers": [
-    "mt-eden"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:reaper",
-   "name": "Reaper",
-   "key": "reaper",
-   "performers": [
-    "reaper"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:rene-lavice",
-   "name": "René LaVice",
-   "key": "rene-lavice",
-   "performers": [
-    "rene-lavice"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:skellytn",
-   "name": "Skellytn",
-   "key": "skellytn",
-   "performers": [
-    "skellytn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:space-laces",
-   "name": "Space Laces",
-   "key": "space-laces",
-   "performers": [
-    "space-laces"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:sullivan-king",
-   "name": "Sullivan King",
-   "key": "sullivan-king",
-   "performers": [
-    "sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:tape-b",
-   "name": "Tape B",
-   "key": "tape-b",
-   "performers": [
-    "tape-b"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:teddy-killerz",
-   "name": "Teddy Killerz",
-   "key": "teddy-killerz",
-   "performers": [
-    "teddy-killerz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:prototypes",
-   "name": "Prototypes",
-   "key": "prototypes",
-   "performers": [
-    "prototypes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:tvboo",
-   "name": "TVBOO",
-   "key": "tvboo",
-   "performers": [
-    "tvboo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:ydg",
-   "name": "YDG",
-   "key": "ydg",
-   "performers": [
-    "ydg"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -827,11 +317,135 @@
    "key": "zingara",
    "performers": [
     "zingara"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:tvboo",
+   "name": "TVBOO",
+   "key": "tvboo",
+   "performers": [
+    "tvboo"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:kompany-b2b-calcium",
+   "name": "Kompany B2B Calcium",
+   "key": "kompany-b2b-calcium",
+   "performers": [
+    "kompany",
+    "calcium"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:dion-timmer",
+   "name": "DION TIMMER",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:space-laces",
+   "name": "SPACE LACES",
+   "key": "space-laces",
+   "performers": [
+    "space-laces"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:griz",
+   "name": "GRiZ",
+   "key": "griz",
+   "performers": [
+    "griz"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:skellytn",
+   "name": "Skellytn",
+   "key": "skellytn",
+   "performers": [
+    "skellytn"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:rene-lavice",
+   "name": "René LaVice",
+   "key": "rene-lavice",
+   "performers": [
+    "rene-lavice"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:mt-eden-presents-dnb-set",
+   "name": "Mt. Eden presents: DnB Set",
+   "key": "mt-eden-presents-dnb-set",
+   "performers": [
+    "mt-eden-presents-dnb-set"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:teddy-killerz",
+   "name": "Teddy Killerz",
+   "key": "teddy-killerz",
+   "performers": [
+    "teddy-killerz"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:the-prototypes",
+   "name": "The Prototypes",
+   "key": "the-prototypes",
+   "performers": [
+    "the-prototypes"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:reaper",
+   "name": "REAPER",
+   "key": "reaper",
+   "performers": [
+    "reaper"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:koven",
+   "name": "Koven",
+   "key": "koven",
+   "performers": [
+    "koven"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:kompany-presents-dnb-set",
+   "name": "Kompany presents: DnB Set",
+   "key": "kompany-presents-dnb-set",
+   "performers": [
+    "kompany-presents-dnb-set"
    ]
   },
   {
@@ -840,362 +454,95 @@
    "key": "pendulum",
    "performers": [
     "pendulum"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "bass-canyon-2023:black-tiger-sex-machine",
-   "name": "Black Tiger Sex Machine",
-   "key": "black-tiger-sex-machine",
+   "id": "bass-canyon-2023:blvckjesus",
+   "name": "BLVCKJESUS",
+   "key": "blvckjesus",
    "performers": [
-    "black-tiger-sex-machine"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "blvckjesus"
    ]
   },
   {
-   "id": "bass-canyon-2023:boogie-t",
-   "name": "Boogie T",
-   "key": "boogie-t",
+   "id": "bass-canyon-2023:ghost-in-real-life",
+   "name": "Ghost in Real Life",
+   "key": "ghost-in-real-life",
    "performers": [
-    "boogie-t"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ghost-in-real-life"
    ]
   },
   {
-   "id": "bass-canyon-2023:dirt-monkey",
-   "name": "Dirt Monkey",
-   "key": "dirt-monkey",
+   "id": "bass-canyon-2023:alleycvt",
+   "name": "Alleycvt",
+   "key": "alleycvt",
    "performers": [
-    "dirt-monkey"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "alleycvt"
    ]
   },
   {
-   "id": "bass-canyon-2023:darksiderz",
-   "name": "Darksiderz",
-   "key": "darksiderz",
+   "id": "bass-canyon-2023:tape-b",
+   "name": "Tape B",
+   "key": "tape-b",
    "performers": [
-    "darksiderz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "tape-b"
    ]
   },
   {
-   "id": "bass-canyon-2023:diamond-dallas-tex",
-   "name": "Diamond Dallas Tex",
-   "key": "diamond-dallas-tex",
+   "id": "bass-canyon-2023:automhate",
+   "name": "Automhate",
+   "key": "automhate",
    "performers": [
-    "diamond-dallas-tex"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "automhate"
    ]
   },
   {
-   "id": "bass-canyon-2023:hol",
-   "name": "HOL!",
-   "key": "hol",
+   "id": "bass-canyon-2023:dubscribe",
+   "name": "Dubscribe",
+   "key": "dubscribe",
    "performers": [
-    "hol"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dubscribe"
    ]
   },
   {
-   "id": "bass-canyon-2023:hukae",
-   "name": "Hukae",
-   "key": "hukae",
+   "id": "bass-canyon-2023:ydg",
+   "name": "YDG",
+   "key": "ydg",
    "performers": [
-    "hukae"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ydg"
    ]
   },
   {
-   "id": "bass-canyon-2023:jeanie",
-   "name": "JEANIE",
-   "key": "jeanie",
+   "id": "bass-canyon-2023:bernzikial",
+   "name": "BERNZIKIAL",
+   "key": "bernzikial",
    "performers": [
-    "jeanie"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "bernzikial"
    ]
   },
   {
-   "id": "bass-canyon-2023:jon-casey",
-   "name": "Jon Casey",
-   "key": "jon-casey",
+   "id": "bass-canyon-2023:dr-ushuu",
+   "name": "Dr. Ushūu",
+   "key": "dr-ushuu",
    "performers": [
-    "jon-casey"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dr-ushuu"
    ]
   },
   {
-   "id": "bass-canyon-2023:knife-party",
-   "name": "Knife Party",
-   "key": "knife-party",
+   "id": "bass-canyon-2023:lyny",
+   "name": "LYNY",
+   "key": "lyny",
    "performers": [
-    "knife-party"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "lyny"
    ]
   },
   {
-   "id": "bass-canyon-2023:layz",
-   "name": "LAYZ",
-   "key": "layz",
+   "id": "bass-canyon-2023:vastive-b2b-kliptic",
+   "name": "Vastive B2B Kliptic",
+   "key": "vastive-b2b-kliptic",
    "performers": [
-    "layz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:level-up",
-   "name": "Level Up",
-   "key": "level-up",
-   "performers": [
-    "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:lil-texas",
-   "name": "Lil Texas",
-   "key": "lil-texas",
-   "performers": [
-    "lil-texas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:link",
-   "name": "Link",
-   "key": "link",
-   "performers": [
-    "link"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:mikesh-ft",
-   "name": "MIKESH!FT",
-   "key": "mikesh-ft",
-   "performers": [
-    "mikesh-ft"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:moksi",
-   "name": "Moksi",
-   "key": "moksi",
-   "performers": [
-    "moksi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:muerte",
-   "name": "Muerte",
-   "key": "muerte",
-   "performers": [
-    "muerte"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:mythm",
-   "name": "MYTHM",
-   "key": "mythm",
-   "performers": [
-    "mythm"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:partywithray",
-   "name": "partywithray",
-   "key": "partywithray",
-   "performers": [
-    "partywithray"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:drinkurwater",
-   "name": "DRINKURWATER",
-   "key": "drinkurwater",
-   "performers": [
-    "drinkurwater"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:sisto",
-   "name": "SISTO",
-   "key": "sisto",
-   "performers": [
-    "sisto"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:smith",
-   "name": "smith.",
-   "key": "smith",
-   "performers": [
-    "smith"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:stooki-sound",
-   "name": "Stooki Sound",
-   "key": "stooki-sound",
-   "performers": [
-    "stooki-sound"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:stumpi",
-   "name": "Stumpi",
-   "key": "stumpi",
-   "performers": [
-    "stumpi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:um",
-   "name": "Um..",
-   "key": "um",
-   "performers": [
-    "um"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:vastive",
-   "name": "Vastive",
-   "key": "vastive",
-   "performers": [
-    "vastive"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bass-canyon-2023:kliptic",
-   "name": "Kliptic",
-   "key": "kliptic",
-   "performers": [
+    "vastive",
     "kliptic"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -1204,11 +551,135 @@
    "key": "versa",
    "performers": [
     "versa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:layz",
+   "name": "Layz",
+   "key": "layz",
+   "performers": [
+    "layz"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:hol",
+   "name": "HOL!",
+   "key": "hol",
+   "performers": [
+    "hol"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:knife-party-presents-sunset-set",
+   "name": "Knife Party presents: Sunset Set",
+   "key": "knife-party-presents-sunset-set",
+   "performers": [
+    "knife-party-presents-sunset-set"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:excision-presents-detox-set",
+   "name": "Excision presents: Detox Set",
+   "key": "excision-presents-detox-set",
+   "performers": [
+    "excision-presents-detox-set"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:boogie-t-b2b-dirt-monkey",
+   "name": "Boogie T B2B Dirt Monkey",
+   "key": "boogie-t-b2b-dirt-monkey",
+   "performers": [
+    "boogie-t",
+    "dirt-monkey"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:partywithray",
+   "name": "partywithray",
+   "key": "partywithray",
+   "performers": [
+    "partywithray"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:diamond-dallas-tex",
+   "name": "Diamond Dallas Tex",
+   "key": "diamond-dallas-tex",
+   "performers": [
+    "diamond-dallas-tex"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:stooki-sound",
+   "name": "Stooki Sound",
+   "key": "stooki-sound",
+   "performers": [
+    "stooki-sound"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:jon-casey",
+   "name": "Jon Casey",
+   "key": "jon-casey",
+   "performers": [
+    "jon-casey"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:link",
+   "name": "Link",
+   "key": "link",
+   "performers": [
+    "link"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:darksiderz",
+   "name": "Darksiderz",
+   "key": "darksiderz",
+   "performers": [
+    "darksiderz"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:lil-texas",
+   "name": "Lil Texas",
+   "key": "lil-texas",
+   "performers": [
+    "lil-texas"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:stumpi",
+   "name": "STUMPI",
+   "key": "stumpi",
+   "performers": [
+    "stumpi"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:moksi",
+   "name": "Moksi",
+   "key": "moksi",
+   "performers": [
+    "moksi"
    ]
   },
   {
@@ -1217,36 +688,824 @@
    "key": "lady-faith",
    "performers": [
     "lady-faith"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:mikesh-ft",
+   "name": "Mikesh!ft",
+   "key": "mikesh-ft",
+   "performers": [
+    "mikesh-ft"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:mythm",
+   "name": "MYTHM",
+   "key": "mythm",
+   "performers": [
+    "mythm"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:smith",
+   "name": "SMITH",
+   "key": "smith",
+   "performers": [
+    "smith"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:um",
+   "name": "um..",
+   "key": "um",
+   "performers": [
+    "um"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:hukae",
+   "name": "Hukae",
+   "key": "hukae",
+   "performers": [
+    "hukae"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:muerte",
+   "name": "MUERTE",
+   "key": "muerte",
+   "performers": [
+    "muerte"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:sisto",
+   "name": "SISTO",
+   "key": "sisto",
+   "performers": [
+    "sisto"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:jeanie",
+   "name": "JEANIE",
+   "key": "jeanie",
+   "performers": [
+    "jeanie"
+   ]
+  },
+  {
+   "id": "bass-canyon-2023:drinkurwater",
+   "name": "Drinkurwater",
+   "key": "drinkurwater",
+   "performers": [
+    "drinkurwater"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:1500:whales",
+   "artistId": "bass-canyon-2023:whales",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "15:00",
+   "end": "15:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:1550:stoned-level",
+   "artistId": "bass-canyon-2023:stoned-level",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "15:50",
+   "end": "16:35"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:1635:yookie",
+   "artistId": "bass-canyon-2023:yookie",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "16:35",
+   "end": "17:20"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:1720:ray-volpe",
+   "artistId": "bass-canyon-2023:ray-volpe",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "17:20",
+   "end": "18:10"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:1810:funtcase",
+   "artistId": "bass-canyon-2023:funtcase",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "18:10",
+   "end": "19:00"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:1900:champagne-drip",
+   "artistId": "bass-canyon-2023:champagne-drip",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "19:00",
+   "end": "19:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:1950:dog-eat-dog",
+   "artistId": "bass-canyon-2023:dog-eat-dog",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "19:50",
+   "end": "20:40"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:2040:kill-the-noise-b2b-trivecta",
+   "artistId": "bass-canyon-2023:kill-the-noise-b2b-trivecta",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "20:40",
+   "end": "21:30"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:2130:wooli",
+   "artistId": "bass-canyon-2023:wooli",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:2230:svdden-death",
+   "artistId": "bass-canyon-2023:svdden-death",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "22:30",
+   "end": "23:40"
+  },
+  {
+   "id": "bass-canyon-2023:d1:canyon-stage:2340:excision",
+   "artistId": "bass-canyon-2023:excision",
+   "day": 1,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "23:40",
+   "end": "00:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:1500:years-of-war",
+   "artistId": "bass-canyon-2023:years-of-war",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:1600:yula",
+   "artistId": "bass-canyon-2023:yula",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:1645:fairlane",
+   "artistId": "bass-canyon-2023:fairlane",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:1730:crystal-skies",
+   "artistId": "bass-canyon-2023:crystal-skies",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "17:30",
+   "end": "18:20"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:1820:haliene",
+   "artistId": "bass-canyon-2023:haliene",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "18:20",
+   "end": "19:10"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:1910:sodown",
+   "artistId": "bass-canyon-2023:sodown",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "19:10",
+   "end": "20:00"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:2000:the-widdler",
+   "artistId": "bass-canyon-2023:the-widdler",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "20:00",
+   "end": "20:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:2050:buku",
+   "artistId": "bass-canyon-2023:buku",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:2150:inzo",
+   "artistId": "bass-canyon-2023:inzo",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:2250:zeke-beats",
+   "artistId": "bass-canyon-2023:zeke-beats",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:hilltop-stage:2350:luzcid",
+   "artistId": "bass-canyon-2023:luzcid",
+   "day": 1,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "23:50",
+   "end": "01:00"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:1500:subchvrge",
+   "artistId": "bass-canyon-2023:subchvrge",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "15:00",
+   "end": "15:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:1550:blaize",
+   "artistId": "bass-canyon-2023:blaize",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "15:50",
+   "end": "16:40"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:1640:fransis-derelle",
+   "artistId": "bass-canyon-2023:fransis-derelle",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "16:40",
+   "end": "17:30"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:1730:riot",
+   "artistId": "bass-canyon-2023:riot",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "17:30",
+   "end": "18:20"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:1820:point-blank",
+   "artistId": "bass-canyon-2023:point-blank",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "18:20",
+   "end": "19:10"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:1910:rzrkt",
+   "artistId": "bass-canyon-2023:rzrkt",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "19:10",
+   "end": "20:00"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:2000:louiejayxx",
+   "artistId": "bass-canyon-2023:louiejayxx",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "20:00",
+   "end": "20:50"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:2050:sippy",
+   "artistId": "bass-canyon-2023:sippy",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "20:50",
+   "end": "21:40"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:2140:cyclops",
+   "artistId": "bass-canyon-2023:cyclops",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "21:40",
+   "end": "22:30"
+  },
+  {
+   "id": "bass-canyon-2023:d1:starlight-stage:2230:vlcn",
+   "artistId": "bass-canyon-2023:vlcn",
+   "day": 1,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "22:30",
+   "end": "23:40"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:1500:emorfik",
+   "artistId": "bass-canyon-2023:emorfik",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "15:00",
+   "end": "15:50"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:1550:grabbitz",
+   "artistId": "bass-canyon-2023:grabbitz",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "15:50",
+   "end": "16:40"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:1640:zingara",
+   "artistId": "bass-canyon-2023:zingara",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "16:40",
+   "end": "17:30"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:1730:tvboo",
+   "artistId": "bass-canyon-2023:tvboo",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "17:30",
+   "end": "18:20"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:1820:kompany-b2b-calcium",
+   "artistId": "bass-canyon-2023:kompany-b2b-calcium",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "18:20",
+   "end": "19:10"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:1910:dion-timmer",
+   "artistId": "bass-canyon-2023:dion-timmer",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "19:10",
+   "end": "20:00"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:2000:space-laces",
+   "artistId": "bass-canyon-2023:space-laces",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "20:00",
+   "end": "20:50"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:2050:atliens",
+   "artistId": "bass-canyon-2023:atliens",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "20:50",
+   "end": "21:45"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:2145:sullivan-king",
+   "artistId": "bass-canyon-2023:sullivan-king",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "21:45",
+   "end": "22:40"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:2240:liquid-stranger",
+   "artistId": "bass-canyon-2023:liquid-stranger",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "22:40",
+   "end": "23:50"
+  },
+  {
+   "id": "bass-canyon-2023:d2:canyon-stage:2350:griz",
+   "artistId": "bass-canyon-2023:griz",
+   "day": 2,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "23:50",
+   "end": "01:00"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:1500:skellytn",
+   "artistId": "bass-canyon-2023:skellytn",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "15:00",
+   "end": "16:05"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:1605:rene-lavice",
+   "artistId": "bass-canyon-2023:rene-lavice",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "16:05",
+   "end": "17:10"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:1710:mt-eden-presents-dnb-set",
+   "artistId": "bass-canyon-2023:mt-eden-presents-dnb-set",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "17:10",
+   "end": "18:15"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:1815:teddy-killerz",
+   "artistId": "bass-canyon-2023:teddy-killerz",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "18:15",
+   "end": "19:20"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:1920:the-prototypes",
+   "artistId": "bass-canyon-2023:the-prototypes",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "19:20",
+   "end": "20:25"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:2025:reaper",
+   "artistId": "bass-canyon-2023:reaper",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "20:25",
+   "end": "21:30"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:2130:koven",
+   "artistId": "bass-canyon-2023:koven",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "21:30",
+   "end": "22:40"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:2240:kompany-presents-dnb-set",
+   "artistId": "bass-canyon-2023:kompany-presents-dnb-set",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "22:40",
+   "end": "23:50"
+  },
+  {
+   "id": "bass-canyon-2023:d2:hilltop-stage:2350:pendulum",
+   "artistId": "bass-canyon-2023:pendulum",
+   "day": 2,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "23:50",
+   "end": "01:00"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:1500:blvckjesus",
+   "artistId": "bass-canyon-2023:blvckjesus",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "15:00",
+   "end": "15:50"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:1550:ghost-in-real-life",
+   "artistId": "bass-canyon-2023:ghost-in-real-life",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "15:50",
+   "end": "16:40"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:1640:alleycvt",
+   "artistId": "bass-canyon-2023:alleycvt",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "16:40",
+   "end": "17:30"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:1730:tape-b",
+   "artistId": "bass-canyon-2023:tape-b",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "17:30",
+   "end": "18:20"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:1820:automhate",
+   "artistId": "bass-canyon-2023:automhate",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "18:20",
+   "end": "19:10"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:1910:dubscribe",
+   "artistId": "bass-canyon-2023:dubscribe",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "19:10",
+   "end": "20:00"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:2000:ydg",
+   "artistId": "bass-canyon-2023:ydg",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "20:00",
+   "end": "20:50"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:2050:bernzikial",
+   "artistId": "bass-canyon-2023:bernzikial",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "20:50",
+   "end": "21:40"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:2140:dr-ushuu",
+   "artistId": "bass-canyon-2023:dr-ushuu",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "21:40",
+   "end": "22:30"
+  },
+  {
+   "id": "bass-canyon-2023:d2:starlight-stage:2230:lyny",
+   "artistId": "bass-canyon-2023:lyny",
+   "day": 2,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "22:30",
+   "end": "23:40"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:1500:vastive-b2b-kliptic",
+   "artistId": "bass-canyon-2023:vastive-b2b-kliptic",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "15:00",
+   "end": "15:50"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:1550:versa",
+   "artistId": "bass-canyon-2023:versa",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "15:50",
+   "end": "16:40"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:1640:layz",
+   "artistId": "bass-canyon-2023:layz",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "16:40",
+   "end": "17:30"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:1730:hol",
+   "artistId": "bass-canyon-2023:hol",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "17:30",
+   "end": "18:20"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:1820:level-up",
+   "artistId": "bass-canyon-2023:level-up",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "18:20",
+   "end": "19:10"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:1910:knife-party-presents-sunset-set",
+   "artistId": "bass-canyon-2023:knife-party-presents-sunset-set",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "19:10",
+   "end": "20:00"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:2000:excision-presents-detox-set",
+   "artistId": "bass-canyon-2023:excision-presents-detox-set",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "20:00",
+   "end": "20:50"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:2050:boogie-t-b2b-dirt-monkey",
+   "artistId": "bass-canyon-2023:boogie-t-b2b-dirt-monkey",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "20:50",
+   "end": "21:40"
+  },
+  {
+   "id": "bass-canyon-2023:d3:canyon-stage:2140:black-tiger-sex-machine",
+   "artistId": "bass-canyon-2023:black-tiger-sex-machine",
+   "day": 3,
+   "stageId": "bass-canyon-2023:canyon-stage",
+   "start": "21:40",
+   "end": "22:50"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:1500:partywithray",
+   "artistId": "bass-canyon-2023:partywithray",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:1600:diamond-dallas-tex",
+   "artistId": "bass-canyon-2023:diamond-dallas-tex",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:1650:stooki-sound",
+   "artistId": "bass-canyon-2023:stooki-sound",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "16:50",
+   "end": "17:40"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:1740:jon-casey",
+   "artistId": "bass-canyon-2023:jon-casey",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "17:40",
+   "end": "18:30"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:1830:link",
+   "artistId": "bass-canyon-2023:link",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "18:30",
+   "end": "19:20"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:1920:darksiderz",
+   "artistId": "bass-canyon-2023:darksiderz",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "19:20",
+   "end": "20:10"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:2010:lil-texas",
+   "artistId": "bass-canyon-2023:lil-texas",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "20:10",
+   "end": "21:00"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:2100:stumpi",
+   "artistId": "bass-canyon-2023:stumpi",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "21:00",
+   "end": "21:50"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:2150:moksi",
+   "artistId": "bass-canyon-2023:moksi",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "21:50",
+   "end": "22:40"
+  },
+  {
+   "id": "bass-canyon-2023:d3:hilltop-stage:2240:lady-faith",
+   "artistId": "bass-canyon-2023:lady-faith",
+   "day": 3,
+   "stageId": "bass-canyon-2023:hilltop-stage",
+   "start": "22:40",
+   "end": "23:50"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:1500:mikesh-ft",
+   "artistId": "bass-canyon-2023:mikesh-ft",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "15:00",
+   "end": "15:50"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:1550:mythm",
+   "artistId": "bass-canyon-2023:mythm",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "15:50",
+   "end": "16:40"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:1640:smith",
+   "artistId": "bass-canyon-2023:smith",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "16:40",
+   "end": "17:30"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:1730:um",
+   "artistId": "bass-canyon-2023:um",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "17:30",
+   "end": "18:20"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:1820:hukae",
+   "artistId": "bass-canyon-2023:hukae",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "18:20",
+   "end": "19:10"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:1910:muerte",
+   "artistId": "bass-canyon-2023:muerte",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "19:10",
+   "end": "20:00"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:2000:sisto",
+   "artistId": "bass-canyon-2023:sisto",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "20:00",
+   "end": "20:50"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:2050:jeanie",
+   "artistId": "bass-canyon-2023:jeanie",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "20:50",
+   "end": "21:40"
+  },
+  {
+   "id": "bass-canyon-2023:d3:starlight-stage:2140:drinkurwater",
+   "artistId": "bass-canyon-2023:drinkurwater",
+   "day": 3,
+   "stageId": "bass-canyon-2023:starlight-stage",
+   "start": "21:40",
+   "end": "22:50"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/bass-canyon-2023",
-   "title": "Bass Canyon 2023 Lineup - Aug 18 - 20, 2023",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/bass-canyon-2023",
+   "title": "Bass Canyon 2023 Set Times & Lineup — August 18 - 20, 2023 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "a4b5dcefea07c3655603c8fbb4b1e325c486a0de3d590ee958d5211615b4d7e1",
-   "bytes": 1648
+   "sha256": "57db67d4b8025c9251e6c3374c1c3dac76cf0d68348b3443badfafc7ae969026",
+   "bytes": 42051
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/bass-canyon-2023",
-    "fetchedAt": "2026-12-02",
-    "sha256": "a4b5dcefea07c3655603c8fbb4b1e325c486a0de3d590ee958d5211615b4d7e1"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/bass-canyon-2023",
+    "fetchedAt": "2026-12-09",
+    "sha256": "57db67d4b8025c9251e6c3374c1c3dac76cf0d68348b3443badfafc7ae969026"
    }
   ]
  }

@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "Europe/Vienna",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,519 +23,43 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "electric-love-2023:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "electric-love-2023:heineken-starclub",
+   "name": "Heineken Starclub"
+  },
+  {
+   "id": "electric-love-2023:shutdown-stage",
+   "name": "Shutdown Stage"
+  },
+  {
+   "id": "electric-love-2023:hard-dance-factory",
+   "name": "Hard Dance Factory"
+  },
+  {
+   "id": "electric-love-2023:club-circus",
+   "name": "Club Circus"
+  },
+  {
+   "id": "electric-love-2023:blueboxx-90s-roller-disco",
+   "name": "Blueboxx 90s Roller Disco"
+  },
+  {
+   "id": "electric-love-2023:biergarten",
+   "name": "Biergarten"
+  }
+ ],
  "artists": [
   {
-   "id": "electric-love-2023:abstrakt",
-   "name": "Abstrakt",
-   "key": "abstrakt",
-   "performers": [
-    "abstrakt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:angerfist",
-   "name": "Angerfist",
-   "key": "angerfist",
-   "performers": [
-    "angerfist"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:soulblast",
-   "name": "Soulblast",
-   "key": "soulblast",
-   "performers": [
-    "soulblast"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:yung-hurn",
-   "name": "Yung Hurn",
-   "key": "yung-hurn",
-   "performers": [
-    "yung-hurn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:will-sparks",
-   "name": "Will Sparks",
-   "key": "will-sparks",
-   "performers": [
-    "will-sparks"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:lost-frequencies",
-   "name": "Lost Frequencies",
-   "key": "lost-frequencies",
-   "performers": [
-    "lost-frequencies"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:kshmr",
-   "name": "KSHMR",
-   "key": "kshmr",
-   "performers": [
-    "kshmr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:hardwell",
-   "name": "Hardwell",
-   "key": "hardwell",
-   "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:brutalismus-3000",
-   "name": "Brutalismus 3000",
-   "key": "brutalismus-3000",
-   "performers": [
-    "brutalismus-3000"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:gunz-for-hire",
-   "name": "Gunz for Hire",
-   "key": "gunz-for-hire",
-   "performers": [
-    "gunz-for-hire"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:wolfram",
-   "name": "Wolfram",
-   "key": "wolfram",
-   "performers": [
-    "wolfram"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:james-hype",
-   "name": "James Hype",
-   "key": "james-hype",
-   "performers": [
-    "james-hype"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:070-shake",
-   "name": "070 Shake",
-   "key": "070-shake",
-   "performers": [
-    "070-shake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:southstar",
-   "name": "southstar",
-   "key": "southstar",
-   "performers": [
-    "southstar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:david-puentez",
-   "name": "David Puentez",
-   "key": "david-puentez",
-   "performers": [
-    "david-puentez"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:d-sturb",
-   "name": "D-Sturb",
-   "key": "d-sturb",
-   "performers": [
-    "d-sturb"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:imperatorz",
-   "name": "Imperatorz",
-   "key": "imperatorz",
-   "performers": [
-    "imperatorz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:mc-dl",
-   "name": "MC DL",
-   "key": "mc-dl",
-   "performers": [
-    "mc-dl"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:cryex",
-   "name": "Cryex",
-   "key": "cryex",
-   "performers": [
-    "cryex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:mc-robs",
-   "name": "MC Robs",
-   "key": "mc-robs",
-   "performers": [
-    "mc-robs"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:lady-dammage",
-   "name": "Lady Dammage",
-   "key": "lady-dammage",
-   "performers": [
-    "lady-dammage"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:mandy",
-   "name": "MANDY",
-   "key": "mandy",
-   "performers": [
-    "mandy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:mausio",
-   "name": "Mausio",
-   "key": "mausio",
-   "performers": [
-    "mausio"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:da-tweekaz",
-   "name": "Da Tweekaz",
-   "key": "da-tweekaz",
-   "performers": [
-    "da-tweekaz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
    "id": "electric-love-2023:lovra",
-   "name": "LOVRA",
+   "name": "Lovra",
    "key": "lovra",
    "performers": [
     "lovra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:adjuzt",
-   "name": "Adjuzt",
-   "key": "adjuzt",
-   "performers": [
-    "adjuzt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:outsiders",
-   "name": "Outsiders",
-   "key": "outsiders",
-   "performers": [
-    "outsiders"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:rejecta",
-   "name": "Rejecta",
-   "key": "rejecta",
-   "performers": [
-    "rejecta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:ski-aggu",
-   "name": "Ski Aggu",
-   "key": "ski-aggu",
-   "performers": [
-    "ski-aggu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:dj-stardust",
-   "name": "DJ Stardust",
-   "key": "dj-stardust",
-   "performers": [
-    "dj-stardust"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:nico-roschnai",
-   "name": "Nico Roschnai",
-   "key": "nico-roschnai",
-   "performers": [
-    "nico-roschnai"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:bitschu-batschu",
-   "name": "Bitschu Batschu",
-   "key": "bitschu-batschu",
-   "performers": [
-    "bitschu-batschu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:scale",
-   "name": "Scale",
-   "key": "scale",
-   "performers": [
-    "scale"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:anodyze",
-   "name": "Anodyze",
-   "key": "anodyze",
-   "performers": [
-    "anodyze"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:mutex",
-   "name": "Mutex",
-   "key": "mutex",
-   "performers": [
-    "mutex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:dropixx",
-   "name": "Dropixx",
-   "key": "dropixx",
-   "performers": [
-    "dropixx"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:lumex",
-   "name": "Lumex",
-   "key": "lumex",
-   "performers": [
-    "lumex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:sickmode",
-   "name": "Sickmode",
-   "key": "sickmode",
-   "performers": [
-    "sickmode"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:ownboss",
-   "name": "Öwnboss",
-   "key": "ownboss",
-   "performers": [
-    "ownboss"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -544,127 +68,30 @@
    "key": "rene-rodrigezz",
    "performers": [
     "rene-rodrigezz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "electric-love-2023:ragemode",
-   "name": "Ragemode",
-   "key": "ragemode",
+   "id": "electric-love-2023:david-puentez",
+   "name": "David Puentez",
+   "key": "david-puentez",
    "performers": [
-    "ragemode"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "david-puentez"
    ]
   },
   {
-   "id": "electric-love-2023:rudy-mc",
-   "name": "Rudy MC",
-   "key": "rudy-mc",
+   "id": "electric-love-2023:ownboss",
+   "name": "Öwnboss",
+   "key": "ownboss",
    "performers": [
-    "rudy-mc"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ownboss"
    ]
   },
   {
-   "id": "electric-love-2023:dj-selecta",
-   "name": "DJ Selecta",
-   "key": "dj-selecta",
+   "id": "electric-love-2023:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
    "performers": [
-    "dj-selecta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:valentiano-sanchez",
-   "name": "Valentiano Sanchez",
-   "key": "valentiano-sanchez",
-   "performers": [
-    "valentiano-sanchez"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:chris-armada",
-   "name": "Chris Armada",
-   "key": "chris-armada",
-   "performers": [
-    "chris-armada"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:major-conspiracy",
-   "name": "Major Conspiracy",
-   "key": "major-conspiracy",
-   "performers": [
-    "major-conspiracy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:mc-apster",
-   "name": "MC Apster",
-   "key": "mc-apster",
-   "performers": [
-    "mc-apster"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:ran-d",
-   "name": "Ran-D",
-   "key": "ran-d",
-   "performers": [
-    "ran-d"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "lost-frequencies"
    ]
   },
   {
@@ -673,11 +100,38 @@
    "key": "felice",
    "performers": [
     "felice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "electric-love-2023:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ]
+  },
+  {
+   "id": "electric-love-2023:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ]
+  },
+  {
+   "id": "electric-love-2023:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ]
+  },
+  {
+   "id": "electric-love-2023:will-sparks",
+   "name": "Will Sparks",
+   "key": "will-sparks",
+   "performers": [
+    "will-sparks"
    ]
   },
   {
@@ -686,482 +140,70 @@
    "key": "wesh",
    "performers": [
     "wesh"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "electric-love-2023:alok",
-   "name": "Alok",
-   "key": "alok",
+   "id": "electric-love-2023:dj-stardust",
+   "name": "DJ Stardust",
+   "key": "dj-stardust",
    "performers": [
-    "alok"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-stardust"
    ]
   },
   {
-   "id": "electric-love-2023:atliens",
-   "name": "ATLiens",
-   "key": "atliens",
+   "id": "electric-love-2023:nico-roschnai",
+   "name": "Nico Roschnai",
+   "key": "nico-roschnai",
    "performers": [
-    "atliens"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "nico-roschnai"
    ]
   },
   {
-   "id": "electric-love-2023:mutilator",
-   "name": "Mutilator",
-   "key": "mutilator",
+   "id": "electric-love-2023:chris-armada",
+   "name": "Chris Armada",
+   "key": "chris-armada",
    "performers": [
-    "mutilator"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chris-armada"
    ]
   },
   {
-   "id": "electric-love-2023:gravedgr",
-   "name": "GRAVEDGR",
-   "key": "gravedgr",
+   "id": "electric-love-2023:valentiano-sanchez",
+   "name": "Valentiano Sanchez",
+   "key": "valentiano-sanchez",
    "performers": [
-    "gravedgr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "valentiano-sanchez"
    ]
   },
   {
-   "id": "electric-love-2023:tnt-aka-technoboy-n-tuneboy",
-   "name": "TNT aka Technoboy 'n' Tuneboy",
-   "key": "tnt-aka-technoboy-n-tuneboy",
+   "id": "electric-love-2023:rudy-mc",
+   "name": "Rudy MC",
+   "key": "rudy-mc",
    "performers": [
-    "tnt-aka-technoboy-n-tuneboy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "rudy-mc"
    ]
   },
   {
-   "id": "electric-love-2023:neelix",
-   "name": "Neelix",
-   "key": "neelix",
+   "id": "electric-love-2023:powerhour-by-dj-selecta",
+   "name": "Powerhour by DJ Selecta",
+   "key": "powerhour-by-dj-selecta",
    "performers": [
-    "neelix"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "powerhour-by-dj-selecta"
    ]
   },
   {
-   "id": "electric-love-2023:timmy-trumpet",
-   "name": "Timmy Trumpet",
-   "key": "timmy-trumpet",
+   "id": "electric-love-2023:abstrakt",
+   "name": "Abstrakt",
+   "key": "abstrakt",
    "performers": [
-    "timmy-trumpet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "abstrakt"
    ]
   },
   {
-   "id": "electric-love-2023:sub-zero-project",
-   "name": "Sub Zero Project",
-   "key": "sub-zero-project",
+   "id": "electric-love-2023:ragemode",
+   "name": "Ragemode",
+   "key": "ragemode",
    "performers": [
-    "sub-zero-project"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:alle-farben",
-   "name": "Alle Farben",
-   "key": "alle-farben",
-   "performers": [
-    "alle-farben"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:w-and-w",
-   "name": "W&W",
-   "key": "w-and-w",
-   "performers": [
-    "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:kayzo",
-   "name": "Kayzo",
-   "key": "kayzo",
-   "performers": [
-    "kayzo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:robin-schulz",
-   "name": "Robin Schulz",
-   "key": "robin-schulz",
-   "performers": [
-    "robin-schulz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:the-purge",
-   "name": "The Purge",
-   "key": "the-purge",
-   "performers": [
-    "the-purge"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:dimitri-k",
-   "name": "Dimitri K",
-   "key": "dimitri-k",
-   "performers": [
-    "dimitri-k"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:holy-goof",
-   "name": "Holy Goof",
-   "key": "holy-goof",
-   "performers": [
-    "holy-goof"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:villain-mc",
-   "name": "Villain (MC)",
-   "key": "villain-mc",
-   "performers": [
-    "villain-mc"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:habstrakt",
-   "name": "Habstrakt",
-   "key": "habstrakt",
-   "performers": [
-    "habstrakt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:angernoizer",
-   "name": "Angernoizer",
-   "key": "angernoizer",
-   "performers": [
-    "angernoizer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:maddix",
-   "name": "Maddix",
-   "key": "maddix",
-   "performers": [
-    "maddix"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:imanbek",
-   "name": "Imanbek",
-   "key": "imanbek",
-   "performers": [
-    "imanbek"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:primeshock",
-   "name": "Primeshock",
-   "key": "primeshock",
-   "performers": [
-    "primeshock"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:miksu",
-   "name": "Miksu",
-   "key": "miksu",
-   "performers": [
-    "miksu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:macloud",
-   "name": "Macloud",
-   "key": "macloud",
-   "performers": [
-    "macloud"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:dan-lee",
-   "name": "Dan Lee",
-   "key": "dan-lee",
-   "performers": [
-    "dan-lee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:headhunterz",
-   "name": "Headhunterz",
-   "key": "headhunterz",
-   "performers": [
-    "headhunterz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:clockartz",
-   "name": "Clockartz",
-   "key": "clockartz",
-   "performers": [
-    "clockartz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:lost-identity",
-   "name": "Lost Identity",
-   "key": "lost-identity",
-   "performers": [
-    "lost-identity"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:dr-peacock",
-   "name": "Dr. Peacock",
-   "key": "dr-peacock",
-   "performers": [
-    "dr-peacock"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:dr-rude",
-   "name": "Dr. Rude",
-   "key": "dr-rude",
-   "performers": [
-    "dr-rude"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:miss-k8",
-   "name": "Miss K8",
-   "key": "miss-k8",
-   "performers": [
-    "miss-k8"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:harris-and-ford",
-   "name": "Harris & Ford",
-   "key": "harris-and-ford",
-   "performers": [
-    "harris-and-ford"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:nghtmre",
-   "name": "NGHTMRE",
-   "key": "nghtmre",
-   "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:badfella",
-   "name": "Badfella",
-   "key": "badfella",
-   "performers": [
-    "badfella"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:unproven",
-   "name": "Unproven",
-   "key": "unproven",
-   "performers": [
-    "unproven"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:luc",
-   "name": "Luc",
-   "key": "luc",
-   "performers": [
-    "luc"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:vertile",
-   "name": "Vertile",
-   "key": "vertile",
-   "performers": [
-    "vertile"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ragemode"
    ]
   },
   {
@@ -1170,76 +212,342 @@
    "key": "tream",
    "performers": [
     "tream"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "electric-love-2023:makko",
-   "name": "Makko",
-   "key": "makko",
+   "id": "electric-love-2023:mutex-x-dropixx",
+   "name": "Mutex X Dropixx",
+   "key": "mutex-x-dropixx",
    "performers": [
-    "makko"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mutex-x-dropixx"
    ]
   },
   {
-   "id": "electric-love-2023:nooon",
-   "name": "NoooN",
-   "key": "nooon",
+   "id": "electric-love-2023:lumex",
+   "name": "Lumex",
+   "key": "lumex",
    "performers": [
-    "nooon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lumex"
    ]
   },
   {
-   "id": "electric-love-2023:outlined",
-   "name": "Outlined",
-   "key": "outlined",
+   "id": "electric-love-2023:adjuzt",
+   "name": "Adjuzt",
+   "key": "adjuzt",
    "performers": [
-    "outlined"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "adjuzt"
    ]
   },
   {
-   "id": "electric-love-2023:flip-capella",
-   "name": "Flip Capella",
-   "key": "flip-capella",
+   "id": "electric-love-2023:imperatorz",
+   "name": "Imperatorz",
+   "key": "imperatorz",
    "performers": [
-    "flip-capella"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "imperatorz"
    ]
   },
   {
-   "id": "electric-love-2023:eli-preiss",
-   "name": "Eli Preiss",
-   "key": "eli-preiss",
+   "id": "electric-love-2023:cryex",
+   "name": "Cryex",
+   "key": "cryex",
    "performers": [
-    "eli-preiss"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cryex"
+   ]
+  },
+  {
+   "id": "electric-love-2023:soulblastmc-robs",
+   "name": "SoulblastMC Robs",
+   "key": "soulblastmc-robs",
+   "performers": [
+    "soulblastmc-robs"
+   ]
+  },
+  {
+   "id": "electric-love-2023:major-conspiracy",
+   "name": "Major Conspiracy",
+   "key": "major-conspiracy",
+   "performers": [
+    "major-conspiracy"
+   ]
+  },
+  {
+   "id": "electric-love-2023:lady-dammage",
+   "name": "Lady Dammage",
+   "key": "lady-dammage",
+   "performers": [
+    "lady-dammage"
+   ]
+  },
+  {
+   "id": "electric-love-2023:scale-and-anodyze",
+   "name": "Scale & Anodyze",
+   "key": "scale-and-anodyze",
+   "performers": [
+    "scale-and-anodyze"
+   ]
+  },
+  {
+   "id": "electric-love-2023:mandy",
+   "name": "Mandy",
+   "key": "mandy",
+   "performers": [
+    "mandy"
+   ]
+  },
+  {
+   "id": "electric-love-2023:outsiders",
+   "name": "Outsiders",
+   "key": "outsiders",
+   "performers": [
+    "outsiders"
+   ]
+  },
+  {
+   "id": "electric-love-2023:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ]
+  },
+  {
+   "id": "electric-love-2023:ran-d",
+   "name": "Ran-D",
+   "key": "ran-d",
+   "performers": [
+    "ran-d"
+   ]
+  },
+  {
+   "id": "electric-love-2023:d-sturb",
+   "name": "D-Sturb",
+   "key": "d-sturb",
+   "performers": [
+    "d-sturb"
+   ]
+  },
+  {
+   "id": "electric-love-2023:rejecta",
+   "name": "Rejecta",
+   "key": "rejecta",
+   "performers": [
+    "rejecta"
+   ]
+  },
+  {
+   "id": "electric-love-2023:sickmode",
+   "name": "Sickmode",
+   "key": "sickmode",
+   "performers": [
+    "sickmode"
+   ]
+  },
+  {
+   "id": "electric-love-2023:gunz-for-hire",
+   "name": "Gunz for Hire",
+   "key": "gunz-for-hire",
+   "performers": [
+    "gunz-for-hire"
+   ]
+  },
+  {
+   "id": "electric-love-2023:angerfist",
+   "name": "Angerfist",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ]
+  },
+  {
+   "id": "electric-love-2023:bitschu-batschu",
+   "name": "Bitschu Batschu",
+   "key": "bitschu-batschu",
+   "performers": [
+    "bitschu-batschu"
+   ]
+  },
+  {
+   "id": "electric-love-2023:rakita",
+   "name": "Rakita",
+   "key": "rakita",
+   "performers": [
+    "rakita"
+   ]
+  },
+  {
+   "id": "electric-love-2023:wolfram",
+   "name": "Wolfram",
+   "key": "wolfram",
+   "performers": [
+    "wolfram"
+   ]
+  },
+  {
+   "id": "electric-love-2023:ski-aggu",
+   "name": "Ski Aggu",
+   "key": "ski-aggu",
+   "performers": [
+    "ski-aggu"
+   ]
+  },
+  {
+   "id": "electric-love-2023:070-shake",
+   "name": "070 Shake",
+   "key": "070-shake",
+   "performers": [
+    "070-shake"
+   ]
+  },
+  {
+   "id": "electric-love-2023:southstar",
+   "name": "Southstar",
+   "key": "southstar",
+   "performers": [
+    "southstar"
+   ]
+  },
+  {
+   "id": "electric-love-2023:yung-hurn",
+   "name": "Yung Hurn",
+   "key": "yung-hurn",
+   "performers": [
+    "yung-hurn"
+   ]
+  },
+  {
+   "id": "electric-love-2023:brutalismus-3000",
+   "name": "Brutalismus 3000",
+   "key": "brutalismus-3000",
+   "performers": [
+    "brutalismus-3000"
+   ]
+  },
+  {
+   "id": "electric-love-2023:ikarios",
+   "name": "Ikarios",
+   "key": "ikarios",
+   "performers": [
+    "ikarios"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dj-hiems-and-dj-chris-gral",
+   "name": "DJ Hiems & DJ Chris Gral",
+   "key": "dj-hiems-and-dj-chris-gral",
+   "performers": [
+    "dj-hiems-and-dj-chris-gral"
+   ]
+  },
+  {
+   "id": "electric-love-2023:bon-ajvar",
+   "name": "Bon Ajvar",
+   "key": "bon-ajvar",
+   "performers": [
+    "bon-ajvar"
+   ]
+  },
+  {
+   "id": "electric-love-2023:discjockl",
+   "name": "Discjockl",
+   "key": "discjockl",
+   "performers": [
+    "discjockl"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dj-shadyy",
+   "name": "DJ Shadyy",
+   "key": "dj-shadyy",
+   "performers": [
+    "dj-shadyy"
+   ]
+  },
+  {
+   "id": "electric-love-2023:don-huaba",
+   "name": "Don Huaba",
+   "key": "don-huaba",
+   "performers": [
+    "don-huaba"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dj-reney",
+   "name": "DJ Reney",
+   "key": "dj-reney",
+   "performers": [
+    "dj-reney"
+   ]
+  },
+  {
+   "id": "electric-love-2023:lxrenz",
+   "name": "Lxrenz",
+   "key": "lxrenz",
+   "performers": [
+    "lxrenz"
+   ]
+  },
+  {
+   "id": "electric-love-2023:alle-farben",
+   "name": "Alle Farben",
+   "key": "alle-farben",
+   "performers": [
+    "alle-farben"
+   ]
+  },
+  {
+   "id": "electric-love-2023:imanbek",
+   "name": "Imanbek",
+   "key": "imanbek",
+   "performers": [
+    "imanbek"
+   ]
+  },
+  {
+   "id": "electric-love-2023:neelix",
+   "name": "Neelix",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ]
+  },
+  {
+   "id": "electric-love-2023:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ]
+  },
+  {
+   "id": "electric-love-2023:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "electric-love-2023:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ]
+  },
+  {
+   "id": "electric-love-2023:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ]
+  },
+  {
+   "id": "electric-love-2023:luc",
+   "name": "Luc",
+   "key": "luc",
+   "performers": [
+    "luc"
    ]
   },
   {
@@ -1248,63 +556,6 @@
    "key": "levex",
    "performers": [
     "levex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:eternate",
-   "name": "Eternate",
-   "key": "eternate",
-   "performers": [
-    "eternate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:zootah",
-   "name": "Zootah",
-   "key": "zootah",
-   "performers": [
-    "zootah"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:subsurface",
-   "name": "Subsurface",
-   "key": "subsurface",
-   "performers": [
-    "subsurface"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:shany",
-   "name": "Shany",
-   "key": "shany",
-   "performers": [
-    "shany"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -1313,24 +564,54 @@
    "key": "btwrks",
    "performers": [
     "btwrks"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "electric-love-2023:adronity",
-   "name": "Adronity",
-   "key": "adronity",
+   "id": "electric-love-2023:shany",
+   "name": "Shany",
+   "key": "shany",
    "performers": [
-    "adronity"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "shany"
+   ]
+  },
+  {
+   "id": "electric-love-2023:flip-capella",
+   "name": "Flip Capella",
+   "key": "flip-capella",
+   "performers": [
+    "flip-capella"
+   ]
+  },
+  {
+   "id": "electric-love-2023:nooon",
+   "name": "Nooon",
+   "key": "nooon",
+   "performers": [
+    "nooon"
+   ]
+  },
+  {
+   "id": "electric-love-2023:eli-preiss",
+   "name": "Eli Preiss",
+   "key": "eli-preiss",
+   "performers": [
+    "eli-preiss"
+   ]
+  },
+  {
+   "id": "electric-love-2023:makko",
+   "name": "Makko",
+   "key": "makko",
+   "performers": [
+    "makko"
+   ]
+  },
+  {
+   "id": "electric-love-2023:miksu-macloud",
+   "name": "Miksu/Macloud",
+   "key": "miksu-macloud",
+   "performers": [
+    "miksu-macloud"
    ]
   },
   {
@@ -1339,24 +620,166 @@
    "key": "dom-livez",
    "performers": [
     "dom-livez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "electric-love-2023:lxrenz",
-   "name": "LXRENZ",
-   "key": "lxrenz",
+   "id": "electric-love-2023:eternate",
+   "name": "Eternate",
+   "key": "eternate",
    "performers": [
-    "lxrenz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "eternate"
+   ]
+  },
+  {
+   "id": "electric-love-2023:outlined",
+   "name": "Outlined",
+   "key": "outlined",
+   "performers": [
+    "outlined"
+   ]
+  },
+  {
+   "id": "electric-love-2023:clockartz",
+   "name": "Clockartz",
+   "key": "clockartz",
+   "performers": [
+    "clockartz"
+   ]
+  },
+  {
+   "id": "electric-love-2023:the-purge",
+   "name": "The Purge",
+   "key": "the-purge",
+   "performers": [
+    "the-purge"
+   ]
+  },
+  {
+   "id": "electric-love-2023:mutilator",
+   "name": "Mutilator",
+   "key": "mutilator",
+   "performers": [
+    "mutilator"
+   ]
+  },
+  {
+   "id": "electric-love-2023:unproven",
+   "name": "Unproven",
+   "key": "unproven",
+   "performers": [
+    "unproven"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dimitri-k",
+   "name": "Dimitri K",
+   "key": "dimitri-k",
+   "performers": [
+    "dimitri-k"
+   ]
+  },
+  {
+   "id": "electric-love-2023:angernoizer",
+   "name": "Angernoizer",
+   "key": "angernoizer",
+   "performers": [
+    "angernoizer"
+   ]
+  },
+  {
+   "id": "electric-love-2023:adronity",
+   "name": "Adronity",
+   "key": "adronity",
+   "performers": [
+    "adronity"
+   ]
+  },
+  {
+   "id": "electric-love-2023:lost-identity",
+   "name": "Lost Identity",
+   "key": "lost-identity",
+   "performers": [
+    "lost-identity"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dr-rude",
+   "name": "Dr Rude",
+   "key": "dr-rude",
+   "performers": [
+    "dr-rude"
+   ]
+  },
+  {
+   "id": "electric-love-2023:primeshock",
+   "name": "Primeshock",
+   "key": "primeshock",
+   "performers": [
+    "primeshock"
+   ]
+  },
+  {
+   "id": "electric-love-2023:tnt",
+   "name": "TNT",
+   "key": "tnt",
+   "performers": [
+    "tnt"
+   ]
+  },
+  {
+   "id": "electric-love-2023:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ]
+  },
+  {
+   "id": "electric-love-2023:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ]
+  },
+  {
+   "id": "electric-love-2023:vertile",
+   "name": "Vertile",
+   "key": "vertile",
+   "performers": [
+    "vertile"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dr-peacock",
+   "name": "Dr Peacock",
+   "key": "dr-peacock",
+   "performers": [
+    "dr-peacock"
+   ]
+  },
+  {
+   "id": "electric-love-2023:miss-k8",
+   "name": "Miss K8",
+   "key": "miss-k8",
+   "performers": [
+    "miss-k8"
+   ]
+  },
+  {
+   "id": "electric-love-2023:zootah",
+   "name": "Zootah",
+   "key": "zootah",
+   "performers": [
+    "zootah"
+   ]
+  },
+  {
+   "id": "electric-love-2023:subsurface",
+   "name": "Subsurface",
+   "key": "subsurface",
+   "performers": [
+    "subsurface"
    ]
   },
   {
@@ -1365,362 +788,110 @@
    "key": "toxsyck",
    "performers": [
     "toxsyck"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "electric-love-2023:scooter",
-   "name": "Scooter",
-   "key": "scooter",
+   "id": "electric-love-2023:badfella",
+   "name": "Badfella",
+   "key": "badfella",
    "performers": [
-    "scooter"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "badfella"
    ]
   },
   {
-   "id": "electric-love-2023:morten",
-   "name": "MORTEN",
-   "key": "morten",
+   "id": "electric-love-2023:dan-lee",
+   "name": "Dan Lee",
+   "key": "dan-lee",
    "performers": [
-    "morten"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dan-lee"
    ]
   },
   {
-   "id": "electric-love-2023:elderbrook",
-   "name": "Elderbrook",
-   "key": "elderbrook",
+   "id": "electric-love-2023:gravedgr",
+   "name": "Gravedgr",
+   "key": "gravedgr",
    "performers": [
-    "elderbrook"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "gravedgr"
    ]
   },
   {
-   "id": "electric-love-2023:deborah-de-luca",
-   "name": "Deborah De Luca",
-   "key": "deborah-de-luca",
+   "id": "electric-love-2023:gravedgr-x-dan-lee",
+   "name": "Gravedgr x Dan Lee",
+   "key": "gravedgr-x-dan-lee",
    "performers": [
-    "deborah-de-luca"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "gravedgr-x-dan-lee"
    ]
   },
   {
-   "id": "electric-love-2023:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
+   "id": "electric-love-2023:atliens",
+   "name": "Atliens",
+   "key": "atliens",
    "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "atliens"
    ]
   },
   {
-   "id": "electric-love-2023:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas & Like Mike",
-   "key": "dimitri-vegas-and-like-mike",
+   "id": "electric-love-2023:habstrakt",
+   "name": "Habstrakt",
+   "key": "habstrakt",
    "performers": [
-    "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "habstrakt"
    ]
   },
   {
-   "id": "electric-love-2023:charlotte-de-witte",
-   "name": "Charlotte de Witte",
-   "key": "charlotte-de-witte",
+   "id": "electric-love-2023:holy-goof",
+   "name": "Holy Goof",
+   "key": "holy-goof",
    "performers": [
-    "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "holy-goof"
    ]
   },
   {
-   "id": "electric-love-2023:sefa",
-   "name": "Sefa",
-   "key": "sefa",
+   "id": "electric-love-2023:luude",
+   "name": "Luude",
+   "key": "luude",
    "performers": [
-    "sefa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "luude"
    ]
   },
   {
-   "id": "electric-love-2023:sound-rush",
-   "name": "Sound Rush",
-   "key": "sound-rush",
+   "id": "electric-love-2023:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
    "performers": [
-    "sound-rush"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kayzo"
    ]
   },
   {
-   "id": "electric-love-2023:liaze",
-   "name": "Liaze",
-   "key": "liaze",
+   "id": "electric-love-2023:nghtmre",
+   "name": "Nghtmre",
+   "key": "nghtmre",
    "performers": [
-    "liaze"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "nghtmre"
    ]
   },
   {
-   "id": "electric-love-2023:rebelion",
-   "name": "Rebelion",
-   "key": "rebelion",
+   "id": "electric-love-2023:blago",
+   "name": "Blago",
+   "key": "blago",
    "performers": [
-    "rebelion"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "blago"
    ]
   },
   {
-   "id": "electric-love-2023:riot-shift",
-   "name": "Riot Shift",
-   "key": "riot-shift",
+   "id": "electric-love-2023:fejami",
+   "name": "Fejami",
+   "key": "fejami",
    "performers": [
-    "riot-shift"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "fejami"
    ]
   },
   {
-   "id": "electric-love-2023:wildstylez",
-   "name": "Wildstylez",
-   "key": "wildstylez",
+   "id": "electric-love-2023:st3reos0nic",
+   "name": "St3reos0nic",
+   "key": "st3reos0nic",
    "performers": [
-    "wildstylez"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:stella-bossi",
-   "name": "Stella Bossi",
-   "key": "stella-bossi",
-   "performers": [
-    "stella-bossi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:levt",
-   "name": "Levt",
-   "key": "levt",
-   "performers": [
-    "levt"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:gpf",
-   "name": "GPF",
-   "key": "gpf",
-   "performers": [
-    "gpf"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:dither",
-   "name": "Dither",
-   "key": "dither",
-   "performers": [
-    "dither"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:spitnoise",
-   "name": "Spitnoise",
-   "key": "spitnoise",
-   "performers": [
-    "spitnoise"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:abaddon",
-   "name": "Abaddon",
-   "key": "abaddon",
-   "performers": [
-    "abaddon"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:djs-from-mars",
-   "name": "DJs from Mars",
-   "key": "djs-from-mars",
-   "performers": [
-    "djs-from-mars"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:brennan-heart",
-   "name": "Brennan Heart",
-   "key": "brennan-heart",
-   "performers": [
-    "brennan-heart"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:anna-ullrich",
-   "name": "Anna Ullrich",
-   "key": "anna-ullrich",
-   "performers": [
-    "anna-ullrich"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:rooler",
-   "name": "Rooler",
-   "key": "rooler",
-   "performers": [
-    "rooler"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:aftershock",
-   "name": "Aftershock",
-   "key": "aftershock",
-   "performers": [
-    "aftershock"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:crypton",
-   "name": "Crypton",
-   "key": "crypton",
-   "performers": [
-    "crypton"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:symba",
-   "name": "Symba",
-   "key": "symba",
-   "performers": [
-    "symba"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:toby-romeo",
-   "name": "Toby Romeo",
-   "key": "toby-romeo",
-   "performers": [
-    "toby-romeo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "st3reos0nic"
    ]
   },
   {
@@ -1729,128 +900,62 @@
    "key": "tinlicker",
    "performers": [
     "tinlicker"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "electric-love-2023:anderex",
-   "name": "Anderex",
-   "key": "anderex",
+   "id": "electric-love-2023:elderbrook",
+   "name": "Elderbrook",
+   "key": "elderbrook",
    "performers": [
-    "anderex"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "elderbrook"
    ]
   },
   {
-   "id": "electric-love-2023:maxtreme",
-   "name": "Maxtreme",
-   "key": "maxtreme",
+   "id": "electric-love-2023:charlotte-de-witten",
+   "name": "Charlotte De Witten",
+   "key": "charlotte-de-witten",
    "performers": [
-    "maxtreme"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "charlotte-de-witten"
    ]
   },
   {
-   "id": "electric-love-2023:manifest-destiny",
-   "name": "Manifest Destiny",
-   "key": "manifest-destiny",
+   "id": "electric-love-2023:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
    "performers": [
-    "manifest-destiny"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "steve-aoki"
    ]
   },
   {
-   "id": "electric-love-2023:roman-weber",
-   "name": "Roman Weber",
-   "key": "roman-weber",
+   "id": "electric-love-2023:scooter",
+   "name": "Scooter",
+   "key": "scooter",
    "performers": [
-    "roman-weber"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "scooter"
    ]
   },
   {
-   "id": "electric-love-2023:dan-rider",
-   "name": "Dan Rider",
-   "key": "dan-rider",
+   "id": "electric-love-2023:morten",
+   "name": "Morten",
+   "key": "morten",
    "performers": [
-    "dan-rider"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "morten"
    ]
   },
   {
-   "id": "electric-love-2023:keku",
-   "name": "Keku",
-   "key": "keku",
+   "id": "electric-love-2023:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
    "performers": [
-    "keku"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dimitri-vegas-and-like-mike"
    ]
   },
   {
-   "id": "electric-love-2023:glueboys",
-   "name": "Glueboys",
-   "key": "glueboys",
+   "id": "electric-love-2023:endshow-by-toby-romeo",
+   "name": "Endshow by Toby Romeo",
+   "key": "endshow-by-toby-romeo",
    "performers": [
-    "glueboys"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:trym",
-   "name": "Trym",
-   "key": "trym",
-   "performers": [
-    "trym"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:reinier-zonneveld",
-   "name": "Reinier Zonneveld",
-   "key": "reinier-zonneveld",
-   "performers": [
-    "reinier-zonneveld"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "endshow-by-toby-romeo"
    ]
   },
   {
@@ -1859,24 +964,22 @@
    "key": "mark-bale",
    "performers": [
     "mark-bale"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
    "id": "electric-love-2023:ave",
-   "name": "AVE",
+   "name": "Ave",
    "key": "ave",
    "performers": [
     "ave"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "electric-love-2023:killin-void",
+   "name": "Killin Void",
+   "key": "killin-void",
+   "performers": [
+    "killin-void"
    ]
   },
   {
@@ -1885,37 +988,6 @@
    "key": "fat-tony",
    "performers": [
     "fat-tony"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:steve-looney",
-   "name": "Steve Looney",
-   "key": "steve-looney",
-   "performers": [
-    "steve-looney"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "electric-love-2023:mark-michael",
-   "name": "Mark Michael",
-   "key": "mark-michael",
-   "performers": [
-    "mark-michael"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -1924,49 +996,1861 @@
    "key": "pazoo",
    "performers": [
     "pazoo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "electric-love-2023:killin-void",
-   "name": "Killin' Void",
-   "key": "killin-void",
+   "id": "electric-love-2023:djs-from-mars",
+   "name": "DJs from Mars",
+   "key": "djs-from-mars",
    "performers": [
-    "killin-void"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "djs-from-mars"
+   ]
+  },
+  {
+   "id": "electric-love-2023:glueboys",
+   "name": "Glueboys",
+   "key": "glueboys",
+   "performers": [
+    "glueboys"
+   ]
+  },
+  {
+   "id": "electric-love-2023:liaze",
+   "name": "Liaze",
+   "key": "liaze",
+   "performers": [
+    "liaze"
+   ]
+  },
+  {
+   "id": "electric-love-2023:symba",
+   "name": "Symba",
+   "key": "symba",
+   "performers": [
+    "symba"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dj-wg-abriss-feat-toby-x-felice-x-friends",
+   "name": "DJ WG Abriss feat. Toby x Felice x Friends",
+   "key": "dj-wg-abriss-feat-toby-x-felice-x-friends",
+   "performers": [
+    "dj-wg-abriss-feat-toby-x-felice-x-friends"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dan-rider-x-keku",
+   "name": "Dan Rider x Keku",
+   "key": "dan-rider-x-keku",
+   "performers": [
+    "dan-rider-x-keku"
+   ]
+  },
+  {
+   "id": "electric-love-2023:hardstyle-buamz",
+   "name": "Hardstyle Buamz",
+   "key": "hardstyle-buamz",
+   "performers": [
+    "hardstyle-buamz"
+   ]
+  },
+  {
+   "id": "electric-love-2023:anderex",
+   "name": "Anderex",
+   "key": "anderex",
+   "performers": [
+    "anderex"
+   ]
+  },
+  {
+   "id": "electric-love-2023:riot-shift",
+   "name": "Riot Shift",
+   "key": "riot-shift",
+   "performers": [
+    "riot-shift"
+   ]
+  },
+  {
+   "id": "electric-love-2023:crypton",
+   "name": "Crypton",
+   "key": "crypton",
+   "performers": [
+    "crypton"
+   ]
+  },
+  {
+   "id": "electric-love-2023:dither",
+   "name": "Dither",
+   "key": "dither",
+   "performers": [
+    "dither"
+   ]
+  },
+  {
+   "id": "electric-love-2023:abaddon",
+   "name": "Abaddon",
+   "key": "abaddon",
+   "performers": [
+    "abaddon"
+   ]
+  },
+  {
+   "id": "electric-love-2023:manifest-destiny",
+   "name": "Manifest Destiny",
+   "key": "manifest-destiny",
+   "performers": [
+    "manifest-destiny"
+   ]
+  },
+  {
+   "id": "electric-love-2023:maxtreme",
+   "name": "Maxtreme",
+   "key": "maxtreme",
+   "performers": [
+    "maxtreme"
+   ]
+  },
+  {
+   "id": "electric-love-2023:sound-rush",
+   "name": "Sound Rush",
+   "key": "sound-rush",
+   "performers": [
+    "sound-rush"
+   ]
+  },
+  {
+   "id": "electric-love-2023:gpf",
+   "name": "GPF",
+   "key": "gpf",
+   "performers": [
+    "gpf"
+   ]
+  },
+  {
+   "id": "electric-love-2023:aftershock",
+   "name": "Aftershock",
+   "key": "aftershock",
+   "performers": [
+    "aftershock"
+   ]
+  },
+  {
+   "id": "electric-love-2023:rooler",
+   "name": "Rooler",
+   "key": "rooler",
+   "performers": [
+    "rooler"
+   ]
+  },
+  {
+   "id": "electric-love-2023:wildstylez",
+   "name": "Wildstylez",
+   "key": "wildstylez",
+   "performers": [
+    "wildstylez"
+   ]
+  },
+  {
+   "id": "electric-love-2023:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ]
+  },
+  {
+   "id": "electric-love-2023:rebelion",
+   "name": "Rebelion",
+   "key": "rebelion",
+   "performers": [
+    "rebelion"
+   ]
+  },
+  {
+   "id": "electric-love-2023:sefa",
+   "name": "Sefa",
+   "key": "sefa",
+   "performers": [
+    "sefa"
+   ]
+  },
+  {
+   "id": "electric-love-2023:spitnoise",
+   "name": "Spitnoise",
+   "key": "spitnoise",
+   "performers": [
+    "spitnoise"
+   ]
+  },
+  {
+   "id": "electric-love-2023:roman-weber",
+   "name": "Roman Weber",
+   "key": "roman-weber",
+   "performers": [
+    "roman-weber"
+   ]
+  },
+  {
+   "id": "electric-love-2023:steve-looney",
+   "name": "Steve Looney",
+   "key": "steve-looney",
+   "performers": [
+    "steve-looney"
+   ]
+  },
+  {
+   "id": "electric-love-2023:anna-ullrich",
+   "name": "Anna Ullrich",
+   "key": "anna-ullrich",
+   "performers": [
+    "anna-ullrich"
+   ]
+  },
+  {
+   "id": "electric-love-2023:levt",
+   "name": "Levt",
+   "key": "levt",
+   "performers": [
+    "levt"
+   ]
+  },
+  {
+   "id": "electric-love-2023:mark-michael",
+   "name": "Mark Michael",
+   "key": "mark-michael",
+   "performers": [
+    "mark-michael"
+   ]
+  },
+  {
+   "id": "electric-love-2023:stella-bossi",
+   "name": "Stella Bossi",
+   "key": "stella-bossi",
+   "performers": [
+    "stella-bossi"
+   ]
+  },
+  {
+   "id": "electric-love-2023:reinier-zonneveld",
+   "name": "Reinier Zonneveld",
+   "key": "reinier-zonneveld",
+   "performers": [
+    "reinier-zonneveld"
+   ]
+  },
+  {
+   "id": "electric-love-2023:deborah-de-luca",
+   "name": "Deborah De Luca",
+   "key": "deborah-de-luca",
+   "performers": [
+    "deborah-de-luca"
+   ]
+  },
+  {
+   "id": "electric-love-2023:trym",
+   "name": "Trym",
+   "key": "trym",
+   "performers": [
+    "trym"
+   ]
+  },
+  {
+   "id": "electric-love-2023:effjay",
+   "name": "Effjay",
+   "key": "effjay",
+   "performers": [
+    "effjay"
+   ]
+  },
+  {
+   "id": "electric-love-2023:nocap-dj-s",
+   "name": "Nocap DJ’s",
+   "key": "nocap-dj-s",
+   "performers": [
+    "nocap-dj-s"
+   ]
+  },
+  {
+   "id": "electric-love-2023:marcus-cito-and-julia-prunk",
+   "name": "Marcus Cito & Julia Prunk",
+   "key": "marcus-cito-and-julia-prunk",
+   "performers": [
+    "marcus-cito-and-julia-prunk"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "electric-love-2023:d1:mainstage:1630:lovra",
+   "artistId": "electric-love-2023:lovra",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:1715:rene-rodrigezz",
+   "artistId": "electric-love-2023:rene-rodrigezz",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:1800:david-puentez",
+   "artistId": "electric-love-2023:david-puentez",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:1900:ownboss",
+   "artistId": "electric-love-2023:ownboss",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:2000:lost-frequencies",
+   "artistId": "electric-love-2023:lost-frequencies",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:2100:felice",
+   "artistId": "electric-love-2023:felice",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:2200:james-hype",
+   "artistId": "electric-love-2023:james-hype",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:2300:kshmr",
+   "artistId": "electric-love-2023:kshmr",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:0000:hardwell",
+   "artistId": "electric-love-2023:hardwell",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:mainstage:0100:will-sparks",
+   "artistId": "electric-love-2023:will-sparks",
+   "day": 1,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:1630:wesh",
+   "artistId": "electric-love-2023:wesh",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:1715:dj-stardust",
+   "artistId": "electric-love-2023:dj-stardust",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:1815:nico-roschnai",
+   "artistId": "electric-love-2023:nico-roschnai",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:1915:chris-armada",
+   "artistId": "electric-love-2023:chris-armada",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:2015:valentiano-sanchez",
+   "artistId": "electric-love-2023:valentiano-sanchez",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:2115:rudy-mc",
+   "artistId": "electric-love-2023:rudy-mc",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:2215:powerhour-by-dj-selecta",
+   "artistId": "electric-love-2023:powerhour-by-dj-selecta",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:2315:abstrakt",
+   "artistId": "electric-love-2023:abstrakt",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "23:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:0015:ragemode",
+   "artistId": "electric-love-2023:ragemode",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "00:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:heineken-starclub:0115:tream",
+   "artistId": "electric-love-2023:tream",
+   "day": 1,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "01:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:shutdown-stage:1630:mutex-x-dropixx",
+   "artistId": "electric-love-2023:mutex-x-dropixx",
+   "day": 1,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:shutdown-stage:1730:lumex",
+   "artistId": "electric-love-2023:lumex",
+   "day": 1,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:shutdown-stage:1830:adjuzt",
+   "artistId": "electric-love-2023:adjuzt",
+   "day": 1,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:shutdown-stage:1945:imperatorz",
+   "artistId": "electric-love-2023:imperatorz",
+   "day": 1,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:shutdown-stage:2100:cryex",
+   "artistId": "electric-love-2023:cryex",
+   "day": 1,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:shutdown-stage:2215:soulblastmc-robs",
+   "artistId": "electric-love-2023:soulblastmc-robs",
+   "day": 1,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:shutdown-stage:2330:major-conspiracy",
+   "artistId": "electric-love-2023:major-conspiracy",
+   "day": 1,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:shutdown-stage:0045:lady-dammage",
+   "artistId": "electric-love-2023:lady-dammage",
+   "day": 1,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:1630:scale-and-anodyze",
+   "artistId": "electric-love-2023:scale-and-anodyze",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:1700:mandy",
+   "artistId": "electric-love-2023:mandy",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:1800:outsiders",
+   "artistId": "electric-love-2023:outsiders",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:1900:da-tweekaz",
+   "artistId": "electric-love-2023:da-tweekaz",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:2000:ran-d",
+   "artistId": "electric-love-2023:ran-d",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:2100:d-sturb",
+   "artistId": "electric-love-2023:d-sturb",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:2200:rejecta",
+   "artistId": "electric-love-2023:rejecta",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:2300:sickmode",
+   "artistId": "electric-love-2023:sickmode",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:0000:gunz-for-hire",
+   "artistId": "electric-love-2023:gunz-for-hire",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:hard-dance-factory:0045:angerfist",
+   "artistId": "electric-love-2023:angerfist",
+   "day": 1,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:club-circus:1630:bitschu-batschu",
+   "artistId": "electric-love-2023:bitschu-batschu",
+   "day": 1,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:club-circus:1800:rakita",
+   "artistId": "electric-love-2023:rakita",
+   "day": 1,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:club-circus:1910:wolfram",
+   "artistId": "electric-love-2023:wolfram",
+   "day": 1,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "19:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:club-circus:2050:ski-aggu",
+   "artistId": "electric-love-2023:ski-aggu",
+   "day": 1,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "20:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:club-circus:2200:070-shake",
+   "artistId": "electric-love-2023:070-shake",
+   "day": 1,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:club-circus:2300:southstar",
+   "artistId": "electric-love-2023:southstar",
+   "day": 1,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:club-circus:0015:yung-hurn",
+   "artistId": "electric-love-2023:yung-hurn",
+   "day": 1,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "00:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:club-circus:0130:brutalismus-3000",
+   "artistId": "electric-love-2023:brutalismus-3000",
+   "day": 1,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:blueboxx-90s-roller-disco:2000:ikarios",
+   "artistId": "electric-love-2023:ikarios",
+   "day": 1,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:blueboxx-90s-roller-disco:2100:dj-hiems-and-dj-chris-gral",
+   "artistId": "electric-love-2023:dj-hiems-and-dj-chris-gral",
+   "day": 1,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:blueboxx-90s-roller-disco:2200:bon-ajvar",
+   "artistId": "electric-love-2023:bon-ajvar",
+   "day": 1,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:blueboxx-90s-roller-disco:0000:discjockl",
+   "artistId": "electric-love-2023:discjockl",
+   "day": 1,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:biergarten:1630:dj-shadyy",
+   "artistId": "electric-love-2023:dj-shadyy",
+   "day": 1,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:biergarten:1800:don-huaba",
+   "artistId": "electric-love-2023:don-huaba",
+   "day": 1,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:biergarten:2000:dj-reney",
+   "artistId": "electric-love-2023:dj-reney",
+   "day": 1,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:biergarten:2200:dj-shadyy",
+   "artistId": "electric-love-2023:dj-shadyy",
+   "day": 1,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d1:biergarten:0000:don-huaba",
+   "artistId": "electric-love-2023:don-huaba",
+   "day": 1,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:mainstage:1630:lxrenz",
+   "artistId": "electric-love-2023:lxrenz",
+   "day": 2,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:mainstage:1700:alle-farben",
+   "artistId": "electric-love-2023:alle-farben",
+   "day": 2,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:mainstage:1800:imanbek",
+   "artistId": "electric-love-2023:imanbek",
+   "day": 2,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:mainstage:1900:neelix",
+   "artistId": "electric-love-2023:neelix",
+   "day": 2,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:mainstage:2000:robin-schulz",
+   "artistId": "electric-love-2023:robin-schulz",
+   "day": 2,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:mainstage:2200:alok",
+   "artistId": "electric-love-2023:alok",
+   "day": 2,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:mainstage:2300:w-and-w",
+   "artistId": "electric-love-2023:w-and-w",
+   "day": 2,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:mainstage:0000:timmy-trumpet",
+   "artistId": "electric-love-2023:timmy-trumpet",
+   "day": 2,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:1630:luc",
+   "artistId": "electric-love-2023:luc",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:1720:levex",
+   "artistId": "electric-love-2023:levex",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "17:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:1810:btwrks",
+   "artistId": "electric-love-2023:btwrks",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "18:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:1900:shany",
+   "artistId": "electric-love-2023:shany",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:1950:flip-capella",
+   "artistId": "electric-love-2023:flip-capella",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "19:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:2040:powerhour-by-dj-selecta",
+   "artistId": "electric-love-2023:powerhour-by-dj-selecta",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "20:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:2140:nooon",
+   "artistId": "electric-love-2023:nooon",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "21:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:2240:eli-preiss",
+   "artistId": "electric-love-2023:eli-preiss",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "22:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:2350:makko",
+   "artistId": "electric-love-2023:makko",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "23:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:heineken-starclub:0100:miksu-macloud",
+   "artistId": "electric-love-2023:miksu-macloud",
+   "day": 2,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:1630:dom-livez",
+   "artistId": "electric-love-2023:dom-livez",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:1700:eternate",
+   "artistId": "electric-love-2023:eternate",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:1800:outlined",
+   "artistId": "electric-love-2023:outlined",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:1900:clockartz",
+   "artistId": "electric-love-2023:clockartz",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:2000:the-purge",
+   "artistId": "electric-love-2023:the-purge",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:2100:mutilator",
+   "artistId": "electric-love-2023:mutilator",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:2215:unproven",
+   "artistId": "electric-love-2023:unproven",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:2330:dimitri-k",
+   "artistId": "electric-love-2023:dimitri-k",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:shutdown-stage:0045:angernoizer",
+   "artistId": "electric-love-2023:angernoizer",
+   "day": 2,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:1630:adronity",
+   "artistId": "electric-love-2023:adronity",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:1700:lost-identity",
+   "artistId": "electric-love-2023:lost-identity",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:1800:dr-rude",
+   "artistId": "electric-love-2023:dr-rude",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:1900:primeshock",
+   "artistId": "electric-love-2023:primeshock",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:2000:tnt",
+   "artistId": "electric-love-2023:tnt",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:2100:headhunterz",
+   "artistId": "electric-love-2023:headhunterz",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:2200:sub-zero-project",
+   "artistId": "electric-love-2023:sub-zero-project",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:2300:vertile",
+   "artistId": "electric-love-2023:vertile",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:0000:dr-peacock",
+   "artistId": "electric-love-2023:dr-peacock",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:hard-dance-factory:0100:miss-k8",
+   "artistId": "electric-love-2023:miss-k8",
+   "day": 2,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:1630:zootah",
+   "artistId": "electric-love-2023:zootah",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:1700:subsurface",
+   "artistId": "electric-love-2023:subsurface",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:1745:toxsyck",
+   "artistId": "electric-love-2023:toxsyck",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:1815:badfella",
+   "artistId": "electric-love-2023:badfella",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:1900:dan-lee",
+   "artistId": "electric-love-2023:dan-lee",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:1945:gravedgr",
+   "artistId": "electric-love-2023:gravedgr",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:2030:gravedgr-x-dan-lee",
+   "artistId": "electric-love-2023:gravedgr-x-dan-lee",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:2100:atliens",
+   "artistId": "electric-love-2023:atliens",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:2200:habstrakt",
+   "artistId": "electric-love-2023:habstrakt",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:2300:holy-goof",
+   "artistId": "electric-love-2023:holy-goof",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:0000:luude",
+   "artistId": "electric-love-2023:luude",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:0100:kayzo",
+   "artistId": "electric-love-2023:kayzo",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:club-circus:0200:nghtmre",
+   "artistId": "electric-love-2023:nghtmre",
+   "day": 2,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:blueboxx-90s-roller-disco:2000:blago",
+   "artistId": "electric-love-2023:blago",
+   "day": 2,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:blueboxx-90s-roller-disco:2100:dj-hiems-and-dj-chris-gral",
+   "artistId": "electric-love-2023:dj-hiems-and-dj-chris-gral",
+   "day": 2,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:blueboxx-90s-roller-disco:2200:fejami",
+   "artistId": "electric-love-2023:fejami",
+   "day": 2,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:blueboxx-90s-roller-disco:0000:bon-ajvar",
+   "artistId": "electric-love-2023:bon-ajvar",
+   "day": 2,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:biergarten:1630:dj-reney",
+   "artistId": "electric-love-2023:dj-reney",
+   "day": 2,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:biergarten:1800:dj-shadyy",
+   "artistId": "electric-love-2023:dj-shadyy",
+   "day": 2,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:biergarten:2000:st3reos0nic",
+   "artistId": "electric-love-2023:st3reos0nic",
+   "day": 2,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:biergarten:2100:don-huaba",
+   "artistId": "electric-love-2023:don-huaba",
+   "day": 2,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:biergarten:2200:dj-reney",
+   "artistId": "electric-love-2023:dj-reney",
+   "day": 2,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:biergarten:0000:dj-shadyy",
+   "artistId": "electric-love-2023:dj-shadyy",
+   "day": 2,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d2:biergarten:0130:don-huaba",
+   "artistId": "electric-love-2023:don-huaba",
+   "day": 2,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:mainstage:1630:tinlicker",
+   "artistId": "electric-love-2023:tinlicker",
+   "day": 3,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:mainstage:1755:elderbrook",
+   "artistId": "electric-love-2023:elderbrook",
+   "day": 3,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "17:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:mainstage:1855:charlotte-de-witten",
+   "artistId": "electric-love-2023:charlotte-de-witten",
+   "day": 3,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "18:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:mainstage:2035:steve-aoki",
+   "artistId": "electric-love-2023:steve-aoki",
+   "day": 3,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "20:35",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:mainstage:2155:scooter",
+   "artistId": "electric-love-2023:scooter",
+   "day": 3,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "21:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:mainstage:2300:morten",
+   "artistId": "electric-love-2023:morten",
+   "day": 3,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:mainstage:0000:dimitri-vegas-and-like-mike",
+   "artistId": "electric-love-2023:dimitri-vegas-and-like-mike",
+   "day": 3,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:mainstage:0110:endshow-by-toby-romeo",
+   "artistId": "electric-love-2023:endshow-by-toby-romeo",
+   "day": 3,
+   "stageId": "electric-love-2023:mainstage",
+   "start": "01:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:1630:mark-bale",
+   "artistId": "electric-love-2023:mark-bale",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:1720:ave",
+   "artistId": "electric-love-2023:ave",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "17:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:1810:killin-void",
+   "artistId": "electric-love-2023:killin-void",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "18:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:1900:fat-tony",
+   "artistId": "electric-love-2023:fat-tony",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:1950:pazoo",
+   "artistId": "electric-love-2023:pazoo",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "19:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:2040:powerhour-by-dj-selecta",
+   "artistId": "electric-love-2023:powerhour-by-dj-selecta",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "20:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:2140:djs-from-mars",
+   "artistId": "electric-love-2023:djs-from-mars",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "21:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:2240:glueboys",
+   "artistId": "electric-love-2023:glueboys",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "22:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:2350:liaze",
+   "artistId": "electric-love-2023:liaze",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "23:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:0100:symba",
+   "artistId": "electric-love-2023:symba",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:heineken-starclub:0200:dj-wg-abriss-feat-toby-x-felice-x-friends",
+   "artistId": "electric-love-2023:dj-wg-abriss-feat-toby-x-felice-x-friends",
+   "day": 3,
+   "stageId": "electric-love-2023:heineken-starclub",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:shutdown-stage:1630:dan-rider-x-keku",
+   "artistId": "electric-love-2023:dan-rider-x-keku",
+   "day": 3,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:shutdown-stage:1730:hardstyle-buamz",
+   "artistId": "electric-love-2023:hardstyle-buamz",
+   "day": 3,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:shutdown-stage:1830:anderex",
+   "artistId": "electric-love-2023:anderex",
+   "day": 3,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:shutdown-stage:1945:riot-shift",
+   "artistId": "electric-love-2023:riot-shift",
+   "day": 3,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:shutdown-stage:2100:crypton",
+   "artistId": "electric-love-2023:crypton",
+   "day": 3,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:shutdown-stage:2215:dither",
+   "artistId": "electric-love-2023:dither",
+   "day": 3,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:shutdown-stage:2300:abaddon",
+   "artistId": "electric-love-2023:abaddon",
+   "day": 3,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:shutdown-stage:0045:manifest-destiny",
+   "artistId": "electric-love-2023:manifest-destiny",
+   "day": 3,
+   "stageId": "electric-love-2023:shutdown-stage",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:1630:maxtreme",
+   "artistId": "electric-love-2023:maxtreme",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:1715:sound-rush",
+   "artistId": "electric-love-2023:sound-rush",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:1815:gpf",
+   "artistId": "electric-love-2023:gpf",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:1900:aftershock",
+   "artistId": "electric-love-2023:aftershock",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:2000:rooler",
+   "artistId": "electric-love-2023:rooler",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:2100:wildstylez",
+   "artistId": "electric-love-2023:wildstylez",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:2200:brennan-heart",
+   "artistId": "electric-love-2023:brennan-heart",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:2300:rebelion",
+   "artistId": "electric-love-2023:rebelion",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:0000:sefa",
+   "artistId": "electric-love-2023:sefa",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:hard-dance-factory:0100:spitnoise",
+   "artistId": "electric-love-2023:spitnoise",
+   "day": 3,
+   "stageId": "electric-love-2023:hard-dance-factory",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:1630:roman-weber",
+   "artistId": "electric-love-2023:roman-weber",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:1715:steve-looney",
+   "artistId": "electric-love-2023:steve-looney",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:1800:anna-ullrich",
+   "artistId": "electric-love-2023:anna-ullrich",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:1900:levt",
+   "artistId": "electric-love-2023:levt",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:2000:mark-michael",
+   "artistId": "electric-love-2023:mark-michael",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:2100:stella-bossi",
+   "artistId": "electric-love-2023:stella-bossi",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:2230:reinier-zonneveld",
+   "artistId": "electric-love-2023:reinier-zonneveld",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:0000:deborah-de-luca",
+   "artistId": "electric-love-2023:deborah-de-luca",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:club-circus:0130:trym",
+   "artistId": "electric-love-2023:trym",
+   "day": 3,
+   "stageId": "electric-love-2023:club-circus",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:blueboxx-90s-roller-disco:2000:effjay",
+   "artistId": "electric-love-2023:effjay",
+   "day": 3,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:blueboxx-90s-roller-disco:2100:nocap-dj-s",
+   "artistId": "electric-love-2023:nocap-dj-s",
+   "day": 3,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:blueboxx-90s-roller-disco:2200:fejami",
+   "artistId": "electric-love-2023:fejami",
+   "day": 3,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:blueboxx-90s-roller-disco:0000:marcus-cito-and-julia-prunk",
+   "artistId": "electric-love-2023:marcus-cito-and-julia-prunk",
+   "day": 3,
+   "stageId": "electric-love-2023:blueboxx-90s-roller-disco",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:biergarten:1630:dj-reney",
+   "artistId": "electric-love-2023:dj-reney",
+   "day": 3,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:biergarten:1800:dj-shadyy",
+   "artistId": "electric-love-2023:dj-shadyy",
+   "day": 3,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:biergarten:2000:don-huaba",
+   "artistId": "electric-love-2023:don-huaba",
+   "day": 3,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:biergarten:2200:dj-reney",
+   "artistId": "electric-love-2023:dj-reney",
+   "day": 3,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:biergarten:0000:dj-shadyy",
+   "artistId": "electric-love-2023:dj-shadyy",
+   "day": 3,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "electric-love-2023:d3:biergarten:0130:don-huaba",
+   "artistId": "electric-love-2023:don-huaba",
+   "day": 3,
+   "stageId": "electric-love-2023:biergarten",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/electric-love-festival-2023",
-   "title": "Electric Love 2023 Lineup - Jul 5 - 8, 2023",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "heldenderfreizeit.com",
+   "url": "https://www.heldenderfreizeit.com/electric-love-festival-2023-line-up-timetable/",
+   "title": "Electric Love Festival 2023: das Line-up mit Timetable nach Stages",
+   "publisher": "Helden der Freizeit (heldenderfreizeit.com)",
+   "published": "2023-07-03",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "78474fe0190c34dcbd9d27360c6306677e860abee9d6265d0ef040a881db257b",
-   "bytes": 2792
+   "sha256": "cbd9019da16fb93ffa84600b5cf70610e8b1e85aebb77f70924d0d0b6e71b004",
+   "bytes": 19655
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/electric-love-festival-2023",
-    "fetchedAt": "2026-12-02",
-    "sha256": "78474fe0190c34dcbd9d27360c6306677e860abee9d6265d0ef040a881db257b"
+    "page": "schedule",
+    "url": "https://www.heldenderfreizeit.com/electric-love-festival-2023-line-up-timetable/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "cbd9019da16fb93ffa84600b5cf70610e8b1e85aebb77f70924d0d0b6e71b004"
    }
   ]
  }

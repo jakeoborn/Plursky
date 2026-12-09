@@ -1,27 +1,29 @@
 {
   "id": "untold-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "descoperabucurestiul.eu",
-    "url": "https://descoperabucurestiul.eu/programul-complet-al-festivalului-untold-2023/",
-    "title": "Programul complet al Festivalului UNTOLD 2023",
-    "publisher": "Descoperă Bucureștiul",
-    "published": "2023-08-01",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/untold2023/",
+    "title": "Untold 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-08-09",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "772abcb6546490576d34d7e552b56a1ae4c1b53f69328dc7c898ff20c6bc5184",
-    "bytes": 9092
+    "sha256": "0327cbedd9e883d91494eb7dff460f6b4fb0a0a7a652525624730f143eaba657",
+    "bytes": 9772
   },
   "printed": {
-    "days": {
-      "1": "Joi, 3 august",
-      "2": "Vineri, 4 august",
-      "3": "Sâmbătă, 5 august",
-      "4": "Duminică, 6 august"
-    }
+    "title": "Untold 2023",
+    "days": [
+      "Thursday 3rd August",
+      "Friday 4th August",
+      "Saturday 5th August",
+      "Sunday 6th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,20 +34,21 @@
     "evidence": "https://www.infomusic.ro/2023/08/420-000-oameni-au-celebrat-untold-2023/",
     "published": "2023-08-07"
   },
-  "note": "A Bucharest city-guide site's copy of the full stage-by-stage programme, published on 1 August 2023, two days before the festival; later changes are not shown. Sets after midnight stay on the night they began.",
+  "note": "232 sets on 8 stages (Mainstage, Galaxy, Alchemy, Daydreaming, Fortune, Time, Tram, Retro Fantesia): Thu 3 Aug (60), Fri 4 (59), Sat 5 (55), Sun 6 (58). Edited 2023-08-09, after the festival. Other version seen: untoldfest23 (edited 2023-08-03, 87 sets on Main, Galaxy and Alchemy only).",
   "verified": {
-    "billings": 223,
-    "inSourceText": true
+    "billings": 222,
+    "inSourceText": true,
+    "sets": 232
   },
   "stageOrder": [
-    "Main Stage",
-    "Galaxy Stage",
-    "Alchemy Stage",
-    "Daydreaming Stage",
-    "Fortune Stage",
-    "Time Stage",
-    "Tram Stage",
-    "Retro Stage"
+    "Mainstage",
+    "Galaxy",
+    "Alchemy",
+    "Daydreaming",
+    "Fortune",
+    "Time",
+    "Tram",
+    "Retro Fantesia"
   ],
   "dropped": []
 }

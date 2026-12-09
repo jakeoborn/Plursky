@@ -1,23 +1,23 @@
 {
   "id": "lights-all-night-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lights-all-night-2023",
-    "title": "Lights All Night 2023 Lineup - Dec 30 - 31, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/lights-all-night-2023-dallastx/set-times",
+    "title": "Lights All Night 2023 Set Times | Festival Dust",
+    "publisher": "Festival Dust (festivaldust.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "cf056cc42e7b5ea0ad9113f6a4fa4075e79b62450152df1d0eacabc702281b2a",
-    "bytes": 1033
+    "sha256": "e66e2943f393641d1593e5db0e12373dd8529c8e1aee8a091be1a5ec95ef3c62",
+    "bytes": 9288
   },
   "printed": {
     "days": {
-      "1": "Dec 30, 2023",
-      "2": "Dec 31, 2023"
+      "1": "Saturday, Dec 30",
+      "2": "Sunday, Dec 31"
     }
   },
   "datesFrom": {
@@ -29,11 +29,17 @@
     "evidence": "https://weraveyou.com/2024/01/lights-all-night-2023-a-new-years-eve-party-as-big-as-the-texas-stars-at-night-full-review/",
     "published": "2024-01-15"
   },
-  "note": "JamBase festival listing page (no publication date) with the announced lineup by day; it lists the NGHTMRE b2b Diesel set as two names, and the fourth stage's local acts are not listed.",
+  "note": "64 sets on 4 stages (The Lonestar, Disco Rodeo, The Metroplex, The Watering Hole), Sat 30 Dec (31) and Sun 31 Dec (33), start and end times (12-hour on the page, converted to 24h). Rows come from the page's list section ('Set Times by Day and Stage'); the grid above repeats the same sets. Sets after midnight (e.g. XYAN 1am-2am) keep their night's day. No Lights All Night 2023 Clashfinder found. Other source seen: tryhumble.com lights-all-night-2023 (calendar showed Saturday only), not used.",
   "verified": {
-    "billings": 43,
-    "inSourceText": true
+    "billings": 64,
+    "inSourceText": true,
+    "sets": 64
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "The Lonestar",
+    "Disco Rodeo",
+    "The Metroplex",
+    "The Watering Hole"
+  ],
   "dropped": []
 }

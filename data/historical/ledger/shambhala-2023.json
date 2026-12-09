@@ -1,26 +1,29 @@
 {
   "id": "shambhala-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/shambhala-music-festival-2023",
-    "title": "Shambhala Music Festival 2023 Lineup - Jul 20 - 24, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/smf2023/",
+    "title": "Shambhala Music Festival 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-07-20",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b90cf68c1de3759edaf0b7f8e0d5c10c7328e9e38f2fbe4184f49cd32e9bdae4",
-    "bytes": 3803
+    "sha256": "533d90bcbf475e5ea3cdb75f6c57d1daa6d394f2a2a655462f18a8657fa5bb48",
+    "bytes": 10175
   },
   "printed": {
-    "days": {
-      "1": "Jul 20, 2023",
-      "2": "Jul 21, 2023",
-      "3": "Jul 22, 2023",
-      "4": "Jul 23, 2023"
-    }
+    "title": "Shambhala Music Festival 2023",
+    "days": [
+      "Thursday 20th July",
+      "Friday 21st July",
+      "Saturday 22nd July",
+      "Sunday 23rd July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,14 +34,42 @@
     "evidence": "https://thenelsondaily.com/2023/08/rcmp-arrest-man-following-drugs-cash-seizure-shambhala-music-festival/",
     "published": "2023-08-04"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date (none under the closing Monday) and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "255 sets on 7 stages (AMP, Secret Garden, Living Room, Grove, Fractal Forest, Pagoda, Village): Thu 20 Jul (21), Fri 21 (78), Sat 22 (77), Sun 23 (79). Edited 2023-07-20, the festival's first day. It is the only 2023 Shambhala Clashfinder in the full Clashfinder list.",
   "emptyDays": [
     "2023-07-24"
   ],
   "verified": {
-    "billings": 236,
-    "inSourceText": true
+    "billings": 243,
+    "inSourceText": true,
+    "sets": 255
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "AMP",
+    "Living Room",
+    "Secret Garden",
+    "Grove",
+    "Fractal Forest",
+    "Pagoda",
+    "Village"
+  ],
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "Village",
+      "start": "18:00",
+      "end": "21:00",
+      "billing": "DNB Girls Takeover Hosted By Crystal Fresh",
+      "category": "event-block",
+      "reason": "a curated event printed as one block (an event title with several acts and extras), not one billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Fractal Forest",
+      "start": "14:00",
+      "end": "19:00",
+      "billing": "Fractal Funk Jam (Hosted by Smalltown DJS)",
+      "category": "event-block",
+      "reason": "a curated event printed as one block (an event title with several acts and extras), not one billed performance"
+    }
+  ]
 }

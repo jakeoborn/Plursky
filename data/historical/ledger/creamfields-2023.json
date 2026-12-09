@@ -1,26 +1,29 @@
 {
   "id": "creamfields-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "liverpoolworld.uk",
-    "url": "https://www.liverpoolworld.uk/whats-on/creamfields-north-2023-dates-tickets-full-lineup-weather-4245572",
-    "title": "Creamfields North 2023: Full line-up, tickets and weather forecast for Daresbury festival",
-    "publisher": "LiverpoolWorld",
-    "published": "2023-08-07",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/creamfieldsnorth23/",
+    "title": "Creamfields North 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-08-29",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "edd2792c269e219c89ba6a2be2947161a4ef661e037104157798dfbd2710feec",
-    "bytes": 3459
+    "sha256": "50da08acd408d0479a0b48dad8226bbb4e01fda86836386998186def2597b5de",
+    "bytes": 10788
   },
   "printed": {
-    "days": {
-      "2": "Friday, August 25",
-      "3": "Saturday, August 26",
-      "4": "Sunday, August 27"
-    }
+    "title": "Creamfields North 2023",
+    "days": [
+      "Friday 25th August",
+      "Saturday 26th August",
+      "Sunday 27th August",
+      "Thursday 24th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,14 +34,37 @@
     "evidence": "https://www.bbc.co.uk/news/uk-england-merseyside-66665009",
     "published": "2023-08-30"
   },
-  "note": "The daily lineup for the three main days as LiverpoolWorld printed it (published 7 August 2023, updated 21 August); the Thursday campers' opening night is not listed, and later changes are not shown.",
-  "emptyDays": [
-    "2023-08-24"
-  ],
+  "note": "258 sets on 24 stage headings (several are day takeovers of the same arena, e.g. Runway / Runway (Paradise) / Runway (Trick); Pepsi Max, Rong, Nation, Cream etc.), Thu 24 - Sun 27 Aug (Thu 24, Fri 63, Sat 89, Sun 82). The Thursday 24 Aug opening night (24 sets) falls outside the dates on record (25-27 Aug). Edit 2023-08-29, after the festival. Title says Creamfields North (the August Daresbury festival); https://clashfinder.com/m/creamfieldssouth23/ is the separate May event and was not used.",
   "verified": {
-    "billings": 177,
-    "inSourceText": true
+    "billings": 246,
+    "inSourceText": true,
+    "sets": 258
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Arc",
+    "Steel Yard",
+    "Runway (Paradise)",
+    "Mega Arena",
+    "Andy C presents",
+    "Nina Kraviz & Friends",
+    "Pepsi Max",
+    "Full On",
+    "Casa Bacardí",
+    "Hospitality",
+    "Horizon",
+    "Runway (Trick)",
+    "Sub_Aural",
+    "Higher Ground",
+    "All Gone Pete Tong",
+    "Runway",
+    "Fatboy Slim Loves",
+    "SHINE",
+    "MK presents",
+    "Goodgreef Xtra Hard",
+    "Cream Terrace",
+    "Rong",
+    "Nation",
+    "Cream"
+  ],
   "dropped": []
 }

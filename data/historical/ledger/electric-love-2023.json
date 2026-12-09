@@ -1,24 +1,25 @@
 {
   "id": "electric-love-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/electric-love-festival-2023",
-    "title": "Electric Love 2023 Lineup - Jul 5 - 8, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "heldenderfreizeit.com",
+    "url": "https://www.heldenderfreizeit.com/electric-love-festival-2023-line-up-timetable/",
+    "title": "Electric Love Festival 2023: das Line-up mit Timetable nach Stages",
+    "publisher": "Helden der Freizeit (heldenderfreizeit.com)",
+    "published": "2023-07-03",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "78474fe0190c34dcbd9d27360c6306677e860abee9d6265d0ef040a881db257b",
-    "bytes": 2792
+    "sha256": "cbd9019da16fb93ffa84600b5cf70610e8b1e85aebb77f70924d0d0b6e71b004",
+    "bytes": 19655
   },
   "printed": {
     "days": {
-      "1": "Jul 6, 2023",
-      "2": "Jul 7, 2023",
-      "3": "Jul 8, 2023"
+      "1": "Donnerstag, 6. Juli 2023",
+      "2": "Freitag, 7. Juli 2023",
+      "3": "Samstag, 8. Juli 2023"
     }
   },
   "datesFrom": {
@@ -30,11 +31,23 @@
     "evidence": "https://salzburg.orf.at/stories/3215172/",
     "published": "2023-07-09"
   },
-  "note": "JamBase festival listing page with the lineup by day; no publication date. The 8 acts it lists for Jul 5 (the warm-up party before the census run) are left out.",
-  "verified": {
-    "billings": 146,
-    "inSourceText": true
+  "note": "START TIMES ONLY: the page prints only start times ('18:15 Uhr: Artist', with a few variants like '20:50:' or '23:30 Uhr Major Conspiracy'), so end is blank. 172 sets on 7 stages over Thu 6 (55), Fri 7 (61), Sat 8 July (56): Main Stage (printed 'Main Stage' on Thursday and 'Mainstage' on Friday/Saturday, same stage), Heineken Starclub, Shutdown Stage, Hard Dance Factory, Club Circus, Blueboxx 90s Roller Disco, Biergarten. The Wednesday 5 July warm-up (Club Circus, Biergarten) is outside the edition dates and left out, as is a Thursday 21:45 'OPENING' show entry. After-midnight starts keep their night's day. No Electric Love 2023 Clashfinder exists (only 2018 and 2022); festivalpilot's 2023 page returned 404.",
+  "stageSpellings": {
+    "Main Stage": "Mainstage"
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 153,
+    "inSourceText": true,
+    "sets": 172
+  },
+  "stageOrder": [
+    "Heineken Starclub",
+    "Shutdown Stage",
+    "Hard Dance Factory",
+    "Club Circus",
+    "Blueboxx 90s Roller Disco",
+    "Biergarten",
+    "Mainstage"
+  ],
   "dropped": []
 }

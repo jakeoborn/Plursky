@@ -1,22 +1,30 @@
 {
   "id": "lightning-in-a-bottle-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "brooklynvegan.com",
-    "url": "https://www.brooklynvegan.com/lightning-in-a-bottle-festival-2023-lineup-diplo-caribou-phantogram-070-shake-tokimonsta-more/",
-    "title": "Lightning in a Bottle Festival 2023 lineup: Diplo, Caribou, Phantogram, 070 Shake, TOKiMONSTA, more",
-    "publisher": "BrooklynVegan",
-    "published": "2023-01-19",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lib2023full/",
+    "title": "Lightning in a Bottle 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-05-23",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "4427e48d3b2e9fa9d7f0bd7b88eae4c246a0ce8f4c923ad81f11b9961ea9b5cb",
-    "bytes": 2387
+    "sha256": "a3707594216a1943c2d276b5af964c1c0d089fd8cc5b1113031556979456a9fb",
+    "bytes": 12780
   },
   "printed": {
-    "days": null
+    "title": "Lightning in a Bottle 2023",
+    "days": [
+      "Friday 26th May",
+      "Saturday 27th May",
+      "Sunday 28th May",
+      "Wednesday 24th May",
+      "Thursday 25th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,15 +35,529 @@
     "evidence": "https://www.electricfeels.com/2023/06/17/lightning-in-a-bottle-creates-an-epic-20th-anniversary/",
     "published": "2023-06-17"
   },
-  "note": "The lineup for the three main stages (Lightning, Thunder, Woogie) as announced in January 2023, with no days; the community stages announced in March and any later changes are not shown.",
+  "note": "294 sets on 16 rows over Wed 24 to Sun 28 May: music stages Lightning, Thunder, The Junkyard, Grand Artique, The Stacks, Woogie, plus Compass/Art Clave/Yoga Sol/Fire Flow/Roaming/Unicorn Palace/Jive Joint/Martian Circus (workshops, performance, art). No Monday 29 May rows (departure day). 24-hour times. Last edited 2023-05-23, the day before gates. Other versions seen: lib23 'music only' (6 music stages, 223 acts, prints 12-hour times without am/pm, so ambiguous) and lib23etc (workshops only, 51 sets); lib2023full chosen for most sets and stages and readable times.",
+  "emptyDays": [
+    "2023-05-29"
+  ],
+  "spellings": {
+    "William Close & the Earth Harp Collective": "William Close & The Earth Harp Collective"
+  },
+  "excluded": [
+    {
+      "day": 3,
+      "stage": "Compass: The Beacon",
+      "start": "09:00",
+      "end": "12:00",
+      "billing": "Gong Sanctuary Sessions",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Compass: The Beacon",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Psychedelic state of the union",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Compass: The Beacon",
+      "start": "19:15",
+      "end": "20:15",
+      "billing": "Sunset ceremony @ the fire",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Compass: The Beacon",
+      "start": "22:45",
+      "end": "23:45",
+      "billing": "House of tarot",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Contact Improv",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Art Clave",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Clay Pinch Pot",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Art Clave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Cyanotype Solar Printmaking",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Art Clave",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Mandala Acrylic Painting",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Art Clave",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "Acrylic landscape painting",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Fire Flow Zone",
+      "start": "22:00",
+      "end": "02:00",
+      "billing": "Fire Flow Zone",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Roaming",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Museum of Oddities",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Roaming",
+      "start": "14:30",
+      "end": "18:30",
+      "billing": "Max & Sons Carpetmaxx Sales Team",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Compass: Oracle Cauldron",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "Meditation",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "The Unicorn Palace",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Dam Circus: Medieval Fantasy",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "The Unicorn Palace",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Variety Show",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "The Unicorn Palace",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Variety Show",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "Art Clave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Body painting",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "Fire Flow Zone",
+      "start": "22:00",
+      "end": "02:00",
+      "billing": "Fire Flow Zone",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "Roaming",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Museum of Oddities",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "Roaming",
+      "start": "14:15",
+      "end": "18:15",
+      "billing": "Carpet salesteam",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "The Unicorn Palace",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Opening yourself to non-monogamy",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "The Unicorn Palace",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Fuzzwald and the Rabbit",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "The Unicorn Palace",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "Frosty's fifteen minutes of fame",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "The Unicorn Palace",
+      "start": "20:00",
+      "end": "20:30",
+      "billing": "The pickle fairy party",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "The Unicorn Palace",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Variety Show",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "The Unicorn Palace",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Variety Show",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 5,
+      "stage": "Compass: The Beacon",
+      "start": "09:00",
+      "end": "12:00",
+      "billing": "Gong sanctuary",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 5,
+      "stage": "Art Clave",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Beginner calligraphy brush techniques",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 5,
+      "stage": "Art Clave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Mixed-media sculpture",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 5,
+      "stage": "Fire Flow Zone",
+      "start": "22:00",
+      "end": "02:00",
+      "billing": "Fire Flow Zone",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 5,
+      "stage": "Compass: Oracle Cauldron",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "Loving-kindness meditation",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Compass: Crossroads",
+      "start": "20:30",
+      "end": "23:00",
+      "billing": "Opening with the Heart: Cacao Ceremony",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Yoga Sol",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Ecstatic Dance",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Fire Flow Zone",
+      "start": "22:00",
+      "end": "02:00",
+      "billing": "Fire Flow Zone",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 1,
+      "stage": "The Unicorn Palace",
+      "start": "19:00",
+      "end": "22:15",
+      "billing": "Unicorn Palace",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 1,
+      "stage": "The Jive Joint",
+      "start": "15:00",
+      "end": "20:00",
+      "billing": "The Jive Joint",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 1,
+      "stage": "The Jive Joint",
+      "start": "00:00",
+      "end": "05:00",
+      "billing": "The Jive Joint",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Martian Circus",
+      "start": "20:00",
+      "end": "04:00",
+      "billing": "Martian Circus",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Compass: The Beacon",
+      "start": "09:00",
+      "end": "09:45",
+      "billing": "I am ready",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Compass: The Beacon",
+      "start": "10:00",
+      "end": "12:00",
+      "billing": "Gong Sanctuary Sessions",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Compass: The Beacon",
+      "start": "12:30",
+      "end": "13:15",
+      "billing": "Gong Sound Immersion Performance",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Compass: The Beacon",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Rose Alchemy: History & Distillation of Roses",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Compass: The Beacon",
+      "start": "19:50",
+      "end": "21:00",
+      "billing": "LIB Opening Ceremony @ The Fire",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "09:00",
+      "end": "10:15",
+      "billing": "Reca(LIB)ration",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Ecstatic Dance",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Art Clave",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Upcycled Wind Chimes",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Art Clave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "How to draw faces, Caricature 101",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Art Clave",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Bookbinding 101 - LIB Journal Making",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Fire Flow Zone",
+      "start": "22:00",
+      "end": "02:00",
+      "billing": "Fire Flow Zone",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Roaming",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Museum of Oddities",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Compass: Oracle Cauldron",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Bread & Circus",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "The Unicorn Palace",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Clown Yoga",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "The Unicorn Palace",
+      "start": "19:00",
+      "end": "19:30",
+      "billing": "The Pickle Fairy Party",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "The Unicorn Palace",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Dam Circus: Dark Circus",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "The Unicorn Palace",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Variety Show",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "The Unicorn Palace",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Variety Show",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Martian Circus",
+      "start": "20:00",
+      "end": "04:00",
+      "billing": "Martian Circus",
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    }
+  ],
   "verified": {
-    "billings": 74,
-    "inSourceText": true
+    "billings": 224,
+    "inSourceText": true,
+    "sets": 237
   },
   "stageOrder": [
     "Lightning",
     "Thunder",
+    "The Junkyard",
+    "Grand Artique",
+    "The Stacks",
     "Woogie"
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "The Stacks",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "The Stacks",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 5,
+      "stage": "The Stacks",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 5,
+      "stage": "The Stacks",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 2,
+      "stage": "The Stacks",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

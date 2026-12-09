@@ -134,10 +134,10 @@
    "name": "ARC Music Festival 2023",
    "year": 2023,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "5mag.net",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -159,8 +159,8 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 64,
-    "sets": 0
+    "artists": 66,
+    "sets": 67
    },
    "top": [
     "Adam Beyer",
@@ -756,7 +756,7 @@
    "top": [
     "The Chainsmokers",
     "Major Lazer",
-    "Kygo"
+    "Flume"
    ]
   },
   {
@@ -1660,7 +1660,7 @@
    "top": [
     "Excision",
     "ATLiens",
-    "Ganja White Night"
+    "Ray Volpe"
    ]
   },
   {
@@ -1670,10 +1670,10 @@
    "name": "Bass Canyon 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -1694,14 +1694,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 92,
-    "sets": 0
+    "stages": 3,
+    "artists": 90,
+    "sets": 90
    },
    "top": [
     "Excision",
     "Liquid Stranger",
-    "Black Tiger Sex Machine"
+    "Wooli"
    ]
   },
   {
@@ -3877,7 +3877,7 @@
    "top": [
     "Kygo",
     "Spoon",
-    "Chvrches"
+    "Twenty One Pilots"
    ]
   },
   {
@@ -4318,10 +4318,10 @@
    "name": "Bumbershoot 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "digitalmusicnews.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -4337,9 +4337,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 5,
     "artists": 68,
-    "sets": 0
+    "sets": 68
    },
    "top": [
     "A-Trak",
@@ -4713,7 +4713,7 @@
    "top": [
     "Fitz and the Tantrums",
     "Phantogram",
-    "Little Dragon"
+    "Warpaint"
    ]
   },
   {
@@ -4956,8 +4956,8 @@
     "sets": 354
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Maceo Plex"
    ]
   },
@@ -5228,8 +5228,8 @@
    },
    "top": [
     "Zedd",
-    "Nina Kraviz",
-    "Marco Carola"
+    "Marco Carola",
+    "Nina Kraviz"
    ]
   },
   {
@@ -6000,33 +6000,38 @@
    "name": "Creamfields 2023",
    "year": 2023,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "liverpoolworld.uk",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
     {
      "day": 1,
+     "date": "2023-08-24",
+     "label": "Thursday"
+    },
+    {
+     "day": 2,
      "date": "2023-08-25",
      "label": "Friday"
     },
     {
-     "day": 2,
+     "day": 3,
      "date": "2023-08-26",
      "label": "Saturday"
     },
     {
-     "day": 3,
+     "day": 4,
      "date": "2023-08-27",
      "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 177,
-    "sets": 0
+    "stages": 24,
+    "artists": 246,
+    "sets": 258
    },
    "top": [
     "Armin van Buuren",
@@ -6620,11 +6625,11 @@
    "name": "CRSSD Fest Fall 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -6639,14 +6644,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 27,
-    "sets": 0
+    "stages": 3,
+    "artists": 52,
+    "sets": 52
    },
    "top": [
-    "Amelie Lens",
-    "LP Giobbi",
-    "Chris Stussy"
+    "FISHER",
+    "Charlotte De Witte",
+    "Amelie Lens"
    ]
   },
   {
@@ -7021,10 +7026,10 @@
    "name": "Das Energi 2023",
    "year": 2023,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -7040,14 +7045,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 51,
-    "sets": 0
+    "stages": 3,
+    "artists": 48,
+    "sets": 48
    },
    "top": [
     "Excision",
     "DJ Snake",
-    "Zeds Dead"
+    "Timmy Trumpet"
    ]
   },
   {
@@ -7293,8 +7298,8 @@
    },
    "top": [
     "Kaskade",
-    "Seven Lions",
-    "Illenium"
+    "Illenium",
+    "Seven Lions"
    ]
   },
   {
@@ -8242,10 +8247,10 @@
    "name": "Decadence Colorado 2023",
    "year": 2023,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "westword.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8261,14 +8266,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 23,
-    "sets": 0
+    "stages": 2,
+    "artists": 27,
+    "sets": 27
    },
    "top": [
     "Steve Aoki",
     "Zeds Dead",
-    "FISHER"
+    "Fisher"
    ]
   },
   {
@@ -8787,10 +8792,10 @@
    "name": "Defqon.1 2023",
    "year": 2023,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "hard-facts.de",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8816,9 +8821,9 @@
     }
    ],
    "counts": {
-    "stages": 13,
-    "artists": 342,
-    "sets": 0
+    "stages": 14,
+    "artists": 409,
+    "sets": 425
    },
    "top": [
     "Da Tweekaz",
@@ -9348,7 +9353,7 @@
    "name": "Djakarta Warehouse Project 2023",
    "year": 2023,
    "timezone": "Asia/Makassar",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "tirto.id",
@@ -9374,7 +9379,7 @@
    "counts": {
     "stages": 5,
     "artists": 54,
-    "sets": 0
+    "sets": 54
    },
    "top": [
     "Alesso",
@@ -10837,11 +10842,11 @@
    "name": "EDC Mexico 2023",
    "year": 2023,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "infobae.com",
-    "scope": "partial"
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -10861,13 +10866,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 166,
-    "sets": 0
+    "stages": 9,
+    "artists": 262,
+    "sets": 263
    },
    "top": [
     "Tiësto",
-    "Martín Garrix",
+    "Martin Garrix",
     "Adam Beyer"
    ]
   },
@@ -12513,10 +12518,10 @@
    "name": "Electric Love 2023",
    "year": 2023,
    "timezone": "Europe/Vienna",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "heldenderfreizeit.com",
     "scope": "full"
    },
    "days": [
@@ -12537,9 +12542,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 146,
-    "sets": 0
+    "stages": 7,
+    "artists": 153,
+    "sets": 172
    },
    "top": [
     "Steve Aoki",
@@ -13010,7 +13015,7 @@
    "top": [
     "MARTIN GARRIX",
     "DA TWEEKAZ",
-    "NINA KRAVIZ"
+    "ALISON WONDERLAND"
    ]
   },
   {
@@ -13504,8 +13509,8 @@
    },
    "top": [
     "SUBTRONICS",
-    "BLACK TIGER SEX MACHINE",
-    "SULLIVAN KING"
+    "SULLIVAN KING",
+    "BLACK TIGER SEX MACHINE"
    ]
   },
   {
@@ -13813,10 +13818,10 @@
    "name": "Governors Ball 2023",
    "year": 2023,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "uproxx.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -13838,13 +13843,13 @@
    ],
    "counts": {
     "stages": 3,
-    "artists": 59,
-    "sets": 0
+    "artists": 61,
+    "sets": 61
    },
    "top": [
     "Diplo",
-    "Odesza",
-    "Kendrick Lamar"
+    "ODESZA",
+    "Sofi Tukker"
    ]
   },
   {
@@ -15581,7 +15586,7 @@
    "top": [
     "Seth Troxler",
     "Charlotte de Witte",
-    "Tiga"
+    "Cloonee"
    ]
   },
   {
@@ -15663,10 +15668,10 @@
    "name": "III Points 2023",
    "year": 2023,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "festivaldust.com",
     "scope": "full"
    },
    "days": [
@@ -15682,14 +15687,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 241,
-    "sets": 0
+    "stages": 11,
+    "artists": 187,
+    "sets": 188
    },
    "top": [
-    "Jamie Jones",
     "Richie Hawtin",
-    "The Martinez Brothers"
+    "The Martinez Brothers",
+    "Skrillex"
    ]
   },
   {
@@ -16124,8 +16129,8 @@
    },
    "top": [
     "TIËSTO",
-    "JAMIE JONES",
-    "ADAM BEYER"
+    "ADAM BEYER",
+    "JAMIE JONES"
    ]
   },
   {
@@ -16205,8 +16210,8 @@
     "sets": 0
    },
    "top": [
-    "Carl Cox",
     "Joseph Capriati",
+    "Carl Cox",
     "Fisher"
    ]
   },
@@ -16277,8 +16282,8 @@
     "sets": 0
    },
    "top": [
-    "JAMIE JONES",
     "ADAM BEYER",
+    "JAMIE JONES",
     "SETH TROXLER"
    ]
   },
@@ -16314,8 +16319,8 @@
    },
    "top": [
     "Jamie Jones",
-    "Carl Cox",
-    "Joseph Capriati"
+    "Joseph Capriati",
+    "Carl Cox"
    ]
   },
   {
@@ -16350,8 +16355,8 @@
    },
    "top": [
     "Carl Cox",
-    "Nina Kraviz",
-    "Marco Carola"
+    "Marco Carola",
+    "Nina Kraviz"
    ]
   },
   {
@@ -16458,8 +16463,8 @@
    },
    "top": [
     "Richie Hawtin",
-    "Carl Cox",
-    "Joseph Capriati"
+    "Joseph Capriati",
+    "Carl Cox"
    ]
   },
   {
@@ -16658,10 +16663,10 @@
    "name": "Lightning in a Bottle 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "brooklynvegan.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -16689,20 +16694,15 @@
      "day": 5,
      "date": "2023-05-28",
      "label": "Sunday"
-    },
-    {
-     "day": 6,
-     "date": "2023-05-29",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 74,
-    "sets": 0
+    "stages": 6,
+    "artists": 223,
+    "sets": 232
    },
    "top": [
-    "REZZ",
+    "Rezz",
     "Diplo",
     "Liquid Stranger"
    ]
@@ -17337,10 +17337,10 @@
    "name": "Lights All Night 2023",
    "year": 2023,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "festivaldust.com",
     "scope": "full"
    },
    "days": [
@@ -17356,14 +17356,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
+    "stages": 4,
+    "artists": 64,
+    "sets": 64
    },
    "top": [
-    "Skrillex",
+    "SKRILLEX",
     "NGHTMRE",
-    "Chris Lake"
+    "CHRIS LAKE"
    ]
   },
   {
@@ -18563,7 +18563,7 @@
    "name": "Lollapalooza Argentina 2023",
    "year": 2023,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "es.rollingstone.com",
@@ -18589,7 +18589,7 @@
    "counts": {
     "stages": 4,
     "artists": 89,
-    "sets": 0
+    "sets": 89
    },
    "top": [
     "ARMIN VAN BUUREN",
@@ -18979,10 +18979,10 @@
    "name": "Lollapalooza Brasil 2023",
    "year": 2023,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "g1.globo.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -19005,7 +19005,7 @@
    "counts": {
     "stages": 4,
     "artists": 79,
-    "sets": 0
+    "sets": 79
    },
    "top": [
     "Armin van Buuren",
@@ -19247,7 +19247,7 @@
    "top": [
     "Flux Pavilion",
     "Krewella",
-    "Axwell"
+    "Flume"
    ]
   },
   {
@@ -19457,10 +19457,10 @@
    "name": "Lollapalooza Chile 2023",
    "year": 2023,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "press",
+    "name": "latercera.com",
     "scope": "full"
    },
    "days": [
@@ -19483,10 +19483,10 @@
    "counts": {
     "stages": 5,
     "artists": 91,
-    "sets": 0
+    "sets": 91
    },
    "top": [
-    "Armin van Buuren",
+    "Armin Van Buuren",
     "Alison Wonderland",
     "John Summit"
    ]
@@ -19966,11 +19966,11 @@
    "name": "Lollapalooza India 2023",
    "year": 2023,
    "timezone": "Asia/Kolkata",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "rollingstoneindia.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -19986,13 +19986,13 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 29,
-    "sets": 0
+    "artists": 41,
+    "sets": 42
    },
    "top": [
     "Diplo",
     "Zhu",
-    "The Strokes"
+    "Madeon"
    ]
   },
   {
@@ -20134,10 +20134,10 @@
    "name": "Lost Lands 2023",
    "year": 2023,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20158,14 +20158,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 175,
-    "sets": 0
+    "stages": 6,
+    "artists": 164,
+    "sets": 164
    },
    "top": [
-    "Excision",
     "NGHTMRE",
-    "Borgore"
+    "Subtronics",
+    "Kayzo"
    ]
   },
   {
@@ -20513,10 +20513,10 @@
    "name": "Medusa Festival 2023",
    "year": 2023,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20537,14 +20537,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 135,
-    "sets": 0
+    "stages": 5,
+    "artists": 129,
+    "sets": 147
    },
    "top": [
     "W&W",
-    "Oliver Heldens",
-    "David Guetta"
+    "OLIVER HELDENS",
+    "DAVID GUETTA"
    ]
   },
   {
@@ -20939,10 +20939,10 @@
    "name": "Movement 2023",
    "year": 2023,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDMTunes",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20963,14 +20963,14 @@
     }
    ],
    "counts": {
-    "stages": 7,
-    "artists": 120,
-    "sets": 0
+    "stages": 6,
+    "artists": 113,
+    "sets": 113
    },
    "top": [
-    "Seth Troxler",
-    "Fisher",
-    "Skrillex"
+    "SETH TROXLER",
+    "FISHER",
+    "SKRILLEX"
    ]
   },
   {
@@ -21297,8 +21297,8 @@
    },
    "top": [
     "Richie Hawtin",
-    "Nina Kraviz",
-    "Nicole Moudaber"
+    "Nicole Moudaber",
+    "Nina Kraviz"
    ]
   },
   {
@@ -23578,10 +23578,10 @@
    "name": "Parookaville 2023",
    "year": 2023,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "festivalviewer.com (fan-made)",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -23603,8 +23603,8 @@
    ],
    "counts": {
     "stages": 10,
-    "artists": 235,
-    "sets": 0
+    "artists": 250,
+    "sets": 268
    },
    "top": [
     "Steve Aoki",
@@ -24157,10 +24157,10 @@
    "name": "Primavera Sound 2023",
    "year": 2023,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24181,9 +24181,9 @@
     }
    ],
    "counts": {
-    "stages": 15,
-    "artists": 243,
-    "sets": 0
+    "stages": 16,
+    "artists": 256,
+    "sets": 265
    },
    "top": [
     "Skrillex",
@@ -24787,10 +24787,10 @@
    "name": "Shambhala 2023",
    "year": 2023,
    "timezone": "America/Vancouver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24816,9 +24816,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 236,
-    "sets": 0
+    "stages": 7,
+    "artists": 241,
+    "sets": 253
    },
    "top": [
     "Excision",
@@ -25432,10 +25432,10 @@
    "name": "Sónar Barcelona 2023",
    "year": 2023,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "highxtar.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -25456,14 +25456,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 114,
-    "sets": 0
+    "stages": 9,
+    "artists": 121,
+    "sets": 122
    },
    "top": [
-    "Richie Hawtin",
-    "Amelie Lens",
-    "Solomun"
+    "RICHIE HAWTIN",
+    "AMELIE LENS",
+    "SOLOMUN"
    ]
   },
   {
@@ -25625,9 +25625,9 @@
     "sets": 141
    },
    "top": [
-    "Nina Kraviz",
     "Eric Prydz",
-    "Marco Carola"
+    "Marco Carola",
+    "Nina Kraviz"
    ]
   },
   {
@@ -26311,10 +26311,10 @@
    "name": "Summerfest 2023",
    "year": 2023,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "milwaukeerecord.com",
+    "name": "milwaukeemag.com",
     "scope": "full"
    },
    "days": [
@@ -26365,14 +26365,14 @@
     }
    ],
    "counts": {
-    "stages": 11,
-    "artists": 372,
-    "sets": 0
+    "stages": 13,
+    "artists": 259,
+    "sets": 273
    },
    "top": [
-    "Anna",
     "Gryffin",
-    "ODESZA"
+    "Odesza",
+    "Sofi Tukker"
    ]
   },
   {
@@ -28687,8 +28687,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28744,8 +28744,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28832,8 +28832,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28858,8 +28858,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28884,8 +28884,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28910,8 +28910,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28962,8 +28962,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -29014,8 +29014,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -29865,10 +29865,10 @@
    "name": "Tomorrowland Brasil 2023",
    "year": 2023,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "g1.globo.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -29886,7 +29886,7 @@
    "counts": {
     "stages": 5,
     "artists": 83,
-    "sets": 0
+    "sets": 83
    },
    "top": [
     "Tiësto",
@@ -30166,10 +30166,10 @@
    "name": "Tomorrowland Winter 2023",
    "year": 2023,
    "timezone": "Europe/Paris",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -30210,9 +30210,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 100,
-    "sets": 0
+    "stages": 12,
+    "artists": 142,
+    "sets": 210
    },
    "top": [
     "Steve Aoki",
@@ -30714,10 +30714,10 @@
    "name": "Ultra Europe 2023",
    "year": 2023,
    "timezone": "Europe/Zagreb",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "festtimetable.com (fan-made)",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -30738,9 +30738,9 @@
     }
    ],
    "counts": {
-    "stages": 1,
+    "stages": 4,
     "artists": 78,
-    "sets": 0
+    "sets": 79
    },
    "top": [
     "Steve Aoki",
@@ -31750,10 +31750,10 @@
    "name": "Ultra South Africa 2023",
    "year": 2023,
    "timezone": "Africa/Johannesburg",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "news24.com",
+    "name": "festtimetable.com",
     "scope": "full"
    },
    "days": [
@@ -31765,11 +31765,11 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 40,
-    "sets": 0
+    "artists": 43,
+    "sets": 43
    },
    "top": [
-    "Alesso",
+    "ALESSO",
     "Adam Beyer",
     "Oliver Heldens"
    ]
@@ -32131,10 +32131,10 @@
    "name": "Untold 2023",
    "year": 2023,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "descoperabucurestiul.eu",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -32161,11 +32161,11 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 223,
-    "sets": 0
+    "artists": 222,
+    "sets": 232
    },
    "top": [
-    "Armin Van Buuren",
+    "Armin van Buuren",
     "Steve Aoki",
     "Martin Garrix"
    ]
@@ -32571,7 +32571,7 @@
    "top": [
     "Tiësto",
     "Jamie Jones",
-    "Dimitri Vegas & Like Mike"
+    "Da Tweekaz"
    ]
   },
   {

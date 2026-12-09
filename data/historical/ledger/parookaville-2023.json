@@ -1,25 +1,29 @@
 {
   "id": "parookaville-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
     "kind": "fan_timetable",
-    "site": "festivalviewer.com",
-    "url": "https://festivalviewer.com/parookaville/lineup/2023",
-    "title": "Line-Up 2023 — Parookaville · festivalviewer.com",
-    "publisher": "Festival Viewer (festivalviewer.com)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/parookaville2k23/",
+    "title": "parookaville 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-06-28",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "165d09b7fd89a2409a513c803c1221bdb8be536443d4bffb00bea969c20e38d2",
-    "bytes": 45180
+    "sha256": "9391b7f7ce52e889a8b6ae116cc2551eb65efa24cbd22de093a79437f1bbcc60",
+    "bytes": 11332
   },
   "printed": {
-    "days": {
-      "1": "21 July | Friday",
-      "2": "22 July | Saturday",
-      "3": "23 July | Sunday"
-    }
+    "title": "parookaville 2023",
+    "days": [
+      "21/7/2023",
+      "22/7/2023",
+      "23/7/2023",
+      "20/7/2023"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,22 +34,225 @@
     "evidence": "https://de.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Parookaville&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-09T22:31:31Z rev 272028857"
   },
-  "note": "Community-sourced festival database table of every set (stage, date, time); the site says its data may not be fully accurate. Times are not used. This year's table dates sets after midnight by calendar day; those (start before 06:00) are counted on the festival night before. Pre-party and arrival-day sets outside the festival days, and non-music items (ceremonies, comedy, games, contests, fitness shows, surprise slots) are left out.",
+  "note": "293 sets on 10 stages (Mainstage, Bill's Factory, Cloud Factory, Power Plant, Time Lab, Desert Valley Stage, CUPRA Wacky Shack, Casa Bacardi, Brainwash, Penny DJ Tower): 21/7 (95), 22/7 (93), 23/7 (80), plus 25 sets on Thursday 20/7/2023, the warm-up night before the edition's dates. Day headings print as dates like 21/7/2023. Edited 2023-06-28, before the festival, but its Mainstage times match the later pville23 version (edited 2024-06-25, only 60 sets on Mainstage and Bill's Factory), so this larger version was chosen.",
+  "excluded": [
+    {
+      "day": "20/7/2023",
+      "stage": "Desert Valley Stage",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Brandon",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Desert Valley Stage",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Brian Cross",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Desert Valley Stage",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Wiwek x Sandro Silva",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Desert Valley Stage",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Mike Williams",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Desert Valley Stage",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "W&W",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Desert Valley Stage",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Darren Styles",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Desert Valley Stage",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "AXMO",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Casa Bacardi",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Gigo 'n' Migo",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Casa Bacardi",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Marwan Dua",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Casa Bacardi",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Salvatore Bruno",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Casa Bacardi",
+      "start": "20:00",
+      "end": "21:15",
+      "billing": "Klingande",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Casa Bacardi",
+      "start": "21:15",
+      "end": "22:30",
+      "billing": "Tube & Berger",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Casa Bacardi",
+      "start": "22:30",
+      "end": "00:00",
+      "billing": "AKA AKA",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Adaptativ",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "David Herrlich",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Max Bering",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Mark Bale",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Oliver Magenta",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "FRDY",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Jan-Christian Zeller",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "LOVRA",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "David Puentez",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "le Shuuk",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Gestört aber GeiL",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "20/7/2023",
+      "stage": "Penny DJ Tower",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Lost Identity",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    }
+  ],
   "verified": {
-    "billings": 235,
-    "inSourceText": true
+    "billings": 250,
+    "inSourceText": true,
+    "sets": 268
   },
   "stageOrder": [
-    "Bill's Factory",
-    "Brainwash",
-    "Casa Bacardi",
-    "Cloud Factory",
-    "CUPRA Wacky Shack",
-    "Desert Valley Stage",
     "Mainstage",
-    "Penny DJ Tower",
+    "Bill's Factory",
+    "Cloud Factory",
     "Power Plant",
-    "Time Lab"
+    "Time Lab",
+    "Desert Valley Stage",
+    "CUPRA Wacky Shack",
+    "Casa Bacardi",
+    "Brainwash",
+    "Penny DJ Tower"
   ],
   "dropped": []
 }

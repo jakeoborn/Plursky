@@ -1,25 +1,27 @@
 {
   "id": "lollapalooza-india-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "rollingstoneindia.com",
-    "url": "https://rollingstoneindia.com/festival-report-lollapalooza-india-2023/",
-    "title": "Festival Report: Lollapalooza India Shone a Light on Indian Indie and Showcased Top-Notch International Acts",
-    "publisher": "Rolling Stone India",
-    "published": "2023-01-30",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "edd4be6f7589a156c1b5b4ba6b2c1bb508eb5e812482a0a8a27f7dd144651eab",
-    "bytes": 13932
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lollaindia/",
+    "title": "Lollapalooza India 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-01-23",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "3856be058e8abbad7182abba4ad250d49a108397df26f26428ce48478d7a0fee",
+    "bytes": 4043
   },
   "printed": {
-    "days": {
-      "1": "day one",
-      "2": "day two"
-    }
+    "title": "Lollapalooza India 2023",
+    "days": [
+      "Saturday 28th January",
+      "Sunday 29th January"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,16 +32,17 @@
     "evidence": "https://www.thehindu.com/entertainment/lollapalooza-india-enthrals-mumbai-to-return-in-2024/article66450262.ece",
     "published": "2023-01-30"
   },
-  "note": "Rolling Stone India's report on both days, published the day after the festival. Only the 29 acts it says performed are kept, each on the day and stage the report gives; the report gives no stage for Raveena. The bill had about 40 acts, so the scope is partial. Guests who joined other sets (KAVYA with Sandunes; Kayan, Hanumankind, Burrah and Rashmeet Kaur with House of Hashbass) are not billed as acts, though Kayan's own set is. Names are kept as printed, including Cheslea Cutler (Chelsea Cutler).",
+  "note": "42 sets on 4 stages (BudX Stage, Walkers & Co Stage, Nexa Stage, Perry's x Budweiser Beats Stage) over Sat 28 and Sun 29 January, 24-hour times. Event code is 'lollaindia' (no year in it) but the title and dates are 2023. Only 2023 Clashfinder; last edited 2023-01-23, five days before.",
   "verified": {
-    "billings": 29,
-    "inSourceText": true
+    "billings": 41,
+    "inSourceText": true,
+    "sets": 42
   },
   "stageOrder": [
-    "NEXA Stage",
-    "BUDX Stage",
-    "Perry’s X Budweiser Beats Stage",
-    "Walkers & Co Stage"
+    "BudX Stage",
+    "Walkers & Co Stage",
+    "Nexa Stage",
+    "Perry's x Budweiser Beats Stage"
   ],
   "dropped": []
 }

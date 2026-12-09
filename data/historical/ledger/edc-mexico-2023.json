@@ -1,25 +1,24 @@
 {
   "id": "edc-mexico-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "infobae.com",
-    "url": "https://www.infobae.com/mexico/2023/02/21/horarios-completos-del-edc-mexico-2023/",
-    "title": "Horarios completos del EDC México 2023",
-    "publisher": "Infobae",
-    "published": "2023-02-21",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "35ac2e54b5ac48c8c0fc901509405c57b08c101bcae9d429cfe765e5685a7a61",
-    "bytes": 3217
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2023",
+    "title": "EDC Mexico 2023 Set Times & Lineup — February 24 - 26, 2023 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "653319b192af7b01d8c98f4686c938c98820a216577b709946e4125e38416fd4",
+    "bytes": 72237
   },
   "printed": {
     "days": {
-      "1": "Viernes 24:",
-      "2": "Sábado 25:",
-      "3": "Domingo 26:"
+      "1": "Friday, February 24",
+      "2": "Saturday, February 25",
+      "3": "Sunday, February 26"
     }
   },
   "datesFrom": {
@@ -31,11 +30,22 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "A day-by-day list printed three days before the festival that leaves out some billed acts (e.g. Illenium, R3hab), so it is marked partial; spellings are kept as printed, Jessica Audiffred is listed on Friday and Saturday as printed, and the set tags \"DJ Set\" and \"Sunset Set\" printed as list items are left out.",
+  "note": "263 sets on 9 stages (kineticFIELD, circuitGROUNDS, neonGARDEN, wasteLAND, stereoBLOOM, MIXX STAGE, bionicJUNGLE, mushroomhouseARTCAR, Boombox Art Car), Fri 24 (76), Sat 25 (94), Sun 26 Feb (93), start and end times; rows from the page's list section (page updated Sep 16, 2026). Chosen over the Clashfinder because the only 2023 Clashfinder, https://clashfinder.com/m/edcmx23/ (edit 2023-02-26, 3 edits), has just 60 sets on 2 stages (kineticFIELD, circuitGROUNDS); its times match Humble's for those stages. Other source seen, not fetched: festtimetable.com EDC Mexico 2023 pages.",
   "verified": {
-    "billings": 166,
-    "inSourceText": true
+    "billings": 262,
+    "inSourceText": true,
+    "sets": 263
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "kineticFIELD",
+    "circuitGROUNDS",
+    "neonGARDEN",
+    "wasteLAND",
+    "stereoBLOOM",
+    "MIXX STAGE",
+    "bionicJUNGLE",
+    "mushroomhouseARTCAR",
+    "Boombox Art Car"
+  ],
   "dropped": []
 }

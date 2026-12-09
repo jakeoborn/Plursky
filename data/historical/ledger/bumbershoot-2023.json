@@ -1,25 +1,27 @@
 {
   "id": "bumbershoot-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "digitalmusicnews.com",
-    "url": "https://www.digitalmusicnews.com/2023/05/16/bumbershoot-daily-lineup-2023/",
-    "title": "Bumbershoot Announces Daily 2023 Lineup",
-    "publisher": "Digital Music News",
-    "published": "2023-05-16",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/bumber23/",
+    "title": "Bumbershoot 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-08-26",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c2b79b6b3e8fbde692aa58c63c1efe1353ec563e0a0a17d808ca0e07205662a7",
-    "bytes": 4516
+    "sha256": "0329ec5b749f4e7d5592605cdeb10358ce162ec702a3244afbfac5307043c9a4",
+    "bytes": 4811
   },
   "printed": {
-    "days": {
-      "1": "Saturday, September 2",
-      "2": "Sunday, September 3"
-    }
+    "title": "Bumbershoot 2023",
+    "days": [
+      "Saturday 2nd September",
+      "Sunday 3rd September"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,18 @@
     "evidence": "https://www.seattletimes.com/entertainment/music/review-revamped-bumbershoot-is-a-reassertion-of-seattles-identity/",
     "published": "2023-09-04"
   },
-  "note": "The daily music lineup as announced on 16 May 2023; acts added later (Warpaint, Bomba Estéreo's slot changes and others) are not shown.",
+  "note": "68 sets on 5 stages (KEXP, Fountain, Fisher, Mural, Vera), Sat 2 and Sun 3 Sep (34 + 34). Edit 2023-08-26, a week before the festival, so late changes may be missing. Only 2023 Bumbershoot Clashfinder found; comedy and arts programming not included.",
   "verified": {
     "billings": 68,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 68
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "KEXP",
+    "Fountain",
+    "Fisher",
+    "Mural",
+    "Vera"
+  ],
   "dropped": []
 }

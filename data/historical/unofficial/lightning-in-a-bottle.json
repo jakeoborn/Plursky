@@ -288,8 +288,7 @@
     "year": 2023,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-05-24",
@@ -310,12 +309,23 @@
       [
         "2023-05-28",
         "Sunday"
-      ],
-      [
-        "2023-05-29",
-        "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Compass: The Beacon",
+        "Compass: Oracle Cauldron",
+        "Compass: Crossroads",
+        "Art Clave",
+        "Roaming",
+        "Fire Flow Zone",
+        "Yoga Sol",
+        "The Unicorn Palace",
+        "Martian Circus",
+        "The Jive Joint"
+      ],
+      "why": "These rows are workshops, talks, art classes, roaming performers and venue names, not billed music sets."
+    }
   },
   "lightning-in-a-bottle-2024": {
     "festivalId": "lightning-in-a-bottle",
