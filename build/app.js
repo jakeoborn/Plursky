@@ -247,74 +247,18 @@ function _onbCount(n, one, many) {
 function _onbFoundLine(sum) {
   return [sum.photos ? _onbCount(sum.photos, "photo", "photos") : null, sum.videos ? _onbCount(sum.videos, "video", "videos") : null].filter(Boolean).join(" and ");
 }
-var ONB_WALL_IDS = ["edc-lv-2026", "tomorrowland-2027", "ultra-miami-2026", "coachella-2027", "lollapalooza-2026", "escape-halloween-2026", "acl-2026", "crssd-fall-2026", "outside-lands-2026", "nocturnal-wonderland-2026", "iii-points-2026", "governors-ball-2026"];
-function _onbWallTiles() {
-  var art = window.PLURSKY_FESTIVAL_ART || {};
-  var reg = window.FESTIVALS_REGISTRY || [];
-  return ONB_WALL_IDS.map(id => {
-    var r = art[id];
-    if (!r || r.kind !== "photo" || !/^festival-art\/[a-z0-9-]+\.webp$/.test(r.card || "")) return null;
-    var cfg = reg.find(f => f.config?.id === id)?.config;
-    var name = String(cfg?.shortName || cfg?.name || "").replace(/\s+\d{4}$/, "");
-    return name ? {
-      id,
-      src: "./" + r.card,
-      name
-    } : null;
-  }).filter(Boolean);
-}
 function OnbScanArt() {
-  var tiles = React.useMemo(_onbWallTiles, []);
-  if (tiles.length < 6) {
-    return React.createElement("div", {
-      "aria-hidden": "true",
-      style: {
-        display: "grid",
-        placeItems: "center"
-      }
-    }, React.createElement("div", {
-      className: "duo-well",
-      style: {
-        width: 120,
-        height: 120,
-        borderRadius: 32,
-        display: "grid",
-        placeItems: "center",
-        color: "var(--acc-ink)"
-      }
-    }, React.createElement("svg", {
-      width: "56",
-      height: "56",
-      viewBox: "0 0 24 24",
-      fill: "none",
-      stroke: "currentColor",
-      strokeWidth: "1.6",
-      strokeLinecap: "round",
-      strokeLinejoin: "round"
-    }, React.createElement("path", {
-      d: "M4 12 a8 8 0 1 0 2.4-5.7"
-    }), React.createElement("path", {
-      d: "M4 4 v4.5 h4.5"
-    }), React.createElement("path", {
-      d: "M12 8 v4.2 l2.8 1.8"
-    }))));
-  }
-  var cols = [0, 1, 2].map(c => tiles.filter((_, i) => i % 3 === c));
   return React.createElement("div", {
     "aria-hidden": "true",
-    "data-onb-wall": tiles.length,
-    className: "onb-wall"
-  }, cols.map((col, c) => React.createElement("div", {
-    key: c,
-    className: "onb-wall-col" + (c === 1 ? " rev" : "")
-  }, [...col, ...col].map((t, i) => React.createElement("div", {
-    key: t.id + i,
-    className: "onb-wall-tile"
+    className: "onb-sun"
   }, React.createElement("img", {
-    src: t.src,
+    src: "./first-visit-sun.webp",
     alt: "",
-    decoding: "async"
-  }), React.createElement("span", null, t.name))))));
+    width: "638",
+    height: "768",
+    decoding: "async",
+    fetchpriority: "high"
+  }));
 }
 function OnbScanStep({
   native,

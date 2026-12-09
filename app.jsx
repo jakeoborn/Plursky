@@ -188,53 +188,15 @@ function _onbFoundLine(sum) {
           sum.videos ? _onbCount(sum.videos, "video", "videos") : null].filter(Boolean).join(" and ");
 }
 
-// The first screen's hero: a slow-drifting wall of festival photos from the
-// festival-art ledger (the one door for festival art, in-app only), so the
-// first thing a new visitor sees is festivals, not an icon. Each tile names
-// its festival. Decoration only (aria-hidden); the words below carry the
-// meaning. Falls back to the Memories "Scan past festivals" mark when the
-// ledger has too few photos. Motion stops under prefers-reduced-motion.
-const ONB_WALL_IDS = [
-  "edc-lv-2026", "tomorrowland-2027", "ultra-miami-2026", "coachella-2027", "lollapalooza-2026", "escape-halloween-2026",
-  "acl-2026", "crssd-fall-2026", "outside-lands-2026", "nocturnal-wonderland-2026", "iii-points-2026", "governors-ball-2026",
-];
-function _onbWallTiles() {
-  const art = window.PLURSKY_FESTIVAL_ART || {};
-  const reg = window.FESTIVALS_REGISTRY || [];
-  return ONB_WALL_IDS.map(id => {
-    const r = art[id];
-    if (!r || r.kind !== "photo" || !/^festival-art\/[a-z0-9-]+\.webp$/.test(r.card || "")) return null;
-    const cfg = reg.find(f => f.config?.id === id)?.config;
-    const name = String(cfg?.shortName || cfg?.name || "").replace(/\s+\d{4}$/, "");
-    return name ? { id, src: "./" + r.card, name } : null;
-  }).filter(Boolean);
-}
+// The first screen's hero: the sun-over-the-crowd print Jacob picked from the
+// Nano Banana concepts (2026-12-09, first-visit-A; generated for Plursky with
+// Gemini, no festival's marks or photos). Decoration only (aria-hidden); the
+// words below carry the meaning. The box keeps the art's 638:768 shape so
+// nothing shifts when it loads.
 function OnbScanArt() {
-  const tiles = React.useMemo(_onbWallTiles, []);
-  if (tiles.length < 6) {
-    // The Memories "Scan past festivals" mark, at hero size.
-    return (
-      <div aria-hidden="true" style={{ display: "grid", placeItems: "center" }}>
-        <div className="duo-well" style={{ width: 120, height: 120, borderRadius: 32, display: "grid", placeItems: "center", color: "var(--acc-ink)" }}>
-          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M4 12 a8 8 0 1 0 2.4-5.7"/><path d="M4 4 v4.5 h4.5"/><path d="M12 8 v4.2 l2.8 1.8"/></svg>
-        </div>
-      </div>
-    );
-  }
-  const cols = [0, 1, 2].map(c => tiles.filter((_, i) => i % 3 === c));
   return (
-    <div aria-hidden="true" data-onb-wall={tiles.length} className="onb-wall">
-      {cols.map((col, c) => (
-        <div key={c} className={"onb-wall-col" + (c === 1 ? " rev" : "")}>
-          {/* Twice over, so the drift loops without a seam; the browser fetches each photo once. */}
-          {[...col, ...col].map((t, i) => (
-            <div key={t.id + i} className="onb-wall-tile">
-              <img src={t.src} alt="" decoding="async" />
-              <span>{t.name}</span>
-            </div>
-          ))}
-        </div>
-      ))}
+    <div aria-hidden="true" className="onb-sun">
+      <img src="./first-visit-sun.webp" alt="" width="638" height="768" decoding="async" fetchpriority="high" />
     </div>
   );
 }
