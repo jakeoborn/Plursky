@@ -43,7 +43,7 @@
     "year": 2024,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-09-20",
@@ -57,7 +57,19 @@
         "2024-09-22",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Wednesday 18th September",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Thursday 19th September",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        }
+      ]
+    }
   },
   "lost-lands-2023": {
     "festivalId": "lost-lands",

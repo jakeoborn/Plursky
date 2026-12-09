@@ -1,25 +1,30 @@
 {
   "id": "lost-lands-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lost-lands-2024",
-    "title": "Lost Lands 2024 Lineup - Sep 18 - 22, 2024",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lostlands2424/",
+    "title": "Lost Lands 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-09-20",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "61cedc18e2be700906e2382d3d3f146edd4f40e09b6a1444f1dcfe735c8ddfeb",
-    "bytes": 4088
+    "sha256": "4fa23173a7fed8c26323bef5666264ecc96387a2250725fdf51cb6cfd101396d",
+    "bytes": 8808
   },
   "printed": {
-    "days": {
-      "1": "Sep 20, 2024",
-      "2": "Sep 21, 2024",
-      "3": "Sep 22, 2024"
-    }
+    "title": "Lost Lands 2024",
+    "days": [
+      "Thursday 19th September",
+      "Friday 20th September",
+      "Saturday 21st September",
+      "Sunday 22nd September",
+      "Wednesday 18th September"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +35,303 @@
     "evidence": "https://web.archive.org/web/20260518000827/https://www.lostlandsfestival.com/wp-content/uploads/2024/09/Lost_Lands_2024_FlyerV7_4x5.jpg",
     "published": "2026-05-18"
   },
-  "note": "JamBase festival listing of the Lost Lands 2024 lineup, grouped by date; the page carries no publication date, some joint sets are listed under each member name, and late changes may not be shown. The listing also has Wednesday and Thursday early-arrival acts and a Dates Pending group, outside the census Friday to Sunday run, which are not listed here.",
+  "note": "213 sets on 7 stages (Prehistoric Stage, Wompy Woods, The Crater, Forest Stage, Subsidia Stage, Raptor Stage, The Grove). Day headings Wed 18 (20) and Thu 19 September (14) are pre-party days outside the edition; edition days Fri 20 (61), Sat 21 (61), Sun 22 (57) = 179 sets. Last edited 2024-09-20, the first festival day. Other version: lostlands2k24 (55 sets on 2 stages, edited 2024-09-23), not used. 24-hour times.",
+  "excluded": [
+    {
+      "day": "Thursday 19th September",
+      "stage": "Prehistoric Stage",
+      "start": "19:00",
+      "end": "22:00",
+      "billing": "Mega B2B2B2B2B2B Pre-Party at the Prehistoric + The Crater stages",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Crater",
+      "start": "13:00",
+      "end": "13:55",
+      "billing": "Subchvrge",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Crater",
+      "start": "14:00",
+      "end": "14:55",
+      "billing": "uSAYbFLOW",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Crater",
+      "start": "15:00",
+      "end": "15:55",
+      "billing": "Freaky",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Crater",
+      "start": "16:00",
+      "end": "16:55",
+      "billing": "Vampa",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Crater",
+      "start": "17:00",
+      "end": "17:55",
+      "billing": "Automhate",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Crater",
+      "start": "18:00",
+      "end": "18:55",
+      "billing": "Louiejayxx",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Crater",
+      "start": "19:00",
+      "end": "22:00",
+      "billing": "Mega B2B2B2B2B2B Pre-Party at the Prehistoric + The Crater stages",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Grove",
+      "start": "13:00",
+      "end": "13:55",
+      "billing": "Wiley",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Grove",
+      "start": "14:00",
+      "end": "14:55",
+      "billing": "Lumasi",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Grove",
+      "start": "15:00",
+      "end": "15:55",
+      "billing": "Trxggx",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Grove",
+      "start": "16:00",
+      "end": "16:55",
+      "billing": "FrostTop",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Grove",
+      "start": "17:00",
+      "end": "17:55",
+      "billing": "Rossy",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 19th September",
+      "stage": "The Grove",
+      "start": "18:00",
+      "end": "18:55",
+      "billing": "Ash Halo",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "12:50",
+      "end": "13:40",
+      "billing": "BBX",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "13:45",
+      "end": "14:35",
+      "billing": "Chango",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "14:40",
+      "end": "15:30",
+      "billing": "Pierce",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "15:35",
+      "end": "16:25",
+      "billing": "Bommer",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "16:30",
+      "end": "17:20",
+      "billing": "Celo",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "17:25",
+      "end": "18:15",
+      "billing": "Deucez",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "18:20",
+      "end": "19:10",
+      "billing": "Perry Wayne",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "19:15",
+      "end": "20:05",
+      "billing": "Hi I'm Ghost",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "20:10",
+      "end": "21:00",
+      "billing": "Riot",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Crater",
+      "start": "21:05",
+      "end": "21:55",
+      "billing": "Oliverse",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "12:50",
+      "end": "13:40",
+      "billing": "Humansion",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "13:45",
+      "end": "14:35",
+      "billing": "jordnmoody",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "14:40",
+      "end": "15:30",
+      "billing": "BRAINRACK",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "15:35",
+      "end": "16:25",
+      "billing": "Mport",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "16:30",
+      "end": "17:20",
+      "billing": "Mythm",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "17:25",
+      "end": "18:15",
+      "billing": "Abelation",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "18:20",
+      "end": "19:10",
+      "billing": "Digital Ethos",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "19:15",
+      "end": "20:05",
+      "billing": "Lucille Croft",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "20:10",
+      "end": "21:00",
+      "billing": "Ravenscoon",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 18th September",
+      "stage": "The Grove",
+      "start": "21:05",
+      "end": "21:55",
+      "billing": "MitiS",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    }
+  ],
   "verified": {
-    "billings": 180,
-    "inSourceText": true
+    "billings": 177,
+    "inSourceText": true,
+    "sets": 179
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Prehistoric Stage",
+    "Wompy Woods",
+    "The Crater",
+    "Forest Stage",
+    "Subsidia Stage",
+    "Raptor Stage"
+  ],
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "Prehistoric Stage",
+      "start": "22:50",
+      "end": "00:00",
+      "billing": "Closing Ceremony",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

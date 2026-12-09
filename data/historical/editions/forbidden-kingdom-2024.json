@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,113 +18,39 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "forbidden-kingdom-2024:forbidden-stage",
+   "name": "Forbidden Stage"
+  },
+  {
+   "id": "forbidden-kingdom-2024:cyberian-stage",
+   "name": "Cyberian Stage"
+  },
+  {
+   "id": "forbidden-kingdom-2024:mystic-stage",
+   "name": "Mystic Stage"
+  },
+  {
+   "id": "forbidden-kingdom-2024:village-stage",
+   "name": "Village Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "forbidden-kingdom-2024:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
+   "id": "forbidden-kingdom-2024:ctrl-q",
+   "name": "CTRL-Q",
+   "key": "ctrl-q",
    "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ctrl-q"
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:jessica-audiffred",
-   "name": "Jessica Audiffred",
-   "key": "jessica-audiffred",
+   "id": "forbidden-kingdom-2024:kozmoz",
+   "name": "KOZMOZ",
+   "key": "kozmoz",
    "performers": [
-    "jessica-audiffred"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:algo",
-   "name": "Algo",
-   "key": "algo",
-   "performers": [
-    "algo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:dack-janiels",
-   "name": "Dack Janiels",
-   "key": "dack-janiels",
-   "performers": [
-    "dack-janiels"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:atliens",
-   "name": "ATLiens",
-   "key": "atliens",
-   "performers": [
-    "atliens"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:aweminus",
-   "name": "Aweminus",
-   "key": "aweminus",
-   "performers": [
-    "aweminus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:barely-alive",
-   "name": "BARELY ALIVE",
-   "key": "barely-alive",
-   "performers": [
-    "barely-alive"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:blanke",
-   "name": "Blanke",
-   "key": "blanke",
-   "performers": [
-    "blanke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kozmoz"
    ]
   },
   {
@@ -133,196 +59,6 @@
    "key": "celo",
    "performers": [
     "celo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:chibs",
-   "name": "Chibs",
-   "key": "chibs",
-   "performers": [
-    "chibs"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:critical-soundsystem",
-   "name": "Critical Soundsystem",
-   "key": "critical-soundsystem",
-   "performers": [
-    "critical-soundsystem"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:kasra",
-   "name": "Kasra",
-   "key": "kasra",
-   "performers": [
-    "kasra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:enei",
-   "name": "Enei",
-   "key": "enei",
-   "performers": [
-    "enei"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:ctrl-q",
-   "name": "Ctrl-Q",
-   "key": "ctrl-q",
-   "performers": [
-    "ctrl-q"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:delta-heavy",
-   "name": "Delta Heavy",
-   "key": "delta-heavy",
-   "performers": [
-    "delta-heavy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:doctor-p",
-   "name": "Doctor P",
-   "key": "doctor-p",
-   "performers": [
-    "doctor-p"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:funtcase",
-   "name": "FuntCase",
-   "key": "funtcase",
-   "performers": [
-    "funtcase"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:dubloadz",
-   "name": "Dubloadz",
-   "key": "dubloadz",
-   "performers": [
-    "dubloadz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:excision",
-   "name": "Excision",
-   "key": "excision",
-   "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:svdden-death",
-   "name": "SVDDEN DEATH",
-   "key": "svdden-death",
-   "performers": [
-    "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:sullivan-king",
-   "name": "Sullivan King",
-   "key": "sullivan-king",
-   "performers": [
-    "sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:wooli",
-   "name": "Wooli",
-   "key": "wooli",
-   "performers": [
-    "wooli"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:goon",
-   "name": "Goon",
-   "key": "goon",
-   "performers": [
-    "goon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -331,11 +67,100 @@
    "key": "he-h",
    "performers": [
     "he-h"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:kompany",
+   "name": "KOMPANY",
+   "key": "kompany",
+   "performers": [
+    "kompany"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:barely-alive",
+   "name": "BARELY ALIVE",
+   "key": "barely-alive",
+   "performers": [
+    "barely-alive"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:doctor-p-b2b-funtcase",
+   "name": "DOCTOR P B2B FUNTCASE",
+   "key": "doctor-p-b2b-funtcase",
+   "performers": [
+    "doctor-p",
+    "funtcase"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:adventure-club-b2b-jessica-audiffred",
+   "name": "ADVENTURE CLUB B2B JESSICA AUDIFFRED",
+   "key": "adventure-club-b2b-jessica-audiffred",
+   "performers": [
+    "adventure-club",
+    "jessica-audiffred"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:atliens",
+   "name": "ATLIENS",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:excision-b2b-svdden-death-b2b-sullivan-king-b2b-wooli",
+   "name": "EXCISION B2B SVDDEN DEATH B2B SULLIVAN KING B2B WOOLI",
+   "key": "excision-b2b-svdden-death-b2b-sullivan-king-b2b-wooli",
+   "performers": [
+    "excision",
+    "svdden-death",
+    "sullivan-king",
+    "wooli"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:goon",
+   "name": "GOON",
+   "key": "goon",
+   "performers": [
+    "goon"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:superave-b2b-super-future",
+   "name": "SUPERAVE. B2B SUPER FUTURE",
+   "key": "superave-b2b-super-future",
+   "performers": [
+    "superave",
+    "super-future"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:smoakland",
+   "name": "SMOAKLAND",
+   "key": "smoakland",
+   "performers": [
+    "smoakland"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:chibs",
+   "name": "CHIBS",
+   "key": "chibs",
+   "performers": [
+    "chibs"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:vuiiigur",
+   "name": "VUIIIGUR",
+   "key": "vuiiigur",
+   "performers": [
+    "vuiiigur"
    ]
   },
   {
@@ -344,365 +169,137 @@
    "key": "hol",
    "performers": [
     "hol"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:hukae",
-   "name": "Hukae",
-   "key": "hukae",
-   "performers": [
-    "hukae"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:k-motionz",
-   "name": "K Motionz",
-   "key": "k-motionz",
-   "performers": [
-    "k-motionz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:kai-wachi",
-   "name": "Kai Wachi",
-   "key": "kai-wachi",
-   "performers": [
-    "kai-wachi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:kompany",
-   "name": "Kompany",
-   "key": "kompany",
-   "performers": [
-    "kompany"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:kozmoz",
-   "name": "Kozmoz",
-   "key": "kozmoz",
-   "performers": [
-    "kozmoz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:mad-dubz",
-   "name": "Mad Dubz",
-   "key": "mad-dubz",
-   "performers": [
-    "mad-dubz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:the-masquerade",
-   "name": "The Masquerade",
-   "key": "the-masquerade",
-   "performers": [
-    "the-masquerade"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:mefjus",
-   "name": "Mefjus",
-   "key": "mefjus",
-   "performers": [
-    "mefjus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:muzz-dj",
-   "name": "MUZZ (DJ)",
-   "key": "muzz-dj",
-   "performers": [
-    "muzz-dj"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:nrve",
-   "name": "NRVE",
-   "key": "nrve",
-   "performers": [
-    "nrve"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:mob",
-   "name": "Mob",
-   "key": "mob",
-   "performers": [
-    "mob"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:pyke",
-   "name": "Pyke",
-   "key": "pyke",
-   "performers": [
-    "pyke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:ray-volpe",
-   "name": "Ray Volpe",
-   "key": "ray-volpe",
-   "performers": [
-    "ray-volpe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:reaper",
-   "name": "Reaper",
-   "key": "reaper",
-   "performers": [
-    "reaper"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:rebel-scum",
-   "name": "Rebel Scum",
-   "key": "rebel-scum",
-   "performers": [
-    "rebel-scum"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:sanzu-dj",
-   "name": "Sanzu (DJ)",
-   "key": "sanzu-dj",
-   "performers": [
-    "sanzu-dj"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:7l",
-   "name": "7L",
-   "key": "7l",
-   "performers": [
-    "7l"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:siren",
-   "name": "Siren",
-   "key": "siren",
-   "performers": [
-    "siren"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:skellytn",
-   "name": "Skellytn",
-   "key": "skellytn",
-   "performers": [
-    "skellytn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:smoakland",
-   "name": "Smoakland",
-   "key": "smoakland",
-   "performers": [
-    "smoakland"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "forbidden-kingdom-2024:subtronics",
-   "name": "Subtronics",
+   "name": "SUBTRONICS",
    "key": "subtronics",
    "performers": [
     "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:sweettooth",
-   "name": "SweetTooth",
-   "key": "sweettooth",
+   "id": "forbidden-kingdom-2024:ray-volpe",
+   "name": "RAY VOLPE",
+   "key": "ray-volpe",
    "performers": [
-    "sweettooth"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ray-volpe"
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:lev3l",
-   "name": "Lev3l",
-   "key": "lev3l",
+   "id": "forbidden-kingdom-2024:kai-wachi",
+   "name": "KAI WACHI",
+   "key": "kai-wachi",
    "performers": [
-    "lev3l"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kai-wachi"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:masquerade-b2b2b2b",
+   "name": "MASQUERADE B2B2B2B",
+   "key": "masquerade-b2b2b2b",
+   "performers": [
+    "masquerade-b2b2b2b"
    ]
   },
   {
    "id": "forbidden-kingdom-2024:terminal-velocity",
-   "name": "Terminal Velocity",
+   "name": "TERMINAL VELOCITY",
    "key": "terminal-velocity",
    "performers": [
     "terminal-velocity"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:the-supers",
-   "name": "The Supers",
-   "key": "the-supers",
+   "id": "forbidden-kingdom-2024:rebel-scum",
+   "name": "REBEL SCUM",
+   "key": "rebel-scum",
    "performers": [
-    "the-supers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "rebel-scum"
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:superave",
-   "name": "SuperAve.",
-   "key": "superave",
+   "id": "forbidden-kingdom-2024:muzz",
+   "name": "MUZZ",
+   "key": "muzz",
    "performers": [
-    "superave"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "muzz"
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:super-future",
-   "name": "Super Future",
-   "key": "super-future",
+   "id": "forbidden-kingdom-2024:siren",
+   "name": "SIREN",
+   "key": "siren",
    "performers": [
-    "super-future"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "siren"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:skellytn",
+   "name": "SKELLYTN",
+   "key": "skellytn",
+   "performers": [
+    "skellytn"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:blanke",
+   "name": "BLANKE",
+   "key": "blanke",
+   "performers": [
+    "blanke"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:delta-heavy",
+   "name": "DELTA HEAVY",
+   "key": "delta-heavy",
+   "performers": [
+    "delta-heavy"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:mefjus-b2b-daxta-mc",
+   "name": "MEFJUS B2B DAXTA MC",
+   "key": "mefjus-b2b-daxta-mc",
+   "performers": [
+    "mefjus",
+    "daxta-mc"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:k-motionz",
+   "name": "K MOTIONZ",
+   "key": "k-motionz",
+   "performers": [
+    "k-motionz"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:reaper",
+   "name": "REAPER",
+   "key": "reaper",
+   "performers": [
+    "reaper"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:kasra-b2b-enei",
+   "name": "KASRA B2B ENEI",
+   "key": "kasra-b2b-enei",
+   "performers": [
+    "kasra",
+    "enei"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:nrve-b2b-mob",
+   "name": "NRVE B2B MOB",
+   "key": "nrve-b2b-mob",
+   "performers": [
+    "nrve",
+    "mob"
    ]
   },
   {
@@ -711,583 +308,178 @@
    "key": "vktm",
    "performers": [
     "vktm"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:vulllgur",
-   "name": "VUlllGUR",
-   "key": "vulllgur",
+   "id": "forbidden-kingdom-2024:sanzu-b2b-7l",
+   "name": "SANZU B2B 7L",
+   "key": "sanzu-b2b-7l",
    "performers": [
-    "vulllgur"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sanzu",
+    "7l"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:mad-dubz",
+   "name": "MAD DUBZ",
+   "key": "mad-dubz",
+   "performers": [
+    "mad-dubz"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:hukae",
+   "name": "HUKAE",
+   "key": "hukae",
+   "performers": [
+    "hukae"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:algo-b2b-dack-janiels",
+   "name": "ALGO B2B DACK JANIELS",
+   "key": "algo-b2b-dack-janiels",
+   "performers": [
+    "algo",
+    "dack-janiels"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:dubloadz",
+   "name": "DUBLOADZ",
+   "key": "dubloadz",
+   "performers": [
+    "dubloadz"
    ]
   },
   {
    "id": "forbidden-kingdom-2024:yakz",
-   "name": "Yakz",
+   "name": "YAKZ",
    "key": "yakz",
    "performers": [
     "yakz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:mc-daxta",
-   "name": "MC Daxta",
-   "key": "mc-daxta",
+   "id": "forbidden-kingdom-2024:aweminus",
+   "name": "AWEMINUS",
+   "key": "aweminus",
    "performers": [
-    "mc-daxta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "aweminus"
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:j-moss",
-   "name": "J Moss",
-   "key": "j-moss",
+   "id": "forbidden-kingdom-2024:pyke",
+   "name": "PYKE",
+   "key": "pyke",
    "performers": [
-    "j-moss"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "pyke"
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:ahee",
-   "name": "AHEE",
-   "key": "ahee",
+   "id": "forbidden-kingdom-2024:sweettooth-b2b-lev3l-b2b-jmoss",
+   "name": "SWEETTOOTH B2B LEV3L B2B JMOSS",
+   "key": "sweettooth-b2b-lev3l-b2b-jmoss",
    "performers": [
-    "ahee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:automhate",
-   "name": "Automhate",
-   "key": "automhate",
-   "performers": [
-    "automhate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:bagha",
-   "name": "Bagha",
-   "key": "bagha",
-   "performers": [
-    "bagha"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:bear-grillz",
-   "name": "Bear Grillz",
-   "key": "bear-grillz",
-   "performers": [
-    "bear-grillz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:bad-news-bears",
-   "name": "Bad News Bears",
-   "key": "bad-news-bears",
-   "performers": [
-    "bad-news-bears"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:beastboi",
-   "name": "Beastboi",
-   "key": "beastboi",
-   "performers": [
-    "beastboi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:black-tiger-sex-machine",
-   "name": "Black Tiger Sex Machine",
-   "key": "black-tiger-sex-machine",
-   "performers": [
-    "black-tiger-sex-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:chango",
-   "name": "Chango",
-   "key": "chango",
-   "performers": [
-    "chango"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:dimension",
-   "name": "Dimension",
-   "key": "dimension",
-   "performers": [
-    "dimension"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:dream-takers",
-   "name": "Dream Takers",
-   "key": "dream-takers",
-   "performers": [
-    "dream-takers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:ghengar",
-   "name": "GHENGAR",
-   "key": "ghengar",
-   "performers": [
-    "ghengar"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:hamro",
-   "name": "HAMRO",
-   "key": "hamro",
-   "performers": [
-    "hamro"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:hekler",
-   "name": "Hekler",
-   "key": "hekler",
-   "performers": [
-    "hekler"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:hi-i-m-ghost",
-   "name": "Hi I'm Ghost",
-   "key": "hi-i-m-ghost",
-   "performers": [
-    "hi-i-m-ghost"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:hostage-situation",
-   "name": "Hostage Situation",
-   "key": "hostage-situation",
-   "performers": [
-    "hostage-situation"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:inaktiv",
-   "name": "Inaktiv",
-   "key": "inaktiv",
-   "performers": [
-    "inaktiv"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:mile32",
-   "name": "Mile32",
-   "key": "mile32",
-   "performers": [
-    "mile32"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:infekt",
-   "name": "INFEKT",
-   "key": "infekt",
-   "performers": [
-    "infekt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:jmsclvn",
-   "name": "Jmsclvn",
-   "key": "jmsclvn",
-   "performers": [
-    "jmsclvn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:layz",
-   "name": "LAYZ",
-   "key": "layz",
-   "performers": [
-    "layz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:level-up",
-   "name": "Level Up",
-   "key": "level-up",
-   "performers": [
-    "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:louiejayxx",
-   "name": "LOUIEJAYXX",
-   "key": "louiejayxx",
-   "performers": [
-    "louiejayxx"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:marauda",
-   "name": "MARAUDA",
-   "key": "marauda",
-   "performers": [
-    "marauda"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:mersiv",
-   "name": "Mersiv",
-   "key": "mersiv",
-   "performers": [
-    "mersiv"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:midnight-tyrannosaurus",
-   "name": "Midnight Tyrannosaurus",
-   "key": "midnight-tyrannosaurus",
-   "performers": [
-    "midnight-tyrannosaurus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sweettooth",
+    "lev3l",
+    "jmoss"
    ]
   },
   {
    "id": "forbidden-kingdom-2024:mronevibe",
-   "name": "MrOneVibe",
+   "name": "MRONEVIBE",
    "key": "mronevibe",
    "performers": [
     "mronevibe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:must-die",
-   "name": "MUST DIE!",
-   "key": "must-die",
+   "id": "forbidden-kingdom-2024:dream-takers",
+   "name": "DREAM TAKERS",
+   "key": "dream-takers",
    "performers": [
-    "must-die"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:leotrix",
-   "name": "Leotrix",
-   "key": "leotrix",
-   "performers": [
-    "leotrix"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dream-takers"
    ]
   },
   {
    "id": "forbidden-kingdom-2024:nimda",
-   "name": "Nimda",
+   "name": "NIMDA",
    "key": "nimda",
    "performers": [
     "nimda"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:nobodies-king",
-   "name": "Nobodies King",
-   "key": "nobodies-king",
-   "performers": [
-    "nobodies-king"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "forbidden-kingdom-2024:rated-r",
-   "name": "Rated R",
+   "name": "RATED R",
    "key": "rated-r",
    "performers": [
     "rated-r"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:remk",
-   "name": "RemK",
-   "key": "remk",
-   "performers": [
-    "remk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:riot-ten",
-   "name": "Riot Ten",
-   "key": "riot-ten",
-   "performers": [
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:rzrkt",
-   "name": "RZRKT",
-   "key": "rzrkt",
-   "performers": [
-    "rzrkt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:spass",
-   "name": "Spass",
-   "key": "spass",
-   "performers": [
-    "spass"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:steller",
-   "name": "Steller",
-   "key": "steller",
-   "performers": [
-    "steller"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "forbidden-kingdom-2024:akeos",
-   "name": "Akeos",
-   "key": "akeos",
-   "performers": [
-    "akeos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "forbidden-kingdom-2024:tape-b",
-   "name": "Tape B",
+   "name": "TAPE B",
    "key": "tape-b",
    "performers": [
     "tape-b"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:versa",
-   "name": "Versa",
-   "key": "versa",
+   "id": "forbidden-kingdom-2024:level-up",
+   "name": "LEVEL UP",
+   "key": "level-up",
    "performers": [
-    "versa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "level-up"
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:virtual-riot",
-   "name": "Virtual Riot",
-   "key": "virtual-riot",
+   "id": "forbidden-kingdom-2024:dimension",
+   "name": "DIMENSION",
+   "key": "dimension",
    "performers": [
-    "virtual-riot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dimension"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:mersiv",
+   "name": "MERSIV",
+   "key": "mersiv",
+   "performers": [
+    "mersiv"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:sullivan-king",
+   "name": "SULLIVAN KING",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:black-tiger-sex-machine",
+   "name": "BLACK TIGER SEX MACHINE",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:nobodies-king",
+   "name": "NOBODIES KING",
+   "key": "nobodies-king",
+   "performers": [
+    "nobodies-king"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:hostage-situation",
+   "name": "HOSTAGE SITUATION",
+   "key": "hostage-situation",
+   "performers": [
+    "hostage-situation"
    ]
   },
   {
@@ -1296,11 +488,102 @@
    "key": "vrg",
    "performers": [
     "vrg"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:steller",
+   "name": "STELLER",
+   "key": "steller",
+   "performers": [
+    "steller"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:ahee",
+   "name": "AHEE",
+   "key": "ahee",
+   "performers": [
+    "ahee"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:hekler",
+   "name": "HEKLER",
+   "key": "hekler",
+   "performers": [
+    "hekler"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:layz",
+   "name": "LAYZ",
+   "key": "layz",
+   "performers": [
+    "layz"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:ghengar",
+   "name": "GHENGAR",
+   "key": "ghengar",
+   "performers": [
+    "ghengar"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:virtual-riot",
+   "name": "VIRTUAL RIOT",
+   "key": "virtual-riot",
+   "performers": [
+    "virtual-riot"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:marauda",
+   "name": "MARAUDA",
+   "key": "marauda",
+   "performers": [
+    "marauda"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:bear-grillz-and-the-bad-news-bears",
+   "name": "BEAR GRILLZ AND THE BAD NEWS BEARS",
+   "key": "bear-grillz-and-the-bad-news-bears",
+   "performers": [
+    "bear-grillz-and-the-bad-news-bears"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:hamro",
+   "name": "HAMRO",
+   "key": "hamro",
+   "performers": [
+    "hamro"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:louiejayxx",
+   "name": "LOUIEJAYXX",
+   "key": "louiejayxx",
+   "performers": [
+    "louiejayxx"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:rzrkt",
+   "name": "RZRKT",
+   "key": "rzrkt",
+   "performers": [
+    "rzrkt"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:remk",
+   "name": "REMK",
+   "key": "remk",
+   "performers": [
+    "remk"
    ]
   },
   {
@@ -1309,62 +592,859 @@
    "key": "ydg",
    "performers": [
     "ydg"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:infekt",
+   "name": "INFEKT",
+   "key": "infekt",
+   "performers": [
+    "infekt"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:must-die-b2b-leotrix",
+   "name": "MUST DIE! B2B LEOTRIX",
+   "key": "must-die-b2b-leotrix",
+   "performers": [
+    "must-die",
+    "leotrix"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:jessica-audiffred",
+   "name": "JESSICA AUDIFFRED",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:riot-ten",
+   "name": "RIOT TEN",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:midnight-tyrannosaurus",
+   "name": "MIDNIGHT TYRANNOSAURUS",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:hype-or-die-b2b",
+   "name": "HYPE OR DIE B2B",
+   "key": "hype-or-die-b2b",
+   "performers": [
+    "hype-or-die-b2b"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:jmsclvn",
+   "name": "JMSCLVN",
+   "key": "jmsclvn",
+   "performers": [
+    "jmsclvn"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:inaktiv-b2b-mile32",
+   "name": "INAKTIV B2B MILE32",
+   "key": "inaktiv-b2b-mile32",
+   "performers": [
+    "inaktiv",
+    "mile32"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:chango",
+   "name": "CHANGO",
+   "key": "chango",
+   "performers": [
+    "chango"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:beastboi",
+   "name": "BEASTBOI.",
+   "key": "beastboi",
+   "performers": [
+    "beastboi"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:syzy-b2b-akeos",
+   "name": "SYZY B2B AKEOS",
+   "key": "syzy-b2b-akeos",
+   "performers": [
+    "syzy",
+    "akeos"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:spass",
+   "name": "SPASS",
+   "key": "spass",
+   "performers": [
+    "spass"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:hi-i-m-ghost",
+   "name": "HI I'M GHOST",
+   "key": "hi-i-m-ghost",
+   "performers": [
+    "hi-i-m-ghost"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:versa",
+   "name": "VERSA",
+   "key": "versa",
+   "performers": [
+    "versa"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2024:automhate",
+   "name": "AUTOMHATE",
+   "key": "automhate",
+   "performers": [
+    "automhate"
    ]
   },
   {
    "id": "forbidden-kingdom-2024:yvm3",
-   "name": "yvm3",
+   "name": "YVM3",
    "key": "yvm3",
    "performers": [
     "yvm3"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2024:syzy",
-   "name": "Syzy",
-   "key": "syzy",
+   "id": "forbidden-kingdom-2024:bagha",
+   "name": "BAGHA",
+   "key": "bagha",
    "performers": [
-    "syzy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bagha"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:1300:ctrl-q",
+   "artistId": "forbidden-kingdom-2024:ctrl-q",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:1345:kozmoz",
+   "artistId": "forbidden-kingdom-2024:kozmoz",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:1430:celo",
+   "artistId": "forbidden-kingdom-2024:celo",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:1530:he-h",
+   "artistId": "forbidden-kingdom-2024:he-h",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:1630:kompany",
+   "artistId": "forbidden-kingdom-2024:kompany",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:1730:barely-alive",
+   "artistId": "forbidden-kingdom-2024:barely-alive",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:1830:doctor-p-b2b-funtcase",
+   "artistId": "forbidden-kingdom-2024:doctor-p-b2b-funtcase",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:1930:adventure-club-b2b-jessica-audiffred",
+   "artistId": "forbidden-kingdom-2024:adventure-club-b2b-jessica-audiffred",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:2030:atliens",
+   "artistId": "forbidden-kingdom-2024:atliens",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:forbidden-stage:2130:excision-b2b-svdden-death-b2b-sullivan-king-b2b-wooli",
+   "artistId": "forbidden-kingdom-2024:excision-b2b-svdden-death-b2b-sullivan-king-b2b-wooli",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:1300:goon",
+   "artistId": "forbidden-kingdom-2024:goon",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:1345:superave-b2b-super-future",
+   "artistId": "forbidden-kingdom-2024:superave-b2b-super-future",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:1430:smoakland",
+   "artistId": "forbidden-kingdom-2024:smoakland",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:1530:chibs",
+   "artistId": "forbidden-kingdom-2024:chibs",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:1630:vuiiigur",
+   "artistId": "forbidden-kingdom-2024:vuiiigur",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:1730:hol",
+   "artistId": "forbidden-kingdom-2024:hol",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:1830:subtronics",
+   "artistId": "forbidden-kingdom-2024:subtronics",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:1930:ray-volpe",
+   "artistId": "forbidden-kingdom-2024:ray-volpe",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:2030:kai-wachi",
+   "artistId": "forbidden-kingdom-2024:kai-wachi",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:cyberian-stage:2130:masquerade-b2b2b2b",
+   "artistId": "forbidden-kingdom-2024:masquerade-b2b2b2b",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:1300:terminal-velocity",
+   "artistId": "forbidden-kingdom-2024:terminal-velocity",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:1345:rebel-scum",
+   "artistId": "forbidden-kingdom-2024:rebel-scum",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:1430:muzz",
+   "artistId": "forbidden-kingdom-2024:muzz",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:1515:siren",
+   "artistId": "forbidden-kingdom-2024:siren",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:1600:skellytn",
+   "artistId": "forbidden-kingdom-2024:skellytn",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:1700:blanke",
+   "artistId": "forbidden-kingdom-2024:blanke",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:1800:delta-heavy",
+   "artistId": "forbidden-kingdom-2024:delta-heavy",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:1900:mefjus-b2b-daxta-mc",
+   "artistId": "forbidden-kingdom-2024:mefjus-b2b-daxta-mc",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:2000:k-motionz",
+   "artistId": "forbidden-kingdom-2024:k-motionz",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:2100:reaper",
+   "artistId": "forbidden-kingdom-2024:reaper",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:mystic-stage:2200:kasra-b2b-enei",
+   "artistId": "forbidden-kingdom-2024:kasra-b2b-enei",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:1330:nrve-b2b-mob",
+   "artistId": "forbidden-kingdom-2024:nrve-b2b-mob",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:1415:vktm",
+   "artistId": "forbidden-kingdom-2024:vktm",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:1500:sanzu-b2b-7l",
+   "artistId": "forbidden-kingdom-2024:sanzu-b2b-7l",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:1545:mad-dubz",
+   "artistId": "forbidden-kingdom-2024:mad-dubz",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:1630:hukae",
+   "artistId": "forbidden-kingdom-2024:hukae",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "16:30",
+   "end": "17:20"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:1720:algo-b2b-dack-janiels",
+   "artistId": "forbidden-kingdom-2024:algo-b2b-dack-janiels",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "17:20",
+   "end": "18:10"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:1810:dubloadz",
+   "artistId": "forbidden-kingdom-2024:dubloadz",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "18:10",
+   "end": "19:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:1900:yakz",
+   "artistId": "forbidden-kingdom-2024:yakz",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:2000:aweminus",
+   "artistId": "forbidden-kingdom-2024:aweminus",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:2100:pyke",
+   "artistId": "forbidden-kingdom-2024:pyke",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d1:village-stage:2200:sweettooth-b2b-lev3l-b2b-jmoss",
+   "artistId": "forbidden-kingdom-2024:sweettooth-b2b-lev3l-b2b-jmoss",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1300:mronevibe",
+   "artistId": "forbidden-kingdom-2024:mronevibe",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "13:00",
+   "end": "13:35"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1335:dream-takers",
+   "artistId": "forbidden-kingdom-2024:dream-takers",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "13:35",
+   "end": "14:15"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1415:nimda",
+   "artistId": "forbidden-kingdom-2024:nimda",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1500:rated-r",
+   "artistId": "forbidden-kingdom-2024:rated-r",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1545:tape-b",
+   "artistId": "forbidden-kingdom-2024:tape-b",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1645:level-up",
+   "artistId": "forbidden-kingdom-2024:level-up",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1745:dimension",
+   "artistId": "forbidden-kingdom-2024:dimension",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1845:mersiv",
+   "artistId": "forbidden-kingdom-2024:mersiv",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:1945:sullivan-king",
+   "artistId": "forbidden-kingdom-2024:sullivan-king",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:2055:black-tiger-sex-machine",
+   "artistId": "forbidden-kingdom-2024:black-tiger-sex-machine",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "20:55",
+   "end": "21:55"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:forbidden-stage:2200:subtronics",
+   "artistId": "forbidden-kingdom-2024:subtronics",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:forbidden-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:1300:nobodies-king",
+   "artistId": "forbidden-kingdom-2024:nobodies-king",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:1345:hostage-situation",
+   "artistId": "forbidden-kingdom-2024:hostage-situation",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:1430:vrg",
+   "artistId": "forbidden-kingdom-2024:vrg",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:1515:steller",
+   "artistId": "forbidden-kingdom-2024:steller",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:1600:ahee",
+   "artistId": "forbidden-kingdom-2024:ahee",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:1700:hekler",
+   "artistId": "forbidden-kingdom-2024:hekler",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:1800:layz",
+   "artistId": "forbidden-kingdom-2024:layz",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:1900:ghengar",
+   "artistId": "forbidden-kingdom-2024:ghengar",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:2000:virtual-riot",
+   "artistId": "forbidden-kingdom-2024:virtual-riot",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:2100:marauda",
+   "artistId": "forbidden-kingdom-2024:marauda",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:cyberian-stage:2200:bear-grillz-and-the-bad-news-bears",
+   "artistId": "forbidden-kingdom-2024:bear-grillz-and-the-bad-news-bears",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:cyberian-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:1300:hamro",
+   "artistId": "forbidden-kingdom-2024:hamro",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:1345:louiejayxx",
+   "artistId": "forbidden-kingdom-2024:louiejayxx",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:1430:rzrkt",
+   "artistId": "forbidden-kingdom-2024:rzrkt",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:1515:remk",
+   "artistId": "forbidden-kingdom-2024:remk",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:1600:ydg",
+   "artistId": "forbidden-kingdom-2024:ydg",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:1700:infekt",
+   "artistId": "forbidden-kingdom-2024:infekt",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:1800:must-die-b2b-leotrix",
+   "artistId": "forbidden-kingdom-2024:must-die-b2b-leotrix",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:1900:jessica-audiffred",
+   "artistId": "forbidden-kingdom-2024:jessica-audiffred",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:2000:riot-ten",
+   "artistId": "forbidden-kingdom-2024:riot-ten",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:2100:midnight-tyrannosaurus",
+   "artistId": "forbidden-kingdom-2024:midnight-tyrannosaurus",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:mystic-stage:2200:hype-or-die-b2b",
+   "artistId": "forbidden-kingdom-2024:hype-or-die-b2b",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:mystic-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:1300:jmsclvn",
+   "artistId": "forbidden-kingdom-2024:jmsclvn",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:1345:inaktiv-b2b-mile32",
+   "artistId": "forbidden-kingdom-2024:inaktiv-b2b-mile32",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:1430:chango",
+   "artistId": "forbidden-kingdom-2024:chango",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:1515:beastboi",
+   "artistId": "forbidden-kingdom-2024:beastboi",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:1600:syzy-b2b-akeos",
+   "artistId": "forbidden-kingdom-2024:syzy-b2b-akeos",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:1700:spass",
+   "artistId": "forbidden-kingdom-2024:spass",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:1800:hi-i-m-ghost",
+   "artistId": "forbidden-kingdom-2024:hi-i-m-ghost",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:1900:versa",
+   "artistId": "forbidden-kingdom-2024:versa",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:2000:automhate",
+   "artistId": "forbidden-kingdom-2024:automhate",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:2100:yvm3",
+   "artistId": "forbidden-kingdom-2024:yvm3",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "forbidden-kingdom-2024:d2:village-stage:2200:bagha",
+   "artistId": "forbidden-kingdom-2024:bagha",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2024:village-stage",
+   "start": "22:00",
+   "end": "23:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/forbidden-kingdom-music-festival-2024",
-   "title": "Forbidden Kingdom Music Festival 2024 Lineup - Jun 7 - 8, 2024",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "festivaldust.com",
+   "url": "https://www.festivaldust.com/festivals/forbidden-kingdom-2024-orlandofl/set-times",
+   "title": "Forbidden Kingdom 2024 Set Times | Festival Dust",
+   "publisher": "Festival Dust",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "7fff588df44d64e09d3f3e4f33fde2ba40c5831fab08c13ce44cdb54f21d0097",
-   "bytes": 1985
+   "sha256": "d6004610d13013e12b76fce9063ecbcf215af6fbcccc1db3aef33c79ef230047",
+   "bytes": 12281
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/forbidden-kingdom-music-festival-2024",
-    "fetchedAt": "2026-12-03",
-    "sha256": "7fff588df44d64e09d3f3e4f33fde2ba40c5831fab08c13ce44cdb54f21d0097"
+    "page": "schedule",
+    "url": "https://www.festivaldust.com/festivals/forbidden-kingdom-2024-orlandofl/set-times",
+    "fetchedAt": "2026-12-09",
+    "sha256": "d6004610d13013e12b76fce9063ecbcf215af6fbcccc1db3aef33c79ef230047"
    }
   ]
  }

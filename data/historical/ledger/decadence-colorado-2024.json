@@ -1,24 +1,27 @@
 {
   "id": "decadence-colorado-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/decadence-colorado-2024",
-    "title": "Decadence Colorado 2024 Lineup - Dec 30 - 31, 2024",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/decadenceco24/",
+    "title": "Decadence Denver 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-12-27",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ccd35ce314e1936c1c63d8766a31160f40167c46c320aecbe99ac8c7f69cc91d",
-    "bytes": 781
+    "sha256": "543a4a45b60cdb9acd07263b85f4ad487c86155593395acbb26acd95f93800ae",
+    "bytes": 3489
   },
   "printed": {
-    "days": {
-      "1": "Dec 30, 2024",
-      "2": "Dec 31, 2024"
-    }
+    "title": "Decadence Denver 2024",
+    "days": [
+      "Monday 30th December",
+      "Tuesday 31st December"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,15 @@
     "evidence": "https://edmidentity.com/wp-content/uploads/2024/12/Decadence-2024-Set-Times.jpeg",
     "published": ""
   },
-  "note": "JamBase festival listing page (no publication date) with the headline lineup by day; it lists the paired sets (Illenium b2b Slander, Meduza b2b James Hype, Tchami x Malaa) as separate names, and local support acts are not listed.",
+  "note": "26 sets on the 2 main stages (Mainframe Stage, Motherboard Stage), Mon 30 and Tue 31 Dec (13 each), runs to 02:00. Title says Decadence Denver 2024; the bill (Excision, Zeds Dead, Tiesto, Subtronics, Illenium b2b Slander) matches Decadence Colorado at the Colorado Convention Center. The Cyberhub silent disco (local DJs) is not listed. Edit 2024-12-27, three days before the festival. Only Clashfinder found; festivaldust.com Decadence NYE 2024 page also seen.",
   "verified": {
-    "billings": 25,
-    "inSourceText": true
+    "billings": 26,
+    "inSourceText": true,
+    "sets": 26
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Mainframe Stage",
+    "Motherboard Stage"
+  ],
   "dropped": []
 }

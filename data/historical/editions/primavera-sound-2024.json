@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "Europe/Madrid",
  "rolloverHour": 10,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -53,23 +53,65 @@
    "name": "Steve Albini"
   },
   {
+   "id": "primavera-sound-2024:warehouse-x-dice-by-hyperdub",
+   "name": "WAREHOUSE X DICE by HYPERDUB"
+  },
+  {
+   "id": "primavera-sound-2024:boiler-room-x-cupra",
+   "name": "Boiler Room x Cupra"
+  },
+  {
+   "id": "primavera-sound-2024:aperol-island-of-joy",
+   "name": "Aperol Island of Joy"
+  },
+  {
+   "id": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "name": "Play Hard Stage by Maybelline New York"
+  },
+  {
+   "id": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "name": "Estrella Damm Barcelona Sona"
+  },
+  {
+   "id": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "name": "Red Sound Studio X Etnia Barcelona"
+  },
+  {
+   "id": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "name": "Not just a Dj by Pull&Bear"
+  },
+  {
    "id": "primavera-sound-2024:auditori-rockdelux",
    "name": "Auditori Rockdelux"
+  },
+  {
+   "id": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "name": "Primavera Pro Stage (CCCB)"
+  },
+  {
+   "id": "primavera-sound-2024:warehouse-x-dice",
+   "name": "WAREHOUSE X DICE"
+  },
+  {
+   "id": "primavera-sound-2024:warehouse-x-dice-by-hivern",
+   "name": "WAREHOUSE X DICE by Hivern"
   }
  ],
  "artists": [
   {
-   "id": "primavera-sound-2024:justice",
-   "name": "Justice",
-   "key": "justice",
+   "id": "primavera-sound-2024:mujeres",
+   "name": "Mujeres",
+   "key": "mujeres",
    "performers": [
-    "justice"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
+    "mujeres"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:freddie-gibbs-and-madlib-pinata-10",
+   "name": "Freddie Gibbs & Madlib: Piñata 10",
+   "key": "freddie-gibbs-and-madlib-pinata-10",
+   "performers": [
+    "freddie-gibbs-and-madlib-pinata-10"
    ]
   },
   {
@@ -78,180 +120,14 @@
    "key": "vampire-weekend",
    "performers": [
     "vampire-weekend"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:freddie-gibbs-and-madlib",
-   "name": "Freddie Gibbs & Madlib",
-   "key": "freddie-gibbs-and-madlib",
+   "id": "primavera-sound-2024:justice",
+   "name": "Justice",
+   "key": "justice",
    "performers": [
-    "freddie-gibbs-and-madlib"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:mujeres",
-   "name": "Mujeres",
-   "key": "mujeres",
-   "performers": [
-    "mujeres"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:disclosure",
-   "name": "Disclosure",
-   "key": "disclosure",
-   "performers": [
-    "disclosure"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:lana-del-rey",
-   "name": "Lana Del Rey",
-   "key": "lana-del-rey",
-   "performers": [
-    "lana-del-rey"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:omar-apollo",
-   "name": "Omar Apollo",
-   "key": "omar-apollo",
-   "performers": [
-    "omar-apollo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:ferran-palau",
-   "name": "Ferran Palau",
-   "key": "ferran-palau",
-   "performers": [
-    "ferran-palau"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:roisin-murphy",
-   "name": "Róisín Murphy",
-   "key": "roisin-murphy",
-   "performers": [
-    "roisin-murphy"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:mitski",
-   "name": "Mitski",
-   "key": "mitski",
-   "performers": [
-    "mitski"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:070-shake",
-   "name": "070 Shake",
-   "key": "070-shake",
-   "performers": [
-    "070-shake"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:the-lemon-twigs",
-   "name": "The Lemon Twigs",
-   "key": "the-lemon-twigs",
-   "performers": [
-    "the-lemon-twigs"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:estrella-damm"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:pulp",
-   "name": "Pulp",
-   "key": "pulp",
-   "performers": [
-    "pulp"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:santander"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:amyl-and-the-sniffers",
-   "name": "Amyl and the Sniffers",
-   "key": "amyl-and-the-sniffers",
-   "performers": [
-    "amyl-and-the-sniffers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:santander"
-    }
+    "justice"
    ]
   },
   {
@@ -260,152 +136,22 @@
    "key": "derby-motoreta-s-burrito-kachimba",
    "performers": [
     "derby-motoreta-s-burrito-kachimba"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:santander"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:the-national",
-   "name": "The National",
-   "key": "the-national",
+   "id": "primavera-sound-2024:amyl-and-the-sniffers",
+   "name": "Amyl and the Sniffers",
+   "key": "amyl-and-the-sniffers",
    "performers": [
-    "the-national"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:santander"
-    }
+    "amyl-and-the-sniffers"
    ]
   },
   {
-   "id": "primavera-sound-2024:troye-sivan",
-   "name": "Troye Sivan",
-   "key": "troye-sivan",
+   "id": "primavera-sound-2024:pulp",
+   "name": "Pulp",
+   "key": "pulp",
    "performers": [
-    "troye-sivan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:santander"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:ethel-cain",
-   "name": "Ethel Cain",
-   "key": "ethel-cain",
-   "performers": [
-    "ethel-cain"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:santander"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:sza",
-   "name": "SZA",
-   "key": "sza",
-   "performers": [
-    "sza"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:santander"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:pj-harvey",
-   "name": "PJ Harvey",
-   "key": "pj-harvey",
-   "performers": [
-    "pj-harvey"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:santander"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:royel-otis",
-   "name": "Royel Otis",
-   "key": "royel-otis",
-   "performers": [
-    "royel-otis"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:santander"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:peggy-gou",
-   "name": "Peggy Gou",
-   "key": "peggy-gou",
-   "performers": [
-    "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:deftones",
-   "name": "Deftones",
-   "key": "deftones",
-   "performers": [
-    "deftones"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:amaarae",
-   "name": "Amaarae",
-   "key": "amaarae",
-   "performers": [
-    "amaarae"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:dillom",
-   "name": "Dillom",
-   "key": "dillom",
-   "performers": [
-    "dillom"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
+    "pulp"
    ]
   },
   {
@@ -414,222 +160,38 @@
    "key": "renaldo-and-clara",
    "performers": [
     "renaldo-and-clara"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:arca",
-   "name": "Arca",
-   "key": "arca",
+   "id": "primavera-sound-2024:dillom",
+   "name": "Dillom",
+   "key": "dillom",
    "performers": [
-    "arca"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
+    "dillom"
    ]
   },
   {
-   "id": "primavera-sound-2024:rels-b",
-   "name": "Rels B",
-   "key": "rels-b",
+   "id": "primavera-sound-2024:amaarae",
+   "name": "Amaarae",
+   "key": "amaarae",
    "performers": [
-    "rels-b"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
+    "amaarae"
    ]
   },
   {
-   "id": "primavera-sound-2024:clipse",
-   "name": "Clipse",
-   "key": "clipse",
+   "id": "primavera-sound-2024:deftones",
+   "name": "Deftones",
+   "key": "deftones",
    "performers": [
-    "clipse"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
+    "deftones"
    ]
   },
   {
-   "id": "primavera-sound-2024:yo-la-tengo",
-   "name": "Yo La Tengo",
-   "key": "yo-la-tengo",
+   "id": "primavera-sound-2024:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
    "performers": [
-    "yo-la-tengo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:silica-gel",
-   "name": "Silica Gel",
-   "key": "silica-gel",
-   "performers": [
-    "silica-gel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:charli-xcx",
-   "name": "Charli XCX",
-   "key": "charli-xcx",
-   "performers": [
-    "charli-xcx"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:romy",
-   "name": "Romy",
-   "key": "romy",
-   "performers": [
-    "romy"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:dorian-electra",
-   "name": "Dorian Electra",
-   "key": "dorian-electra",
-   "performers": [
-    "dorian-electra"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:el-mato-a-un-policia-motorizado",
-   "name": "Él Mató a un Policía Motorizado",
-   "key": "el-mato-a-un-policia-motorizado",
-   "performers": [
-    "el-mato-a-un-policia-motorizado"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:water-from-your-eyes",
-   "name": "Water from Your Eyes",
-   "key": "water-from-your-eyes",
-   "performers": [
-    "water-from-your-eyes"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:amazon-music"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:a-g-cook",
-   "name": "A. G. Cook",
-   "key": "a-g-cook",
-   "performers": [
-    "a-g-cook"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:roosevelt",
-   "name": "Roosevelt",
-   "key": "roosevelt",
-   "performers": [
-    "roosevelt"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:l-imperatrice",
-   "name": "L'Impératrice",
-   "key": "l-imperatrice",
-   "performers": [
-    "l-imperatrice"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:roc-marciano",
-   "name": "Roc Marciano",
-   "key": "roc-marciano",
-   "performers": [
-    "roc-marciano"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:balming-tiger",
-   "name": "Balming Tiger",
-   "key": "balming-tiger",
-   "performers": [
-    "balming-tiger"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
+    "peggy-gou"
    ]
   },
   {
@@ -638,250 +200,46 @@
    "key": "maria-hein",
    "performers": [
     "maria-hein"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:sega-bodega",
-   "name": "Sega Bodega",
-   "key": "sega-bodega",
+   "id": "primavera-sound-2024:balming-tiger",
+   "name": "Balming Tiger",
+   "key": "balming-tiger",
    "performers": [
-    "sega-bodega"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
+    "balming-tiger"
    ]
   },
   {
-   "id": "primavera-sound-2024:mount-kimbie",
-   "name": "Mount Kimbie",
-   "key": "mount-kimbie",
+   "id": "primavera-sound-2024:roc-marciano",
+   "name": "Roc Marciano",
+   "key": "roc-marciano",
    "performers": [
-    "mount-kimbie"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
+    "roc-marciano"
    ]
   },
   {
-   "id": "primavera-sound-2024:mabel",
-   "name": "Mabel",
-   "key": "mabel",
+   "id": "primavera-sound-2024:l-imperatrice",
+   "name": "L'Impératrice",
+   "key": "l-imperatrice",
    "performers": [
-    "mabel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
+    "l-imperatrice"
    ]
   },
   {
-   "id": "primavera-sound-2024:faye-webster",
-   "name": "Faye Webster",
-   "key": "faye-webster",
+   "id": "primavera-sound-2024:roosevelt",
+   "name": "Roosevelt",
+   "key": "roosevelt",
    "performers": [
-    "faye-webster"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
+    "roosevelt"
    ]
   },
   {
-   "id": "primavera-sound-2024:guillem-gisbert",
-   "name": "Guillem Gisbert",
-   "key": "guillem-gisbert",
+   "id": "primavera-sound-2024:a-g-cook",
+   "name": "A. G. Cook",
+   "key": "a-g-cook",
    "performers": [
-    "guillem-gisbert"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:aiko-el-grupo",
-   "name": "Aiko el Grupo",
-   "key": "aiko-el-grupo",
-   "performers": [
-    "aiko-el-grupo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:dj-playero",
-   "name": "DJ Playero",
-   "key": "dj-playero",
-   "performers": [
-    "dj-playero"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:yovngchimi",
-   "name": "YOVNGCHIMI",
-   "key": "yovngchimi",
-   "performers": [
-    "yovngchimi"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:bikini-kill",
-   "name": "Bikini Kill",
-   "key": "bikini-kill",
-   "performers": [
-    "bikini-kill"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:liberato",
-   "name": "Liberato",
-   "key": "liberato",
-   "performers": [
-    "liberato"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:militarie-gun",
-   "name": "Militarie Gun",
-   "key": "militarie-gun",
-   "performers": [
-    "militarie-gun"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:merina-gris",
-   "name": "Merina Gris",
-   "key": "merina-gris",
-   "performers": [
-    "merina-gris"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:pull-and-bear"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:herrensauna",
-   "name": "Herrensauna",
-   "key": "herrensauna",
-   "performers": [
-    "herrensauna"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:sofia-kourtesis",
-   "name": "Sofia Kourtesis",
-   "key": "sofia-kourtesis",
-   "performers": [
-    "sofia-kourtesis"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:beth-gibbons",
-   "name": "Beth Gibbons",
-   "key": "beth-gibbons",
-   "performers": [
-    "beth-gibbons"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:blonde-redhead",
-   "name": "Blonde Redhead",
-   "key": "blonde-redhead",
-   "performers": [
-    "blonde-redhead"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:arab-strap",
-   "name": "Arab Strap",
-   "key": "arab-strap",
-   "performers": [
-    "arab-strap"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:cupra"
-    }
+    "a-g-cook"
    ]
   },
   {
@@ -890,264 +248,49 @@
    "key": "como-vivir-en-el-campo",
    "performers": [
     "como-vivir-en-el-campo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:cupra"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:tratratrax",
-   "name": "TraTraTrax",
-   "key": "tratratrax",
+   "id": "primavera-sound-2024:arab-strap",
+   "name": "Arab Strap",
+   "key": "arab-strap",
    "performers": [
-    "tratratrax"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:cupra"
-    }
+    "arab-strap"
    ]
   },
   {
-   "id": "primavera-sound-2024:barry-can-t-swim",
-   "name": "Barry Can't Swim",
-   "key": "barry-can-t-swim",
+   "id": "primavera-sound-2024:blonde-redhead",
+   "name": "Blonde Redhead",
+   "key": "blonde-redhead",
    "performers": [
-    "barry-can-t-swim"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:cupra"
-    }
+    "blonde-redhead"
    ]
   },
   {
-   "id": "primavera-sound-2024:jai-paul",
-   "name": "Jai Paul",
-   "key": "jai-paul",
+   "id": "primavera-sound-2024:beth-gibbons",
+   "name": "Beth Gibbons",
+   "key": "beth-gibbons",
    "performers": [
-    "jai-paul"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:cupra"
-    }
+    "beth-gibbons"
    ]
   },
   {
-   "id": "primavera-sound-2024:badbadnotgood",
-   "name": "BadBadNotGood",
-   "key": "badbadnotgood",
+   "id": "primavera-sound-2024:sofia-kourtesis",
+   "name": "Sofia Kourtesis",
+   "key": "sofia-kourtesis",
    "performers": [
-    "badbadnotgood"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:cupra"
-    }
+    "sofia-kourtesis"
    ]
   },
   {
-   "id": "primavera-sound-2024:the-last-dinner-party",
-   "name": "The Last Dinner Party",
-   "key": "the-last-dinner-party",
+   "id": "primavera-sound-2024:herrensauna-cem-b2b-mcmlxxxv-b2b-salome-b2b-spfdj",
+   "name": "Herrensauna: CEM B2B MCMLXXXV b2b Salome b2b SPFDJ",
+   "key": "herrensauna-cem-b2b-mcmlxxxv-b2b-salome-b2b-spfdj",
    "performers": [
-    "the-last-dinner-party"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:rita-vian",
-   "name": "Rita Vian",
-   "key": "rita-vian",
-   "performers": [
-    "rita-vian"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:teki-latex",
-   "name": "Teki Latex",
-   "key": "teki-latex",
-   "performers": [
-    "teki-latex"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:atarashii-gakko",
-   "name": "Atarashii Gakko!",
-   "key": "atarashii-gakko",
-   "performers": [
-    "atarashii-gakko"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:american-football",
-   "name": "American Football",
-   "key": "american-football",
-   "performers": [
-    "american-football"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:la-zowi",
-   "name": "La Zowi",
-   "key": "la-zowi",
-   "performers": [
-    "la-zowi"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:lisabo",
-   "name": "Lisabö",
-   "key": "lisabo",
-   "performers": [
-    "lisabo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:sophia-chablau-e-uma-enorme-perda-de-tempo",
-   "name": "Sophia Chablau e Uma Enorme Perda de Tempo",
-   "key": "sophia-chablau-e-uma-enorme-perda-de-tempo",
-   "performers": [
-    "sophia-chablau-e-uma-enorme-perda-de-tempo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:cupra"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:mj-nebreda",
-   "name": "MJ Nebreda",
-   "key": "mj-nebreda",
-   "performers": [
-    "mj-nebreda"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:the-armed",
-   "name": "The Armed",
-   "key": "the-armed",
-   "performers": [
-    "the-armed"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:yeule",
-   "name": "Yeule",
-   "key": "yeule",
-   "performers": [
-    "yeule"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:billy-woods",
-   "name": "Billy Woods",
-   "key": "billy-woods",
-   "performers": [
-    "billy-woods"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:mannequin-pussy",
-   "name": "Mannequin Pussy",
-   "key": "mannequin-pussy",
-   "performers": [
-    "mannequin-pussy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:voxtrot",
-   "name": "Voxtrot",
-   "key": "voxtrot",
-   "performers": [
-    "voxtrot"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
+    "herrensauna-cem",
+    "mcmlxxxv",
+    "salome",
+    "spfdj"
    ]
   },
   {
@@ -1156,264 +299,54 @@
    "key": "nieve-ella",
    "performers": [
     "nieve-ella"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:lanark-artefax",
-   "name": "Lanark Artefax",
-   "key": "lanark-artefax",
+   "id": "primavera-sound-2024:voxtrot",
+   "name": "Voxtrot",
+   "key": "voxtrot",
    "performers": [
-    "lanark-artefax"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
+    "voxtrot"
    ]
   },
   {
-   "id": "primavera-sound-2024:mushkaa",
-   "name": "Mushkaa",
-   "key": "mushkaa",
+   "id": "primavera-sound-2024:mannequin-pussy",
+   "name": "Mannequin Pussy",
+   "key": "mannequin-pussy",
    "performers": [
-    "mushkaa"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
+    "mannequin-pussy"
    ]
   },
   {
-   "id": "primavera-sound-2024:tirzah",
-   "name": "Tirzah",
-   "key": "tirzah",
+   "id": "primavera-sound-2024:billy-woods",
+   "name": "billy woods",
+   "key": "billy-woods",
    "performers": [
-    "tirzah"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
+    "billy-woods"
    ]
   },
   {
-   "id": "primavera-sound-2024:obongjayar",
-   "name": "Obongjayar",
-   "key": "obongjayar",
+   "id": "primavera-sound-2024:yeule",
+   "name": "yeule",
+   "key": "yeule",
    "performers": [
-    "obongjayar"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
+    "yeule"
    ]
   },
   {
-   "id": "primavera-sound-2024:dogstar",
-   "name": "Dogstar",
-   "key": "dogstar",
+   "id": "primavera-sound-2024:the-armed",
+   "name": "The Armed",
+   "key": "the-armed",
    "performers": [
-    "dogstar"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
+    "the-armed"
    ]
   },
   {
-   "id": "primavera-sound-2024:nusar3000",
-   "name": "Nusar3000",
-   "key": "nusar3000",
+   "id": "primavera-sound-2024:mj-nebreda",
+   "name": "MJ Nebreda",
+   "key": "mj-nebreda",
    "performers": [
-    "nusar3000"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:lisasinson",
-   "name": "Lisasinson",
-   "key": "lisasinson",
-   "performers": [
-    "lisasinson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:legowelt",
-   "name": "Legowelt",
-   "key": "legowelt",
-   "performers": [
-    "legowelt"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:model-actriz",
-   "name": "Model/Actriz",
-   "key": "model-actriz",
-   "performers": [
-    "model-actriz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:mandy-indiana",
-   "name": "Mandy, Indiana",
-   "key": "mandy-indiana",
-   "performers": [
-    "mandy-indiana"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:eartheater",
-   "name": "Eartheater",
-   "key": "eartheater",
-   "performers": [
-    "eartheater"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:crumb",
-   "name": "Crumb",
-   "key": "crumb",
-   "performers": [
-    "crumb"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:slow-pulp",
-   "name": "Slow Pulp",
-   "key": "slow-pulp",
-   "performers": [
-    "slow-pulp"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:tercer-sol",
-   "name": "Tercer Sol",
-   "key": "tercer-sol",
-   "performers": [
-    "tercer-sol"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:plenitude"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:wiegedood",
-   "name": "Wiegedood",
-   "key": "wiegedood",
-   "performers": [
-    "wiegedood"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:lolahol",
-   "name": "Lolahol",
-   "key": "lolahol",
-   "performers": [
-    "lolahol"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:duster",
-   "name": "Duster",
-   "key": "duster",
-   "performers": [
-    "duster"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2024:htrk",
-   "name": "HTRK",
-   "key": "htrk",
-   "performers": [
-    "htrk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "mj-nebreda"
    ]
   },
   {
@@ -1422,222 +355,302 @@
    "key": "viuda",
    "performers": [
     "viuda"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:hitech",
-   "name": "HiTech",
-   "key": "hitech",
+   "id": "primavera-sound-2024:shellac-listening-party",
+   "name": "Shellac: Listening Party",
+   "key": "shellac-listening-party",
    "performers": [
-    "hitech"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "shellac-listening-party"
    ]
   },
   {
-   "id": "primavera-sound-2024:brutus",
-   "name": "Brutus",
-   "key": "brutus",
+   "id": "primavera-sound-2024:htrk",
+   "name": "HTRK",
+   "key": "htrk",
    "performers": [
-    "brutus"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "htrk"
    ]
   },
   {
-   "id": "primavera-sound-2024:hannah-diamond",
-   "name": "Hannah Diamond",
-   "key": "hannah-diamond",
+   "id": "primavera-sound-2024:duster",
+   "name": "Duster",
+   "key": "duster",
    "performers": [
-    "hannah-diamond"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "duster"
    ]
   },
   {
-   "id": "primavera-sound-2024:gel",
-   "name": "Gel",
-   "key": "gel",
+   "id": "primavera-sound-2024:lolahol",
+   "name": "Lolahol",
+   "key": "lolahol",
    "performers": [
-    "gel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "lolahol"
    ]
   },
   {
-   "id": "primavera-sound-2024:scowl",
-   "name": "Scowl",
-   "key": "scowl",
+   "id": "primavera-sound-2024:wiegedood",
+   "name": "Wiegedood",
+   "key": "wiegedood",
    "performers": [
-    "scowl"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "wiegedood"
    ]
   },
   {
-   "id": "primavera-sound-2024:julia-amor",
-   "name": "Julia Amor",
-   "key": "julia-amor",
+   "id": "primavera-sound-2024:nazar-live",
+   "name": "Nazar live",
+   "key": "nazar-live",
    "performers": [
-    "julia-amor"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "nazar-live"
    ]
   },
   {
-   "id": "primavera-sound-2024:pelada",
-   "name": "Pelada",
-   "key": "pelada",
+   "id": "primavera-sound-2024:dj-haram",
+   "name": "DJ Haram",
+   "key": "dj-haram",
    "performers": [
-    "pelada"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "dj-haram"
    ]
   },
   {
-   "id": "primavera-sound-2024:alcala-norte",
-   "name": "Alcalá Norte",
-   "key": "alcala-norte",
+   "id": "primavera-sound-2024:aya-live",
+   "name": "Aya live",
+   "key": "aya-live",
    "performers": [
-    "alcala-norte"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "aya-live"
    ]
   },
   {
-   "id": "primavera-sound-2024:princess-superstar",
-   "name": "Princess Superstar",
-   "key": "princess-superstar",
+   "id": "primavera-sound-2024:ikonika",
+   "name": "Ikonika",
+   "key": "ikonika",
    "performers": [
-    "princess-superstar"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "ikonika"
    ]
   },
   {
-   "id": "primavera-sound-2024:f-r-a-c",
-   "name": "F.R.A.C",
-   "key": "f-r-a-c",
+   "id": "primavera-sound-2024:kode9",
+   "name": "Kode9",
+   "key": "kode9",
    "performers": [
-    "f-r-a-c"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "kode9"
    ]
   },
   {
-   "id": "primavera-sound-2024:depresion-sonora",
-   "name": "Depresión Sonora",
-   "key": "depresion-sonora",
+   "id": "primavera-sound-2024:tim-reaper",
+   "name": "Tim Reaper",
+   "key": "tim-reaper",
    "performers": [
-    "depresion-sonora"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "tim-reaper"
    ]
   },
   {
-   "id": "primavera-sound-2024:hofe-x-4-40",
-   "name": "Hofe x 4:40",
-   "key": "hofe-x-4-40",
+   "id": "primavera-sound-2024:kaidara",
+   "name": "Kaidara",
+   "key": "kaidara",
    "performers": [
-    "hofe-x-4-40"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:steve-albini"
-    }
+    "kaidara"
    ]
   },
   {
-   "id": "primavera-sound-2024:ml-buch",
-   "name": "ML Buch",
-   "key": "ml-buch",
+   "id": "primavera-sound-2024:dj-negro-pres-the-noise",
+   "name": "DJ Negro pres. The Noise",
+   "key": "dj-negro-pres-the-noise",
    "performers": [
-    "ml-buch"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "dj-negro-pres-the-noise"
    ]
   },
   {
-   "id": "primavera-sound-2024:lambchop",
-   "name": "Lambchop",
-   "key": "lambchop",
+   "id": "primavera-sound-2024:bb-trickz-live",
+   "name": "Bb Trickz live",
+   "key": "bb-trickz-live",
    "performers": [
-    "lambchop"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "bb-trickz-live"
    ]
   },
   {
-   "id": "primavera-sound-2024:william-basinski",
-   "name": "William Basinski",
-   "key": "william-basinski",
+   "id": "primavera-sound-2024:dj-ramon-sucesso",
+   "name": "DJ Ramon Sucesso",
+   "key": "dj-ramon-sucesso",
    "performers": [
-    "william-basinski"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "dj-ramon-sucesso"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:clementaum",
+   "name": "Clementaum",
+   "key": "clementaum",
+   "performers": [
+    "clementaum"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:joker",
+   "name": "Joker",
+   "key": "joker",
+   "performers": [
+    "joker"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:evian-christ-dj-set",
+   "name": "Evian Christ DJ set",
+   "key": "evian-christ-dj-set",
+   "performers": [
+    "evian-christ-dj-set"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:blood-of-aza-caotica-hosted-by-toccororo",
+   "name": "Blood of Aza - CAOTICA hosted by Toccororo",
+   "key": "blood-of-aza-caotica-hosted-by-toccororo",
+   "performers": [
+    "blood-of-aza-caotica-hosted-by-toccororo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:bapari-caotica-hosted-by-toccororo",
+   "name": "Bapari - CAOTICA hosted by Toccororo",
+   "key": "bapari-caotica-hosted-by-toccororo",
+   "performers": [
+    "bapari-caotica-hosted-by-toccororo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:toccororo-caotica",
+   "name": "Toccororo - CAOTICA",
+   "key": "toccororo-caotica",
+   "performers": [
+    "toccororo-caotica"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:kamrad",
+   "name": "Kamrad",
+   "key": "kamrad",
+   "performers": [
+    "kamrad"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:carino",
+   "name": "Cariño",
+   "key": "carino",
+   "performers": [
+    "carino"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:chloe-caillet",
+   "name": "Chloe Caillet",
+   "key": "chloe-caillet",
+   "performers": [
+    "chloe-caillet"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:morreo",
+   "name": "Morreo",
+   "key": "morreo",
+   "performers": [
+    "morreo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:balma",
+   "name": "Balma",
+   "key": "balma",
+   "performers": [
+    "balma"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:naguiyami",
+   "name": "Naguiyami",
+   "key": "naguiyami",
+   "performers": [
+    "naguiyami"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:delcu",
+   "name": "Delcu",
+   "key": "delcu",
+   "performers": [
+    "delcu"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:mia-moretti",
+   "name": "Mia Moretti",
+   "key": "mia-moretti",
+   "performers": [
+    "mia-moretti"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:sofy-suars",
+   "name": "Sofy Suars",
+   "key": "sofy-suars",
+   "performers": [
+    "sofy-suars"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:dulce",
+   "name": "Dulce",
+   "key": "dulce",
+   "performers": [
+    "dulce"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:anruna",
+   "name": "Anruna",
+   "key": "anruna",
+   "performers": [
+    "anruna"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:alizz",
+   "name": "Alizz",
+   "key": "alizz",
+   "performers": [
+    "alizz"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:egosex",
+   "name": "Egosex",
+   "key": "egosex",
+   "performers": [
+    "egosex"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:terrence",
+   "name": "TERRÉNCE",
+   "key": "terrence",
+   "performers": [
+    "terrence"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:maddi-jean-waterhouse",
+   "name": "Maddi Jean Waterhouse",
+   "key": "maddi-jean-waterhouse",
+   "performers": [
+    "maddi-jean-waterhouse"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:zen-gxrl",
+   "name": "Zen Gxrl",
+   "key": "zen-gxrl",
+   "performers": [
+    "zen-gxrl"
    ]
   },
   {
@@ -1646,54 +659,641 @@
    "key": "angeles-victor-gloria-and-javier",
    "performers": [
     "angeles-victor-gloria-and-javier"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:jessica-pratt",
-   "name": "Jessica Pratt",
-   "key": "jessica-pratt",
+   "id": "primavera-sound-2024:william-basinski-disintegration-loops",
+   "name": "William Basinski: Disintegration Loops",
+   "key": "william-basinski-disintegration-loops",
    "performers": [
-    "jessica-pratt"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "william-basinski-disintegration-loops"
    ]
   },
   {
-   "id": "primavera-sound-2024:chelsea-wolfe",
-   "name": "Chelsea Wolfe",
-   "key": "chelsea-wolfe",
+   "id": "primavera-sound-2024:lambchop",
+   "name": "Lambchop",
+   "key": "lambchop",
    "performers": [
-    "chelsea-wolfe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "lambchop"
    ]
   },
   {
-   "id": "primavera-sound-2024:joanna-sternberg",
-   "name": "Joanna Sternberg",
-   "key": "joanna-sternberg",
+   "id": "primavera-sound-2024:ml-buch",
+   "name": "ML Buch",
+   "key": "ml-buch",
    "performers": [
-    "joanna-sternberg"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "ml-buch"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:katie-phelan",
+   "name": "katie phelan",
+   "key": "katie-phelan",
+   "performers": [
+    "katie-phelan"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:the-love-buzz",
+   "name": "The Love Buzz",
+   "key": "the-love-buzz",
+   "performers": [
+    "the-love-buzz"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:chubby-cat",
+   "name": "Chubby Cat",
+   "key": "chubby-cat",
+   "performers": [
+    "chubby-cat"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:curtisy",
+   "name": "Curtisy",
+   "key": "curtisy",
+   "performers": [
+    "curtisy"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:yard",
+   "name": "Yard",
+   "key": "yard",
+   "performers": [
+    "yard"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:hause-plants",
+   "name": "Hause Plants",
+   "key": "hause-plants",
+   "performers": [
+    "hause-plants"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:surma",
+   "name": "Surma",
+   "key": "surma",
+   "performers": [
+    "surma"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:tramhaus",
+   "name": "Tramhaus",
+   "key": "tramhaus",
+   "performers": [
+    "tramhaus"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:ferran-palau",
+   "name": "Ferran Palau",
+   "key": "ferran-palau",
+   "performers": [
+    "ferran-palau"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:omar-apollo",
+   "name": "Omar Apollo",
+   "key": "omar-apollo",
+   "performers": [
+    "omar-apollo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:lana-del-rey",
+   "name": "Lana Del Rey",
+   "key": "lana-del-rey",
+   "performers": [
+    "lana-del-rey"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:disclosure",
+   "name": "Disclosure",
+   "key": "disclosure",
+   "performers": [
+    "disclosure"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:ethel-cain",
+   "name": "Ethel Cain",
+   "key": "ethel-cain",
+   "performers": [
+    "ethel-cain"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:troye-sivan",
+   "name": "Troye Sivan",
+   "key": "troye-sivan",
+   "performers": [
+    "troye-sivan"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:the-national",
+   "name": "The National",
+   "key": "the-national",
+   "performers": [
+    "the-national"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:silica-gel",
+   "name": "Silica Gel",
+   "key": "silica-gel",
+   "performers": [
+    "silica-gel"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:yo-la-tengo",
+   "name": "Yo La Tengo",
+   "key": "yo-la-tengo",
+   "performers": [
+    "yo-la-tengo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:clipse",
+   "name": "Clipse",
+   "key": "clipse",
+   "performers": [
+    "clipse"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:rels-b",
+   "name": "Rels B",
+   "key": "rels-b",
+   "performers": [
+    "rels-b"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:arca",
+   "name": "Arca",
+   "key": "arca",
+   "performers": [
+    "arca"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:aiko-el-grupo",
+   "name": "Aiko el Grupo",
+   "key": "aiko-el-grupo",
+   "performers": [
+    "aiko-el-grupo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:guillem-gisbert",
+   "name": "Guillem Gisbert",
+   "key": "guillem-gisbert",
+   "performers": [
+    "guillem-gisbert"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:faye-webster",
+   "name": "Faye Webster",
+   "key": "faye-webster",
+   "performers": [
+    "faye-webster"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:mabel",
+   "name": "Mabel",
+   "key": "mabel",
+   "performers": [
+    "mabel"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:mount-kimbie",
+   "name": "Mount Kimbie",
+   "key": "mount-kimbie",
+   "performers": [
+    "mount-kimbie"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:sega-bodega",
+   "name": "Sega Bodega",
+   "key": "sega-bodega",
+   "performers": [
+    "sega-bodega"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:rita-vian",
+   "name": "Rita Vian",
+   "key": "rita-vian",
+   "performers": [
+    "rita-vian"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:the-last-dinner-party",
+   "name": "The Last Dinner Party",
+   "key": "the-last-dinner-party",
+   "performers": [
+    "the-last-dinner-party"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:badbadnotgood",
+   "name": "BADBADNOTGOOD",
+   "key": "badbadnotgood",
+   "performers": [
+    "badbadnotgood"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:jai-paul",
+   "name": "Jai Paul",
+   "key": "jai-paul",
+   "performers": [
+    "jai-paul"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:barry-can-t-swim",
+   "name": "Barry Can't Swim",
+   "key": "barry-can-t-swim",
+   "performers": [
+    "barry-can-t-swim"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:tratratrax-verraco-b2b-bitter-babe-b2b-nick-leon",
+   "name": "TraTraTrax: Verraco b2b Bitter Babe b2b Nick Leon",
+   "key": "tratratrax-verraco-b2b-bitter-babe-b2b-nick-leon",
+   "performers": [
+    "tratratrax-verraco",
+    "bitter-babe",
+    "nick-leon"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:lisasinson",
+   "name": "Lisasinson",
+   "key": "lisasinson",
+   "performers": [
+    "lisasinson"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:nusar3000",
+   "name": "NUSAR3000",
+   "key": "nusar3000",
+   "performers": [
+    "nusar3000"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:dogstar",
+   "name": "Dogstar",
+   "key": "dogstar",
+   "performers": [
+    "dogstar"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:obongjayar",
+   "name": "Obongjayar",
+   "key": "obongjayar",
+   "performers": [
+    "obongjayar"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:tirzah",
+   "name": "Tirzah",
+   "key": "tirzah",
+   "performers": [
+    "tirzah"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:mushkaa",
+   "name": "Mushkaa",
+   "key": "mushkaa",
+   "performers": [
+    "mushkaa"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:lanark-artefax",
+   "name": "Lanark Artefax",
+   "key": "lanark-artefax",
+   "performers": [
+    "lanark-artefax"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:julia-amor",
+   "name": "julia amor",
+   "key": "julia-amor",
+   "performers": [
+    "julia-amor"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:scowl",
+   "name": "Scowl",
+   "key": "scowl",
+   "performers": [
+    "scowl"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:gel",
+   "name": "Gel",
+   "key": "gel",
+   "performers": [
+    "gel"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:hannah-diamond",
+   "name": "Hannah Diamond",
+   "key": "hannah-diamond",
+   "performers": [
+    "hannah-diamond"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:brutus",
+   "name": "Brutus",
+   "key": "brutus",
+   "performers": [
+    "brutus"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:hitech",
+   "name": "HiTech",
+   "key": "hitech",
+   "performers": [
+    "hitech"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:lamin-fofana-live",
+   "name": "Lamin Fofana live",
+   "key": "lamin-fofana-live",
+   "performers": [
+    "lamin-fofana-live"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:xexa-live",
+   "name": "Xexa live",
+   "key": "xexa-live",
+   "performers": [
+    "xexa-live"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:snow-strippers",
+   "name": "Snow Strippers",
+   "key": "snow-strippers",
+   "performers": [
+    "snow-strippers"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:eye-dj-set",
+   "name": "EYE dj set",
+   "key": "eye-dj-set",
+   "performers": [
+    "eye-dj-set"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:mica-levi-dj-set",
+   "name": "Mica Levi dj set",
+   "key": "mica-levi-dj-set",
+   "performers": [
+    "mica-levi-dj-set"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:ojoo-dj-set",
+   "name": "Ojoo dj set",
+   "key": "ojoo-dj-set",
+   "performers": [
+    "ojoo-dj-set"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:adrasha",
+   "name": "Adrasha",
+   "key": "adrasha",
+   "performers": [
+    "adrasha"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:armand-hammer-dj-set",
+   "name": "Armand Hammer DJ set",
+   "key": "armand-hammer-dj-set",
+   "performers": [
+    "armand-hammer-dj-set"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:they-hate-change-live",
+   "name": "They Hate Change live",
+   "key": "they-hate-change-live",
+   "performers": [
+    "they-hate-change-live"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:dj-spanish-fly-memphis",
+   "name": "DJ Spanish Fly Memphis",
+   "key": "dj-spanish-fly-memphis",
+   "performers": [
+    "dj-spanish-fly-memphis"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:el-kontessa",
+   "name": "El Kontessa",
+   "key": "el-kontessa",
+   "performers": [
+    "el-kontessa"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:th4ys",
+   "name": "Th4ys",
+   "key": "th4ys",
+   "performers": [
+    "th4ys"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:3phaz",
+   "name": "3phaz",
+   "key": "3phaz",
+   "performers": [
+    "3phaz"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:heavee",
+   "name": "Heavee",
+   "key": "heavee",
+   "performers": [
+    "heavee"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:demdike-stare-b2b-raime",
+   "name": "Demdike Stare b2b Raime",
+   "key": "demdike-stare-b2b-raime",
+   "performers": [
+    "demdike-stare",
+    "raime"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:ven-nus",
+   "name": "Ven'nus",
+   "key": "ven-nus",
+   "performers": [
+    "ven-nus"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:bruckner",
+   "name": "Bruckner",
+   "key": "bruckner",
+   "performers": [
+    "bruckner"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:reyko",
+   "name": "Reyko",
+   "key": "reyko",
+   "performers": [
+    "reyko"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:blackpanda",
+   "name": "Blackpanda",
+   "key": "blackpanda",
+   "performers": [
+    "blackpanda"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:diamante-negro",
+   "name": "Diamante Negro",
+   "key": "diamante-negro",
+   "performers": [
+    "diamante-negro"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:softchaos",
+   "name": "Softchaos",
+   "key": "softchaos",
+   "performers": [
+    "softchaos"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:albal",
+   "name": "Albal",
+   "key": "albal",
+   "performers": [
+    "albal"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:egna",
+   "name": "Egna",
+   "key": "egna",
+   "performers": [
+    "egna"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:aines",
+   "name": "Aines",
+   "key": "aines",
+   "performers": [
+    "aines"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:nicole-aiff",
+   "name": "Nicole.Aiff",
+   "key": "nicole-aiff",
+   "performers": [
+    "nicole-aiff"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:marta-mer",
+   "name": "Marta Mer",
+   "key": "marta-mer",
+   "performers": [
+    "marta-mer"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:gomz",
+   "name": "Gomz",
+   "key": "gomz",
+   "performers": [
+    "gomz"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:villano-antillano",
+   "name": "Villano Antillano",
+   "key": "villano-antillano",
+   "performers": [
+    "villano-antillano"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:santana",
+   "name": "SANTANA",
+   "key": "santana",
+   "performers": [
+    "santana"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:leo-mandella",
+   "name": "LEO MANDELLA",
+   "key": "leo-mandella",
+   "performers": [
+    "leo-mandella"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:keyrah",
+   "name": "Keyrah",
+   "key": "keyrah",
+   "performers": [
+    "keyrah"
    ]
   },
   {
@@ -1702,54 +1302,614 @@
    "key": "charlemagne-palestine",
    "performers": [
     "charlemagne-palestine"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2024:shabaka",
-   "name": "Shabaka",
-   "key": "shabaka",
+   "id": "primavera-sound-2024:joanna-sternberg",
+   "name": "Joanna Sternberg",
+   "key": "joanna-sternberg",
    "performers": [
-    "shabaka"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "joanna-sternberg"
    ]
   },
   {
-   "id": "primavera-sound-2024:wolf-eyes",
-   "name": "Wolf Eyes",
-   "key": "wolf-eyes",
+   "id": "primavera-sound-2024:chelsea-wolfe",
+   "name": "Chelsea Wolfe",
+   "key": "chelsea-wolfe",
    "performers": [
-    "wolf-eyes"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "chelsea-wolfe"
    ]
   },
   {
-   "id": "primavera-sound-2024:lankum",
-   "name": "Lankum",
-   "key": "lankum",
+   "id": "primavera-sound-2024:jessica-pratt",
+   "name": "Jessica Pratt",
+   "key": "jessica-pratt",
    "performers": [
-    "lankum"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+    "jessica-pratt"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:cherry-troopers",
+   "name": "Cherry Troopers",
+   "key": "cherry-troopers",
+   "performers": [
+    "cherry-troopers"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:so-beast",
+   "name": "So Beast",
+   "key": "so-beast",
+   "performers": [
+    "so-beast"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:nita",
+   "name": "Nita",
+   "key": "nita",
+   "performers": [
+    "nita"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:feli-colina",
+   "name": "Feli Colina",
+   "key": "feli-colina",
+   "performers": [
+    "feli-colina"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:irieix",
+   "name": "Irieix",
+   "key": "irieix",
+   "performers": [
+    "irieix"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:casero",
+   "name": "Casero",
+   "key": "casero",
+   "performers": [
+    "casero"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:the-lemon-twigs",
+   "name": "The Lemon Twigs",
+   "key": "the-lemon-twigs",
+   "performers": [
+    "the-lemon-twigs"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:070-shake",
+   "name": "070 Shake",
+   "key": "070-shake",
+   "performers": [
+    "070-shake"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:mitski",
+   "name": "Mitski",
+   "key": "mitski",
+   "performers": [
+    "mitski"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:roisin-murphy",
+   "name": "Roísín Murphy",
+   "key": "roisin-murphy",
+   "performers": [
+    "roisin-murphy"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:royel-otis",
+   "name": "Royel Otis",
+   "key": "royel-otis",
+   "performers": [
+    "royel-otis"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:pj-harvey",
+   "name": "PJ Harvey",
+   "key": "pj-harvey",
+   "performers": [
+    "pj-harvey"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:sza",
+   "name": "SZA",
+   "key": "sza",
+   "performers": [
+    "sza"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:water-from-your-eyes",
+   "name": "Water From Your Eyes",
+   "key": "water-from-your-eyes",
+   "performers": [
+    "water-from-your-eyes"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:el-mato-a-un-policia-motorizado",
+   "name": "El Mató a un Policía Motorizado",
+   "key": "el-mato-a-un-policia-motorizado",
+   "performers": [
+    "el-mato-a-un-policia-motorizado"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:dorian-electra",
+   "name": "Dorian Electra",
+   "key": "dorian-electra",
+   "performers": [
+    "dorian-electra"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:romy",
+   "name": "Romy",
+   "key": "romy",
+   "performers": [
+    "romy"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:charli-xcx",
+   "name": "Charli XCX",
+   "key": "charli-xcx",
+   "performers": [
+    "charli-xcx"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:merina-gris",
+   "name": "Merina Gris",
+   "key": "merina-gris",
+   "performers": [
+    "merina-gris"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:militarie-gun",
+   "name": "Militarie Gun",
+   "key": "militarie-gun",
+   "performers": [
+    "militarie-gun"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:liberato",
+   "name": "Liberato",
+   "key": "liberato",
+   "performers": [
+    "liberato"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:bikini-kill",
+   "name": "Bikini Kill",
+   "key": "bikini-kill",
+   "performers": [
+    "bikini-kill"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:yovngchimi",
+   "name": "YOVNGCHIMI",
+   "key": "yovngchimi",
+   "performers": [
+    "yovngchimi"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:dj-playero",
+   "name": "DJ Playero",
+   "key": "dj-playero",
+   "performers": [
+    "dj-playero"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:sophia-chablau-e-uma-enorme-perda-de-tempo",
+   "name": "Sophia Chablau e Uma Enorme Perda de Tempo",
+   "key": "sophia-chablau-e-uma-enorme-perda-de-tempo",
+   "performers": [
+    "sophia-chablau-e-uma-enorme-perda-de-tempo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:lisabo",
+   "name": "Lisabö",
+   "key": "lisabo",
+   "performers": [
+    "lisabo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:la-zowi",
+   "name": "La Zowi",
+   "key": "la-zowi",
+   "performers": [
+    "la-zowi"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:american-football",
+   "name": "American Football",
+   "key": "american-football",
+   "performers": [
+    "american-football"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:atarashii-gakko",
+   "name": "ATARASHII GAKKO!!!",
+   "key": "atarashii-gakko",
+   "performers": [
+    "atarashii-gakko"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:teki-latex",
+   "name": "Teki Latex",
+   "key": "teki-latex",
+   "performers": [
+    "teki-latex"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:tercer-sol",
+   "name": "Tercer Sol",
+   "key": "tercer-sol",
+   "performers": [
+    "tercer-sol"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:slow-pulp",
+   "name": "Slow Pulp",
+   "key": "slow-pulp",
+   "performers": [
+    "slow-pulp"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:crumb",
+   "name": "Crumb",
+   "key": "crumb",
+   "performers": [
+    "crumb"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:eartheater",
+   "name": "Eartheater",
+   "key": "eartheater",
+   "performers": [
+    "eartheater"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:mandy-indiana",
+   "name": "Mandy, Indiana",
+   "key": "mandy-indiana",
+   "performers": [
+    "mandy-indiana"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:model-actriz",
+   "name": "Model/Actriz",
+   "key": "model-actriz",
+   "performers": [
+    "model-actriz"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:legowelt",
+   "name": "Legowelt",
+   "key": "legowelt",
+   "performers": [
+    "legowelt"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:hofe-x-4-40",
+   "name": "Hofe x 4:40",
+   "key": "hofe-x-4-40",
+   "performers": [
+    "hofe-x-4-40"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:depresion-sonora",
+   "name": "Depresión Sonora",
+   "key": "depresion-sonora",
+   "performers": [
+    "depresion-sonora"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:f-r-a-c",
+   "name": "F.R.A.C",
+   "key": "f-r-a-c",
+   "performers": [
+    "f-r-a-c"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:princess-superstar",
+   "name": "Princess Superstar",
+   "key": "princess-superstar",
+   "performers": [
+    "princess-superstar"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:alcala-norte",
+   "name": "Alcalá Norte",
+   "key": "alcala-norte",
+   "performers": [
+    "alcala-norte"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:pelada",
+   "name": "Pelada",
+   "key": "pelada",
+   "performers": [
+    "pelada"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:phew-live",
+   "name": "Phew live",
+   "key": "phew-live",
+   "performers": [
+    "phew-live"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:channel-one",
+   "name": "Channel One",
+   "key": "channel-one",
+   "performers": [
+    "channel-one"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:monolake-live",
+   "name": "Monolake live",
+   "key": "monolake-live",
+   "performers": [
+    "monolake-live"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:dj-fart-in-the-club",
+   "name": "DJ Fart in the Club",
+   "key": "dj-fart-in-the-club",
+   "performers": [
+    "dj-fart-in-the-club"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:woody92",
+   "name": "Woody92",
+   "key": "woody92",
+   "performers": [
+    "woody92"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:yozy",
+   "name": "Yozy",
+   "key": "yozy",
+   "performers": [
+    "yozy"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:erika-de-casier-live",
+   "name": "Erika de Casier live",
+   "key": "erika-de-casier-live",
+   "performers": [
+    "erika-de-casier-live"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:icemorph",
+   "name": "⌭ IceMorph ⌬",
+   "key": "icemorph",
+   "performers": [
+    "icemorph"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:bill-kouligas",
+   "name": "Bill Kouligas",
+   "key": "bill-kouligas",
+   "performers": [
+    "bill-kouligas"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:arca-dj-set",
+   "name": "Arca DJ set",
+   "key": "arca-dj-set",
+   "performers": [
+    "arca-dj-set"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:kamixlo",
+   "name": "Kamixlo",
+   "key": "kamixlo",
+   "performers": [
+    "kamixlo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:latineo-pres-softt",
+   "name": "LATINEO pres. SoFTT",
+   "key": "latineo-pres-softt",
+   "performers": [
+    "latineo-pres-softt"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:latineo-pres-m8nse",
+   "name": "LATINEO pres. M8NSE",
+   "key": "latineo-pres-m8nse",
+   "performers": [
+    "latineo-pres-m8nse"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:latineo-pres-safety-trance",
+   "name": "LATINEO pres. Safety Trance",
+   "key": "latineo-pres-safety-trance",
+   "performers": [
+    "latineo-pres-safety-trance"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:latineo-pres-amantra",
+   "name": "LATINEO pres. Amantra",
+   "key": "latineo-pres-amantra",
+   "performers": [
+    "latineo-pres-amantra"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:tronco",
+   "name": "Tronco",
+   "key": "tronco",
+   "performers": [
+    "tronco"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:mouth-water",
+   "name": "Mouth Water",
+   "key": "mouth-water",
+   "performers": [
+    "mouth-water"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:clara",
+   "name": "Clara",
+   "key": "clara",
+   "performers": [
+    "clara"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:marta-movidas",
+   "name": "Marta Movidas",
+   "key": "marta-movidas",
+   "performers": [
+    "marta-movidas"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:trashi",
+   "name": "Trashi",
+   "key": "trashi",
+   "performers": [
+    "trashi"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:inexxxtable",
+   "name": "Inexxxtable",
+   "key": "inexxxtable",
+   "performers": [
+    "inexxxtable"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:dangerous-rose",
+   "name": "Dangerous Rose",
+   "key": "dangerous-rose",
+   "performers": [
+    "dangerous-rose"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:oza",
+   "name": "Oza",
+   "key": "oza",
+   "performers": [
+    "oza"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:martina-o-clock",
+   "name": "Martina O'Clock",
+   "key": "martina-o-clock",
+   "performers": [
+    "martina-o-clock"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:malena",
+   "name": "Malena",
+   "key": "malena",
+   "performers": [
+    "malena"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:acidnena",
+   "name": "Acidnena",
+   "key": "acidnena",
+   "performers": [
+    "acidnena"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:bikoko",
+   "name": "Bikoko",
+   "key": "bikoko",
+   "performers": [
+    "bikoko"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:sebastian-konrad",
+   "name": "Sebastian Konrad",
+   "key": "sebastian-konrad",
+   "performers": [
+    "sebastian-konrad"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:nina",
+   "name": "NiNa",
+   "key": "nina",
+   "performers": [
+    "nina"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:la-cendejas",
+   "name": "La Cendejas",
+   "key": "la-cendejas",
+   "performers": [
+    "la-cendejas"
    ]
   },
   {
@@ -1758,38 +1918,1937 @@
    "key": "nala-sinephro",
    "performers": [
     "nala-sinephro"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2024:auditori-rockdelux"
-    }
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:lankum",
+   "name": "Lankum",
+   "key": "lankum",
+   "performers": [
+    "lankum"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:wolf-eyes",
+   "name": "Wolf Eyes",
+   "key": "wolf-eyes",
+   "performers": [
+    "wolf-eyes"
+   ]
+  },
+  {
+   "id": "primavera-sound-2024:shabaka",
+   "name": "Shabaka",
+   "key": "shabaka",
+   "performers": [
+    "shabaka"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "primavera-sound-2024:d1:estrella-damm:1730:mujeres",
+   "artistId": "primavera-sound-2024:mujeres",
+   "day": 1,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "primavera-sound-2024:d1:estrella-damm:1945:freddie-gibbs-and-madlib-pinata-10",
+   "artistId": "primavera-sound-2024:freddie-gibbs-and-madlib-pinata-10",
+   "day": 1,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "primavera-sound-2024:d1:estrella-damm:2215:vampire-weekend",
+   "artistId": "primavera-sound-2024:vampire-weekend",
+   "day": 1,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "22:15",
+   "end": "23:45"
+  },
+  {
+   "id": "primavera-sound-2024:d1:estrella-damm:0145:justice",
+   "artistId": "primavera-sound-2024:justice",
+   "day": 1,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:santander:1830:derby-motoreta-s-burrito-kachimba",
+   "artistId": "primavera-sound-2024:derby-motoreta-s-burrito-kachimba",
+   "day": 1,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:santander:2100:amyl-and-the-sniffers",
+   "artistId": "primavera-sound-2024:amyl-and-the-sniffers",
+   "day": 1,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:santander:0000:pulp",
+   "artistId": "primavera-sound-2024:pulp",
+   "day": 1,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "00:00",
+   "end": "01:35"
+  },
+  {
+   "id": "primavera-sound-2024:d1:amazon-music:1800:renaldo-and-clara",
+   "artistId": "primavera-sound-2024:renaldo-and-clara",
+   "day": 1,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2024:d1:amazon-music:1940:dillom",
+   "artistId": "primavera-sound-2024:dillom",
+   "day": 1,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "primavera-sound-2024:d1:amazon-music:2145:amaarae",
+   "artistId": "primavera-sound-2024:amaarae",
+   "day": 1,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "primavera-sound-2024:d1:amazon-music:2355:deftones",
+   "artistId": "primavera-sound-2024:deftones",
+   "day": 1,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "23:55",
+   "end": "01:10"
+  },
+  {
+   "id": "primavera-sound-2024:d1:amazon-music:0215:peggy-gou",
+   "artistId": "primavera-sound-2024:peggy-gou",
+   "day": 1,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "02:15",
+   "end": "04:15"
+  },
+  {
+   "id": "primavera-sound-2024:d1:pull-and-bear:1710:maria-hein",
+   "artistId": "primavera-sound-2024:maria-hein",
+   "day": 1,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "17:10",
+   "end": "17:55"
+  },
+  {
+   "id": "primavera-sound-2024:d1:pull-and-bear:1850:balming-tiger",
+   "artistId": "primavera-sound-2024:balming-tiger",
+   "day": 1,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "18:50",
+   "end": "19:35"
+  },
+  {
+   "id": "primavera-sound-2024:d1:pull-and-bear:2045:roc-marciano",
+   "artistId": "primavera-sound-2024:roc-marciano",
+   "day": 1,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "20:45",
+   "end": "21:40"
+  },
+  {
+   "id": "primavera-sound-2024:d1:pull-and-bear:2250:l-imperatrice",
+   "artistId": "primavera-sound-2024:l-imperatrice",
+   "day": 1,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "primavera-sound-2024:d1:pull-and-bear:0115:roosevelt",
+   "artistId": "primavera-sound-2024:roosevelt",
+   "day": 1,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "01:15",
+   "end": "02:10"
+  },
+  {
+   "id": "primavera-sound-2024:d1:pull-and-bear:0420:a-g-cook",
+   "artistId": "primavera-sound-2024:a-g-cook",
+   "day": 1,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "04:20",
+   "end": "05:35"
+  },
+  {
+   "id": "primavera-sound-2024:d1:cupra:1715:como-vivir-en-el-campo",
+   "artistId": "primavera-sound-2024:como-vivir-en-el-campo",
+   "day": 1,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "17:15",
+   "end": "17:55"
+  },
+  {
+   "id": "primavera-sound-2024:d1:cupra:1855:arab-strap",
+   "artistId": "primavera-sound-2024:arab-strap",
+   "day": 1,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "18:55",
+   "end": "19:40"
+  },
+  {
+   "id": "primavera-sound-2024:d1:cupra:2050:blonde-redhead",
+   "artistId": "primavera-sound-2024:blonde-redhead",
+   "day": 1,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "primavera-sound-2024:d1:cupra:2300:beth-gibbons",
+   "artistId": "primavera-sound-2024:beth-gibbons",
+   "day": 1,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:cupra:0110:sofia-kourtesis",
+   "artistId": "primavera-sound-2024:sofia-kourtesis",
+   "day": 1,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "01:10",
+   "end": "02:10"
+  },
+  {
+   "id": "primavera-sound-2024:d1:cupra:0420:herrensauna-cem-b2b-mcmlxxxv-b2b-salome-b2b-spfdj",
+   "artistId": "primavera-sound-2024:herrensauna-cem-b2b-mcmlxxxv-b2b-salome-b2b-spfdj",
+   "day": 1,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "04:20",
+   "end": "06:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:plenitude:1630:nieve-ella",
+   "artistId": "primavera-sound-2024:nieve-ella",
+   "day": 1,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "primavera-sound-2024:d1:plenitude:1805:voxtrot",
+   "artistId": "primavera-sound-2024:voxtrot",
+   "day": 1,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "18:05",
+   "end": "18:50"
+  },
+  {
+   "id": "primavera-sound-2024:d1:plenitude:1945:mannequin-pussy",
+   "artistId": "primavera-sound-2024:mannequin-pussy",
+   "day": 1,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "primavera-sound-2024:d1:plenitude:2155:billy-woods",
+   "artistId": "primavera-sound-2024:billy-woods",
+   "day": 1,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "21:55",
+   "end": "22:50"
+  },
+  {
+   "id": "primavera-sound-2024:d1:plenitude:0005:yeule",
+   "artistId": "primavera-sound-2024:yeule",
+   "day": 1,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "00:05",
+   "end": "01:05"
+  },
+  {
+   "id": "primavera-sound-2024:d1:plenitude:0215:the-armed",
+   "artistId": "primavera-sound-2024:the-armed",
+   "day": 1,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "02:15",
+   "end": "03:15"
+  },
+  {
+   "id": "primavera-sound-2024:d1:plenitude:0425:mj-nebreda",
+   "artistId": "primavera-sound-2024:mj-nebreda",
+   "day": 1,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "04:25",
+   "end": "05:10"
+  },
+  {
+   "id": "primavera-sound-2024:d1:steve-albini:1715:viuda",
+   "artistId": "primavera-sound-2024:viuda",
+   "day": 1,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:steve-albini:1855:shellac-listening-party",
+   "artistId": "primavera-sound-2024:shellac-listening-party",
+   "day": 1,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "18:55",
+   "end": "19:40"
+  },
+  {
+   "id": "primavera-sound-2024:d1:steve-albini:2100:htrk",
+   "artistId": "primavera-sound-2024:htrk",
+   "day": 1,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "21:00",
+   "end": "21:50"
+  },
+  {
+   "id": "primavera-sound-2024:d1:steve-albini:2300:duster",
+   "artistId": "primavera-sound-2024:duster",
+   "day": 1,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "23:00",
+   "end": "23:55"
+  },
+  {
+   "id": "primavera-sound-2024:d1:steve-albini:0110:lolahol",
+   "artistId": "primavera-sound-2024:lolahol",
+   "day": 1,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "01:10",
+   "end": "01:55"
+  },
+  {
+   "id": "primavera-sound-2024:d1:steve-albini:0320:wiegedood",
+   "artistId": "primavera-sound-2024:wiegedood",
+   "day": 1,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "03:20",
+   "end": "04:20"
+  },
+  {
+   "id": "primavera-sound-2024:d1:warehouse-x-dice-by-hyperdub:2200:nazar-live",
+   "artistId": "primavera-sound-2024:nazar-live",
+   "day": 1,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hyperdub",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:warehouse-x-dice-by-hyperdub:2305:dj-haram",
+   "artistId": "primavera-sound-2024:dj-haram",
+   "day": 1,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hyperdub",
+   "start": "23:05",
+   "end": "00:05"
+  },
+  {
+   "id": "primavera-sound-2024:d1:warehouse-x-dice-by-hyperdub:0010:aya-live",
+   "artistId": "primavera-sound-2024:aya-live",
+   "day": 1,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hyperdub",
+   "start": "00:10",
+   "end": "01:10"
+  },
+  {
+   "id": "primavera-sound-2024:d1:warehouse-x-dice-by-hyperdub:0115:ikonika",
+   "artistId": "primavera-sound-2024:ikonika",
+   "day": 1,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hyperdub",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "primavera-sound-2024:d1:warehouse-x-dice-by-hyperdub:0220:kode9",
+   "artistId": "primavera-sound-2024:kode9",
+   "day": 1,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hyperdub",
+   "start": "02:20",
+   "end": "03:20"
+  },
+  {
+   "id": "primavera-sound-2024:d1:warehouse-x-dice-by-hyperdub:0325:tim-reaper",
+   "artistId": "primavera-sound-2024:tim-reaper",
+   "day": 1,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hyperdub",
+   "start": "03:25",
+   "end": "05:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:1800:kaidara",
+   "artistId": "primavera-sound-2024:kaidara",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:1900:dj-negro-pres-the-noise",
+   "artistId": "primavera-sound-2024:dj-negro-pres-the-noise",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:2000:bb-trickz-live",
+   "artistId": "primavera-sound-2024:bb-trickz-live",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "20:00",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:2100:dj-ramon-sucesso",
+   "artistId": "primavera-sound-2024:dj-ramon-sucesso",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:2200:clementaum",
+   "artistId": "primavera-sound-2024:clementaum",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:2300:joker",
+   "artistId": "primavera-sound-2024:joker",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:0000:evian-christ-dj-set",
+   "artistId": "primavera-sound-2024:evian-christ-dj-set",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:0100:blood-of-aza-caotica-hosted-by-toccororo",
+   "artistId": "primavera-sound-2024:blood-of-aza-caotica-hosted-by-toccororo",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:0200:bapari-caotica-hosted-by-toccororo",
+   "artistId": "primavera-sound-2024:bapari-caotica-hosted-by-toccororo",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:boiler-room-x-cupra:0300:toccororo-caotica",
+   "artistId": "primavera-sound-2024:toccororo-caotica",
+   "day": 1,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:aperol-island-of-joy:1800:kamrad",
+   "artistId": "primavera-sound-2024:kamrad",
+   "day": 1,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:aperol-island-of-joy:1930:carino",
+   "artistId": "primavera-sound-2024:carino",
+   "day": 1,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "19:30",
+   "end": "20:10"
+  },
+  {
+   "id": "primavera-sound-2024:d1:aperol-island-of-joy:2040:chloe-caillet",
+   "artistId": "primavera-sound-2024:chloe-caillet",
+   "day": 1,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "primavera-sound-2024:d1:aperol-island-of-joy:2210:morreo",
+   "artistId": "primavera-sound-2024:morreo",
+   "day": 1,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "22:10",
+   "end": "22:50"
+  },
+  {
+   "id": "primavera-sound-2024:d1:aperol-island-of-joy:2320:balma",
+   "artistId": "primavera-sound-2024:balma",
+   "day": 1,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "23:20",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:play-hard-stage-by-maybelline-new-york:1715:naguiyami",
+   "artistId": "primavera-sound-2024:naguiyami",
+   "day": 1,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:play-hard-stage-by-maybelline-new-york:1845:delcu",
+   "artistId": "primavera-sound-2024:delcu",
+   "day": 1,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:play-hard-stage-by-maybelline-new-york:2015:mia-moretti",
+   "artistId": "primavera-sound-2024:mia-moretti",
+   "day": 1,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "20:15",
+   "end": "21:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:estrella-damm-barcelona-sona:1800:sofy-suars",
+   "artistId": "primavera-sound-2024:sofy-suars",
+   "day": 1,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2024:d1:estrella-damm-barcelona-sona:1930:dulce",
+   "artistId": "primavera-sound-2024:dulce",
+   "day": 1,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2024:d1:estrella-damm-barcelona-sona:2100:anruna",
+   "artistId": "primavera-sound-2024:anruna",
+   "day": 1,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "primavera-sound-2024:d1:red-sound-studio-x-etnia-barcelona:1830:alizz",
+   "artistId": "primavera-sound-2024:alizz",
+   "day": 1,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:red-sound-studio-x-etnia-barcelona:1955:egosex",
+   "artistId": "primavera-sound-2024:egosex",
+   "day": 1,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "19:55",
+   "end": "20:35"
+  },
+  {
+   "id": "primavera-sound-2024:d1:red-sound-studio-x-etnia-barcelona:2135:bb-trickz-live",
+   "artistId": "primavera-sound-2024:bb-trickz-live",
+   "day": 1,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "21:35",
+   "end": "22:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:not-just-a-dj-by-pull-and-bear:1800:terrence",
+   "artistId": "primavera-sound-2024:terrence",
+   "day": 1,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:not-just-a-dj-by-pull-and-bear:1945:maddi-jean-waterhouse",
+   "artistId": "primavera-sound-2024:maddi-jean-waterhouse",
+   "day": 1,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:not-just-a-dj-by-pull-and-bear:2115:zen-gxrl",
+   "artistId": "primavera-sound-2024:zen-gxrl",
+   "day": 1,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "primavera-sound-2024:d1:auditori-rockdelux:1630:angeles-victor-gloria-and-javier",
+   "artistId": "primavera-sound-2024:angeles-victor-gloria-and-javier",
+   "day": 1,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:auditori-rockdelux:1830:william-basinski-disintegration-loops",
+   "artistId": "primavera-sound-2024:william-basinski-disintegration-loops",
+   "day": 1,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:auditori-rockdelux:2000:lambchop",
+   "artistId": "primavera-sound-2024:lambchop",
+   "day": 1,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:auditori-rockdelux:2130:ml-buch",
+   "artistId": "primavera-sound-2024:ml-buch",
+   "day": 1,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:primavera-pro-stage-cccb:1200:katie-phelan",
+   "artistId": "primavera-sound-2024:katie-phelan",
+   "day": 1,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:primavera-pro-stage-cccb:1250:the-love-buzz",
+   "artistId": "primavera-sound-2024:the-love-buzz",
+   "day": 1,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "12:50",
+   "end": "13:20"
+  },
+  {
+   "id": "primavera-sound-2024:d1:primavera-pro-stage-cccb:1340:chubby-cat",
+   "artistId": "primavera-sound-2024:chubby-cat",
+   "day": 1,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "13:40",
+   "end": "14:10"
+  },
+  {
+   "id": "primavera-sound-2024:d1:primavera-pro-stage-cccb:1430:curtisy",
+   "artistId": "primavera-sound-2024:curtisy",
+   "day": 1,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "primavera-sound-2024:d1:primavera-pro-stage-cccb:1520:yard",
+   "artistId": "primavera-sound-2024:yard",
+   "day": 1,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "15:20",
+   "end": "15:50"
+  },
+  {
+   "id": "primavera-sound-2024:d1:primavera-pro-stage-cccb:1610:hause-plants",
+   "artistId": "primavera-sound-2024:hause-plants",
+   "day": 1,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "16:10",
+   "end": "16:40"
+  },
+  {
+   "id": "primavera-sound-2024:d1:primavera-pro-stage-cccb:1700:surma",
+   "artistId": "primavera-sound-2024:surma",
+   "day": 1,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "17:00",
+   "end": "17:30"
+  },
+  {
+   "id": "primavera-sound-2024:d1:primavera-pro-stage-cccb:1750:tramhaus",
+   "artistId": "primavera-sound-2024:tramhaus",
+   "day": 1,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "17:50",
+   "end": "18:20"
+  },
+  {
+   "id": "primavera-sound-2024:d2:estrella-damm:1730:ferran-palau",
+   "artistId": "primavera-sound-2024:ferran-palau",
+   "day": 2,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "primavera-sound-2024:d2:estrella-damm:1920:omar-apollo",
+   "artistId": "primavera-sound-2024:omar-apollo",
+   "day": 2,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "primavera-sound-2024:d2:estrella-damm:2145:lana-del-rey",
+   "artistId": "primavera-sound-2024:lana-del-rey",
+   "day": 2,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "21:45",
+   "end": "23:15"
+  },
+  {
+   "id": "primavera-sound-2024:d2:estrella-damm:0145:disclosure",
+   "artistId": "primavera-sound-2024:disclosure",
+   "day": 2,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:santander:1820:ethel-cain",
+   "artistId": "primavera-sound-2024:ethel-cain",
+   "day": 2,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "18:20",
+   "end": "19:10"
+  },
+  {
+   "id": "primavera-sound-2024:d2:santander:2030:troye-sivan",
+   "artistId": "primavera-sound-2024:troye-sivan",
+   "day": 2,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:santander:2330:the-national",
+   "artistId": "primavera-sound-2024:the-national",
+   "day": 2,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "23:30",
+   "end": "01:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:amazon-music:1800:silica-gel",
+   "artistId": "primavera-sound-2024:silica-gel",
+   "day": 2,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:amazon-music:1950:yo-la-tengo",
+   "artistId": "primavera-sound-2024:yo-la-tengo",
+   "day": 2,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "primavera-sound-2024:d2:amazon-music:2200:clipse",
+   "artistId": "primavera-sound-2024:clipse",
+   "day": 2,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "primavera-sound-2024:d2:amazon-music:0030:rels-b",
+   "artistId": "primavera-sound-2024:rels-b",
+   "day": 2,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:amazon-music:0310:arca",
+   "artistId": "primavera-sound-2024:arca",
+   "day": 2,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "03:10",
+   "end": "04:20"
+  },
+  {
+   "id": "primavera-sound-2024:d2:pull-and-bear:1710:aiko-el-grupo",
+   "artistId": "primavera-sound-2024:aiko-el-grupo",
+   "day": 2,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "17:10",
+   "end": "17:55"
+  },
+  {
+   "id": "primavera-sound-2024:d2:pull-and-bear:1850:guillem-gisbert",
+   "artistId": "primavera-sound-2024:guillem-gisbert",
+   "day": 2,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "18:50",
+   "end": "19:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:pull-and-bear:2055:faye-webster",
+   "artistId": "primavera-sound-2024:faye-webster",
+   "day": 2,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "20:55",
+   "end": "21:55"
+  },
+  {
+   "id": "primavera-sound-2024:d2:pull-and-bear:2325:mabel",
+   "artistId": "primavera-sound-2024:mabel",
+   "day": 2,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "23:25",
+   "end": "00:25"
+  },
+  {
+   "id": "primavera-sound-2024:d2:pull-and-bear:0205:mount-kimbie",
+   "artistId": "primavera-sound-2024:mount-kimbie",
+   "day": 2,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "02:05",
+   "end": "03:05"
+  },
+  {
+   "id": "primavera-sound-2024:d2:pull-and-bear:0425:sega-bodega",
+   "artistId": "primavera-sound-2024:sega-bodega",
+   "day": 2,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "04:25",
+   "end": "05:10"
+  },
+  {
+   "id": "primavera-sound-2024:d2:cupra:1715:rita-vian",
+   "artistId": "primavera-sound-2024:rita-vian",
+   "day": 2,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "17:15",
+   "end": "17:55"
+  },
+  {
+   "id": "primavera-sound-2024:d2:cupra:1850:the-last-dinner-party",
+   "artistId": "primavera-sound-2024:the-last-dinner-party",
+   "day": 2,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "18:50",
+   "end": "19:40"
+  },
+  {
+   "id": "primavera-sound-2024:d2:cupra:2050:badbadnotgood",
+   "artistId": "primavera-sound-2024:badbadnotgood",
+   "day": 2,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "primavera-sound-2024:d2:cupra:2255:jai-paul",
+   "artistId": "primavera-sound-2024:jai-paul",
+   "day": 2,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "22:55",
+   "end": "00:05"
+  },
+  {
+   "id": "primavera-sound-2024:d2:cupra:0115:barry-can-t-swim",
+   "artistId": "primavera-sound-2024:barry-can-t-swim",
+   "day": 2,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "primavera-sound-2024:d2:cupra:0400:tratratrax-verraco-b2b-bitter-babe-b2b-nick-leon",
+   "artistId": "primavera-sound-2024:tratratrax-verraco-b2b-bitter-babe-b2b-nick-leon",
+   "day": 2,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:plenitude:1630:lisasinson",
+   "artistId": "primavera-sound-2024:lisasinson",
+   "day": 2,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "primavera-sound-2024:d2:plenitude:1800:nusar3000",
+   "artistId": "primavera-sound-2024:nusar3000",
+   "day": 2,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:plenitude:1945:dogstar",
+   "artistId": "primavera-sound-2024:dogstar",
+   "day": 2,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:plenitude:2150:obongjayar",
+   "artistId": "primavera-sound-2024:obongjayar",
+   "day": 2,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "primavera-sound-2024:d2:plenitude:0010:tirzah",
+   "artistId": "primavera-sound-2024:tirzah",
+   "day": 2,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "00:10",
+   "end": "01:10"
+  },
+  {
+   "id": "primavera-sound-2024:d2:plenitude:0220:mushkaa",
+   "artistId": "primavera-sound-2024:mushkaa",
+   "day": 2,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "02:20",
+   "end": "03:20"
+  },
+  {
+   "id": "primavera-sound-2024:d2:plenitude:0430:lanark-artefax",
+   "artistId": "primavera-sound-2024:lanark-artefax",
+   "day": 2,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "04:30",
+   "end": "05:20"
+  },
+  {
+   "id": "primavera-sound-2024:d2:steve-albini:1715:julia-amor",
+   "artistId": "primavera-sound-2024:julia-amor",
+   "day": 2,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:steve-albini:1855:scowl",
+   "artistId": "primavera-sound-2024:scowl",
+   "day": 2,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "18:55",
+   "end": "19:40"
+  },
+  {
+   "id": "primavera-sound-2024:d2:steve-albini:2100:gel",
+   "artistId": "primavera-sound-2024:gel",
+   "day": 2,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "21:00",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:steve-albini:2300:hannah-diamond",
+   "artistId": "primavera-sound-2024:hannah-diamond",
+   "day": 2,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "23:00",
+   "end": "23:55"
+  },
+  {
+   "id": "primavera-sound-2024:d2:steve-albini:0115:brutus",
+   "artistId": "primavera-sound-2024:brutus",
+   "day": 2,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "primavera-sound-2024:d2:steve-albini:0325:hitech",
+   "artistId": "primavera-sound-2024:hitech",
+   "day": 2,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "03:25",
+   "end": "04:25"
+  },
+  {
+   "id": "primavera-sound-2024:d2:warehouse-x-dice:2200:lamin-fofana-live",
+   "artistId": "primavera-sound-2024:lamin-fofana-live",
+   "day": 2,
+   "stageId": "primavera-sound-2024:warehouse-x-dice",
+   "start": "22:00",
+   "end": "22:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:warehouse-x-dice:2250:xexa-live",
+   "artistId": "primavera-sound-2024:xexa-live",
+   "day": 2,
+   "stageId": "primavera-sound-2024:warehouse-x-dice",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "primavera-sound-2024:d2:warehouse-x-dice:2355:snow-strippers",
+   "artistId": "primavera-sound-2024:snow-strippers",
+   "day": 2,
+   "stageId": "primavera-sound-2024:warehouse-x-dice",
+   "start": "23:55",
+   "end": "00:40"
+  },
+  {
+   "id": "primavera-sound-2024:d2:warehouse-x-dice:0045:eye-dj-set",
+   "artistId": "primavera-sound-2024:eye-dj-set",
+   "day": 2,
+   "stageId": "primavera-sound-2024:warehouse-x-dice",
+   "start": "00:45",
+   "end": "01:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:warehouse-x-dice:0150:mica-levi-dj-set",
+   "artistId": "primavera-sound-2024:mica-levi-dj-set",
+   "day": 2,
+   "stageId": "primavera-sound-2024:warehouse-x-dice",
+   "start": "01:50",
+   "end": "03:05"
+  },
+  {
+   "id": "primavera-sound-2024:d2:warehouse-x-dice:0310:ojoo-dj-set",
+   "artistId": "primavera-sound-2024:ojoo-dj-set",
+   "day": 2,
+   "stageId": "primavera-sound-2024:warehouse-x-dice",
+   "start": "03:10",
+   "end": "05:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:1800:adrasha",
+   "artistId": "primavera-sound-2024:adrasha",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:1900:armand-hammer-dj-set",
+   "artistId": "primavera-sound-2024:armand-hammer-dj-set",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:2000:they-hate-change-live",
+   "artistId": "primavera-sound-2024:they-hate-change-live",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "20:00",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:2030:dj-spanish-fly-memphis",
+   "artistId": "primavera-sound-2024:dj-spanish-fly-memphis",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:2130:el-kontessa",
+   "artistId": "primavera-sound-2024:el-kontessa",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:2230:th4ys",
+   "artistId": "primavera-sound-2024:th4ys",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:2330:3phaz",
+   "artistId": "primavera-sound-2024:3phaz",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:0030:heavee",
+   "artistId": "primavera-sound-2024:heavee",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:boiler-room-x-cupra:0130:demdike-stare-b2b-raime",
+   "artistId": "primavera-sound-2024:demdike-stare-b2b-raime",
+   "day": 2,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "01:30",
+   "end": "05:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:aperol-island-of-joy:1800:ven-nus",
+   "artistId": "primavera-sound-2024:ven-nus",
+   "day": 2,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "18:00",
+   "end": "18:40"
+  },
+  {
+   "id": "primavera-sound-2024:d2:aperol-island-of-joy:1920:bruckner",
+   "artistId": "primavera-sound-2024:bruckner",
+   "day": 2,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "primavera-sound-2024:d2:aperol-island-of-joy:2100:reyko",
+   "artistId": "primavera-sound-2024:reyko",
+   "day": 2,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "21:00",
+   "end": "21:40"
+  },
+  {
+   "id": "primavera-sound-2024:d2:aperol-island-of-joy:2210:blackpanda",
+   "artistId": "primavera-sound-2024:blackpanda",
+   "day": 2,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "22:10",
+   "end": "22:50"
+  },
+  {
+   "id": "primavera-sound-2024:d2:aperol-island-of-joy:2320:diamante-negro",
+   "artistId": "primavera-sound-2024:diamante-negro",
+   "day": 2,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "23:20",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:play-hard-stage-by-maybelline-new-york:1715:softchaos",
+   "artistId": "primavera-sound-2024:softchaos",
+   "day": 2,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:play-hard-stage-by-maybelline-new-york:1845:albal",
+   "artistId": "primavera-sound-2024:albal",
+   "day": 2,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:play-hard-stage-by-maybelline-new-york:2015:egna",
+   "artistId": "primavera-sound-2024:egna",
+   "day": 2,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "20:15",
+   "end": "21:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:estrella-damm-barcelona-sona:1800:aines",
+   "artistId": "primavera-sound-2024:aines",
+   "day": 2,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:estrella-damm-barcelona-sona:1930:nicole-aiff",
+   "artistId": "primavera-sound-2024:nicole-aiff",
+   "day": 2,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2024:d2:estrella-damm-barcelona-sona:2100:marta-mer",
+   "artistId": "primavera-sound-2024:marta-mer",
+   "day": 2,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:red-sound-studio-x-etnia-barcelona:1630:gomz",
+   "artistId": "primavera-sound-2024:gomz",
+   "day": 2,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "primavera-sound-2024:d2:red-sound-studio-x-etnia-barcelona:1800:maria-hein",
+   "artistId": "primavera-sound-2024:maria-hein",
+   "day": 2,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "18:00",
+   "end": "18:40"
+  },
+  {
+   "id": "primavera-sound-2024:d2:red-sound-studio-x-etnia-barcelona:1925:villano-antillano",
+   "artistId": "primavera-sound-2024:villano-antillano",
+   "day": 2,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "19:25",
+   "end": "20:05"
+  },
+  {
+   "id": "primavera-sound-2024:d2:not-just-a-dj-by-pull-and-bear:1700:santana",
+   "artistId": "primavera-sound-2024:santana",
+   "day": 2,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:not-just-a-dj-by-pull-and-bear:1815:leo-mandella",
+   "artistId": "primavera-sound-2024:leo-mandella",
+   "day": 2,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:not-just-a-dj-by-pull-and-bear:1930:keyrah",
+   "artistId": "primavera-sound-2024:keyrah",
+   "day": 2,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:auditori-rockdelux:1630:charlemagne-palestine",
+   "artistId": "primavera-sound-2024:charlemagne-palestine",
+   "day": 2,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:auditori-rockdelux:1800:joanna-sternberg",
+   "artistId": "primavera-sound-2024:joanna-sternberg",
+   "day": 2,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:auditori-rockdelux:1930:chelsea-wolfe",
+   "artistId": "primavera-sound-2024:chelsea-wolfe",
+   "day": 2,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:auditori-rockdelux:2130:jessica-pratt",
+   "artistId": "primavera-sound-2024:jessica-pratt",
+   "day": 2,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "primavera-sound-2024:d2:primavera-pro-stage-cccb:1245:cherry-troopers",
+   "artistId": "primavera-sound-2024:cherry-troopers",
+   "day": 2,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "primavera-sound-2024:d2:primavera-pro-stage-cccb:1340:so-beast",
+   "artistId": "primavera-sound-2024:so-beast",
+   "day": 2,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "13:40",
+   "end": "14:10"
+  },
+  {
+   "id": "primavera-sound-2024:d2:primavera-pro-stage-cccb:1430:nita",
+   "artistId": "primavera-sound-2024:nita",
+   "day": 2,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "primavera-sound-2024:d2:primavera-pro-stage-cccb:1520:feli-colina",
+   "artistId": "primavera-sound-2024:feli-colina",
+   "day": 2,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "15:20",
+   "end": "15:50"
+  },
+  {
+   "id": "primavera-sound-2024:d2:primavera-pro-stage-cccb:1615:irieix",
+   "artistId": "primavera-sound-2024:irieix",
+   "day": 2,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "16:15",
+   "end": "16:45"
+  },
+  {
+   "id": "primavera-sound-2024:d2:primavera-pro-stage-cccb:1700:casero",
+   "artistId": "primavera-sound-2024:casero",
+   "day": 2,
+   "stageId": "primavera-sound-2024:primavera-pro-stage-cccb",
+   "start": "17:00",
+   "end": "17:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:estrella-damm:1730:the-lemon-twigs",
+   "artistId": "primavera-sound-2024:the-lemon-twigs",
+   "day": 3,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:estrella-damm:1945:070-shake",
+   "artistId": "primavera-sound-2024:070-shake",
+   "day": 3,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:estrella-damm:2215:mitski",
+   "artistId": "primavera-sound-2024:mitski",
+   "day": 3,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "22:15",
+   "end": "23:45"
+  },
+  {
+   "id": "primavera-sound-2024:d3:estrella-damm:0130:roisin-murphy",
+   "artistId": "primavera-sound-2024:roisin-murphy",
+   "day": 3,
+   "stageId": "primavera-sound-2024:estrella-damm",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:santander:1845:royel-otis",
+   "artistId": "primavera-sound-2024:royel-otis",
+   "day": 3,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:santander:2045:pj-harvey",
+   "artistId": "primavera-sound-2024:pj-harvey",
+   "day": 3,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:santander:0000:sza",
+   "artistId": "primavera-sound-2024:sza",
+   "day": 3,
+   "stageId": "primavera-sound-2024:santander",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "primavera-sound-2024:d3:amazon-music:1800:water-from-your-eyes",
+   "artistId": "primavera-sound-2024:water-from-your-eyes",
+   "day": 3,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2024:d3:amazon-music:1950:el-mato-a-un-policia-motorizado",
+   "artistId": "primavera-sound-2024:el-mato-a-un-policia-motorizado",
+   "day": 3,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "primavera-sound-2024:d3:amazon-music:2155:dorian-electra",
+   "artistId": "primavera-sound-2024:dorian-electra",
+   "day": 3,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "21:55",
+   "end": "22:55"
+  },
+  {
+   "id": "primavera-sound-2024:d3:amazon-music:0005:romy",
+   "artistId": "primavera-sound-2024:romy",
+   "day": 3,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "00:05",
+   "end": "01:05"
+  },
+  {
+   "id": "primavera-sound-2024:d3:amazon-music:0230:charli-xcx",
+   "artistId": "primavera-sound-2024:charli-xcx",
+   "day": 3,
+   "stageId": "primavera-sound-2024:amazon-music",
+   "start": "02:30",
+   "end": "03:50"
+  },
+  {
+   "id": "primavera-sound-2024:d3:pull-and-bear:1710:merina-gris",
+   "artistId": "primavera-sound-2024:merina-gris",
+   "day": 3,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "17:10",
+   "end": "17:55"
+  },
+  {
+   "id": "primavera-sound-2024:d3:pull-and-bear:1850:militarie-gun",
+   "artistId": "primavera-sound-2024:militarie-gun",
+   "day": 3,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "18:50",
+   "end": "19:45"
+  },
+  {
+   "id": "primavera-sound-2024:d3:pull-and-bear:2055:liberato",
+   "artistId": "primavera-sound-2024:liberato",
+   "day": 3,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "20:55",
+   "end": "21:50"
+  },
+  {
+   "id": "primavera-sound-2024:d3:pull-and-bear:2300:bikini-kill",
+   "artistId": "primavera-sound-2024:bikini-kill",
+   "day": 3,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:pull-and-bear:0120:yovngchimi",
+   "artistId": "primavera-sound-2024:yovngchimi",
+   "day": 3,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "01:20",
+   "end": "02:20"
+  },
+  {
+   "id": "primavera-sound-2024:d3:pull-and-bear:0400:dj-playero",
+   "artistId": "primavera-sound-2024:dj-playero",
+   "day": 3,
+   "stageId": "primavera-sound-2024:pull-and-bear",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:cupra:1715:sophia-chablau-e-uma-enorme-perda-de-tempo",
+   "artistId": "primavera-sound-2024:sophia-chablau-e-uma-enorme-perda-de-tempo",
+   "day": 3,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "17:15",
+   "end": "17:55"
+  },
+  {
+   "id": "primavera-sound-2024:d3:cupra:1850:lisabo",
+   "artistId": "primavera-sound-2024:lisabo",
+   "day": 3,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "18:50",
+   "end": "19:40"
+  },
+  {
+   "id": "primavera-sound-2024:d3:cupra:2050:la-zowi",
+   "artistId": "primavera-sound-2024:la-zowi",
+   "day": 3,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "primavera-sound-2024:d3:cupra:2300:american-football",
+   "artistId": "primavera-sound-2024:american-football",
+   "day": 3,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:cupra:0115:atarashii-gakko",
+   "artistId": "primavera-sound-2024:atarashii-gakko",
+   "day": 3,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "primavera-sound-2024:d3:cupra:0430:teki-latex",
+   "artistId": "primavera-sound-2024:teki-latex",
+   "day": 3,
+   "stageId": "primavera-sound-2024:cupra",
+   "start": "04:30",
+   "end": "06:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:plenitude:1630:tercer-sol",
+   "artistId": "primavera-sound-2024:tercer-sol",
+   "day": 3,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "primavera-sound-2024:d3:plenitude:1800:slow-pulp",
+   "artistId": "primavera-sound-2024:slow-pulp",
+   "day": 3,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2024:d3:plenitude:1945:crumb",
+   "artistId": "primavera-sound-2024:crumb",
+   "day": 3,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "primavera-sound-2024:d3:plenitude:2155:eartheater",
+   "artistId": "primavera-sound-2024:eartheater",
+   "day": 3,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "21:55",
+   "end": "22:55"
+  },
+  {
+   "id": "primavera-sound-2024:d3:plenitude:0010:mandy-indiana",
+   "artistId": "primavera-sound-2024:mandy-indiana",
+   "day": 3,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "00:10",
+   "end": "01:10"
+  },
+  {
+   "id": "primavera-sound-2024:d3:plenitude:0220:model-actriz",
+   "artistId": "primavera-sound-2024:model-actriz",
+   "day": 3,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "02:20",
+   "end": "03:20"
+  },
+  {
+   "id": "primavera-sound-2024:d3:plenitude:0430:legowelt",
+   "artistId": "primavera-sound-2024:legowelt",
+   "day": 3,
+   "stageId": "primavera-sound-2024:plenitude",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:steve-albini:1715:hofe-x-4-40",
+   "artistId": "primavera-sound-2024:hofe-x-4-40",
+   "day": 3,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:steve-albini:1855:depresion-sonora",
+   "artistId": "primavera-sound-2024:depresion-sonora",
+   "day": 3,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "18:55",
+   "end": "19:40"
+  },
+  {
+   "id": "primavera-sound-2024:d3:steve-albini:2100:f-r-a-c",
+   "artistId": "primavera-sound-2024:f-r-a-c",
+   "day": 3,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "21:00",
+   "end": "21:50"
+  },
+  {
+   "id": "primavera-sound-2024:d3:steve-albini:2300:princess-superstar",
+   "artistId": "primavera-sound-2024:princess-superstar",
+   "day": 3,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "23:00",
+   "end": "23:55"
+  },
+  {
+   "id": "primavera-sound-2024:d3:steve-albini:0115:alcala-norte",
+   "artistId": "primavera-sound-2024:alcala-norte",
+   "day": 3,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "primavera-sound-2024:d3:steve-albini:0325:pelada",
+   "artistId": "primavera-sound-2024:pelada",
+   "day": 3,
+   "stageId": "primavera-sound-2024:steve-albini",
+   "start": "03:25",
+   "end": "04:25"
+  },
+  {
+   "id": "primavera-sound-2024:d3:warehouse-x-dice-by-hivern:2200:phew-live",
+   "artistId": "primavera-sound-2024:phew-live",
+   "day": 3,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hivern",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:warehouse-x-dice-by-hivern:2305:channel-one",
+   "artistId": "primavera-sound-2024:channel-one",
+   "day": 3,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hivern",
+   "start": "23:05",
+   "end": "00:35"
+  },
+  {
+   "id": "primavera-sound-2024:d3:warehouse-x-dice-by-hivern:0040:monolake-live",
+   "artistId": "primavera-sound-2024:monolake-live",
+   "day": 3,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hivern",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "primavera-sound-2024:d3:warehouse-x-dice-by-hivern:0145:dj-fart-in-the-club",
+   "artistId": "primavera-sound-2024:dj-fart-in-the-club",
+   "day": 3,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hivern",
+   "start": "01:45",
+   "end": "03:15"
+  },
+  {
+   "id": "primavera-sound-2024:d3:warehouse-x-dice-by-hivern:0320:woody92",
+   "artistId": "primavera-sound-2024:woody92",
+   "day": 3,
+   "stageId": "primavera-sound-2024:warehouse-x-dice-by-hivern",
+   "start": "03:20",
+   "end": "05:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:1800:yozy",
+   "artistId": "primavera-sound-2024:yozy",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:1900:erika-de-casier-live",
+   "artistId": "primavera-sound-2024:erika-de-casier-live",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "19:00",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:1930:icemorph",
+   "artistId": "primavera-sound-2024:icemorph",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:2030:bill-kouligas",
+   "artistId": "primavera-sound-2024:bill-kouligas",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:2130:arca-dj-set",
+   "artistId": "primavera-sound-2024:arca-dj-set",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:2230:snow-strippers",
+   "artistId": "primavera-sound-2024:snow-strippers",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:2330:kamixlo",
+   "artistId": "primavera-sound-2024:kamixlo",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:0030:latineo-pres-softt",
+   "artistId": "primavera-sound-2024:latineo-pres-softt",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:0145:latineo-pres-m8nse",
+   "artistId": "primavera-sound-2024:latineo-pres-m8nse",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:0300:latineo-pres-safety-trance",
+   "artistId": "primavera-sound-2024:latineo-pres-safety-trance",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "03:00",
+   "end": "04:15"
+  },
+  {
+   "id": "primavera-sound-2024:d3:boiler-room-x-cupra:0415:latineo-pres-amantra",
+   "artistId": "primavera-sound-2024:latineo-pres-amantra",
+   "day": 3,
+   "stageId": "primavera-sound-2024:boiler-room-x-cupra",
+   "start": "04:15",
+   "end": "05:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:aperol-island-of-joy:1800:tronco",
+   "artistId": "primavera-sound-2024:tronco",
+   "day": 3,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "18:00",
+   "end": "18:40"
+  },
+  {
+   "id": "primavera-sound-2024:d3:aperol-island-of-joy:1925:mouth-water",
+   "artistId": "primavera-sound-2024:mouth-water",
+   "day": 3,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "19:25",
+   "end": "20:25"
+  },
+  {
+   "id": "primavera-sound-2024:d3:aperol-island-of-joy:2100:clara",
+   "artistId": "primavera-sound-2024:clara",
+   "day": 3,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "21:00",
+   "end": "21:40"
+  },
+  {
+   "id": "primavera-sound-2024:d3:aperol-island-of-joy:2210:marta-movidas",
+   "artistId": "primavera-sound-2024:marta-movidas",
+   "day": 3,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "22:10",
+   "end": "22:50"
+  },
+  {
+   "id": "primavera-sound-2024:d3:aperol-island-of-joy:2320:trashi",
+   "artistId": "primavera-sound-2024:trashi",
+   "day": 3,
+   "stageId": "primavera-sound-2024:aperol-island-of-joy",
+   "start": "23:20",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:play-hard-stage-by-maybelline-new-york:1715:inexxxtable",
+   "artistId": "primavera-sound-2024:inexxxtable",
+   "day": 3,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:play-hard-stage-by-maybelline-new-york:1845:dangerous-rose",
+   "artistId": "primavera-sound-2024:dangerous-rose",
+   "day": 3,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:play-hard-stage-by-maybelline-new-york:2015:oza",
+   "artistId": "primavera-sound-2024:oza",
+   "day": 3,
+   "stageId": "primavera-sound-2024:play-hard-stage-by-maybelline-new-york",
+   "start": "20:15",
+   "end": "21:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:estrella-damm-barcelona-sona:1800:martina-o-clock",
+   "artistId": "primavera-sound-2024:martina-o-clock",
+   "day": 3,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2024:d3:estrella-damm-barcelona-sona:1930:malena",
+   "artistId": "primavera-sound-2024:malena",
+   "day": 3,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2024:d3:estrella-damm-barcelona-sona:2100:acidnena",
+   "artistId": "primavera-sound-2024:acidnena",
+   "day": 3,
+   "stageId": "primavera-sound-2024:estrella-damm-barcelona-sona",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "primavera-sound-2024:d3:red-sound-studio-x-etnia-barcelona:1830:bikoko",
+   "artistId": "primavera-sound-2024:bikoko",
+   "day": 3,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "18:30",
+   "end": "19:10"
+  },
+  {
+   "id": "primavera-sound-2024:d3:red-sound-studio-x-etnia-barcelona:2100:nusar3000",
+   "artistId": "primavera-sound-2024:nusar3000",
+   "day": 3,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "21:00",
+   "end": "21:40"
+  },
+  {
+   "id": "primavera-sound-2024:d3:red-sound-studio-x-etnia-barcelona:2245:070-shake",
+   "artistId": "primavera-sound-2024:070-shake",
+   "day": 3,
+   "stageId": "primavera-sound-2024:red-sound-studio-x-etnia-barcelona",
+   "start": "22:45",
+   "end": "23:25"
+  },
+  {
+   "id": "primavera-sound-2024:d3:not-just-a-dj-by-pull-and-bear:1800:sebastian-konrad",
+   "artistId": "primavera-sound-2024:sebastian-konrad",
+   "day": 3,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:not-just-a-dj-by-pull-and-bear:1945:nina",
+   "artistId": "primavera-sound-2024:nina",
+   "day": 3,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:not-just-a-dj-by-pull-and-bear:2115:la-cendejas",
+   "artistId": "primavera-sound-2024:la-cendejas",
+   "day": 3,
+   "stageId": "primavera-sound-2024:not-just-a-dj-by-pull-and-bear",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "primavera-sound-2024:d3:auditori-rockdelux:1630:nala-sinephro",
+   "artistId": "primavera-sound-2024:nala-sinephro",
+   "day": 3,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "16:30",
+   "end": "17:25"
+  },
+  {
+   "id": "primavera-sound-2024:d3:auditori-rockdelux:1800:lankum",
+   "artistId": "primavera-sound-2024:lankum",
+   "day": 3,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2024:d3:auditori-rockdelux:1930:wolf-eyes",
+   "artistId": "primavera-sound-2024:wolf-eyes",
+   "day": 3,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2024:d3:auditori-rockdelux:2120:shabaka",
+   "artistId": "primavera-sound-2024:shabaka",
+   "day": 3,
+   "stageId": "primavera-sound-2024:auditori-rockdelux",
+   "start": "21:20",
+   "end": "22:35"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "wikipedia",
-   "site": "en.wikipedia.org",
-   "url": "https://en.wikipedia.org/wiki/Primavera_Sound_2024",
-   "title": "Primavera Sound 2024",
-   "publisher": "Wikipedia",
-   "published": "2026-11-04",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/ps24/",
+   "title": "Primavera Sound 2024 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-03-01",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "cf132bb46ce65a7860659955b55ed3af703a0b53af078dd8ffd1d7b59cbb959a",
-   "bytes": 3011
+   "sha256": "261792a7dcbe565939e115c2e2b79e6e264a8bb01dfe4afedb9a219a248c8689",
+   "bytes": 13283
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://en.wikipedia.org/wiki/Primavera_Sound_2024",
-    "fetchedAt": "2026-11-27",
-    "sha256": "cf132bb46ce65a7860659955b55ed3af703a0b53af078dd8ffd1d7b59cbb959a"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/ps24/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "261792a7dcbe565939e115c2e2b79e6e264a8bb01dfe4afedb9a219a248c8689"
    }
   ]
  }

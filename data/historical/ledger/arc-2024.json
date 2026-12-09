@@ -1,26 +1,28 @@
 {
   "id": "arc-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "5mag.net",
-    "url": "https://5mag.net/calendar/festivals/arc-music-festival-2024-daily-lineups-set-times/",
-    "title": "Daily Lineups & Set Times for ARC Music Festival 2024",
-    "publisher": "5 Magazine",
-    "published": "2024-08-26",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/arc2024updated/",
+    "title": "ARC 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-08-27",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b6689e9e5f1199dc52162aa1abb6b63300f2b62d92ecbd2ac84a03e80b978898",
-    "bytes": 2708
+    "sha256": "bcd9755c0b6991fbdb377f0548acae1333a7e0cfb50011a095696b1bc2e2a509",
+    "bytes": 5235
   },
   "printed": {
-    "days": {
-      "1": "Friday, August 30 2024",
-      "2": "Saturday, August 31 2024",
-      "3": "Sunday September 1 2024"
-    }
+    "title": "ARC 2024",
+    "days": [
+      "Friday 30th August",
+      "Saturday 31st August",
+      "Sunday 1st September"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,16 +33,17 @@
     "evidence": "https://web.archive.org/web/20240604203132/https://arcmusicfestival.com/saturday-lineup/",
     "published": "2024-06-04"
   },
-  "note": "The daily lineups by stage as published on 26 August 2024, days before the festival; set times are not used and spellings are as printed (\"FJAKK\" for FJAAK, \"INPHINTY\").",
+  "note": "70 sets on 4 stages (THE GRID, ELROW, EXPANSIONS, AREA 909), Fri 30 Aug - Sun 1 Sep (24/23/23). Edit 2024-08-27, three days before the festival, so late changes may be missing. Other version seen: https://clashfinder.com/m/arc2024/ (61 sets, edit 2024-07-11, 12-hour times with no am/pm) - older and less complete.",
   "verified": {
-    "billings": 69,
-    "inSourceText": true
+    "billings": 70,
+    "inSourceText": true,
+    "sets": 70
   },
   "stageOrder": [
-    "The Grid",
-    "Elrow",
-    "Expansions",
-    "Area 909"
+    "THE GRID",
+    "ELROW",
+    "EXPANSIONS",
+    "AREA 909"
   ],
   "dropped": []
 }

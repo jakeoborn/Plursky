@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "Europe/Madrid",
  "rolloverHour": 8,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,113 +23,92 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "medusa-2024:hathor",
+   "name": "Hathor"
+  },
+  {
+   "id": "medusa-2024:resonance",
+   "name": "RESONANCE"
+  },
+  {
+   "id": "medusa-2024:dragon",
+   "name": "DRAGON"
+  },
+  {
+   "id": "medusa-2024:rainbow",
+   "name": "RAINBOW"
+  },
+  {
+   "id": "medusa-2024:warehouse",
+   "name": "WAREHOUSE"
+  },
+  {
+   "id": "medusa-2024:vertigo",
+   "name": "VÉRTIGO"
+  },
+  {
+   "id": "medusa-2024:beachclub",
+   "name": "BEACHCLUB"
+  }
+ ],
  "artists": [
   {
-   "id": "medusa-2024:cera-khin",
-   "name": "Cera Khin",
-   "key": "cera-khin",
+   "id": "medusa-2024:paul-oakenfold",
+   "name": "PAUL OAKENFOLD",
+   "key": "paul-oakenfold",
    "performers": [
-    "cera-khin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "paul-oakenfold"
    ]
   },
   {
-   "id": "medusa-2024:dimitri-k",
-   "name": "Dimitri K",
-   "key": "dimitri-k",
+   "id": "medusa-2024:paskman",
+   "name": "PASKMAN",
+   "key": "paskman",
    "performers": [
-    "dimitri-k"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:dj-nano",
-   "name": "DJ Nano",
-   "key": "dj-nano",
-   "performers": [
-    "dj-nano"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "paskman"
    ]
   },
   {
    "id": "medusa-2024:gordo",
-   "name": "Gordo",
+   "name": "GORDO",
    "key": "gordo",
    "performers": [
     "gordo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:gunz-for-hire",
-   "name": "Gunz for Hire",
-   "key": "gunz-for-hire",
+   "id": "medusa-2024:vini-vici",
+   "name": "VINI VICI",
+   "key": "vini-vici",
    "performers": [
-    "gunz-for-hire"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "vini-vici"
    ]
   },
   {
-   "id": "medusa-2024:i-hate-models",
-   "name": "I Hate Models",
-   "key": "i-hate-models",
+   "id": "medusa-2024:opening",
+   "name": "OPENING",
+   "key": "opening",
    "performers": [
-    "i-hate-models"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "opening"
    ]
   },
   {
-   "id": "medusa-2024:klangkuenstler",
-   "name": "Klangkuenstler",
-   "key": "klangkuenstler",
+   "id": "medusa-2024:ingrosso-b2b-angello",
+   "name": "INGROSSO B2B ANGELLO",
+   "key": "ingrosso-b2b-angello",
    "performers": [
-    "klangkuenstler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ingrosso",
+    "angello"
+   ]
+  },
+  {
+   "id": "medusa-2024:dj-snake",
+   "name": "DJ SNAKE",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
    ]
   },
   {
@@ -138,598 +117,335 @@
    "key": "morten",
    "performers": [
     "morten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:nico-moreno",
-   "name": "Nico Moreno",
-   "key": "nico-moreno",
+   "id": "medusa-2024:energy-time",
+   "name": "ENERGY TIME",
+   "key": "energy-time",
    "performers": [
-    "nico-moreno"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "energy-time"
+   ]
+  },
+  {
+   "id": "medusa-2024:g4h",
+   "name": "G4H",
+   "key": "g4h",
+   "performers": [
+    "g4h"
    ]
   },
   {
    "id": "medusa-2024:nuke",
-   "name": "Nuke",
+   "name": "NUKE",
    "key": "nuke",
    "performers": [
     "nuke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:paskman",
-   "name": "Paskman",
-   "key": "paskman",
+   "id": "medusa-2024:klangkuenstler",
+   "name": "KLANGKUENSTLER",
+   "key": "klangkuenstler",
    "performers": [
-    "paskman"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "klangkuenstler"
    ]
   },
   {
-   "id": "medusa-2024:paul-elstak",
-   "name": "Paul Elstak",
-   "key": "paul-elstak",
+   "id": "medusa-2024:cera-khin",
+   "name": "CERA KHIN",
+   "key": "cera-khin",
    "performers": [
-    "paul-elstak"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "cera-khin"
    ]
   },
   {
    "id": "medusa-2024:richie-hawtin",
-   "name": "Richie Hawtin",
+   "name": "RICHIE HAWTIN",
    "key": "richie-hawtin",
    "performers": [
     "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:sebastian-ingrosso",
-   "name": "Sebastian Ingrosso",
-   "key": "sebastian-ingrosso",
+   "id": "medusa-2024:i-hate-models",
+   "name": "I HATE MODELS",
+   "key": "i-hate-models",
    "performers": [
-    "sebastian-ingrosso"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "i-hate-models"
    ]
   },
   {
-   "id": "medusa-2024:steve-angello",
-   "name": "Steve Angello",
-   "key": "steve-angello",
+   "id": "medusa-2024:nico-moreno",
+   "name": "NICO MORENO",
+   "key": "nico-moreno",
    "performers": [
-    "steve-angello"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:vini-vici",
-   "name": "Vini Vici",
-   "key": "vini-vici",
-   "performers": [
-    "vini-vici"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "nico-moreno"
    ]
   },
   {
    "id": "medusa-2024:alex-cervera",
-   "name": "Alex Cervera",
+   "name": "ALEX CERVERA",
    "key": "alex-cervera",
    "performers": [
     "alex-cervera"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:bassdrum-project",
-   "name": "Bassdrum Project",
-   "key": "bassdrum-project",
+   "id": "medusa-2024:head-hornys",
+   "name": "HEAD HORNYS",
+   "key": "head-hornys",
    "performers": [
-    "bassdrum-project"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:batiste",
-   "name": "Batiste",
-   "key": "batiste",
-   "performers": [
-    "batiste"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:dj-marta",
-   "name": "DJ Marta",
-   "key": "dj-marta",
-   "performers": [
-    "dj-marta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:dr-evil",
-   "name": "Dr Evil",
-   "key": "dr-evil",
-   "performers": [
-    "dr-evil"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:javi-boss",
-   "name": "Javi Boss",
-   "key": "javi-boss",
-   "performers": [
-    "javi-boss"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
+    "head-hornys"
    ]
   },
   {
    "id": "medusa-2024:jose-conca",
-   "name": "Jose Conca",
+   "name": "JOSE CONCA",
    "key": "jose-conca",
    "performers": [
     "jose-conca"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:juanma",
-   "name": "Juanma",
-   "key": "juanma",
+   "id": "medusa-2024:javi-boss",
+   "name": "JAVI BOSS",
+   "key": "javi-boss",
    "performers": [
-    "juanma"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:miguel-serna",
-   "name": "Miguel Serna",
-   "key": "miguel-serna",
-   "performers": [
-    "miguel-serna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:ogalla",
-   "name": "Ogalla",
-   "key": "ogalla",
-   "performers": [
-    "ogalla"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:pastis-and-buenri",
-   "name": "Pastis & Buenri",
-   "key": "pastis-and-buenri",
-   "performers": [
-    "pastis-and-buenri"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:raul-ortiz",
-   "name": "Raúl Ortiz",
-   "key": "raul-ortiz",
-   "performers": [
-    "raul-ortiz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:dj-skudero",
-   "name": "DJ Skudero",
-   "key": "dj-skudero",
-   "performers": [
-    "dj-skudero"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "javi-boss"
    ]
   },
   {
    "id": "medusa-2024:tonin",
-   "name": "Tonin",
+   "name": "TOÑIN",
    "key": "tonin",
    "performers": [
     "tonin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:wakan",
-   "name": "Wakan",
-   "key": "wakan",
+   "id": "medusa-2024:dj-marta",
+   "name": "DJ MARTA",
+   "key": "dj-marta",
    "performers": [
-    "wakan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dj-marta"
    ]
   },
   {
-   "id": "medusa-2024:alex-martini",
-   "name": "Alex Martini",
-   "key": "alex-martini",
+   "id": "medusa-2024:miguel-serna",
+   "name": "MIGUEL SERNA",
+   "key": "miguel-serna",
    "performers": [
-    "alex-martini"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "miguel-serna"
    ]
   },
   {
-   "id": "medusa-2024:barce",
-   "name": "Barce",
-   "key": "barce",
+   "id": "medusa-2024:dj-nano",
+   "name": "DJ NANO",
+   "key": "dj-nano",
    "performers": [
-    "barce"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dj-nano"
    ]
   },
   {
-   "id": "medusa-2024:cristian-merino",
-   "name": "Cristian Merino",
-   "key": "cristian-merino",
+   "id": "medusa-2024:raul-ortiz",
+   "name": "RAÚL ORTIZ",
+   "key": "raul-ortiz",
    "performers": [
-    "cristian-merino"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:dan-valero",
-   "name": "Dan Valero",
-   "key": "dan-valero",
-   "performers": [
-    "dan-valero"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:fercho-energy",
-   "name": "Fercho Energy",
-   "key": "fercho-energy",
-   "performers": [
-    "fercho-energy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "raul-ortiz"
    ]
   },
   {
    "id": "medusa-2024:gil",
-   "name": "Gil",
+   "name": "GIL",
    "key": "gil",
    "performers": [
     "gil"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:arde-dj-set",
+   "name": "ARDE DJ SET",
+   "key": "arde-dj-set",
+   "performers": [
+    "arde-dj-set"
+   ]
+  },
+  {
+   "id": "medusa-2024:mike-fajardo",
+   "name": "MIKE FAJARDO",
+   "key": "mike-fajardo",
+   "performers": [
+    "mike-fajardo"
+   ]
+  },
+  {
+   "id": "medusa-2024:barce",
+   "name": "BARCE",
+   "key": "barce",
+   "performers": [
+    "barce"
    ]
   },
   {
    "id": "medusa-2024:jayxme",
-   "name": "Jayxme",
+   "name": "JAYXME",
    "key": "jayxme",
    "performers": [
     "jayxme"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:alex-martini",
+   "name": "ALEX MARTINI",
+   "key": "alex-martini",
+   "performers": [
+    "alex-martini"
    ]
   },
   {
    "id": "medusa-2024:maggie",
-   "name": "Maggie",
+   "name": "MAGGIE",
    "key": "maggie",
    "performers": [
     "maggie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:mike-fajardos",
-   "name": "Mike Fajardos",
-   "key": "mike-fajardos",
+   "id": "medusa-2024:fercho-energy",
+   "name": "FERCHO ENERGY",
+   "key": "fercho-energy",
    "performers": [
-    "mike-fajardos"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:head-horny-s",
-   "name": "Head Horny's",
-   "key": "head-horny-s",
-   "performers": [
-    "head-horny-s"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:arde",
-   "name": "Arde",
-   "key": "arde",
-   "performers": [
-    "arde"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "fercho-energy"
    ]
   },
   {
    "id": "medusa-2024:alexxandra",
-   "name": "Alexxandra",
+   "name": "ALEXXANDRA",
    "key": "alexxandra",
    "performers": [
     "alexxandra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:wakan",
+   "name": "WAKAN",
+   "key": "wakan",
+   "performers": [
+    "wakan"
+   ]
+  },
+  {
+   "id": "medusa-2024:bassdrum-project",
+   "name": "BASSDRUM PROJECT",
+   "key": "bassdrum-project",
+   "performers": [
+    "bassdrum-project"
+   ]
+  },
+  {
+   "id": "medusa-2024:paul-elstak",
+   "name": "PAUL ELSTAK",
+   "key": "paul-elstak",
+   "performers": [
+    "paul-elstak"
+   ]
+  },
+  {
+   "id": "medusa-2024:juanma",
+   "name": "JUANMA",
+   "key": "juanma",
+   "performers": [
+    "juanma"
+   ]
+  },
+  {
+   "id": "medusa-2024:dimitri-k",
+   "name": "DIMITRI K",
+   "key": "dimitri-k",
+   "performers": [
+    "dimitri-k"
+   ]
+  },
+  {
+   "id": "medusa-2024:pastis-buenri",
+   "name": "PASTIS BUENRI",
+   "key": "pastis-buenri",
+   "performers": [
+    "pastis-buenri"
+   ]
+  },
+  {
+   "id": "medusa-2024:skudero",
+   "name": "SKUDERO",
+   "key": "skudero",
+   "performers": [
+    "skudero"
+   ]
+  },
+  {
+   "id": "medusa-2024:ogalla",
+   "name": "OGALLA",
+   "key": "ogalla",
+   "performers": [
+    "ogalla"
+   ]
+  },
+  {
+   "id": "medusa-2024:dr-evil-b2b-ogalla",
+   "name": "DR EVIL B2B OGALLA",
+   "key": "dr-evil-b2b-ogalla",
+   "performers": [
+    "dr-evil",
+    "ogalla"
+   ]
+  },
+  {
+   "id": "medusa-2024:batiste",
+   "name": "BATISTE",
+   "key": "batiste",
+   "performers": [
+    "batiste"
    ]
   },
   {
    "id": "medusa-2024:jaime-soeiro",
-   "name": "Jaime Soeiro",
+   "name": "JAIME SOEIRO",
    "key": "jaime-soeiro",
    "performers": [
     "jaime-soeiro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "medusa-2024:fran-hernandez",
-   "name": "Fran Hernandez",
+   "name": "FRAN HERNANDEZ",
    "key": "fran-hernandez",
    "performers": [
     "fran-hernandez"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "medusa-2024:tania-vulcano",
-   "name": "Tania Vulcano",
+   "name": "TANIA VULCANO",
    "key": "tania-vulcano",
    "performers": [
     "tania-vulcano"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "medusa-2024:3-are-legend",
-   "name": "3 Are Legend",
-   "key": "3-are-legend",
+   "id": "medusa-2024:cristian-merino",
+   "name": "CRISTIAN MERINO",
+   "key": "cristian-merino",
    "performers": [
-    "3-are-legend"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cristian-merino"
    ]
   },
   {
-   "id": "medusa-2024:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas & Like Mike",
-   "key": "dimitri-vegas-and-like-mike",
+   "id": "medusa-2024:showtek",
+   "name": "SHOWTEK",
+   "key": "showtek",
    "performers": [
-    "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
-   "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
-   "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:andres-campo",
-   "name": "Andrés Campo",
-   "key": "andres-campo",
-   "performers": [
-    "andres-campo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:art-of-fighters",
-   "name": "Art of Fighters",
-   "key": "art-of-fighters",
-   "performers": [
-    "art-of-fighters"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "showtek"
    ]
   },
   {
@@ -738,154 +454,14 @@
    "key": "atb",
    "performers": [
     "atb"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:basswell",
-   "name": "Basswell",
-   "key": "basswell",
-   "performers": [
-    "basswell"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:cassie-raptor",
-   "name": "Cassie Raptor",
-   "key": "cassie-raptor",
-   "performers": [
-    "cassie-raptor"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "medusa-2024:dash-berlin",
-   "name": "Dash Berlin",
+   "name": "DASH BERLIN",
    "key": "dash-berlin",
    "performers": [
     "dash-berlin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:deborah-de-luca",
-   "name": "Deborah De Luca",
-   "key": "deborah-de-luca",
-   "performers": [
-    "deborah-de-luca"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:dj-promo",
-   "name": "DJ Promo",
-   "key": "dj-promo",
-   "performers": [
-    "dj-promo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:the-martinez-brothers",
-   "name": "The Martinez Brothers",
-   "key": "the-martinez-brothers",
-   "performers": [
-    "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:joseph-capriati",
-   "name": "Joseph Capriati",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:lady-dammage",
-   "name": "Lady Dammage",
-   "key": "lady-dammage",
-   "performers": [
-    "lady-dammage"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:miss-k8",
-   "name": "Miss K8",
-   "key": "miss-k8",
-   "performers": [
-    "miss-k8"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -894,323 +470,288 @@
    "key": "nervo",
    "performers": [
     "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "medusa-2024:nicky-romero",
-   "name": "Nicky Romero",
+   "name": "NICKY ROMERO",
    "key": "nicky-romero",
    "performers": [
     "nicky-romero"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "medusa-2024:paul-oakenfold",
-   "name": "Paul Oakenfold",
-   "key": "paul-oakenfold",
+   "id": "medusa-2024:3-are-legend",
+   "name": "3 ARE LEGEND",
+   "key": "3-are-legend",
    "performers": [
-    "paul-oakenfold"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:snts",
-   "name": "SNTS",
-   "key": "snts",
-   "performers": [
-    "snts"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:space-elephants",
-   "name": "Space Elephants",
-   "key": "space-elephants",
-   "performers": [
-    "space-elephants"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "3-are-legend"
    ]
   },
   {
    "id": "medusa-2024:sub-zero-project",
-   "name": "Sub Zero Project",
+   "name": "SUB ZERO PROJECT",
    "key": "sub-zero-project",
    "performers": [
     "sub-zero-project"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:omar-svenson",
+   "name": "OMAR SVENSON",
+   "key": "omar-svenson",
+   "performers": [
+    "omar-svenson"
+   ]
+  },
+  {
+   "id": "medusa-2024:andres-campo",
+   "name": "ANDRES CAMPO",
+   "key": "andres-campo",
+   "performers": [
+    "andres-campo"
+   ]
+  },
+  {
+   "id": "medusa-2024:deborah-de-luca",
+   "name": "DEBORAH DE LUCA",
+   "key": "deborah-de-luca",
+   "performers": [
+    "deborah-de-luca"
+   ]
+  },
+  {
+   "id": "medusa-2024:tmb-b2b-jamie-jones",
+   "name": "TMB B2B JAMIE JONES",
+   "key": "tmb-b2b-jamie-jones",
+   "performers": [
+    "tmb",
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "medusa-2024:adam-beyer",
+   "name": "ADAM BEYER",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ]
+  },
+  {
+   "id": "medusa-2024:marco-carola",
+   "name": "MARCO CAROLA",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "medusa-2024:joseph-capriati",
+   "name": "JOSEPH CAPRIATI",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "medusa-2024:yeyo",
+   "name": "YEYO",
+   "key": "yeyo",
+   "performers": [
+    "yeyo"
+   ]
+  },
+  {
+   "id": "medusa-2024:dj-promo",
+   "name": "DJ PROMO",
+   "key": "dj-promo",
+   "performers": [
+    "dj-promo"
+   ]
+  },
+  {
+   "id": "medusa-2024:art-of-fighters",
+   "name": "ART OF FIGHTERS",
+   "key": "art-of-fighters",
+   "performers": [
+    "art-of-fighters"
    ]
   },
   {
    "id": "medusa-2024:the-viper",
-   "name": "The Viper",
+   "name": "THE VIPER",
    "key": "the-viper",
    "performers": [
     "the-viper"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:christian-millan",
-   "name": "Christian Millan",
-   "key": "christian-millan",
-   "performers": [
-    "christian-millan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:chumi-dj",
-   "name": "Chumi DJ",
-   "key": "chumi-dj",
-   "performers": [
-    "chumi-dj"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:di-carlo",
-   "name": "Di Carlo",
-   "key": "di-carlo",
-   "performers": [
-    "di-carlo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "medusa-2024:dj-palas",
-   "name": "DJ Palas",
+   "name": "DJ PALAS",
    "key": "dj-palas",
    "performers": [
     "dj-palas"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "medusa-2024:german-brass",
-   "name": "German Brass",
-   "key": "german-brass",
+   "id": "medusa-2024:miss-k8",
+   "name": "MISS K8",
+   "key": "miss-k8",
    "performers": [
-    "german-brass"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "miss-k8"
    ]
   },
   {
-   "id": "medusa-2024:ismael-lora",
-   "name": "Ismael Lora",
-   "key": "ismael-lora",
+   "id": "medusa-2024:lady-dammage",
+   "name": "LADY DAMMAGE",
+   "key": "lady-dammage",
    "performers": [
-    "ismael-lora"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:jessy-mackenzie",
-   "name": "Jessy Mackenzie",
-   "key": "jessy-mackenzie",
-   "performers": [
-    "jessy-mackenzie"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lady-dammage"
    ]
   },
   {
    "id": "medusa-2024:miguel-moore",
-   "name": "Miguel Moore",
+   "name": "MIGUEL MOORE",
    "key": "miguel-moore",
    "performers": [
     "miguel-moore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "medusa-2024:dj-sash",
-   "name": "DJ Sash!",
-   "key": "dj-sash",
+   "id": "medusa-2024:german-bass",
+   "name": "GERMAN BASS",
+   "key": "german-bass",
    "performers": [
-    "dj-sash"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "german-bass"
    ]
   },
   {
-   "id": "medusa-2024:vevo",
-   "name": "Vevo",
-   "key": "vevo",
+   "id": "medusa-2024:christian-millan",
+   "name": "CHRISTIAN MILLAN",
+   "key": "christian-millan",
    "performers": [
-    "vevo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "christian-millan"
    ]
   },
   {
-   "id": "medusa-2024:anthony-godfather",
-   "name": "Anthony Godfather",
-   "key": "anthony-godfather",
+   "id": "medusa-2024:jessy-mackenzie",
+   "name": "JESSY MACKENZIE",
+   "key": "jessy-mackenzie",
    "performers": [
-    "anthony-godfather"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jessy-mackenzie"
    ]
   },
   {
-   "id": "medusa-2024:enygma",
-   "name": "Enygma",
-   "key": "enygma",
+   "id": "medusa-2024:di-carlo",
+   "name": "DI CARLO",
+   "key": "di-carlo",
    "performers": [
-    "enygma"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "di-carlo"
    ]
   },
   {
-   "id": "medusa-2024:henry-mendez",
-   "name": "Henry Méndez",
-   "key": "henry-mendez",
+   "id": "medusa-2024:sensity-world",
+   "name": "SENSITY WORLD",
+   "key": "sensity-world",
    "performers": [
-    "henry-mendez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sensity-world"
    ]
   },
   {
-   "id": "medusa-2024:juanjo-garcia",
-   "name": "Juanjo Garcia",
-   "key": "juanjo-garcia",
+   "id": "medusa-2024:ismael-lora",
+   "name": "ISMAEL LORA",
+   "key": "ismael-lora",
    "performers": [
-    "juanjo-garcia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ismael-lora"
    ]
   },
   {
-   "id": "medusa-2024:lucia-gea",
-   "name": "Lucia Gea",
-   "key": "lucia-gea",
+   "id": "medusa-2024:chumi-dj",
+   "name": "CHUMI DJ",
+   "key": "chumi-dj",
    "performers": [
-    "lucia-gea"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chumi-dj"
+   ]
+  },
+  {
+   "id": "medusa-2024:gil-b2b-francis-tolu",
+   "name": "GIL B2B FRANCIS TOLU",
+   "key": "gil-b2b-francis-tolu",
+   "performers": [
+    "gil",
+    "francis-tolu"
    ]
   },
   {
    "id": "medusa-2024:oscar-herrera",
-   "name": "Oscar Herrera",
+   "name": "OSCAR HERRERA",
    "key": "oscar-herrera",
    "performers": [
     "oscar-herrera"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "medusa-2024:r-flow",
-   "name": "R.Flow",
+   "name": "R. FLOW",
    "key": "r-flow",
    "performers": [
     "r-flow"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "medusa-2024:robert-morr",
-   "name": "Robert Morr",
+   "name": "ROBERT MORR",
    "key": "robert-morr",
    "performers": [
     "robert-morr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:enygma",
+   "name": "ENYGMA",
+   "key": "enygma",
+   "performers": [
+    "enygma"
+   ]
+  },
+  {
+   "id": "medusa-2024:henry-mendez",
+   "name": "HENRY MENDEZ",
+   "key": "henry-mendez",
+   "performers": [
+    "henry-mendez"
+   ]
+  },
+  {
+   "id": "medusa-2024:space-elephants",
+   "name": "SPACE ELEPHANTS",
+   "key": "space-elephants",
+   "performers": [
+    "space-elephants"
+   ]
+  },
+  {
+   "id": "medusa-2024:juanjo-garcia",
+   "name": "JUANJO GARCÍA",
+   "key": "juanjo-garcia",
+   "performers": [
+    "juanjo-garcia"
+   ]
+  },
+  {
+   "id": "medusa-2024:anthony-godfather",
+   "name": "ANTHONY GODFATHER",
+   "key": "anthony-godfather",
+   "performers": [
+    "anthony-godfather"
+   ]
+  },
+  {
+   "id": "medusa-2024:lucia-gea",
+   "name": "LUCIA GEA",
+   "key": "lucia-gea",
+   "performers": [
+    "lucia-gea"
    ]
   },
   {
@@ -1219,232 +760,144 @@
    "key": "rbx",
    "performers": [
     "rbx"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "medusa-2024:showtek",
-   "name": "Showtek",
-   "key": "showtek",
+   "id": "medusa-2024:snts",
+   "name": "SNTS",
+   "key": "snts",
    "performers": [
-    "showtek"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "snts"
    ]
   },
   {
-   "id": "medusa-2024:yeyo",
-   "name": "Yeyo",
-   "key": "yeyo",
+   "id": "medusa-2024:basswell",
+   "name": "BASSWELL",
+   "key": "basswell",
    "performers": [
-    "yeyo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "basswell"
    ]
   },
   {
-   "id": "medusa-2024:francis-tolu",
-   "name": "Francis Tolu",
-   "key": "francis-tolu",
+   "id": "medusa-2024:casie-raptor",
+   "name": "CASIE RAPTOR",
+   "key": "casie-raptor",
    "performers": [
-    "francis-tolu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "casie-raptor"
    ]
   },
   {
    "id": "medusa-2024:saporta",
-   "name": "Saporta",
+   "name": "SAPORTA",
    "key": "saporta",
    "performers": [
     "saporta"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "medusa-2024:minguela",
-   "name": "Minguela",
-   "key": "minguela",
+   "id": "medusa-2024:minguela-b2b-martha",
+   "name": "MINGUELA B2B MARTHA",
+   "key": "minguela-b2b-martha",
    "performers": [
-    "minguela"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:martha",
-   "name": "Martha",
-   "key": "martha",
-   "performers": [
+    "minguela",
     "martha"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "medusa-2024:dj-pepo",
-   "name": "DJ Pepo",
+   "name": "DJ PEPO",
    "key": "dj-pepo",
    "performers": [
     "dj-pepo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "medusa-2024:6ejou",
-   "name": "6EJOU",
-   "key": "6ejou",
+   "id": "medusa-2024:miguel-bastida",
+   "name": "MIGUEL BASTIDA",
+   "key": "miguel-bastida",
    "performers": [
-    "6ejou"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "miguel-bastida"
+   ]
+  },
+  {
+   "id": "medusa-2024:wade",
+   "name": "WADE",
+   "key": "wade",
+   "performers": [
+    "wade"
+   ]
+  },
+  {
+   "id": "medusa-2024:mestiza",
+   "name": "MESTIZA",
+   "key": "mestiza",
+   "performers": [
+    "mestiza"
    ]
   },
   {
    "id": "medusa-2024:afrojack",
-   "name": "Afrojack",
+   "name": "AFROJACK",
    "key": "afrojack",
    "performers": [
     "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:andrea-oliva",
-   "name": "Andrea Oliva",
-   "key": "andrea-oliva",
-   "performers": [
-    "andrea-oliva"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:anna-tur",
-   "name": "Anna Tur",
-   "key": "anna-tur",
-   "performers": [
-    "anna-tur"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:brenda-serna",
-   "name": "Brenda Serna",
-   "key": "brenda-serna",
-   "performers": [
-    "brenda-serna"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:carl-cox",
-   "name": "Carl Cox",
-   "key": "carl-cox",
-   "performers": [
-    "carl-cox"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:da-tweekaz",
-   "name": "Da Tweekaz",
-   "key": "da-tweekaz",
-   "performers": [
-    "da-tweekaz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
    "id": "medusa-2024:hardwell",
-   "name": "Hardwell",
+   "name": "HARDWELL",
    "key": "hardwell",
    "performers": [
     "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "medusa-2024:ilario-alicante",
-   "name": "Ilario Alicante",
-   "key": "ilario-alicante",
+   "id": "medusa-2024:zomboy",
+   "name": "ZOMBOY",
+   "key": "zomboy",
    "performers": [
-    "ilario-alicante"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "zomboy"
+   ]
+  },
+  {
+   "id": "medusa-2024:brenda-serna",
+   "name": "BRENDA SERNA",
+   "key": "brenda-serna",
+   "performers": [
+    "brenda-serna"
+   ]
+  },
+  {
+   "id": "medusa-2024:da-tweekaz",
+   "name": "DA TWEEKAZ",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ]
+  },
+  {
+   "id": "medusa-2024:carlos-agraz",
+   "name": "CARLOS AGRAZ",
+   "key": "carlos-agraz",
+   "performers": [
+    "carlos-agraz"
    ]
   },
   {
    "id": "medusa-2024:karretero",
-   "name": "Karretero",
+   "name": "KARRETERO",
    "key": "karretero",
    "performers": [
     "karretero"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:tini-gessler-b2b-anna-tur",
+   "name": "TINI GESSLER B2B ANNA TUR",
+   "key": "tini-gessler-b2b-anna-tur",
+   "performers": [
+    "tini-gessler",
+    "anna-tur"
    ]
   },
   {
@@ -1453,621 +906,1572 @@
    "key": "mau-p",
    "performers": [
     "mau-p"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:miguel-bastida",
-   "name": "Miguel Bastida",
-   "key": "miguel-bastida",
-   "performers": [
-    "miguel-bastida"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:mestiza",
-   "name": "Mëstiza",
-   "key": "mestiza",
-   "performers": [
-    "mestiza"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:per-pleks",
-   "name": "Per Pleks",
-   "key": "per-pleks",
-   "performers": [
-    "per-pleks"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:sara-krin",
-   "name": "Sara Krin",
-   "key": "sara-krin",
-   "performers": [
-    "sara-krin"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:stan-christ",
-   "name": "Stan Christ",
-   "key": "stan-christ",
-   "performers": [
-    "stan-christ"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:tini-gessler",
-   "name": "Tini Gessler",
-   "key": "tini-gessler",
-   "performers": [
-    "tini-gessler"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
    "id": "medusa-2024:vintage-culture",
-   "name": "Vintage Culture",
+   "name": "VINTAGE CULTURE",
    "key": "vintage-culture",
    "performers": [
     "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "medusa-2024:wade",
-   "name": "Wade",
-   "key": "wade",
+   "id": "medusa-2024:carl-cox",
+   "name": "CARL COX",
+   "key": "carl-cox",
    "performers": [
-    "wade"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "carl-cox"
    ]
   },
   {
-   "id": "medusa-2024:xina-mora",
-   "name": "Xina Mora",
-   "key": "xina-mora",
+   "id": "medusa-2024:andrea-oliva-b2b-ilario-alicante",
+   "name": "ANDREA OLIVA B2B ILARIO ALICANTE",
+   "key": "andrea-oliva-b2b-ilario-alicante",
    "performers": [
-    "xina-mora"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:zomboy",
-   "name": "Zomboy",
-   "key": "zomboy",
-   "performers": [
-    "zomboy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:angerfist",
-   "name": "Angerfist",
-   "key": "angerfist",
-   "performers": [
-    "angerfist"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:anime",
-   "name": "AniMe",
-   "key": "anime",
-   "performers": [
-    "anime"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:broken-minds",
-   "name": "Broken Minds",
-   "key": "broken-minds",
-   "performers": [
-    "broken-minds"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:evil-activities",
-   "name": "Evil Activities",
-   "key": "evil-activities",
-   "performers": [
-    "evil-activities"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:korsakoff",
-   "name": "Korsakoff",
-   "key": "korsakoff",
-   "performers": [
-    "korsakoff"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:lil-texas",
-   "name": "Lil Texas",
-   "key": "lil-texas",
-   "performers": [
-    "lil-texas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:mad-dog",
-   "name": "Mad Dog",
-   "key": "mad-dog",
-   "performers": [
-    "mad-dog"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:n-vitral",
-   "name": "N-Vitral",
-   "key": "n-vitral",
-   "performers": [
-    "n-vitral"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:ophidian",
-   "name": "Ophidian",
-   "key": "ophidian",
-   "performers": [
-    "ophidian"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:tha-playah",
-   "name": "Tha Playah",
-   "key": "tha-playah",
-   "performers": [
-    "tha-playah"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:tha-watcher",
-   "name": "Tha Watcher",
-   "key": "tha-watcher",
-   "performers": [
-    "tha-watcher"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:alfredo-pareja",
-   "name": "Alfredo Pareja",
-   "key": "alfredo-pareja",
-   "performers": [
-    "alfredo-pareja"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:vicente-belenguer",
-   "name": "Vicente Belenguer",
-   "key": "vicente-belenguer",
-   "performers": [
-    "vicente-belenguer"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:alvama-ice",
-   "name": "Alvama Ice",
-   "key": "alvama-ice",
-   "performers": [
-    "alvama-ice"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:carlittos",
-   "name": "Carlittos",
-   "key": "carlittos",
-   "performers": [
-    "carlittos"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:carlos-agraz",
-   "name": "Carlos Agraz",
-   "key": "carlos-agraz",
-   "performers": [
-    "carlos-agraz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:churu",
-   "name": "Churu",
-   "key": "churu",
-   "performers": [
-    "churu"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:coqui-selection",
-   "name": "Coqui Selection",
-   "key": "coqui-selection",
-   "performers": [
-    "coqui-selection"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:cil",
-   "name": "Cil",
-   "key": "cil",
-   "performers": [
-    "cil"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:ivan-ortiz",
-   "name": "Ivan Ortiz",
-   "key": "ivan-ortiz",
-   "performers": [
-    "ivan-ortiz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:jberen",
-   "name": "Jberen",
-   "key": "jberen",
-   "performers": [
-    "jberen"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:juanjo-benaches",
-   "name": "Juanjo Benaches",
-   "key": "juanjo-benaches",
-   "performers": [
-    "juanjo-benaches"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:luis-bonias",
-   "name": "Luis Bonias",
-   "key": "luis-bonias",
-   "performers": [
-    "luis-bonias"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:michenlo",
-   "name": "Michenlo",
-   "key": "michenlo",
-   "performers": [
-    "michenlo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:pau-thomas",
-   "name": "Pau Thomas",
-   "key": "pau-thomas",
-   "performers": [
-    "pau-thomas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:pive",
-   "name": "Pive",
-   "key": "pive",
-   "performers": [
-    "pive"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:reborn",
-   "name": "Reborn",
-   "key": "reborn",
-   "performers": [
-    "reborn"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "medusa-2024:luciid",
-   "name": "Luciid",
-   "key": "luciid",
-   "performers": [
-    "luciid"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "andrea-oliva",
+    "ilario-alicante"
    ]
   },
   {
    "id": "medusa-2024:rodi",
-   "name": "Rodi",
+   "name": "RODI",
    "key": "rodi",
    "performers": [
     "rodi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
    "id": "medusa-2024:pere-v-talens",
-   "name": "Pere V. Talens",
+   "name": "PERE V.TALENS",
    "key": "pere-v-talens",
    "performers": [
     "pere-v-talens"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:pau-thomas",
+   "name": "PAU THOMAS",
+   "key": "pau-thomas",
+   "performers": [
+    "pau-thomas"
+   ]
+  },
+  {
+   "id": "medusa-2024:luis-bonias-b2b-juanjo-benaches",
+   "name": "LUIS BONIAS B2B JUANJO BENACHES",
+   "key": "luis-bonias-b2b-juanjo-benaches",
+   "performers": [
+    "luis-bonias",
+    "juanjo-benaches"
+   ]
+  },
+  {
+   "id": "medusa-2024:coqui-selection",
+   "name": "COQUI SELECTION",
+   "key": "coqui-selection",
+   "performers": [
+    "coqui-selection"
+   ]
+  },
+  {
+   "id": "medusa-2024:churu",
+   "name": "CHURU",
+   "key": "churu",
+   "performers": [
+    "churu"
+   ]
+  },
+  {
+   "id": "medusa-2024:alfredo-pareja-b2b-viecente-beleguer",
+   "name": "ALFREDO PAREJA B2B VIECENTE BELEGUER",
+   "key": "alfredo-pareja-b2b-viecente-beleguer",
+   "performers": [
+    "alfredo-pareja",
+    "viecente-beleguer"
+   ]
+  },
+  {
+   "id": "medusa-2024:reborn",
+   "name": "REBORN",
+   "key": "reborn",
+   "performers": [
+    "reborn"
+   ]
+  },
+  {
+   "id": "medusa-2024:evil-activities",
+   "name": "EVIL ACTIVITIES",
+   "key": "evil-activities",
+   "performers": [
+    "evil-activities"
+   ]
+  },
+  {
+   "id": "medusa-2024:ophidian",
+   "name": "OPHIDIAN",
+   "key": "ophidian",
+   "performers": [
+    "ophidian"
+   ]
+  },
+  {
+   "id": "medusa-2024:tha-playah",
+   "name": "THA PLAYAH",
+   "key": "tha-playah",
+   "performers": [
+    "tha-playah"
+   ]
+  },
+  {
+   "id": "medusa-2024:angerfist",
+   "name": "ANGERFIST",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ]
+  },
+  {
+   "id": "medusa-2024:broken-minds",
+   "name": "BROKEN MINDS",
+   "key": "broken-minds",
+   "performers": [
+    "broken-minds"
+   ]
+  },
+  {
+   "id": "medusa-2024:korsakoff",
+   "name": "KORSAKOFF",
+   "key": "korsakoff",
+   "performers": [
+    "korsakoff"
+   ]
+  },
+  {
+   "id": "medusa-2024:mad-dog",
+   "name": "MAD DOG",
+   "key": "mad-dog",
+   "performers": [
+    "mad-dog"
+   ]
+  },
+  {
+   "id": "medusa-2024:anime",
+   "name": "ANIME",
+   "key": "anime",
+   "performers": [
+    "anime"
+   ]
+  },
+  {
+   "id": "medusa-2024:n-vitral",
+   "name": "N-VITRAL",
+   "key": "n-vitral",
+   "performers": [
+    "n-vitral"
+   ]
+  },
+  {
+   "id": "medusa-2024:lil-texas",
+   "name": "LIL TEXAS",
+   "key": "lil-texas",
+   "performers": [
+    "lil-texas"
    ]
   },
   {
    "id": "medusa-2024:aliseo",
-   "name": "Aliseo",
+   "name": "ALISEO",
    "key": "aliseo",
    "performers": [
     "aliseo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:ivan-ortiz",
+   "name": "IVAN ORTIZ",
+   "key": "ivan-ortiz",
+   "performers": [
+    "ivan-ortiz"
+   ]
+  },
+  {
+   "id": "medusa-2024:arnny-montana",
+   "name": "ARNNY MONTANA",
+   "key": "arnny-montana",
+   "performers": [
+    "arnny-montana"
+   ]
+  },
+  {
+   "id": "medusa-2024:j-beren",
+   "name": "J BEREN",
+   "key": "j-beren",
+   "performers": [
+    "j-beren"
+   ]
+  },
+  {
+   "id": "medusa-2024:carlittos",
+   "name": "CARLITTOS",
+   "key": "carlittos",
+   "performers": [
+    "carlittos"
+   ]
+  },
+  {
+   "id": "medusa-2024:alvama-ice",
+   "name": "ALVAMA ICE",
+   "key": "alvama-ice",
+   "performers": [
+    "alvama-ice"
+   ]
+  },
+  {
+   "id": "medusa-2024:michenlo",
+   "name": "MICHENLO",
+   "key": "michenlo",
+   "performers": [
+    "michenlo"
    ]
   },
   {
    "id": "medusa-2024:sebitas",
-   "name": "Sebitas",
+   "name": "SEBITAS",
    "key": "sebitas",
    "performers": [
     "sebitas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "medusa-2024:xina-mora",
+   "name": "XINA MORA",
+   "key": "xina-mora",
+   "performers": [
+    "xina-mora"
+   ]
+  },
+  {
+   "id": "medusa-2024:sara-krin",
+   "name": "SARA KRIN",
+   "key": "sara-krin",
+   "performers": [
+    "sara-krin"
+   ]
+  },
+  {
+   "id": "medusa-2024:per-pleks",
+   "name": "PER PLEKS",
+   "key": "per-pleks",
+   "performers": [
+    "per-pleks"
+   ]
+  },
+  {
+   "id": "medusa-2024:6ejou",
+   "name": "6EJOU",
+   "key": "6ejou",
+   "performers": [
+    "6ejou"
+   ]
+  },
+  {
+   "id": "medusa-2024:luciid",
+   "name": "LUCIID",
+   "key": "luciid",
+   "performers": [
+    "luciid"
+   ]
+  },
+  {
+   "id": "medusa-2024:stan-christ",
+   "name": "STAN CHRIST",
+   "key": "stan-christ",
+   "performers": [
+    "stan-christ"
    ]
   },
   {
    "id": "medusa-2024:pablo-say",
-   "name": "Pablo Say",
+   "name": "PABLO SAY",
    "key": "pablo-say",
    "performers": [
     "pablo-say"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
    "id": "medusa-2024:ramiro-lopez",
-   "name": "Ramiro Lopez",
+   "name": "RAMIRO LÓPEZ",
    "key": "ramiro-lopez",
    "performers": [
     "ramiro-lopez"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
    "id": "medusa-2024:cristian-varela",
-   "name": "Cristian Varela",
+   "name": "CRISTIAN VARELA",
    "key": "cristian-varela",
    "performers": [
     "cristian-varela"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "medusa-2024:d1:hathor:1800:paul-oakenfold",
+   "artistId": "medusa-2024:paul-oakenfold",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:2000:paskman",
+   "artistId": "medusa-2024:paskman",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:2130:gordo",
+   "artistId": "medusa-2024:gordo",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:2300:vini-vici",
+   "artistId": "medusa-2024:vini-vici",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:0000:opening",
+   "artistId": "medusa-2024:opening",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "00:00",
+   "end": "00:10"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:0010:ingrosso-b2b-angello",
+   "artistId": "medusa-2024:ingrosso-b2b-angello",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "00:10",
+   "end": "01:30"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:0130:dj-snake",
+   "artistId": "medusa-2024:dj-snake",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "01:30",
+   "end": "02:50"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:0250:morten",
+   "artistId": "medusa-2024:morten",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "02:50",
+   "end": "04:15"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:0415:energy-time",
+   "artistId": "medusa-2024:energy-time",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "04:15",
+   "end": "05:15"
+  },
+  {
+   "id": "medusa-2024:d1:hathor:0515:g4h",
+   "artistId": "medusa-2024:g4h",
+   "day": 1,
+   "stageId": "medusa-2024:hathor",
+   "start": "05:15",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2024:d1:resonance:1900:nuke",
+   "artistId": "medusa-2024:nuke",
+   "day": 1,
+   "stageId": "medusa-2024:resonance",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2024:d1:resonance:2100:klangkuenstler",
+   "artistId": "medusa-2024:klangkuenstler",
+   "day": 1,
+   "stageId": "medusa-2024:resonance",
+   "start": "21:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d1:resonance:0000:cera-khin",
+   "artistId": "medusa-2024:cera-khin",
+   "day": 1,
+   "stageId": "medusa-2024:resonance",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "medusa-2024:d1:resonance:0130:richie-hawtin",
+   "artistId": "medusa-2024:richie-hawtin",
+   "day": 1,
+   "stageId": "medusa-2024:resonance",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2024:d1:resonance:0300:i-hate-models",
+   "artistId": "medusa-2024:i-hate-models",
+   "day": 1,
+   "stageId": "medusa-2024:resonance",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "medusa-2024:d1:resonance:0430:nico-moreno",
+   "artistId": "medusa-2024:nico-moreno",
+   "day": 1,
+   "stageId": "medusa-2024:resonance",
+   "start": "04:30",
+   "end": "06:20"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:1800:alex-cervera",
+   "artistId": "medusa-2024:alex-cervera",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:1930:head-hornys",
+   "artistId": "medusa-2024:head-hornys",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:2030:jose-conca",
+   "artistId": "medusa-2024:jose-conca",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:2130:javi-boss",
+   "artistId": "medusa-2024:javi-boss",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:2300:tonin",
+   "artistId": "medusa-2024:tonin",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:0030:dj-marta",
+   "artistId": "medusa-2024:dj-marta",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:0200:miguel-serna",
+   "artistId": "medusa-2024:miguel-serna",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:0330:dj-nano",
+   "artistId": "medusa-2024:dj-nano",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d1:dragon:0500:raul-ortiz",
+   "artistId": "medusa-2024:raul-ortiz",
+   "day": 1,
+   "stageId": "medusa-2024:dragon",
+   "start": "05:00",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2024:d1:rainbow:1700:gil",
+   "artistId": "medusa-2024:gil",
+   "day": 1,
+   "stageId": "medusa-2024:rainbow",
+   "start": "17:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d1:rainbow:2000:arde-dj-set",
+   "artistId": "medusa-2024:arde-dj-set",
+   "day": 1,
+   "stageId": "medusa-2024:rainbow",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "medusa-2024:d1:rainbow:2130:mike-fajardo",
+   "artistId": "medusa-2024:mike-fajardo",
+   "day": 1,
+   "stageId": "medusa-2024:rainbow",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "medusa-2024:d1:rainbow:2245:barce",
+   "artistId": "medusa-2024:barce",
+   "day": 1,
+   "stageId": "medusa-2024:rainbow",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d1:rainbow:0000:jayxme",
+   "artistId": "medusa-2024:jayxme",
+   "day": 1,
+   "stageId": "medusa-2024:rainbow",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "medusa-2024:d1:rainbow:0130:alex-martini",
+   "artistId": "medusa-2024:alex-martini",
+   "day": 1,
+   "stageId": "medusa-2024:rainbow",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "medusa-2024:d1:rainbow:0230:maggie",
+   "artistId": "medusa-2024:maggie",
+   "day": 1,
+   "stageId": "medusa-2024:rainbow",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d1:rainbow:0400:fercho-energy",
+   "artistId": "medusa-2024:fercho-energy",
+   "day": 1,
+   "stageId": "medusa-2024:rainbow",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:1800:alexxandra",
+   "artistId": "medusa-2024:alexxandra",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:1900:wakan",
+   "artistId": "medusa-2024:wakan",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:2000:javi-boss",
+   "artistId": "medusa-2024:javi-boss",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:2100:bassdrum-project",
+   "artistId": "medusa-2024:bassdrum-project",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:2200:paul-elstak",
+   "artistId": "medusa-2024:paul-elstak",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:2300:juanma",
+   "artistId": "medusa-2024:juanma",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:0000:dimitri-k",
+   "artistId": "medusa-2024:dimitri-k",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:0100:pastis-buenri",
+   "artistId": "medusa-2024:pastis-buenri",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:0200:skudero",
+   "artistId": "medusa-2024:skudero",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:0300:ogalla",
+   "artistId": "medusa-2024:ogalla",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:0400:dr-evil-b2b-ogalla",
+   "artistId": "medusa-2024:dr-evil-b2b-ogalla",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d1:warehouse:0500:batiste",
+   "artistId": "medusa-2024:batiste",
+   "day": 1,
+   "stageId": "medusa-2024:warehouse",
+   "start": "05:00",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2024:d1:vertigo:1900:jaime-soeiro",
+   "artistId": "medusa-2024:jaime-soeiro",
+   "day": 1,
+   "stageId": "medusa-2024:vertigo",
+   "start": "19:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d1:vertigo:2200:fran-hernandez",
+   "artistId": "medusa-2024:fran-hernandez",
+   "day": 1,
+   "stageId": "medusa-2024:vertigo",
+   "start": "22:00",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2024:d1:vertigo:0100:tania-vulcano",
+   "artistId": "medusa-2024:tania-vulcano",
+   "day": 1,
+   "stageId": "medusa-2024:vertigo",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:1800:cristian-merino",
+   "artistId": "medusa-2024:cristian-merino",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:2000:showtek",
+   "artistId": "medusa-2024:showtek",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:2130:atb",
+   "artistId": "medusa-2024:atb",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:2230:dash-berlin",
+   "artistId": "medusa-2024:dash-berlin",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:0000:opening",
+   "artistId": "medusa-2024:opening",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "00:00",
+   "end": "00:10"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:0010:nervo",
+   "artistId": "medusa-2024:nervo",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "00:10",
+   "end": "01:30"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:0130:nicky-romero",
+   "artistId": "medusa-2024:nicky-romero",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:0300:3-are-legend",
+   "artistId": "medusa-2024:3-are-legend",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "medusa-2024:d2:hathor:0430:sub-zero-project",
+   "artistId": "medusa-2024:sub-zero-project",
+   "day": 2,
+   "stageId": "medusa-2024:hathor",
+   "start": "04:30",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2024:d2:resonance:1800:omar-svenson",
+   "artistId": "medusa-2024:omar-svenson",
+   "day": 2,
+   "stageId": "medusa-2024:resonance",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d2:resonance:2000:andres-campo",
+   "artistId": "medusa-2024:andres-campo",
+   "day": 2,
+   "stageId": "medusa-2024:resonance",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d2:resonance:2200:deborah-de-luca",
+   "artistId": "medusa-2024:deborah-de-luca",
+   "day": 2,
+   "stageId": "medusa-2024:resonance",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d2:resonance:0000:tmb-b2b-jamie-jones",
+   "artistId": "medusa-2024:tmb-b2b-jamie-jones",
+   "day": 2,
+   "stageId": "medusa-2024:resonance",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2024:d2:resonance:0200:adam-beyer",
+   "artistId": "medusa-2024:adam-beyer",
+   "day": 2,
+   "stageId": "medusa-2024:resonance",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "medusa-2024:d2:resonance:0330:marco-carola",
+   "artistId": "medusa-2024:marco-carola",
+   "day": 2,
+   "stageId": "medusa-2024:resonance",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d2:resonance:0500:joseph-capriati",
+   "artistId": "medusa-2024:joseph-capriati",
+   "day": 2,
+   "stageId": "medusa-2024:resonance",
+   "start": "05:00",
+   "end": "06:30"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:1800:yeyo",
+   "artistId": "medusa-2024:yeyo",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:2000:javi-boss",
+   "artistId": "medusa-2024:javi-boss",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:2130:dj-promo",
+   "artistId": "medusa-2024:dj-promo",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:2230:art-of-fighters",
+   "artistId": "medusa-2024:art-of-fighters",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:2330:the-viper",
+   "artistId": "medusa-2024:the-viper",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:0030:yeyo",
+   "artistId": "medusa-2024:yeyo",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:0200:dj-palas",
+   "artistId": "medusa-2024:dj-palas",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:0330:miss-k8",
+   "artistId": "medusa-2024:miss-k8",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "medusa-2024:d2:beachclub:0430:lady-dammage",
+   "artistId": "medusa-2024:lady-dammage",
+   "day": 2,
+   "stageId": "medusa-2024:beachclub",
+   "start": "04:30",
+   "end": "06:30"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:1800:miguel-moore",
+   "artistId": "medusa-2024:miguel-moore",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:2000:german-bass",
+   "artistId": "medusa-2024:german-bass",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "20:00",
+   "end": "21:45"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:2145:javi-boss",
+   "artistId": "medusa-2024:javi-boss",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:2300:christian-millan",
+   "artistId": "medusa-2024:christian-millan",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "23:00",
+   "end": "00:10"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:0010:jessy-mackenzie",
+   "artistId": "medusa-2024:jessy-mackenzie",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "00:10",
+   "end": "00:30"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:0030:miguel-serna",
+   "artistId": "medusa-2024:miguel-serna",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:0200:di-carlo",
+   "artistId": "medusa-2024:di-carlo",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "02:00",
+   "end": "03:10"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:0310:sensity-world",
+   "artistId": "medusa-2024:sensity-world",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "03:10",
+   "end": "03:30"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:0330:ismael-lora",
+   "artistId": "medusa-2024:ismael-lora",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d2:dragon:0500:chumi-dj",
+   "artistId": "medusa-2024:chumi-dj",
+   "day": 2,
+   "stageId": "medusa-2024:dragon",
+   "start": "05:00",
+   "end": "06:30"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:1700:gil-b2b-francis-tolu",
+   "artistId": "medusa-2024:gil-b2b-francis-tolu",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "17:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:2000:oscar-herrera",
+   "artistId": "medusa-2024:oscar-herrera",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "20:00",
+   "end": "21:45"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:2145:r-flow",
+   "artistId": "medusa-2024:r-flow",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:2245:robert-morr",
+   "artistId": "medusa-2024:robert-morr",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:2345:enygma",
+   "artistId": "medusa-2024:enygma",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:0045:henry-mendez",
+   "artistId": "medusa-2024:henry-mendez",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "00:45",
+   "end": "01:45"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:0145:space-elephants",
+   "artistId": "medusa-2024:space-elephants",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "01:45",
+   "end": "02:45"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:0245:juanjo-garcia",
+   "artistId": "medusa-2024:juanjo-garcia",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "02:45",
+   "end": "03:45"
+  },
+  {
+   "id": "medusa-2024:d2:rainbow:0345:anthony-godfather",
+   "artistId": "medusa-2024:anthony-godfather",
+   "day": 2,
+   "stageId": "medusa-2024:rainbow",
+   "start": "03:45",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d2:warehouse:1900:lucia-gea",
+   "artistId": "medusa-2024:lucia-gea",
+   "day": 2,
+   "stageId": "medusa-2024:warehouse",
+   "start": "19:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d2:warehouse:2200:rbx",
+   "artistId": "medusa-2024:rbx",
+   "day": 2,
+   "stageId": "medusa-2024:warehouse",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d2:warehouse:0000:snts",
+   "artistId": "medusa-2024:snts",
+   "day": 2,
+   "stageId": "medusa-2024:warehouse",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2024:d2:warehouse:0200:basswell",
+   "artistId": "medusa-2024:basswell",
+   "day": 2,
+   "stageId": "medusa-2024:warehouse",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d2:warehouse:0400:casie-raptor",
+   "artistId": "medusa-2024:casie-raptor",
+   "day": 2,
+   "stageId": "medusa-2024:warehouse",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2024:d2:vertigo:1900:saporta",
+   "artistId": "medusa-2024:saporta",
+   "day": 2,
+   "stageId": "medusa-2024:vertigo",
+   "start": "19:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d2:vertigo:2200:minguela-b2b-martha",
+   "artistId": "medusa-2024:minguela-b2b-martha",
+   "day": 2,
+   "stageId": "medusa-2024:vertigo",
+   "start": "22:00",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2024:d2:vertigo:0100:dj-pepo",
+   "artistId": "medusa-2024:dj-pepo",
+   "day": 2,
+   "stageId": "medusa-2024:vertigo",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:1900:miguel-bastida",
+   "artistId": "medusa-2024:miguel-bastida",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "19:00",
+   "end": "21:15"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:2115:wade",
+   "artistId": "medusa-2024:wade",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:2230:mestiza",
+   "artistId": "medusa-2024:mestiza",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "22:30",
+   "end": "23:55"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:0000:opening",
+   "artistId": "medusa-2024:opening",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "00:00",
+   "end": "00:10"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:0010:afrojack",
+   "artistId": "medusa-2024:afrojack",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "00:10",
+   "end": "01:30"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:0130:hardwell",
+   "artistId": "medusa-2024:hardwell",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:0300:zomboy",
+   "artistId": "medusa-2024:zomboy",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "03:00",
+   "end": "03:55"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:0355:dj-nano",
+   "artistId": "medusa-2024:dj-nano",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "03:55",
+   "end": "04:35"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:0435:brenda-serna",
+   "artistId": "medusa-2024:brenda-serna",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "04:35",
+   "end": "05:10"
+  },
+  {
+   "id": "medusa-2024:d3:hathor:0510:da-tweekaz",
+   "artistId": "medusa-2024:da-tweekaz",
+   "day": 3,
+   "stageId": "medusa-2024:hathor",
+   "start": "05:10",
+   "end": "06:10"
+  },
+  {
+   "id": "medusa-2024:d3:resonance:1900:carlos-agraz",
+   "artistId": "medusa-2024:carlos-agraz",
+   "day": 3,
+   "stageId": "medusa-2024:resonance",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2024:d3:resonance:2100:karretero",
+   "artistId": "medusa-2024:karretero",
+   "day": 3,
+   "stageId": "medusa-2024:resonance",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "medusa-2024:d3:resonance:2230:tini-gessler-b2b-anna-tur",
+   "artistId": "medusa-2024:tini-gessler-b2b-anna-tur",
+   "day": 3,
+   "stageId": "medusa-2024:resonance",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d3:resonance:0000:mau-p",
+   "artistId": "medusa-2024:mau-p",
+   "day": 3,
+   "stageId": "medusa-2024:resonance",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "medusa-2024:d3:resonance:0130:vintage-culture",
+   "artistId": "medusa-2024:vintage-culture",
+   "day": 3,
+   "stageId": "medusa-2024:resonance",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2024:d3:resonance:0300:carl-cox",
+   "artistId": "medusa-2024:carl-cox",
+   "day": 3,
+   "stageId": "medusa-2024:resonance",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d3:resonance:0500:andrea-oliva-b2b-ilario-alicante",
+   "artistId": "medusa-2024:andrea-oliva-b2b-ilario-alicante",
+   "day": 3,
+   "stageId": "medusa-2024:resonance",
+   "start": "05:00",
+   "end": "06:20"
+  },
+  {
+   "id": "medusa-2024:d3:beachclub:1700:rodi",
+   "artistId": "medusa-2024:rodi",
+   "day": 3,
+   "stageId": "medusa-2024:beachclub",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "medusa-2024:d3:beachclub:1800:pere-v-talens",
+   "artistId": "medusa-2024:pere-v-talens",
+   "day": 3,
+   "stageId": "medusa-2024:beachclub",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "medusa-2024:d3:beachclub:1930:pau-thomas",
+   "artistId": "medusa-2024:pau-thomas",
+   "day": 3,
+   "stageId": "medusa-2024:beachclub",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2024:d3:beachclub:2100:luis-bonias-b2b-juanjo-benaches",
+   "artistId": "medusa-2024:luis-bonias-b2b-juanjo-benaches",
+   "day": 3,
+   "stageId": "medusa-2024:beachclub",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "medusa-2024:d3:beachclub:2230:coqui-selection",
+   "artistId": "medusa-2024:coqui-selection",
+   "day": 3,
+   "stageId": "medusa-2024:beachclub",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d3:beachclub:0000:churu",
+   "artistId": "medusa-2024:churu",
+   "day": 3,
+   "stageId": "medusa-2024:beachclub",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2024:d3:beachclub:0200:alfredo-pareja-b2b-viecente-beleguer",
+   "artistId": "medusa-2024:alfredo-pareja-b2b-viecente-beleguer",
+   "day": 3,
+   "stageId": "medusa-2024:beachclub",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d3:beachclub:0400:carlos-agraz",
+   "artistId": "medusa-2024:carlos-agraz",
+   "day": 3,
+   "stageId": "medusa-2024:beachclub",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:1800:reborn",
+   "artistId": "medusa-2024:reborn",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:1900:javi-boss",
+   "artistId": "medusa-2024:javi-boss",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:2000:evil-activities",
+   "artistId": "medusa-2024:evil-activities",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:2100:ophidian",
+   "artistId": "medusa-2024:ophidian",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:2200:tha-playah",
+   "artistId": "medusa-2024:tha-playah",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:2300:angerfist",
+   "artistId": "medusa-2024:angerfist",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:0000:broken-minds",
+   "artistId": "medusa-2024:broken-minds",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:0100:korsakoff",
+   "artistId": "medusa-2024:korsakoff",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:0200:mad-dog",
+   "artistId": "medusa-2024:mad-dog",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:0300:anime",
+   "artistId": "medusa-2024:anime",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:0400:n-vitral",
+   "artistId": "medusa-2024:n-vitral",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d3:dragon:0500:lil-texas",
+   "artistId": "medusa-2024:lil-texas",
+   "day": 3,
+   "stageId": "medusa-2024:dragon",
+   "start": "05:00",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2024:d3:rainbow:1700:aliseo",
+   "artistId": "medusa-2024:aliseo",
+   "day": 3,
+   "stageId": "medusa-2024:rainbow",
+   "start": "17:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2024:d3:rainbow:2000:ivan-ortiz",
+   "artistId": "medusa-2024:ivan-ortiz",
+   "day": 3,
+   "stageId": "medusa-2024:rainbow",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d3:rainbow:2200:arnny-montana",
+   "artistId": "medusa-2024:arnny-montana",
+   "day": 3,
+   "stageId": "medusa-2024:rainbow",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "medusa-2024:d3:rainbow:2330:j-beren",
+   "artistId": "medusa-2024:j-beren",
+   "day": 3,
+   "stageId": "medusa-2024:rainbow",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2024:d3:rainbow:0100:carlittos",
+   "artistId": "medusa-2024:carlittos",
+   "day": 3,
+   "stageId": "medusa-2024:rainbow",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "medusa-2024:d3:rainbow:0230:alvama-ice",
+   "artistId": "medusa-2024:alvama-ice",
+   "day": 3,
+   "stageId": "medusa-2024:rainbow",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d3:rainbow:0400:michenlo",
+   "artistId": "medusa-2024:michenlo",
+   "day": 3,
+   "stageId": "medusa-2024:rainbow",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2024:d3:warehouse:1900:sebitas",
+   "artistId": "medusa-2024:sebitas",
+   "day": 3,
+   "stageId": "medusa-2024:warehouse",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "medusa-2024:d3:warehouse:2030:xina-mora",
+   "artistId": "medusa-2024:xina-mora",
+   "day": 3,
+   "stageId": "medusa-2024:warehouse",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d3:warehouse:2200:sara-krin",
+   "artistId": "medusa-2024:sara-krin",
+   "day": 3,
+   "stageId": "medusa-2024:warehouse",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "medusa-2024:d3:warehouse:2330:per-pleks",
+   "artistId": "medusa-2024:per-pleks",
+   "day": 3,
+   "stageId": "medusa-2024:warehouse",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2024:d3:warehouse:0100:6ejou",
+   "artistId": "medusa-2024:6ejou",
+   "day": 3,
+   "stageId": "medusa-2024:warehouse",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "medusa-2024:d3:warehouse:0230:luciid",
+   "artistId": "medusa-2024:luciid",
+   "day": 3,
+   "stageId": "medusa-2024:warehouse",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2024:d3:warehouse:0400:stan-christ",
+   "artistId": "medusa-2024:stan-christ",
+   "day": 3,
+   "stageId": "medusa-2024:warehouse",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2024:d3:vertigo:1900:pablo-say",
+   "artistId": "medusa-2024:pablo-say",
+   "day": 3,
+   "stageId": "medusa-2024:vertigo",
+   "start": "19:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2024:d3:vertigo:2200:ramiro-lopez",
+   "artistId": "medusa-2024:ramiro-lopez",
+   "day": 3,
+   "stageId": "medusa-2024:vertigo",
+   "start": "22:00",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2024:d3:vertigo:0100:cristian-varela",
+   "artistId": "medusa-2024:cristian-varela",
+   "day": 3,
+   "stageId": "medusa-2024:vertigo",
+   "start": "01:00",
+   "end": "04:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/medusa-festival-2024",
-   "title": "Medusa Festival 2024 Lineup - Aug 7 - 11, 2024",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/medusa2024/",
+   "title": "Medusa 2024 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2024-08-07",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "ada15c9fae0d07deedac11b04d59049fe015885c6527ff105e2e434eb92a36c4",
-   "bytes": 2799
+   "sha256": "bd987409c78f005b27c7a14a71fa4c4c6f355efc6dac4d2768f4a840b75cc900",
+   "bytes": 7246
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/medusa-festival-2024",
-    "fetchedAt": "2026-12-02",
-    "sha256": "ada15c9fae0d07deedac11b04d59049fe015885c6527ff105e2e434eb92a36c4"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/medusa2024/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "bd987409c78f005b27c7a14a71fa4c4c6f355efc6dac4d2768f4a840b75cc900"
    }
   ]
  }

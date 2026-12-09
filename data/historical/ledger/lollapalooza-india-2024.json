@@ -1,24 +1,27 @@
 {
   "id": "lollapalooza-india-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lollapalooza-india-2024",
-    "title": "Lollapalooza India 2024",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "5ae1817cf715c5bdc7231e6ebce494f27dc35a6cedfded390ab09c950b454d67",
-    "bytes": 1168
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lollaindia24/",
+    "title": "Lollapalooza India 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-01-28",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "63d19d01e1a2990348344b72d2b3e33c24300ff1fcb833826c9cfd2a5ddf882f",
+    "bytes": 4095
   },
   "printed": {
-    "days": {
-      "1": "Jan 27, 2024",
-      "2": "Jan 28, 2024"
-    }
+    "title": "Lollapalooza India 2024",
+    "days": [
+      "Saturday 27th January",
+      "Sunday 28th January"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,17 @@
     "evidence": "https://www.indiatoday.in/entertainment/music/story/review-with-sting-jonas-brothers-the-rose-lollapalooza-2024-was-bigger-better-2494929-2024-01-29",
     "published": "2024-01-29"
   },
-  "note": "JamBase's festival listing, which splits the bill by day but gives no stages, so none are kept; it carries no publication date. It lists 38 acts and leaves out the two shared NEXA showcase slots (Maanuni and Sunep on the Saturday, Heatsink and Brecilla on the Sunday), so the scope is partial. Names are kept as printed, including The Karan Kachan Experience (The Karan Kanchan Experience).",
+  "note": "Only Lollapalooza India 2024 Clashfinder found (list search 'lollapalooza'). 42 sets on 4 stages (Budweiser, Walkers & Co, NEXA, Perry's) on Sat 27 and Sun 28 January; last edited 2024-01-28, during the festival. 24-hour times.",
   "verified": {
-    "billings": 38,
-    "inSourceText": true
+    "billings": 41,
+    "inSourceText": true,
+    "sets": 42
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Budweiser",
+    "Walkers & Co",
+    "NEXA",
+    "Perry's"
+  ],
   "dropped": []
 }

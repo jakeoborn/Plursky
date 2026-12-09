@@ -1,21 +1,24 @@
 {
   "id": "ubbi-dubbi-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "thespacelab.tv",
-    "url": "https://www.thespacelab.tv/spaceLAB/theSHOW/MusicFestivals/Ubbi-Dubbi-2024-Lineup-Tickets-Schedule-Dates.html",
-    "title": "Ubbi Dubbi 2024 | Lineup | Tickets | Schedule | Dates | Map",
-    "publisher": "Spacelab Festival Guide",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ubbi-dubbi-2024",
+    "title": "Ubbi Dubbi 2024 Set Times & Lineup — May 25 - 26, 2024 • Humble",
+    "publisher": "Humble (tryhumble.com festival listing)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "e2ef608be6a1f4638109d88ac02865b82801e0a20a05e6c5a4e5bd48ae47c4f7",
-    "bytes": 2421
+    "sha256": "2d53a3da21729b2481ed02df4ef3920e576c970564ee0d0f89df6d769f34ddb6",
+    "bytes": 22423
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Saturday, May 25",
+      "2": "Sunday, May 26"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -26,11 +29,16 @@
     "evidence": "https://thedailycougar.com/2024/05/30/festival-review-ubbi-dubbi/",
     "published": "2024-05-30"
   },
-  "note": "A festival-guide listing page for Ubbi Dubbi 2024 with the full lineup as one comma list, without days; no publication date. Names are kept as printed, including the guide's spellings Allecvt and Holi; b2b pairings are kept as single billings, as printed.",
+  "note": "Clashfinder ubbidubbi2024 holds only 2 sets, so it was not used. Humble (updated Jul 31, 2026) prints 47 sets with start and end times on 3 stages: Ubbi's Stage, Dubbi's Stage, Zoom Room (Saturday 25, Sunday 22). Saturday closers end at 12:00a, recorded as 00:00 on day 1.",
   "verified": {
-    "billings": 42,
-    "inSourceText": true
+    "billings": 47,
+    "inSourceText": true,
+    "sets": 47
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ubbi's Stage",
+    "Dubbi's Stage",
+    "Zoom Room"
+  ],
   "dropped": []
 }

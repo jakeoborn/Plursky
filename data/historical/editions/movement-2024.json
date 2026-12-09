@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "America/Detroit",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,113 +25,93 @@
  ],
  "stages": [
   {
-   "id": "movement-2024:movement-stage",
-   "name": "Movement Stage"
+   "id": "movement-2024:detroit",
+   "name": "Detroit"
   },
   {
-   "id": "movement-2024:waterfront-stage-presented-by-jars",
-   "name": "Waterfront Stage presented by JARS"
+   "id": "movement-2024:waterfront",
+   "name": "Waterfront"
   },
   {
-   "id": "movement-2024:stargate-stage",
-   "name": "Stargate Stage"
+   "id": "movement-2024:movement",
+   "name": "Movement"
   },
   {
-   "id": "movement-2024:pyramid-stage",
-   "name": "Pyramid Stage"
+   "id": "movement-2024:underground",
+   "name": "Underground"
   },
   {
-   "id": "movement-2024:underground-stage",
-   "name": "Underground Stage"
+   "id": "movement-2024:startgate",
+   "name": "Startgate"
   },
   {
-   "id": "movement-2024:detroit-stage",
-   "name": "Detroit Stage"
+   "id": "movement-2024:pyramid",
+   "name": "Pyramid"
   }
  ],
  "artists": [
   {
-   "id": "movement-2024:dom-dolla",
-   "name": "Dom Dolla",
-   "key": "dom-dolla",
+   "id": "movement-2024:abdouli-issa",
+   "name": "Abdouli Issa",
+   "key": "abdouli-issa",
    "performers": [
-    "dom-dolla"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "abdouli-issa"
    ]
   },
   {
-   "id": "movement-2024:lp-giobbi",
-   "name": "LP Giobbi",
-   "key": "lp-giobbi",
+   "id": "movement-2024:mona-black",
+   "name": "Mona Black",
+   "key": "mona-black",
    "performers": [
-    "lp-giobbi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "mona-black"
    ]
   },
   {
-   "id": "movement-2024:solomun",
-   "name": "Solomun",
-   "key": "solomun",
+   "id": "movement-2024:secrets-live",
+   "name": "Secrets (Live)",
+   "key": "secrets-live",
    "performers": [
-    "solomun"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "secrets-live"
    ]
   },
   {
-   "id": "movement-2024:stacey-hotwaxx-hale",
-   "name": "Stacey Hotwaxx Hale",
-   "key": "stacey-hotwaxx-hale",
+   "id": "movement-2024:jacob-park",
+   "name": "Jacob Park",
+   "key": "jacob-park",
    "performers": [
-    "stacey-hotwaxx-hale"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "jacob-park"
    ]
   },
   {
-   "id": "movement-2024:stacey-pullen",
-   "name": "Stacey Pullen",
-   "key": "stacey-pullen",
+   "id": "movement-2024:tylr",
+   "name": "Tylr_",
+   "key": "tylr",
    "performers": [
-    "stacey-pullen"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "tylr"
    ]
   },
   {
-   "id": "movement-2024:barclay-crenshaw",
-   "name": "Barclay Crenshaw",
-   "key": "barclay-crenshaw",
+   "id": "movement-2024:francois-dillinger",
+   "name": "Francois Dillinger",
+   "key": "francois-dillinger",
    "performers": [
-    "barclay-crenshaw"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+    "francois-dillinger"
+   ]
+  },
+  {
+   "id": "movement-2024:huey-mnemonic",
+   "name": "Huey Mnemonic",
+   "key": "huey-mnemonic",
+   "performers": [
+    "huey-mnemonic"
+   ]
+  },
+  {
+   "id": "movement-2024:dj-3000",
+   "name": "DJ 3000",
+   "key": "dj-3000",
+   "performers": [
+    "dj-3000"
    ]
   },
   {
@@ -140,12 +120,6 @@
    "key": "dj-etta",
    "performers": [
     "dj-etta"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
    ]
   },
   {
@@ -154,40 +128,6 @@
    "key": "dreamcastmoe",
    "performers": [
     "dreamcastmoe"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:jyoty",
-   "name": "Jyoty",
-   "key": "jyoty",
-   "performers": [
-    "jyoty"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:ludacris",
-   "name": "Ludacris",
-   "key": "ludacris",
-   "performers": [
-    "ludacris"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
    ]
   },
   {
@@ -196,12 +136,14 @@
    "key": "major-league-djz",
    "performers": [
     "major-league-djz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+   ]
+  },
+  {
+   "id": "movement-2024:jyoty",
+   "name": "Jyoty",
+   "key": "jyoty",
+   "performers": [
+    "jyoty"
    ]
   },
   {
@@ -210,12 +152,14 @@
    "key": "partiboi69-live",
    "performers": [
     "partiboi69-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+   ]
+  },
+  {
+   "id": "movement-2024:barclay-crenshaw",
+   "name": "Barclay Crenshaw",
+   "key": "barclay-crenshaw",
+   "performers": [
+    "barclay-crenshaw"
    ]
   },
   {
@@ -224,68 +168,102 @@
    "key": "tee-grizzley",
    "performers": [
     "tee-grizzley"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
    ]
   },
   {
-   "id": "movement-2024:acemoma",
-   "name": "AceMoMa",
-   "key": "acemoma",
+   "id": "movement-2024:ludacris",
+   "name": "Ludacris",
+   "key": "ludacris",
    "performers": [
-    "acemoma"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "ludacris"
    ]
   },
   {
-   "id": "movement-2024:channel-tres",
-   "name": "Channel Tres",
-   "key": "channel-tres",
+   "id": "movement-2024:stacey-hotwaxx-hale",
+   "name": "Stacey Hotwaxx Hale",
+   "key": "stacey-hotwaxx-hale",
    "performers": [
-    "channel-tres"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "stacey-hotwaxx-hale"
    ]
   },
   {
-   "id": "movement-2024:jayda-g",
-   "name": "Jayda G",
-   "key": "jayda-g",
+   "id": "movement-2024:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
    "performers": [
-    "jayda-g"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "lp-giobbi"
    ]
   },
   {
-   "id": "movement-2024:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
+   "id": "movement-2024:stacey-pullen",
+   "name": "Stacey Pullen",
+   "key": "stacey-pullen",
    "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "stacey-pullen"
+   ]
+  },
+  {
+   "id": "movement-2024:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ]
+  },
+  {
+   "id": "movement-2024:solomon",
+   "name": "Solomon",
+   "key": "solomon",
+   "performers": [
+    "solomon"
+   ]
+  },
+  {
+   "id": "movement-2024:milan-ariel",
+   "name": "Milan Ariel",
+   "key": "milan-ariel",
+   "performers": [
+    "milan-ariel"
+   ]
+  },
+  {
+   "id": "movement-2024:reference",
+   "name": "Reference",
+   "key": "reference",
+   "performers": [
+    "reference"
+   ]
+  },
+  {
+   "id": "movement-2024:paranoid-london-live",
+   "name": "Paranoid London (Live)",
+   "key": "paranoid-london-live",
+   "performers": [
+    "paranoid-london-live"
+   ]
+  },
+  {
+   "id": "movement-2024:julia-govor",
+   "name": "Julia Govor",
+   "key": "julia-govor",
+   "performers": [
+    "julia-govor"
+   ]
+  },
+  {
+   "id": "movement-2024:colin-benders",
+   "name": "Colin Benders",
+   "key": "colin-benders",
+   "performers": [
+    "colin-benders"
+   ]
+  },
+  {
+   "id": "movement-2024:speedy-j",
+   "name": "Speedy J",
+   "key": "speedy-j",
+   "performers": [
+    "speedy-j"
    ]
   },
   {
@@ -294,12 +272,22 @@
    "key": "rimarkable",
    "performers": [
     "rimarkable"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:stargate-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2024:acemoma",
+   "name": "AceMoMa",
+   "key": "acemoma",
+   "performers": [
+    "acemoma"
+   ]
+  },
+  {
+   "id": "movement-2024:jayda-g",
+   "name": "Jayda G",
+   "key": "jayda-g",
+   "performers": [
+    "jayda-g"
    ]
   },
   {
@@ -308,12 +296,14 @@
    "key": "ryan-elliott",
    "performers": [
     "ryan-elliott"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:stargate-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2024:channel-tres-dj-set",
+   "name": "Channel Tres (DJ Set)",
+   "key": "channel-tres-dj-set",
+   "performers": [
+    "channel-tres-dj-set"
    ]
   },
   {
@@ -322,12 +312,6 @@
    "key": "skream",
    "performers": [
     "skream"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:stargate-stage"
-    }
    ]
   },
   {
@@ -337,40 +321,14 @@
    "performers": [
     "ataxia",
     "mister-joshooa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:pyramid-stage"
-    }
    ]
   },
   {
-   "id": "movement-2024:carl-craig-live",
-   "name": "Carl Craig (Live)",
-   "key": "carl-craig-live",
+   "id": "movement-2024:huneyluv",
+   "name": "Huneyluv",
+   "key": "huneyluv",
    "performers": [
-    "carl-craig-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:dames-brown",
-   "name": "Dames Brown",
-   "key": "dames-brown",
-   "performers": [
-    "dames-brown"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:pyramid-stage"
-    }
+    "huneyluv"
    ]
   },
   {
@@ -379,40 +337,14 @@
    "key": "dj-holographic",
    "performers": [
     "dj-holographic"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:pyramid-stage"
-    }
    ]
   },
   {
-   "id": "movement-2024:floorplan",
-   "name": "Floorplan",
-   "key": "floorplan",
+   "id": "movement-2024:dames-brown",
+   "name": "Dames Brown",
+   "key": "dames-brown",
    "performers": [
-    "floorplan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:honeyluv",
-   "name": "Honeyluv",
-   "key": "honeyluv",
-   "performers": [
-    "honeyluv"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:pyramid-stage"
-    }
+    "dames-brown"
    ]
   },
   {
@@ -421,124 +353,46 @@
    "key": "waajeed",
    "performers": [
     "waajeed"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:pyramid-stage"
-    }
    ]
   },
   {
-   "id": "movement-2024:colin-benders",
-   "name": "Colin Benders",
-   "key": "colin-benders",
+   "id": "movement-2024:floorplan",
+   "name": "Floorplan",
+   "key": "floorplan",
    "performers": [
-    "colin-benders"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:underground-stage"
-    }
+    "floorplan"
    ]
   },
   {
-   "id": "movement-2024:julia-govor",
-   "name": "Julia Govor",
-   "key": "julia-govor",
+   "id": "movement-2024:carl-craig",
+   "name": "Carl Craig",
+   "key": "carl-craig",
    "performers": [
-    "julia-govor"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:underground-stage"
-    }
+    "carl-craig"
    ]
   },
   {
-   "id": "movement-2024:milan-ariel",
-   "name": "Milan Ariel",
-   "key": "milan-ariel",
+   "id": "movement-2024:detroit-bureau-of-sound-live",
+   "name": "Detroit Bureau of Sound (Live)",
+   "key": "detroit-bureau-of-sound-live",
    "performers": [
-    "milan-ariel"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:underground-stage"
-    }
+    "detroit-bureau-of-sound-live"
    ]
   },
   {
-   "id": "movement-2024:paranoid-london-live",
-   "name": "Paranoid London (Live)",
-   "key": "paranoid-london-live",
+   "id": "movement-2024:dream-beach",
+   "name": "dream beach",
+   "key": "dream-beach",
    "performers": [
-    "paranoid-london-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:underground-stage"
-    }
+    "dream-beach"
    ]
   },
   {
-   "id": "movement-2024:reference",
-   "name": "Reference",
-   "key": "reference",
+   "id": "movement-2024:fabiola",
+   "name": "Fabiola",
+   "key": "fabiola",
    "performers": [
-    "reference"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:speedy-j",
-   "name": "Speedy J",
-   "key": "speedy-j",
-   "performers": [
-    "speedy-j"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:aboudi-issa",
-   "name": "Aboudi Issa",
-   "key": "aboudi-issa",
-   "performers": [
-    "aboudi-issa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:dj-3000",
-   "name": "DJ 3000",
-   "key": "dj-3000",
-   "performers": [
-    "dj-3000"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "fabiola"
    ]
   },
   {
@@ -547,208 +401,47 @@
    "key": "dj-psycho",
    "performers": [
     "dj-psycho"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:detroit-stage"
-    }
    ]
   },
   {
-   "id": "movement-2024:francois-dillinger",
-   "name": "Francois Dillinger",
-   "key": "francois-dillinger",
+   "id": "movement-2024:sts-live",
+   "name": "STS (Live)",
+   "key": "sts-live",
    "performers": [
-    "francois-dillinger"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "sts-live"
    ]
   },
   {
-   "id": "movement-2024:huey-mnemonic",
-   "name": "Huey Mnemonic",
-   "key": "huey-mnemonic",
+   "id": "movement-2024:2lanes-live",
+   "name": "2Lanes (Live)",
+   "key": "2lanes-live",
    "performers": [
-    "huey-mnemonic"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "2lanes-live"
    ]
   },
   {
-   "id": "movement-2024:mona-black",
-   "name": "Mona Black",
-   "key": "mona-black",
+   "id": "movement-2024:sheefy-b2b-ak",
+   "name": "Sheefy b2b AK",
+   "key": "sheefy-b2b-ak",
    "performers": [
-    "mona-black"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "sheefy",
+    "ak"
    ]
   },
   {
-   "id": "movement-2024:secrets-live",
-   "name": "Secrets (Live)",
-   "key": "secrets-live",
+   "id": "movement-2024:dj-godfather",
+   "name": "DJ Godfather",
+   "key": "dj-godfather",
    "performers": [
-    "secrets-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "dj-godfather"
    ]
   },
   {
-   "id": "movement-2024:tylr",
-   "name": "Tylr_",
-   "key": "tylr",
+   "id": "movement-2024:k-1",
+   "name": "K-1",
+   "key": "k-1",
    "performers": [
-    "tylr"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2024:detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:adiel",
-   "name": "Adiel",
-   "key": "adiel",
-   "performers": [
-    "adiel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:movement-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:delano-smith",
-   "name": "Delano Smith",
-   "key": "delano-smith",
-   "performers": [
-    "delano-smith"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:movement-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:joseph-capriati",
-   "name": "Joseph Capriati",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:movement-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:nicole-moudaber",
-   "name": "Nicole Moudaber",
-   "key": "nicole-moudaber",
-   "performers": [
-    "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:movement-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
-   "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:movement-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:avalon-emerson",
-   "name": "Avalon Emerson",
-   "key": "avalon-emerson",
-   "performers": [
-    "avalon-emerson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:floating-points",
-   "name": "Floating Points",
-   "key": "floating-points",
-   "performers": [
-    "floating-points"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:james-blake-dj-set",
-   "name": "James Blake (DJ Set)",
-   "key": "james-blake-dj-set",
-   "performers": [
-    "james-blake-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:mount-kimbie",
-   "name": "Mount Kimbie",
-   "key": "mount-kimbie",
-   "performers": [
-    "mount-kimbie"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+    "k-1"
    ]
   },
   {
@@ -757,12 +450,6 @@
    "key": "tammy-lakkis",
    "performers": [
     "tammy-lakkis"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
    ]
   },
   {
@@ -771,251 +458,78 @@
    "key": "tiga",
    "performers": [
     "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
    ]
   },
   {
-   "id": "movement-2024:anane",
-   "name": "Anané",
-   "key": "anane",
+   "id": "movement-2024:avalon-emerson",
+   "name": "Avalon Emerson",
+   "key": "avalon-emerson",
    "performers": [
-    "anane"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "avalon-emerson"
    ]
   },
   {
-   "id": "movement-2024:ladymonix",
-   "name": "Ladymonix",
-   "key": "ladymonix",
+   "id": "movement-2024:floating-points",
+   "name": "Floating Points",
+   "key": "floating-points",
    "performers": [
-    "ladymonix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "floating-points"
    ]
   },
   {
-   "id": "movement-2024:masters-at-work",
-   "name": "Masters at Work",
-   "key": "masters-at-work",
+   "id": "movement-2024:mount-kimbie",
+   "name": "Mount Kimbie",
+   "key": "mount-kimbie",
    "performers": [
-    "masters-at-work"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "mount-kimbie"
    ]
   },
   {
-   "id": "movement-2024:musclecars",
-   "name": "Musclecars",
-   "key": "musclecars",
+   "id": "movement-2024:james-blake-dj-set",
+   "name": "James Blake (DJ Set)",
+   "key": "james-blake-dj-set",
    "performers": [
-    "musclecars"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "james-blake-dj-set"
    ]
   },
   {
-   "id": "movement-2024:ron-trent",
-   "name": "Ron Trent",
-   "key": "ron-trent",
+   "id": "movement-2024:delano-smith",
+   "name": "Delano Smith",
+   "key": "delano-smith",
    "performers": [
-    "ron-trent"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "delano-smith"
    ]
   },
   {
-   "id": "movement-2024:the-blessed-madonna",
-   "name": "The Blessed Madonna",
-   "key": "the-blessed-madonna",
+   "id": "movement-2024:adiel",
+   "name": "Adiel",
+   "key": "adiel",
    "performers": [
-    "the-blessed-madonna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "adiel"
    ]
   },
   {
-   "id": "movement-2024:coco-and-breezy",
-   "name": "Coco & Breezy",
-   "key": "coco-and-breezy",
+   "id": "movement-2024:nicole-moudaber",
+   "name": "Nicole Moudaber",
+   "key": "nicole-moudaber",
    "performers": [
-    "coco-and-breezy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:pyramid-stage"
-    }
+    "nicole-moudaber"
    ]
   },
   {
-   "id": "movement-2024:kevin-saunderson-b2b-idris-elba",
-   "name": "Kevin Saunderson b2b Idris Elba",
-   "key": "kevin-saunderson-b2b-idris-elba",
+   "id": "movement-2024:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
    "performers": [
-    "kevin-saunderson",
-    "idris-elba"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:pyramid-stage"
-    }
+    "joseph-capriati"
    ]
   },
   {
-   "id": "movement-2024:sama-abdulhadi",
-   "name": "Sama’ Abdulhadi",
-   "key": "sama-abdulhadi",
+   "id": "movement-2024:richie-hawtin-dex-efx-x0x",
+   "name": "Richie Hawtin DEX EFX X0X",
+   "key": "richie-hawtin-dex-efx-x0x",
    "performers": [
-    "sama-abdulhadi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:teknono",
-   "name": "TekNoNo",
-   "key": "teknono",
-   "performers": [
-    "teknono"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:the-saunderson-brothers",
-   "name": "The Saunderson Brothers",
-   "key": "the-saunderson-brothers",
-   "performers": [
-    "the-saunderson-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:will-clarke",
-   "name": "Will Clarke",
-   "key": "will-clarke",
-   "performers": [
-    "will-clarke"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:999999999",
-   "name": "999999999",
-   "key": "999999999",
-   "performers": [
-    "999999999"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:ellen-allien",
-   "name": "Ellen Allien",
-   "key": "ellen-allien",
-   "performers": [
-    "ellen-allien"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:fatima-hajji",
-   "name": "Fatima Hajji",
-   "key": "fatima-hajji",
-   "performers": [
-    "fatima-hajji"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:hector-oaks",
-   "name": "Héctor Oaks",
-   "key": "hector-oaks",
-   "performers": [
-    "hector-oaks"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:i-hate-models",
-   "name": "I Hate Models",
-   "key": "i-hate-models",
-   "performers": [
-    "i-hate-models"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:underground-stage"
-    }
+    "richie-hawtin-dex-efx-x0x"
    ]
   },
   {
@@ -1025,293 +539,191 @@
    "performers": [
     "t-linder",
     "dj-seoul"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:underground-stage"
-    }
    ]
   },
   {
-   "id": "movement-2024:2lanes-live",
-   "name": "2Lanes (Live)",
-   "key": "2lanes-live",
+   "id": "movement-2024:hector-oaks",
+   "name": "Hector Oaks",
+   "key": "hector-oaks",
    "performers": [
-    "2lanes-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "hector-oaks"
    ]
   },
   {
-   "id": "movement-2024:detroit-bureau-of-sound",
-   "name": "Detroit Bureau of Sound",
-   "key": "detroit-bureau-of-sound",
+   "id": "movement-2024:fatima-hajji",
+   "name": "Fatima Hajji",
+   "key": "fatima-hajji",
    "performers": [
-    "detroit-bureau-of-sound"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "fatima-hajji"
    ]
   },
   {
-   "id": "movement-2024:dj-godfather",
-   "name": "DJ Godfather",
-   "key": "dj-godfather",
+   "id": "movement-2024:ellen-allien",
+   "name": "Ellen Allien",
+   "key": "ellen-allien",
    "performers": [
-    "dj-godfather"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "ellen-allien"
    ]
   },
   {
-   "id": "movement-2024:dream-beach",
-   "name": "dream beach",
-   "key": "dream-beach",
+   "id": "movement-2024:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
    "performers": [
-    "dream-beach"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "i-hate-models"
    ]
   },
   {
-   "id": "movement-2024:fabiola",
-   "name": "Fabiola",
-   "key": "fabiola",
+   "id": "movement-2024:999999999",
+   "name": "999999999",
+   "key": "999999999",
    "performers": [
-    "fabiola"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "999999999"
    ]
   },
   {
-   "id": "movement-2024:jacob-park",
-   "name": "Jacob Park",
-   "key": "jacob-park",
+   "id": "movement-2024:ladymonix",
+   "name": "Ladymonix",
+   "key": "ladymonix",
    "performers": [
-    "jacob-park"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "ladymonix"
    ]
   },
   {
-   "id": "movement-2024:k-1",
-   "name": "K-1",
-   "key": "k-1",
+   "id": "movement-2024:musclecars",
+   "name": "Musclecars",
+   "key": "musclecars",
    "performers": [
-    "k-1"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "musclecars"
    ]
   },
   {
-   "id": "movement-2024:sheefy-mcfly-b2b-ak",
-   "name": "Sheefy McFly b2b AK",
-   "key": "sheefy-mcfly-b2b-ak",
+   "id": "movement-2024:anane",
+   "name": "Anane",
+   "key": "anane",
    "performers": [
-    "sheefy-mcfly",
-    "ak"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "anane"
    ]
   },
   {
-   "id": "movement-2024:sts-live",
-   "name": "STS (Live)",
-   "key": "sts-live",
+   "id": "movement-2024:ron-trent",
+   "name": "Ron Trent",
+   "key": "ron-trent",
    "performers": [
-    "sts-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "ron-trent"
    ]
   },
   {
-   "id": "movement-2024:borderland-juan-atkins-and-moritz-von-oswald",
-   "name": "Borderland (Juan Atkins & Moritz von Oswald)",
-   "key": "borderland-juan-atkins-and-moritz-von-oswald",
+   "id": "movement-2024:the-blessed-madonna",
+   "name": "The Blessed Madonna",
+   "key": "the-blessed-madonna",
    "performers": [
-    "borderland-juan-atkins-and-moritz-von-oswald"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "the-blessed-madonna"
    ]
   },
   {
-   "id": "movement-2024:fatboy-slim",
-   "name": "Fatboy Slim",
-   "key": "fatboy-slim",
+   "id": "movement-2024:masters-at-work",
+   "name": "Masters At Work",
+   "key": "masters-at-work",
    "performers": [
-    "fatboy-slim"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "masters-at-work"
    ]
   },
   {
-   "id": "movement-2024:jaguar",
-   "name": "Jaguar",
-   "key": "jaguar",
+   "id": "movement-2024:teknono",
+   "name": "TekNoNo",
+   "key": "teknono",
    "performers": [
-    "jaguar"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "teknono"
    ]
   },
   {
-   "id": "movement-2024:patrick-russell",
-   "name": "Patrick Russell",
-   "key": "patrick-russell",
+   "id": "movement-2024:the-saunderson-brothers",
+   "name": "The Saunderson Brothers",
+   "key": "the-saunderson-brothers",
    "performers": [
-    "patrick-russell"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "the-saunderson-brothers"
    ]
   },
   {
-   "id": "movement-2024:seth-troxler",
-   "name": "Seth Troxler",
-   "key": "seth-troxler",
+   "id": "movement-2024:coco-and-breezy",
+   "name": "Coco & Breezy",
+   "key": "coco-and-breezy",
    "performers": [
-    "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:movement-stage"
-    }
+    "coco-and-breezy"
    ]
   },
   {
-   "id": "movement-2024:ant-tc1",
-   "name": "Ant TC1",
-   "key": "ant-tc1",
+   "id": "movement-2024:sama-abdulhadi",
+   "name": "Sama' Abdulhadi",
+   "key": "sama-abdulhadi",
    "performers": [
-    "ant-tc1"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+    "sama-abdulhadi"
    ]
   },
   {
-   "id": "movement-2024:dbridge",
-   "name": "dBridge",
-   "key": "dbridge",
+   "id": "movement-2024:will-clarke",
+   "name": "Will Clarke",
+   "key": "will-clarke",
    "performers": [
-    "dbridge"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+    "will-clarke"
    ]
   },
   {
-   "id": "movement-2024:drs-in-session-ft-dogger",
-   "name": "DRS: In Session ft. Dogger",
-   "key": "drs-in-session-ft-dogger",
+   "id": "movement-2024:kevin-saunderson-b2b-idris-elba",
+   "name": "Kevin Saunderson b2b Idris Elba",
+   "key": "kevin-saunderson-b2b-idris-elba",
    "performers": [
-    "drs-in-session-ft-dogger"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+    "kevin-saunderson",
+    "idris-elba"
    ]
   },
   {
-   "id": "movement-2024:goldie-dj-set-ft-armanni-reign",
-   "name": "Goldie (DJ Set) ft. Armanni Reign",
-   "key": "goldie-dj-set-ft-armanni-reign",
+   "id": "movement-2024:something-blue",
+   "name": "Something Blue",
+   "key": "something-blue",
    "performers": [
-    "goldie-dj-set-ft-armanni-reign"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+    "something-blue"
    ]
   },
   {
-   "id": "movement-2024:goldie-live-band",
-   "name": "Goldie (Live Band)",
-   "key": "goldie-live-band",
+   "id": "movement-2024:drummer-b",
+   "name": "Drummer B",
+   "key": "drummer-b",
    "performers": [
-    "goldie-live-band"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+    "drummer-b"
    ]
   },
   {
-   "id": "movement-2024:ltj-bukem-ft-armanni-reign",
-   "name": "LTJ Bukem ft. Armanni Reign",
-   "key": "ltj-bukem-ft-armanni-reign",
+   "id": "movement-2024:bruce-bailey",
+   "name": "Bruce Bailey",
+   "key": "bruce-bailey",
    "performers": [
-    "ltj-bukem-ft-armanni-reign"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+    "bruce-bailey"
+   ]
+  },
+  {
+   "id": "movement-2024:john-collins",
+   "name": "John Collins",
+   "key": "john-collins",
+   "performers": [
+    "john-collins"
+   ]
+  },
+  {
+   "id": "movement-2024:dj-cent",
+   "name": "DJ Cent",
+   "key": "dj-cent",
+   "performers": [
+    "dj-cent"
+   ]
+  },
+  {
+   "id": "movement-2024:terrence-parker",
+   "name": "Terrence Parker",
+   "key": "terrence-parker",
+   "performers": [
+    "terrence-parker"
    ]
   },
   {
@@ -1320,12 +732,46 @@
    "key": "martyn",
    "performers": [
     "martyn"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+   ]
+  },
+  {
+   "id": "movement-2024:drs-in-session-ft-dogger",
+   "name": "DRS: In Session ft. Dogger",
+   "key": "drs-in-session-ft-dogger",
+   "performers": [
+    "drs-in-session-ft-dogger"
+   ]
+  },
+  {
+   "id": "movement-2024:ant-tc1",
+   "name": "Ant TC1",
+   "key": "ant-tc1",
+   "performers": [
+    "ant-tc1"
+   ]
+  },
+  {
+   "id": "movement-2024:dbridge",
+   "name": "dBridge",
+   "key": "dbridge",
+   "performers": [
+    "dbridge"
+   ]
+  },
+  {
+   "id": "movement-2024:ltj-bukem-ft-armanni-reign",
+   "name": "LTJ Bukem ft. Armanni Reign",
+   "key": "ltj-bukem-ft-armanni-reign",
+   "performers": [
+    "ltj-bukem-ft-armanni-reign"
+   ]
+  },
+  {
+   "id": "movement-2024:goldie-dj-set-ft-armanni-reign",
+   "name": "Goldie (DJ Set) ft. Armanni Reign",
+   "key": "goldie-dj-set-ft-armanni-reign",
+   "performers": [
+    "goldie-dj-set-ft-armanni-reign"
    ]
   },
   {
@@ -1334,12 +780,102 @@
    "key": "special-request",
    "performers": [
     "special-request"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:waterfront-stage-presented-by-jars"
-    }
+   ]
+  },
+  {
+   "id": "movement-2024:goldie-live-band",
+   "name": "Goldie (Live Band)",
+   "key": "goldie-live-band",
+   "performers": [
+    "goldie-live-band"
+   ]
+  },
+  {
+   "id": "movement-2024:patrick-russell",
+   "name": "Patrick Russell",
+   "key": "patrick-russell",
+   "performers": [
+    "patrick-russell"
+   ]
+  },
+  {
+   "id": "movement-2024:borderland-juan-atkins-and-moritza-von-oswald",
+   "name": "Borderland (Juan Atkins & Moritza von Oswald)",
+   "key": "borderland-juan-atkins-and-moritza-von-oswald",
+   "performers": [
+    "borderland-juan-atkins-and-moritza-von-oswald"
+   ]
+  },
+  {
+   "id": "movement-2024:jaguar",
+   "name": "Jaguar",
+   "key": "jaguar",
+   "performers": [
+    "jaguar"
+   ]
+  },
+  {
+   "id": "movement-2024:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ]
+  },
+  {
+   "id": "movement-2024:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ]
+  },
+  {
+   "id": "movement-2024:augustus-williams",
+   "name": "Augustus Williams",
+   "key": "augustus-williams",
+   "performers": [
+    "augustus-williams"
+   ]
+  },
+  {
+   "id": "movement-2024:skin-on-skin",
+   "name": "Skin on Skin",
+   "key": "skin-on-skin",
+   "performers": [
+    "skin-on-skin"
+   ]
+  },
+  {
+   "id": "movement-2024:british-murder-boys",
+   "name": "British Murder Boys",
+   "key": "british-murder-boys",
+   "performers": [
+    "british-murder-boys"
+   ]
+  },
+  {
+   "id": "movement-2024:patrick-mason",
+   "name": "Patrick Mason",
+   "key": "patrick-mason",
+   "performers": [
+    "patrick-mason"
+   ]
+  },
+  {
+   "id": "movement-2024:indira-paganotto",
+   "name": "Indira Paganotto",
+   "key": "indira-paganotto",
+   "performers": [
+    "indira-paganotto"
+   ]
+  },
+  {
+   "id": "movement-2024:ti-es",
+   "name": "ti es",
+   "key": "ti-es",
+   "performers": [
+    "ti-es"
    ]
   },
   {
@@ -1348,12 +884,14 @@
    "key": "azzecca",
    "performers": [
     "azzecca"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:stargate-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2024:hiroko-yamamura",
+   "name": "Hiroko Yamamura",
+   "key": "hiroko-yamamura",
+   "performers": [
+    "hiroko-yamamura"
    ]
   },
   {
@@ -1363,26 +901,6 @@
    "performers": [
     "boys-noize",
     "vtss"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:stargate-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:chris-lake",
-   "name": "Chris Lake",
-   "key": "chris-lake",
-   "performers": [
-    "chris-lake"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:stargate-stage"
-    }
    ]
   },
   {
@@ -1391,40 +909,14 @@
    "key": "gorgon-city",
    "performers": [
     "gorgon-city"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:stargate-stage"
-    }
    ]
   },
   {
-   "id": "movement-2024:hiroko-yamamura",
-   "name": "Hiroko Yamamura",
-   "key": "hiroko-yamamura",
+   "id": "movement-2024:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
    "performers": [
-    "hiroko-yamamura"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:stargate-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:ti-es",
-   "name": "ti es",
-   "key": "ti-es",
-   "performers": [
-    "ti-es"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:stargate-stage"
-    }
+    "chris-lake"
    ]
   },
   {
@@ -1433,69 +925,6 @@
    "key": "dee-diggs",
    "performers": [
     "dee-diggs"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:dj-minx",
-   "name": "DJ Minx",
-   "key": "dj-minx",
-   "performers": [
-    "dj-minx"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:dj-tennis-b2b-gerd-janson",
-   "name": "DJ Tennis b2b Gerd Janson",
-   "key": "dj-tennis-b2b-gerd-janson",
-   "performers": [
-    "dj-tennis",
-    "gerd-janson"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:honey-dijon",
-   "name": "Honey Dijon",
-   "key": "honey-dijon",
-   "performers": [
-    "honey-dijon"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:pyramid-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:horse-meat-disco",
-   "name": "Horse Meat Disco",
-   "key": "horse-meat-disco",
-   "performers": [
-    "horse-meat-disco"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:pyramid-stage"
-    }
    ]
   },
   {
@@ -1505,192 +934,978 @@
    "performers": [
     "tama-sumo",
     "lakuti"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:pyramid-stage"
-    }
    ]
   },
   {
-   "id": "movement-2024:augustus-williams",
-   "name": "Augustus Williams",
-   "key": "augustus-williams",
+   "id": "movement-2024:horse-meat-disco",
+   "name": "Horse Meat Disco",
+   "key": "horse-meat-disco",
    "performers": [
-    "augustus-williams"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:underground-stage"
-    }
+    "horse-meat-disco"
    ]
   },
   {
-   "id": "movement-2024:british-murder-boys",
-   "name": "British Murder Boys",
-   "key": "british-murder-boys",
+   "id": "movement-2024:dj-tennis-b2b-gerd-janson",
+   "name": "DJ Tennis b2b Gerd Janson",
+   "key": "dj-tennis-b2b-gerd-janson",
    "performers": [
-    "british-murder-boys"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:underground-stage"
-    }
+    "dj-tennis",
+    "gerd-janson"
    ]
   },
   {
-   "id": "movement-2024:indira-paganotto",
-   "name": "Indira Paganotto",
-   "key": "indira-paganotto",
+   "id": "movement-2024:dj-minx",
+   "name": "DJ Minx",
+   "key": "dj-minx",
    "performers": [
-    "indira-paganotto"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:underground-stage"
-    }
+    "dj-minx"
    ]
   },
   {
-   "id": "movement-2024:patrick-mason",
-   "name": "Patrick Mason",
-   "key": "patrick-mason",
+   "id": "movement-2024:honey-dijon",
+   "name": "Honey Dijon",
+   "key": "honey-dijon",
    "performers": [
-    "patrick-mason"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:skin-on-skin",
-   "name": "Skin on Skin",
-   "key": "skin-on-skin",
-   "performers": [
-    "skin-on-skin"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:bruce-bailey",
-   "name": "Bruce Bailey",
-   "key": "bruce-bailey",
-   "performers": [
-    "bruce-bailey"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:dj-cent",
-   "name": "Dj Cent",
-   "key": "dj-cent",
-   "performers": [
-    "dj-cent"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:drummer-b",
-   "name": "Drummer B",
-   "key": "drummer-b",
-   "performers": [
-    "drummer-b"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:john-collins",
-   "name": "John Collins",
-   "key": "john-collins",
-   "performers": [
-    "john-collins"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:something-blue",
-   "name": "Something Blue",
-   "key": "something-blue",
-   "performers": [
-    "something-blue"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2024:terrence-parker",
-   "name": "Terrence Parker",
-   "key": "terrence-parker",
-   "performers": [
-    "terrence-parker"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2024:detroit-stage"
-    }
+    "honey-dijon"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "movement-2024:d1:detroit:1400:abdouli-issa",
+   "artistId": "movement-2024:abdouli-issa",
+   "day": 1,
+   "stageId": "movement-2024:detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2024:d1:detroit:1500:mona-black",
+   "artistId": "movement-2024:mona-black",
+   "day": 1,
+   "stageId": "movement-2024:detroit",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2024:d1:detroit:1600:secrets-live",
+   "artistId": "movement-2024:secrets-live",
+   "day": 1,
+   "stageId": "movement-2024:detroit",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2024:d1:detroit:1700:jacob-park",
+   "artistId": "movement-2024:jacob-park",
+   "day": 1,
+   "stageId": "movement-2024:detroit",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2024:d1:detroit:1800:tylr",
+   "artistId": "movement-2024:tylr",
+   "day": 1,
+   "stageId": "movement-2024:detroit",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d1:detroit:1900:francois-dillinger",
+   "artistId": "movement-2024:francois-dillinger",
+   "day": 1,
+   "stageId": "movement-2024:detroit",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d1:detroit:2000:huey-mnemonic",
+   "artistId": "movement-2024:huey-mnemonic",
+   "day": 1,
+   "stageId": "movement-2024:detroit",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2024:d1:detroit:2100:dj-3000",
+   "artistId": "movement-2024:dj-3000",
+   "day": 1,
+   "stageId": "movement-2024:detroit",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2024:d1:waterfront:1500:dj-etta",
+   "artistId": "movement-2024:dj-etta",
+   "day": 1,
+   "stageId": "movement-2024:waterfront",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2024:d1:waterfront:1600:dreamcastmoe",
+   "artistId": "movement-2024:dreamcastmoe",
+   "day": 1,
+   "stageId": "movement-2024:waterfront",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "movement-2024:d1:waterfront:1715:major-league-djz",
+   "artistId": "movement-2024:major-league-djz",
+   "day": 1,
+   "stageId": "movement-2024:waterfront",
+   "start": "17:15",
+   "end": "18:45"
+  },
+  {
+   "id": "movement-2024:d1:waterfront:1845:jyoty",
+   "artistId": "movement-2024:jyoty",
+   "day": 1,
+   "stageId": "movement-2024:waterfront",
+   "start": "18:45",
+   "end": "20:15"
+  },
+  {
+   "id": "movement-2024:d1:waterfront:2015:partiboi69-live",
+   "artistId": "movement-2024:partiboi69-live",
+   "day": 1,
+   "stageId": "movement-2024:waterfront",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "movement-2024:d1:waterfront:2115:barclay-crenshaw",
+   "artistId": "movement-2024:barclay-crenshaw",
+   "day": 1,
+   "stageId": "movement-2024:waterfront",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "movement-2024:d1:waterfront:2220:tee-grizzley",
+   "artistId": "movement-2024:tee-grizzley",
+   "day": 1,
+   "stageId": "movement-2024:waterfront",
+   "start": "22:20",
+   "end": "22:50"
+  },
+  {
+   "id": "movement-2024:d1:waterfront:2300:ludacris",
+   "artistId": "movement-2024:ludacris",
+   "day": 1,
+   "stageId": "movement-2024:waterfront",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d1:movement:1600:stacey-hotwaxx-hale",
+   "artistId": "movement-2024:stacey-hotwaxx-hale",
+   "day": 1,
+   "stageId": "movement-2024:movement",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2024:d1:movement:1730:lp-giobbi",
+   "artistId": "movement-2024:lp-giobbi",
+   "day": 1,
+   "stageId": "movement-2024:movement",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d1:movement:1900:stacey-pullen",
+   "artistId": "movement-2024:stacey-pullen",
+   "day": 1,
+   "stageId": "movement-2024:movement",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2024:d1:movement:2030:dom-dolla",
+   "artistId": "movement-2024:dom-dolla",
+   "day": 1,
+   "stageId": "movement-2024:movement",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2024:d1:movement:2200:solomon",
+   "artistId": "movement-2024:solomon",
+   "day": 1,
+   "stageId": "movement-2024:movement",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d1:underground:1500:milan-ariel",
+   "artistId": "movement-2024:milan-ariel",
+   "day": 1,
+   "stageId": "movement-2024:underground",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2024:d1:underground:1630:reference",
+   "artistId": "movement-2024:reference",
+   "day": 1,
+   "stageId": "movement-2024:underground",
+   "start": "16:30",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2024:d1:underground:1830:paranoid-london-live",
+   "artistId": "movement-2024:paranoid-london-live",
+   "day": 1,
+   "stageId": "movement-2024:underground",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2024:d1:underground:1930:julia-govor",
+   "artistId": "movement-2024:julia-govor",
+   "day": 1,
+   "stageId": "movement-2024:underground",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2024:d1:underground:2100:colin-benders",
+   "artistId": "movement-2024:colin-benders",
+   "day": 1,
+   "stageId": "movement-2024:underground",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2024:d1:underground:2230:speedy-j",
+   "artistId": "movement-2024:speedy-j",
+   "day": 1,
+   "stageId": "movement-2024:underground",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d1:startgate:1400:rimarkable",
+   "artistId": "movement-2024:rimarkable",
+   "day": 1,
+   "stageId": "movement-2024:startgate",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2024:d1:startgate:1530:acemoma",
+   "artistId": "movement-2024:acemoma",
+   "day": 1,
+   "stageId": "movement-2024:startgate",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2024:d1:startgate:1700:jayda-g",
+   "artistId": "movement-2024:jayda-g",
+   "day": 1,
+   "stageId": "movement-2024:startgate",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2024:d1:startgate:1830:ryan-elliott",
+   "artistId": "movement-2024:ryan-elliott",
+   "day": 1,
+   "stageId": "movement-2024:startgate",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d1:startgate:2000:channel-tres-dj-set",
+   "artistId": "movement-2024:channel-tres-dj-set",
+   "day": 1,
+   "stageId": "movement-2024:startgate",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2024:d1:startgate:2100:skream",
+   "artistId": "movement-2024:skream",
+   "day": 1,
+   "stageId": "movement-2024:startgate",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2024:d1:pyramid:1400:ataxia-b2b-mister-joshooa",
+   "artistId": "movement-2024:ataxia-b2b-mister-joshooa",
+   "day": 1,
+   "stageId": "movement-2024:pyramid",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2024:d1:pyramid:1600:huneyluv",
+   "artistId": "movement-2024:huneyluv",
+   "day": 1,
+   "stageId": "movement-2024:pyramid",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2024:d1:pyramid:1730:dj-holographic",
+   "artistId": "movement-2024:dj-holographic",
+   "day": 1,
+   "stageId": "movement-2024:pyramid",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d1:pyramid:1900:dames-brown",
+   "artistId": "movement-2024:dames-brown",
+   "day": 1,
+   "stageId": "movement-2024:pyramid",
+   "start": "19:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2024:d1:pyramid:1930:waajeed",
+   "artistId": "movement-2024:waajeed",
+   "day": 1,
+   "stageId": "movement-2024:pyramid",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2024:d1:pyramid:2100:floorplan",
+   "artistId": "movement-2024:floorplan",
+   "day": 1,
+   "stageId": "movement-2024:pyramid",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2024:d1:pyramid:2230:carl-craig",
+   "artistId": "movement-2024:carl-craig",
+   "day": 1,
+   "stageId": "movement-2024:pyramid",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:1400:detroit-bureau-of-sound-live",
+   "artistId": "movement-2024:detroit-bureau-of-sound-live",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:1500:dream-beach",
+   "artistId": "movement-2024:dream-beach",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:1600:fabiola",
+   "artistId": "movement-2024:fabiola",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:1700:dj-psycho",
+   "artistId": "movement-2024:dj-psycho",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:1800:sts-live",
+   "artistId": "movement-2024:sts-live",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:1900:2lanes-live",
+   "artistId": "movement-2024:2lanes-live",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:2000:sheefy-b2b-ak",
+   "artistId": "movement-2024:sheefy-b2b-ak",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:2100:dj-godfather",
+   "artistId": "movement-2024:dj-godfather",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2024:d2:detroit:2200:k-1",
+   "artistId": "movement-2024:k-1",
+   "day": 2,
+   "stageId": "movement-2024:detroit",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2024:d2:waterfront:1500:tammy-lakkis",
+   "artistId": "movement-2024:tammy-lakkis",
+   "day": 2,
+   "stageId": "movement-2024:waterfront",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2024:d2:waterfront:1700:tiga",
+   "artistId": "movement-2024:tiga",
+   "day": 2,
+   "stageId": "movement-2024:waterfront",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2024:d2:waterfront:1830:avalon-emerson",
+   "artistId": "movement-2024:avalon-emerson",
+   "day": 2,
+   "stageId": "movement-2024:waterfront",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d2:waterfront:2000:floating-points",
+   "artistId": "movement-2024:floating-points",
+   "day": 2,
+   "stageId": "movement-2024:waterfront",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2024:d2:waterfront:2130:mount-kimbie",
+   "artistId": "movement-2024:mount-kimbie",
+   "day": 2,
+   "stageId": "movement-2024:waterfront",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2024:d2:waterfront:2230:james-blake-dj-set",
+   "artistId": "movement-2024:james-blake-dj-set",
+   "day": 2,
+   "stageId": "movement-2024:waterfront",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d2:movement:1600:delano-smith",
+   "artistId": "movement-2024:delano-smith",
+   "day": 2,
+   "stageId": "movement-2024:movement",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2024:d2:movement:1730:adiel",
+   "artistId": "movement-2024:adiel",
+   "day": 2,
+   "stageId": "movement-2024:movement",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d2:movement:1900:nicole-moudaber",
+   "artistId": "movement-2024:nicole-moudaber",
+   "day": 2,
+   "stageId": "movement-2024:movement",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2024:d2:movement:2030:joseph-capriati",
+   "artistId": "movement-2024:joseph-capriati",
+   "day": 2,
+   "stageId": "movement-2024:movement",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2024:d2:movement:2200:richie-hawtin-dex-efx-x0x",
+   "artistId": "movement-2024:richie-hawtin-dex-efx-x0x",
+   "day": 2,
+   "stageId": "movement-2024:movement",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d2:underground:1500:t-linder-b2b-dj-seoul",
+   "artistId": "movement-2024:t-linder-b2b-dj-seoul",
+   "day": 2,
+   "stageId": "movement-2024:underground",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2024:d2:underground:1630:hector-oaks",
+   "artistId": "movement-2024:hector-oaks",
+   "day": 2,
+   "stageId": "movement-2024:underground",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2024:d2:underground:1800:fatima-hajji",
+   "artistId": "movement-2024:fatima-hajji",
+   "day": 2,
+   "stageId": "movement-2024:underground",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2024:d2:underground:1930:ellen-allien",
+   "artistId": "movement-2024:ellen-allien",
+   "day": 2,
+   "stageId": "movement-2024:underground",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2024:d2:underground:2100:i-hate-models",
+   "artistId": "movement-2024:i-hate-models",
+   "day": 2,
+   "stageId": "movement-2024:underground",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2024:d2:underground:2230:999999999",
+   "artistId": "movement-2024:999999999",
+   "day": 2,
+   "stageId": "movement-2024:underground",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d2:startgate:1400:ladymonix",
+   "artistId": "movement-2024:ladymonix",
+   "day": 2,
+   "stageId": "movement-2024:startgate",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2024:d2:startgate:1600:musclecars",
+   "artistId": "movement-2024:musclecars",
+   "day": 2,
+   "stageId": "movement-2024:startgate",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2024:d2:startgate:1730:anane",
+   "artistId": "movement-2024:anane",
+   "day": 2,
+   "stageId": "movement-2024:startgate",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d2:startgate:1900:ron-trent",
+   "artistId": "movement-2024:ron-trent",
+   "day": 2,
+   "stageId": "movement-2024:startgate",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2024:d2:startgate:2030:the-blessed-madonna",
+   "artistId": "movement-2024:the-blessed-madonna",
+   "day": 2,
+   "stageId": "movement-2024:startgate",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2024:d2:startgate:2200:masters-at-work",
+   "artistId": "movement-2024:masters-at-work",
+   "day": 2,
+   "stageId": "movement-2024:startgate",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d2:pyramid:1400:teknono",
+   "artistId": "movement-2024:teknono",
+   "day": 2,
+   "stageId": "movement-2024:pyramid",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2024:d2:pyramid:1530:the-saunderson-brothers",
+   "artistId": "movement-2024:the-saunderson-brothers",
+   "day": 2,
+   "stageId": "movement-2024:pyramid",
+   "start": "15:30",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2024:d2:pyramid:1730:coco-and-breezy",
+   "artistId": "movement-2024:coco-and-breezy",
+   "day": 2,
+   "stageId": "movement-2024:pyramid",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d2:pyramid:1900:sama-abdulhadi",
+   "artistId": "movement-2024:sama-abdulhadi",
+   "day": 2,
+   "stageId": "movement-2024:pyramid",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2024:d2:pyramid:2030:will-clarke",
+   "artistId": "movement-2024:will-clarke",
+   "day": 2,
+   "stageId": "movement-2024:pyramid",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2024:d2:pyramid:2200:kevin-saunderson-b2b-idris-elba",
+   "artistId": "movement-2024:kevin-saunderson-b2b-idris-elba",
+   "day": 2,
+   "stageId": "movement-2024:pyramid",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2024:d3:detroit:1400:something-blue",
+   "artistId": "movement-2024:something-blue",
+   "day": 3,
+   "stageId": "movement-2024:detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2024:d3:detroit:1500:drummer-b",
+   "artistId": "movement-2024:drummer-b",
+   "day": 3,
+   "stageId": "movement-2024:detroit",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2024:d3:detroit:1600:bruce-bailey",
+   "artistId": "movement-2024:bruce-bailey",
+   "day": 3,
+   "stageId": "movement-2024:detroit",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2024:d3:detroit:1730:john-collins",
+   "artistId": "movement-2024:john-collins",
+   "day": 3,
+   "stageId": "movement-2024:detroit",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d3:detroit:1900:dj-cent",
+   "artistId": "movement-2024:dj-cent",
+   "day": 3,
+   "stageId": "movement-2024:detroit",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2024:d3:detroit:2030:terrence-parker",
+   "artistId": "movement-2024:terrence-parker",
+   "day": 3,
+   "stageId": "movement-2024:detroit",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2024:d3:waterfront:1500:martyn",
+   "artistId": "movement-2024:martyn",
+   "day": 3,
+   "stageId": "movement-2024:waterfront",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2024:d3:waterfront:1600:drs-in-session-ft-dogger",
+   "artistId": "movement-2024:drs-in-session-ft-dogger",
+   "day": 3,
+   "stageId": "movement-2024:waterfront",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2024:d3:waterfront:1700:ant-tc1",
+   "artistId": "movement-2024:ant-tc1",
+   "day": 3,
+   "stageId": "movement-2024:waterfront",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2024:d3:waterfront:1800:dbridge",
+   "artistId": "movement-2024:dbridge",
+   "day": 3,
+   "stageId": "movement-2024:waterfront",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2024:d3:waterfront:1900:ltj-bukem-ft-armanni-reign",
+   "artistId": "movement-2024:ltj-bukem-ft-armanni-reign",
+   "day": 3,
+   "stageId": "movement-2024:waterfront",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d3:waterfront:2000:goldie-dj-set-ft-armanni-reign",
+   "artistId": "movement-2024:goldie-dj-set-ft-armanni-reign",
+   "day": 3,
+   "stageId": "movement-2024:waterfront",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2024:d3:waterfront:2100:special-request",
+   "artistId": "movement-2024:special-request",
+   "day": 3,
+   "stageId": "movement-2024:waterfront",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2024:d3:waterfront:2215:goldie-live-band",
+   "artistId": "movement-2024:goldie-live-band",
+   "day": 3,
+   "stageId": "movement-2024:waterfront",
+   "start": "22:15",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2024:d3:movement:1600:patrick-russell",
+   "artistId": "movement-2024:patrick-russell",
+   "day": 3,
+   "stageId": "movement-2024:movement",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2024:d3:movement:1730:borderland-juan-atkins-and-moritza-von-oswald",
+   "artistId": "movement-2024:borderland-juan-atkins-and-moritza-von-oswald",
+   "day": 3,
+   "stageId": "movement-2024:movement",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2024:d3:movement:1830:jaguar",
+   "artistId": "movement-2024:jaguar",
+   "day": 3,
+   "stageId": "movement-2024:movement",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d3:movement:2000:seth-troxler",
+   "artistId": "movement-2024:seth-troxler",
+   "day": 3,
+   "stageId": "movement-2024:movement",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2024:d3:movement:2130:fatboy-slim",
+   "artistId": "movement-2024:fatboy-slim",
+   "day": 3,
+   "stageId": "movement-2024:movement",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2024:d3:underground:1500:augustus-williams",
+   "artistId": "movement-2024:augustus-williams",
+   "day": 3,
+   "stageId": "movement-2024:underground",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2024:d3:underground:1700:skin-on-skin",
+   "artistId": "movement-2024:skin-on-skin",
+   "day": 3,
+   "stageId": "movement-2024:underground",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2024:d3:underground:1830:british-murder-boys",
+   "artistId": "movement-2024:british-murder-boys",
+   "day": 3,
+   "stageId": "movement-2024:underground",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d3:underground:2000:patrick-mason",
+   "artistId": "movement-2024:patrick-mason",
+   "day": 3,
+   "stageId": "movement-2024:underground",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2024:d3:underground:2130:indira-paganotto",
+   "artistId": "movement-2024:indira-paganotto",
+   "day": 3,
+   "stageId": "movement-2024:underground",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2024:d3:startgate:1400:ti-es",
+   "artistId": "movement-2024:ti-es",
+   "day": 3,
+   "stageId": "movement-2024:startgate",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2024:d3:startgate:1530:azzecca",
+   "artistId": "movement-2024:azzecca",
+   "day": 3,
+   "stageId": "movement-2024:startgate",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2024:d3:startgate:1700:hiroko-yamamura",
+   "artistId": "movement-2024:hiroko-yamamura",
+   "day": 3,
+   "stageId": "movement-2024:startgate",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2024:d3:startgate:1830:boys-noize-b2b-vtss",
+   "artistId": "movement-2024:boys-noize-b2b-vtss",
+   "day": 3,
+   "stageId": "movement-2024:startgate",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d3:startgate:2000:gorgon-city",
+   "artistId": "movement-2024:gorgon-city",
+   "day": 3,
+   "stageId": "movement-2024:startgate",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2024:d3:startgate:2130:chris-lake",
+   "artistId": "movement-2024:chris-lake",
+   "day": 3,
+   "stageId": "movement-2024:startgate",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2024:d3:pyramid:1400:dee-diggs",
+   "artistId": "movement-2024:dee-diggs",
+   "day": 3,
+   "stageId": "movement-2024:pyramid",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2024:d3:pyramid:1530:tama-sumo-b2b-lakuti",
+   "artistId": "movement-2024:tama-sumo-b2b-lakuti",
+   "day": 3,
+   "stageId": "movement-2024:pyramid",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2024:d3:pyramid:1700:horse-meat-disco",
+   "artistId": "movement-2024:horse-meat-disco",
+   "day": 3,
+   "stageId": "movement-2024:pyramid",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2024:d3:pyramid:1830:dj-tennis-b2b-gerd-janson",
+   "artistId": "movement-2024:dj-tennis-b2b-gerd-janson",
+   "day": 3,
+   "stageId": "movement-2024:pyramid",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2024:d3:pyramid:2000:dj-minx",
+   "artistId": "movement-2024:dj-minx",
+   "day": 3,
+   "stageId": "movement-2024:pyramid",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2024:d3:pyramid:2130:honey-dijon",
+   "artistId": "movement-2024:honey-dijon",
+   "day": 3,
+   "stageId": "movement-2024:pyramid",
+   "start": "21:30",
+   "end": "23:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "5mag.net",
-   "url": "https://5mag.net/news/movement-2024-full-stages-daily-line-up-schedules-live-acts-dj-times/",
-   "title": "Movement 2024: Full Stages and Daily Line-Ups",
-   "publisher": "5 Magazine",
-   "published": "2024-04-17",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/movementdetroit2024/",
+   "title": "Movement 2024 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2024-05-16",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "a3631be70cfed18c1e6d86ca5b2d9b2822ddd9b26e092ff3672a06013bbf3f5e",
-   "bytes": 3438
+   "sha256": "da0455741a3db57bfc39b7e9fed8eb3f963e03d1a2cd8fd9fdc811da3f1c92d1",
+   "bytes": 6762
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://5mag.net/news/movement-2024-full-stages-daily-line-up-schedules-live-acts-dj-times/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "a3631be70cfed18c1e6d86ca5b2d9b2822ddd9b26e092ff3672a06013bbf3f5e"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/movementdetroit2024/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "da0455741a3db57bfc39b7e9fed8eb3f963e03d1a2cd8fd9fdc811da3f1c92d1"
    }
   ]
  }

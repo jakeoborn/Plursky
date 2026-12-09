@@ -1,31 +1,31 @@
 {
   "id": "summerfest-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "milwaukeerecord.com",
-    "url": "https://milwaukeerecord.com/music/hey-heres-the-2024-summerfest-lineup/",
-    "title": "Hey! Here’s the 2024 Summerfest lineup!",
-    "publisher": "Milwaukee Record",
-    "published": "2024-03-21",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "milwaukeemag.com",
+    "url": "https://www.milwaukeemag.com/summerfest-lineup-2024/",
+    "title": "Summerfest Lineup 2024: Dates, Times and Stages for Each Act",
+    "publisher": "Milwaukee Magazine",
+    "published": "2024-06-17",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "cca9a5e817080cfa2fa81deb84dbc4b9b6832f8783e6cb9c66ac0028447ca473",
-    "bytes": 14606
+    "sha256": "ab810639d874f720e63e727744b29c8421f280df51551e783236cc036013186a",
+    "bytes": 46547
   },
   "printed": {
     "days": {
-      "1": "THURSDAY, JUNE 20",
-      "2": "FRIDAY, JUNE 21",
-      "3": "SATURDAY, JUNE 22",
-      "4": "THURSDAY, JUNE 27",
-      "5": "FRIDAY, JUNE 28",
-      "6": "SATURDAY, JUNE 29",
-      "7": "THURSDAY, JULY 4",
-      "8": "FRIDAY, JULY 5",
-      "9": "SATURDAY, JULY 6"
+      "1": "June 20",
+      "2": "June 21",
+      "3": "June 22",
+      "4": "June 27",
+      "5": "June 28",
+      "6": "June 29",
+      "7": "July 4",
+      "8": "July 5",
+      "9": "July 6"
     }
   },
   "datesFrom": {
@@ -37,23 +37,28 @@
     "evidence": "https://s3.summerfest.com/assets/files/2024/schedules/sf24-dailyschedulegraphics-final-060424-weekend1-thursday.jpg",
     "published": ""
   },
-  "note": "The stage-by-stage schedule printed on 21 March 2024, set times not kept; later changes are not shown. Left out as not named music acts: a dance showcase, a Simon Says show and the unnamed Rockonsin contest slots. Tags after an act's name (\"Formerly Of Boston\", \"A Led Zeppelin Tribute\") are dropped; amphitheater bills are split into their acts; the one \"ULINE WAREHOUSE\" heading on 22 June is filed under ULINE WAREHOUSE STAGE.",
+  "note": "331 sets over all 9 festival dates (28-43 a day), start times only (end blank). Published 2024-06-17, three days before the festival, so later changes are missing. Stage names kept as printed, including variants: UScellular Stage (1), Uscellular Connection Stage (1), Briggs & Stratton, Big Backyard (1); 10 real stages. Section headings (American Family Insurance Amphitheater, Festival Stage Headliners) are not sets. No Clashfinder found for Summerfest 2024. Day numbers count the edition's nine festival days (not calendar days since the first).",
+  "stageSpellings": {
+    "Briggs & Stratton, Big Backyard": "Briggs & Stratton Big Backyard",
+    "Uscellular Connection Stage": "UScellular Connection Stage",
+    "UScellular Stage": "UScellular Connection Stage"
+  },
   "verified": {
-    "billings": 425,
-    "inSourceText": true
+    "billings": 306,
+    "inSourceText": true,
+    "sets": 331
   },
   "stageOrder": [
-    "AMERICAN FAMILY INSURANCE AMPHITHEATER",
-    "BMO PAVILION",
-    "MILLER LITE OASIS STAGE",
-    "AURORA PAVILION",
-    "BRIGGS & STRATTON BIG BACKYARD",
-    "GENERAC POWER STAGE",
-    "ULINE WAREHOUSE STAGE",
-    "USCELLULAR CONNECTION STAGE",
-    "JOHNSONVILLE SUMMERVILLE",
-    "AMERICAN FAMILY INSURANCE HOUSE STAGE",
-    "SOUTH PARTY PAVILION"
+    "American Family Insurance Amphitheater",
+    "American Family Insurance House Stage",
+    "Aurora Pavilion",
+    "Uline Warehouse Stage",
+    "Briggs & Stratton Big Backyard",
+    "Generac Power Stage",
+    "UScellular Connection Stage",
+    "BMO Pavilion",
+    "Miller Lite Oasis Stage",
+    "Johnsonville Summerville"
   ],
   "dropped": []
 }

@@ -140,7 +140,7 @@
     "year": 2024,
     "timezone": "America/Argentina/Buenos_Aires",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-03-15",
@@ -154,7 +154,13 @@
         "2024-03-17",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Escenario Kidzapalooza"
+      ],
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    }
   },
   "lollapalooza-argentina-2025": {
     "festivalId": "lollapalooza-argentina",

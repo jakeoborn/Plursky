@@ -1,29 +1,32 @@
 {
   "id": "tomorrowland-winter-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/tomorrowland-winter-fest-2024",
-    "title": "Tomorrowland Winter 2024 Lineup - Mar 16 - 23, 2024",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tomorrowlandwinter2024/",
+    "title": "Tomorrowland Winter 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-03-14",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "8d10b3a2338eea1a5d09cd884a9c99e31f03b09fef7861b9a3c37f768fef2e17",
-    "bytes": 2114
+    "sha256": "13e3a26f48828afd4b0ddf0eb44b484b2c2a71ef881385b71ef4a2e4914b138a",
+    "bytes": 9745
   },
   "printed": {
-    "days": {
-      "1": "Mar 16, 2024",
-      "2": "Mar 17, 2024",
-      "3": "Mar 18, 2024",
-      "4": "Mar 19, 2024",
-      "5": "Mar 20, 2024",
-      "6": "Mar 21, 2024",
-      "7": "Mar 22, 2024"
-    }
+    "title": "Tomorrowland Winter 2024",
+    "days": [
+      "Tuesday 19th March",
+      "Wednesday 20th March",
+      "Thursday 21st March",
+      "Friday 22nd March",
+      "Saturday 16th March",
+      "Sunday 17th March",
+      "Monday 18th March"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,14 +37,36 @@
     "evidence": "https://press.winter.tomorrowland.com/relive-the-magic-of-tomorrowland-winter-2024",
     "published": "2024-03-25"
   },
-  "note": "JamBase's festival listing page, which prints the lineup date by date for 16 to 22 March; it lists nothing for the closing day, 23 March, and b2b pairings are shown as separate names. The page carries no publication date.",
+  "note": "207 sets on 10 stages, all 7 days Sat 16 - Fri 22 Mar (20-39 a day). Edit date 2024-03-14 is two days before the festival. Only 2024 version found.",
   "emptyDays": [
     "2024-03-23"
   ],
+  "excluded": [
+    {
+      "day": 6,
+      "stage": "Core",
+      "start": "23:30",
+      "end": "01:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    }
+  ],
   "verified": {
-    "billings": 79,
-    "inSourceText": true
+    "billings": 145,
+    "inSourceText": true,
+    "sets": 206
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Mainstage",
+    "Cage",
+    "Core",
+    "Moosebar",
+    "Crystal Garden",
+    "Frozen Lotus",
+    "Reflection of Love",
+    "Friends of Tomorrowland",
+    "L'Aventure",
+    "Top of the Mountain"
+  ],
   "dropped": []
 }

@@ -1,24 +1,24 @@
 {
   "id": "bass-canyon-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/bass-canyon-2024",
-    "title": "Bass Canyon 2024 Lineup - Aug 16 - 18, 2024",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bass-canyon-2024",
+    "title": "Bass Canyon 2024 Set Times & Lineup — August 16 - 18, 2024 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "db1c086b84a3f15aaeafc7c24ba82a503dfcef604754da07d43f580b00ad30e1",
-    "bytes": 1623
+    "sha256": "1673ad19915449dd3f3acda7860f245eb44258ee7aa30e57d51eb20ee86ec895",
+    "bytes": 41258
   },
   "printed": {
     "days": {
-      "1": "Aug 16, 2024",
-      "2": "Aug 17, 2024",
-      "3": "Aug 18, 2024"
+      "1": "Friday, August 16",
+      "2": "Saturday, August 17",
+      "3": "Sunday, August 18"
     }
   },
   "datesFrom": {
@@ -30,7 +30,7 @@
     "evidence": "https://www.fox13seattle.com/news/thunderstorm-bass-canyon-day-two-canceled",
     "published": "2024-08-19"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date. The Saturday (Aug 17) was called off for a thunderstorm, so its acts are left out.",
+  "note": "92 sets on 3 stages (Canyon Stage, Hilltop Stage, Starlight Stage), Fri 16 (32), Sat 17 (32), Sun 18 Aug (28). CHECK DATES: the dates on record were 2024-08-16 and 2024-08-18 only, but the festival ran three days, 16-18 Aug; rows number days by calendar from 16 Aug (1 = Fri 16, 2 = Sat 17, 3 = Sun 18), so the edition record probably needs 2024-08-17 added. No Bass Canyon 2024 Clashfinder found. Other source seen: festivaldust.com Bass Canyon 2024 set-times page (not fetched). The site redirected to ?day=2024-08-16; url recorded without it.",
   "cancelledDays": [
     {
       "date": "2024-08-17",
@@ -46,13 +46,18 @@
         "fetchedAt": "2026-12-02",
         "sha256": "83990fb27ef408891f189df4e7add66e71eb89c8692e4141f817ce2b5c36de58"
       },
-      "dropped": 35
+      "dropped": 32
     }
   ],
   "verified": {
-    "billings": 62,
-    "inSourceText": true
+    "billings": 60,
+    "inSourceText": true,
+    "sets": 60
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Canyon Stage",
+    "Hilltop Stage",
+    "Starlight Stage"
+  ],
   "dropped": []
 }

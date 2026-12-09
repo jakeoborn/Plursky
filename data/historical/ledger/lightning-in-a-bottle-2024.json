@@ -1,22 +1,36 @@
 {
   "id": "lightning-in-a-bottle-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "variety.com",
-    "url": "https://variety.com/2024/music/news/lightning-in-a-bottle-2024-lineup-labrinth-james-blake-1235879740/",
-    "title": "Lightning in a Bottle Festival 2024: James Blake, M.I.A., Labrinth, Bomba Estéreo and More",
-    "publisher": "Variety",
-    "published": "2024-01-22",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lib2024/",
+    "title": "Lightning in a Bottle 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-05-16",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "20ddc464753c4f5d1f9b29cdbf15c24716b6bdff60c084442b285cd216e34e07",
-    "bytes": 2163
+    "sha256": "93de178a71824aeb81fe88ef13ffab162223eb5248759971677735c6601cba97",
+    "bytes": 10148
   },
   "printed": {
-    "days": null
+    "title": "Lightning in a Bottle 2024",
+    "days": [
+      "Friday 24th May",
+      "Saturday 25th May",
+      "Sunday 26th May",
+      "Thursday 23rd May",
+      "Wednesday 22nd May"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "913e0fb3bc8bcb3e9fc0a591a157afe982ebf4bc7ba82a47a816eabd5c577ef1",
+      "sets": 276,
+      "pageOffset": -25200
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +41,24 @@
     "evidence": "https://www.edmtunes.com/2024/05/31/event-review-lightning-in-a-bottle-2024/",
     "published": "2024-05-31"
   },
-  "note": "The complete music lineup as announced on 22 January 2024, with no days; the community stages announced later and any later changes are not shown. Names are kept as printed (the article spells Barclay Crenshaw as \"Barclay Cresnshaw\" in its list).",
+  "note": "276 sets on 8 stages (Lightning, Thunder, Woogie, The Junkyard, The Stacks, Grand Artique, Crossroads, Lighthouse) over Wed 22 to Sun 26 May; Mon 27 May (departure) has no sets. Last edited 2024-05-16, before the festival. 12-hour view with no am/pm in the text (source.html saved; its data-start-time and data-end-time attributes carry epoch milliseconds). Other versions: lightninginabottle2024 (260 sets, same 8 stages, Thu to Sun only, no Wednesday, edited 2024-05-16 22:30, 24-hour times) has fewer sets and days; lib2024etc is workshops and talks, not music.",
+  "emptyDays": [
+    "2024-05-27"
+  ],
   "verified": {
-    "billings": 70,
-    "inSourceText": true
+    "billings": 249,
+    "inSourceText": true,
+    "sets": 276
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Lightning",
+    "Thunder",
+    "Woogie",
+    "The Junkyard",
+    "The Stacks",
+    "Grand Artique",
+    "Crossroads",
+    "Lighthouse"
+  ],
   "dropped": []
 }

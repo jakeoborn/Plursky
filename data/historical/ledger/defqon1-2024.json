@@ -1,27 +1,29 @@
 {
   "id": "defqon1-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "hardstyle.com",
-    "url": "https://hardstyle.com/en/news/defqon-1-line-up-2024",
-    "title": "This is the full Defqon.1 weekend line-up",
-    "publisher": "Hardstyle.com",
-    "published": "2024-03-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dq24/",
+    "title": "Defqon.1 Festival 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-06-27",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "92c3081e4bd1a9aec06512ce0e1ffbfb00c6c20f620b1bf9fe0d48c518c8b15a",
-    "bytes": 10358
+    "sha256": "b5eb97a774c8f63ffa2f3d47f17634ca2b6b744342c07ad71ce41b3a69ee49ef",
+    "bytes": 20061
   },
   "printed": {
-    "days": {
-      "1": "THURSDAY - THE GATHERING",
-      "2": "FRESH FRIDAY",
-      "3": "SATURDAY",
-      "4": "SUNDAY FUNDAY"
-    }
+    "title": "Defqon.1 Festival 2024",
+    "days": [
+      "Thursday 27th June",
+      "Friday 28th June",
+      "Saturday 29th June",
+      "Sunday 30th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,25 +34,64 @@
     "evidence": "https://www.omroepflevoland.nl/nieuws/386541/klachten-over-geluidsoverlast-door-dreunend-defqon-1-meer-dan-verdubbeld",
     "published": "2024-07-02"
   },
-  "note": "The full lineup per day and stage as announced on 28 March 2024; later changes are not shown, and the stage hosts printed last on each line, the Warrior Workout and an unnamed 'more to be announced' slot are left out.",
+  "note": "463 sets, Thu 27 - Sun 30 Jun (Thu 45, Fri 147, Sat 151, Sun 120). Stage headings include each day's host or theme, so about 20 physical areas (RED, BLUE, BLACK, UV, MAGENTA, YELLOW, INDIGO, GOLD, PURPLE, SILVER, WHITE, ORANGE, GREEN, STAMPKROEG, THE WASTED LANDS, CLUB MPH, FUIFKAR, night parties, Pirate Radio) appear as 49 stage headings; a script must merge them by colour/area. Edit 2024-06-27, the first festival day. Other versions seen: https://clashfinder.com/m/defqon12024/ (558 sets on 19 stages incl. 108 repeated 20-minute 'Ghost Stories' theatre slots, edit 2024-05-24), https://clashfinder.com/m/defqon12024powerofthetribe/ (438 sets on 19 stages, edit 2024-06-20), https://clashfinder.com/m/defqon2024/ (164 sets, edit 2024-05-24) - all edited before the festival.",
+  "stageSpellings": {
+    "BLUE - Raw Hardstyle (Hosted by Livid )": "BLUE - Raw Hardstyle (Hosted by Livid)"
+  },
   "verified": {
-    "billings": 344,
-    "inSourceText": true
+    "billings": 441,
+    "inSourceText": true,
+    "sets": 463
   },
   "stageOrder": [
-    "BLUE",
-    "BLACK",
-    "INDIGO",
-    "RED",
-    "U.V.",
-    "MAGENTA",
-    "GREEN",
-    "YELLOW",
-    "GOLD",
-    "ORANGE",
-    "PURPLE",
-    "SILVER",
-    "WHITE"
+    "STAMPKROEG - Hosted by Klapperkebab (Hosted by Mike)",
+    "THE WASTED LANDS",
+    "FUIFKAR",
+    "BLUE - The Gathering (Hosted by Villain)",
+    "BLACK - The Gathering (Hosted by Da Mouth of Madness)",
+    "INDIGO - The Gathering | The Savage Squad Hosting (Hosted by Livid)",
+    "MAGENTA (SILENT)",
+    "THE WASTED LANDS NORTH (SILENT)",
+    "CLUB MPH NIGHT PARTY - Silent (Hosted by Dean & Castiano)",
+    "WASTED STATION AFTERPARTY AUDIO",
+    "PIRATE RADIO",
+    "RED (Hosted by Villain & DV8)",
+    "BLUE - Raw Hardstyle (Hosted by Livid)",
+    "BLACK - Hardcore (Hosted by Nolz)",
+    "U.V. (Hosted by DL)",
+    "MAGENTA - Raw Classics (Hosted by Da Syndrome)",
+    "YELLOW - Extreme Hardcore (Hosted by Robs)",
+    "INDIGO - Extra RAW Hardstyle (Hosted by Synergy)",
+    "GOLD - Hardcore Classics (Hosted by Ruffian)",
+    "ORANGE - Psytrance",
+    "GREEN - Rave Techno",
+    "STAMPKROEG HOSTED BY BAAPS BOMMEN STAGE",
+    "BLUE NIGHT PARTY",
+    "MAGENTA NIGHT PARTY (SILENT)",
+    "INDIGO NIGHT PARTY (SILENT)",
+    "CLUB MPH HOSTED BY BASSCAFÉ",
+    "BLACK - Hardcore (Hosted by Alee & Tha Watcher)",
+    "U.V. - Hardstyle (Hosted by DL & Synergy)",
+    "MAGENTA - Early Hardstyle (Hosted by Ruffian)",
+    "YELLOW - Extreme Hardcore (Hosted by RG & Robs)",
+    "INDIGO - Extra RAW Hardstyle (Hosted by Activate & Flo)",
+    "GOLD - Hardcore Classics (Hosted by Da Mouth of Madness & Da Syndrome)",
+    "PURPLE - Talent (Hosted by D )",
+    "SILVER - Industrial Hardcore",
+    "STAMPKROEG - Hosted by Klapperkebab (Hosted by Arie Loco)",
+    "MAGENTA NIGHT PARTY (SILENT) HOSTED BY QULT",
+    "CLUB MPH NIGHT PARTY - Silent | Hosted by Klapperkebab (Hosted by S4TISFYER)",
+    "RED (Hosted by Villain)",
+    "BLUE - Raw Hardstyle (Hosted by Livid & Nolz )",
+    "BLACK - Hardcore (Hosted by Alee)",
+    "U.V. - Partystyle (Hosted by Da Syndrome & Boogshe)",
+    "MAGENTA - Hardstyle Classics (Hosted by DV8)",
+    "YELLOW - Extreme Hardcore (Hosted by RG)",
+    "INDIGO - Extra RAW (Hosted by Synergy & Activate)",
+    "GOLD - Hardcore Classics (Hosted by Da Mouth of Madness)",
+    "PURPLE - Talent (Hosted by Flo)",
+    "WHITE",
+    "STAMPKROEG GEDONDER IN DE TENT HOSTING"
   ],
   "dropped": []
 }

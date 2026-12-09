@@ -1280,6 +1280,8 @@ export const PRINTED_NON_LATIN = {
   // The Cyrillic Я is the act's own styling, as the fan timetable printed it.
   "primavera-sound-2026": ["GЯEG"],
   "beyond-wonderland-socal-2026": ["Cntrl Alt DΞLΞTΞ"],
+  // The Greek Λ is the act's own styling of MAGNVZ, as the fan timetable printed it.
+  "defqon1-2024": ["MΛGNVZ"],
   // Read by eye on the official graphic (review/escape-halloween-2024.json).
   "escape-halloween-2024": ["DAKЯΣD"],
   // The duo's own Greek lambda, in the page's artist_data list.

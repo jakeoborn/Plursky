@@ -323,8 +323,7 @@
     "year": 2024,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-05-22",
@@ -345,10 +344,6 @@
       [
         "2024-05-26",
         "Sunday"
-      ],
-      [
-        "2024-05-27",
-        "Monday"
       ]
     ]
   },

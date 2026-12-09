@@ -1,26 +1,28 @@
 {
   "id": "movement-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "5mag.net",
-    "url": "https://5mag.net/news/movement-2024-full-stages-daily-line-up-schedules-live-acts-dj-times/",
-    "title": "Movement 2024: Full Stages and Daily Line-Ups",
-    "publisher": "5 Magazine",
-    "published": "2024-04-17",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/movementdetroit2024/",
+    "title": "Movement 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-05-16",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "a3631be70cfed18c1e6d86ca5b2d9b2822ddd9b26e092ff3672a06013bbf3f5e",
-    "bytes": 3438
+    "sha256": "da0455741a3db57bfc39b7e9fed8eb3f963e03d1a2cd8fd9fdc811da3f1c92d1",
+    "bytes": 6762
   },
   "printed": {
-    "days": {
-      "1": "DAY 1 (Saturday, May 25)",
-      "2": "DAY 2 (Sunday, May 26)",
-      "3": "DAY 3 (Monday, May 27)"
-    }
+    "title": "Movement 2024",
+    "days": [
+      "Saturday 25th May",
+      "Sunday 26th May",
+      "Monday 27th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,18 +33,45 @@
     "evidence": "https://edmidentity.com/2024/05/31/movement-detroit-2024-review/",
     "published": "2024-05-31"
   },
-  "note": "The lineup by day and stage as announced on 17 April 2024, printed as one run of names per stage (split into acts by hand); later changes are not shown. Showcase titles and the VIP pop-up parties, which name no single act, are left out.",
+  "note": "Only Movement 2024 Clashfinder found (list search 'movement'; the s/?rev=1 page is an empty first revision of the same event). 117 sets on 7 stage rows (Detroit, Waterfront, Movement, Underground, Startgate, Pyramid, plus a VIP row with 3 sets) over Sat 25 to Mon 27 May; last edited 2024-05-16, nine days before the festival. 24-hour times.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "VIP",
+      "start": "15:00",
+      "end": "21:00",
+      "billing": "HouseParty POP UP",
+      "why": "The VIP row lists pop-up parties by a crew or label, not billed sets."
+    },
+    {
+      "day": 2,
+      "stage": "VIP",
+      "start": "15:00",
+      "end": "21:00",
+      "billing": "Rock Steady Disco POP UP",
+      "why": "The VIP row lists pop-up parties by a crew or label, not billed sets."
+    },
+    {
+      "day": 3,
+      "stage": "VIP",
+      "start": "15:00",
+      "end": "21:00",
+      "billing": "A Dub Supreme Showcase POP UP",
+      "why": "The VIP row lists pop-up parties by a crew or label, not billed sets."
+    }
+  ],
   "verified": {
-    "billings": 115,
-    "inSourceText": true
+    "billings": 114,
+    "inSourceText": true,
+    "sets": 114
   },
   "stageOrder": [
-    "Movement Stage",
-    "Waterfront Stage presented by JARS",
-    "Stargate Stage",
-    "Pyramid Stage",
-    "Underground Stage",
-    "Detroit Stage"
+    "Detroit",
+    "Waterfront",
+    "Movement",
+    "Underground",
+    "Startgate",
+    "Pyramid"
   ],
   "dropped": []
 }

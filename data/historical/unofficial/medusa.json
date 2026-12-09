@@ -193,7 +193,7 @@
     "year": 2024,
     "timezone": "Europe/Madrid",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-08-09",
@@ -207,7 +207,13 @@
         "2024-08-11",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "CLOSED"
+      ],
+      "why": "CLOSED marks a stage's closed hours, not a set."
+    }
   },
   "medusa-2025": {
     "festivalId": "medusa",

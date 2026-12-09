@@ -195,7 +195,7 @@
     "year": 2024,
     "timezone": "Europe/Rome",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-07-05",
@@ -209,7 +209,18 @@
         "2024-07-07",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "sets": [
+        {
+          "day": 2,
+          "stage": "STARSHIP",
+          "start": "12:00",
+          "billing": "DRUMS and CHANTS / PATRICK GIBIN / SASSY J / STELLA / VOLCOV",
+          "why": "One 12-hour block for a showcase with four DJs, so none of the DJs' own set times are printed."
+        }
+      ]
+    }
   },
   "kappa-futurfestival-2025": {
     "festivalId": "kappa-futurfestival",

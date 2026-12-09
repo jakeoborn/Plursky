@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "America/Phoenix",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -39,58 +39,35 @@
  "artists": [
   {
    "id": "decadence-arizona-2024:2soon",
-   "name": "2SOON",
+   "name": "2Soon",
    "key": "2soon",
    "performers": [
     "2soon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2024:jstjr-and-nostalgix-b2b-set",
-   "name": "JSTJR and Nostalgix (b2b set)",
-   "key": "jstjr-and-nostalgix-b2b-set",
+   "id": "decadence-arizona-2024:jstjr-b2b-nostalgix",
+   "name": "JSTJR B2B Nostalgix",
+   "key": "jstjr-b2b-nostalgix",
    "performers": [
-    "jstjr-and-nostalgix-b2b-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
+    "jstjr",
+    "nostalgix"
    ]
   },
   {
    "id": "decadence-arizona-2024:troyboi",
-   "name": "Troyboi",
+   "name": "TroyBoi",
    "key": "troyboi",
    "performers": [
     "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2024:tchami-and-malaa-no-redemption",
-   "name": "Tchami and Malaa: No Redemption",
-   "key": "tchami-and-malaa-no-redemption",
+   "id": "decadence-arizona-2024:tchami-malaa-presents-no-redemption",
+   "name": "Tchami × Malaa presents: No Redemption",
+   "key": "tchami-malaa-presents-no-redemption",
    "performers": [
-    "tchami-and-malaa-no-redemption"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
+    "tchami-malaa-presents-no-redemption"
    ]
   },
   {
@@ -99,12 +76,6 @@
    "key": "deadmau5",
    "performers": [
     "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
@@ -113,12 +84,6 @@
    "key": "dom-dolla",
    "performers": [
     "dom-dolla"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
@@ -127,12 +92,6 @@
    "key": "excision",
    "performers": [
     "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
@@ -141,12 +100,6 @@
    "key": "slippe",
    "performers": [
     "slippe"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
@@ -155,12 +108,6 @@
    "key": "le-youth",
    "performers": [
     "le-youth"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
@@ -169,12 +116,6 @@
    "key": "eli-and-fur",
    "performers": [
     "eli-and-fur"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
@@ -183,82 +124,23 @@
    "key": "wooli",
    "performers": [
     "wooli"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2024:eptic-and-space-laces-b2b-set",
-   "name": "Eptic and Space Laces (b2b set)",
-   "key": "eptic-and-space-laces-b2b-set",
+   "id": "decadence-arizona-2024:eptic-b2b-space-laces",
+   "name": "Eptic B2B SPACE LACES",
+   "key": "eptic-b2b-space-laces",
    "performers": [
-    "eptic-and-space-laces-b2b-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
+    "eptic",
+    "space-laces"
    ]
   },
   {
    "id": "decadence-arizona-2024:svdden-death",
-   "name": "Svdden Death",
+   "name": "SVDDEN DEATH",
    "key": "svdden-death",
    "performers": [
     "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2024:tommy-toole",
-   "name": "Tommy Toole",
-   "key": "tommy-toole",
-   "performers": [
-    "tommy-toole"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2024:eighkae",
-   "name": "Eighkae",
-   "key": "eighkae",
-   "performers": [
-    "eighkae"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2024:district-13-and-blvckrose-b2b-set",
-   "name": "District 13 and Blvckrose (b2b set)",
-   "key": "district-13-and-blvckrose-b2b-set",
-   "performers": [
-    "district-13-and-blvckrose-b2b-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
@@ -267,12 +149,6 @@
    "key": "ward-andrews",
    "performers": [
     "ward-andrews"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
@@ -281,12 +157,6 @@
    "key": "deathbeat",
    "performers": [
     "deathbeat"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
@@ -295,12 +165,6 @@
    "key": "seppi",
    "performers": [
     "seppi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
@@ -309,12 +173,31 @@
    "key": "2phace",
    "performers": [
     "2phace"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2024:district13-b2b-blvckrose",
+   "name": "District13 B2B Blvckrose",
+   "key": "district13-b2b-blvckrose",
+   "performers": [
+    "district13",
+    "blvckrose"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2024:eighkae",
+   "name": "Eighkae",
+   "key": "eighkae",
+   "performers": [
+    "eighkae"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2024:tommy-toole",
+   "name": "Tommy Toole",
+   "key": "tommy-toole",
+   "performers": [
+    "tommy-toole"
    ]
   },
   {
@@ -323,40 +206,22 @@
    "key": "abc-music",
    "performers": [
     "abc-music"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:the-bazaar"
-    }
    ]
   },
   {
    "id": "decadence-arizona-2024:anozira",
-   "name": "AnoZira",
+   "name": "Anozira",
    "key": "anozira",
    "performers": [
     "anozira"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:the-bazaar"
-    }
    ]
   },
   {
    "id": "decadence-arizona-2024:stphn",
-   "name": "STPHN",
+   "name": "Stphn",
    "key": "stphn",
    "performers": [
     "stphn"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:the-bazaar"
-    }
    ]
   },
   {
@@ -365,12 +230,6 @@
    "key": "jimii",
    "performers": [
     "jimii"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2024:the-bazaar"
-    }
    ]
   },
   {
@@ -379,26 +238,15 @@
    "key": "justin-irby",
    "performers": [
     "justin-irby"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2024:eater-and-stvsh-b2b-set",
-   "name": "Eater and STVSH (b2b set)",
-   "key": "eater-and-stvsh-b2b-set",
+   "id": "decadence-arizona-2024:eater-b2b-stvsh",
+   "name": "Eater B2B STVSH",
+   "key": "eater-b2b-stvsh",
    "performers": [
-    "eater-and-stvsh-b2b-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
+    "eater",
+    "stvsh"
    ]
   },
   {
@@ -407,12 +255,6 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
@@ -421,40 +263,23 @@
    "key": "mau-p",
    "performers": [
     "mau-p"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2024:dr-fresch-and-bijou-b2b-set",
-   "name": "Dr. Fresch and BIJOU (b2b set)",
-   "key": "dr-fresch-and-bijou-b2b-set",
+   "id": "decadence-arizona-2024:dr-fresch-b2b-bijou",
+   "name": "Dr. Fresch B2B BIJOU",
+   "key": "dr-fresch-b2b-bijou",
    "performers": [
-    "dr-fresch-and-bijou-b2b-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
+    "dr-fresch",
+    "bijou"
    ]
   },
   {
-   "id": "decadence-arizona-2024:john-summit-nye-midnight-countdown-set",
-   "name": "John Summit (NYE midnight countdown set)",
-   "key": "john-summit-nye-midnight-countdown-set",
+   "id": "decadence-arizona-2024:john-summit-presents-new-year-s-eve-countdown-set",
+   "name": "John Summit presents: New Year's Eve Countdown Set",
+   "key": "john-summit-presents-new-year-s-eve-countdown-set",
    "performers": [
-    "john-summit-nye-midnight-countdown-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
+    "john-summit-presents-new-year-s-eve-countdown-set"
    ]
   },
   {
@@ -463,12 +288,6 @@
    "key": "isoxo",
    "performers": [
     "isoxo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
    ]
   },
   {
@@ -477,26 +296,22 @@
    "key": "deorro",
    "performers": [
     "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:grand-palace"
-    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2024:raven-and-ali",
+   "name": "Raven & Ali",
+   "key": "raven-and-ali",
+   "performers": [
+    "raven-and-ali"
    ]
   },
   {
    "id": "decadence-arizona-2024:gudfella",
-   "name": "Gudfella",
+   "name": "GUDFELLA",
    "key": "gudfella",
    "performers": [
     "gudfella"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
@@ -505,12 +320,6 @@
    "key": "valentino-khan",
    "performers": [
     "valentino-khan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
@@ -519,55 +328,30 @@
    "key": "armnhmr",
    "performers": [
     "armnhmr"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2024:dog-eat-dog-crankdat-b2b-riot-ten",
-   "name": "Dog Eat Dog (Crankdat b2b Riot Ten)",
-   "key": "dog-eat-dog-crankdat-b2b-riot-ten",
+   "id": "decadence-arizona-2024:dog-eat-dog",
+   "name": "Dog Eat Dog",
+   "key": "dog-eat-dog",
    "performers": [
-    "dog-eat-dog-crankdat",
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
+    "dog-eat-dog"
    ]
   },
   {
    "id": "decadence-arizona-2024:sidepiece",
-   "name": "Sidepiece",
+   "name": "SIDEPIECE",
    "key": "sidepiece",
    "performers": [
     "sidepiece"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
    "id": "decadence-arizona-2024:hol",
-   "name": "Hol!",
+   "name": "HOL!",
    "key": "hol",
    "performers": [
     "hol"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:royal-ballroom"
-    }
    ]
   },
   {
@@ -576,12 +360,6 @@
    "key": "lujan",
    "performers": [
     "lujan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
@@ -590,12 +368,6 @@
    "key": "idk",
    "performers": [
     "idk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
@@ -604,26 +376,14 @@
    "key": "michael-james",
    "performers": [
     "michael-james"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
    "id": "decadence-arizona-2024:first-edition",
-   "name": "First Edition",
+   "name": "First Edition.",
    "key": "first-edition",
    "performers": [
     "first-edition"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
@@ -632,26 +392,14 @@
    "key": "desert-hydra",
    "performers": [
     "desert-hydra"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2024:kusanix",
-   "name": "Kusanix",
-   "key": "kusanix",
+   "id": "decadence-arizona-2024:kusanic",
+   "name": "Kusanic",
+   "key": "kusanic",
    "performers": [
-    "kusanix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
+    "kusanic"
    ]
   },
   {
@@ -660,26 +408,14 @@
    "key": "edin",
    "performers": [
     "edin"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:playhouse"
-    }
    ]
   },
   {
    "id": "decadence-arizona-2024:emmi",
-   "name": "Emmi",
+   "name": "EMMI",
    "key": "emmi",
    "performers": [
     "emmi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:the-bazaar"
-    }
    ]
   },
   {
@@ -688,12 +424,6 @@
    "key": "cafe-caderas",
    "performers": [
     "cafe-caderas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:the-bazaar"
-    }
    ]
   },
   {
@@ -702,38 +432,424 @@
    "key": "eddy-hart",
    "performers": [
     "eddy-hart"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2024:the-bazaar"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-arizona-2024:d1:grand-palace:1800:2soon",
+   "artistId": "decadence-arizona-2024:2soon",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:grand-palace:1905:jstjr-b2b-nostalgix",
+   "artistId": "decadence-arizona-2024:jstjr-b2b-nostalgix",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:grand-palace:2010:troyboi",
+   "artistId": "decadence-arizona-2024:troyboi",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:grand-palace:2115:tchami-malaa-presents-no-redemption",
+   "artistId": "decadence-arizona-2024:tchami-malaa-presents-no-redemption",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:grand-palace:2235:deadmau5",
+   "artistId": "decadence-arizona-2024:deadmau5",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "22:35",
+   "end": "00:05"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:grand-palace:0010:dom-dolla",
+   "artistId": "decadence-arizona-2024:dom-dolla",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "00:10",
+   "end": "01:40"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:grand-palace:0145:excision",
+   "artistId": "decadence-arizona-2024:excision",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:royal-ballroom:1800:slippe",
+   "artistId": "decadence-arizona-2024:slippe",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "18:00",
+   "end": "19:05"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:royal-ballroom:1910:le-youth",
+   "artistId": "decadence-arizona-2024:le-youth",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "19:10",
+   "end": "20:25"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:royal-ballroom:2030:eli-and-fur",
+   "artistId": "decadence-arizona-2024:eli-and-fur",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:royal-ballroom:2150:wooli",
+   "artistId": "decadence-arizona-2024:wooli",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "21:50",
+   "end": "23:05"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:royal-ballroom:2310:eptic-b2b-space-laces",
+   "artistId": "decadence-arizona-2024:eptic-b2b-space-laces",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "23:10",
+   "end": "00:25"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:royal-ballroom:0030:svdden-death",
+   "artistId": "decadence-arizona-2024:svdden-death",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:playhouse:1800:ward-andrews",
+   "artistId": "decadence-arizona-2024:ward-andrews",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:playhouse:1930:deathbeat",
+   "artistId": "decadence-arizona-2024:deathbeat",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:playhouse:2045:seppi",
+   "artistId": "decadence-arizona-2024:seppi",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:playhouse:2200:2phace",
+   "artistId": "decadence-arizona-2024:2phace",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:playhouse:2315:district13-b2b-blvckrose",
+   "artistId": "decadence-arizona-2024:district13-b2b-blvckrose",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:playhouse:0030:eighkae",
+   "artistId": "decadence-arizona-2024:eighkae",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:playhouse:0145:tommy-toole",
+   "artistId": "decadence-arizona-2024:tommy-toole",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:the-bazaar:1800:abc-music",
+   "artistId": "decadence-arizona-2024:abc-music",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:the-bazaar",
+   "start": "18:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:the-bazaar:2100:anozira",
+   "artistId": "decadence-arizona-2024:anozira",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:the-bazaar",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:the-bazaar:2300:stphn",
+   "artistId": "decadence-arizona-2024:stphn",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:the-bazaar",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d1:the-bazaar:0100:jimii",
+   "artistId": "decadence-arizona-2024:jimii",
+   "day": 1,
+   "stageId": "decadence-arizona-2024:the-bazaar",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:grand-palace:1800:justin-irby",
+   "artistId": "decadence-arizona-2024:justin-irby",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "18:00",
+   "end": "18:50"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:grand-palace:1855:eater-b2b-stvsh",
+   "artistId": "decadence-arizona-2024:eater-b2b-stvsh",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "18:55",
+   "end": "19:55"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:grand-palace:2000:zeds-dead",
+   "artistId": "decadence-arizona-2024:zeds-dead",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:grand-palace:2120:mau-p",
+   "artistId": "decadence-arizona-2024:mau-p",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "21:20",
+   "end": "22:35"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:grand-palace:2240:dr-fresch-b2b-bijou",
+   "artistId": "decadence-arizona-2024:dr-fresch-b2b-bijou",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "22:40",
+   "end": "23:40"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:grand-palace:2345:john-summit-presents-new-year-s-eve-countdown-set",
+   "artistId": "decadence-arizona-2024:john-summit-presents-new-year-s-eve-countdown-set",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "23:45",
+   "end": "00:50"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:grand-palace:0055:isoxo",
+   "artistId": "decadence-arizona-2024:isoxo",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "00:55",
+   "end": "01:55"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:grand-palace:0200:deorro",
+   "artistId": "decadence-arizona-2024:deorro",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:grand-palace",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:royal-ballroom:1800:raven-and-ali",
+   "artistId": "decadence-arizona-2024:raven-and-ali",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:royal-ballroom:1905:gudfella",
+   "artistId": "decadence-arizona-2024:gudfella",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "19:05",
+   "end": "20:20"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:royal-ballroom:2025:valentino-khan",
+   "artistId": "decadence-arizona-2024:valentino-khan",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "20:25",
+   "end": "21:40"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:royal-ballroom:2145:armnhmr",
+   "artistId": "decadence-arizona-2024:armnhmr",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:royal-ballroom:2305:dog-eat-dog",
+   "artistId": "decadence-arizona-2024:dog-eat-dog",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "23:05",
+   "end": "00:20"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:royal-ballroom:0025:sidepiece",
+   "artistId": "decadence-arizona-2024:sidepiece",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "00:25",
+   "end": "01:40"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:royal-ballroom:0145:hol",
+   "artistId": "decadence-arizona-2024:hol",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:royal-ballroom",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:playhouse:1800:lujan",
+   "artistId": "decadence-arizona-2024:lujan",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:playhouse:1930:idk",
+   "artistId": "decadence-arizona-2024:idk",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:playhouse:2045:michael-james",
+   "artistId": "decadence-arizona-2024:michael-james",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:playhouse:2200:first-edition",
+   "artistId": "decadence-arizona-2024:first-edition",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:playhouse:2315:desert-hydra",
+   "artistId": "decadence-arizona-2024:desert-hydra",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:playhouse:0030:kusanic",
+   "artistId": "decadence-arizona-2024:kusanic",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:playhouse:0145:edin",
+   "artistId": "decadence-arizona-2024:edin",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:playhouse",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:the-bazaar:1800:emmi",
+   "artistId": "decadence-arizona-2024:emmi",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:the-bazaar",
+   "start": "18:00",
+   "end": "21:15"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:the-bazaar:2115:cafe-caderas",
+   "artistId": "decadence-arizona-2024:cafe-caderas",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:the-bazaar",
+   "start": "21:15",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-arizona-2024:d2:the-bazaar:0030:eddy-hart",
+   "artistId": "decadence-arizona-2024:eddy-hart",
+   "day": 2,
+   "stageId": "decadence-arizona-2024:the-bazaar",
+   "start": "00:30",
+   "end": "02:45"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "phoenixnewtimes.com",
-   "url": "https://www.phoenixnewtimes.com/music/decadence-arizona-guide-12709170/",
-   "title": "Your guide to EDM festival Decadence Arizona: Set times, tickets and more",
-   "publisher": "Phoenix New Times",
-   "published": "2024-12-27",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/decadence-az-2024",
+   "title": "Decadence Arizona 2024 Set Times & Lineup — December 30 - 31, 2024 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "6f4a3be2465f1d55b612cf2f6933ffb7ee1a6b079eaee1442c74cc9b1b092b32",
-   "bytes": 4636
+   "sha256": "b5579c5c2f53ff21332a5f72fabaca4313fba4658a6c045cd9061440165c5854",
+   "bytes": 24507
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.phoenixnewtimes.com/music/decadence-arizona-guide-12709170/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "6f4a3be2465f1d55b612cf2f6933ffb7ee1a6b079eaee1442c74cc9b1b092b32"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/decadence-az-2024",
+    "fetchedAt": "2026-12-09",
+    "sha256": "b5579c5c2f53ff21332a5f72fabaca4313fba4658a6c045cd9061440165c5854"
    }
   ]
  }

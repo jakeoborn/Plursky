@@ -298,6 +298,7 @@ const out = build();
     'edc-orlando-2024:d2:circuit-grounds:1300:fury-with-mc-dino',
     'electric-forest-2014:d2:tripolee:1330:fury-mc-dino',
     'das-energi-2025:d2:synergy-station:2200:fury-mc-dino',
+    'das-energi-2024:d2:synergy-station:2000:fury-mc-dino',
     'tomorrowland-2025:d1:elixir-hosted-by-mc-rim:2100:flo-windey-ft-skyve',
     'ultra-miami-2016:d2:ultra-main-stage:1915:tiesto-sunset-slot',
     'ultra-miami-2019:d1:worldwide-stage:2330:dog-blood-skrillex-boys-noize',

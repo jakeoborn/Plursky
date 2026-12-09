@@ -1,26 +1,29 @@
 {
   "id": "tomorrowland-brasil-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "portallineup.com.br",
-    "url": "https://portallineup.com.br/shows-no-brasil/tomorrowland-brasil-2024-veja-todos-os-horarios-de-shows-desta-edicao/",
-    "title": "Tomorrowland Brasil 2024: veja todos os horários de shows desta edição",
-    "publisher": "Portal Lineup",
-    "published": "2024-10-11",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tomorrlandbrasil2024/",
+    "title": "Tomorrowland Brasil 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-10-11",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "7f4d5af93ce52ca63d6cc05f019fb40ccace9c46f045a033b69e2d84e550b489",
-    "bytes": 6645
+    "sha256": "64a129b0bab4537177fc8dc2fef2f36644626db4f39946a81a05d5b4cfc5e752",
+    "bytes": 6756
   },
   "printed": {
-    "days": {
-      "1": "Sexta-feira, 11 de outubro",
-      "2": "Sábado, 12 de outubro",
-      "3": "Domingo, 13 de outubro"
-    }
+    "title": "Tomorrowland Brasil 2024",
+    "days": [
+      "Thursday 10th October 2024",
+      "Friday 11th October 2024",
+      "Saturday 12th October 2024",
+      "Sunday 13th October 2024"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,10 +34,101 @@
     "evidence": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Tomorrowland_Brasil&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-10-25T22:56:10Z rev 73292673"
   },
-  "note": "Portal Lineup's timetable for the five stages, published on the opening day (updated 15 October); only the acts are kept, without their times. Set notes ((DJ Set), (Live), (No Redemption)) are dropped, the Sunday Youphoria slot printed only as SURPRISE is left out, and the Saturday Tulip closer printed as \"Rampage b2b\" with no partner is kept as Rampage. b2b and duo sets are kept as one billing each, as printed.",
+  "note": "135 sets on all 6 stages (The Gathering, Mainstage, Core, Tulip, Youphoria, Freedom): Thu 10 Oct (11, The Gathering opening party, outside edition dates), Fri 11 (43), Sat 12 (43), Sun 13 (38). Edit date 2024-10-11 is during the festival. Other version seen: https://clashfinder.com/m/tmlbr24/ (53 acts, 2 stages, edit 2024-10-10). All three days went ahead in 2024 (official press recap of day 1).",
+  "excluded": [
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Tanina",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Subb",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Jørd",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Chemical Surf",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Alex Wann",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "19:00",
+      "end": "19:30",
+      "billing": "Senna Driven Showcase",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Victor Lou",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "20:30",
+      "end": "21:30",
+      "billing": "Cat Dealers b2b Dubdogz",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "21:30",
+      "end": "23:00",
+      "billing": "ANNA b2b Agents of Time",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Yves V",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 10th October 2024",
+      "stage": "The Gathering",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "MANDY",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+    }
+  ],
   "verified": {
-    "billings": 123,
-    "inSourceText": true
+    "billings": 124,
+    "inSourceText": true,
+    "sets": 124
   },
   "stageOrder": [
     "Mainstage",

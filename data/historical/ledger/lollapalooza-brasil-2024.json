@@ -1,26 +1,28 @@
 {
   "id": "lollapalooza-brasil-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "g1.globo.com",
-    "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2024/noticia/2024/03/01/lollapalooza-2024-veja-horarios-de-cada-um-dos-shows-do-festival.ghtml",
-    "title": "Lollapalooza 2024: veja horários de cada um dos shows do festival",
-    "publisher": "g1",
-    "published": "2024-03-01",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lollapaloozabrasil2024/",
+    "title": "Lollapalooza Brasil 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-03-01",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ddf5ac8d925fc8a104725bfcd14fa2c6f8753f04a862f77dcca91e4c0e2c9e6e",
-    "bytes": 3798
+    "sha256": "70461ddb208af0c10fb8a1c570c386b35cd7a72210bab04a7bfe60e37166c636",
+    "bytes": 5144
   },
   "printed": {
-    "days": {
-      "1": "Sexta-feira (22 de março)",
-      "2": "Sábado (23 de março)",
-      "3": "Domingo (24 de março)"
-    }
+    "title": "Lollapalooza Brasil 2024",
+    "days": [
+      "Friday 22nd March",
+      "Saturday 23rd March",
+      "Sunday 24th March"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,16 +33,17 @@
     "evidence": "https://portalpopline.com.br/lollapalloza-brasil-2024-reune-240-mil-pessoas-gera-mais-14-mil-empregos/",
     "published": "2024-04-11"
   },
-  "note": "g1's day-by-day schedule by stage as published on 1 March 2024, three weeks before the festival (set times not kept); later changes are not shown. Shared Perry's slots printed as one line (Vulgo FK + Dricka, TZ da Coronel + Oruam, Livinho + MC Davi, Sarah Stenzel B2B Curol) are split into separate acts. Names are kept as printed (Medusa, Titãs Encontro). The Saturday Budweiser opening slot, printed only as the winner of a radio contest with no act named, is left out.",
+  "note": "Only Lollapalooza Brasil 2024 Clashfinder found (list search 'lollapalooza'). 74 sets on 4 stages (Palco Budweiser, Palco Samsung, Palco Alternativo, Palco Perry) over Fri 22 to Sun 24 March; last edited 2024-03-01, three weeks before the festival. 24-hour times.",
   "verified": {
-    "billings": 80,
-    "inSourceText": true
+    "billings": 74,
+    "inSourceText": true,
+    "sets": 74
   },
   "stageOrder": [
     "Palco Budweiser",
-    "Palco Samsung Galaxy",
+    "Palco Samsung",
     "Palco Alternativo",
-    "Palco Perry's By Johnnie Walker"
+    "Palco Perry"
   ],
   "dropped": []
 }

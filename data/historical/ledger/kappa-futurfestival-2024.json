@@ -1,26 +1,28 @@
 {
   "id": "kappa-futurfestival-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "insidemusic.it",
-    "url": "https://www.insidemusic.it/kappa-futurfestival-annunciata-la-line-up/",
-    "title": "KAPPA FUTURFESTIVAL: ANNUNCIATA LA LINE-UP",
-    "publisher": "Inside Music",
-    "published": "2024-03-20",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/kff24/",
+    "title": "Kappa Futur Festival 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-07-04",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "4fab772e48c4c69b09938a2bc7f7579a164cda9fb76e2190c9b16585b86f5683",
-    "bytes": 2404
+    "sha256": "f0844f613011c1059106f2a64589b027063ef28a743c5d72e3a7db9a7b10ebc8",
+    "bytes": 6478
   },
   "printed": {
-    "days": {
-      "1": "il 5 luglio",
-      "2": "Il 6 luglio",
-      "3": "Il 7 luglio"
-    }
+    "title": "Kappa Futur Festival 2024",
+    "days": [
+      "Friday 5th July",
+      "Saturday 6th July",
+      "Sunday 7th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,29 @@
     "evidence": "https://www.ansa.it/sito/notizie/cultura/musica/2024/07/11/kappa-futurfestival-a-torino-115mila-persone-da-157-nazioni_e8836ff9-d307-466b-83de-8d69d382a9a5.html",
     "published": "2024-07-11"
   },
-  "note": "Inside Music article printing the full lineup split by day, as announced on 20 March 2024; later changes are not shown. Stages are named in the article but acts are not assigned to them.",
+  "note": "Only Kappa FuturFestival 2024 Clashfinder found (list search 'kappa'). 119 sets on 6 stages (FUTUR, SOLAR, VOYAGER, NOVA, KOSMO, STARSHIP) over Fri 5 to Sun 7 July; last edited 2024-07-04, the day before the festival. 24-hour times.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "STARSHIP",
+      "start": "12:00",
+      "end": "00:00",
+      "billing": "DRUMS and CHANTS / PATRICK GIBIN / SASSY J / STELLA / VOLCOV",
+      "why": "One 12-hour block for a showcase with four DJs, so none of the DJs' own set times are printed."
+    }
+  ],
   "verified": {
-    "billings": 94,
-    "inSourceText": true
+    "billings": 107,
+    "inSourceText": true,
+    "sets": 118
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "FUTUR",
+    "SOLAR",
+    "VOYAGER",
+    "NOVA",
+    "KOSMO",
+    "STARSHIP"
+  ],
   "dropped": []
 }

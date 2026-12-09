@@ -1,24 +1,23 @@
 {
   "id": "bumbershoot-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "joyofviolentmovement.com",
-    "url": "https://joyofviolentmovement.com/news-announcements-bumbershoot-arts-music-festival-announces-2024-daily-lineup/",
-    "title": "Bumbershoot Arts & Music Festival announces 2024 daily lineup.",
-    "publisher": "The Joy of Violent Movement",
-    "published": "2024-07-08",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bumbershoot-2024",
+    "title": "Bumbershoot 2024 Set Times & Lineup — Aug 31 - Sep 1, 2024 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d8cddf6d030cd17d3f25661c3b89ee2f16a3c3903c80d83b78fb59734ab931b4",
-    "bytes": 2572
+    "sha256": "d3377aefa39a682367e94f159961970446df3b65ae8166e88e4e81e36b06dbd4",
+    "bytes": 24635
   },
   "printed": {
     "days": {
-      "1": "Saturday, August 31st",
-      "2": "Sunday, September 1st"
+      "1": "Saturday, August 31",
+      "2": "Sunday, September 1"
     }
   },
   "datesFrom": {
@@ -30,11 +29,19 @@
     "evidence": "https://www.seattletimes.com/entertainment/music/review-bumbershoot-2024-goes-out-with-a-lovefest-bang/",
     "published": "2024-09-02"
   },
-  "note": "A music blog's post of the festival's daily lineup as announced in late June 2024; later changes are not shown. Text saved from the lineup section (the long intro on partners and the arts program is trimmed).",
+  "note": "71 sets on 6 stages (Fountain, Fisher, Mural, Vera, Songs for Space, and Fashion District on Saturday only), Sat 31 Aug and Sun 1 Sep. No Bumbershoot 2024 Clashfinder found. Requested the /set-times page; the site served the festival page at this URL. Rows parsed from the page's \"set times\" section; every artist and stage is in source.txt. Other press seen: northerntransmissions.com set-times article (not fetched).",
   "verified": {
-    "billings": 65,
-    "inSourceText": true
+    "billings": 69,
+    "inSourceText": true,
+    "sets": 71
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Fountain",
+    "Fisher",
+    "Mural",
+    "Vera",
+    "Fashion District",
+    "Songs for Space"
+  ],
   "dropped": []
 }

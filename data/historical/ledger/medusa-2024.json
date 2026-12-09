@@ -1,25 +1,28 @@
 {
   "id": "medusa-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/medusa-festival-2024",
-    "title": "Medusa Festival 2024 Lineup - Aug 7 - 11, 2024",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/medusa2024/",
+    "title": "Medusa 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-08-07",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ada15c9fae0d07deedac11b04d59049fe015885c6527ff105e2e434eb92a36c4",
-    "bytes": 2799
+    "sha256": "bd987409c78f005b27c7a14a71fa4c4c6f355efc6dac4d2768f4a840b75cc900",
+    "bytes": 7246
   },
   "printed": {
-    "days": {
-      "1": "Aug 9, 2024",
-      "2": "Aug 10, 2024",
-      "3": "Aug 11, 2024"
-    }
+    "title": "Medusa 2024",
+    "days": [
+      "Friday 9th August",
+      "Saturday 10th August",
+      "Sunday 11th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +33,30 @@
     "evidence": "https://valenciaplaza.com/musica-opera-valencia-comunitat-valenciana/francisco-cierra-por-sorpresa-el-medusa-con-un-remix-del-himno-regional",
     "published": "2024-08-12"
   },
-  "note": "JamBase festival listing of the lineup by date, with no stages; back-to-back pairings are listed as single acts. The page carries no publish date. Acts listed for Aug 7 and 8 (pre-party days before the festival) are left out.",
+  "note": "155 sets on 7 stages (Hathor, RESONANCE, BEACHCLUB, DRAGON, RAINBOW, WAREHOUSE, VÉRTIGO) over Fri 9 to Sun 11 August; last edited 2024-08-07 16:29, two days before the festival. Other version: medusa24 (Medusa Festival 2024; 170 sets on the same 7 stages, but 16 of them on pre-party days 7 and 8 August outside the edition, 154 on the edition days; edited 2024-08-07 08:44), not used because it has one fewer set on the edition days and an earlier edit. 24-hour times.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "BEACHCLUB",
+      "start": "18:00",
+      "end": "06:00",
+      "billing": "CLOSED",
+      "why": "CLOSED marks a stage's closed hours, not a set."
+    }
+  ],
   "verified": {
-    "billings": 154,
-    "inSourceText": true
+    "billings": 144,
+    "inSourceText": true,
+    "sets": 154
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Hathor",
+    "RESONANCE",
+    "BEACHCLUB",
+    "DRAGON",
+    "RAINBOW",
+    "WAREHOUSE",
+    "VÉRTIGO"
+  ],
   "dropped": []
 }

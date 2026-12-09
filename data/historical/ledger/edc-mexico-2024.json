@@ -1,26 +1,28 @@
 {
   "id": "edc-mexico-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mexico.as.com",
-    "url": "https://mexico.as.com/tikitakas/edc-mexico-2024-cartel-por-dias-aforos-y-como-comprar-boletos-n/",
-    "title": "EDC México 2024: cartel por días, aforos y cómo comprar boletos",
-    "publisher": "AS México",
-    "published": "2024-02-21",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tenthedcmexfull/",
+    "title": "EDC Mexico 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-02-21",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "29373fc991ea3a5bbb4e6cfff8f250ce1a425cc4d4aea2c2cf86739c1df8543b",
-    "bytes": 3400
+    "sha256": "699695030870f996f456f57419d9250a8606a9e197f8fd50a1fa4c25c5516b78",
+    "bytes": 11045
   },
   "printed": {
-    "days": {
-      "1": "Viernes",
-      "2": "Sábado",
-      "3": "Domingo"
-    }
+    "title": "EDC Mexico 2024",
+    "days": [
+      "Friday 23rd February",
+      "Saturday 24th February",
+      "Sunday 25th February"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,28 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The day-by-day lineup as printed two days before the festival; spellings are kept as printed (e.g. Yellow Clad, Da Tweejaz), Showtek is listed on Friday and Sunday as printed, and the cut-off entry \"Durango...\" is left out because its full name is not printed.",
-  "verified": {
-    "billings": 188,
-    "inSourceText": true
+  "note": "287 sets on 10 stages incl. 4 art cars (kineticFIELD, circuitGROUNDS, neonGARDEN, wasteLAND, stereoBLOOM, Mixx STAGE, bionicJUNGLE, mushroomHOUSE ARTCAR, boomboxARTCAR, anivversayARTCAR), Fri 23 - Sun 25 Feb (86/100/101). Only 2024 EDC Mexico Clashfinder found; event slug is tenthedcmexfull (not edcmx24). Last edited 2024-02-21, two days before the festival, so late changes may be missing.",
+  "spellings": {
+    "BIZBAT": "Bizbat",
+    "Theus Mago": "THEUS Mago",
+    "Shubostar": "SHUBOSTAR"
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 279,
+    "inSourceText": true,
+    "sets": 287
+  },
+  "stageOrder": [
+    "kineticFIELD",
+    "circuitGROUNDS",
+    "neonGARDEN",
+    "wasteLAND",
+    "stereoBLOOM",
+    "Mixx STAGE",
+    "mushroomHOUSE ARTCAR",
+    "boomboxARTCAR",
+    "bionicJUNGLE",
+    "anivversayARTCAR"
+  ],
   "dropped": []
 }

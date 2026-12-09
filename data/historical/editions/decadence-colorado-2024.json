@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,123 +18,23 @@
    "label": "Tuesday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "decadence-colorado-2024:mainframe-stage",
+   "name": "Mainframe Stage"
+  },
+  {
+   "id": "decadence-colorado-2024:motherboard-stage",
+   "name": "Motherboard Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "decadence-colorado-2024:black-tiger-sex-machine",
-   "name": "Black Tiger Sex Machine",
-   "key": "black-tiger-sex-machine",
+   "id": "decadence-colorado-2024:paws",
+   "name": "PAWS",
+   "key": "paws",
    "performers": [
-    "black-tiger-sex-machine"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:chris-lake",
-   "name": "Chris Lake",
-   "key": "chris-lake",
-   "performers": [
-    "chris-lake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:excision",
-   "name": "Excision",
-   "key": "excision",
-   "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:isoxo",
-   "name": "ISOxo",
-   "key": "isoxo",
-   "performers": [
-    "isoxo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:liquid-stranger",
-   "name": "Liquid Stranger",
-   "key": "liquid-stranger",
-   "performers": [
-    "liquid-stranger"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:seven-lions",
-   "name": "Seven Lions",
-   "key": "seven-lions",
-   "performers": [
-    "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:the-glitch-mob",
-   "name": "The Glitch Mob",
-   "key": "the-glitch-mob",
-   "performers": [
-    "the-glitch-mob"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:tiesto",
-   "name": "Tiësto",
-   "key": "tiesto",
-   "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:wax-motif",
-   "name": "Wax Motif",
-   "key": "wax-motif",
-   "performers": [
-    "wax-motif"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "paws"
    ]
   },
   {
@@ -143,11 +43,30 @@
    "key": "william-black",
    "performers": [
     "william-black"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:the-glitch-mob",
+   "name": "The Glitch Mob",
+   "key": "the-glitch-mob",
+   "performers": [
+    "the-glitch-mob"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
    ]
   },
   {
@@ -156,128 +75,70 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2024:apashe",
-   "name": "Apashe",
-   "key": "apashe",
+   "id": "decadence-colorado-2024:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
    "performers": [
-    "apashe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "liquid-stranger"
    ]
   },
   {
-   "id": "decadence-colorado-2024:elderbrook",
-   "name": "Elderbrook",
-   "key": "elderbrook",
+   "id": "decadence-colorado-2024:faybl",
+   "name": "FAYBL",
+   "key": "faybl",
    "performers": [
-    "elderbrook"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "faybl"
    ]
   },
   {
-   "id": "decadence-colorado-2024:ganja-white-night",
-   "name": "Ganja White Night",
-   "key": "ganja-white-night",
+   "id": "decadence-colorado-2024:wax-motif",
+   "name": "Wax Motif",
+   "key": "wax-motif",
    "performers": [
-    "ganja-white-night"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "wax-motif"
    ]
   },
   {
-   "id": "decadence-colorado-2024:illenium",
-   "name": "Illenium",
-   "key": "illenium",
+   "id": "decadence-colorado-2024:isoxo",
+   "name": "ISOxo",
+   "key": "isoxo",
    "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "isoxo"
    ]
   },
   {
-   "id": "decadence-colorado-2024:slander",
-   "name": "SLANDER",
-   "key": "slander",
+   "id": "decadence-colorado-2024:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
    "performers": [
-    "slander"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "seven-lions"
    ]
   },
   {
-   "id": "decadence-colorado-2024:meduza",
-   "name": "Meduza",
-   "key": "meduza",
+   "id": "decadence-colorado-2024:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
    "performers": [
-    "meduza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chris-lake"
    ]
   },
   {
-   "id": "decadence-colorado-2024:james-hype",
-   "name": "James Hype",
-   "key": "james-hype",
+   "id": "decadence-colorado-2024:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
    "performers": [
-    "james-hype"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tiesto"
    ]
   },
   {
-   "id": "decadence-colorado-2024:morten",
-   "name": "MORTEN",
-   "key": "morten",
+   "id": "decadence-colorado-2024:brondo",
+   "name": "Brondo",
+   "key": "brondo",
    "performers": [
-    "morten"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:rezz",
-   "name": "Rezz",
-   "key": "rezz",
-   "performers": [
-    "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "brondo"
    ]
   },
   {
@@ -286,50 +147,6 @@
    "key": "skepsis",
    "performers": [
     "skepsis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:subtronics",
-   "name": "Subtronics",
-   "key": "subtronics",
-   "performers": [
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:tchami",
-   "name": "Tchami",
-   "key": "tchami",
-   "performers": [
-    "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2024:malaa",
-   "name": "Malaa",
-   "key": "malaa",
-   "performers": [
-    "malaa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -338,36 +155,323 @@
    "key": "wreckno",
    "performers": [
     "wreckno"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:apashe",
+   "name": "Apashe",
+   "key": "apashe",
+   "performers": [
+    "apashe"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:illenium-b2b-salnder",
+   "name": "Illenium b2b Salnder",
+   "key": "illenium-b2b-salnder",
+   "performers": [
+    "illenium",
+    "salnder"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:ecotek",
+   "name": "Ecotek",
+   "key": "ecotek",
+   "performers": [
+    "ecotek"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:morten",
+   "name": "Morten",
+   "key": "morten",
+   "performers": [
+    "morten"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:tchami-x-malaa",
+   "name": "Tchami x Malaa",
+   "key": "tchami-x-malaa",
+   "performers": [
+    "tchami-x-malaa"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:meduza-b2b-james-hype",
+   "name": "Meduza b2b James Hype",
+   "key": "meduza-b2b-james-hype",
+   "performers": [
+    "meduza",
+    "james-hype"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2024:elderbrook-dj-set",
+   "name": "Elderbrook (DJ Set)",
+   "key": "elderbrook-dj-set",
+   "performers": [
+    "elderbrook-dj-set"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-colorado-2024:d1:mainframe-stage:1830:paws",
+   "artistId": "decadence-colorado-2024:paws",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "18:30",
+   "end": "19:20"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:mainframe-stage:1920:william-black",
+   "artistId": "decadence-colorado-2024:william-black",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:mainframe-stage:2020:excision",
+   "artistId": "decadence-colorado-2024:excision",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:mainframe-stage:2130:the-glitch-mob",
+   "artistId": "decadence-colorado-2024:the-glitch-mob",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:mainframe-stage:2240:black-tiger-sex-machine",
+   "artistId": "decadence-colorado-2024:black-tiger-sex-machine",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "22:40",
+   "end": "23:40"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:mainframe-stage:2350:zeds-dead",
+   "artistId": "decadence-colorado-2024:zeds-dead",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:mainframe-stage:0100:liquid-stranger",
+   "artistId": "decadence-colorado-2024:liquid-stranger",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:motherboard-stage:1830:faybl",
+   "artistId": "decadence-colorado-2024:faybl",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "18:30",
+   "end": "20:25"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:motherboard-stage:2025:wax-motif",
+   "artistId": "decadence-colorado-2024:wax-motif",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "20:25",
+   "end": "21:25"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:motherboard-stage:2135:isoxo",
+   "artistId": "decadence-colorado-2024:isoxo",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "21:35",
+   "end": "22:35"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:motherboard-stage:2245:seven-lions",
+   "artistId": "decadence-colorado-2024:seven-lions",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:motherboard-stage:2350:chris-lake",
+   "artistId": "decadence-colorado-2024:chris-lake",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "decadence-colorado-2024:d1:motherboard-stage:0100:tiesto",
+   "artistId": "decadence-colorado-2024:tiesto",
+   "day": 1,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:mainframe-stage:1830:brondo",
+   "artistId": "decadence-colorado-2024:brondo",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "18:30",
+   "end": "19:05"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:mainframe-stage:1905:skepsis",
+   "artistId": "decadence-colorado-2024:skepsis",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:mainframe-stage:2005:wreckno",
+   "artistId": "decadence-colorado-2024:wreckno",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "20:05",
+   "end": "21:05"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:mainframe-stage:2110:apashe",
+   "artistId": "decadence-colorado-2024:apashe",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "21:10",
+   "end": "22:10"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:mainframe-stage:2220:ganja-white-night",
+   "artistId": "decadence-colorado-2024:ganja-white-night",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "22:20",
+   "end": "23:20"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:mainframe-stage:2325:subtronics",
+   "artistId": "decadence-colorado-2024:subtronics",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "23:25",
+   "end": "00:40"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:mainframe-stage:0045:illenium-b2b-salnder",
+   "artistId": "decadence-colorado-2024:illenium-b2b-salnder",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:mainframe-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:motherboard-stage:1830:ecotek",
+   "artistId": "decadence-colorado-2024:ecotek",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "18:30",
+   "end": "20:25"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:motherboard-stage:2025:morten",
+   "artistId": "decadence-colorado-2024:morten",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "20:25",
+   "end": "21:25"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:motherboard-stage:2125:tchami-x-malaa",
+   "artistId": "decadence-colorado-2024:tchami-x-malaa",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "21:25",
+   "end": "22:25"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:motherboard-stage:2230:rezz",
+   "artistId": "decadence-colorado-2024:rezz",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:motherboard-stage:2345:meduza-b2b-james-hype",
+   "artistId": "decadence-colorado-2024:meduza-b2b-james-hype",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "decadence-colorado-2024:d2:motherboard-stage:0045:elderbrook-dj-set",
+   "artistId": "decadence-colorado-2024:elderbrook-dj-set",
+   "day": 2,
+   "stageId": "decadence-colorado-2024:motherboard-stage",
+   "start": "00:45",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/decadence-colorado-2024",
-   "title": "Decadence Colorado 2024 Lineup - Dec 30 - 31, 2024",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/decadenceco24/",
+   "title": "Decadence Denver 2024 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2024-12-27",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "ccd35ce314e1936c1c63d8766a31160f40167c46c320aecbe99ac8c7f69cc91d",
-   "bytes": 781
+   "sha256": "543a4a45b60cdb9acd07263b85f4ad487c86155593395acbb26acd95f93800ae",
+   "bytes": 3489
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/decadence-colorado-2024",
-    "fetchedAt": "2026-12-02",
-    "sha256": "ccd35ce314e1936c1c63d8766a31160f40167c46c320aecbe99ac8c7f69cc91d"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/decadenceco24/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "543a4a45b60cdb9acd07263b85f4ad487c86155593395acbb26acd95f93800ae"
    }
   ]
  }

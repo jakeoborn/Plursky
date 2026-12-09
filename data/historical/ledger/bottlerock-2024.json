@@ -1,19 +1,18 @@
 {
   "id": "bottlerock-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "cbsnews.com",
-    "url": "https://www.cbsnews.com/sanfrancisco/news/3-day-tickets-for-bottlerock-2024-sell-out-daily-line-up-for-music-festival-released/",
-    "title": "3-day tickets for BottleRock 2024 sell out; daily line-up for music festival released",
-    "publisher": "CBS San Francisco",
-    "published": "2024-01-10",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bottlerock-napa-valley-2024",
+    "title": "BottleRock Napa Valley 2024 Set Times & Lineup — May 24 - 26, 2024 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "8c87ba9a70f8f7d0c5eedaa83fb51a6b2a7675b5a4fb32e13b6e6551f7509df4",
-    "bytes": 2252
+    "sha256": "a729e82ea3d21be725499d00ae75c0422194189aabe41d7200467a38b4cf7c40",
+    "bytes": 30263
   },
   "printed": {
     "days": {
@@ -31,11 +30,17 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-04T05:11:56Z rev 1383690942"
   },
-  "note": "CBS San Francisco's copy of the daily lineup the festival released on 10 January 2024; later changes are not shown, and the Culinary Stage is not included. Text saved from Exa's search extract of the article.",
+  "note": "74 sets with start and end times on 4 music stages (JaM Cellars Stage, Verizon Stage, Prudential Stage, Truly Stage), Fri 24 (25), Sat 25 (25), Sun 26 May (24). The same 4 stages appear in Uproxx's 2024 set-times article (https://uproxx.com/music/bottlerock-napa-valley-set-times-for-2024/, start times only, several misspelled names, also lists Wellness and Silent Disco slots), which was fetched but not used. Culinary Stage and silent disco not covered. No BottleRock 2024 Clashfinder found.",
   "verified": {
-    "billings": 77,
-    "inSourceText": true
+    "billings": 74,
+    "inSourceText": true,
+    "sets": 74
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "JaM Cellars Stage",
+    "Verizon Stage",
+    "Prudential Stage",
+    "Truly Stage"
+  ],
   "dropped": []
 }
