@@ -1,25 +1,26 @@
 {
   "id": "medusa-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/medusa-festival-2022",
-    "title": "Medusa Festival 2022 Lineup - Aug 10 - 15, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/medusa2022/",
+    "title": "Medusa Sunbeach Festival 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-08-10",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "e7b5b84e5de9f79b30171bfe87816fbec45dcca134c701be769bf144baa3a2c4",
-    "bytes": 2518
+    "sha256": "70b326aea328c66b8d13c3148487a0f5f2ed4fe2ea1af46396c273e826c5d7e9",
+    "bytes": 4097
   },
   "printed": {
-    "days": {
-      "1": "Aug 12, 2022",
-      "2": "Aug 13, 2022",
-      "3": "Aug 14, 2022"
-    }
+    "title": "Medusa Sunbeach Festival 2022",
+    "days": [
+      "Friday 12th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,7 +31,7 @@
     "evidence": "https://efe.com/cultura/2022-09-15/el-medusa-festival-abre-este-viernes-el-plazo-de-devolucion-de-entradas-y-abonos/",
     "published": "2022-09-15"
   },
-  "note": "JamBase festival listing of the billed lineup by date, with no stages; the page carries no publish date. Acts listed for Aug 10 and 11 (pre-party days) are left out. Only Friday 12 August ran: a downburst toppled structures around 4am that night, during Friday's sets, and Saturday and Sunday were called off, so their billed acts are dropped.",
+  "note": "50 sets on 5 stages (Circus of Madness, Resonance, Symphony, Medusa Beach, Rainbow), all on Friday 12th August. Includes 5 'Warm Up' placeholder rows, not named artists.",
   "cancelledDays": [
     {
       "date": "2022-08-13",
@@ -46,7 +47,7 @@
         "fetchedAt": "2026-12-02",
         "sha256": "4631d08c0b264f8556c1050fe2454f849ddb386bd83fcd01f1b1563f7e4e2cc5"
       },
-      "dropped": 48
+      "dropped": 0
     },
     {
       "date": "2022-08-14",
@@ -62,13 +63,62 @@
         "fetchedAt": "2026-12-02",
         "sha256": "4631d08c0b264f8556c1050fe2454f849ddb386bd83fcd01f1b1563f7e4e2cc5"
       },
-      "dropped": 46
+      "dropped": 0
+    }
+  ],
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Circus of Madness",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Warm Up",
+      "why": "Warm Up marks an unnamed opening slot, not a set by a named act."
+    },
+    {
+      "day": 1,
+      "stage": "Resonance",
+      "start": "18:00",
+      "end": "20:00",
+      "billing": "Warm Up",
+      "why": "Warm Up marks an unnamed opening slot, not a set by a named act."
+    },
+    {
+      "day": 1,
+      "stage": "Symphony",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Warm Up",
+      "why": "Warm Up marks an unnamed opening slot, not a set by a named act."
+    },
+    {
+      "day": 1,
+      "stage": "Medusa Beach",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Warm Up",
+      "why": "Warm Up marks an unnamed opening slot, not a set by a named act."
+    },
+    {
+      "day": 1,
+      "stage": "Rainbow",
+      "start": "18:00",
+      "end": "20:00",
+      "billing": "Warm Up",
+      "why": "Warm Up marks an unnamed opening slot, not a set by a named act."
     }
   ],
   "verified": {
-    "billings": 43,
-    "inSourceText": true
+    "billings": 44,
+    "inSourceText": true,
+    "sets": 45
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Circus of Madness",
+    "Resonance",
+    "Symphony",
+    "Medusa Beach",
+    "Rainbow"
+  ],
   "dropped": []
 }

@@ -1,23 +1,23 @@
 {
   "id": "iii-points-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/iii-points-2022",
-    "title": "III Points 2022 Lineup - Oct 21 - 22, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/iii-points-2022",
+    "title": "III Points 2022 Set Times & Lineup — October 21 - 22, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "11535d2d789d09d6ef53c71c943ec68505e86bc5305c3ad041c7f82cb7ae55d9",
-    "bytes": 3065
+    "sha256": "eed7456f7475d6e0078415d3be5b75f81857c33c889a47b2907ecc32e4666373",
+    "bytes": 61842
   },
   "printed": {
     "days": {
-      "1": "Oct 21, 2022",
-      "2": "Oct 22, 2022"
+      "1": "Friday, October 21",
+      "2": "Saturday, October 22"
     }
   },
   "datesFrom": {
@@ -29,11 +29,24 @@
     "evidence": "https://consequence.net/festival/iii-points-music-festival-2022-lineup-tickets/",
     "published": "2022-06-14"
   },
-  "note": "JamBase's festival listing page, which prints the lineup by day (no stages); no publication date. Text saved from Exa's search extract of the page.",
+  "note": "183 sets on 11 stages; Fri 21 (91), Sat 22 Oct (92), start and end times. Rows from the list section ('III Points 2022 set times · 183 sets · 11 stages', updated Sep 23, 2026). Clashfinder versions found (jmdmiii, iiipoints2041, iiikpoiiints, iipoints2021, undraftedpoints, iiipointsdrafttemplate) are fan fantasy drafts, not the real timetable. Redirect ?day= dropped from url.",
   "verified": {
-    "billings": 168,
-    "inSourceText": true
+    "billings": 173,
+    "inSourceText": true,
+    "sets": 183
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Mind Melt",
+    "Main Frame",
+    "Outer Space",
+    "RC Cola",
+    "Sector 3",
+    "Isotropic",
+    "S3quenc3",
+    "Door IV",
+    "Vision",
+    "Le Rouge",
+    "Skate Space"
+  ],
   "dropped": []
 }

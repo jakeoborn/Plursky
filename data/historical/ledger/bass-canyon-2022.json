@@ -1,24 +1,24 @@
 {
   "id": "bass-canyon-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/bass-canyon-2022",
-    "title": "Bass Canyon 2022 Lineup - Aug 17 - 21, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bass-canyon-2022",
+    "title": "Bass Canyon 2022 Set Times & Lineup — August 19 - 21, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "939d24505358362f884cc4f1aed7b84b84b3aea14a1e48b14b90d378a4d54afe",
-    "bytes": 3167
+    "sha256": "ff1953ae4b15b11809d12b9e78e8cf915f11607fa95ec83f41cb880e573bcc35",
+    "bytes": 42341
   },
   "printed": {
     "days": {
-      "1": "Aug 19, 2022",
-      "2": "Aug 20, 2022",
-      "3": "Aug 21, 2022"
+      "1": "Friday, August 19",
+      "2": "Saturday, August 20",
+      "3": "Sunday, August 21"
     }
   },
   "datesFrom": {
@@ -30,11 +30,16 @@
     "evidence": "https://www.thenewstribune.com/news/state/washington/article264765804.html",
     "published": "2022-08-22"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date. It also lists Aug 17 and 18 (campground pre-party nights before the Friday-to-Sunday festival); those acts are left out.",
+  "note": "93 sets on 3 stages (Canyon Stage, Hilltop Stage, Starlight Stage), Fri 19 (32), Sat 20 (31), Sun 21 Aug (30), start and end times; closing sets end at 1:00a (Fri, Sat) or 12:00a (Sun). Rows parsed from the page's list section ('Bass Canyon 2022 set times · 93 sets · 3 stages', page updated Sep 16, 2026). The early-arrival / pre-party days (Aug 17-18, listed by JamBase) are not in this source. No Bass Canyon 2022 Clashfinder found; EDM.com and EDM Honey print the set times only as an image. The site redirected to ?day=2022-08-19; url recorded without it.",
   "verified": {
-    "billings": 133,
-    "inSourceText": true
+    "billings": 93,
+    "inSourceText": true,
+    "sets": 93
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Canyon Stage",
+    "Hilltop Stage",
+    "Starlight Stage"
+  ],
   "dropped": []
 }

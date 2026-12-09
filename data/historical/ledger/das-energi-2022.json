@@ -1,23 +1,23 @@
 {
   "id": "das-energi-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/das-energi-2022",
-    "title": "Das Energi 2022 Lineup - Aug 12 - 13, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/das-energi-2022",
+    "title": "Das Energi 2022 Set Times & Lineup — August 12 - 13, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "e182729799f2e3bc0234942ef42620ccb52c408bae276d1eb18c4ab4bbaaeda7",
-    "bytes": 1194
+    "sha256": "67f17726d850694a803342f34cbee64d085e3d0741a7dc7ddd7014d38fbac57b",
+    "bytes": 29281
   },
   "printed": {
     "days": {
-      "1": "Aug 12, 2022",
-      "2": "Aug 13, 2022"
+      "1": "Friday, August 12",
+      "2": "Saturday, August 13"
     }
   },
   "datesFrom": {
@@ -29,11 +29,16 @@
     "evidence": "https://edmidentity.com/2022/08/21/das-energi-2022-review/",
     "published": "2022-08-21"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "49 sets on 3 stages (Energi Field, Galactic Flats, Synergy Station), Fri 12 (24) and Sat 13 Aug (25), start and end times, 5pm to 2am each night; sets after midnight (e.g. deadmau5 12:40a-2:00a) kept on the night they belong to. Rows parsed from the page's list section ('Das Energi 2022 set times · 49 sets · 3 stages', page updated Oct 3, 2026). Search returned https://tryhumble.com/festivals/das-energi-2022/set-times, which redirected to the edition page with ?day=2022-08-12; url recorded without it. No Clashfinder found; EDM Identity and Spacelab print the official set times only as an image. A press review calls the main stage 'Titan' and Galactic Flats 'Temple of Boom' that year.",
   "verified": {
-    "billings": 56,
-    "inSourceText": true
+    "billings": 49,
+    "inSourceText": true,
+    "sets": 49
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Energi Field",
+    "Galactic Flats",
+    "Synergy Station"
+  ],
   "dropped": []
 }

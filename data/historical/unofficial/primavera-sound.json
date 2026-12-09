@@ -131,7 +131,7 @@
     "year": 2022,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-06-02",
@@ -165,7 +165,43 @@
       "Weekend 2 · Thursday",
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday"
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Monday 30th May",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Tuesday 31st May",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Wednesday 1st June",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Sunday 5th June",
+          "why": "a city concert between the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Monday 6th June",
+          "why": "a city concert between the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Tuesday 7th June",
+          "why": "a city concert between the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Wednesday 8th June",
+          "why": "a city concert between the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Sunday 12th June",
+          "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+        }
+      ]
+    }
   },
   "primavera-sound-2014": {
     "festivalId": "primavera-sound",

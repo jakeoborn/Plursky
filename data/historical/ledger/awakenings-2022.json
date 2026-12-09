@@ -1,26 +1,28 @@
 {
   "id": "awakenings-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "thedjrevolution.com",
-    "url": "https://www.thedjrevolution.com/awakenings-summer-festival-2022-lineup/",
-    "title": "Awakenings Summer Festival drops HUGE 3-day lineup for 2022",
-    "publisher": "The DJ Revolution",
-    "published": "2022-02-20",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/awakenings22/",
+    "title": "Awakenings Summer Festival 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-06-09",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d731b318673e509679801418c6fb22bdeea9ae92cbd6c82a0906c455511786bd",
-    "bytes": 3265
+    "sha256": "1364c2faf2101e956a128442d717e55df704ee0a9538776488247734699ce6a4",
+    "bytes": 7537
   },
   "printed": {
-    "days": {
-      "1": "Fri 29 th July",
-      "2": "Sat 30 th July",
-      "3": "Sun 31 st July"
-    }
+    "title": "Awakenings Summer Festival 2022",
+    "days": [
+      "Saturday 30th July",
+      "Sunday 31st July",
+      "Friday 29th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,50 @@
     "evidence": "https://www.omroepbrabant.nl/nieuws/4129034/300-klachten-over-festival-awakenings-over-geluid-verkeerschaos-en-dieren",
     "published": "2022-08-04"
   },
-  "note": "The full lineup by day as announced in February 2022; later changes are not shown.",
+  "note": "149 sets on 11 stages (AREA A-D, AREA U-Y, CAMPSITE AREA H and K) over Fri 29 - Sun 31 July. Friday lists only AREA U, V, X, Y and the two campsite areas; Saturday and Sunday list all 11. 24-hour times, sets after midnight end at 01:00. Edit date 2022-06-09 is before the festival; it is the only Summer 2022 version found (aef2022 is the separate Easter festival).",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "CAMPSITE AREA K",
+      "start": "03:30",
+      "end": "05:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "CAMPSITE AREA K",
+      "start": "03:00",
+      "end": "05:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 1,
+      "stage": "CAMPSITE AREA H",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    }
+  ],
   "verified": {
-    "billings": 131,
-    "inSourceText": true
+    "billings": 134,
+    "inSourceText": true,
+    "sets": 146
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "AREA A",
+    "AREA B",
+    "AREA C",
+    "AREA D",
+    "CAMPSITE AREA H",
+    "CAMPSITE AREA K",
+    "AREA U",
+    "AREA V",
+    "AREA W",
+    "AREA X",
+    "AREA Y"
+  ],
   "dropped": []
 }

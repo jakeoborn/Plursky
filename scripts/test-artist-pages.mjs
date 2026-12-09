@@ -55,7 +55,9 @@ function checkPage(k, html) {
   if (pub !== archived) out.push(`${k}: ${pub} "as published" labels for ${archived} archived billings`);
   if (archived && !html.includes(FOOT.replace(/'/g, '&#39;')) && !html.includes(FOOT)) out.push(`${k}: archived billings without the snapshot footnote`);
   const text = visible(html).replace(FOOT, '');
-  const bad = text.match(NEVER);
+  // The alias note prints other billing names as the source printed them
+  // ("The Final Elixir"), so the wording check skips it.
+  const bad = visible(html.replace(/<p class="note">Also billed as [\s\S]*?<\/p>/, ' ')).replace(FOOT, '').match(NEVER);
   if (bad) out.push(`${k}: says "${bad[0]}"`);
   for (const r of a.b) { const f = careers.festivals[r[1]]; if (f && !text.includes(f.name)) { out.push(`${k}: ${f.name} billing not on the page`); break; } }
   const imgs = html.match(/<img [^>]*>/g) || [];

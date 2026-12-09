@@ -1,23 +1,23 @@
 {
   "id": "lights-all-night-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lights-all-night-2022",
-    "title": "Lights All Night 2022 Lineup - Dec 29 - 30, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lights-all-night-2022",
+    "title": "Lights All Night 2022 Set Times & Lineup — December 29 - 30, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "37532676bc2336d52fbb41cfc26ed8aebd16b038848abfa924d82ae2becd6d1d",
-    "bytes": 1245
+    "sha256": "702bbbabf4261ab55dae33b68449b469c742fe4f4f9aa4ce5ba59560c27b0a93",
+    "bytes": 27318
   },
   "printed": {
     "days": {
-      "1": "Dec 29, 2022",
-      "2": "Dec 30, 2022"
+      "1": "Thursday, December 29",
+      "2": "Friday, December 30"
     }
   },
   "datesFrom": {
@@ -29,11 +29,16 @@
     "evidence": "https://www.ultra5280.com/music/2023/1/8/lights-all-night-dallas-market-hall-december-29-30",
     "published": "2023-01-08"
   },
-  "note": "JamBase festival listing page (no publication date) with the lineup by day, headliners and local support.",
+  "note": "45 sets on 3 stages (The Metroplex, Disco Rodeo, The Lonestar); Thu 29 (23), Fri 30 Dec (22), start and end times. Rows from the page's list section ('Lights All Night 2022 set times · 45 sets · 3 stages', updated Oct 8, 2026). No Clashfinder found. The site redirected to ?day=2022-12-29; url recorded without it.",
   "verified": {
-    "billings": 60,
-    "inSourceText": true
+    "billings": 45,
+    "inSourceText": true,
+    "sets": 45
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "The Metroplex",
+    "Disco Rodeo",
+    "The Lonestar"
+  ],
   "dropped": []
 }

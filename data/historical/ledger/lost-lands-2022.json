@@ -1,25 +1,30 @@
 {
   "id": "lost-lands-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lost-lands-2022",
-    "title": "Lost Lands 2022 Lineup - Sep 21 - 25, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lostlands2022/",
+    "title": "Lost Lands [2022] Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-09-13",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "57d6896d69d1db005889c159af8ef840dc0dac065b27960071cf21e462018516",
-    "bytes": 2644
+    "sha256": "74a354b28c35f6b22162d2fb8c2117d6e5d0ba82778d20ead5f4610bf924cc38",
+    "bytes": 7852
   },
   "printed": {
-    "days": {
-      "1": "Sep 23, 2022",
-      "2": "Sep 24, 2022",
-      "3": "Sep 25, 2022"
-    }
+    "title": "Lost Lands [2022]",
+    "days": [
+      "Wednesday 21st September",
+      "Thursday 22nd September",
+      "Friday 23rd September",
+      "Saturday 24th September",
+      "Sunday 25th September"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +35,157 @@
     "evidence": "https://web.archive.org/web/20250918172548/https://www.lostlandsfestival.com/lineup/",
     "published": "2025-09-18"
   },
-  "note": "JamBase festival listing of the Lost Lands 2022 lineup, grouped by date; the page carries no publication date, some joint sets are listed under each member name, and late changes may not be shown. The listing also has Wednesday and Thursday early-arrival acts, outside the census Friday to Sunday run, which are not listed here.",
+  "note": "180 sets on 7 stages (Village Marketplace, Prehistoric Evolution, Wompy Woods, Subsidia, The Forest, The Asteroid, Raptor Valley). Wednesday 21st (10) and Thursday 22nd September (7) are early-entry/camping days outside the edition's 23-25 Sep dates; Friday 55, Saturday 56, Sunday 52. Title prints the year as \\[2022\\]. Alternative lostlands5 (54 sets, 2 stages, edit 2022-09-24) is smaller.",
+  "excluded": [
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "12:50",
+      "end": "13:45",
+      "billing": "VLCN",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "13:45",
+      "end": "14:40",
+      "billing": "VRG",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "14:40",
+      "end": "15:35",
+      "billing": "ZUBAH",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "15:35",
+      "end": "16:30",
+      "billing": "VIPERACTIVE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "16:30",
+      "end": "17:25",
+      "billing": "BLURRD VZN",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "17:25",
+      "end": "18:20",
+      "billing": "AHEE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "18:20",
+      "end": "19:15",
+      "billing": "PERRY WAYNE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "19:15",
+      "end": "20:10",
+      "billing": "WHALES",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "20:10",
+      "end": "21:05",
+      "billing": "UBUR",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 21st September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "21:05",
+      "end": "22:00",
+      "billing": "BENDA",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 22nd September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "LEKTRIQUE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 22nd September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "BRUNCHBEATZ",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 22nd September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "SAM LAMAR",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 22nd September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "ARTIX!",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 22nd September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "POINT.BLANK",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 22nd September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "FELMAX",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 22nd September",
+      "stage": "VILLAGE MARKETPLACE STAGE",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "JIQUI",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    }
+  ],
   "verified": {
-    "billings": 160,
-    "inSourceText": true
+    "billings": 163,
+    "inSourceText": true,
+    "sets": 163
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "PREHISTORIC EVOLUTION",
+    "WOMPY WOODS",
+    "SUBSIDIA STAGE",
+    "THE FOREST STAGE",
+    "THE ASTEROID",
+    "RAPTOR VALLEY"
+  ],
   "dropped": []
 }

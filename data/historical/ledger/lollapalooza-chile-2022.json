@@ -1,25 +1,24 @@
 {
   "id": "lollapalooza-chile-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "es.wikipedia.org",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2022",
-    "title": "Lollapalooza Chile 2022",
-    "publisher": "Wikipedia (Spanish)",
-    "published": "2026-09-02",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2022",
+    "title": "Lollapalooza Chile 2022 Set Times & Lineup — March 18 - 20, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "47d01cd33a5de463b84f62a76d39afd51c6acc44686b640586f672fbea8c482a",
-    "bytes": 4449
+    "sha256": "07364c5587d7e6b38bbc811457da1b4d2a71a868e9e429fbba0de8f1d5f2cefd",
+    "bytes": 47542
   },
   "printed": {
     "days": {
-      "1": "Viernes 18 de marzo",
-      "2": "Sábado 19 de marzo",
-      "3": "Domingo 20 de marzo"
+      "1": "Friday, March 18",
+      "2": "Saturday, March 19",
+      "3": "Sunday, March 20"
     }
   },
   "datesFrom": {
@@ -31,18 +30,94 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-18T21:18:06Z rev 1386491244"
   },
-  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 2 September 2026); the Kidzapalooza children's stage and the radio-sponsored MIX Stage (DJ mixers and label showcases) are left out.",
+  "note": "Page lists 116 sets on 8 stages (AXE, Banco de Chile, VTR, MIX, Perry's, Lotus, Aldea Verde, Kidzapalooza); rows.tsv has 114: skipped two non-music rows, Kramer (CL) (comedian, VTR, Sun) and Jean Paul Olhaberry (magician, Kidzapalooza, Sun). Fri 18 (37), Sat 19 (39), Sun 20 Mar (38). Clashfinder lollapaloozachile2022 has only 5 stages and still lists Jane's Addiction; Mega.cl press list has 7 stages/110 sets and a wrong day heading ('Sábado 20 de marzo' for the 19th). Redirect ?day= dropped from url.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "Cuenta Cartón",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "14:30",
+      "end": "15:15",
+      "billing": "Banda Porota",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Los Fi",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "Daboom",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "14:30",
+      "end": "15:15",
+      "billing": "Los Frutantes",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Los Pulentos",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "13:15",
+      "end": "14:00",
+      "billing": "Kalfu",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "14:30",
+      "end": "15:15",
+      "billing": "Los Patapelá",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Astropoetas",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    }
+  ],
   "verified": {
-    "billings": 97,
-    "inSourceText": true
+    "billings": 103,
+    "inSourceText": true,
+    "sets": 105
   },
   "stageOrder": [
-    "VTR Stage",
-    "Banco de Chile Stage",
-    "Axe Stage",
-    "Perry's Stage by VTR",
-    "Lotus Stage",
-    "Aldea Verde Stage by Engie"
+    "VTR",
+    "Banco de Chile",
+    "Perry's",
+    "AXE",
+    "Lotus",
+    "Aldea Verde",
+    "MIX"
   ],
   "dropped": []
 }

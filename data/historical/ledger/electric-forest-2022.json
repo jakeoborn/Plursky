@@ -1,22 +1,35 @@
 {
   "id": "electric-forest-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "exronmusic.com",
-    "url": "https://exronmusic.com/2022/04/01/electric-forest-finalizes-2022-lineup/",
-    "title": "Electric Forest Finalizes 2022 Lineup with Porter Robinson’s Air2Earth Project, Fred Again…,The Knocks, and more",
-    "publisher": "Exron",
-    "published": "2022-04-01",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "22d5c3864a52beb54333f5f7ec248b03e3d14d30c0db6b51135e69700caaa888",
-    "bytes": 2958
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/eforest22/",
+    "title": "Electric Forest 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-06-21",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "c8092e88bd9c156fb9b5b877b591f67447899bf46a130c670d41ae52f32d4edf",
+    "bytes": 7799
   },
   "printed": {
-    "days": null
+    "title": "Electric Forest 2022",
+    "days": [
+      "Thursday 23rd June",
+      "Friday 24th June",
+      "Saturday 25th June",
+      "Sunday 26th June"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "1665868de5a653ad8f46eea5eab96d5075fc5ce233dafaf53ac7e5867c162b57",
+      "sets": 172,
+      "pageOffset": -14400
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +40,103 @@
     "evidence": "https://www.billboard.com/music/music-news/electric-forest-2022-mom-review-1235107958/",
     "published": "2022-06-29"
   },
-  "note": "Exron's A-Z list of 118 acts with no days or stages; it matches the lineup first announced on 7 December 2021 and leaves out acts added later that its own headline names (Air2Earth, Fred again.., The Knocks), so later additions and changes are not shown.",
+  "note": "172 entries on 6 stages (Ranch Arena, Sherwood Court, Tripolee, Carousel Club, The Observatory, Honeycomb), Thu 23 - Sun 26 June 2022. Times are 12-hour with no am/pm (e.g. '11:45 - 1:00Disclosure', '2:00 - 3:15Subtronics' after midnight, but '12:00 - 1:15Yoga with Hannah Muse' at noon), so the page's HTML from the same scrape is saved as source.html (config timefmt g:ia). It is the only 2022 Clashfinder found. Non-music entries: Yoga with Hannah Muse (Tripolee, Fri-Sun noon), Discovery Project Winner, Plug In Performer Showcase, and on Honeycomb 'The Best Dance Class of Your Life with Dando', a slot named 'Honeycomb', Her Forest Women's Circle, Joy's 4:20 Adventure, Rumble in the Bumble - Hip Hop Battle & Showcase, Pride Parade. Edit 2022-06-21, two days before the festival. Alternative with full times: https://tryhumble.com/festivals/electric-forest-2022 (Humble, 6 stages) - not used, Clashfinder takes precedence.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Honeycomb",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "The Best Dance Class of Your Life with Dando",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Yoga with Hannah Muse",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Honeycomb",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Her Forest Women's Circle",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Honeycomb",
+      "start": "17:00",
+      "end": "19:00",
+      "billing": "Rumble in the Bumble - Hip Hop Battle & Showcase",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Yoga with Hannah Muse",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Carousel Club",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Plug In Performer Showcase",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Honeycomb",
+      "start": "18:15",
+      "end": "20:15",
+      "billing": "Rumble in the Bumble - Hip Hop Battle & Showcase",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Yoga with Hannah Muse",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    },
+    {
+      "day": 4,
+      "stage": "Honeycomb",
+      "start": "15:00",
+      "end": "15:30",
+      "billing": "Pride Parade",
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    }
+  ],
   "verified": {
-    "billings": 118,
-    "inSourceText": true
+    "billings": 150,
+    "inSourceText": true,
+    "sets": 163
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Ranch Arena",
+    "Sherwood Court",
+    "Tripolee",
+    "Carousel Club",
+    "The Observatory",
+    "Honeycomb"
+  ],
+  "dropped": [
+    {
+      "day": 4,
+      "stage": "Tripolee",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Discovery Project Winner",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

@@ -1,27 +1,29 @@
 {
   "id": "defqon1-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "hardstyle.com",
-    "url": "https://hardstyle.com/en/news/this-is-the-full-defqon1-2022-line-up",
-    "title": "THIS IS THE FULL DEFQON.1 2022 LINE-UP",
-    "publisher": "Hardstyle.com",
-    "published": "2022-03-11",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/defqon12022primalenergy/",
+    "title": "Defqon.1 Festival 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-06-03",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "8faed41000f9a2b3062fa6a6aded8ab3c64c2a3a9cea2279627fd528b570bbb2",
-    "bytes": 6686
+    "sha256": "346fe9a731982ae2f91357e83599e26215040f8c4e0682204e71c19921db0058",
+    "bytes": 14458
   },
   "printed": {
-    "days": {
-      "1": "THURSDAY",
-      "2": "FRESH FRIDAY",
-      "3": "SATURDAY",
-      "4": "SUNDAY FUNDAY"
-    }
+    "title": "Defqon.1 Festival 2022",
+    "days": [
+      "Friday 24th June",
+      "Saturday 25th June",
+      "Sunday 26th June",
+      "Thursday 23rd June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,11 +34,30 @@
     "evidence": "https://www.destentor.nl/dronten/377-klachten-vanwege-geluidsoverlast-defqon-1-in-biddinghuizen~a05fb518/",
     "published": "2022-06-28"
   },
-  "note": "The full lineup as announced on 11 March 2022, listed alphabetically per day with no stages and with the stage hosts (MCs) among the acts; later changes are not shown, and the Warrior Workout and a contest slot are left out.",
-  "verified": {
-    "billings": 315,
-    "inSourceText": true
+  "note": "386 sets on 14 stages (RED, BLUE, BLACK, UV, Magenta, INDIGO, Yellow, Gold, Purple, Silver, THE BIG CHILL, Wasted Land 1, Wasted Land 2, The Funky Cat (Silent)), Thu 23 - Sun 26 June 2022; Thursday is the campsite warm-up night (BLACK, BLUE, INDIGO, UV, THE BIG CHILL, Wasted Land 1 and 2, Funky Cat). 24-hour times. Includes ceremony slots such as 'The Opening Ceremony: This Is Sefa' (RED, Fri 13:00). Edit 2022-06-03, three weeks before the festival, but it is the fullest version and its running orders match the other two. Other versions seen: https://clashfinder.com/m/dq22/ (315 sets on the 10 main stages, edit 2024-06-22, after the festival) and https://clashfinder.com/m/dq2022/ (317 sets on 10 stages, edit 2022-06-03); main-stage times agree across all three. A Reddit post said one Clashfinder's Friday was off by an hour; spot checks of Friday RED match across all three versions.",
+  "spellings": {
+    "Mjay": "MJay"
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 366,
+    "inSourceText": true,
+    "sets": 386
+  },
+  "stageOrder": [
+    "RED",
+    "BLUE",
+    "BLACK",
+    "UV",
+    "Magenta",
+    "INDIGO",
+    "Yellow",
+    "Gold",
+    "Purple",
+    "Silver",
+    "THE BIG CHILL",
+    "The Funky Cat (Silent)",
+    "Wasted Land 1",
+    "Wasted Land 2"
+  ],
   "dropped": []
 }

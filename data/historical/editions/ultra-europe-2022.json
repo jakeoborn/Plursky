@@ -5,7 +5,7 @@
  "year": 2022,
  "timezone": "Europe/Zagreb",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,229 +25,45 @@
  ],
  "stages": [
   {
-   "id": "ultra-europe-2022:ultra-main-stage",
-   "name": "Ultra Main Stage"
+   "id": "ultra-europe-2022:main-stage",
+   "name": "Main Stage"
   },
   {
    "id": "ultra-europe-2022:resistance",
    "name": "Resistance"
+  },
+  {
+   "id": "ultra-europe-2022:umf-radio-stage",
+   "name": "UMF Radio Stage"
+  },
+  {
+   "id": "ultra-europe-2022:oasis-stage",
+   "name": "Oasis Stage"
   }
  ],
  "artists": [
   {
-   "id": "ultra-europe-2022:above-and-beyond",
-   "name": "Above and Beyond",
-   "key": "above-and-beyond",
+   "id": "ultra-europe-2022:frank-walker",
+   "name": "Frank Walker",
+   "key": "frank-walker",
    "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
-   "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2022:resistance"
-    }
+    "frank-walker"
    ]
   },
   {
-   "id": "ultra-europe-2022:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
+   "id": "ultra-europe-2022:sam-feldt",
+   "name": "Sam Feldt",
+   "key": "sam-feldt",
    "performers": [
-    "afrojack"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:alesso",
-   "name": "Alesso",
-   "key": "alesso",
-   "performers": [
-    "alesso"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:amelie-lens",
-   "name": "Amelie Lens",
-   "key": "amelie-lens",
-   "performers": [
-    "amelie-lens"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2022:resistance"
-    }
+    "sam-feldt"
    ]
   },
   {
-   "id": "ultra-europe-2022:armin-van-buuren",
-   "name": "Armin van Buuren",
-   "key": "armin-van-buuren",
+   "id": "ultra-europe-2022:sofi-tukker-presents-dj-set",
+   "name": "Sofi Tukker presents: DJ Set",
+   "key": "sofi-tukker-presents-dj-set",
    "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2022:ultra-main-stage"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2022:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:hardwell",
-   "name": "Hardwell",
-   "key": "hardwell",
-   "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2022:ultra-main-stage"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2022:joseph-capriati",
-   "name": "Joseph Capriati",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2022:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2022:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2022:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2022:marshmello",
-   "name": "Marshmello",
-   "key": "marshmello",
-   "performers": [
-    "marshmello"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
-   "performers": [
-    "martin-garrix"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:nicky-romero",
-   "name": "Nicky Romero",
-   "key": "nicky-romero",
-   "performers": [
-    "nicky-romero"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:nina-kraviz",
-   "name": "Nina Kraviz",
-   "key": "nina-kraviz",
-   "performers": [
-    "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2022:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2022:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
-   "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2022:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2022:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
-   "performers": [
-    "steve-aoki"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:tiesto",
-   "name": "Tiësto",
-   "key": "tiesto",
-   "performers": [
-    "tiesto"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:timmy-trumpet",
-   "name": "Timmy Trumpet",
-   "key": "timmy-trumpet",
-   "performers": [
-    "timmy-trumpet"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2022:ultra-main-stage"
-    }
+    "sofi-tukker-presents-dj-set"
    ]
   },
   {
@@ -256,485 +72,31 @@
    "key": "vini-vici",
    "performers": [
     "vini-vici"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "ultra-europe-2022:acraze",
-   "name": "ACRAZE",
-   "key": "acraze",
+   "id": "ultra-europe-2022:afrojack",
+   "name": "AFROJACK",
+   "key": "afrojack",
    "performers": [
-    "acraze"
-   ],
-   "appearances": []
+    "afrojack"
+   ]
   },
   {
-   "id": "ultra-europe-2022:airod",
-   "name": "Airod",
-   "key": "airod",
+   "id": "ultra-europe-2022:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
    "performers": [
-    "airod"
-   ],
-   "appearances": []
+    "marshmello"
+   ]
   },
   {
-   "id": "ultra-europe-2022:anna",
-   "name": "ANNA",
-   "key": "anna",
+   "id": "ultra-europe-2022:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
    "performers": [
-    "anna"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:frank-walker",
-   "name": "Frank Walker",
-   "key": "frank-walker",
-   "performers": [
-    "frank-walker"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:ilario-alicante",
-   "name": "Ilario Alicante",
-   "key": "ilario-alicante",
-   "performers": [
-    "ilario-alicante"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:krewella",
-   "name": "Krewella",
-   "key": "krewella",
-   "performers": [
-    "krewella"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:sam-feldt",
-   "name": "Sam Feldt",
-   "key": "sam-feldt",
-   "performers": [
-    "sam-feldt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:sofi-tukker-dj-set",
-   "name": "SOFI TUKKER (DJ set)",
-   "key": "sofi-tukker-dj-set",
-   "performers": [
-    "sofi-tukker-dj-set"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:adam-de-great",
-   "name": "Adam De Great",
-   "key": "adam-de-great",
-   "performers": [
-    "adam-de-great"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:albert-novo",
-   "name": "Albert Novo",
-   "key": "albert-novo",
-   "performers": [
-    "albert-novo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:ang",
-   "name": "Ang",
-   "key": "ang",
-   "performers": [
-    "ang"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:ares-carter",
-   "name": "Ares Carter",
-   "key": "ares-carter",
-   "performers": [
-    "ares-carter"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:avadox-and-mc-goos",
-   "name": "Avadox & MC Goos",
-   "key": "avadox-and-mc-goos",
-   "performers": [
-    "avadox-and-mc-goos"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:bank",
-   "name": "Bank",
-   "key": "bank",
-   "performers": [
-    "bank"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:chris-willsman",
-   "name": "Chris Willsman",
-   "key": "chris-willsman",
-   "performers": [
-    "chris-willsman"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:chvos",
-   "name": "Chvos",
-   "key": "chvos",
-   "performers": [
-    "chvos"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:dj-dadoo",
-   "name": "DJ Dadoo",
-   "key": "dj-dadoo",
-   "performers": [
-    "dj-dadoo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:dallerium",
-   "name": "Dallerium",
-   "key": "dallerium",
-   "performers": [
-    "dallerium"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:danny-black",
-   "name": "Danny Black",
-   "key": "danny-black",
-   "performers": [
-    "danny-black"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:dimitri-saidi",
-   "name": "Dimitri Saidi",
-   "key": "dimitri-saidi",
-   "performers": [
-    "dimitri-saidi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:dj-tora",
-   "name": "DJ Tora",
-   "key": "dj-tora",
-   "performers": [
-    "dj-tora"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:fat-tony",
-   "name": "Fat Tony",
-   "key": "fat-tony",
-   "performers": [
-    "fat-tony"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:fidelak",
-   "name": "Fidelak",
-   "key": "fidelak",
-   "performers": [
-    "fidelak"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:full-ferry",
-   "name": "Full Ferry",
-   "key": "full-ferry",
-   "performers": [
-    "full-ferry"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:igor",
-   "name": "Igor",
-   "key": "igor",
-   "performers": [
-    "igor"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:ivan-mastermix",
-   "name": "Ivan Mastermix",
-   "key": "ivan-mastermix",
-   "performers": [
-    "ivan-mastermix"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:jean-philippe",
-   "name": "Jean Philippe",
-   "key": "jean-philippe",
-   "performers": [
-    "jean-philippe"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:jerry-davila-and-dj-pelos",
-   "name": "Jerry Davila & DJ Pelos",
-   "key": "jerry-davila-and-dj-pelos",
-   "performers": [
-    "jerry-davila-and-dj-pelos"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:jimmy-clash",
-   "name": "Jimmy Clash",
-   "key": "jimmy-clash",
-   "performers": [
-    "jimmy-clash"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:k-icm",
-   "name": "K-ICM",
-   "key": "k-icm",
-   "performers": [
-    "k-icm"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:kaane",
-   "name": "Kaane",
-   "key": "kaane",
-   "performers": [
-    "kaane"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:kentaro",
-   "name": "Kentaro",
-   "key": "kentaro",
-   "performers": [
-    "kentaro"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:kreso",
-   "name": "Kreso",
-   "key": "kreso",
-   "performers": [
-    "kreso"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:lollypop",
-   "name": "Lollypop",
-   "key": "lollypop",
-   "performers": [
-    "lollypop"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:lorenzo",
-   "name": "Lorenzo",
-   "key": "lorenzo",
-   "performers": [
-    "lorenzo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:lukeas-inneman",
-   "name": "Lukeas Inneman",
-   "key": "lukeas-inneman",
-   "performers": [
-    "lukeas-inneman"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:medun",
-   "name": "Medun",
-   "key": "medun",
-   "performers": [
-    "medun"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:mike-and-me",
-   "name": "Mike & Me",
-   "key": "mike-and-me",
-   "performers": [
-    "mike-and-me"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:mike-valle",
-   "name": "Mike Valle",
-   "key": "mike-valle",
-   "performers": [
-    "mike-valle"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:moon-shot",
-   "name": "Moon Shot",
-   "key": "moon-shot",
-   "performers": [
-    "moon-shot"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:mykris",
-   "name": "Mykris",
-   "key": "mykris",
-   "performers": [
-    "mykris"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:nome",
-   "name": "Nome",
-   "key": "nome",
-   "performers": [
-    "nome"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:norberto-loco",
-   "name": "Norberto Loco",
-   "key": "norberto-loco",
-   "performers": [
-    "norberto-loco"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:paul-woods",
-   "name": "Paul Woods",
-   "key": "paul-woods",
-   "performers": [
-    "paul-woods"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:pero-fullhouse",
-   "name": "Pero Fullhouse",
-   "key": "pero-fullhouse",
-   "performers": [
-    "pero-fullhouse"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:pete-spruce",
-   "name": "Pete Spruce",
-   "key": "pete-spruce",
-   "performers": [
-    "pete-spruce"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:peznt",
-   "name": "Peznt",
-   "key": "peznt",
-   "performers": [
-    "peznt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:pink-panda",
-   "name": "Pink Panda",
-   "key": "pink-panda",
-   "performers": [
-    "pink-panda"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:plastik-funk",
-   "name": "Plastik Funk",
-   "key": "plastik-funk",
-   "performers": [
-    "plastik-funk"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:pretty-pink",
-   "name": "Pretty Pink",
-   "key": "pretty-pink",
-   "performers": [
-    "pretty-pink"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:reggio",
-   "name": "Reggio",
-   "key": "reggio",
-   "performers": [
-    "reggio"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:renato-s",
-   "name": "Renato S",
-   "key": "renato-s",
-   "performers": [
-    "renato-s"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ultra-europe-2022:rewire",
-   "name": "Rewire",
-   "key": "rewire",
-   "performers": [
-    "rewire"
-   ],
-   "appearances": []
+    "armin-van-buuren"
+   ]
   },
   {
    "id": "ultra-europe-2022:rory-lynam-and-dave-caffrey",
@@ -742,53 +104,79 @@
    "key": "rory-lynam-and-dave-caffrey",
    "performers": [
     "rory-lynam-and-dave-caffrey"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "ultra-europe-2022:ryu-and-dante",
-   "name": "Ryu & Dante",
-   "key": "ryu-and-dante",
+   "id": "ultra-europe-2022:dmitri-saidi",
+   "name": "Dmitri Saidi",
+   "key": "dmitri-saidi",
    "performers": [
-    "ryu-and-dante"
-   ],
-   "appearances": []
+    "dmitri-saidi"
+   ]
   },
   {
-   "id": "ultra-europe-2022:sound-of-yaz",
-   "name": "Sound of Yaz",
-   "key": "sound-of-yaz",
+   "id": "ultra-europe-2022:airod",
+   "name": "AIROD",
+   "key": "airod",
    "performers": [
-    "sound-of-yaz"
-   ],
-   "appearances": []
+    "airod"
+   ]
   },
   {
-   "id": "ultra-europe-2022:st-vibe",
-   "name": "St. Vibe",
-   "key": "st-vibe",
+   "id": "ultra-europe-2022:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
    "performers": [
-    "st-vibe"
-   ],
-   "appearances": []
+    "richie-hawtin"
+   ]
   },
   {
-   "id": "ultra-europe-2022:terry-goden",
-   "name": "Terry Goden",
-   "key": "terry-goden",
+   "id": "ultra-europe-2022:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
    "performers": [
-    "terry-goden"
-   ],
-   "appearances": []
+    "amelie-lens"
+   ]
   },
   {
-   "id": "ultra-europe-2022:tigitomo-in-der-muhlen",
-   "name": "TigiTomo In Der Muhlen",
-   "key": "tigitomo-in-der-muhlen",
+   "id": "ultra-europe-2022:chris-willsman",
+   "name": "Chris Willsman",
+   "key": "chris-willsman",
    "performers": [
-    "tigitomo-in-der-muhlen"
-   ],
-   "appearances": []
+    "chris-willsman"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:lorenzo",
+   "name": "Lorenzo",
+   "key": "lorenzo",
+   "performers": [
+    "lorenzo"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:dadoo",
+   "name": "Dadoo",
+   "key": "dadoo",
+   "performers": [
+    "dadoo"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:dallerium",
+   "name": "Dallerium",
+   "key": "dallerium",
+   "performers": [
+    "dallerium"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:peznt",
+   "name": "PEZNT",
+   "key": "peznt",
+   "performers": [
+    "peznt"
+   ]
   },
   {
    "id": "ultra-europe-2022:vedran-car",
@@ -796,8 +184,31 @@
    "key": "vedran-car",
    "performers": [
     "vedran-car"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:mike-and-me",
+   "name": "Mike & Me",
+   "key": "mike-and-me",
+   "performers": [
+    "mike-and-me"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:r3wire",
+   "name": "R3WIRE",
+   "key": "r3wire",
+   "performers": [
+    "r3wire"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:plastik-funk",
+   "name": "Plastik Funk",
+   "key": "plastik-funk",
+   "performers": [
+    "plastik-funk"
+   ]
   },
   {
    "id": "ultra-europe-2022:wags",
@@ -805,17 +216,31 @@
    "key": "wags",
    "performers": [
     "wags"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "ultra-europe-2022:wedamnz",
-   "name": "Wedamnz",
+   "name": "WeDamnz",
    "key": "wedamnz",
    "performers": [
     "wedamnz"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:nome",
+   "name": "Nome",
+   "key": "nome",
+   "performers": [
+    "nome"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:jean-philippe",
+   "name": "Jean Philippe",
+   "key": "jean-philippe",
+   "performers": [
+    "jean-philippe"
+   ]
   },
   {
    "id": "ultra-europe-2022:wekingz",
@@ -823,8 +248,391 @@
    "key": "wekingz",
    "performers": [
     "wekingz"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:moonshot",
+   "name": "Moonshot",
+   "key": "moonshot",
+   "performers": [
+    "moonshot"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:st-vibe",
+   "name": "St. Vibe",
+   "key": "st-vibe",
+   "performers": [
+    "st-vibe"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:zuninjo",
+   "name": "Žuninjo",
+   "key": "zuninjo",
+   "performers": [
+    "zuninjo"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:mykris",
+   "name": "MYKRIS",
+   "key": "mykris",
+   "performers": [
+    "mykris"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:kreso",
+   "name": "Kreso",
+   "key": "kreso",
+   "performers": [
+    "kreso"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:pero-fullhouse",
+   "name": "Pero Fullhouse",
+   "key": "pero-fullhouse",
+   "performers": [
+    "pero-fullhouse"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:ilario-alicante",
+   "name": "Ilario Alicante",
+   "key": "ilario-alicante",
+   "performers": [
+    "ilario-alicante"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:renato-s",
+   "name": "Renato S",
+   "key": "renato-s",
+   "performers": [
+    "renato-s"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:lukas-innemann",
+   "name": "Lukas Innemann",
+   "key": "lukas-innemann",
+   "performers": [
+    "lukas-innemann"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:mike-vale",
+   "name": "Mike Vale",
+   "key": "mike-vale",
+   "performers": [
+    "mike-vale"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:ares-carter",
+   "name": "Ares Carter",
+   "key": "ares-carter",
+   "performers": [
+    "ares-carter"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:albert-novo",
+   "name": "Albert Novo",
+   "key": "albert-novo",
+   "performers": [
+    "albert-novo"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:pink-panda",
+   "name": "Pink Panda",
+   "key": "pink-panda",
+   "performers": [
+    "pink-panda"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:dj-tora",
+   "name": "DJ Tora",
+   "key": "dj-tora",
+   "performers": [
+    "dj-tora"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:jerry-davila-and-dj-pelos",
+   "name": "Jerry Davila & DJ Pelos",
+   "key": "jerry-davila-and-dj-pelos",
+   "performers": [
+    "jerry-davila-and-dj-pelos"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:norberto-loco",
+   "name": "Norberto Loco",
+   "key": "norberto-loco",
+   "performers": [
+    "norberto-loco"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:jimmy-clash-and-tricky-gullivan",
+   "name": "Jimmy Clash & Tricky Gullivan",
+   "key": "jimmy-clash-and-tricky-gullivan",
+   "performers": [
+    "jimmy-clash-and-tricky-gullivan"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:terry-golden",
+   "name": "Terry Golden",
+   "key": "terry-golden",
+   "performers": [
+    "terry-golden"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:chvos",
+   "name": "CHVOS",
+   "key": "chvos",
+   "performers": [
+    "chvos"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:tigi",
+   "name": "Tigi",
+   "key": "tigi",
+   "performers": [
+    "tigi"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:sound-of-yaz",
+   "name": "Sound of Yaz",
+   "key": "sound-of-yaz",
+   "performers": [
+    "sound-of-yaz"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:danny-black",
+   "name": "Danny Black",
+   "key": "danny-black",
+   "performers": [
+    "danny-black"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:kaane",
+   "name": "Kaane",
+   "key": "kaane",
+   "performers": [
+    "kaane"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:adam-de-great",
+   "name": "Adam De Great",
+   "key": "adam-de-great",
+   "performers": [
+    "adam-de-great"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:acraze",
+   "name": "ACRAZE",
+   "key": "acraze",
+   "performers": [
+    "acraze"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:fidelak",
+   "name": "Fidelak",
+   "key": "fidelak",
+   "performers": [
+    "fidelak"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:full-ferry",
+   "name": "Full Ferry",
+   "key": "full-ferry",
+   "performers": [
+    "full-ferry"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:pretty-pink",
+   "name": "Pretty Pink",
+   "key": "pretty-pink",
+   "performers": [
+    "pretty-pink"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:anna",
+   "name": "ANNA",
+   "key": "anna",
+   "performers": [
+    "anna"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:ryu-and-dante",
+   "name": "Ryu & Dante",
+   "key": "ryu-and-dante",
+   "performers": [
+    "ryu-and-dante"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:paul-woods",
+   "name": "Paul Woods",
+   "key": "paul-woods",
+   "performers": [
+    "paul-woods"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:lollypop",
+   "name": "Lollypop",
+   "key": "lollypop",
+   "performers": [
+    "lollypop"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:ivan-mastermix",
+   "name": "Ivan Mastermix",
+   "key": "ivan-mastermix",
+   "performers": [
+    "ivan-mastermix"
+   ]
   },
   {
    "id": "ultra-europe-2022:wincent-wolf",
@@ -832,42 +640,808 @@
    "key": "wincent-wolf",
    "performers": [
     "wincent-wolf"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "ultra-europe-2022:zunino",
-   "name": "Zunino",
-   "key": "zunino",
+   "id": "ultra-europe-2022:reggio",
+   "name": "Reggio",
+   "key": "reggio",
    "performers": [
-    "zunino"
-   ],
-   "appearances": []
+    "reggio"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:ang",
+   "name": "ANG",
+   "key": "ang",
+   "performers": [
+    "ang"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:k-icm",
+   "name": "K-ICM",
+   "key": "k-icm",
+   "performers": [
+    "k-icm"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:avadox-and-mc-goos",
+   "name": "Avadox & MC Goos",
+   "key": "avadox-and-mc-goos",
+   "performers": [
+    "avadox-and-mc-goos"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:tomo-in-der-muhlen",
+   "name": "Tomo in der Muhlen",
+   "key": "tomo-in-der-muhlen",
+   "performers": [
+    "tomo-in-der-muhlen"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:dj-kentaro",
+   "name": "DJ Kentaro",
+   "key": "dj-kentaro",
+   "performers": [
+    "dj-kentaro"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:bank",
+   "name": "Bank",
+   "key": "bank",
+   "performers": [
+    "bank"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:medun",
+   "name": "MEDUN",
+   "key": "medun",
+   "performers": [
+    "medun"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:fat-tony",
+   "name": "Fät Tony",
+   "key": "fat-tony",
+   "performers": [
+    "fat-tony"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:igor",
+   "name": "Igor",
+   "key": "igor",
+   "performers": [
+    "igor"
+   ]
+  },
+  {
+   "id": "ultra-europe-2022:pete-spruce",
+   "name": "Pete Spruce",
+   "key": "pete-spruce",
+   "performers": [
+    "pete-spruce"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "ultra-europe-2022:d1:main-stage:1900:frank-walker",
+   "artistId": "ultra-europe-2022:frank-walker",
+   "day": 1,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "19:00",
+   "end": "20:05"
+  },
+  {
+   "id": "ultra-europe-2022:d1:main-stage:2005:sam-feldt",
+   "artistId": "ultra-europe-2022:sam-feldt",
+   "day": 1,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "20:05",
+   "end": "21:40"
+  },
+  {
+   "id": "ultra-europe-2022:d1:main-stage:2140:sofi-tukker-presents-dj-set",
+   "artistId": "ultra-europe-2022:sofi-tukker-presents-dj-set",
+   "day": 1,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "21:40",
+   "end": "23:15"
+  },
+  {
+   "id": "ultra-europe-2022:d1:main-stage:2315:vini-vici",
+   "artistId": "ultra-europe-2022:vini-vici",
+   "day": 1,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "23:15",
+   "end": "00:20"
+  },
+  {
+   "id": "ultra-europe-2022:d1:main-stage:0020:afrojack",
+   "artistId": "ultra-europe-2022:afrojack",
+   "day": 1,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "00:20",
+   "end": "01:55"
+  },
+  {
+   "id": "ultra-europe-2022:d1:main-stage:0155:marshmello",
+   "artistId": "ultra-europe-2022:marshmello",
+   "day": 1,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "01:55",
+   "end": "03:30"
+  },
+  {
+   "id": "ultra-europe-2022:d1:main-stage:0330:armin-van-buuren",
+   "artistId": "ultra-europe-2022:armin-van-buuren",
+   "day": 1,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:resistance:1900:rory-lynam-and-dave-caffrey",
+   "artistId": "ultra-europe-2022:rory-lynam-and-dave-caffrey",
+   "day": 1,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:resistance:2100:dmitri-saidi",
+   "artistId": "ultra-europe-2022:dmitri-saidi",
+   "day": 1,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:resistance:2300:airod",
+   "artistId": "ultra-europe-2022:airod",
+   "day": 1,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:resistance:0100:richie-hawtin",
+   "artistId": "ultra-europe-2022:richie-hawtin",
+   "day": 1,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:resistance:0300:amelie-lens",
+   "artistId": "ultra-europe-2022:amelie-lens",
+   "day": 1,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:1900:chris-willsman",
+   "artistId": "ultra-europe-2022:chris-willsman",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "19:00",
+   "end": "19:40"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:1940:lorenzo",
+   "artistId": "ultra-europe-2022:lorenzo",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "19:40",
+   "end": "20:20"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:2020:dadoo",
+   "artistId": "ultra-europe-2022:dadoo",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "20:20",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:2100:dallerium",
+   "artistId": "ultra-europe-2022:dallerium",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "21:00",
+   "end": "21:40"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:2140:peznt",
+   "artistId": "ultra-europe-2022:peznt",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "21:40",
+   "end": "22:20"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:2220:vedran-car",
+   "artistId": "ultra-europe-2022:vedran-car",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "22:20",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:2300:mike-and-me",
+   "artistId": "ultra-europe-2022:mike-and-me",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:0000:r3wire",
+   "artistId": "ultra-europe-2022:r3wire",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:0100:plastik-funk",
+   "artistId": "ultra-europe-2022:plastik-funk",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:0200:wags",
+   "artistId": "ultra-europe-2022:wags",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:0300:wedamnz",
+   "artistId": "ultra-europe-2022:wedamnz",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:umf-radio-stage:0400:nome",
+   "artistId": "ultra-europe-2022:nome",
+   "day": 1,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:oasis-stage:1900:jean-philippe",
+   "artistId": "ultra-europe-2022:jean-philippe",
+   "day": 1,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-europe-2022:d1:oasis-stage:2030:wekingz",
+   "artistId": "ultra-europe-2022:wekingz",
+   "day": 1,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:oasis-stage:2200:moonshot",
+   "artistId": "ultra-europe-2022:moonshot",
+   "day": 1,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "ultra-europe-2022:d1:oasis-stage:2330:st-vibe",
+   "artistId": "ultra-europe-2022:st-vibe",
+   "day": 1,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2022:d1:oasis-stage:0100:zuninjo",
+   "artistId": "ultra-europe-2022:zuninjo",
+   "day": 1,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "01:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:main-stage:1900:mykris",
+   "artistId": "ultra-europe-2022:mykris",
+   "day": 2,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "19:00",
+   "end": "20:05"
+  },
+  {
+   "id": "ultra-europe-2022:d2:main-stage:2005:krewella",
+   "artistId": "ultra-europe-2022:krewella",
+   "day": 2,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "20:05",
+   "end": "21:25"
+  },
+  {
+   "id": "ultra-europe-2022:d2:main-stage:2125:nicky-romero",
+   "artistId": "ultra-europe-2022:nicky-romero",
+   "day": 2,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "21:25",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:main-stage:2300:oliver-heldens",
+   "artistId": "ultra-europe-2022:oliver-heldens",
+   "day": 2,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "23:00",
+   "end": "00:35"
+  },
+  {
+   "id": "ultra-europe-2022:d2:main-stage:0035:alesso",
+   "artistId": "ultra-europe-2022:alesso",
+   "day": 2,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "00:35",
+   "end": "02:10"
+  },
+  {
+   "id": "ultra-europe-2022:d2:main-stage:0210:dj-snake",
+   "artistId": "ultra-europe-2022:dj-snake",
+   "day": 2,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "02:10",
+   "end": "03:30"
+  },
+  {
+   "id": "ultra-europe-2022:d2:main-stage:0330:timmy-trumpet",
+   "artistId": "ultra-europe-2022:timmy-trumpet",
+   "day": 2,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:resistance:1900:kreso",
+   "artistId": "ultra-europe-2022:kreso",
+   "day": 2,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:resistance:2100:pero-fullhouse",
+   "artistId": "ultra-europe-2022:pero-fullhouse",
+   "day": 2,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:resistance:2300:ilario-alicante",
+   "artistId": "ultra-europe-2022:ilario-alicante",
+   "day": 2,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:resistance:0100:nina-kraviz",
+   "artistId": "ultra-europe-2022:nina-kraviz",
+   "day": 2,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:resistance:0300:adam-beyer",
+   "artistId": "ultra-europe-2022:adam-beyer",
+   "day": 2,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:1900:renato-s",
+   "artistId": "ultra-europe-2022:renato-s",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "19:00",
+   "end": "19:40"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:1940:lukas-innemann",
+   "artistId": "ultra-europe-2022:lukas-innemann",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "19:40",
+   "end": "20:20"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:2020:mike-vale",
+   "artistId": "ultra-europe-2022:mike-vale",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "20:20",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:2100:ares-carter",
+   "artistId": "ultra-europe-2022:ares-carter",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:2200:albert-novo",
+   "artistId": "ultra-europe-2022:albert-novo",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:2300:pink-panda",
+   "artistId": "ultra-europe-2022:pink-panda",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:0000:dj-tora",
+   "artistId": "ultra-europe-2022:dj-tora",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:0100:jerry-davila-and-dj-pelos",
+   "artistId": "ultra-europe-2022:jerry-davila-and-dj-pelos",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:0200:norberto-loco",
+   "artistId": "ultra-europe-2022:norberto-loco",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:0300:jimmy-clash-and-tricky-gullivan",
+   "artistId": "ultra-europe-2022:jimmy-clash-and-tricky-gullivan",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:umf-radio-stage:0400:terry-golden",
+   "artistId": "ultra-europe-2022:terry-golden",
+   "day": 2,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:oasis-stage:1900:chvos",
+   "artistId": "ultra-europe-2022:chvos",
+   "day": 2,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-europe-2022:d2:oasis-stage:2030:tigi",
+   "artistId": "ultra-europe-2022:tigi",
+   "day": 2,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:oasis-stage:2200:sound-of-yaz",
+   "artistId": "ultra-europe-2022:sound-of-yaz",
+   "day": 2,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "ultra-europe-2022:d2:oasis-stage:2330:danny-black",
+   "artistId": "ultra-europe-2022:danny-black",
+   "day": 2,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2022:d2:oasis-stage:0100:kaane",
+   "artistId": "ultra-europe-2022:kaane",
+   "day": 2,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "01:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:main-stage:1900:adam-de-great",
+   "artistId": "ultra-europe-2022:adam-de-great",
+   "day": 3,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "19:00",
+   "end": "20:05"
+  },
+  {
+   "id": "ultra-europe-2022:d3:main-stage:2005:acraze",
+   "artistId": "ultra-europe-2022:acraze",
+   "day": 3,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "20:05",
+   "end": "21:10"
+  },
+  {
+   "id": "ultra-europe-2022:d3:main-stage:2110:steve-aoki",
+   "artistId": "ultra-europe-2022:steve-aoki",
+   "day": 3,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "21:10",
+   "end": "22:45"
+  },
+  {
+   "id": "ultra-europe-2022:d3:main-stage:2245:above-and-beyond",
+   "artistId": "ultra-europe-2022:above-and-beyond",
+   "day": 3,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "22:45",
+   "end": "00:20"
+  },
+  {
+   "id": "ultra-europe-2022:d3:main-stage:0020:tiesto",
+   "artistId": "ultra-europe-2022:tiesto",
+   "day": 3,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "00:20",
+   "end": "02:05"
+  },
+  {
+   "id": "ultra-europe-2022:d3:main-stage:0205:martin-garrix",
+   "artistId": "ultra-europe-2022:martin-garrix",
+   "day": 3,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "02:05",
+   "end": "03:30"
+  },
+  {
+   "id": "ultra-europe-2022:d3:main-stage:0330:hardwell",
+   "artistId": "ultra-europe-2022:hardwell",
+   "day": 3,
+   "stageId": "ultra-europe-2022:main-stage",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:resistance:1900:fidelak",
+   "artistId": "ultra-europe-2022:fidelak",
+   "day": 3,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "19:00",
+   "end": "20:20"
+  },
+  {
+   "id": "ultra-europe-2022:d3:resistance:2020:full-ferry",
+   "artistId": "ultra-europe-2022:full-ferry",
+   "day": 3,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "20:20",
+   "end": "21:40"
+  },
+  {
+   "id": "ultra-europe-2022:d3:resistance:2140:pretty-pink",
+   "artistId": "ultra-europe-2022:pretty-pink",
+   "day": 3,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "21:40",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:resistance:2300:anna",
+   "artistId": "ultra-europe-2022:anna",
+   "day": 3,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:resistance:0100:joseph-capriati",
+   "artistId": "ultra-europe-2022:joseph-capriati",
+   "day": 3,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:resistance:0300:marco-carola",
+   "artistId": "ultra-europe-2022:marco-carola",
+   "day": 3,
+   "stageId": "ultra-europe-2022:resistance",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:1900:ryu-and-dante",
+   "artistId": "ultra-europe-2022:ryu-and-dante",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "19:00",
+   "end": "19:40"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:1940:paul-woods",
+   "artistId": "ultra-europe-2022:paul-woods",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "19:40",
+   "end": "20:20"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:2020:lollypop",
+   "artistId": "ultra-europe-2022:lollypop",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "20:20",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:2100:ivan-mastermix",
+   "artistId": "ultra-europe-2022:ivan-mastermix",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "21:00",
+   "end": "21:40"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:2140:wincent-wolf",
+   "artistId": "ultra-europe-2022:wincent-wolf",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "21:40",
+   "end": "22:20"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:2220:reggio",
+   "artistId": "ultra-europe-2022:reggio",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "22:20",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:2300:ang",
+   "artistId": "ultra-europe-2022:ang",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:0000:k-icm",
+   "artistId": "ultra-europe-2022:k-icm",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:0100:avadox-and-mc-goos",
+   "artistId": "ultra-europe-2022:avadox-and-mc-goos",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:0200:tomo-in-der-muhlen",
+   "artistId": "ultra-europe-2022:tomo-in-der-muhlen",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:0300:dj-kentaro",
+   "artistId": "ultra-europe-2022:dj-kentaro",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:umf-radio-stage:0400:bank",
+   "artistId": "ultra-europe-2022:bank",
+   "day": 3,
+   "stageId": "ultra-europe-2022:umf-radio-stage",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:oasis-stage:1900:medun",
+   "artistId": "ultra-europe-2022:medun",
+   "day": 3,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-europe-2022:d3:oasis-stage:2030:fat-tony",
+   "artistId": "ultra-europe-2022:fat-tony",
+   "day": 3,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2022:d3:oasis-stage:2200:igor",
+   "artistId": "ultra-europe-2022:igor",
+   "day": 3,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "ultra-europe-2022:d3:oasis-stage:2330:pete-spruce",
+   "artistId": "ultra-europe-2022:pete-spruce",
+   "day": 3,
+   "stageId": "ultra-europe-2022:oasis-stage",
+   "start": "23:30",
+   "end": "05:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "edmidentity.com",
-   "url": "https://edmidentity.com/2022/06/15/ultra-europe-daily-stage-lineups-2022/",
-   "title": "Ultra Europe Announces Daily Stage Lineups for 2022 Edition",
-   "publisher": "EDM Identity",
-   "published": "2022-06-15",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/ultra-europe-2022",
+   "title": "Ultra Europe 2022 Set Times & Lineup — July 8 - 10, 2022 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "55a8fc7ffec1b32d7b3a030d7b0c9843ea60b2fe25f5eb916ef286e5a1a9c517",
-   "bytes": 3294
+   "sha256": "719eceecfcd5d066f1805575be77134dbe3b0a4c13e0b3094437ffcdbebef48c",
+   "bytes": 37563
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://edmidentity.com/2022/06/15/ultra-europe-daily-stage-lineups-2022/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "55a8fc7ffec1b32d7b3a030d7b0c9843ea60b2fe25f5eb916ef286e5a1a9c517"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/ultra-europe-2022",
+    "fetchedAt": "2026-12-09",
+    "sha256": "719eceecfcd5d066f1805575be77134dbe3b0a4c13e0b3094437ffcdbebef48c"
    }
   ]
  }

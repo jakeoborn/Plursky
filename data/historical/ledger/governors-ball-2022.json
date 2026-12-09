@@ -1,26 +1,28 @@
 {
   "id": "governors-ball-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "vulture.com",
-    "url": "https://www.vulture.com/2022/06/gov-ball-2022-review-every-performance.html",
-    "title": "A Review of Every Single Act at Gov Ball 2022",
-    "publisher": "Vulture",
-    "published": "2022-06-15",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/govballnyc2022/",
+    "title": "Governor's Ball 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-06-07",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6e1def33a1152226bfe9e21b996bc00b0790d06ac4f8cfce5faf7681086b3e43",
-    "bytes": 20826
+    "sha256": "4a82f5e3ff76fd0c6610288b739ef75ce23e039bd625a003d665b7fd744e406d",
+    "bytes": 4569
   },
   "printed": {
-    "days": {
-      "1": "Friday",
-      "2": "Saturday",
-      "3": "Sunday"
-    }
+    "title": "Governor's Ball 2022",
+    "days": [
+      "6/10/22",
+      "6/11/22",
+      "6/12/22"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,17 @@
     "evidence": "https://web.archive.org/web/20220422050147/http://www.governorsballmusicfestival.com/",
     "published": "2022-04-22"
   },
-  "note": "Vulture's after-the-fact review of every act its writer saw, each headed with the day it played, so it shows what was performed (A$AP Ferg replacing Migos; Roddy Ricch's cancelled set absent). The stage manager's fill-in set with JT Turret is left out, and the article does not name the other Bud Light Seltzer Sessions acts or the stages.",
+  "note": "69 sets on 4 stages (Gov Ball Stage, GoPuff Stage, Bacardi Stage, Budlight Seltzer Sessions), 23 per day on 6/10/22, 6/11/22, 6/12/22. Other versions seen (govball2022, thegovernorsball2022, thegovernorsball2022lineup) are January line-up-only grids without times.",
   "verified": {
-    "billings": 56,
-    "inSourceText": true
+    "billings": 63,
+    "inSourceText": true,
+    "sets": 69
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Gov Ball Stage",
+    "GoPuff Stage",
+    "Bacardi Stage",
+    "Budlight Seltzer Sessions"
+  ],
   "dropped": []
 }

@@ -1,29 +1,32 @@
 {
   "id": "tomorrowland-winter-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/tomorrowland-winter-fest-2022",
-    "title": "Tomorrowland Winter 2022 Lineup - Mar 19 - 26, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tomorrowlandwinter2022/",
+    "title": "Tomorrowland Winter 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-03-29",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "431542787f98a02e605bb75623b8074dd357d73c6a9e6cfef4d0105885453c8f",
-    "bytes": 2572
+    "sha256": "ef6de7179c923e66e26a323f37f301981b98ea8ef4b50747118c187290763723",
+    "bytes": 10297
   },
   "printed": {
-    "days": {
-      "1": "Mar 19, 2022",
-      "2": "Mar 20, 2022",
-      "3": "Mar 21, 2022",
-      "4": "Mar 22, 2022",
-      "5": "Mar 23, 2022",
-      "6": "Mar 24, 2022",
-      "7": "Mar 25, 2022"
-    }
+    "title": "Tomorrowland Winter 2022",
+    "days": [
+      "Tuesday 22nd March",
+      "Wednesday 23rd March",
+      "Thursday 24th March",
+      "Friday 25th March",
+      "Saturday 19th March",
+      "Sunday 20th March",
+      "Monday 21st March"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,14 +37,252 @@
     "evidence": "https://press.winter.tomorrowland.com/tomorrowland-onthult-de-aftermovie-van-tomorrowland-winter-2022-en-kondigt-nieuwe-editie-voor-2023-aan",
     "published": "2022-04-25"
   },
-  "note": "JamBase's festival listing page, which prints the lineup date by date for 19 to 25 March; it lists nothing for the closing day, 26 March, and b2b pairings are shown as separate names. The date Exa reports for the page, 13 September 2021, is when the listing was created, months before this lineup, so it is not used as a publication date.",
+  "note": "212 sets on 10 stages (Main Stage, Cage, Core, Crystal Garden, Moose Bar, Top of the Mountain, FOT Bar Bichet, FOT L'Adventure, FOT L'Alpette, FOT Signal 2108) over all seven days Sat 19 - Fri 25 Mar (15/24/24/24/46/43/36). Main Stage and Top of the Mountain only run Tue 22 - Fri 25. Edit date 2022-03-29 is after the festival; the only 2022 version found. Main Stage Tuesday holds one 19:00-01:00 'Surprise' block (placeholder); 'Glorious Winter Melodies' rows on the FOT stages are filler/background slots, not artists. Sets after midnight sit under the night they belong to.",
   "emptyDays": [
     "2022-03-26"
   ],
+  "excluded": [
+    {
+      "day": 4,
+      "stage": "Main Stage",
+      "start": "19:00",
+      "end": "01:00",
+      "billing": "Surprise",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 4,
+      "stage": "FOT Bar Bichet",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 4,
+      "stage": "FOT L'Adventure",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 4,
+      "stage": "FOT L'Alpette",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 4,
+      "stage": "FOT Signal 2108",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 5,
+      "stage": "Top of the Mountain",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 5,
+      "stage": "FOT Bar Bichet",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 5,
+      "stage": "FOT L'Adventure",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 5,
+      "stage": "FOT L'Alpette",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 5,
+      "stage": "FOT Signal 2108",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 6,
+      "stage": "FOT Bar Bichet",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 6,
+      "stage": "FOT L'Adventure",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 6,
+      "stage": "FOT L'Alpette",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 6,
+      "stage": "FOT Signal 2108",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 7,
+      "stage": "FOT Bar Bichet",
+      "start": "12:00",
+      "end": "16:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 7,
+      "stage": "FOT L'Adventure",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 7,
+      "stage": "FOT L'Alpette",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 7,
+      "stage": "FOT Signal 2108",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 1,
+      "stage": "FOT Signal 2108",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 1,
+      "stage": "FOT Signal 2108",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 2,
+      "stage": "FOT Bar Bichet",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 2,
+      "stage": "FOT L'Adventure",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 2,
+      "stage": "FOT L'Alpette",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 2,
+      "stage": "FOT Signal 2108",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 3,
+      "stage": "FOT Bar Bichet",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 3,
+      "stage": "FOT L'Adventure",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 3,
+      "stage": "FOT L'Alpette",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    },
+    {
+      "day": 3,
+      "stage": "FOT Signal 2108",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Glorious Winter Melodies",
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    }
+  ],
   "verified": {
-    "billings": 114,
-    "inSourceText": true
+    "billings": 119,
+    "inSourceText": true,
+    "sets": 184
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Main Stage",
+    "Core",
+    "Crystal Garden",
+    "Moose Bar",
+    "FOT Bar Bichet",
+    "FOT L'Adventure",
+    "FOT L'Alpette",
+    "FOT Signal 2108",
+    "Cage",
+    "Top of the Mountain"
+  ],
   "dropped": []
 }

@@ -1,25 +1,29 @@
 {
   "id": "electric-love-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/electric-love-festival-2022",
-    "title": "Electric Love 2022 Lineup - Jul 6 - 9, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/elf22/",
+    "title": "Electric Love Festival 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-07-05",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "25b83703395d4ee614abcdb7eb8749b86355a0bc7dba6446a4fd436d314b578f",
-    "bytes": 3114
+    "sha256": "e42094bcbb702e4d4d0c62deae520dec7ffcf77f5a8416f5b03afd6e6d498c77",
+    "bytes": 6068
   },
   "printed": {
-    "days": {
-      "1": "Jul 7, 2022",
-      "2": "Jul 8, 2022",
-      "3": "Jul 9, 2022"
-    }
+    "title": "Electric Love Festival 2022",
+    "days": [
+      "6/7/22",
+      "7/7/22",
+      "8/7/22",
+      "9/7/22"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +34,104 @@
     "evidence": "https://salzburg.orf.at/stories/3164274/",
     "published": "2022-07-10"
   },
-  "note": "JamBase festival listing page with the lineup by day; no publication date. The 9 acts it lists for Jul 6 (the warm-up party) and the 9 under Dates Pending are left out.",
-  "verified": {
-    "billings": 140,
-    "inSourceText": true
+  "note": "127 sets on 4 stages (Club Circus, Mainstage, Hard Dance Factory, Heineken Starclub). Day headings printed d/m/yy: 6/7/22 (9 sets, a Wednesday 6 Jul warm-up outside the edition's 7-9 Jul dates), 7/7/22 (38), 8/7/22 (42), 9/7/22 (38). 24-hour times. Only version found; edit date two days before the festival.",
+  "spellings": {
+    "DJ Selecta ft. MC Apster": "Dj Selecta ft, MC Apster"
   },
-  "stageOrder": [],
-  "dropped": []
+  "excluded": [
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "18:30",
+      "end": "19:10",
+      "billing": "Valentino Sanchez",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "19:10",
+      "end": "20:00",
+      "billing": "Chris Armada",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "DJ Shany",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Felice",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Tungevaag",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Mausio",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "HBZ",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Mark with a K & MC Chucky",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "6/7/22",
+      "stage": "Club Circus",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Da Tweekaz",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    }
+  ],
+  "verified": {
+    "billings": 115,
+    "inSourceText": true,
+    "sets": 118
+  },
+  "stageOrder": [
+    "Club Circus",
+    "Mainstage",
+    "Hard Dance Factory",
+    "Heineken Starclub"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Mainstage",
+      "start": "22:30",
+      "end": "22:40",
+      "billing": "Opening Ceremony",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

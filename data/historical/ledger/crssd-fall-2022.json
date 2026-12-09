@@ -1,21 +1,24 @@
 {
   "id": "crssd-fall-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
-    "title": "CRSSD Festival",
-    "publisher": "Wikipedia (en)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
-    "bytes": 9519
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/crssd-fall-2022",
+    "title": "CRSSD Festival Fall 2022 Set Times & Lineup — September 24 - 25, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "dcaa15b289c1ef470d39f8df594acd3558c80f802271ffdc79231fe65f689892",
+    "bytes": 24102
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Saturday, September 24",
+      "2": "Sunday, September 25"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -26,11 +29,16 @@
     "evidence": "https://web.archive.org/web/20220923075443/https://www.crssdfest.com/set-times/",
     "published": "2022-09-23"
   },
-  "note": "English Wikipedia's 'Information per edition' table, the On stage cell for this edition (one list for both days, so the edition is undated); no revision date read. 'Sonny FOdera' is listed as Sonny Fodera. The cell's lone 'We' is not a recognisable act and is left out.",
+  "note": "51 sets on 3 stages (Ocean View, The Palms, City Steps): Sat 24 (27), Sun 25 Sep (24), start and end times. Rows parsed from the page's list section ('CRSSD Festival Fall 2022 set times · 51 sets · 3 stages', page updated Sep 23, 2026). No CRSSD Fall 2022 Clashfinder found (only crssd23); crssdfest.com's 2022 page has no times, EDM Identity and EDM.com print them as images, and Reddit could not be fetched.",
   "verified": {
-    "billings": 50,
-    "inSourceText": true
+    "billings": 51,
+    "inSourceText": true,
+    "sets": 51
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ocean View",
+    "The Palms",
+    "City Steps"
+  ],
   "dropped": []
 }

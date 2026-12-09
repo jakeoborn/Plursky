@@ -5,7 +5,7 @@
  "year": 2022,
  "timezone": "Europe/Berlin",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,8 +25,80 @@
  ],
  "stages": [
   {
-   "id": "world-club-dome-2022:mainstage",
-   "name": "Mainstage"
+   "id": "world-club-dome-2022:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "world-club-dome-2022:outdoor-stage",
+   "name": "Outdoor Stage"
+  },
+  {
+   "id": "world-club-dome-2022:pool-stage",
+   "name": "Pool Stage"
+  },
+  {
+   "id": "world-club-dome-2022:frankfurter-berg",
+   "name": "Frankfurter Berg"
+  },
+  {
+   "id": "world-club-dome-2022:forrest-stage",
+   "name": "Forrest Stage"
+  },
+  {
+   "id": "world-club-dome-2022:zombie-stage",
+   "name": "Zombie Stage"
+  },
+  {
+   "id": "world-club-dome-2022:bedrud-live",
+   "name": "Bedrud Live"
+  },
+  {
+   "id": "world-club-dome-2022:vip-floor",
+   "name": "VIP Floor"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-global-stage",
+   "name": "CMC: Global Stage"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-panama-stage",
+   "name": "CMC: Panama Stage"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-dorian-gray",
+   "name": "CMC: Dorian Gray"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-we-rave-you-stage",
+   "name": "CMC: We rave you Stage"
+  },
+  {
+   "id": "world-club-dome-2022:masquerade",
+   "name": "Masquerade"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-mausio-and-friends",
+   "name": "CMC: Mausio & Friends"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-hypercat",
+   "name": "CMC: Hypercat"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-dj-mag",
+   "name": "CMC: DJ Mag"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-hip-hop-stage",
+   "name": "CMC: Hip Hop Stage"
+  },
+  {
+   "id": "world-club-dome-2022:cmc-endless-music",
+   "name": "CMC: Endless Music"
+  },
+  {
+   "id": "world-club-dome-2022:dixie-stage",
+   "name": "Dixie Stage"
   }
  ],
  "artists": [
@@ -36,12 +108,6 @@
    "key": "medun",
    "performers": [
     "medun"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -50,12 +116,6 @@
    "key": "tchami",
    "performers": [
     "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -64,12 +124,6 @@
    "key": "steve-aoki",
    "performers": [
     "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -78,12 +132,270 @@
    "key": "dimitri-vegas-and-like-mike",
    "performers": [
     "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:marnik",
+   "name": "Marnik",
+   "key": "marnik",
+   "performers": [
+    "marnik"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:juicy-m",
+   "name": "Juicy M",
+   "key": "juicy-m",
+   "performers": [
+    "juicy-m"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:regard",
+   "name": "Regard",
+   "key": "regard",
+   "performers": [
+    "regard"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:nico-pusch",
+   "name": "Nico Pusch",
+   "key": "nico-pusch",
+   "performers": [
+    "nico-pusch"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:deniz-bul",
+   "name": "Deniz Bul",
+   "key": "deniz-bul",
+   "performers": [
+    "deniz-bul"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:moritz-hofbauer-live",
+   "name": "Moritz Hofbauer Live",
+   "key": "moritz-hofbauer-live",
+   "performers": [
+    "moritz-hofbauer-live"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ann-clue",
+   "name": "Ann Clue",
+   "key": "ann-clue",
+   "performers": [
+    "ann-clue"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:bernd-closmann",
+   "name": "Bernd Closmann",
+   "key": "bernd-closmann",
+   "performers": [
+    "bernd-closmann"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:thorben-berger",
+   "name": "Thorben Berger",
+   "key": "thorben-berger",
+   "performers": [
+    "thorben-berger"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:anna-reusch",
+   "name": "Anna Reusch",
+   "key": "anna-reusch",
+   "performers": [
+    "anna-reusch"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ramiro-lopez",
+   "name": "Ramiro Lopez",
+   "key": "ramiro-lopez",
+   "performers": [
+    "ramiro-lopez"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ben-klock",
+   "name": "Ben Klock",
+   "key": "ben-klock",
+   "performers": [
+    "ben-klock"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:valenzia",
+   "name": "Valenzia",
+   "key": "valenzia",
+   "performers": [
+    "valenzia"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:reboot",
+   "name": "Reboot",
+   "key": "reboot",
+   "performers": [
+    "reboot"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:anja-schneider",
+   "name": "Anja Schneider",
+   "key": "anja-schneider",
+   "performers": [
+    "anja-schneider"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:matthias-tanzmann",
+   "name": "Matthias Tanzmann",
+   "key": "matthias-tanzmann",
+   "performers": [
+    "matthias-tanzmann"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:lexy-chainz",
+   "name": "Lexy Chainz",
+   "key": "lexy-chainz",
+   "performers": [
+    "lexy-chainz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:tesfy",
+   "name": "Tesfy",
+   "key": "tesfy",
+   "performers": [
+    "tesfy"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:sub-sonik",
+   "name": "Sub Sonik",
+   "key": "sub-sonik",
+   "performers": [
+    "sub-sonik"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:act-of-rage",
+   "name": "Act of Rage",
+   "key": "act-of-rage",
+   "performers": [
+    "act-of-rage"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:b-front",
+   "name": "B-Front",
+   "key": "b-front",
+   "performers": [
+    "b-front"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:radical-redemption",
+   "name": "Radical Redemption",
+   "key": "radical-redemption",
+   "performers": [
+    "radical-redemption"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:soulfoot",
+   "name": "Soulfoot",
+   "key": "soulfoot",
+   "performers": [
+    "soulfoot"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:housemeister-krause",
+   "name": "Housemeister Krause",
+   "key": "housemeister-krause",
+   "performers": [
+    "housemeister-krause"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:major-i",
+   "name": "Major_I",
+   "key": "major-i",
+   "performers": [
+    "major-i"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:bedrud",
+   "name": "Bedrud",
+   "key": "bedrud",
+   "performers": [
+    "bedrud"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:marvin-aloys",
+   "name": "Marvin Aloys",
+   "key": "marvin-aloys",
+   "performers": [
+    "marvin-aloys"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:paul-lomax",
+   "name": "Paul Lomax",
+   "key": "paul-lomax",
+   "performers": [
+    "paul-lomax"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:marisha",
+   "name": "Marisha",
+   "key": "marisha",
+   "performers": [
+    "marisha"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dan-le-blonde",
+   "name": "Dan Le Blonde",
+   "key": "dan-le-blonde",
+   "performers": [
+    "dan-le-blonde"
    ]
   },
   {
@@ -92,12 +404,6 @@
    "key": "dannic",
    "performers": [
     "dannic"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -106,12 +412,6 @@
    "key": "mattn",
    "performers": [
     "mattn"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -120,12 +420,6 @@
    "key": "quintino",
    "performers": [
     "quintino"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -134,12 +428,6 @@
    "key": "le-shuuk",
    "performers": [
     "le-shuuk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -148,12 +436,6 @@
    "key": "nervo",
    "performers": [
     "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -162,12 +444,6 @@
    "key": "timmy-trumpet",
    "performers": [
     "timmy-trumpet"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -176,12 +452,638 @@
    "key": "dj-snake",
    "performers": [
     "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:quarterhead",
+   "name": "Quarterhead",
+   "key": "quarterhead",
+   "performers": [
+    "quarterhead"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:deepend",
+   "name": "Deepend",
+   "key": "deepend",
+   "performers": [
+    "deepend"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:moguai",
+   "name": "Moguai",
+   "key": "moguai",
+   "performers": [
+    "moguai"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:glockenbach",
+   "name": "Glockenbach",
+   "key": "glockenbach",
+   "performers": [
+    "glockenbach"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:gestort-aber-geil",
+   "name": "Gestört aber Geil",
+   "key": "gestort-aber-geil",
+   "performers": [
+    "gestort-aber-geil"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:morten",
+   "name": "Morten",
+   "key": "morten",
+   "performers": [
+    "morten"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:alle-farben",
+   "name": "Alle Farben",
+   "key": "alle-farben",
+   "performers": [
+    "alle-farben"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ask-me",
+   "name": "ask:me",
+   "key": "ask-me",
+   "performers": [
+    "ask-me"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:la-fleur",
+   "name": "La Fleur",
+   "key": "la-fleur",
+   "performers": [
+    "la-fleur"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:marco-faraone",
+   "name": "Marco Faraone",
+   "key": "marco-faraone",
+   "performers": [
+    "marco-faraone"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dust-in-dawn",
+   "name": "Dust in Dawn",
+   "key": "dust-in-dawn",
+   "performers": [
+    "dust-in-dawn"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:drumcomplex",
+   "name": "Drumcomplex",
+   "key": "drumcomplex",
+   "performers": [
+    "drumcomplex"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:bec",
+   "name": "Bec",
+   "key": "bec",
+   "performers": [
+    "bec"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:stella-bossi",
+   "name": "Stella Bossi",
+   "key": "stella-bossi",
+   "performers": [
+    "stella-bossi"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:anna",
+   "name": "Anna",
+   "key": "anna",
+   "performers": [
+    "anna"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:musti-nero",
+   "name": "Musti Nero",
+   "key": "musti-nero",
+   "performers": [
+    "musti-nero"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:hillmann-and-neufang",
+   "name": "Hillmann & Neufang",
+   "key": "hillmann-and-neufang",
+   "performers": [
+    "hillmann-and-neufang"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:el-muerto",
+   "name": "El Muerto",
+   "key": "el-muerto",
+   "performers": [
+    "el-muerto"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:sidney-spath",
+   "name": "Sidney Späth",
+   "key": "sidney-spath",
+   "performers": [
+    "sidney-spath"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:nusha",
+   "name": "Nusha",
+   "key": "nusha",
+   "performers": [
+    "nusha"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:teenage-mutants",
+   "name": "Teenage Mutants",
+   "key": "teenage-mutants",
+   "performers": [
+    "teenage-mutants"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:mark-reeve",
+   "name": "Mark Reeve",
+   "key": "mark-reeve",
+   "performers": [
+    "mark-reeve"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:bebo",
+   "name": "Bebo",
+   "key": "bebo",
+   "performers": [
+    "bebo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:lost-identity",
+   "name": "Lost Identity",
+   "key": "lost-identity",
+   "performers": [
+    "lost-identity"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:mandy",
+   "name": "Mandy",
+   "key": "mandy",
+   "performers": [
+    "mandy"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:harris-and-ford",
+   "name": "Harris & Ford",
+   "key": "harris-and-ford",
+   "performers": [
+    "harris-and-ford"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dr-phunk",
+   "name": "Dr. Phunk",
+   "key": "dr-phunk",
+   "performers": [
+    "dr-phunk"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:zatox",
+   "name": "Zatox",
+   "key": "zatox",
+   "performers": [
+    "zatox"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:angerfist",
+   "name": "Angerfist",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:die-bass-ossis",
+   "name": "Die Bass Ossis",
+   "key": "die-bass-ossis",
+   "performers": [
+    "die-bass-ossis"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:die-genossen-fett",
+   "name": "Die Genossen Fett",
+   "key": "die-genossen-fett",
+   "performers": [
+    "die-genossen-fett"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:housejunkee",
+   "name": "Housejunkee",
+   "key": "housejunkee",
+   "performers": [
+    "housejunkee"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:halbsteiv",
+   "name": "Halbsteiv",
+   "key": "halbsteiv",
+   "performers": [
+    "halbsteiv"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dia-plattenpussys",
+   "name": "Dia Plattenpussys",
+   "key": "dia-plattenpussys",
+   "performers": [
+    "dia-plattenpussys"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kim-noble",
+   "name": "Kim Noble",
+   "key": "kim-noble",
+   "performers": [
+    "kim-noble"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:blondee",
+   "name": "Blondee",
+   "key": "blondee",
+   "performers": [
+    "blondee"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:housekasper",
+   "name": "Housekasper",
+   "key": "housekasper",
+   "performers": [
+    "housekasper"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:unanstandig",
+   "name": "Unanständig",
+   "key": "unanstandig",
+   "performers": [
+    "unanstandig"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:justin-prince",
+   "name": "Justin Prince",
+   "key": "justin-prince",
+   "performers": [
+    "justin-prince"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:justin-pollnik",
+   "name": "Justin Pollnik",
+   "key": "justin-pollnik",
+   "performers": [
+    "justin-pollnik"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:the-disco-boys",
+   "name": "The Disco Boys",
+   "key": "the-disco-boys",
+   "performers": [
+    "the-disco-boys"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:marv",
+   "name": "Marv",
+   "key": "marv",
+   "performers": [
+    "marv"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:nico-jansen",
+   "name": "Nico Jansen",
+   "key": "nico-jansen",
+   "performers": [
+    "nico-jansen"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:carstn",
+   "name": "Carstn",
+   "key": "carstn",
+   "performers": [
+    "carstn"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:danth-x-youree",
+   "name": "Danth x Youree",
+   "key": "danth-x-youree",
+   "performers": [
+    "danth-x-youree"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:native-project",
+   "name": "Native Project",
+   "key": "native-project",
+   "performers": [
+    "native-project"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:jack-rush",
+   "name": "Jack Rush",
+   "key": "jack-rush",
+   "performers": [
+    "jack-rush"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:double-pleasure",
+   "name": "Double Pleasure",
+   "key": "double-pleasure",
+   "performers": [
+    "double-pleasure"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ilkay-sencan",
+   "name": "Ilkay Sencan",
+   "key": "ilkay-sencan",
+   "performers": [
+    "ilkay-sencan"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kevu",
+   "name": "Kevu",
+   "key": "kevu",
+   "performers": [
+    "kevu"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:axmo",
+   "name": "Axmo",
+   "key": "axmo",
+   "performers": [
+    "axmo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kai-corell",
+   "name": "Kai Corell",
+   "key": "kai-corell",
+   "performers": [
+    "kai-corell"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:bjorn-mulik",
+   "name": "Björn Mulik",
+   "key": "bjorn-mulik",
+   "performers": [
+    "bjorn-mulik"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:da-hool",
+   "name": "Da Hool",
+   "key": "da-hool",
+   "performers": [
+    "da-hool"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dune",
+   "name": "Dune",
+   "key": "dune",
+   "performers": [
+    "dune"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:man-at-arms",
+   "name": "Man At Arms",
+   "key": "man-at-arms",
+   "performers": [
+    "man-at-arms"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:woody-van-eyden",
+   "name": "Woody van Eyden",
+   "key": "woody-van-eyden",
+   "performers": [
+    "woody-van-eyden"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:talla-2xlc",
+   "name": "Talla 2xlc",
+   "key": "talla-2xlc",
+   "performers": [
+    "talla-2xlc"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kai-tracid",
+   "name": "Kai Tracid",
+   "key": "kai-tracid",
+   "performers": [
+    "kai-tracid"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:taucher",
+   "name": "Taucher",
+   "key": "taucher",
+   "performers": [
+    "taucher"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:miggy",
+   "name": "Miggy",
+   "key": "miggy",
+   "performers": [
+    "miggy"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:steff-da-campo",
+   "name": "Steff da Campo",
+   "key": "steff-da-campo",
+   "performers": [
+    "steff-da-campo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kryder",
+   "name": "Kryder",
+   "key": "kryder",
+   "performers": [
+    "kryder"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:teamworx",
+   "name": "Teamworx",
+   "key": "teamworx",
+   "performers": [
+    "teamworx"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:mr-black",
+   "name": "Mr. Black",
+   "key": "mr-black",
+   "performers": [
+    "mr-black"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:adam-de-great",
+   "name": "Adam de Great",
+   "key": "adam-de-great",
+   "performers": [
+    "adam-de-great"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:d-cline",
+   "name": "D.Cline",
+   "key": "d-cline",
+   "performers": [
+    "d-cline"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:milk-and-sugar",
+   "name": "Milk & Sugar",
+   "key": "milk-and-sugar",
+   "performers": [
+    "milk-and-sugar"
    ]
   },
   {
@@ -190,12 +1092,6 @@
    "key": "molow",
    "performers": [
     "molow"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -204,12 +1100,6 @@
    "key": "laidback-luke",
    "performers": [
     "laidback-luke"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -218,12 +1108,6 @@
    "key": "nicky-romero",
    "performers": [
     "nicky-romero"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -232,12 +1116,6 @@
    "key": "w-and-w",
    "performers": [
     "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -246,12 +1124,6 @@
    "key": "deadmau5",
    "performers": [
     "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
    ]
   },
   {
@@ -260,38 +1132,2348 @@
    "key": "david-guetta",
    "performers": [
     "david-guetta"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "world-club-dome-2022:mainstage"
-    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:maaleek",
+   "name": "Maaleek",
+   "key": "maaleek",
+   "performers": [
+    "maaleek"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:eskei83",
+   "name": "Eskei83",
+   "key": "eskei83",
+   "performers": [
+    "eskei83"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:juju",
+   "name": "Juju",
+   "key": "juju",
+   "performers": [
+    "juju"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:sickick",
+   "name": "Sickick",
+   "key": "sickick",
+   "performers": [
+    "sickick"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:haftbefehl",
+   "name": "Haftbefehl",
+   "key": "haftbefehl",
+   "performers": [
+    "haftbefehl"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kool-savas",
+   "name": "Kool Savas",
+   "key": "kool-savas",
+   "performers": [
+    "kool-savas"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:sido",
+   "name": "Sido",
+   "key": "sido",
+   "performers": [
+    "sido"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:scooter",
+   "name": "Scooter",
+   "key": "scooter",
+   "performers": [
+    "scooter"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:querbeat",
+   "name": "Querbeat",
+   "key": "querbeat",
+   "performers": [
+    "querbeat"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:juan-manuel",
+   "name": "Juan Manuel",
+   "key": "juan-manuel",
+   "performers": [
+    "juan-manuel"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:gerd-janson",
+   "name": "Gerd Janson",
+   "key": "gerd-janson",
+   "performers": [
+    "gerd-janson"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:emanuel-satie",
+   "name": "Emanuel Satie",
+   "key": "emanuel-satie",
+   "performers": [
+    "emanuel-satie"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:gregor-tresher-live",
+   "name": "Gregor Tresher Live",
+   "key": "gregor-tresher-live",
+   "performers": [
+    "gregor-tresher-live"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:honey-dijon",
+   "name": "Honey Dijon",
+   "key": "honey-dijon",
+   "performers": [
+    "honey-dijon"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:juliet-sikora",
+   "name": "Juliet Sikora",
+   "key": "juliet-sikora",
+   "performers": [
+    "juliet-sikora"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:phil-fuldner",
+   "name": "Phil Fuldner",
+   "key": "phil-fuldner",
+   "performers": [
+    "phil-fuldner"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:illyus-and-barrientos",
+   "name": "Illyus & Barrientos",
+   "key": "illyus-and-barrientos",
+   "performers": [
+    "illyus-and-barrientos"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:monkey-safari",
+   "name": "Monkey Safari",
+   "key": "monkey-safari",
+   "performers": [
+    "monkey-safari"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:technasia",
+   "name": "Technasia",
+   "key": "technasia",
+   "performers": [
+    "technasia"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:lee-foss",
+   "name": "Lee Foss",
+   "key": "lee-foss",
+   "performers": [
+    "lee-foss"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:meduza",
+   "name": "Meduza",
+   "key": "meduza",
+   "performers": [
+    "meduza"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:daniel-levak",
+   "name": "Daniel Levak",
+   "key": "daniel-levak",
+   "performers": [
+    "daniel-levak"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:anna-tur",
+   "name": "Anna Tur",
+   "key": "anna-tur",
+   "performers": [
+    "anna-tur"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:simina-grigoriu",
+   "name": "Simina Grigoriu",
+   "key": "simina-grigoriu",
+   "performers": [
+    "simina-grigoriu"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:snts",
+   "name": "Snts",
+   "key": "snts",
+   "performers": [
+    "snts"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ida-engberg",
+   "name": "Ida Engberg",
+   "key": "ida-engberg",
+   "performers": [
+    "ida-engberg"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:pan-pot",
+   "name": "Pan-Pot",
+   "key": "pan-pot",
+   "performers": [
+    "pan-pot"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kacy",
+   "name": "Kacy",
+   "key": "kacy",
+   "performers": [
+    "kacy"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:refuzion",
+   "name": "Refuzion",
+   "key": "refuzion",
+   "performers": [
+    "refuzion"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:hbz",
+   "name": "HBz",
+   "key": "hbz",
+   "performers": [
+    "hbz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dr-rude",
+   "name": "Dr. Rude",
+   "key": "dr-rude",
+   "performers": [
+    "dr-rude"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ben-nicky",
+   "name": "Ben Nicky",
+   "key": "ben-nicky",
+   "performers": [
+    "ben-nicky"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:neelix",
+   "name": "Neelix",
+   "key": "neelix",
+   "performers": [
+    "neelix"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:vaust",
+   "name": "Vaust",
+   "key": "vaust",
+   "performers": [
+    "vaust"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dodobeatz",
+   "name": "Dodobeatz",
+   "key": "dodobeatz",
+   "performers": [
+    "dodobeatz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dominik-koislmeyer",
+   "name": "Dominik Koislmeyer",
+   "key": "dominik-koislmeyer",
+   "performers": [
+    "dominik-koislmeyer"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:drezo",
+   "name": "Drezo",
+   "key": "drezo",
+   "performers": [
+    "drezo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:mausio",
+   "name": "Mausio",
+   "key": "mausio",
+   "performers": [
+    "mausio"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:sikdope",
+   "name": "Sikdope",
+   "key": "sikdope",
+   "performers": [
+    "sikdope"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:lunax",
+   "name": "Lunax",
+   "key": "lunax",
+   "performers": [
+    "lunax"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:luke-miller",
+   "name": "Luke Miller",
+   "key": "luke-miller",
+   "performers": [
+    "luke-miller"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dropixx",
+   "name": "Dropixx",
+   "key": "dropixx",
+   "performers": [
+    "dropixx"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:pascal-letoublon",
+   "name": "Pascal Letoublon",
+   "key": "pascal-letoublon",
+   "performers": [
+    "pascal-letoublon"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:moestwanted",
+   "name": "Moestwanted",
+   "key": "moestwanted",
+   "performers": [
+    "moestwanted"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:cuebrick",
+   "name": "Cuebrick",
+   "key": "cuebrick",
+   "performers": [
+    "cuebrick"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:fabian-farell",
+   "name": "Fabian Farell",
+   "key": "fabian-farell",
+   "performers": [
+    "fabian-farell"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dj-soda",
+   "name": "Dj Soda",
+   "key": "dj-soda",
+   "performers": [
+    "dj-soda"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:toby-dean",
+   "name": "Toby Dean",
+   "key": "toby-dean",
+   "performers": [
+    "toby-dean"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:grooveaffair",
+   "name": "Grooveaffair",
+   "key": "grooveaffair",
+   "performers": [
+    "grooveaffair"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:barkley",
+   "name": "Barkley",
+   "key": "barkley",
+   "performers": [
+    "barkley"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:mike-mago",
+   "name": "Mike Mago",
+   "key": "mike-mago",
+   "performers": [
+    "mike-mago"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:sammy-porter",
+   "name": "Sammy Porter",
+   "key": "sammy-porter",
+   "performers": [
+    "sammy-porter"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ts7",
+   "name": "TS7",
+   "key": "ts7",
+   "performers": [
+    "ts7"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:marc-vedo",
+   "name": "Marc Vedo",
+   "key": "marc-vedo",
+   "performers": [
+    "marc-vedo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:djs-from-mars",
+   "name": "DJs from Mars",
+   "key": "djs-from-mars",
+   "performers": [
+    "djs-from-mars"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:ziggy-x",
+   "name": "Ziggy X",
+   "key": "ziggy-x",
+   "performers": [
+    "ziggy-x"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dr-rockwell",
+   "name": "Dr. Rockwell",
+   "key": "dr-rockwell",
+   "performers": [
+    "dr-rockwell"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:le-alen",
+   "name": "Le Alen",
+   "key": "le-alen",
+   "performers": [
+    "le-alen"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:kitsune",
+   "name": "Kitsune",
+   "key": "kitsune",
+   "performers": [
+    "kitsune"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:teddy-o",
+   "name": "Teddy-O",
+   "key": "teddy-o",
+   "performers": [
+    "teddy-o"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:remake",
+   "name": "Remake",
+   "key": "remake",
+   "performers": [
+    "remake"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dj-tomekk",
+   "name": "Dj Tomekk",
+   "key": "dj-tomekk",
+   "performers": [
+    "dj-tomekk"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:dj-crazy-g",
+   "name": "Dj Crazy G",
+   "key": "dj-crazy-g",
+   "performers": [
+    "dj-crazy-g"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:endless-all-stars",
+   "name": "Endless All Stars",
+   "key": "endless-all-stars",
+   "performers": [
+    "endless-all-stars"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:f-m-h-o",
+   "name": "F.M.H.O.",
+   "key": "f-m-h-o",
+   "performers": [
+    "f-m-h-o"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:tmpr",
+   "name": "TMPR",
+   "key": "tmpr",
+   "performers": [
+    "tmpr"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:threemix-b2b-epicnoize",
+   "name": "Threemix b2b EpicNoize",
+   "key": "threemix-b2b-epicnoize",
+   "performers": [
+    "threemix",
+    "epicnoize"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:madlad-b2b-flowz",
+   "name": "Madlad b2b Flowz",
+   "key": "madlad-b2b-flowz",
+   "performers": [
+    "madlad",
+    "flowz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:blvck-crowz",
+   "name": "Blvck Crowz",
+   "key": "blvck-crowz",
+   "performers": [
+    "blvck-crowz"
+   ]
+  },
+  {
+   "id": "world-club-dome-2022:blndr-b2b-epidemix",
+   "name": "BLNDR b2b Epidemix",
+   "key": "blndr-b2b-epidemix",
+   "performers": [
+    "blndr",
+    "epidemix"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "world-club-dome-2022:d1:main-stage:1630:medun",
+   "artistId": "world-club-dome-2022:medun",
+   "day": 1,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:main-stage:1840:tchami",
+   "artistId": "world-club-dome-2022:tchami",
+   "day": 1,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "world-club-dome-2022:d1:main-stage:1955:steve-aoki",
+   "artistId": "world-club-dome-2022:steve-aoki",
+   "day": 1,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "19:55",
+   "end": "21:25"
+  },
+  {
+   "id": "world-club-dome-2022:d1:main-stage:2200:dimitri-vegas-and-like-mike",
+   "artistId": "world-club-dome-2022:dimitri-vegas-and-like-mike",
+   "day": 1,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:outdoor-stage:1530:marnik",
+   "artistId": "world-club-dome-2022:marnik",
+   "day": 1,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "15:30",
+   "end": "16:55"
+  },
+  {
+   "id": "world-club-dome-2022:d1:outdoor-stage:1700:juicy-m",
+   "artistId": "world-club-dome-2022:juicy-m",
+   "day": 1,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:outdoor-stage:1805:regard",
+   "artistId": "world-club-dome-2022:regard",
+   "day": 1,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "18:05",
+   "end": "19:05"
+  },
+  {
+   "id": "world-club-dome-2022:d1:outdoor-stage:1910:blasterjaxx",
+   "artistId": "world-club-dome-2022:blasterjaxx",
+   "day": 1,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "19:10",
+   "end": "20:10"
+  },
+  {
+   "id": "world-club-dome-2022:d1:outdoor-stage:2015:kshmr",
+   "artistId": "world-club-dome-2022:kshmr",
+   "day": 1,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "world-club-dome-2022:d1:pool-stage:1500:nico-pusch",
+   "artistId": "world-club-dome-2022:nico-pusch",
+   "day": 1,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:pool-stage:1630:deniz-bul",
+   "artistId": "world-club-dome-2022:deniz-bul",
+   "day": 1,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:pool-stage:1800:moritz-hofbauer-live",
+   "artistId": "world-club-dome-2022:moritz-hofbauer-live",
+   "day": 1,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:pool-stage:1930:ann-clue",
+   "artistId": "world-club-dome-2022:ann-clue",
+   "day": 1,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:pool-stage:2100:boris-brejcha",
+   "artistId": "world-club-dome-2022:boris-brejcha",
+   "day": 1,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:frankfurter-berg:1500:bernd-closmann",
+   "artistId": "world-club-dome-2022:bernd-closmann",
+   "day": 1,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:frankfurter-berg:1630:thorben-berger",
+   "artistId": "world-club-dome-2022:thorben-berger",
+   "day": 1,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:frankfurter-berg:1800:anna-reusch",
+   "artistId": "world-club-dome-2022:anna-reusch",
+   "day": 1,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:frankfurter-berg:1930:ramiro-lopez",
+   "artistId": "world-club-dome-2022:ramiro-lopez",
+   "day": 1,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:frankfurter-berg:2100:ben-klock",
+   "artistId": "world-club-dome-2022:ben-klock",
+   "day": 1,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:forrest-stage:1500:valenzia",
+   "artistId": "world-club-dome-2022:valenzia",
+   "day": 1,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:forrest-stage:1700:reboot",
+   "artistId": "world-club-dome-2022:reboot",
+   "day": 1,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:forrest-stage:1900:anja-schneider",
+   "artistId": "world-club-dome-2022:anja-schneider",
+   "day": 1,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:forrest-stage:2030:matthias-tanzmann",
+   "artistId": "world-club-dome-2022:matthias-tanzmann",
+   "day": 1,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "20:30",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:zombie-stage:1530:lexy-chainz",
+   "artistId": "world-club-dome-2022:lexy-chainz",
+   "day": 1,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "world-club-dome-2022:d1:zombie-stage:1615:tesfy",
+   "artistId": "world-club-dome-2022:tesfy",
+   "day": 1,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "world-club-dome-2022:d1:zombie-stage:1715:sub-sonik",
+   "artistId": "world-club-dome-2022:sub-sonik",
+   "day": 1,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "world-club-dome-2022:d1:zombie-stage:1815:act-of-rage",
+   "artistId": "world-club-dome-2022:act-of-rage",
+   "day": 1,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "world-club-dome-2022:d1:zombie-stage:1915:b-front",
+   "artistId": "world-club-dome-2022:b-front",
+   "day": 1,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "world-club-dome-2022:d1:zombie-stage:2015:radical-redemption",
+   "artistId": "world-club-dome-2022:radical-redemption",
+   "day": 1,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "world-club-dome-2022:d1:bedrud-live:1500:soulfoot",
+   "artistId": "world-club-dome-2022:soulfoot",
+   "day": 1,
+   "stageId": "world-club-dome-2022:bedrud-live",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "world-club-dome-2022:d1:bedrud-live:1545:housemeister-krause",
+   "artistId": "world-club-dome-2022:housemeister-krause",
+   "day": 1,
+   "stageId": "world-club-dome-2022:bedrud-live",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:bedrud-live:1630:major-i",
+   "artistId": "world-club-dome-2022:major-i",
+   "day": 1,
+   "stageId": "world-club-dome-2022:bedrud-live",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:bedrud-live:1730:bedrud",
+   "artistId": "world-club-dome-2022:bedrud",
+   "day": 1,
+   "stageId": "world-club-dome-2022:bedrud-live",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:vip-floor:2200:marvin-aloys",
+   "artistId": "world-club-dome-2022:marvin-aloys",
+   "day": 1,
+   "stageId": "world-club-dome-2022:vip-floor",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:vip-floor:2330:paul-lomax",
+   "artistId": "world-club-dome-2022:paul-lomax",
+   "day": 1,
+   "stageId": "world-club-dome-2022:vip-floor",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "world-club-dome-2022:d1:vip-floor:0100:marisha",
+   "artistId": "world-club-dome-2022:marisha",
+   "day": 1,
+   "stageId": "world-club-dome-2022:vip-floor",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "world-club-dome-2022:d1:vip-floor:0230:dan-le-blonde",
+   "artistId": "world-club-dome-2022:dan-le-blonde",
+   "day": 1,
+   "stageId": "world-club-dome-2022:vip-floor",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:main-stage:1450:dannic",
+   "artistId": "world-club-dome-2022:dannic",
+   "day": 2,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "14:50",
+   "end": "15:50"
+  },
+  {
+   "id": "world-club-dome-2022:d2:main-stage:1555:mattn",
+   "artistId": "world-club-dome-2022:mattn",
+   "day": 2,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "15:55",
+   "end": "16:55"
+  },
+  {
+   "id": "world-club-dome-2022:d2:main-stage:1700:quintino",
+   "artistId": "world-club-dome-2022:quintino",
+   "day": 2,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:main-stage:1810:le-shuuk",
+   "artistId": "world-club-dome-2022:le-shuuk",
+   "day": 2,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "18:10",
+   "end": "19:10"
+  },
+  {
+   "id": "world-club-dome-2022:d2:main-stage:1925:nervo",
+   "artistId": "world-club-dome-2022:nervo",
+   "day": 2,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "19:25",
+   "end": "20:25"
+  },
+  {
+   "id": "world-club-dome-2022:d2:main-stage:2035:timmy-trumpet",
+   "artistId": "world-club-dome-2022:timmy-trumpet",
+   "day": 2,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "20:35",
+   "end": "21:35"
+  },
+  {
+   "id": "world-club-dome-2022:d2:main-stage:2145:dj-snake",
+   "artistId": "world-club-dome-2022:dj-snake",
+   "day": 2,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:1130:quarterhead",
+   "artistId": "world-club-dome-2022:quarterhead",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:1300:deepend",
+   "artistId": "world-club-dome-2022:deepend",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:1400:moguai",
+   "artistId": "world-club-dome-2022:moguai",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:1500:glockenbach",
+   "artistId": "world-club-dome-2022:glockenbach",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:1605:gestort-aber-geil",
+   "artistId": "world-club-dome-2022:gestort-aber-geil",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "16:05",
+   "end": "17:05"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:1710:james-hype",
+   "artistId": "world-club-dome-2022:james-hype",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:1820:morten",
+   "artistId": "world-club-dome-2022:morten",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:1935:alle-farben",
+   "artistId": "world-club-dome-2022:alle-farben",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "19:35",
+   "end": "20:45"
+  },
+  {
+   "id": "world-club-dome-2022:d2:outdoor-stage:2100:robin-schulz",
+   "artistId": "world-club-dome-2022:robin-schulz",
+   "day": 2,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:pool-stage:1130:ask-me",
+   "artistId": "world-club-dome-2022:ask-me",
+   "day": 2,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "11:30",
+   "end": "13:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:pool-stage:1330:la-fleur",
+   "artistId": "world-club-dome-2022:la-fleur",
+   "day": 2,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "13:30",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:pool-stage:1530:marco-faraone",
+   "artistId": "world-club-dome-2022:marco-faraone",
+   "day": 2,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "15:30",
+   "end": "17:15"
+  },
+  {
+   "id": "world-club-dome-2022:d2:pool-stage:1715:hot-since-82",
+   "artistId": "world-club-dome-2022:hot-since-82",
+   "day": 2,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "17:15",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:pool-stage:1900:loco-dice",
+   "artistId": "world-club-dome-2022:loco-dice",
+   "day": 2,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:pool-stage:2100:jamie-jones",
+   "artistId": "world-club-dome-2022:jamie-jones",
+   "day": 2,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:frankfurter-berg:1130:dust-in-dawn",
+   "artistId": "world-club-dome-2022:dust-in-dawn",
+   "day": 2,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:frankfurter-berg:1300:drumcomplex",
+   "artistId": "world-club-dome-2022:drumcomplex",
+   "day": 2,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:frankfurter-berg:1430:bec",
+   "artistId": "world-club-dome-2022:bec",
+   "day": 2,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:frankfurter-berg:1600:felix-krocher",
+   "artistId": "world-club-dome-2022:felix-krocher",
+   "day": 2,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:frankfurter-berg:1730:stella-bossi",
+   "artistId": "world-club-dome-2022:stella-bossi",
+   "day": 2,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:frankfurter-berg:1900:anna",
+   "artistId": "world-club-dome-2022:anna",
+   "day": 2,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:frankfurter-berg:2100:adam-beyer",
+   "artistId": "world-club-dome-2022:adam-beyer",
+   "day": 2,
+   "stageId": "world-club-dome-2022:frankfurter-berg",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:forrest-stage:1130:musti-nero",
+   "artistId": "world-club-dome-2022:musti-nero",
+   "day": 2,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:forrest-stage:1300:hillmann-and-neufang",
+   "artistId": "world-club-dome-2022:hillmann-and-neufang",
+   "day": 2,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:forrest-stage:1430:el-muerto",
+   "artistId": "world-club-dome-2022:el-muerto",
+   "day": 2,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:forrest-stage:1600:sidney-spath",
+   "artistId": "world-club-dome-2022:sidney-spath",
+   "day": 2,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:forrest-stage:1730:nusha",
+   "artistId": "world-club-dome-2022:nusha",
+   "day": 2,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:forrest-stage:1900:teenage-mutants",
+   "artistId": "world-club-dome-2022:teenage-mutants",
+   "day": 2,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:forrest-stage:2100:mark-reeve",
+   "artistId": "world-club-dome-2022:mark-reeve",
+   "day": 2,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:1130:bebo",
+   "artistId": "world-club-dome-2022:bebo",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:1300:lost-identity",
+   "artistId": "world-club-dome-2022:lost-identity",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:1400:mandy",
+   "artistId": "world-club-dome-2022:mandy",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:1500:harris-and-ford",
+   "artistId": "world-club-dome-2022:harris-and-ford",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:1600:dr-phunk",
+   "artistId": "world-club-dome-2022:dr-phunk",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:1700:infected-mushroom",
+   "artistId": "world-club-dome-2022:infected-mushroom",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:1800:da-tweekaz",
+   "artistId": "world-club-dome-2022:da-tweekaz",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:1900:zatox",
+   "artistId": "world-club-dome-2022:zatox",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:2000:sub-zero-project",
+   "artistId": "world-club-dome-2022:sub-zero-project",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:zombie-stage:2100:angerfist",
+   "artistId": "world-club-dome-2022:angerfist",
+   "day": 2,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1130:die-bass-ossis",
+   "artistId": "world-club-dome-2022:die-bass-ossis",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "11:30",
+   "end": "12:15"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1215:die-genossen-fett",
+   "artistId": "world-club-dome-2022:die-genossen-fett",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1300:housejunkee",
+   "artistId": "world-club-dome-2022:housejunkee",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1345:halbsteiv",
+   "artistId": "world-club-dome-2022:halbsteiv",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1430:dia-plattenpussys",
+   "artistId": "world-club-dome-2022:dia-plattenpussys",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1515:kim-noble",
+   "artistId": "world-club-dome-2022:kim-noble",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1600:blondee",
+   "artistId": "world-club-dome-2022:blondee",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1645:housekasper",
+   "artistId": "world-club-dome-2022:housekasper",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1745:unanstandig",
+   "artistId": "world-club-dome-2022:unanstandig",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1830:justin-prince",
+   "artistId": "world-club-dome-2022:justin-prince",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:1915:justin-pollnik",
+   "artistId": "world-club-dome-2022:justin-pollnik",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:2000:the-disco-boys",
+   "artistId": "world-club-dome-2022:the-disco-boys",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-global-stage:2100:marv",
+   "artistId": "world-club-dome-2022:marv",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-global-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1130:nico-jansen",
+   "artistId": "world-club-dome-2022:nico-jansen",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "11:30",
+   "end": "12:15"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1215:carstn",
+   "artistId": "world-club-dome-2022:carstn",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1300:danth-x-youree",
+   "artistId": "world-club-dome-2022:danth-x-youree",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1345:native-project",
+   "artistId": "world-club-dome-2022:native-project",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1430:jack-rush",
+   "artistId": "world-club-dome-2022:jack-rush",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1530:double-pleasure",
+   "artistId": "world-club-dome-2022:double-pleasure",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "15:30",
+   "end": "16:45"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1645:ilkay-sencan",
+   "artistId": "world-club-dome-2022:ilkay-sencan",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "16:45",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1800:kevu",
+   "artistId": "world-club-dome-2022:kevu",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:1915:axmo",
+   "artistId": "world-club-dome-2022:axmo",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-panama-stage:2030:thomas-gold",
+   "artistId": "world-club-dome-2022:thomas-gold",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-panama-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:1130:kai-corell",
+   "artistId": "world-club-dome-2022:kai-corell",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:1300:bjorn-mulik",
+   "artistId": "world-club-dome-2022:bjorn-mulik",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:1400:da-hool",
+   "artistId": "world-club-dome-2022:da-hool",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:1500:dune",
+   "artistId": "world-club-dome-2022:dune",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:1600:man-at-arms",
+   "artistId": "world-club-dome-2022:man-at-arms",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:1700:woody-van-eyden",
+   "artistId": "world-club-dome-2022:woody-van-eyden",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:1815:talla-2xlc",
+   "artistId": "world-club-dome-2022:talla-2xlc",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:1930:kai-tracid",
+   "artistId": "world-club-dome-2022:kai-tracid",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-dorian-gray:2045:taucher",
+   "artistId": "world-club-dome-2022:taucher",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-dorian-gray",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-we-rave-you-stage:1300:miggy",
+   "artistId": "world-club-dome-2022:miggy",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-we-rave-you-stage",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-we-rave-you-stage:1430:steff-da-campo",
+   "artistId": "world-club-dome-2022:steff-da-campo",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-we-rave-you-stage",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-we-rave-you-stage:1600:kryder",
+   "artistId": "world-club-dome-2022:kryder",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-we-rave-you-stage",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-we-rave-you-stage:1730:teamworx",
+   "artistId": "world-club-dome-2022:teamworx",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-we-rave-you-stage",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-we-rave-you-stage:1900:mr-black",
+   "artistId": "world-club-dome-2022:mr-black",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-we-rave-you-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2022:d2:cmc-we-rave-you-stage:2030:adam-de-great",
+   "artistId": "world-club-dome-2022:adam-de-great",
+   "day": 2,
+   "stageId": "world-club-dome-2022:cmc-we-rave-you-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:vip-floor:2200:d-cline",
+   "artistId": "world-club-dome-2022:d-cline",
+   "day": 2,
+   "stageId": "world-club-dome-2022:vip-floor",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "world-club-dome-2022:d2:vip-floor:0000:milk-and-sugar",
+   "artistId": "world-club-dome-2022:milk-and-sugar",
+   "day": 2,
+   "stageId": "world-club-dome-2022:vip-floor",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:main-stage:1500:molow",
+   "artistId": "world-club-dome-2022:molow",
+   "day": 3,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:main-stage:1610:laidback-luke",
+   "artistId": "world-club-dome-2022:laidback-luke",
+   "day": 3,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "world-club-dome-2022:d3:main-stage:1720:nicky-romero",
+   "artistId": "world-club-dome-2022:nicky-romero",
+   "day": 3,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "world-club-dome-2022:d3:main-stage:1835:w-and-w",
+   "artistId": "world-club-dome-2022:w-and-w",
+   "day": 3,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "world-club-dome-2022:d3:main-stage:1950:deadmau5",
+   "artistId": "world-club-dome-2022:deadmau5",
+   "day": 3,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "19:50",
+   "end": "21:05"
+  },
+  {
+   "id": "world-club-dome-2022:d3:main-stage:2145:david-guetta",
+   "artistId": "world-club-dome-2022:david-guetta",
+   "day": 3,
+   "stageId": "world-club-dome-2022:main-stage",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:1130:maaleek",
+   "artistId": "world-club-dome-2022:maaleek",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "11:30",
+   "end": "12:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:1245:eskei83",
+   "artistId": "world-club-dome-2022:eskei83",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "12:45",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:1415:juju",
+   "artistId": "world-club-dome-2022:juju",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "14:15",
+   "end": "14:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:1500:sickick",
+   "artistId": "world-club-dome-2022:sickick",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:1610:haftbefehl",
+   "artistId": "world-club-dome-2022:haftbefehl",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "16:10",
+   "end": "16:50"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:1705:kool-savas",
+   "artistId": "world-club-dome-2022:kool-savas",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "17:05",
+   "end": "17:40"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:1810:sido",
+   "artistId": "world-club-dome-2022:sido",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "18:10",
+   "end": "19:10"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:1940:scooter",
+   "artistId": "world-club-dome-2022:scooter",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "world-club-dome-2022:d3:outdoor-stage:2100:querbeat",
+   "artistId": "world-club-dome-2022:querbeat",
+   "day": 3,
+   "stageId": "world-club-dome-2022:outdoor-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:pool-stage:1130:juan-manuel",
+   "artistId": "world-club-dome-2022:juan-manuel",
+   "day": 3,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:pool-stage:1300:gerd-janson",
+   "artistId": "world-club-dome-2022:gerd-janson",
+   "day": 3,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:pool-stage:1430:emanuel-satie",
+   "artistId": "world-club-dome-2022:emanuel-satie",
+   "day": 3,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:pool-stage:1600:eats-everything",
+   "artistId": "world-club-dome-2022:eats-everything",
+   "day": 3,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:pool-stage:1730:sven-vath",
+   "artistId": "world-club-dome-2022:sven-vath",
+   "day": 3,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "17:30",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:pool-stage:2000:gregor-tresher-live",
+   "artistId": "world-club-dome-2022:gregor-tresher-live",
+   "day": 3,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:pool-stage:2100:honey-dijon",
+   "artistId": "world-club-dome-2022:honey-dijon",
+   "day": 3,
+   "stageId": "world-club-dome-2022:pool-stage",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:masquerade:1130:juliet-sikora",
+   "artistId": "world-club-dome-2022:juliet-sikora",
+   "day": 3,
+   "stageId": "world-club-dome-2022:masquerade",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:masquerade:1300:phil-fuldner",
+   "artistId": "world-club-dome-2022:phil-fuldner",
+   "day": 3,
+   "stageId": "world-club-dome-2022:masquerade",
+   "start": "13:00",
+   "end": "14:15"
+  },
+  {
+   "id": "world-club-dome-2022:d3:masquerade:1415:illyus-and-barrientos",
+   "artistId": "world-club-dome-2022:illyus-and-barrientos",
+   "day": 3,
+   "stageId": "world-club-dome-2022:masquerade",
+   "start": "14:15",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:masquerade:1530:monkey-safari",
+   "artistId": "world-club-dome-2022:monkey-safari",
+   "day": 3,
+   "stageId": "world-club-dome-2022:masquerade",
+   "start": "15:30",
+   "end": "16:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:masquerade:1645:technasia",
+   "artistId": "world-club-dome-2022:technasia",
+   "day": 3,
+   "stageId": "world-club-dome-2022:masquerade",
+   "start": "16:45",
+   "end": "18:15"
+  },
+  {
+   "id": "world-club-dome-2022:d3:masquerade:1815:lee-foss",
+   "artistId": "world-club-dome-2022:lee-foss",
+   "day": 3,
+   "stageId": "world-club-dome-2022:masquerade",
+   "start": "18:15",
+   "end": "19:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:masquerade:1945:meduza",
+   "artistId": "world-club-dome-2022:meduza",
+   "day": 3,
+   "stageId": "world-club-dome-2022:masquerade",
+   "start": "19:45",
+   "end": "21:15"
+  },
+  {
+   "id": "world-club-dome-2022:d3:masquerade:2115:claptone",
+   "artistId": "world-club-dome-2022:claptone",
+   "day": 3,
+   "stageId": "world-club-dome-2022:masquerade",
+   "start": "21:15",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:forrest-stage:1130:daniel-levak",
+   "artistId": "world-club-dome-2022:daniel-levak",
+   "day": 3,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:forrest-stage:1300:anna-tur",
+   "artistId": "world-club-dome-2022:anna-tur",
+   "day": 3,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:forrest-stage:1500:simina-grigoriu",
+   "artistId": "world-club-dome-2022:simina-grigoriu",
+   "day": 3,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:forrest-stage:1700:snts",
+   "artistId": "world-club-dome-2022:snts",
+   "day": 3,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:forrest-stage:1900:ida-engberg",
+   "artistId": "world-club-dome-2022:ida-engberg",
+   "day": 3,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:forrest-stage:2100:pan-pot",
+   "artistId": "world-club-dome-2022:pan-pot",
+   "day": 3,
+   "stageId": "world-club-dome-2022:forrest-stage",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:1130:kacy",
+   "artistId": "world-club-dome-2022:kacy",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:1300:refuzion",
+   "artistId": "world-club-dome-2022:refuzion",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:1400:hbz",
+   "artistId": "world-club-dome-2022:hbz",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:1500:dr-rude",
+   "artistId": "world-club-dome-2022:dr-rude",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:1600:ben-nicky",
+   "artistId": "world-club-dome-2022:ben-nicky",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:1700:neelix",
+   "artistId": "world-club-dome-2022:neelix",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "17:00",
+   "end": "18:20"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:1830:le-shuuk",
+   "artistId": "world-club-dome-2022:le-shuuk",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "18:30",
+   "end": "19:40"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:1945:coone",
+   "artistId": "world-club-dome-2022:coone",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "19:45",
+   "end": "20:55"
+  },
+  {
+   "id": "world-club-dome-2022:d3:zombie-stage:2100:headhunterz",
+   "artistId": "world-club-dome-2022:headhunterz",
+   "day": 3,
+   "stageId": "world-club-dome-2022:zombie-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:1130:vaust",
+   "artistId": "world-club-dome-2022:vaust",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "11:30",
+   "end": "12:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:1230:dodobeatz",
+   "artistId": "world-club-dome-2022:dodobeatz",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "12:30",
+   "end": "13:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:1330:dominik-koislmeyer",
+   "artistId": "world-club-dome-2022:dominik-koislmeyer",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "13:30",
+   "end": "14:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:1445:drezo",
+   "artistId": "world-club-dome-2022:drezo",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "14:45",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:1600:matroda",
+   "artistId": "world-club-dome-2022:matroda",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:1715:maddix",
+   "artistId": "world-club-dome-2022:maddix",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:1830:mausio",
+   "artistId": "world-club-dome-2022:mausio",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:1945:sikdope",
+   "artistId": "world-club-dome-2022:sikdope",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-mausio-and-friends:2100:tesfy",
+   "artistId": "world-club-dome-2022:tesfy",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-mausio-and-friends",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:1130:lunax",
+   "artistId": "world-club-dome-2022:lunax",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "11:30",
+   "end": "12:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:1230:luke-miller",
+   "artistId": "world-club-dome-2022:luke-miller",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "12:30",
+   "end": "13:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:1330:dropixx",
+   "artistId": "world-club-dome-2022:dropixx",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "13:30",
+   "end": "14:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:1445:pascal-letoublon",
+   "artistId": "world-club-dome-2022:pascal-letoublon",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "14:45",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:1600:moestwanted",
+   "artistId": "world-club-dome-2022:moestwanted",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:1715:cuebrick",
+   "artistId": "world-club-dome-2022:cuebrick",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:1830:fabian-farell",
+   "artistId": "world-club-dome-2022:fabian-farell",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:1945:dj-soda",
+   "artistId": "world-club-dome-2022:dj-soda",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hypercat:2100:toby-dean",
+   "artistId": "world-club-dome-2022:toby-dean",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hypercat",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-dj-mag:1130:grooveaffair",
+   "artistId": "world-club-dome-2022:grooveaffair",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-dj-mag",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-dj-mag:1300:barkley",
+   "artistId": "world-club-dome-2022:barkley",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-dj-mag",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-dj-mag:1430:mike-mago",
+   "artistId": "world-club-dome-2022:mike-mago",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-dj-mag",
+   "start": "14:30",
+   "end": "15:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-dj-mag:1545:sammy-porter",
+   "artistId": "world-club-dome-2022:sammy-porter",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-dj-mag",
+   "start": "15:45",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-dj-mag:1700:ts7",
+   "artistId": "world-club-dome-2022:ts7",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-dj-mag",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-dj-mag:1800:marc-vedo",
+   "artistId": "world-club-dome-2022:marc-vedo",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-dj-mag",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-dj-mag:1915:djs-from-mars",
+   "artistId": "world-club-dome-2022:djs-from-mars",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-dj-mag",
+   "start": "19:15",
+   "end": "20:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-dj-mag:2045:ziggy-x",
+   "artistId": "world-club-dome-2022:ziggy-x",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-dj-mag",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hip-hop-stage:1130:dr-rockwell",
+   "artistId": "world-club-dome-2022:dr-rockwell",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hip-hop-stage",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hip-hop-stage:1300:le-alen",
+   "artistId": "world-club-dome-2022:le-alen",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hip-hop-stage",
+   "start": "13:00",
+   "end": "14:15"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hip-hop-stage:1415:kitsune",
+   "artistId": "world-club-dome-2022:kitsune",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hip-hop-stage",
+   "start": "14:15",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hip-hop-stage:1530:teddy-o",
+   "artistId": "world-club-dome-2022:teddy-o",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hip-hop-stage",
+   "start": "15:30",
+   "end": "16:45"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hip-hop-stage:1645:remake",
+   "artistId": "world-club-dome-2022:remake",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hip-hop-stage",
+   "start": "16:45",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hip-hop-stage:1800:dj-tomekk",
+   "artistId": "world-club-dome-2022:dj-tomekk",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hip-hop-stage",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hip-hop-stage:1915:maaleek",
+   "artistId": "world-club-dome-2022:maaleek",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hip-hop-stage",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-hip-hop-stage:2030:dj-crazy-g",
+   "artistId": "world-club-dome-2022:dj-crazy-g",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-hip-hop-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-endless-music:1400:dan-le-blonde",
+   "artistId": "world-club-dome-2022:dan-le-blonde",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-endless-music",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-endless-music:1530:paul-lomax",
+   "artistId": "world-club-dome-2022:paul-lomax",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-endless-music",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-endless-music:1700:marisha",
+   "artistId": "world-club-dome-2022:marisha",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-endless-music",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2022:d3:cmc-endless-music:1830:endless-all-stars",
+   "artistId": "world-club-dome-2022:endless-all-stars",
+   "day": 3,
+   "stageId": "world-club-dome-2022:cmc-endless-music",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:dixie-stage:1400:f-m-h-o",
+   "artistId": "world-club-dome-2022:f-m-h-o",
+   "day": 3,
+   "stageId": "world-club-dome-2022:dixie-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:dixie-stage:1500:tmpr",
+   "artistId": "world-club-dome-2022:tmpr",
+   "day": 3,
+   "stageId": "world-club-dome-2022:dixie-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:dixie-stage:1600:threemix-b2b-epicnoize",
+   "artistId": "world-club-dome-2022:threemix-b2b-epicnoize",
+   "day": 3,
+   "stageId": "world-club-dome-2022:dixie-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:dixie-stage:1700:madlad-b2b-flowz",
+   "artistId": "world-club-dome-2022:madlad-b2b-flowz",
+   "day": 3,
+   "stageId": "world-club-dome-2022:dixie-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:dixie-stage:1800:blvck-crowz",
+   "artistId": "world-club-dome-2022:blvck-crowz",
+   "day": 3,
+   "stageId": "world-club-dome-2022:dixie-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2022:d3:dixie-stage:1900:blndr-b2b-epidemix",
+   "artistId": "world-club-dome-2022:blndr-b2b-epidemix",
+   "day": 3,
+   "stageId": "world-club-dome-2022:dixie-stage",
+   "start": "19:00",
+   "end": "20:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "swp.de",
-   "url": "https://www.swp.de/panorama/big-city-beats-world-club-dome-wcd-2022-frankfurt-line-up-tickets-preise-64491923.html",
-   "title": "World Club Dome 2022 Frankfurt: Aftermovie, Timtable, Programm, Lineup, Tickets",
-   "publisher": "Südwest Presse (swp.de)",
-   "published": "2022-06-07",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "cbcf82edefd8f29ad15e545c5676b4ad4a6d91d03ade747215c0490cfc786f8e",
-   "bytes": 2497
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/wcd2022/",
+   "title": "World Club Dome 2022 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2022-05-28",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "9351feb519e4483a65d1ec2dd52436a2ab9cc59ec15ffd06b96bc6a43f0692ff",
+   "bytes": 9213
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.swp.de/panorama/big-city-beats-world-club-dome-wcd-2022-frankfurt-line-up-tickets-preise-64491923.html",
-    "fetchedAt": "2026-11-27",
-    "sha256": "cbcf82edefd8f29ad15e545c5676b4ad4a6d91d03ade747215c0490cfc786f8e"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/wcd2022/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "9351feb519e4483a65d1ec2dd52436a2ab9cc59ec15ffd06b96bc6a43f0692ff"
    }
   ]
  }

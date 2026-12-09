@@ -109,8 +109,7 @@
     "year": 2022,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-06-23",
@@ -128,7 +127,18 @@
         "2022-06-26",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Her Forest Women's Circle",
+        "Pride Parade",
+        "The Best Dance Class of Your Life with Dando",
+        "Yoga with Hannah Muse",
+        "Rumble in the Bumble - Hip Hop Battle & Showcase",
+        "Plug In Performer Showcase"
+      ],
+      "why": "A women's circle, a parade, dance and yoga classes and open showcases, not billed music sets."
+    }
   },
   "electric-forest-2019": {
     "festivalId": "electric-forest",

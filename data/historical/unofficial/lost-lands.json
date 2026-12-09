@@ -99,7 +99,7 @@
     "year": 2022,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-09-23",
@@ -113,7 +113,19 @@
         "2022-09-25",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Wednesday 21st September",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Thursday 22nd September",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        }
+      ]
+    }
   },
   "lost-lands-2021": {
     "festivalId": "lost-lands",

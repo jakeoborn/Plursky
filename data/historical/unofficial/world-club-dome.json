@@ -94,7 +94,7 @@
     "year": 2022,
     "timezone": "Europe/Berlin",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-06-03",
@@ -108,7 +108,17 @@
         "2022-06-05",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Opening Show",
+        "Closing Show",
+        "DJ-Contest Gewinner",
+        "CMC Mainstage Takeover",
+        "Hyper Hyper"
+      ],
+      "why": "Opening and closing shows, an unnamed contest winner, a takeover slot and an all-day themed block, not billed sets by a named act."
+    }
   },
   "world-club-dome-2019": {
     "festivalId": "world-club-dome",

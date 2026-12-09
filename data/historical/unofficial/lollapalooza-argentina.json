@@ -96,7 +96,7 @@
     "year": 2022,
     "timezone": "America/Argentina/Buenos_Aires",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-03-18",
@@ -110,7 +110,13 @@
         "2022-03-20",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Kidzapalooza"
+      ],
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    }
   },
   "lollapalooza-argentina-2023": {
     "festivalId": "lollapalooza-argentina",

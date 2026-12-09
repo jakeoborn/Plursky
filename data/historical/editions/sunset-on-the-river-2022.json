@@ -5,7 +5,7 @@
  "year": 2022,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,279 +23,31 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "sunset-on-the-river-2022:sunset-stage",
+   "name": "Sunset Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2022:eclipse-stage",
+   "name": "Eclipse Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2022:horizon-stage",
+   "name": "Horizon Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2022:cooldown-tent",
+   "name": "Cooldown Tent"
+  }
+ ],
  "artists": [
-  {
-   "id": "sunset-on-the-river-2022:armnhmr",
-   "name": "ARMNHMR",
-   "key": "armnhmr",
-   "performers": [
-    "armnhmr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:atliens",
-   "name": "ATLiens",
-   "key": "atliens",
-   "performers": [
-    "atliens"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:blanke",
-   "name": "Blanke",
-   "key": "blanke",
-   "performers": [
-    "blanke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:bruno-furlan",
-   "name": "Bruno Furlan",
-   "key": "bruno-furlan",
-   "performers": [
-    "bruno-furlan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
   {
    "id": "sunset-on-the-river-2022:crystal-skies",
    "name": "Crystal Skies",
    "key": "crystal-skies",
    "performers": [
     "crystal-skies"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:gordo",
-   "name": "Gordo",
-   "key": "gordo",
-   "performers": [
-    "gordo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:gorgon-city",
-   "name": "Gorgon City",
-   "key": "gorgon-city",
-   "performers": [
-    "gorgon-city"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:gryffin",
-   "name": "Gryffin",
-   "key": "gryffin",
-   "performers": [
-    "gryffin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:illenium",
-   "name": "Illenium",
-   "key": "illenium",
-   "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:jaenga",
-   "name": "Jaenga",
-   "key": "jaenga",
-   "performers": [
-    "jaenga"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:jantsen",
-   "name": "Jantsen",
-   "key": "jantsen",
-   "performers": [
-    "jantsen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:tvboo",
-   "name": "TVBOO",
-   "key": "tvboo",
-   "performers": [
-    "tvboo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:joshwa",
-   "name": "Joshwa",
-   "key": "joshwa",
-   "performers": [
-    "joshwa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:malaa",
-   "name": "Malaa",
-   "key": "malaa",
-   "performers": [
-    "malaa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:mitis",
-   "name": "MitiS",
-   "key": "mitis",
-   "performers": [
-    "mitis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:monxx",
-   "name": "Monxx",
-   "key": "monxx",
-   "performers": [
-    "monxx"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:peekaboo",
-   "name": "Peekaboo",
-   "key": "peekaboo",
-   "performers": [
-    "peekaboo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:shiverz",
-   "name": "Shiverz",
-   "key": "shiverz",
-   "performers": [
-    "shiverz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:sidepiece",
-   "name": "SIDEPIECE",
-   "key": "sidepiece",
-   "performers": [
-    "sidepiece"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:taylorlace",
-   "name": "Taylorlace",
-   "key": "taylorlace",
-   "performers": [
-    "taylorlace"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -304,24 +56,127 @@
    "key": "trivecta",
    "performers": [
     "trivecta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:walker-and-royce",
-   "name": "Walker & Royce",
-   "key": "walker-and-royce",
+   "id": "sunset-on-the-river-2022:mitis",
+   "name": "Mitis",
+   "key": "mitis",
    "performers": [
-    "walker-and-royce"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "mitis"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:armnhmr",
+   "name": "Armnhmr",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:gordo",
+   "name": "Gordo",
+   "key": "gordo",
+   "performers": [
+    "gordo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:malaa",
+   "name": "Malaa",
+   "key": "malaa",
+   "performers": [
+    "malaa"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:gryffin-dj-set",
+   "name": "Gryffin (DJ Set)",
+   "key": "gryffin-dj-set",
+   "performers": [
+    "gryffin-dj-set"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:jaenga",
+   "name": "Jaenga",
+   "key": "jaenga",
+   "performers": [
+    "jaenga"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:shiverz",
+   "name": "Shiverz",
+   "key": "shiverz",
+   "performers": [
+    "shiverz"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:monxx",
+   "name": "Monxx",
+   "key": "monxx",
+   "performers": [
+    "monxx"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:blanke",
+   "name": "Blanke",
+   "key": "blanke",
+   "performers": [
+    "blanke"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:jantsen-b2b-tvboo",
+   "name": "Jantsen B2B TVBOO",
+   "key": "jantsen-b2b-tvboo",
+   "performers": [
+    "jantsen",
+    "tvboo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:peekaboo",
+   "name": "PEEKABOO",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:taylorlace",
+   "name": "Taylorlace",
+   "key": "taylorlace",
+   "performers": [
+    "taylorlace"
    ]
   },
   {
@@ -330,76 +185,46 @@
    "key": "wenzday",
    "performers": [
     "wenzday"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:celo",
-   "name": "CELO",
-   "key": "celo",
+   "id": "sunset-on-the-river-2022:bruno-furlan",
+   "name": "Bruno Furlan",
+   "key": "bruno-furlan",
    "performers": [
-    "celo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "bruno-furlan"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:vlcn",
-   "name": "VLCN",
-   "key": "vlcn",
+   "id": "sunset-on-the-river-2022:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
    "performers": [
-    "vlcn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "joshwa"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:redline-district",
-   "name": "Redline District",
-   "key": "redline-district",
+   "id": "sunset-on-the-river-2022:walker-and-royce",
+   "name": "Walker & Royce",
+   "key": "walker-and-royce",
    "performers": [
-    "redline-district"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "walker-and-royce"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:myr",
-   "name": "MYR",
-   "key": "myr",
+   "id": "sunset-on-the-river-2022:sidepiece",
+   "name": "Sidepiece",
+   "key": "sidepiece",
    "performers": [
-    "myr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sidepiece"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:dazy",
-   "name": "Dazy",
-   "key": "dazy",
+   "id": "sunset-on-the-river-2022:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
    "performers": [
-    "dazy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "gorgon-city"
    ]
   },
   {
@@ -408,24 +233,46 @@
    "key": "illusive",
    "performers": [
     "illusive"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
+   "id": "sunset-on-the-river-2022:dazy",
+   "name": "Dazy",
+   "key": "dazy",
    "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dazy"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:myr",
+   "name": "Myr",
+   "key": "myr",
+   "performers": [
+    "myr"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:redline-district",
+   "name": "Redline District",
+   "key": "redline-district",
+   "performers": [
+    "redline-district"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:vlcn",
+   "name": "VLCN",
+   "key": "vlcn",
+   "performers": [
+    "vlcn"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:celo",
+   "name": "Celo",
+   "key": "celo",
+   "performers": [
+    "celo"
    ]
   },
   {
@@ -434,235 +281,6 @@
    "key": "alrt",
    "performers": [
     "alrt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:bawldy",
-   "name": "Bàwldy",
-   "key": "bawldy",
-   "performers": [
-    "bawldy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:biscits",
-   "name": "Biscits",
-   "key": "biscits",
-   "performers": [
-    "biscits"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:boogie-t",
-   "name": "Boogie T",
-   "key": "boogie-t",
-   "performers": [
-    "boogie-t"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:dom-dolla",
-   "name": "Dom Dolla",
-   "key": "dom-dolla",
-   "performers": [
-    "dom-dolla"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:galo",
-   "name": "Galo",
-   "key": "galo",
-   "performers": [
-    "galo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:gettoblaster",
-   "name": "Gettoblaster",
-   "key": "gettoblaster",
-   "performers": [
-    "gettoblaster"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:imanbek",
-   "name": "Imanbek",
-   "key": "imanbek",
-   "performers": [
-    "imanbek"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:inzo",
-   "name": "INZO",
-   "key": "inzo",
-   "performers": [
-    "inzo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:john-summit",
-   "name": "John Summit",
-   "key": "john-summit",
-   "performers": [
-    "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:liquid-stranger",
-   "name": "Liquid Stranger",
-   "key": "liquid-stranger",
-   "performers": [
-    "liquid-stranger"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:lp-giobbi",
-   "name": "LP Giobbi",
-   "key": "lp-giobbi",
-   "performers": [
-    "lp-giobbi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:mersiv",
-   "name": "Mersiv",
-   "key": "mersiv",
-   "performers": [
-    "mersiv"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:noizu",
-   "name": "Noizu",
-   "key": "noizu",
-   "performers": [
-    "noizu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:plsma",
-   "name": "PLSMA",
-   "key": "plsma",
-   "performers": [
-    "plsma"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:ranger-trucco",
-   "name": "Ranger Trucco",
-   "key": "ranger-trucco",
-   "performers": [
-    "ranger-trucco"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:regard",
-   "name": "Regard",
-   "key": "regard",
-   "performers": [
-    "regard"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:rossy",
-   "name": "Rossy",
-   "key": "rossy",
-   "performers": [
-    "rossy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -671,24 +289,30 @@
    "key": "ship-wrek",
    "performers": [
     "ship-wrek"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:sosa",
-   "name": "SOSA",
-   "key": "sosa",
+   "id": "sunset-on-the-river-2022:regard",
+   "name": "Regard",
+   "key": "regard",
    "performers": [
-    "sosa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "regard"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:imanbek",
+   "name": "Imanbek",
+   "key": "imanbek",
+   "performers": [
+    "imanbek"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
    ]
   },
   {
@@ -697,24 +321,14 @@
    "key": "tchami",
    "performers": [
     "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:wreckno",
-   "name": "Wreckno",
-   "key": "wreckno",
+   "id": "sunset-on-the-river-2022:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
    "performers": [
-    "wreckno"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "liquid-stranger"
    ]
   },
   {
@@ -723,76 +337,134 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:failvre",
-   "name": "Failvre",
-   "key": "failvre",
+   "id": "sunset-on-the-river-2022:plsma",
+   "name": "PLSMA",
+   "key": "plsma",
    "performers": [
-    "failvre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "plsma"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:protaxia",
-   "name": "Protaxia",
-   "key": "protaxia",
+   "id": "sunset-on-the-river-2022:bawldy",
+   "name": "Bawldy",
+   "key": "bawldy",
    "performers": [
-    "protaxia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bawldy"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:jay-crusoe",
-   "name": "Jay Crusoe",
-   "key": "jay-crusoe",
+   "id": "sunset-on-the-river-2022:rossy",
+   "name": "Rossy",
+   "key": "rossy",
    "performers": [
-    "jay-crusoe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "rossy"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:bernzikial",
-   "name": "Bernzikial",
-   "key": "bernzikial",
+   "id": "sunset-on-the-river-2022:wreckno",
+   "name": "Wreckno",
+   "key": "wreckno",
    "performers": [
-    "bernzikial"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "wreckno"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:reign",
-   "name": "Reign",
-   "key": "reign",
+   "id": "sunset-on-the-river-2022:inzo",
+   "name": "INZO",
+   "key": "inzo",
    "performers": [
-    "reign"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "inzo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:mersiv",
+   "name": "Mersiv",
+   "key": "mersiv",
+   "performers": [
+    "mersiv"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:not-skrillex",
+   "name": "Not Skrillex",
+   "key": "not-skrillex",
+   "performers": [
+    "not-skrillex"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:galo",
+   "name": "Galo",
+   "key": "galo",
+   "performers": [
+    "galo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:ranger-trucco",
+   "name": "Ranger Trucco",
+   "key": "ranger-trucco",
+   "performers": [
+    "ranger-trucco"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:gettoblaster",
+   "name": "Gettoblaster",
+   "key": "gettoblaster",
+   "performers": [
+    "gettoblaster"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:sosa",
+   "name": "Sosa",
+   "key": "sosa",
+   "performers": [
+    "sosa"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:biscits",
+   "name": "Biscits",
+   "key": "biscits",
+   "performers": [
+    "biscits"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:lp-giobbi",
+   "name": "Lp Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:noizu",
+   "name": "Noizu",
+   "key": "noizu",
+   "performers": [
+    "noizu"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
    ]
   },
   {
@@ -801,219 +473,46 @@
    "key": "panduh",
    "performers": [
     "panduh"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:alesso",
-   "name": "Alesso",
-   "key": "alesso",
+   "id": "sunset-on-the-river-2022:reign",
+   "name": "Reign",
+   "key": "reign",
    "performers": [
-    "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "reign"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:bonnie-x-clyde",
-   "name": "Bonnie X Clyde",
-   "key": "bonnie-x-clyde",
+   "id": "sunset-on-the-river-2022:bernzikial",
+   "name": "Bernzikial",
+   "key": "bernzikial",
    "performers": [
-    "bonnie-x-clyde"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "bernzikial"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:chris-lorenzo",
-   "name": "Chris Lorenzo",
-   "key": "chris-lorenzo",
+   "id": "sunset-on-the-river-2022:jay-crusoe",
+   "name": "Jay Crusoe",
+   "key": "jay-crusoe",
    "performers": [
-    "chris-lorenzo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jay-crusoe"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:cid",
-   "name": "Cid",
-   "key": "cid",
+   "id": "sunset-on-the-river-2022:protaxia",
+   "name": "Protaxia",
+   "key": "protaxia",
    "performers": [
-    "cid"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "protaxia"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:dabin",
-   "name": "Dabin",
-   "key": "dabin",
+   "id": "sunset-on-the-river-2022:failvre",
+   "name": "Failvre",
+   "key": "failvre",
    "performers": [
-    "dabin"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:dillon-francis",
-   "name": "Dillon Francis",
-   "key": "dillon-francis",
-   "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:duke-dumont",
-   "name": "Duke Dumont",
-   "key": "duke-dumont",
-   "performers": [
-    "duke-dumont"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:evalution",
-   "name": "Evalution",
-   "key": "evalution",
-   "performers": [
-    "evalution"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:heyz",
-   "name": "HEYZ",
-   "key": "heyz",
-   "performers": [
-    "heyz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:jason-ross",
-   "name": "Jason Ross",
-   "key": "jason-ross",
-   "performers": [
-    "jason-ross"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:lucati",
-   "name": "Lucati",
-   "key": "lucati",
-   "performers": [
-    "lucati"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:miane",
-   "name": "Miane",
-   "key": "miane",
-   "performers": [
-    "miane"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:moore-kismet",
-   "name": "Moore Kismet",
-   "key": "moore-kismet",
-   "performers": [
-    "moore-kismet"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:pauline-herr",
-   "name": "Pauline Herr",
-   "key": "pauline-herr",
-   "performers": [
-    "pauline-herr"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2022:valentino-khan",
-   "name": "Valentino Khan",
-   "key": "valentino-khan",
-   "performers": [
-    "valentino-khan"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "failvre"
    ]
   },
   {
@@ -1022,63 +521,142 @@
    "key": "xie",
    "performers": [
     "xie"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:flozone",
-   "name": "Flozone",
-   "key": "flozone",
+   "id": "sunset-on-the-river-2022:bonnie-x-clyde",
+   "name": "Bonnie X Clyde",
+   "key": "bonnie-x-clyde",
    "performers": [
-    "flozone"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "bonnie-x-clyde"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:kick",
-   "name": "Kick",
-   "key": "kick",
+   "id": "sunset-on-the-river-2022:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
    "performers": [
-    "kick"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "valentino-khan"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:supa",
-   "name": "Supa",
-   "key": "supa",
+   "id": "sunset-on-the-river-2022:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
    "performers": [
-    "supa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "oliver-heldens"
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:jmo-let-em-know",
-   "name": "JMO Let Em Know",
-   "key": "jmo-let-em-know",
+   "id": "sunset-on-the-river-2022:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
    "performers": [
-    "jmo-let-em-know"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dillon-francis"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:evaluation",
+   "name": "Evaluation",
+   "key": "evaluation",
+   "performers": [
+    "evaluation"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:heyz",
+   "name": "Heyz",
+   "key": "heyz",
+   "performers": [
+    "heyz"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:pauline-herr-dj-set",
+   "name": "Pauline Herr (DJ set)",
+   "key": "pauline-herr-dj-set",
+   "performers": [
+    "pauline-herr-dj-set"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:moore-kismet",
+   "name": "Moore Kismet",
+   "key": "moore-kismet",
+   "performers": [
+    "moore-kismet"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:jason-ross",
+   "name": "Jason Ross",
+   "key": "jason-ross",
+   "performers": [
+    "jason-ross"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:dabin",
+   "name": "Dabin",
+   "key": "dabin",
+   "performers": [
+    "dabin"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:lucati",
+   "name": "Lucati",
+   "key": "lucati",
+   "performers": [
+    "lucati"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:miane",
+   "name": "Miane",
+   "key": "miane",
+   "performers": [
+    "miane"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:cid",
+   "name": "Cid",
+   "key": "cid",
+   "performers": [
+    "cid"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:chris-lorenzo",
+   "name": "Chris Lorenzo",
+   "key": "chris-lorenzo",
+   "performers": [
+    "chris-lorenzo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:xae",
+   "name": "Xae",
+   "key": "xae",
+   "performers": [
+    "xae"
    ]
   },
   {
@@ -1087,49 +665,729 @@
    "key": "dj-billie-b",
    "performers": [
     "dj-billie-b"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2022:x-a-e",
-   "name": "X.A.E.",
-   "key": "x-a-e",
+   "id": "sunset-on-the-river-2022:jmo-let-em-know",
+   "name": "Jmo Let Em Know",
+   "key": "jmo-let-em-know",
    "performers": [
-    "x-a-e"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jmo-let-em-know"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:supa",
+   "name": "Supa",
+   "key": "supa",
+   "performers": [
+    "supa"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:kick",
+   "name": "Kick",
+   "key": "kick",
+   "performers": [
+    "kick"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2022:flozone",
+   "name": "Flozone",
+   "key": "flozone",
+   "performers": [
+    "flozone"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "sunset-on-the-river-2022:d1:sunset-stage:1600:crystal-skies",
+   "artistId": "sunset-on-the-river-2022:crystal-skies",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:sunset-stage:1650:trivecta",
+   "artistId": "sunset-on-the-river-2022:trivecta",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "16:50",
+   "end": "17:40"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:sunset-stage:1740:mitis",
+   "artistId": "sunset-on-the-river-2022:mitis",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "17:40",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:sunset-stage:1830:armnhmr",
+   "artistId": "sunset-on-the-river-2022:armnhmr",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "18:30",
+   "end": "19:20"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:sunset-stage:1920:gordo",
+   "artistId": "sunset-on-the-river-2022:gordo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:sunset-stage:2025:malaa",
+   "artistId": "sunset-on-the-river-2022:malaa",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "20:25",
+   "end": "21:25"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:sunset-stage:2130:gryffin-dj-set",
+   "artistId": "sunset-on-the-river-2022:gryffin-dj-set",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:sunset-stage:2245:illenium",
+   "artistId": "sunset-on-the-river-2022:illenium",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:eclipse-stage:1600:jaenga",
+   "artistId": "sunset-on-the-river-2022:jaenga",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:eclipse-stage:1650:shiverz",
+   "artistId": "sunset-on-the-river-2022:shiverz",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "16:50",
+   "end": "17:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:eclipse-stage:1750:monxx",
+   "artistId": "sunset-on-the-river-2022:monxx",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "17:50",
+   "end": "18:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:eclipse-stage:1850:blanke",
+   "artistId": "sunset-on-the-river-2022:blanke",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:eclipse-stage:1950:jantsen-b2b-tvboo",
+   "artistId": "sunset-on-the-river-2022:jantsen-b2b-tvboo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:eclipse-stage:2050:atliens",
+   "artistId": "sunset-on-the-river-2022:atliens",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:eclipse-stage:2150:peekaboo",
+   "artistId": "sunset-on-the-river-2022:peekaboo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:eclipse-stage:2300:borgore",
+   "artistId": "sunset-on-the-river-2022:borgore",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:horizon-stage:1600:taylorlace",
+   "artistId": "sunset-on-the-river-2022:taylorlace",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:horizon-stage:1715:wenzday",
+   "artistId": "sunset-on-the-river-2022:wenzday",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:horizon-stage:1815:bruno-furlan",
+   "artistId": "sunset-on-the-river-2022:bruno-furlan",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:horizon-stage:1915:joshwa",
+   "artistId": "sunset-on-the-river-2022:joshwa",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:horizon-stage:2015:walker-and-royce",
+   "artistId": "sunset-on-the-river-2022:walker-and-royce",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:horizon-stage:2115:sidepiece",
+   "artistId": "sunset-on-the-river-2022:sidepiece",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:horizon-stage:2245:gorgon-city",
+   "artistId": "sunset-on-the-river-2022:gorgon-city",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:cooldown-tent:1600:illusive",
+   "artistId": "sunset-on-the-river-2022:illusive",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:cooldown-tent:1700:dazy",
+   "artistId": "sunset-on-the-river-2022:dazy",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:cooldown-tent:1800:myr",
+   "artistId": "sunset-on-the-river-2022:myr",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:cooldown-tent:1900:redline-district",
+   "artistId": "sunset-on-the-river-2022:redline-district",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:cooldown-tent:2000:vlcn",
+   "artistId": "sunset-on-the-river-2022:vlcn",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d1:cooldown-tent:2100:celo",
+   "artistId": "sunset-on-the-river-2022:celo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:sunset-stage:1600:alrt",
+   "artistId": "sunset-on-the-river-2022:alrt",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:sunset-stage:1650:ship-wrek",
+   "artistId": "sunset-on-the-river-2022:ship-wrek",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "16:50",
+   "end": "17:40"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:sunset-stage:1740:regard",
+   "artistId": "sunset-on-the-river-2022:regard",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:sunset-stage:1840:imanbek",
+   "artistId": "sunset-on-the-river-2022:imanbek",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:sunset-stage:1940:john-summit",
+   "artistId": "sunset-on-the-river-2022:john-summit",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:sunset-stage:2040:tchami",
+   "artistId": "sunset-on-the-river-2022:tchami",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:sunset-stage:2140:liquid-stranger",
+   "artistId": "sunset-on-the-river-2022:liquid-stranger",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:sunset-stage:2245:zeds-dead",
+   "artistId": "sunset-on-the-river-2022:zeds-dead",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:eclipse-stage:1600:plsma",
+   "artistId": "sunset-on-the-river-2022:plsma",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:eclipse-stage:1700:bawldy",
+   "artistId": "sunset-on-the-river-2022:bawldy",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:eclipse-stage:1800:rossy",
+   "artistId": "sunset-on-the-river-2022:rossy",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:eclipse-stage:1900:wreckno",
+   "artistId": "sunset-on-the-river-2022:wreckno",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:eclipse-stage:2000:inzo",
+   "artistId": "sunset-on-the-river-2022:inzo",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:eclipse-stage:2100:mersiv",
+   "artistId": "sunset-on-the-river-2022:mersiv",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:eclipse-stage:2200:boogie-t",
+   "artistId": "sunset-on-the-river-2022:boogie-t",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:eclipse-stage:2300:not-skrillex",
+   "artistId": "sunset-on-the-river-2022:not-skrillex",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:horizon-stage:1600:galo",
+   "artistId": "sunset-on-the-river-2022:galo",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "16:00",
+   "end": "16:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:horizon-stage:1615:ranger-trucco",
+   "artistId": "sunset-on-the-river-2022:ranger-trucco",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:horizon-stage:1715:gettoblaster",
+   "artistId": "sunset-on-the-river-2022:gettoblaster",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:horizon-stage:1815:sosa",
+   "artistId": "sunset-on-the-river-2022:sosa",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:horizon-stage:1915:biscits",
+   "artistId": "sunset-on-the-river-2022:biscits",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:horizon-stage:2015:lp-giobbi",
+   "artistId": "sunset-on-the-river-2022:lp-giobbi",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:horizon-stage:2115:noizu",
+   "artistId": "sunset-on-the-river-2022:noizu",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:horizon-stage:2245:dom-dolla",
+   "artistId": "sunset-on-the-river-2022:dom-dolla",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:cooldown-tent:1600:panduh",
+   "artistId": "sunset-on-the-river-2022:panduh",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:cooldown-tent:1700:reign",
+   "artistId": "sunset-on-the-river-2022:reign",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:cooldown-tent:1800:bernzikial",
+   "artistId": "sunset-on-the-river-2022:bernzikial",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:cooldown-tent:1900:jay-crusoe",
+   "artistId": "sunset-on-the-river-2022:jay-crusoe",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:cooldown-tent:2000:protaxia",
+   "artistId": "sunset-on-the-river-2022:protaxia",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d2:cooldown-tent:2100:failvre",
+   "artistId": "sunset-on-the-river-2022:failvre",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:sunset-stage:1600:xie",
+   "artistId": "sunset-on-the-river-2022:xie",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "16:00",
+   "end": "16:40"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:sunset-stage:1640:bonnie-x-clyde",
+   "artistId": "sunset-on-the-river-2022:bonnie-x-clyde",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "16:40",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:sunset-stage:1730:valentino-khan",
+   "artistId": "sunset-on-the-river-2022:valentino-khan",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "17:30",
+   "end": "18:20"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:sunset-stage:1825:oliver-heldens",
+   "artistId": "sunset-on-the-river-2022:oliver-heldens",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "18:25",
+   "end": "19:25"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:sunset-stage:1930:dillon-francis",
+   "artistId": "sunset-on-the-river-2022:dillon-francis",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:sunset-stage:2045:alesso",
+   "artistId": "sunset-on-the-river-2022:alesso",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:sunset-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:eclipse-stage:1600:evaluation",
+   "artistId": "sunset-on-the-river-2022:evaluation",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:eclipse-stage:1655:heyz",
+   "artistId": "sunset-on-the-river-2022:heyz",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "16:55",
+   "end": "17:45"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:eclipse-stage:1745:pauline-herr-dj-set",
+   "artistId": "sunset-on-the-river-2022:pauline-herr-dj-set",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "17:45",
+   "end": "18:35"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:eclipse-stage:1835:moore-kismet",
+   "artistId": "sunset-on-the-river-2022:moore-kismet",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:eclipse-stage:1935:jason-ross",
+   "artistId": "sunset-on-the-river-2022:jason-ross",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "19:35",
+   "end": "20:35"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:eclipse-stage:2045:dabin",
+   "artistId": "sunset-on-the-river-2022:dabin",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:eclipse-stage",
+   "start": "20:45",
+   "end": "21:55"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:horizon-stage:1600:galo",
+   "artistId": "sunset-on-the-river-2022:galo",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:horizon-stage:1630:lucati",
+   "artistId": "sunset-on-the-river-2022:lucati",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:horizon-stage:1730:miane",
+   "artistId": "sunset-on-the-river-2022:miane",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:horizon-stage:1830:cid",
+   "artistId": "sunset-on-the-river-2022:cid",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:horizon-stage:1930:chris-lorenzo",
+   "artistId": "sunset-on-the-river-2022:chris-lorenzo",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:horizon-stage:2045:duke-dumont",
+   "artistId": "sunset-on-the-river-2022:duke-dumont",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:horizon-stage",
+   "start": "20:45",
+   "end": "21:55"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:cooldown-tent:1600:xae",
+   "artistId": "sunset-on-the-river-2022:xae",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:cooldown-tent:1700:dj-billie-b",
+   "artistId": "sunset-on-the-river-2022:dj-billie-b",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:cooldown-tent:1800:jmo-let-em-know",
+   "artistId": "sunset-on-the-river-2022:jmo-let-em-know",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:cooldown-tent:1900:supa",
+   "artistId": "sunset-on-the-river-2022:supa",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:cooldown-tent:2000:kick",
+   "artistId": "sunset-on-the-river-2022:kick",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sunset-on-the-river-2022:d3:cooldown-tent:2100:flozone",
+   "artistId": "sunset-on-the-river-2022:flozone",
+   "day": 3,
+   "stageId": "sunset-on-the-river-2022:cooldown-tent",
+   "start": "21:00",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/sunset-music-festival-2022",
-   "title": "Sunset Music Festival 2022 Lineup - May 27 - 29, 2022",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/sunsetmusicfestival2022/",
+   "title": "Sunset Music Festival 2022 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2022-05-17",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "a9b289f04db6607c2195ab9f80a5b5eb9f97dfdafce9a241743005013231ae0f",
-   "bytes": 1794
+   "sha256": "49e26a61a81f710f8061e2d4cf4f9a6e090467659f34fe748f493c40fb978f9e",
+   "bytes": 5167
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/sunset-music-festival-2022",
-    "fetchedAt": "2026-12-02",
-    "sha256": "a9b289f04db6607c2195ab9f80a5b5eb9f97dfdafce9a241743005013231ae0f"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/sunsetmusicfestival2022/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "49e26a61a81f710f8061e2d4cf4f9a6e090467659f34fe748f493c40fb978f9e"
    }
   ]
  }

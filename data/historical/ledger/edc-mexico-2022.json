@@ -1,24 +1,24 @@
 {
   "id": "edc-mexico-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/edc-mexico-2022",
-    "title": "EDC Mexico 2022 Lineup - Feb 25 - 27, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2022",
+    "title": "EDC Mexico 2022 Set Times & Lineup — February 25 - 27, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "3dd5cb506a44de3dfc08f80f522918c2dda5e2c4fe2162c6b367d070dd3e6b51",
-    "bytes": 3087
+    "sha256": "92b5541a7c20fcaca20ef1d17667fcfa44df7e1270d0af828ea477e043018a37",
+    "bytes": 85355
   },
   "printed": {
     "days": {
-      "1": "Feb 25, 2022",
-      "2": "Feb 26, 2022",
-      "3": "Feb 27, 2022"
+      "1": "Friday, February 25",
+      "2": "Saturday, February 26",
+      "3": "Sunday, February 27"
     }
   },
   "datesFrom": {
@@ -30,11 +30,22 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "A concert-listings page (no publication date) that prints the lineup by day; it lists the partners of back-to-back sets as separate names, its spellings are kept as printed, and its \"(Def Leppard Tribute)\" label on Adrenalize, a mislinked band page, is left off the name.",
+  "note": "261 sets on 9 stages (kineticFIELD, circuitGROUNDS, neonGARDEN, wasteLAND, Dos Equis Stage, stereoBLOOM, Forest House, rainbowroadEXPRESS, bionicJUNGLE): Fri 25 (78), Sat 26 (90), Sun 27 Feb (93). Rows parsed from the page's list section ('EDC Mexico 2022 set times · 261 sets · 9 stages', page updated Jun 2, 2026). Chosen over the Clashfinder https://clashfinder.com/m/edcmx22/ (edit 2023-03-31, 4 edits), which is partial: 79 sets on 3 stages (kineticFIELD, circuitGROUNDS, wasteLAND) and no wasteLAND on Saturday. The site redirected to ?day=...; url recorded without it.",
   "verified": {
-    "billings": 202,
-    "inSourceText": true
+    "billings": 260,
+    "inSourceText": true,
+    "sets": 261
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "kineticFIELD",
+    "circuitGROUNDS",
+    "neonGARDEN",
+    "wasteLAND",
+    "Dos Equis Stage",
+    "stereoBLOOM",
+    "Forest House",
+    "rainbowroadEXPRESS",
+    "bionicJUNGLE"
+  ],
   "dropped": []
 }
