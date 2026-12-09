@@ -242,8 +242,130 @@ function _landingFestivalState(entry, now, plus) {
   if (phase === "live")  return { label: "Happening now", tone: "signal", chip: "fill" };
   if (phase === "ended") return { label: "Ended", tone: "muted", chip: "neutral" };
   if (phase === "tba")   return { label: "Dates TBA", tone: "muted", chip: "accent" };
-  if (entry.scheduleTBA) return { label: "Lineup in · set times TBA", tone: "muted", chip: "accent" };
-  return { label: "Open", tone: "muted", chip: "fill" };
+  // Short words, one line (Jake 2026-12-08: the long "Lineup in · set times
+  // TBA" pill wrapped to two lines on almost every row and said nothing).
+  if (entry.scheduleTBA) return { label: "Lineup out", tone: "muted", chip: "accent" };
+  return { label: "Set times out", tone: "muted", chip: "fill" };
+}
+
+// ── Where in the world (General Home's finder) ─────────────────────────────
+// A festival's region is the registry's own `region` field (data.jsx and each
+// festival module set it). Only an entry without one falls back to the place it
+// names (the last part of its location: a country, a US state or a Canadian
+// province); never map art, never a guessed coordinate. Anything still unread
+// lands in "Elsewhere", so no festival can fall off the screen.
+const _LANDING_REGIONS = [
+  // x/y: the region's pin on the dotted world (data/world-dots.js box, 360 x 150).
+  { id: "na",     label: "North America", x: 78,  y: 40 },
+  { id: "latam",  label: "Latin America", x: 118, y: 95 },
+  { id: "europe", label: "Europe",        x: 192, y: 28 },
+  { id: "africa", label: "Africa",        x: 200, y: 88 },
+  { id: "apac",   label: "Asia & Pacific", x: 290, y: 66 },
+  { id: "other",  label: "Elsewhere",     x: null, y: null },
+];
+const _NA_CODES = new Set(("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC "
+  + "AB BC MB NB NL NS ON PE QC SK").split(" "));
+const _REGION_OF_PLACE = {
+  "united states": "na", usa: "na", us: "na", canada: "na", nevada: "na", orlando: "na", california: "na", florida: "na",
+  mexico: "latam", argentina: "latam", brazil: "latam", chile: "latam", colombia: "latam", peru: "latam", "costa rica": "latam", "puerto rico": "latam", "dominican republic": "latam",
+  uk: "europe", "united kingdom": "europe", england: "europe", scotland: "europe", ireland: "europe", france: "europe", germany: "europe", spain: "europe", portugal: "europe",
+  italy: "europe", netherlands: "europe", belgium: "europe", austria: "europe", switzerland: "europe", croatia: "europe", hungary: "europe", romania: "europe", poland: "europe",
+  "czech republic": "europe", czechia: "europe", serbia: "europe", greece: "europe", sweden: "europe", norway: "europe", denmark: "europe", finland: "europe", malta: "europe",
+  "south africa": "africa", morocco: "africa", egypt: "africa", kenya: "africa", nigeria: "africa",
+  india: "apac", indonesia: "apac", thailand: "apac", japan: "apac", "south korea": "apac", korea: "apac", china: "apac", philippines: "apac", singapore: "apac",
+  malaysia: "apac", vietnam: "apac", australia: "apac", "new zealand": "apac", taiwan: "apac", "hong kong": "apac", uae: "apac", "united arab emirates": "apac",
+};
+const _REGION_OF_FIELD = { "north america": "na", "latin america": "latam", "south america": "latam",
+  europe: "europe", africa: "africa", asia: "apac", "asia & pacific": "apac", oceania: "apac", australia: "apac" };
+function _festivalRegion(entry) {
+  const field = String(entry?.region || entry?.config?.region || "").toLowerCase();
+  if (_REGION_OF_FIELD[field]) return _REGION_OF_FIELD[field];
+  const loc = String(entry?.config?.location || "");
+  const tail = loc.split("·").pop().split(",").pop().trim();
+  if (_NA_CODES.has(tail)) return "na";
+  return _REGION_OF_PLACE[tail.toLowerCase()] || "other";
+}
+// The calendar month a festival starts in, as "2027-01". The start comes from
+// _festivalWindow, the same window the phase rules read, so a dates-only stub
+// ("Aug 10–14, 2027", no startMs) gets its month too. UTC is fine for a month
+// bucket: no festival starts within hours of a month boundary.
+function _festivalMonthKey(entry) {
+  const w = typeof _festivalWindow === "function" ? _festivalWindow(entry?.config) : null;
+  const s = (w && w.startMs) || entry?.config?.startMs;
+  if (!s) return null;
+  const d = new Date(s);
+  return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+}
+const _MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// The finder: a dotted world with one pin per region (its count of festivals
+// still to come), a region row and a month row. It filters Browse below; it
+// never hides a festival you have not filtered away, so "All" is the full list.
+function LandingFinder({ upcoming, region, setRegion, month, setMonth, now }) {
+  const dots = typeof PLURSKY_WORLD_DOTS !== "undefined" ? PLURSKY_WORLD_DOTS : null;
+  const byRegion = {};
+  for (const f of upcoming) { const r = _festivalRegion(f); byRegion[r] = (byRegion[r] || 0) + 1; }
+  const regions = _LANDING_REGIONS.filter(r => byRegion[r.id]);
+  const months = [];
+  const start = new Date(now);
+  for (let i = 0; i < 12; i++) {
+    const d = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth() + i, 1));
+    const key = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+    const n = upcoming.filter(f => _festivalMonthKey(f) === key && (region === "all" || _festivalRegion(f) === region)).length;
+    if (n) months.push({ key, label: _MONTH_SHORT[d.getUTCMonth()] + (d.getUTCFullYear() !== start.getUTCFullYear() ? ` ’${String(d.getUTCFullYear()).slice(2)}` : ""), n });
+  }
+  const chip = (on) => ({
+    // 44 px: the app-wide touch-target floor (memories a11y gate).
+    flex: "0 0 auto", minHeight: 44, padding: "0 14px", borderRadius: 999, cursor: "pointer",
+    fontFamily: "inherit", fontSize: 14, fontWeight: 600, whiteSpace: "nowrap",
+    border: on ? "1px solid var(--signal)" : "1px solid var(--line)",
+    background: on ? "var(--signal)" : "transparent", color: on ? "var(--on-signal)" : "var(--ink)",
+  });
+  const max = Math.max(1, ...Object.values(byRegion));
+  return (
+    <section data-landing-finder aria-label="Find a festival by place and month" style={{ marginTop: 10 }}>
+      {dots && (
+        <div style={{ position: "relative", borderRadius: 18, overflow: "hidden", background: "var(--paper-2)", padding: "10px 6px 4px" }}>
+          <svg data-landing-world viewBox={`0 0 ${dots.w} ${dots.h}`} role="img"
+            aria-label={`Festivals coming up: ${regions.map(r => `${r.label} ${byRegion[r.id]}`).join(", ")}`}
+            style={{ display: "block", width: "100%", height: "auto" }}>
+            <path d={dots.d} stroke="var(--text-3)" strokeWidth="1.5" strokeLinecap="round" opacity="0.55" />
+            {regions.filter(r => r.x != null).map(r => {
+              const on = region === r.id, n = byRegion[r.id], rad = 7 + 7 * Math.sqrt(n / max);
+              return (
+                // A pointer shortcut only: a pin is smaller than the 44 px
+                // touch floor, so the region chips below are the accessible
+                // control for the same filter and the pins stay out of the
+                // accessibility tree and the tab order.
+                <g key={r.id} data-landing-pin={r.id} aria-hidden="true"
+                  onClick={() => { setRegion(on ? "all" : r.id); setMonth("any"); }}
+                  style={{ cursor: "pointer" }}>
+                  <circle cx={r.x} cy={r.y} r={rad + 6} fill="var(--signal)" opacity={on ? 0.28 : 0.12} />
+                  <circle cx={r.x} cy={r.y} r={rad} fill={on ? "var(--signal)" : "var(--paper)"} stroke="var(--signal)" strokeWidth="1.5" />
+                  <text x={r.x} y={r.y} textAnchor="middle" dominantBaseline="central"
+                    style={{ font: `700 ${rad > 11 ? 11 : 9}px var(--f-ui, system-ui)`, fill: on ? "var(--on-signal)" : "var(--ink)" }}>{n}</text>
+                </g>
+              );
+            })}
+          </svg>
+        </div>
+      )}
+      <div role="group" aria-label="Region" style={{ display: "flex", gap: 8, overflowX: "auto", padding: "10px 0 2px", scrollbarWidth: "none" }}>
+        <button style={chip(region === "all")} aria-pressed={region === "all"} onClick={() => { setRegion("all"); setMonth("any"); }}>Everywhere · {upcoming.length}</button>
+        {regions.map(r => (
+          <button key={r.id} data-landing-region={r.id} style={chip(region === r.id)} aria-pressed={region === r.id}
+            onClick={() => { setRegion(region === r.id ? "all" : r.id); setMonth("any"); }}>{r.label} · {byRegion[r.id]}</button>
+        ))}
+      </div>
+      <div role="group" aria-label="Month" style={{ display: "flex", gap: 8, overflowX: "auto", padding: "8px 0 2px", scrollbarWidth: "none" }}>
+        <button style={chip(month === "any")} aria-pressed={month === "any"} onClick={() => setMonth("any")}>Any month</button>
+        {months.map(m => (
+          <button key={m.key} data-landing-month={m.key} style={chip(month === m.key)} aria-pressed={month === m.key}
+            onClick={() => setMonth(month === m.key ? "any" : m.key)}>{m.label} · {m.n}</button>
+        ))}
+      </div>
+    </section>
+  );
 }
 
 // ONE eligibility policy, used by the row, the primary button and the enter
@@ -553,6 +675,9 @@ function GetTheAppCard() {
 function GeneralLandingScreen({ state, setState }) {
   const [savedIds, setSavedIds] = React.useState(readSavedFestivals);
   const [q, setQ] = React.useState("");
+  // The finder's two filters. "all"/"any" show every festival, as before.
+  const [region, setRegion] = React.useState("all");
+  const [month, setMonth] = React.useState("any");
   const [searchPlaceholder, searchRef] = useFittedPlaceholder("Search festivals", "Search");
   // Same offer sheet and the same feature string the FestivalSwitcher uses,
   // so early access is sold in one voice from both doors.
@@ -659,13 +784,20 @@ function GeneralLandingScreen({ state, setState }) {
 
   const saved = ordered.filter(f => savedIds.includes(f.config.id));
   const term = q.trim().toLowerCase();
-  const matches = (f) => !term
-    || `${f.config.name} ${f.config.location || ""}`.toLowerCase().includes(term);
+  const matches = (f) => (!term
+    || `${f.config.name} ${f.config.location || ""}`.toLowerCase().includes(term))
+    && (region === "all" || _festivalRegion(f) === region)
+    && (month === "any" || _festivalMonthKey(f) === month);
   // Every registry entry appears EXACTLY ONCE in Browse, using the existing
   // phase rules. Saved rows are a shortcut above, not a removal from Browse —
   // hiding them there would make the search claim the festival does not exist.
   const browse = ordered.filter(matches);
   const phaseOf = (f) => (typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming");
+  // What the finder counts: festivals still to come (live or upcoming).
+  const comingUp = ordered.filter(f => { const ph = phaseOf(f); return ph === "live" || ph === "upcoming"; });
+  const filtered = region !== "all" || month !== "any";
+  const regionLabel = (_LANDING_REGIONS.find(r => r.id === region) || {}).label;
+  const monthLabel = month === "any" ? "" : `${_MONTH_SHORT[+month.slice(5) - 1]} ${month.slice(0, 4)}`;
   const groups = [
     { label: "Happening now", fests: browse.filter(f => phaseOf(f) === "live") },
     { label: "Upcoming",      fests: browse.filter(f => phaseOf(f) === "upcoming") },
@@ -764,6 +896,22 @@ function GeneralLandingScreen({ state, setState }) {
 
         {/* ── Browse ───────────────────────────────────────────────────── */}
         <h2 className="duo-sect" style={eyebrow}>Browse festivals</h2>
+        {!term && (
+          <LandingFinder upcoming={comingUp} region={region} setRegion={setRegion}
+            month={month} setMonth={setMonth} now={now} />
+        )}
+        {filtered && (
+          <div data-landing-filter-summary style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 10 }}>
+            <span style={{ flex: 1, fontSize: 15, lineHeight: 1.33, color: "var(--text-2)" }}>
+              {browse.length} {browse.length === 1 ? "festival" : "festivals"}
+              {region !== "all" ? ` in ${regionLabel}` : ""}{monthLabel ? ` · ${monthLabel}` : ""}
+            </span>
+            <button onClick={() => { setRegion("all"); setMonth("any"); }}
+              style={{ minHeight: 44, padding: "0 14px", borderRadius: 999, border: "1px solid var(--line)", background: "transparent", color: "var(--ink)", fontFamily: "inherit", fontSize: 14, fontWeight: 600, cursor: "pointer" }}>
+              Show all
+            </button>
+          </div>
+        )}
         <input
           ref={searchRef}
           data-landing-search
@@ -781,7 +929,7 @@ function GeneralLandingScreen({ state, setState }) {
         />
         {groups.length === 0 ? (
           <p style={{ margin: "10px 0 0", fontSize: 15, lineHeight: 1.4, color: "var(--text-2)" }}>
-            No festival matches “{q.trim()}”.
+            {term ? <>No festival matches “{q.trim()}”.</> : "No festival listed there yet."}
           </p>
         ) : groups.map(g => (
           <section key={g.label}>

@@ -178,7 +178,7 @@ try {
       check(r.hasLedger || FALLBACK[r.id], `${tag}: ${r.id}: every listed festival has its art (or a named fallback)`);
     }
     const st = (chip) => res.rows.find(r => r.chip === chip);
-    check(res.rows.some(r => r.chipText === "Lineup in · set times TBA" && r.chip === "accent"), `${tag}: "Lineup in · set times TBA" draws as the accent outline`);
+    check(res.rows.some(r => r.chipText === "Lineup out" && r.chip === "accent"), `${tag}: "Lineup out" draws as the accent outline`);
     check(res.rows.some(r => r.chipText === "Not open yet" && r.chip === "neutral"), `${tag}: "Not open yet" draws neutral`);
     check(!errors.length, `${tag}: no page errors (${errors.slice(0, 2).join(" | ")})`);
     await ctx.close();
