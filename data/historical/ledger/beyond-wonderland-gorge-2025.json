@@ -1,23 +1,23 @@
 {
   "id": "beyond-wonderland-gorge-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/beyond-wonderland-at-the-gorge-2025",
-    "title": "Beyond Wonderland at The Gorge 2025 Lineup - Jun 21 - 22, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-gorge-2025",
+    "title": "Beyond Wonderland at the Gorge 2025 Set Times & Lineup — June 21 - 22, 2025 • Humble",
+    "publisher": "Humble (tryhumble.com festival listing)",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "bb3fde4c818a92c1ddb7db026c184451e60ab81c7c83b616e6eb6f4a024d3278",
-    "bytes": 1427
+    "sha256": "a87cd9431462635a3cacadd8b018f07d014c451f3128ee227ea10d3d0f3c4823",
+    "bytes": 35213
   },
   "printed": {
     "days": {
-      "1": "Jun 21, 2025",
-      "2": "Jun 22, 2025"
+      "1": "Saturday, June 21",
+      "2": "Sunday, June 22"
     }
   },
   "datesFrom": {
@@ -29,11 +29,16 @@
     "evidence": "https://www.insomniac.com/events/our-world/beyond-wonderland/",
     "published": ""
   },
-  "note": "JamBase's festival listing page, which prints the lineup by day; no publication date. Wolfstax is listed on both days as printed.",
+  "note": "No Clashfinder for Beyond Wonderland at the Gorge 2025 (Clashfinder list searches Wonderland and Gorge show PNW/Gorge only for 2021-2023; beyondwonderland2025 and beyond25 are the SoCal March event). Official set times were an image (Insomniac social posts). Humble prints 57 sets with start and end times on 3 stages (Queen's Valley, Mad Hatter's Castle, Caterpillar's Garden); the event is listed elsewhere as having 3 stages. Friday camping pre-party is outside the given dates and not included. After-midnight sets keep the night day number. Also seen: thesettimes.com and Festival Dust listings.",
   "verified": {
-    "billings": 61,
-    "inSourceText": true
+    "billings": 57,
+    "inSourceText": true,
+    "sets": 57
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Queen's Valley",
+    "Mad Hatter's Castle",
+    "Caterpillar's Garden"
+  ],
   "dropped": []
 }

@@ -1,26 +1,28 @@
 {
   "id": "awakenings-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "festileaks.com",
-    "url": "https://festileaks.com/2025/01/awakenings-festival-2025-kondigt-volledige-line-up-aan/",
-    "title": "Awakenings Festival 2025 kondigt volledige line-up aan",
-    "publisher": "Festileaks",
-    "published": "2025-01-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/awakenings25/",
+    "title": "Awakenings Summer Festival 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-06-19",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "1b488e5a0c8be62cfc353eb21e38ffbeb7da2aa91258b3e952d0d56e1bc5a601",
-    "bytes": 2096
+    "sha256": "652bdcad984440e9db27c144a1b8fc0032e5c672215ec37d7c9a10253e28deb5",
+    "bytes": 6299
   },
   "printed": {
-    "days": {
-      "1": "Vrijdag 11 juli",
-      "2": "Zaterdag 12 juli",
-      "3": "Zondag 13 juli"
-    }
+    "title": "Awakenings Summer Festival 2025",
+    "days": [
+      "Friday 11th July",
+      "Saturday 12th July",
+      "Sunday 13th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,21 @@
     "evidence": "https://www.djmag.de/einzelnews/awakenings-festival-2025-95-000-raver-feiern-drei-tage-in-hilvarenbeek",
     "published": "2025-08-26"
   },
-  "note": "The full lineup by day as announced on 28 January 2025; later changes are not shown. Text saved from the article's lineup section (related links and ticket section trimmed).",
+  "note": "110 sets on 8 areas (V, B, A, N camping, C, X, Y, H); Friday has 4 areas, Sat/Sun 8; only 2025 summer version, last edited 22 days before the festival.",
   "verified": {
-    "billings": 92,
-    "inSourceText": true
+    "billings": 109,
+    "inSourceText": true,
+    "sets": 110
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Area V",
+    "Area B",
+    "Area A",
+    "Area N (Camping)",
+    "Area C",
+    "Area X",
+    "Area Y",
+    "Area H"
+  ],
   "dropped": []
 }

@@ -1,22 +1,27 @@
 {
   "id": "crssd-fall-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/crssd-festival-2025-2",
-    "title": "CRSSD Festival 2025",
-    "publisher": "JamBase",
-    "published": "2025-05-20",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "4dee0f7f4e80cb1921acb35aa89233539087c8a5280525eea176d3bbaae6b954",
-    "bytes": 1533
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/2025crssd/",
+    "title": "Fall Crssd 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-08-14",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "9b85f2743c79422927fb1fc83d3f595914b338136fbcb537f6acdf0fd44bfd28",
+    "bytes": 4251
   },
   "printed": {
-    "days": null
+    "title": "Fall Crssd 2025",
+    "days": [
+      "9/27/2025",
+      "9/28/2025"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +32,16 @@
     "evidence": "https://web.archive.org/web/20251013221523/https://crssdfest.com/set-times/",
     "published": "2025-10-13"
   },
-  "note": "JamBase festival listing for Sep 27 - 28, 2025, one list with no day split, so the edition is undated; it carries the May lineup, not the acts added later. The saved text stops after the festival's own facts box (the page's advertising for other festivals and its sign-in form are cut). ¥ØU$UK€ ¥UK1MAT$U is left out (currency signs and a non-English letter the validator refuses).",
+  "note": "Only CRSSD Fall 2025 Clashfinder found (list search 'Crssd'). 55 sets on 3 stages (Ocean, Palms, City), day headings print as 9/27/2025 and 9/28/2025. Last edited 2025-08-14, before the festival (the latest and only version). 24-hour times.",
   "verified": {
-    "billings": 44,
-    "inSourceText": true
+    "billings": 52,
+    "inSourceText": true,
+    "sets": 52
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ocean",
+    "Palms",
+    "City"
+  ],
   "dropped": []
 }

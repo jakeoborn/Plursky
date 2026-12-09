@@ -1,6 +1,6 @@
 {
   "id": "decadence-arizona-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
@@ -9,16 +9,16 @@
     "title": "Your Decadence Arizona 2025 guide: Tickets, set times and survival tips",
     "publisher": "Phoenix New Times",
     "published": "2025-12-30",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "bbcd309f65ac19d2d605b178581100a315cc6e79573faac58f028e20899178d1",
-    "bytes": 3572
+    "sha256": "f62d4aea0be4fac4b2b8d5d10478f125987a45bf2da0650f0668cd18aafa0508",
+    "bytes": 32309
   },
   "printed": {
     "days": {
       "1": "Tuesday, Dec. 30",
-      "2": "Wednesday, Dec. 31"
+      "2": "Wednesday"
     }
   },
   "datesFrom": {
@@ -30,10 +30,11 @@
     "evidence": "https://edmmaniac.com/festival-report-card-decadence-arizona-2025/",
     "published": "2026-01-07"
   },
-  "note": "The full schedule by day and stage as published on 30 December 2025 (set times not used); the 'Aftershock Takeover' slot is a crew takeover, not a named act, and is left out. Text saved from the article's intro and schedule (ticket and venue-rules sections trimmed).",
+  "note": "No Clashfinder exists for Decadence Arizona 2025 (Clashfinder list search 'Decadence' shows 2016-2024 only). Article prints start times only (no end times) for 5 stages each night: Grand Palace, Royal Ballroom, The Conservatory, Playhouse, The Bazaar; 68 sets. After-midnight sets keep the night's day number. Left out the Playhouse '2 a.m., Afterparty' line (not an act). Parenthetical tags '(NYE countdown set)' and '(after dark set)' were dropped from artist names (Griz, Green Velvet, Wakyin, Wax Motif). Also seen: tryhumble.com listing with start-end times but only 3 stages (40 sets).",
   "verified": {
     "billings": 68,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 68
   },
   "stageOrder": [
     "Grand Palace",

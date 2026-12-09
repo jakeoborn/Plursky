@@ -1,26 +1,25 @@
 {
   "id": "electric-forest-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "mlive.com",
-    "url": "https://www.mlive.com/news/2025/04/forest-for-all-michigans-largest-festival-will-offer-day-passes-in-2025.html",
-    "title": "Forest for all: Michigan’s largest festival will offer day passes in 2025",
-    "publisher": "MLive",
-    "published": "2025-04-14",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "405dc606e8eed83c2f6f9705124df72d711b2b59c98b26b07b0a097e7913c636",
-    "bytes": 3249
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/electric-forest-2025-rothburymi/set-times",
+    "title": "Electric Forest 2025 Set Times | Festival Dust",
+    "publisher": "Festival Dust (festivaldust.com listing)",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "38168ce56b4ab727c976444c049c362c5e0844ff774170d065cdcd8e9d64ddf2",
+    "bytes": 27769
   },
   "printed": {
     "days": {
-      "1": "Thursday headliners",
-      "2": "Friday headliners",
-      "3": "Saturday headliners",
-      "4": "Sunday headliners"
+      "1": "Day 1 · Thursday, Jun 19",
+      "2": "Day 2 · Friday, Jun 20",
+      "3": "Day 3 · Saturday, Jun 21",
+      "4": "Day 4 · Sunday, Jun 22"
     }
   },
   "datesFrom": {
@@ -32,11 +31,30 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
     "published": "2026-11-04T04:09:15Z rev 1383684089"
   },
-  "note": "MLive's report of the day-pass launch, which prints only the headliners of each day as the festival announced them on 13 April 2025; the undercard of over 100 artists and later changes are not shown.",
+  "note": "The only Electric Forest 2025 Clashfinder (eforest2025) has stage names but no sets, so it is useless. The festival own 2025 schedules page (electricforest.com/schedules) has no set times in its text (app/images only). Festival Dust prints start-end times for 8 areas; rows cover the 7 music stages (Ranch Arena, Sherwood Court, Tripolee, Carousel Club, Honeycomb, The Observatory, Grand Artique), 183 sets, artist names in capitals as printed. Left out: The Brainery (27 workshop entries such as sound baths and trainings) and 5 entries the page prints with times but no name (Fri Sherwood Court 7:45pm, Sat Tripolee 6:45pm, Sun Tripolee 6:15pm, Sun Carousel Club 3pm, Sun The Observatory 10:30pm). After-midnight sets stay on the night they are listed under. Also seen: tryhumble.com listing with 142 sets on 6 stages (no Grand Artique).",
+  "excluded": [
+    {
+      "day": 4,
+      "stage": "Grand Artique",
+      "start": "23:15",
+      "end": "00:30",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    }
+  ],
   "verified": {
-    "billings": 16,
-    "inSourceText": true
+    "billings": 161,
+    "inSourceText": true,
+    "sets": 182
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ranch Arena",
+    "Sherwood Court",
+    "Tripolee",
+    "Carousel Club",
+    "Honeycomb",
+    "The Observatory",
+    "Grand Artique"
+  ],
   "dropped": []
 }

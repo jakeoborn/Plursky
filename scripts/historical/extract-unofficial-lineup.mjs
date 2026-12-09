@@ -141,31 +141,55 @@ export function extract(id) {
     rows = [];
     printed = { title: page.title, days: page.days.map(d => d.heading) };
     // A 12-hour view: each set's time is its own timestamp in the saved page
-    // (source.html, the same fetch), read in the festival's time zone. It is
+    // (source.html, the same fetch), read at the page's own offset where it
+    // declares one, and in the festival's time zone where it does not. It is
     // matched by its printed time and name, must fall on the night of the
     // day it is printed under, and must agree with the printed hour and minute.
-    let clock = null, times = null;
+    let clock = null, times = null, pageOffset = null;
     if (page.twelveHour) {
       if (!timed) throw new Error(`${id}: a 12-hour timetable is only read for its set times`);
       const hf = join(dir, "source.html");
       if (!existsSync(hf)) throw new Error(`${id}: the timetable prints 12-hour times with no am or pm; save the page's HTML from the same fetch as ${hf}`);
-      times = clashfinderTimes(readFileSync(hf, "utf8"));
+      const html = readFileSync(hf, "utf8");
+      times = clashfinderTimes(html);
+      // The page keeps its timestamps against the offset its editor set
+      // (tzOffset, in seconds); its printed clock is that offset's wall time,
+      // which is read here even where the editor set another zone than the
+      // festival's (ARC 2025 printed Chicago's day against UTC+1).
+      const offs = [...new Set([...html.matchAll(/["']?\btzOffset["']?\s*:\s*(-?\d+)/g)].map(m => +m[1]))];
+      if (offs.length > 1) throw new Error(`${id}: source.html declares several tzOffset values (${offs.join(", ")})`);
+      if (offs.length && (Math.abs(offs[0]) > 14 * 3600 || offs[0] % 60)) throw new Error(`${id}: source.html declares tzOffset ${offs[0]}, not an offset in seconds`);
+      if (offs.length) pageOffset = offs[0];
       const n = page.days.reduce((x, d) => x + d.stages.reduce((y, st) => y + st.acts.length, 0), 0);
       if (times.length !== n) throw new Error(`${id}: source.html has ${times.length} timed sets, the text ${n}`);
-      clock = { file: "source.html", sha256: sha256(readFileSync(hf)), sets: n, timezone: ed.timezone };
+      clock = { file: "source.html", sha256: sha256(readFileSync(hf)), sets: n, ...(pageOffset !== null ? { pageOffset } : { timezone: ed.timezone }) };
     }
     const hm = t => { const [h, m] = t.split(":").map(Number); return `${h % 12}:${m}`; };
     // A set belongs to a day's night when it starts that day, or the next
     // morning before the edition's rollover hour (the hour the build and the
     // validator use to place a set after midnight on the night before).
-    const dateIn = ms => new Intl.DateTimeFormat("en-CA", { timeZone: ed.timezone }).format(new Date(ms));
+    const wall = ms => new Date(ms + pageOffset * 1000).toISOString();
+    const dateIn = ms => pageOffset !== null ? wall(ms).slice(0, 10) : new Intl.DateTimeFormat("en-CA", { timeZone: ed.timezone }).format(new Date(ms));
+    const clockAt = ms => pageOffset !== null ? wall(ms).slice(11, 16) : localHHMM(ms, ed.timezone);
     const nextDay = d => new Date(Date.parse(d + "T12:00:00Z") + 864e5).toISOString().slice(0, 10);
-    const onNight = (ms, d) => dateIn(ms) === d || (dateIn(ms) === nextDay(d) && +localHHMM(ms, ed.timezone).slice(0, 2) < (ed.rolloverHour ?? 6));
+    const early = ms => +clockAt(ms).slice(0, 2) < (ed.rolloverHour ?? 6);
+    const onNight = (ms, d) => dateIn(ms) === d || (dateIn(ms) === nextDay(d) && early(ms));
+    // When that reads two sets onto one night (the same billing at the same
+    // printed time on consecutive nights), a set before the rollover hour on
+    // its own date is the night before's.
+    const strictly = (ms, d) => (dateIn(ms) === d && !early(ms)) || (dateIn(ms) === nextDay(d) && early(ms));
+    const printedAs = new Map();
+    for (const d of page.days) for (const st of d.stages) for (const a of st.acts) { const k = `${a.start} - ${a.end}|${slug(a.act)}`; printedAs.set(k, (printedAs.get(k) || 0) + 1); }
     const toClock = (a, day) => {
-      const hits = times.filter(t => !t.used && t.printed === `${a.start} - ${a.end}` && slug(t.act) === slug(a.act) && onNight(t.start, dates[day - 1]));
-      if (hits.length !== 1) throw new Error(`${id}: "${a.start} - ${a.end} ${a.act}" on ${dates[day - 1]} matches ${hits.length} timestamps in source.html`);
+      let hits = times.filter(t => !t.used && t.printed === `${a.start} - ${a.end}` && slug(t.act) === slug(a.act) && onNight(t.start, dates[day - 1]));
+      const agree = h => h.length && h.every(t => t.start === h[0].start && t.end === h[0].end);
+      if (!agree(hits)) hits = hits.filter(t => strictly(t.start, dates[day - 1]));
+      // The same billing at the same printed time twice on a night (two
+      // stages' "Surprise" sets) is one reading: any of its timestamps will do
+      // when they all agree and the page prints no more such sets than that.
+      if (!agree(hits) || hits.length > printedAs.get(`${a.start} - ${a.end}|${slug(a.act)}`)) throw new Error(`${id}: "${a.start} - ${a.end} ${a.act}" on ${dates[day - 1]} matches ${hits.length} timestamps in source.html`);
       const t = hits[0]; t.used = true;
-      const start = localHHMM(t.start, ed.timezone), end = localHHMM(t.end, ed.timezone);
+      const start = clockAt(t.start), end = clockAt(t.end);
       if (hm(start) !== hm(a.start) || hm(end) !== hm(a.end)) throw new Error(`${id}: ${a.act}: the page's timestamp reads ${start}-${end}, not ${a.start}-${a.end} on a 12-hour clock`);
       return { start, end };
     };
@@ -220,14 +244,35 @@ export function extract(id) {
   // source, and every row it removes is listed in the ledger. A row whose
   // billing has no letter or digit ("." on an empty slot) is no billing, and
   // "[TBA]" names no performer.
+  // A source that misspells a stage on a few rows ("Aurora Pavillion" beside
+  // "Aurora Pavilion") is mapped to the spelling it prints elsewhere: the
+  // registry's stageSpellings names each, both must be printed, and the
+  // ledger lists them. It runs before the exclusions, which name the
+  // spelling kept.
+  const stageSpellings = ed.stageSpellings || {};
+  for (const [from, to] of Object.entries(stageSpellings)) {
+    if (!rows.some(r => r.stage === from)) throw new Error(`${id}: stage spelling "${from}" is not in the source rows`);
+    if (!rows.some(r => r.stage === to)) throw new Error(`${id}: stage spelling "${from}" maps to "${to}", which no row prints`);
+    if (to in stageSpellings) throw new Error(`${id}: stage spelling "${from}" maps to "${to}", which is itself mapped`);
+  }
+  for (const r of rows) if (stageSpellings[r.stage]) r.stage = stageSpellings[r.stage];
+  stageOrder = stageOrder.filter(s => !stageSpellings[s]);
   const excluded = [...outside];
   if (timed) {
     const ex = ed.exclude || {};
     if ((ex.stages?.length || ex.billings?.length) && !ex.why) throw new Error(`${id}: exclude needs a why`);
     for (const st of ex.stages || []) if (!rows.some(r => r.stage === st)) throw new Error(`${id}: excluded stage "${st}" is not in the source`);
     for (const b of ex.billings || []) if (!rows.some(r => r.artist === b)) throw new Error(`${id}: excluded billing "${b}" is not in the source`);
+    // A single printed set (day, stage, start and billing), each with its own
+    // why: a billing that also plays other sets the edition keeps.
+    const isSet = (r, x) => r.day === x.day && r.stage === x.stage && r.start === x.start && r.artist === x.billing;
+    for (const x of ex.sets || []) {
+      if (!Number.isInteger(x.day) || !x.stage || !x.start || !x.billing || !x.why) throw new Error(`${id}: each exclude.sets entry needs a day number, stage, start, billing and why`);
+      if (rows.filter(r => isSet(r, x)).length !== 1) throw new Error(`${id}: excluded set "${x.start} ${x.billing}" on ${x.stage}, day ${x.day}, is not exactly one printed row`);
+    }
+    const setWhy = r => (ex.sets || []).find(x => isSet(r, x))?.why;
     rows = rows.filter(r => {
-      const why = !/[\p{L}\p{N}]/u.test(r.artist) ? "no billing printed" : /^\W*(tba|tbc|tbd)\W*$/i.test(r.artist) ? "no performer was billed" : (ex.stages || []).includes(r.stage) || (ex.billings || []).includes(r.artist) ? ex.why : null;
+      const why = !/[\p{L}\p{N}]/u.test(r.artist) ? "no billing printed" : /^\W*(tba|tbc|tbd)\W*$/i.test(r.artist) ? "no performer was billed" : (ex.stages || []).includes(r.stage) || (ex.billings || []).includes(r.artist) ? ex.why : setWhy(r) || null;
       if (why) excluded.push({ day: r.day, stage: r.stage, start: r.start, end: r.end || null, billing: r.artist, why });
       return !why;
     });
@@ -265,6 +310,7 @@ export function extract(id) {
     ...(cancelled.length && { cancelledDays: cancelled }),
     ...(emptyDays.length && { emptyDays }),
     ...(Object.keys(spellings).length && { spellings }),
+    ...(Object.keys(stageSpellings).length && { stageSpellings }),
     ...(excluded.length && { excluded }),
     verified: { billings: new Set(rows.map(r => r.artist)).size, inSourceText: true, ...(timed && { sets: rows.length }) },
     stageOrder };
@@ -286,7 +332,13 @@ function lockCounts(file, id, c, relock) {
   const at = lines.findIndex(l => l.startsWith(` ${JSON.stringify(id)}:`));
   // A locked line changes only on --relock, after the source was re-reviewed:
   // a re-fetched timetable that lost sets must fail here, not relock quietly.
-  if (at >= 0 && lines[at].trim().replace(/,$/, "") !== line.trim() && !relock) throw new Error(`${id}: the counts differ from expected-counts.json (${lines[at].trim()} → ${line.trim()}); re-review the source, then rerun with --relock`);
+  // A lineup's line ({artists, stages, appearancesPerDay, dropped}) is
+  // replaced when the edition becomes a schedule; any other line is locked.
+  let prior = null;
+  try { prior = at >= 0 ? JSON.parse(`{${lines[at].trim().replace(/,$/, "")}}`)[id] : null; } catch {}
+  const lineup = prior && JSON.stringify(Object.keys(prior).sort()) === JSON.stringify(["appearancesPerDay", "artists", "dropped", "stages"]);
+  if (lineup) console.log(`${id}: lineup counts replaced by the schedule's`);
+  if (at >= 0 && !lineup && lines[at].trim().replace(/,$/, "") !== line.trim() && !relock) throw new Error(`${id}: the counts differ from expected-counts.json (${lines[at].trim()} → ${line.trim()}); re-review the source, then rerun with --relock`);
   if (at >= 0) lines[at] = line + (lines[at].trimEnd().endsWith(",") ? "," : "");
   else {
     const close = lines.length - 1;

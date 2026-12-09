@@ -1,26 +1,28 @@
 {
   "id": "sonar-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "thepartae.com",
-    "url": "https://thepartae.com/sonar-festival-adds-51-artists/",
-    "title": "Sónar Festival adds 51 artists!",
-    "publisher": "The Partae",
-    "published": "2025-02-07",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sonar25/",
+    "title": "Sónar 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-06-16",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "64bb138bf9b3895a0126c432890ade288db805fb6b72dc33592d690feb8f69bf",
-    "bytes": 6625
+    "sha256": "c88dbb06441f417c959ffb81ae7ce600a597280ec881b5061e9189a70a3b03b2",
+    "bytes": 7028
   },
   "printed": {
-    "days": {
-      "1": "Thursday 12th June",
-      "2": "Friday 13th June",
-      "3": "Saturday 14th June"
-    }
+    "title": "Sónar 2025",
+    "days": [
+      "Thursday 12th June",
+      "Friday 13th June",
+      "Saturday 14th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,21 @@
     "evidence": "https://festivalea.es/sonar-cierra-su-edicion-mas-compleja-con-exito-y-anuncia-un-nuevo-formato-para-2026/",
     "published": "2025-06-15"
   },
-  "note": "The complete music lineup by day and night as announced on 6 February 2025, reprinting the festival's announcement; later changes are not shown, and Sónar+D talks are not part of it. Text saved from the article's lineup section (unrelated paragraphs trimmed).",
+  "note": "103 sets on 8 stages (SonarVillage, SonarHall, SonarPark, Complex +D, SonarClub, SonarLab x Printworks, SonarPub, SonarCar x Boiler Room), Thu 12 (18), Fri 13 (42), Sat 14 Jun (43). Edit date 2025-06-16 is after the festival. Only version found.",
   "verified": {
-    "billings": 117,
-    "inSourceText": true
+    "billings": 103,
+    "inSourceText": true,
+    "sets": 103
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "SonarVillage by Estrella Damm",
+    "SonarHall",
+    "SonarPark by NISSAN",
+    "Complex +D",
+    "SonarClub",
+    "SonarLab x Printworks",
+    "SonarPub",
+    "SonarCar x Boiler Room"
+  ],
   "dropped": []
 }

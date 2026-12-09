@@ -1,24 +1,26 @@
 {
   "id": "countdown-nye-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmtunes.com",
-    "url": "https://www.edmtunes.com/2025/10/13/countdown-nye-2025-reveals-lineup-for-los-angeles-convention-center-debut/",
-    "title": "Countdown NYE 2025 Reveals Lineup for Los Angeles Convention Center Debut",
-    "publisher": "EDMTunes",
-    "published": "2025-10-13",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/countdown2025/",
+    "title": "Countdown NYE 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-12-26",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "65b75fc8ae0d9222fee5489fb998768673afab9f530e1106dfdd60bf8e71291a",
-    "bytes": 3104
+    "sha256": "ec6b4edd6514d29b663662de448537c3d77314820fb93b029f445b220ddf28c9",
+    "bytes": 3522
   },
   "printed": {
-    "days": {
-      "1": "December 31st"
-    }
+    "title": "Countdown NYE 2025",
+    "days": [
+      "Wednesday Dec 31st"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +31,17 @@
     "evidence": "https://edmidentity.com/2025/12/24/countdown-nye-2025-set-times/",
     "published": ""
   },
-  "note": "EDMTunes' A-Z lineup as announced on 13 October 2025 for the one-night edition at the Los Angeles Convention Center; the Discovery Project billing is left out, and later additions are not shown.",
+  "note": "Day heading 'Wednesday Dec 31st' = 31 December 2025 (page's firstDayStart is 2025-12-31 PST). 34 sets on 4 stages (Mothership, Nebula, Beatbox, Twilight Zone), sets run 19:00 to 05:00 past midnight under the one day heading. Last edited 5 days before the event; the printed edit count is 0. A separate 'countdown2026' Clashfinder exists for the following year's event and was not used.",
   "verified": {
-    "billings": 24,
-    "inSourceText": true
+    "billings": 31,
+    "inSourceText": true,
+    "sets": 31
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Mothership",
+    "Nebula",
+    "Twilight Zone",
+    "Beatbox"
+  ],
   "dropped": []
 }

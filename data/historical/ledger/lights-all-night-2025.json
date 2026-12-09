@@ -1,23 +1,23 @@
 {
   "id": "lights-all-night-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lights-all-night-2025",
-    "title": "Lights All Night 2025 Lineup - Dec 30 - 31, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/lights-all-night-2025-dallastx/set-times",
+    "title": "Lights All Night 2025 Set Times | Festival Dust",
+    "publisher": "Festival Dust",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "f809b04edb15ae79cd8ef60d11d40e8fc8f7ec00c099c374f4f3fc1e3c10985d",
-    "bytes": 1329
+    "sha256": "d051e0b79cb09e0180b2dcca2ffac05ac3e519c2220f1a6993899a16406bd5b4",
+    "bytes": 9608
   },
   "printed": {
     "days": {
-      "1": "Dec 30, 2025",
-      "2": "Dec 31, 2025"
+      "1": "Day 1 · Tuesday, Dec 30",
+      "2": "Day 2 · Wednesday, Dec 31"
     }
   },
   "datesFrom": {
@@ -29,11 +29,17 @@
     "evidence": "https://www.edmtx.org/post/lights-all-night-2025-music-art-new-years-magic",
     "published": "2026-01-15"
   },
-  "note": "JamBase festival listing page (no publication date) with the lineup by day, headliners and local support; it lists the paired sets (Chris Lorenzo b2b Matroda, Chef Boyarbeatz b2b Criso, Dennett b2b OkayJake) as separate names.",
+  "note": "67 sets on 4 stages; stage and day read from the page's embedded data, every artist and time present in source.txt; no Clashfinder found.",
   "verified": {
-    "billings": 70,
-    "inSourceText": true
+    "billings": 67,
+    "inSourceText": true,
+    "sets": 67
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Disco Rodeo",
+    "The Lonestar",
+    "The Metroplex",
+    "The Watering Hole"
+  ],
   "dropped": []
 }

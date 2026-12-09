@@ -1,25 +1,30 @@
 {
   "id": "lost-lands-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lost-lands-2025",
-    "title": "Lost Lands 2025 Lineup - Sep 19 - 21, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lostlands25/",
+    "title": "Lost Lands 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-09-21",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "63ea22843501d8ebdbcc3074d3afb7b2413beed30d8efddfd3b787cd1bb158df",
-    "bytes": 2588
+    "sha256": "2d9faadded0bad89ddf565926d96c9ca4ce9a37022d31f476009ba886627d49a",
+    "bytes": 8664
   },
   "printed": {
-    "days": {
-      "1": "Sep 19, 2025",
-      "2": "Sep 20, 2025",
-      "3": "Sep 21, 2025"
-    }
+    "title": "Lost Lands 2025",
+    "days": [
+      "9/18/2025",
+      "9/19/2025",
+      "9/20/2025",
+      "9/21/2025",
+      "9/17/2025"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +35,392 @@
     "evidence": "https://pbs.twimg.com/media/G01wl8fXUAAERiQ?format=jpg&name=orig",
     "published": ""
   },
-  "note": "JamBase festival listing of the Lost Lands 2025 lineup, grouped by date; the page carries no publication date, some joint sets are listed under each member name, and late changes may not be shown.",
+  "note": "223 sets on 7 stages. Day headings 9/17 (23) and 9/18 (17) are pre-party days outside the edition; edition days 9/19 (62), 9/20 (62), 9/21 (59). Edit date 2025-09-21 is the last festival day. Only version found.",
+  "excluded": [
+    {
+      "day": "9/18/2025",
+      "stage": "Prehistoric",
+      "start": "18:00",
+      "end": "23:00",
+      "billing": "Mega B2B2B2B2B2B Pre-Party",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "The Crater",
+      "start": "12:00",
+      "end": "12:55",
+      "billing": "Turbo",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "The Crater",
+      "start": "13:00",
+      "end": "13:55",
+      "billing": "Cheska",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "The Crater",
+      "start": "14:00",
+      "end": "14:55",
+      "billing": "Mantis",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "The Crater",
+      "start": "15:00",
+      "end": "15:55",
+      "billing": "Wodd",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "The Crater",
+      "start": "16:00",
+      "end": "16:55",
+      "billing": "Chassi",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "The Crater",
+      "start": "17:00",
+      "end": "17:55",
+      "billing": "Automhate",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "The Crater",
+      "start": "18:00",
+      "end": "18:55",
+      "billing": "Bear Grillz",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "The Crater",
+      "start": "19:00",
+      "end": "23:00",
+      "billing": "Lost Lands Label Takeover",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "Grove",
+      "start": "12:00",
+      "end": "12:55",
+      "billing": "Saas",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "Grove",
+      "start": "13:00",
+      "end": "13:55",
+      "billing": "Paper Skies",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "Grove",
+      "start": "14:00",
+      "end": "14:55",
+      "billing": "Flozone",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "Grove",
+      "start": "15:00",
+      "end": "15:55",
+      "billing": "Stvsh",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "Grove",
+      "start": "16:00",
+      "end": "16:55",
+      "billing": "Sumthin Sumthin",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "Grove",
+      "start": "17:00",
+      "end": "17:55",
+      "billing": "Oliverse",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "Grove",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Luzcid",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/18/2025",
+      "stage": "Grove",
+      "start": "22:30",
+      "end": "07:00",
+      "billing": "Late-Night Silent Disco",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "12:00",
+      "end": "12:55",
+      "billing": "K33KS",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "13:00",
+      "end": "13:55",
+      "billing": "Avance",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "14:00",
+      "end": "14:55",
+      "billing": "Jiqui",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "15:00",
+      "end": "15:55",
+      "billing": "Usaybflow",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "16:00",
+      "end": "16:55",
+      "billing": "Versa",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "17:00",
+      "end": "17:55",
+      "billing": "Sisto",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "18:00",
+      "end": "18:55",
+      "billing": "The Resistance",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "19:00",
+      "end": "19:55",
+      "billing": "Chibs",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "20:00",
+      "end": "20:55",
+      "billing": "Beastboi.",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "The Crater",
+      "start": "21:00",
+      "end": "21:55",
+      "billing": "Kill Safari (Kill the Noise & Bro Safari)",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "12:00",
+      "end": "12:55",
+      "billing": "Mushroom Cloud",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "13:00",
+      "end": "13:55",
+      "billing": "Ghost Gardens",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "14:00",
+      "end": "14:55",
+      "billing": "Dêtre",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Torcha",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "15:50",
+      "end": "16:35",
+      "billing": "Criso",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "16:40",
+      "end": "17:25",
+      "billing": "Cøntra",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "17:30",
+      "end": "18:15",
+      "billing": "Capochino",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "18:20",
+      "end": "19:05",
+      "billing": "Saka",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "19:10",
+      "end": "19:55",
+      "billing": "Super Future",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "20:00",
+      "end": "20:45",
+      "billing": "Heyz",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "20:50",
+      "end": "21:35",
+      "billing": "Jantsen",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "21:40",
+      "end": "22:25",
+      "billing": "Trivecta",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "9/17/2025",
+      "stage": "Grove",
+      "start": "22:30",
+      "end": "07:00",
+      "billing": "Late-Night Silent Disco",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": 1,
+      "stage": "Raptor Alley",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 1,
+      "stage": "Grove",
+      "start": "00:00",
+      "end": "07:05",
+      "billing": "Late-Night Silent Disco",
+      "why": "The late-night silent disco is a headphone party, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Grove",
+      "start": "00:00",
+      "end": "07:00",
+      "billing": "Late-Night Silent Disco",
+      "why": "The late-night silent disco is a headphone party, not a billed set."
+    },
+    {
+      "day": 3,
+      "stage": "Grove",
+      "start": "23:00",
+      "end": "05:00",
+      "billing": "Late-Night Silent Disco",
+      "why": "The late-night silent disco is a headphone party, not a billed set."
+    }
+  ],
   "verified": {
-    "billings": 179,
-    "inSourceText": true
+    "billings": 175,
+    "inSourceText": true,
+    "sets": 179
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Prehistoric",
+    "Wompy Woods",
+    "The Crater",
+    "Forest",
+    "Subsidia",
+    "Raptor Alley"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Prehistoric",
+      "start": "18:00",
+      "end": "18:55",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Prehistoric",
+      "start": "22:48",
+      "end": "23:00",
+      "billing": "Closing Ceremony",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

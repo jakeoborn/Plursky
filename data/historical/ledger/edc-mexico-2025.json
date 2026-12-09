@@ -1,25 +1,28 @@
 {
   "id": "edc-mexico-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/edc-mexico-2025",
-    "title": "EDC Mexico 2025 Lineup - Feb 21 - 23, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/edcmx25/",
+    "title": "EDC Mexico 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2026-06-17",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "54aba762a8273f0216aa3a600948900664b8398a951fd001620bbcd9adb22977",
-    "bytes": 2916
+    "sha256": "38cb68d18cef4c357aca8716e4fc29a3ad3534c148287cf84b95aaf45c3c9929",
+    "bytes": 10082
   },
   "printed": {
-    "days": {
-      "1": "Feb 21, 2025",
-      "2": "Feb 22, 2025",
-      "3": "Feb 23, 2025"
-    }
+    "title": "EDC Mexico 2025",
+    "days": [
+      "Friday 21st February",
+      "Saturday 22nd February",
+      "Sunday 23rd February"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +33,22 @@
     "evidence": "https://edmidentity.com/2024/12/19/edc-mexico-2025-daily-lineups/",
     "published": "2024-12-19"
   },
-  "note": "A concert-listings page (no publication date) that prints the lineup by day; it lists the partners of back-to-back and group sets as separate names (Afroki as Afrojack and Steve Aoki, Hive Mind as Kayzo, Space Laces and MUST DIE!), and its spellings are kept as printed.",
+  "note": "257 sets on 9 stages, Fri 21 (80), Sat 22 (89), Sun 23 Feb (88). Edit date 2026-06-17 is long after the festival. Only version found.",
   "verified": {
-    "billings": 201,
-    "inSourceText": true
+    "billings": 257,
+    "inSourceText": true,
+    "sets": 257
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "kineticFIELD",
+    "circuitGROUNDS",
+    "neonGARDEN",
+    "wasteLAND",
+    "stereoBLOOM",
+    "bionicJUNGLE",
+    "dos equis STAGE",
+    "buho Stage",
+    "boomboxARTCART"
+  ],
   "dropped": []
 }

@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,165 +23,47 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lost-lands-2025:prehistoric",
+   "name": "Prehistoric"
+  },
+  {
+   "id": "lost-lands-2025:wompy-woods",
+   "name": "Wompy Woods"
+  },
+  {
+   "id": "lost-lands-2025:the-crater",
+   "name": "The Crater"
+  },
+  {
+   "id": "lost-lands-2025:forest",
+   "name": "Forest"
+  },
+  {
+   "id": "lost-lands-2025:subsidia",
+   "name": "Subsidia"
+  },
+  {
+   "id": "lost-lands-2025:raptor-alley",
+   "name": "Raptor Alley"
+  }
+ ],
  "artists": [
   {
-   "id": "lost-lands-2025:excision",
-   "name": "Excision",
-   "key": "excision",
+   "id": "lost-lands-2025:hamro",
+   "name": "Hamro",
+   "key": "hamro",
    "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:ahee",
-   "name": "AHEE",
-   "key": "ahee",
-   "performers": [
-    "ahee"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:all-the-reason",
-   "name": "All The Reason",
-   "key": "all-the-reason",
-   "performers": [
-    "all-the-reason"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:armnhmr",
-   "name": "ARMNHMR",
-   "key": "armnhmr",
-   "performers": [
-    "armnhmr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "hamro"
    ]
   },
   {
    "id": "lost-lands-2025:badklaat",
-   "name": "BadKlaat",
+   "name": "Badklaat",
    "key": "badklaat",
    "performers": [
     "badklaat"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:badvoid",
-   "name": "BADVOID",
-   "key": "badvoid",
-   "performers": [
-    "badvoid"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:barely-alive",
-   "name": "Barely Alive",
-   "key": "barely-alive",
-   "performers": [
-    "barely-alive"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:bella-renee",
-   "name": "Bella Renee",
-   "key": "bella-renee",
-   "performers": [
-    "bella-renee"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:bommer",
-   "name": "Bommer",
-   "key": "bommer",
-   "performers": [
-    "bommer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:boogie-t",
-   "name": "Boogie T",
-   "key": "boogie-t",
-   "performers": [
-    "boogie-t"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:calcium",
-   "name": "Calcium",
-   "key": "calcium",
-   "performers": [
-    "calcium"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:chmura",
-   "name": "Chmura",
-   "key": "chmura",
-   "performers": [
-    "chmura"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -190,206 +72,14 @@
    "key": "cyclops",
    "performers": [
     "cyclops"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lost-lands-2025:daggz",
-   "name": "Daggz",
-   "key": "daggz",
+   "id": "lost-lands-2025:calcium",
+   "name": "Calcium",
+   "key": "calcium",
    "performers": [
-    "daggz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:decimate",
-   "name": "Decimate",
-   "key": "decimate",
-   "performers": [
-    "decimate"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:dieselboy",
-   "name": "Dieselboy",
-   "key": "dieselboy",
-   "performers": [
-    "dieselboy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:dream-takers",
-   "name": "Dream Takers",
-   "key": "dream-takers",
-   "performers": [
-    "dream-takers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:drinkurwater",
-   "name": "DRINKURWATER",
-   "key": "drinkurwater",
-   "performers": [
-    "drinkurwater"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:effin",
-   "name": "Effin",
-   "key": "effin",
-   "performers": [
-    "effin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:emorfik",
-   "name": "Emorfik",
-   "key": "emorfik",
-   "performers": [
-    "emorfik"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:g-rex",
-   "name": "G-Rex",
-   "key": "g-rex",
-   "performers": [
-    "g-rex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:good-times-ahead",
-   "name": "Good Times Ahead",
-   "key": "good-times-ahead",
-   "performers": [
-    "good-times-ahead"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:hamro",
-   "name": "HAMRO",
-   "key": "hamro",
-   "performers": [
-    "hamro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:he-h",
-   "name": "HE$H",
-   "key": "he-h",
-   "performers": [
-    "he-h"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:hekler",
-   "name": "Hekler",
-   "key": "hekler",
-   "performers": [
-    "hekler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:hydraulix",
-   "name": "Hydraulix",
-   "key": "hydraulix",
-   "performers": [
-    "hydraulix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:ivory",
-   "name": "Ivory",
-   "key": "ivory",
-   "performers": [
-    "ivory"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:josh-teed",
-   "name": "Josh Teed",
-   "key": "josh-teed",
-   "performers": [
-    "josh-teed"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "calcium"
    ]
   },
   {
@@ -398,24 +88,6 @@
    "key": "kompany",
    "performers": [
     "kompany"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:leotrix",
-   "name": "Leotrix",
-   "key": "leotrix",
-   "performers": [
-    "leotrix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -424,271 +96,6 @@
    "key": "level-up",
    "performers": [
     "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:lyny",
-   "name": "LYNY",
-   "key": "lyny",
-   "performers": [
-    "lyny"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:m-stic",
-   "name": "M?STIC",
-   "key": "m-stic",
-   "performers": [
-    "m-stic"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:machaki",
-   "name": "Machaki",
-   "key": "machaki",
-   "performers": [
-    "machaki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:moody-good",
-   "name": "Moody Good",
-   "key": "moody-good",
-   "performers": [
-    "moody-good"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:neotek",
-   "name": "Neotek",
-   "key": "neotek",
-   "performers": [
-    "neotek"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:nikita-the-wicked",
-   "name": "Nikita, the Wicked",
-   "key": "nikita-the-wicked",
-   "performers": [
-    "nikita-the-wicked"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:nxsty",
-   "name": "NXSTY",
-   "key": "nxsty",
-   "performers": [
-    "nxsty"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:okayjake",
-   "name": "OkayJake",
-   "key": "okayjake",
-   "performers": [
-    "okayjake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:pyke",
-   "name": "Pyke",
-   "key": "pyke",
-   "performers": [
-    "pyke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:ravenscoon",
-   "name": "Ravenscoon",
-   "key": "ravenscoon",
-   "performers": [
-    "ravenscoon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:ray-volpe",
-   "name": "Ray Volpe",
-   "key": "ray-volpe",
-   "performers": [
-    "ray-volpe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:shockone",
-   "name": "ShockOne",
-   "key": "shockone",
-   "performers": [
-    "shockone"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:sippy",
-   "name": "SIPPY",
-   "key": "sippy",
-   "performers": [
-    "sippy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:slander",
-   "name": "SLANDER",
-   "key": "slander",
-   "performers": [
-    "slander"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:smith",
-   "name": "smith.",
-   "key": "smith",
-   "performers": [
-    "smith"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:sodown",
-   "name": "SoDown",
-   "key": "sodown",
-   "performers": [
-    "sodown"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:stooki-sound",
-   "name": "Stooki Sound",
-   "key": "stooki-sound",
-   "performers": [
-    "stooki-sound"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:subfiltronik",
-   "name": "Subfiltronik",
-   "key": "subfiltronik",
-   "performers": [
-    "subfiltronik"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:sully",
-   "name": "Sully",
-   "key": "sully",
-   "performers": [
-    "sully"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:superave",
-   "name": "SuperAve.",
-   "key": "superave",
-   "performers": [
-    "superave"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -697,63 +104,14 @@
    "key": "tape-b",
    "performers": [
     "tape-b"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lost-lands-2025:the-arcturians",
-   "name": "The Arcturians",
-   "key": "the-arcturians",
+   "id": "lost-lands-2025:excision",
+   "name": "Excision",
+   "key": "excision",
    "performers": [
-    "the-arcturians"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:tisoki",
-   "name": "Tisoki",
-   "key": "tisoki",
-   "performers": [
-    "tisoki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:vktm",
-   "name": "VKTM",
-   "key": "vktm",
-   "performers": [
-    "vktm"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:vrg",
-   "name": "VRG",
-   "key": "vrg",
-   "performers": [
-    "vrg"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "excision"
    ]
   },
   {
@@ -762,24 +120,30 @@
    "key": "wonkywilla",
    "performers": [
     "wonkywilla"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lost-lands-2025:wreckno",
-   "name": "Wreckno",
-   "key": "wreckno",
+   "id": "lost-lands-2025:nikita-the-wicked",
+   "name": "Nikita, The Wicked",
+   "key": "nikita-the-wicked",
    "performers": [
-    "wreckno"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "nikita-the-wicked"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:sippy",
+   "name": "Sippy",
+   "key": "sippy",
+   "performers": [
+    "sippy"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:ravenscoon",
+   "name": "Ravenscoon",
+   "key": "ravenscoon",
+   "performers": [
+    "ravenscoon"
    ]
   },
   {
@@ -788,804 +152,374 @@
    "key": "zingara",
    "performers": [
     "zingara"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lost-lands-2025:afterxheaven",
-   "name": "Afterxheaven",
-   "key": "afterxheaven",
+   "id": "lost-lands-2025:slander-sunset-set",
+   "name": "Slander (Sunset Set)",
+   "key": "slander-sunset-set",
    "performers": [
-    "afterxheaven"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "slander-sunset-set"
    ]
   },
   {
-   "id": "lost-lands-2025:alienpark",
-   "name": "AlienPark",
-   "key": "alienpark",
+   "id": "lost-lands-2025:ray-volpe",
+   "name": "Ray Volpe",
+   "key": "ray-volpe",
    "performers": [
-    "alienpark"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ray-volpe"
    ]
   },
   {
-   "id": "lost-lands-2025:andy-c",
-   "name": "Andy C",
-   "key": "andy-c",
+   "id": "lost-lands-2025:armnhmr",
+   "name": "ARMNHMR",
+   "key": "armnhmr",
    "performers": [
-    "andy-c"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "armnhmr"
    ]
   },
   {
-   "id": "lost-lands-2025:benda",
-   "name": "Benda",
-   "key": "benda",
+   "id": "lost-lands-2025:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
    "performers": [
-    "benda"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "boogie-t"
    ]
   },
   {
-   "id": "lost-lands-2025:blossom",
-   "name": "Blossom",
-   "key": "blossom",
+   "id": "lost-lands-2025:vktm",
+   "name": "VKTM",
+   "key": "vktm",
    "performers": [
-    "blossom"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "vktm"
    ]
   },
   {
-   "id": "lost-lands-2025:canabliss",
-   "name": "Canabliss",
-   "key": "canabliss",
+   "id": "lost-lands-2025:subfiltronik",
+   "name": "Subfiltronik",
+   "key": "subfiltronik",
    "performers": [
-    "canabliss"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "subfiltronik"
    ]
   },
   {
-   "id": "lost-lands-2025:codd-dubz",
-   "name": "Codd Dubz",
-   "key": "codd-dubz",
+   "id": "lost-lands-2025:decimate",
+   "name": "Decimate",
+   "key": "decimate",
    "performers": [
-    "codd-dubz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "decimate"
    ]
   },
   {
-   "id": "lost-lands-2025:control-freak",
-   "name": "Control Freak",
-   "key": "control-freak",
+   "id": "lost-lands-2025:pyke",
+   "name": "Pyke",
+   "key": "pyke",
    "performers": [
-    "control-freak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "pyke"
    ]
   },
   {
-   "id": "lost-lands-2025:crankdat",
-   "name": "Crankdat",
-   "key": "crankdat",
+   "id": "lost-lands-2025:hydraulix",
+   "name": "Hydraulix",
+   "key": "hydraulix",
    "performers": [
-    "crankdat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "hydraulix"
    ]
   },
   {
-   "id": "lost-lands-2025:crystal-skies",
-   "name": "Crystal Skies",
-   "key": "crystal-skies",
+   "id": "lost-lands-2025:ivory",
+   "name": "Ivory",
+   "key": "ivory",
    "performers": [
-    "crystal-skies"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ivory"
    ]
   },
   {
-   "id": "lost-lands-2025:deucez",
-   "name": "DEUCEZ",
-   "key": "deucez",
+   "id": "lost-lands-2025:he-h",
+   "name": "He$h",
+   "key": "he-h",
    "performers": [
-    "deucez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "he-h"
    ]
   },
   {
-   "id": "lost-lands-2025:dion-timmer",
-   "name": "Dion Timmer",
-   "key": "dion-timmer",
+   "id": "lost-lands-2025:g-rex",
+   "name": "G-Rex",
+   "key": "g-rex",
    "performers": [
-    "dion-timmer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "g-rex"
    ]
   },
   {
-   "id": "lost-lands-2025:distinct-motive",
-   "name": "Distinct Motive",
-   "key": "distinct-motive",
+   "id": "lost-lands-2025:emorfik",
+   "name": "Emorfik",
+   "key": "emorfik",
    "performers": [
-    "distinct-motive"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "emorfik"
    ]
   },
   {
-   "id": "lost-lands-2025:dr-ushuu",
-   "name": "Dr. Ushūu",
-   "key": "dr-ushuu",
+   "id": "lost-lands-2025:drinkurwater",
+   "name": "Drinkurwater",
+   "key": "drinkurwater",
    "performers": [
-    "dr-ushuu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "drinkurwater"
    ]
   },
   {
-   "id": "lost-lands-2025:eazybaked",
-   "name": "EAZYBAKED",
-   "key": "eazybaked",
+   "id": "lost-lands-2025:barely-alive",
+   "name": "Barely Alive",
+   "key": "barely-alive",
    "performers": [
-    "eazybaked"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "barely-alive"
    ]
   },
   {
-   "id": "lost-lands-2025:eptic",
-   "name": "Eptic",
-   "key": "eptic",
+   "id": "lost-lands-2025:chmura",
+   "name": "Chmura",
+   "key": "chmura",
    "performers": [
-    "eptic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chmura"
    ]
   },
   {
-   "id": "lost-lands-2025:fairlane",
-   "name": "Fairlane",
-   "key": "fairlane",
+   "id": "lost-lands-2025:daggz",
+   "name": "Daggz",
+   "key": "daggz",
    "performers": [
-    "fairlane"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "daggz"
    ]
   },
   {
-   "id": "lost-lands-2025:focuss",
-   "name": "Focuss",
-   "key": "focuss",
+   "id": "lost-lands-2025:surprise-takeovers",
+   "name": "Surprise Takeovers",
+   "key": "surprise-takeovers",
    "performers": [
-    "focuss"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "surprise-takeovers"
    ]
   },
   {
-   "id": "lost-lands-2025:funtcase",
-   "name": "FuntCase",
-   "key": "funtcase",
+   "id": "lost-lands-2025:okayjake",
+   "name": "OkayJake",
+   "key": "okayjake",
    "performers": [
-    "funtcase"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "okayjake"
    ]
   },
   {
-   "id": "lost-lands-2025:ghost-in-real-life",
-   "name": "Ghost in Real Life",
-   "key": "ghost-in-real-life",
+   "id": "lost-lands-2025:josh-teed",
+   "name": "Josh Teed",
+   "key": "josh-teed",
    "performers": [
-    "ghost-in-real-life"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "josh-teed"
    ]
   },
   {
-   "id": "lost-lands-2025:gunpoint",
-   "name": "Gunpoint",
-   "key": "gunpoint",
+   "id": "lost-lands-2025:tisoki",
+   "name": "Tisoki",
+   "key": "tisoki",
    "performers": [
-    "gunpoint"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tisoki"
    ]
   },
   {
-   "id": "lost-lands-2025:hairitage",
-   "name": "Hairitage",
-   "key": "hairitage",
+   "id": "lost-lands-2025:effin",
+   "name": "Effin",
+   "key": "effin",
    "performers": [
-    "hairitage"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "effin"
    ]
   },
   {
-   "id": "lost-lands-2025:hedex",
-   "name": "Hedex",
-   "key": "hedex",
+   "id": "lost-lands-2025:sodown",
+   "name": "SoDown",
+   "key": "sodown",
    "performers": [
-    "hedex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sodown"
    ]
   },
   {
-   "id": "lost-lands-2025:humansion",
-   "name": "Humansion",
-   "key": "humansion",
+   "id": "lost-lands-2025:wreckno",
+   "name": "Wreckno",
+   "key": "wreckno",
    "performers": [
-    "humansion"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "wreckno"
    ]
   },
   {
-   "id": "lost-lands-2025:hvdes",
-   "name": "HVDES",
-   "key": "hvdes",
+   "id": "lost-lands-2025:leotrix",
+   "name": "Leotrix",
+   "key": "leotrix",
    "performers": [
-    "hvdes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "leotrix"
    ]
   },
   {
-   "id": "lost-lands-2025:illenium",
-   "name": "Illenium",
-   "key": "illenium",
+   "id": "lost-lands-2025:superave",
+   "name": "SuperAve.",
+   "key": "superave",
    "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "superave"
    ]
   },
   {
-   "id": "lost-lands-2025:infekt",
-   "name": "INFEKT",
-   "key": "infekt",
+   "id": "lost-lands-2025:ahee",
+   "name": "Ahee",
+   "key": "ahee",
    "performers": [
-    "infekt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ahee"
    ]
   },
   {
-   "id": "lost-lands-2025:ivy-lab",
-   "name": "Ivy Lab",
-   "key": "ivy-lab",
+   "id": "lost-lands-2025:moody-good",
+   "name": "Moody Good",
+   "key": "moody-good",
    "performers": [
-    "ivy-lab"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "moody-good"
    ]
   },
   {
-   "id": "lost-lands-2025:jon-casey",
-   "name": "Jon Casey",
-   "key": "jon-casey",
+   "id": "lost-lands-2025:smith",
+   "name": "Smith.",
+   "key": "smith",
    "performers": [
-    "jon-casey"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "smith"
    ]
   },
   {
-   "id": "lost-lands-2025:koan-sound",
-   "name": "KOAN Sound",
-   "key": "koan-sound",
+   "id": "lost-lands-2025:sully",
+   "name": "Sully",
+   "key": "sully",
    "performers": [
-    "koan-sound"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sully"
    ]
   },
   {
-   "id": "lost-lands-2025:layz",
-   "name": "LAYZ",
-   "key": "layz",
+   "id": "lost-lands-2025:dreamtakers",
+   "name": "Dreamtakers",
+   "key": "dreamtakers",
    "performers": [
-    "layz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dreamtakers"
    ]
   },
   {
-   "id": "lost-lands-2025:lazrus",
-   "name": "Lazrus",
-   "key": "lazrus",
+   "id": "lost-lands-2025:the-arcturians",
+   "name": "The Arcturians",
+   "key": "the-arcturians",
    "performers": [
-    "lazrus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-arcturians"
    ]
   },
   {
-   "id": "lost-lands-2025:lsdream",
-   "name": "LSDREAM",
-   "key": "lsdream",
+   "id": "lost-lands-2025:neotek",
+   "name": "Neotek",
+   "key": "neotek",
    "performers": [
-    "lsdream"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "neotek"
    ]
   },
   {
-   "id": "lost-lands-2025:clozee",
-   "name": "CloZee",
-   "key": "clozee",
+   "id": "lost-lands-2025:nxsty",
+   "name": "Nxsty",
+   "key": "nxsty",
    "performers": [
-    "clozee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "nxsty"
    ]
   },
   {
-   "id": "lost-lands-2025:mad-dubz",
-   "name": "Mad Dubz",
-   "key": "mad-dubz",
+   "id": "lost-lands-2025:m-stic",
+   "name": "M?stic",
+   "key": "m-stic",
    "performers": [
-    "mad-dubz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "m-stic"
    ]
   },
   {
-   "id": "lost-lands-2025:mersiv",
-   "name": "Mersiv",
-   "key": "mersiv",
+   "id": "lost-lands-2025:vrg",
+   "name": "VRG",
+   "key": "vrg",
    "performers": [
-    "mersiv"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "vrg"
    ]
   },
   {
-   "id": "lost-lands-2025:smoakland",
-   "name": "Smoakland",
-   "key": "smoakland",
+   "id": "lost-lands-2025:bommer",
+   "name": "Bommer",
+   "key": "bommer",
    "performers": [
-    "smoakland"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bommer"
    ]
   },
   {
-   "id": "lost-lands-2025:midnight-tyrannosaurus",
-   "name": "Midnight Tyrannosaurus",
-   "key": "midnight-tyrannosaurus",
+   "id": "lost-lands-2025:machaki",
+   "name": "Machaki",
+   "key": "machaki",
    "performers": [
-    "midnight-tyrannosaurus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "machaki"
    ]
   },
   {
-   "id": "lost-lands-2025:modestep",
-   "name": "Modestep",
-   "key": "modestep",
+   "id": "lost-lands-2025:hekler",
+   "name": "Hekler",
+   "key": "hekler",
    "performers": [
-    "modestep"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "hekler"
    ]
   },
   {
-   "id": "lost-lands-2025:muerte",
-   "name": "Muerte",
-   "key": "muerte",
+   "id": "lost-lands-2025:lyny",
+   "name": "Lyny",
+   "key": "lyny",
    "performers": [
-    "muerte"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lyny"
    ]
   },
   {
-   "id": "lost-lands-2025:must-die",
-   "name": "MUST DIE!",
-   "key": "must-die",
+   "id": "lost-lands-2025:good-times-ahead-trap-set",
+   "name": "Good Times Ahead (Trap Set)",
+   "key": "good-times-ahead-trap-set",
    "performers": [
-    "must-die"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "good-times-ahead-trap-set"
    ]
   },
   {
-   "id": "lost-lands-2025:nitepunk",
-   "name": "Nitepunk",
-   "key": "nitepunk",
+   "id": "lost-lands-2025:stooki-sound",
+   "name": "Stööki Sound",
+   "key": "stooki-sound",
    "performers": [
-    "nitepunk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "stooki-sound"
    ]
   },
   {
-   "id": "lost-lands-2025:peekaboo",
-   "name": "Peekaboo",
-   "key": "peekaboo",
+   "id": "lost-lands-2025:all-the-reason",
+   "name": "All The Reason",
+   "key": "all-the-reason",
    "performers": [
-    "peekaboo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "all-the-reason"
    ]
   },
   {
-   "id": "lost-lands-2025:phocust",
-   "name": "Phocust",
-   "key": "phocust",
+   "id": "lost-lands-2025:bella-renee",
+   "name": "Bella Renee",
+   "key": "bella-renee",
    "performers": [
-    "phocust"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bella-renee"
    ]
   },
   {
-   "id": "lost-lands-2025:prosecute",
-   "name": "Prosecute",
-   "key": "prosecute",
+   "id": "lost-lands-2025:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
    "performers": [
-    "prosecute"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dieselboy"
    ]
   },
   {
-   "id": "lost-lands-2025:pushing-daizies",
-   "name": "Pushing Daizies",
-   "key": "pushing-daizies",
+   "id": "lost-lands-2025:badvoid",
+   "name": "BADVOID",
+   "key": "badvoid",
    "performers": [
-    "pushing-daizies"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:reaper",
-   "name": "Reaper",
-   "key": "reaper",
-   "performers": [
-    "reaper"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:riot",
-   "name": "Riot",
-   "key": "riot",
-   "performers": [
-    "riot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:riot-ten",
-   "name": "Riot Ten",
-   "key": "riot-ten",
-   "performers": [
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:samplifire",
-   "name": "Samplifire",
-   "key": "samplifire",
-   "performers": [
-    "samplifire"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:shanghai-doom",
-   "name": "Shanghai Doom",
-   "key": "shanghai-doom",
-   "performers": [
-    "shanghai-doom"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:simula",
-   "name": "Simula",
-   "key": "simula",
-   "performers": [
-    "simula"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:space-laces",
-   "name": "Space Laces",
-   "key": "space-laces",
-   "performers": [
-    "space-laces"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:stoned-level",
-   "name": "Stoned Level",
-   "key": "stoned-level",
-   "performers": [
-    "stoned-level"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:svdden-death",
-   "name": "SVDDEN DEATH",
-   "key": "svdden-death",
-   "performers": [
-    "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:tynan",
-   "name": "TYNAN",
-   "key": "tynan",
-   "performers": [
-    "tynan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:vastive",
-   "name": "Vastive",
-   "key": "vastive",
-   "performers": [
-    "vastive"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:rzrkt",
-   "name": "RZRKT",
-   "key": "rzrkt",
-   "performers": [
-    "rzrkt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:venjent",
-   "name": "Venjent",
-   "key": "venjent",
-   "performers": [
-    "venjent"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:viperactive",
-   "name": "Viperactive",
-   "key": "viperactive",
-   "performers": [
-    "viperactive"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:the-whales",
-   "name": "The Whales",
-   "key": "the-whales",
-   "performers": [
-    "the-whales"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "badvoid"
    ]
   },
   {
@@ -1594,11 +528,63 @@
    "key": "wiley",
    "performers": [
     "wiley"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lost-lands-2025:canabliss",
+   "name": "Canabliss",
+   "key": "canabliss",
+   "performers": [
+    "canabliss"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:distinct-motive",
+   "name": "Distinct Motive",
+   "key": "distinct-motive",
+   "performers": [
+    "distinct-motive"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:eazybaked",
+   "name": "EAZYBAKED",
+   "key": "eazybaked",
+   "performers": [
+    "eazybaked"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:dion-timmer",
+   "name": "Dion Timmer",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:eptic",
+   "name": "Eptic",
+   "key": "eptic",
+   "performers": [
+    "eptic"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:mersiv-b2b-smoakland",
+   "name": "Mersiv B2B Smoakland",
+   "key": "mersiv-b2b-smoakland",
+   "performers": [
+    "mersiv",
+    "smoakland"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:crankdat",
+   "name": "Crankdat",
+   "key": "crankdat",
+   "performers": [
+    "crankdat"
    ]
   },
   {
@@ -1607,11 +593,391 @@
    "key": "wooli",
    "performers": [
     "wooli"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lost-lands-2025:lszee-lsdream-x-clozee",
+   "name": "LSZEE (LSDREAM x Clozee)",
+   "key": "lszee-lsdream-x-clozee",
+   "performers": [
+    "lszee-lsdream-x-clozee"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:prosecute",
+   "name": "Prosecute",
+   "key": "prosecute",
+   "performers": [
+    "prosecute"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:codd-dubz",
+   "name": "Codd Dubz",
+   "key": "codd-dubz",
+   "performers": [
+    "codd-dubz"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:vastive-b2b-rzrkt",
+   "name": "Vastive B2B RZRKT",
+   "key": "vastive-b2b-rzrkt",
+   "performers": [
+    "vastive",
+    "rzrkt"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:funtcase",
+   "name": "Funtcase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:layz",
+   "name": "Layz",
+   "key": "layz",
+   "performers": [
+    "layz"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:illenium-sunset-set",
+   "name": "Illenium (Sunset Set)",
+   "key": "illenium-sunset-set",
+   "performers": [
+    "illenium-sunset-set"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:space-laces",
+   "name": "Space Laces",
+   "key": "space-laces",
+   "performers": [
+    "space-laces"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:peekaboo",
+   "name": "Peekaboo",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:svdden-death-presents-voyd",
+   "name": "SVDDEN DEATH Presents: VOYD",
+   "key": "svdden-death-presents-voyd",
+   "performers": [
+    "svdden-death-presents-voyd"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:stoned-to-death-stoned-level-x-muerte",
+   "name": "Stoned to Death (Stoned Level x Muerte)",
+   "key": "stoned-to-death-stoned-level-x-muerte",
+   "performers": [
+    "stoned-to-death-stoned-level-x-muerte"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:benda",
+   "name": "Benda",
+   "key": "benda",
+   "performers": [
+    "benda"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:whales",
+   "name": "Whales",
+   "key": "whales",
+   "performers": [
+    "whales"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:gunpoint",
+   "name": "Gunpoint",
+   "key": "gunpoint",
+   "performers": [
+    "gunpoint"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:hvdes",
+   "name": "Hvdes",
+   "key": "hvdes",
+   "performers": [
+    "hvdes"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:midnight-tyrannosaurus",
+   "name": "Midnight Tyrannosaurus",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:alienpark",
+   "name": "Alienpark",
+   "key": "alienpark",
+   "performers": [
+    "alienpark"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:hairitage",
+   "name": "Hairitage",
+   "key": "hairitage",
+   "performers": [
+    "hairitage"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:samplifire",
+   "name": "Samplifire",
+   "key": "samplifire",
+   "performers": [
+    "samplifire"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:infekt",
+   "name": "Infekt",
+   "key": "infekt",
+   "performers": [
+    "infekt"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:must-die",
+   "name": "Must Die!",
+   "key": "must-die",
+   "performers": [
+    "must-die"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:afterxheaven",
+   "name": "afterxheaven",
+   "key": "afterxheaven",
+   "performers": [
+    "afterxheaven"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:ghost-in-real-life",
+   "name": "Ghost In Real Life",
+   "key": "ghost-in-real-life",
+   "performers": [
+    "ghost-in-real-life"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:blossom-dnb-set",
+   "name": "Blossom (DnB Set)",
+   "key": "blossom-dnb-set",
+   "performers": [
+    "blossom-dnb-set"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:simula",
+   "name": "Simula",
+   "key": "simula",
+   "performers": [
+    "simula"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:modestep",
+   "name": "Modestep",
+   "key": "modestep",
+   "performers": [
+    "modestep"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:reaper",
+   "name": "Reaper",
+   "key": "reaper",
+   "performers": [
+    "reaper"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:koan-sound",
+   "name": "Koan Sound",
+   "key": "koan-sound",
+   "performers": [
+    "koan-sound"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:ivy-lab-dnb-set",
+   "name": "Ivy Lab (DnB Set)",
+   "key": "ivy-lab-dnb-set",
+   "performers": [
+    "ivy-lab-dnb-set"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:hedex",
+   "name": "Hedex",
+   "key": "hedex",
+   "performers": [
+    "hedex"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:venjent",
+   "name": "Venjent",
+   "key": "venjent",
+   "performers": [
+    "venjent"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:riot",
+   "name": "Riot",
+   "key": "riot",
+   "performers": [
+    "riot"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:lazrus",
+   "name": "Lazrus",
+   "key": "lazrus",
+   "performers": [
+    "lazrus"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:focuss",
+   "name": "Focuss",
+   "key": "focuss",
+   "performers": [
+    "focuss"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:phocust",
+   "name": "Phocust",
+   "key": "phocust",
+   "performers": [
+    "phocust"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:humansion",
+   "name": "Humansion",
+   "key": "humansion",
+   "performers": [
+    "humansion"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:mad-dubz",
+   "name": "Mad Dubz",
+   "key": "mad-dubz",
+   "performers": [
+    "mad-dubz"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:deucez",
+   "name": "Deucez",
+   "key": "deucez",
+   "performers": [
+    "deucez"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:dr-ushuu",
+   "name": "Dr. Ushuu",
+   "key": "dr-ushuu",
+   "performers": [
+    "dr-ushuu"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:tynan",
+   "name": "Tynan",
+   "key": "tynan",
+   "performers": [
+    "tynan"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:shanghai-doom",
+   "name": "Shanghai Doom",
+   "key": "shanghai-doom",
+   "performers": [
+    "shanghai-doom"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:jon-casey",
+   "name": "Jon Casey",
+   "key": "jon-casey",
+   "performers": [
+    "jon-casey"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:viperactive",
+   "name": "Viperactive",
+   "key": "viperactive",
+   "performers": [
+    "viperactive"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:nitepunk",
+   "name": "Nitepunk",
+   "key": "nitepunk",
+   "performers": [
+    "nitepunk"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:control-freak",
+   "name": "Control Freak",
+   "key": "control-freak",
+   "performers": [
+    "control-freak"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:crystal-skies",
+   "name": "Crystal Skies",
+   "key": "crystal-skies",
+   "performers": [
+    "crystal-skies"
    ]
   },
   {
@@ -1620,349 +986,22 @@
    "key": "yetep",
    "performers": [
     "yetep"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lost-lands-2025:acraze",
-   "name": "ACRAZE",
-   "key": "acraze",
+   "id": "lost-lands-2025:fairlane",
+   "name": "Fairlane",
+   "key": "fairlane",
    "performers": [
-    "acraze"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "fairlane"
    ]
   },
   {
-   "id": "lost-lands-2025:alleycvt",
-   "name": "ALLEYCVT",
-   "key": "alleycvt",
+   "id": "lost-lands-2025:pushing-daizies",
+   "name": "Pushing Daizies",
+   "key": "pushing-daizies",
    "performers": [
-    "alleycvt"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:atliens",
-   "name": "ATLiens",
-   "key": "atliens",
-   "performers": [
-    "atliens"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:audiofreq",
-   "name": "Audiofreq",
-   "key": "audiofreq",
-   "performers": [
-    "audiofreq"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:badger",
-   "name": "Badger",
-   "key": "badger",
-   "performers": [
-    "badger"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:bijou",
-   "name": "Bijou",
-   "key": "bijou",
-   "performers": [
-    "bijou"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:brainrack",
-   "name": "Brainrack",
-   "key": "brainrack",
-   "performers": [
-    "brainrack"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:dab-the-sky",
-   "name": "Dab The Sky",
-   "key": "dab-the-sky",
-   "performers": [
-    "dab-the-sky"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:dabin",
-   "name": "Dabin",
-   "key": "dabin",
-   "performers": [
-    "dabin"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:said-the-sky",
-   "name": "Said the Sky",
-   "key": "said-the-sky",
-   "performers": [
-    "said-the-sky"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:deadroom",
-   "name": "Deadroom",
-   "key": "deadroom",
-   "performers": [
-    "deadroom"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:d-mina",
-   "name": "DØMINA",
-   "key": "d-mina",
-   "performers": [
-    "d-mina"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:eater",
-   "name": "Eater",
-   "key": "eater",
-   "performers": [
-    "eater"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:eddie",
-   "name": "EDDIE",
-   "key": "eddie",
-   "performers": [
-    "eddie"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:eliminate",
-   "name": "Eliminate",
-   "key": "eliminate",
-   "performers": [
-    "eliminate"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:subtronics",
-   "name": "Subtronics",
-   "key": "subtronics",
-   "performers": [
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:freaky",
-   "name": "Freaky",
-   "key": "freaky",
-   "performers": [
-    "freaky"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:ghengar",
-   "name": "GHENGAR",
-   "key": "ghengar",
-   "performers": [
-    "ghengar"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:gorillat",
-   "name": "GorillaT",
-   "key": "gorillat",
-   "performers": [
-    "gorillat"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:hexxa",
-   "name": "HEXXA",
-   "key": "hexxa",
-   "performers": [
-    "hexxa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:hurtbox",
-   "name": "HURTBOX",
-   "key": "hurtbox",
-   "performers": [
-    "hurtbox"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:inzo",
-   "name": "INZO",
-   "key": "inzo",
-   "performers": [
-    "inzo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:jessica-audiffred",
-   "name": "Jessica Audiffred",
-   "key": "jessica-audiffred",
-   "performers": [
-    "jessica-audiffred"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:jkyl-and-hyde",
-   "name": "Jkyl & Hyde",
-   "key": "jkyl-and-hyde",
-   "performers": [
-    "jkyl-and-hyde"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:jstjr",
-   "name": "JSTJR",
-   "key": "jstjr",
-   "performers": [
-    "jstjr"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:justin-hawkes",
-   "name": "Justin Hawkes",
-   "key": "justin-hawkes",
-   "performers": [
-    "justin-hawkes"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "pushing-daizies"
    ]
   },
   {
@@ -1971,154 +1010,38 @@
    "key": "kliptic",
    "performers": [
     "kliptic"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "lost-lands-2025:liquid-smoak",
-   "name": "Liquid Smoak",
-   "key": "liquid-smoak",
+   "id": "lost-lands-2025:witching-hour-vampa-x-jeanie",
+   "name": "Witching Hour (Vampa x Jeanie)",
+   "key": "witching-hour-vampa-x-jeanie",
    "performers": [
-    "liquid-smoak"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "witching-hour-vampa-x-jeanie"
    ]
   },
   {
-   "id": "lost-lands-2025:louiejayxx",
-   "name": "LOUIEJAYXX",
-   "key": "louiejayxx",
+   "id": "lost-lands-2025:jkyl-and-hyde",
+   "name": "Jkyl & Hyde",
+   "key": "jkyl-and-hyde",
    "performers": [
-    "louiejayxx"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jkyl-and-hyde"
    ]
   },
   {
-   "id": "lost-lands-2025:mashbit",
-   "name": "MashBit",
-   "key": "mashbit",
+   "id": "lost-lands-2025:alleycvt",
+   "name": "Alleycvt",
+   "key": "alleycvt",
    "performers": [
-    "mashbit"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "alleycvt"
    ]
   },
   {
-   "id": "lost-lands-2025:medicine-place",
-   "name": "Medicine Place",
-   "key": "medicine-place",
+   "id": "lost-lands-2025:inzo",
+   "name": "Inzo",
+   "key": "inzo",
    "performers": [
-    "medicine-place"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:mythm",
-   "name": "MYTHM",
-   "key": "mythm",
-   "performers": [
-    "mythm"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:nimda",
-   "name": "Nimda",
-   "key": "nimda",
-   "performers": [
-    "nimda"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:nostalgix",
-   "name": "Nostalgix",
-   "key": "nostalgix",
-   "performers": [
-    "nostalgix"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:one-true-god",
-   "name": "One True God",
-   "key": "one-true-god",
-   "performers": [
-    "one-true-god"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:perry-wayne",
-   "name": "Perry Wayne",
-   "key": "perry-wayne",
-   "performers": [
-    "perry-wayne"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:phaseone",
-   "name": "PhaseOne",
-   "key": "phaseone",
-   "performers": [
-    "phaseone"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:rated-r",
-   "name": "Rated R",
-   "key": "rated-r",
-   "performers": [
-    "rated-r"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "inzo"
    ]
   },
   {
@@ -2127,128 +1050,55 @@
    "key": "rezz",
    "performers": [
     "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "lost-lands-2025:ruvlo",
-   "name": "RUVLO",
-   "key": "ruvlo",
+   "id": "lost-lands-2025:excision-b2b-subtronics",
+   "name": "Excision B2B Subtronics",
+   "key": "excision-b2b-subtronics",
    "performers": [
-    "ruvlo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "excision",
+    "subtronics"
    ]
   },
   {
-   "id": "lost-lands-2025:ryns",
-   "name": "Ryns",
-   "key": "ryns",
+   "id": "lost-lands-2025:brainrack",
+   "name": "Brainrack",
+   "key": "brainrack",
    "performers": [
-    "ryns"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "brainrack"
    ]
   },
   {
-   "id": "lost-lands-2025:saturna",
-   "name": "Saturna",
-   "key": "saturna",
+   "id": "lost-lands-2025:eater",
+   "name": "Eater",
+   "key": "eater",
    "performers": [
-    "saturna"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "eater"
    ]
   },
   {
-   "id": "lost-lands-2025:scarexx",
-   "name": "Scarexx",
-   "key": "scarexx",
+   "id": "lost-lands-2025:phaseone",
+   "name": "PhaseOne",
+   "key": "phaseone",
    "performers": [
-    "scarexx"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "phaseone"
    ]
   },
   {
-   "id": "lost-lands-2025:shadient",
-   "name": "Shadient",
-   "key": "shadient",
+   "id": "lost-lands-2025:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
    "performers": [
-    "shadient"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jessica-audiffred"
    ]
   },
   {
-   "id": "lost-lands-2025:shiverz",
-   "name": "Shiverz",
-   "key": "shiverz",
+   "id": "lost-lands-2025:excision-detox-set",
+   "name": "Excision (Detox Set)",
+   "key": "excision-detox-set",
    "performers": [
-    "shiverz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:sota",
-   "name": "Sota",
-   "key": "sota",
-   "performers": [
-    "sota"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:space-wizard",
-   "name": "Space Wizard",
-   "key": "space-wizard",
-   "performers": [
-    "space-wizard"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lost-lands-2025:stumpi",
-   "name": "Stumpi",
-   "key": "stumpi",
-   "performers": [
-    "stumpi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "excision-detox-set"
    ]
   },
   {
@@ -2257,11 +1107,214 @@
    "key": "sullivan-king",
    "performers": [
     "sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "lost-lands-2025:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:dab-the-sky-dabin-x-said-the-sky",
+   "name": "Dab The Sky (Dabin x Said The Sky)",
+   "key": "dab-the-sky-dabin-x-said-the-sky",
+   "performers": [
+    "dab-the-sky-dabin-x-said-the-sky"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:rated-r",
+   "name": "Rated R",
+   "key": "rated-r",
+   "performers": [
+    "rated-r"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:hurtbox",
+   "name": "Hurtbox",
+   "key": "hurtbox",
+   "performers": [
+    "hurtbox"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:shiverz",
+   "name": "Shiverz",
+   "key": "shiverz",
+   "performers": [
+    "shiverz"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:nimda",
+   "name": "Nimda",
+   "key": "nimda",
+   "performers": [
+    "nimda"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:medicine-place",
+   "name": "Medicine Place",
+   "key": "medicine-place",
+   "performers": [
+    "medicine-place"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:wraz",
+   "name": "Wraz.",
+   "key": "wraz",
+   "performers": [
+    "wraz"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:mythm",
+   "name": "Mythm",
+   "key": "mythm",
+   "performers": [
+    "mythm"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:louiejayxx",
+   "name": "Louiejayxx",
+   "key": "louiejayxx",
+   "performers": [
+    "louiejayxx"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:space-wizard",
+   "name": "Space Wizard",
+   "key": "space-wizard",
+   "performers": [
+    "space-wizard"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:ghengar",
+   "name": "Ghengar",
+   "key": "ghengar",
+   "performers": [
+    "ghengar"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:saturna",
+   "name": "Saturna",
+   "key": "saturna",
+   "performers": [
+    "saturna"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:gorillat",
+   "name": "GorillaT",
+   "key": "gorillat",
+   "performers": [
+    "gorillat"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:eliminate",
+   "name": "Eliminate",
+   "key": "eliminate",
+   "performers": [
+    "eliminate"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:ryns",
+   "name": "Ryns",
+   "key": "ryns",
+   "performers": [
+    "ryns"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:mashbit",
+   "name": "Mashbit",
+   "key": "mashbit",
+   "performers": [
+    "mashbit"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:eddie",
+   "name": "Eddie",
+   "key": "eddie",
+   "performers": [
+    "eddie"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:one-true-god",
+   "name": "One True God",
+   "key": "one-true-god",
+   "performers": [
+    "one-true-god"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:bijou",
+   "name": "Bijou",
+   "key": "bijou",
+   "performers": [
+    "bijou"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:badger",
+   "name": "Badger",
+   "key": "badger",
+   "performers": [
+    "badger"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:nostalgix",
+   "name": "Nostalgix",
+   "key": "nostalgix",
+   "performers": [
+    "nostalgix"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:acraze",
+   "name": "Acraze",
+   "key": "acraze",
+   "performers": [
+    "acraze"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:stumpi",
+   "name": "Stumpi",
+   "key": "stumpi",
+   "performers": [
+    "stumpi"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:deadroom",
+   "name": "Deadroom",
+   "key": "deadroom",
+   "performers": [
+    "deadroom"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:jstjr",
+   "name": "Jstjr",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
    ]
   },
   {
@@ -2270,11 +1323,22 @@
    "key": "twopercent",
    "performers": [
     "twopercent"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "lost-lands-2025:hexxa",
+   "name": "Hexxa",
+   "key": "hexxa",
+   "performers": [
+    "hexxa"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:scarexx",
+   "name": "Scarexx",
+   "key": "scarexx",
+   "performers": [
+    "scarexx"
    ]
   },
   {
@@ -2283,63 +1347,62 @@
    "key": "vlcn",
    "performers": [
     "vlcn"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "lost-lands-2025:witching-hour",
-   "name": "Witching Hour",
-   "key": "witching-hour",
+   "id": "lost-lands-2025:perry-wayne",
+   "name": "Perry Wayne",
+   "key": "perry-wayne",
    "performers": [
-    "witching-hour"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "perry-wayne"
    ]
   },
   {
-   "id": "lost-lands-2025:vampa",
-   "name": "VAMPA",
-   "key": "vampa",
+   "id": "lost-lands-2025:freaky",
+   "name": "Freaky",
+   "key": "freaky",
    "performers": [
-    "vampa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "freaky"
    ]
   },
   {
-   "id": "lost-lands-2025:jeanie",
-   "name": "JEANIE",
-   "key": "jeanie",
+   "id": "lost-lands-2025:ruvlo",
+   "name": "Ruvlo",
+   "key": "ruvlo",
    "performers": [
-    "jeanie"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ruvlo"
    ]
   },
   {
-   "id": "lost-lands-2025:wraz",
-   "name": "Wraz",
-   "key": "wraz",
+   "id": "lost-lands-2025:justin-hawkes",
+   "name": "Justin Hawkes",
+   "key": "justin-hawkes",
    "performers": [
-    "wraz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "justin-hawkes"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:sota",
+   "name": "Sota",
+   "key": "sota",
+   "performers": [
+    "sota"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:liquid-smoak",
+   "name": "Liquid Smoak",
+   "key": "liquid-smoak",
+   "performers": [
+    "liquid-smoak"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:murdock",
+   "name": "Murdock",
+   "key": "murdock",
+   "performers": [
+    "murdock"
    ]
   },
   {
@@ -2348,36 +1411,1473 @@
    "key": "yosuf",
    "performers": [
     "yosuf"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "lost-lands-2025:audiofreq",
+   "name": "Audiofreq",
+   "key": "audiofreq",
+   "performers": [
+    "audiofreq"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:domina",
+   "name": "Domina",
+   "key": "domina",
+   "performers": [
+    "domina"
+   ]
+  },
+  {
+   "id": "lost-lands-2025:excision-presents-production-team-takeover",
+   "name": "Excision presents Production Team Takeover",
+   "key": "excision-presents-production-team-takeover",
+   "performers": [
+    "excision-presents-production-team-takeover"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lost-lands-2025:d1:prehistoric:1400:hamro",
+   "artistId": "lost-lands-2025:hamro",
+   "day": 1,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "14:00",
+   "end": "14:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:prehistoric:1500:badklaat",
+   "artistId": "lost-lands-2025:badklaat",
+   "day": 1,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "15:00",
+   "end": "15:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:prehistoric:1600:cyclops",
+   "artistId": "lost-lands-2025:cyclops",
+   "day": 1,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:prehistoric:1700:calcium",
+   "artistId": "lost-lands-2025:calcium",
+   "day": 1,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "17:00",
+   "end": "17:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:prehistoric:1900:kompany",
+   "artistId": "lost-lands-2025:kompany",
+   "day": 1,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:prehistoric:2000:level-up",
+   "artistId": "lost-lands-2025:level-up",
+   "day": 1,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "20:00",
+   "end": "20:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:prehistoric:2100:tape-b",
+   "artistId": "lost-lands-2025:tape-b",
+   "day": 1,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lost-lands-2025:d1:prehistoric:2210:excision",
+   "artistId": "lost-lands-2025:excision",
+   "day": 1,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "22:10",
+   "end": "00:00"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:1430:wonkywilla",
+   "artistId": "lost-lands-2025:wonkywilla",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "14:30",
+   "end": "15:25"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:1530:nikita-the-wicked",
+   "artistId": "lost-lands-2025:nikita-the-wicked",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "15:30",
+   "end": "16:25"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:1630:sippy",
+   "artistId": "lost-lands-2025:sippy",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "16:30",
+   "end": "17:25"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:1730:ravenscoon",
+   "artistId": "lost-lands-2025:ravenscoon",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "17:30",
+   "end": "18:25"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:1830:zingara",
+   "artistId": "lost-lands-2025:zingara",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "18:30",
+   "end": "19:25"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:1930:slander-sunset-set",
+   "artistId": "lost-lands-2025:slander-sunset-set",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "19:30",
+   "end": "20:25"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:2030:ray-volpe",
+   "artistId": "lost-lands-2025:ray-volpe",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "20:30",
+   "end": "21:25"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:2130:armnhmr",
+   "artistId": "lost-lands-2025:armnhmr",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "21:30",
+   "end": "22:40"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:2245:boogie-t",
+   "artistId": "lost-lands-2025:boogie-t",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:0015:vktm",
+   "artistId": "lost-lands-2025:vktm",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "00:15",
+   "end": "01:05"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:0110:subfiltronik",
+   "artistId": "lost-lands-2025:subfiltronik",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "01:10",
+   "end": "02:00"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:0205:decimate",
+   "artistId": "lost-lands-2025:decimate",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "02:05",
+   "end": "02:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:wompy-woods:0300:pyke",
+   "artistId": "lost-lands-2025:pyke",
+   "day": 1,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:1415:hydraulix",
+   "artistId": "lost-lands-2025:hydraulix",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:1520:ivory",
+   "artistId": "lost-lands-2025:ivory",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "15:20",
+   "end": "16:20"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:1625:he-h",
+   "artistId": "lost-lands-2025:he-h",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "16:25",
+   "end": "17:25"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:1730:g-rex",
+   "artistId": "lost-lands-2025:g-rex",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:1835:emorfik",
+   "artistId": "lost-lands-2025:emorfik",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:1940:drinkurwater",
+   "artistId": "lost-lands-2025:drinkurwater",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:2045:barely-alive",
+   "artistId": "lost-lands-2025:barely-alive",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:2150:chmura",
+   "artistId": "lost-lands-2025:chmura",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:2255:daggz",
+   "artistId": "lost-lands-2025:daggz",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "22:55",
+   "end": "23:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:the-crater:0000:surprise-takeovers",
+   "artistId": "lost-lands-2025:surprise-takeovers",
+   "day": 1,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "00:00",
+   "end": "04:00"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:1600:okayjake",
+   "artistId": "lost-lands-2025:okayjake",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:1700:josh-teed",
+   "artistId": "lost-lands-2025:josh-teed",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "17:00",
+   "end": "17:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:1800:tisoki",
+   "artistId": "lost-lands-2025:tisoki",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "18:00",
+   "end": "18:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:1900:effin",
+   "artistId": "lost-lands-2025:effin",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:2005:sodown",
+   "artistId": "lost-lands-2025:sodown",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "20:05",
+   "end": "20:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:2100:wreckno",
+   "artistId": "lost-lands-2025:wreckno",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "21:00",
+   "end": "21:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:2200:leotrix",
+   "artistId": "lost-lands-2025:leotrix",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "22:00",
+   "end": "22:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:2300:superave",
+   "artistId": "lost-lands-2025:superave",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "23:00",
+   "end": "23:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:0000:ahee",
+   "artistId": "lost-lands-2025:ahee",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "00:00",
+   "end": "00:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:0100:moody-good",
+   "artistId": "lost-lands-2025:moody-good",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "01:00",
+   "end": "01:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:0205:smith",
+   "artistId": "lost-lands-2025:smith",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "02:05",
+   "end": "02:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:forest:0300:sully",
+   "artistId": "lost-lands-2025:sully",
+   "day": 1,
+   "stageId": "lost-lands-2025:forest",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:1500:dreamtakers",
+   "artistId": "lost-lands-2025:dreamtakers",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "15:00",
+   "end": "15:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:1600:the-arcturians",
+   "artistId": "lost-lands-2025:the-arcturians",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:1700:neotek",
+   "artistId": "lost-lands-2025:neotek",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "17:00",
+   "end": "17:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:1800:nxsty",
+   "artistId": "lost-lands-2025:nxsty",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "18:00",
+   "end": "18:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:1900:m-stic",
+   "artistId": "lost-lands-2025:m-stic",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:2000:vrg",
+   "artistId": "lost-lands-2025:vrg",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "20:00",
+   "end": "20:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:2100:bommer",
+   "artistId": "lost-lands-2025:bommer",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "21:00",
+   "end": "21:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:2200:machaki",
+   "artistId": "lost-lands-2025:machaki",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "22:00",
+   "end": "22:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:2300:hekler",
+   "artistId": "lost-lands-2025:hekler",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "23:00",
+   "end": "23:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:0000:lyny",
+   "artistId": "lost-lands-2025:lyny",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "00:00",
+   "end": "00:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:0100:good-times-ahead-trap-set",
+   "artistId": "lost-lands-2025:good-times-ahead-trap-set",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "01:00",
+   "end": "01:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:0200:stooki-sound",
+   "artistId": "lost-lands-2025:stooki-sound",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "02:00",
+   "end": "02:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:subsidia:0300:all-the-reason",
+   "artistId": "lost-lands-2025:all-the-reason",
+   "day": 1,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "lost-lands-2025:d1:raptor-alley:0000:bella-renee",
+   "artistId": "lost-lands-2025:bella-renee",
+   "day": 1,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "00:00",
+   "end": "00:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:raptor-alley:0100:dieselboy",
+   "artistId": "lost-lands-2025:dieselboy",
+   "day": 1,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "01:00",
+   "end": "01:55"
+  },
+  {
+   "id": "lost-lands-2025:d1:raptor-alley:0200:badvoid",
+   "artistId": "lost-lands-2025:badvoid",
+   "day": 1,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "02:00",
+   "end": "02:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:1400:wiley",
+   "artistId": "lost-lands-2025:wiley",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "14:00",
+   "end": "14:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:1500:canabliss",
+   "artistId": "lost-lands-2025:canabliss",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "15:00",
+   "end": "15:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:1600:distinct-motive",
+   "artistId": "lost-lands-2025:distinct-motive",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:1700:eazybaked",
+   "artistId": "lost-lands-2025:eazybaked",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:1750:dion-timmer",
+   "artistId": "lost-lands-2025:dion-timmer",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "17:50",
+   "end": "18:45"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:1850:eptic",
+   "artistId": "lost-lands-2025:eptic",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "18:50",
+   "end": "19:45"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:1950:mersiv-b2b-smoakland",
+   "artistId": "lost-lands-2025:mersiv-b2b-smoakland",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "19:50",
+   "end": "20:45"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:2050:crankdat",
+   "artistId": "lost-lands-2025:crankdat",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "20:50",
+   "end": "21:45"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:2150:wooli",
+   "artistId": "lost-lands-2025:wooli",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "21:50",
+   "end": "22:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:prehistoric:2300:lszee-lsdream-x-clozee",
+   "artistId": "lost-lands-2025:lszee-lsdream-x-clozee",
+   "day": 2,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:1430:prosecute",
+   "artistId": "lost-lands-2025:prosecute",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "14:30",
+   "end": "15:25"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:1530:codd-dubz",
+   "artistId": "lost-lands-2025:codd-dubz",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "15:30",
+   "end": "16:25"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:1630:vastive-b2b-rzrkt",
+   "artistId": "lost-lands-2025:vastive-b2b-rzrkt",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "16:30",
+   "end": "17:25"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:1730:funtcase",
+   "artistId": "lost-lands-2025:funtcase",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "17:30",
+   "end": "18:25"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:1830:layz",
+   "artistId": "lost-lands-2025:layz",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "18:30",
+   "end": "19:25"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:1930:illenium-sunset-set",
+   "artistId": "lost-lands-2025:illenium-sunset-set",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "19:30",
+   "end": "20:25"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:2030:space-laces",
+   "artistId": "lost-lands-2025:space-laces",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "20:30",
+   "end": "21:25"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:2130:peekaboo",
+   "artistId": "lost-lands-2025:peekaboo",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "21:30",
+   "end": "22:40"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:2245:svdden-death-presents-voyd",
+   "artistId": "lost-lands-2025:svdden-death-presents-voyd",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:0015:stoned-to-death-stoned-level-x-muerte",
+   "artistId": "lost-lands-2025:stoned-to-death-stoned-level-x-muerte",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "00:15",
+   "end": "02:00"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:0205:benda",
+   "artistId": "lost-lands-2025:benda",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "02:05",
+   "end": "03:00"
+  },
+  {
+   "id": "lost-lands-2025:d2:wompy-woods:0305:whales",
+   "artistId": "lost-lands-2025:whales",
+   "day": 2,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "03:05",
+   "end": "04:00"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:1415:gunpoint",
+   "artistId": "lost-lands-2025:gunpoint",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:1520:hvdes",
+   "artistId": "lost-lands-2025:hvdes",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "15:20",
+   "end": "16:15"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:1620:midnight-tyrannosaurus",
+   "artistId": "lost-lands-2025:midnight-tyrannosaurus",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "16:20",
+   "end": "17:25"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:1730:alienpark",
+   "artistId": "lost-lands-2025:alienpark",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:1835:hairitage",
+   "artistId": "lost-lands-2025:hairitage",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:1940:samplifire",
+   "artistId": "lost-lands-2025:samplifire",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:2045:infekt",
+   "artistId": "lost-lands-2025:infekt",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:2150:must-die",
+   "artistId": "lost-lands-2025:must-die",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:2255:riot-ten",
+   "artistId": "lost-lands-2025:riot-ten",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "22:55",
+   "end": "23:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:the-crater:0000:surprise-takeovers",
+   "artistId": "lost-lands-2025:surprise-takeovers",
+   "day": 2,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "00:00",
+   "end": "04:05"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:1600:afterxheaven",
+   "artistId": "lost-lands-2025:afterxheaven",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:1700:ghost-in-real-life",
+   "artistId": "lost-lands-2025:ghost-in-real-life",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "17:00",
+   "end": "17:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:1800:blossom-dnb-set",
+   "artistId": "lost-lands-2025:blossom-dnb-set",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "18:00",
+   "end": "18:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:1900:simula",
+   "artistId": "lost-lands-2025:simula",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:2000:modestep",
+   "artistId": "lost-lands-2025:modestep",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "20:00",
+   "end": "20:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:2100:reaper",
+   "artistId": "lost-lands-2025:reaper",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "21:00",
+   "end": "21:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:2200:koan-sound",
+   "artistId": "lost-lands-2025:koan-sound",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "22:00",
+   "end": "22:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:2300:andy-c",
+   "artistId": "lost-lands-2025:andy-c",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "23:00",
+   "end": "23:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:0000:ivy-lab-dnb-set",
+   "artistId": "lost-lands-2025:ivy-lab-dnb-set",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "00:00",
+   "end": "00:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:0100:hedex",
+   "artistId": "lost-lands-2025:hedex",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "01:00",
+   "end": "01:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:0200:venjent",
+   "artistId": "lost-lands-2025:venjent",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "02:00",
+   "end": "02:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:forest:0300:riot",
+   "artistId": "lost-lands-2025:riot",
+   "day": 2,
+   "stageId": "lost-lands-2025:forest",
+   "start": "03:00",
+   "end": "03:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:1500:lazrus",
+   "artistId": "lost-lands-2025:lazrus",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "15:00",
+   "end": "15:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:1600:focuss",
+   "artistId": "lost-lands-2025:focuss",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:1700:phocust",
+   "artistId": "lost-lands-2025:phocust",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "17:00",
+   "end": "17:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:1800:humansion",
+   "artistId": "lost-lands-2025:humansion",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "18:00",
+   "end": "18:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:1900:mad-dubz",
+   "artistId": "lost-lands-2025:mad-dubz",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:2000:deucez",
+   "artistId": "lost-lands-2025:deucez",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "20:00",
+   "end": "20:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:2100:dr-ushuu",
+   "artistId": "lost-lands-2025:dr-ushuu",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "21:00",
+   "end": "21:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:2200:tynan",
+   "artistId": "lost-lands-2025:tynan",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "22:00",
+   "end": "22:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:2300:shanghai-doom",
+   "artistId": "lost-lands-2025:shanghai-doom",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "23:00",
+   "end": "23:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:0000:jon-casey",
+   "artistId": "lost-lands-2025:jon-casey",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "00:00",
+   "end": "00:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:0100:viperactive",
+   "artistId": "lost-lands-2025:viperactive",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "01:00",
+   "end": "01:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:0200:nitepunk",
+   "artistId": "lost-lands-2025:nitepunk",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "02:00",
+   "end": "02:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:subsidia:0300:control-freak",
+   "artistId": "lost-lands-2025:control-freak",
+   "day": 2,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "lost-lands-2025:d2:raptor-alley:0000:crystal-skies",
+   "artistId": "lost-lands-2025:crystal-skies",
+   "day": 2,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "00:00",
+   "end": "00:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:raptor-alley:0100:yetep",
+   "artistId": "lost-lands-2025:yetep",
+   "day": 2,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "01:00",
+   "end": "01:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:raptor-alley:0200:fairlane",
+   "artistId": "lost-lands-2025:fairlane",
+   "day": 2,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "02:00",
+   "end": "02:55"
+  },
+  {
+   "id": "lost-lands-2025:d2:raptor-alley:0300:pushing-daizies",
+   "artistId": "lost-lands-2025:pushing-daizies",
+   "day": 2,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:prehistoric:1405:kliptic",
+   "artistId": "lost-lands-2025:kliptic",
+   "day": 3,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "14:05",
+   "end": "14:50"
+  },
+  {
+   "id": "lost-lands-2025:d3:prehistoric:1455:witching-hour-vampa-x-jeanie",
+   "artistId": "lost-lands-2025:witching-hour-vampa-x-jeanie",
+   "day": 3,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "14:55",
+   "end": "15:45"
+  },
+  {
+   "id": "lost-lands-2025:d3:prehistoric:1550:jkyl-and-hyde",
+   "artistId": "lost-lands-2025:jkyl-and-hyde",
+   "day": 3,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "15:50",
+   "end": "16:15"
+  },
+  {
+   "id": "lost-lands-2025:d3:prehistoric:1845:alleycvt",
+   "artistId": "lost-lands-2025:alleycvt",
+   "day": 3,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "18:45",
+   "end": "19:40"
+  },
+  {
+   "id": "lost-lands-2025:d3:prehistoric:1940:inzo",
+   "artistId": "lost-lands-2025:inzo",
+   "day": 3,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "19:40",
+   "end": "20:25"
+  },
+  {
+   "id": "lost-lands-2025:d3:prehistoric:2030:rezz",
+   "artistId": "lost-lands-2025:rezz",
+   "day": 3,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lost-lands-2025:d3:prehistoric:2140:excision-b2b-subtronics",
+   "artistId": "lost-lands-2025:excision-b2b-subtronics",
+   "day": 3,
+   "stageId": "lost-lands-2025:prehistoric",
+   "start": "21:40",
+   "end": "22:48"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:1500:brainrack",
+   "artistId": "lost-lands-2025:brainrack",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "15:00",
+   "end": "15:55"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:1600:eater",
+   "artistId": "lost-lands-2025:eater",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "16:00",
+   "end": "16:15"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:1850:phaseone",
+   "artistId": "lost-lands-2025:phaseone",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "18:50",
+   "end": "19:20"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:1920:jessica-audiffred",
+   "artistId": "lost-lands-2025:jessica-audiffred",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "19:20",
+   "end": "19:55"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:1955:excision-detox-set",
+   "artistId": "lost-lands-2025:excision-detox-set",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "19:55",
+   "end": "20:30"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:2030:sullivan-king",
+   "artistId": "lost-lands-2025:sullivan-king",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:2115:atliens",
+   "artistId": "lost-lands-2025:atliens",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:2200:dab-the-sky-dabin-x-said-the-sky",
+   "artistId": "lost-lands-2025:dab-the-sky-dabin-x-said-the-sky",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:2315:rated-r",
+   "artistId": "lost-lands-2025:rated-r",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "23:15",
+   "end": "00:10"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:0010:hurtbox",
+   "artistId": "lost-lands-2025:hurtbox",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "00:10",
+   "end": "01:05"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:0105:shiverz",
+   "artistId": "lost-lands-2025:shiverz",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "01:05",
+   "end": "02:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:wompy-woods:0200:nimda",
+   "artistId": "lost-lands-2025:nimda",
+   "day": 3,
+   "stageId": "lost-lands-2025:wompy-woods",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:1415:medicine-place",
+   "artistId": "lost-lands-2025:medicine-place",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "14:15",
+   "end": "15:25"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:1530:wraz",
+   "artistId": "lost-lands-2025:wraz",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:1845:eater",
+   "artistId": "lost-lands-2025:eater",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "18:45",
+   "end": "19:40"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:1940:mythm",
+   "artistId": "lost-lands-2025:mythm",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "19:40",
+   "end": "20:20"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:2020:louiejayxx",
+   "artistId": "lost-lands-2025:louiejayxx",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "20:20",
+   "end": "21:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:2100:space-wizard",
+   "artistId": "lost-lands-2025:space-wizard",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "21:00",
+   "end": "21:40"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:2140:ghengar",
+   "artistId": "lost-lands-2025:ghengar",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "21:40",
+   "end": "22:20"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:2220:saturna",
+   "artistId": "lost-lands-2025:saturna",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "22:20",
+   "end": "23:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:2300:gorillat",
+   "artistId": "lost-lands-2025:gorillat",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:0000:eliminate",
+   "artistId": "lost-lands-2025:eliminate",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "00:00",
+   "end": "00:45"
+  },
+  {
+   "id": "lost-lands-2025:d3:the-crater:0045:surprise-takeovers",
+   "artistId": "lost-lands-2025:surprise-takeovers",
+   "day": 3,
+   "stageId": "lost-lands-2025:the-crater",
+   "start": "00:45",
+   "end": "02:55"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:1600:ryns",
+   "artistId": "lost-lands-2025:ryns",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "16:00",
+   "end": "16:15"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:1845:mashbit",
+   "artistId": "lost-lands-2025:mashbit",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "18:45",
+   "end": "19:40"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:1940:eddie",
+   "artistId": "lost-lands-2025:eddie",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "19:40",
+   "end": "20:20"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:2020:one-true-god",
+   "artistId": "lost-lands-2025:one-true-god",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "20:20",
+   "end": "21:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:2100:bijou",
+   "artistId": "lost-lands-2025:bijou",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "21:00",
+   "end": "21:40"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:2140:badger",
+   "artistId": "lost-lands-2025:badger",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "21:40",
+   "end": "22:20"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:2220:nostalgix",
+   "artistId": "lost-lands-2025:nostalgix",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "22:20",
+   "end": "23:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:2300:acraze",
+   "artistId": "lost-lands-2025:acraze",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:0000:stumpi",
+   "artistId": "lost-lands-2025:stumpi",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:0100:deadroom",
+   "artistId": "lost-lands-2025:deadroom",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:forest:0200:jstjr",
+   "artistId": "lost-lands-2025:jstjr",
+   "day": 3,
+   "stageId": "lost-lands-2025:forest",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:1600:twopercent",
+   "artistId": "lost-lands-2025:twopercent",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "16:00",
+   "end": "16:15"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:1910:twopercent",
+   "artistId": "lost-lands-2025:twopercent",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "19:10",
+   "end": "19:45"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:1945:hexxa",
+   "artistId": "lost-lands-2025:hexxa",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "19:45",
+   "end": "20:15"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:2015:scarexx",
+   "artistId": "lost-lands-2025:scarexx",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "20:15",
+   "end": "20:45"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:2045:vlcn",
+   "artistId": "lost-lands-2025:vlcn",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "20:45",
+   "end": "21:15"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:2115:perry-wayne",
+   "artistId": "lost-lands-2025:perry-wayne",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "21:15",
+   "end": "21:50"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:2150:freaky",
+   "artistId": "lost-lands-2025:freaky",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "21:50",
+   "end": "22:25"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:2225:ruvlo",
+   "artistId": "lost-lands-2025:ruvlo",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "22:25",
+   "end": "23:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:2300:justin-hawkes",
+   "artistId": "lost-lands-2025:justin-hawkes",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:0000:sota",
+   "artistId": "lost-lands-2025:sota",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:0100:liquid-smoak",
+   "artistId": "lost-lands-2025:liquid-smoak",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:subsidia:0200:murdock",
+   "artistId": "lost-lands-2025:murdock",
+   "day": 3,
+   "stageId": "lost-lands-2025:subsidia",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:raptor-alley:2300:yosuf",
+   "artistId": "lost-lands-2025:yosuf",
+   "day": 3,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:raptor-alley:0000:audiofreq",
+   "artistId": "lost-lands-2025:audiofreq",
+   "day": 3,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:raptor-alley:0100:domina",
+   "artistId": "lost-lands-2025:domina",
+   "day": 3,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lost-lands-2025:d3:raptor-alley:0200:excision-presents-production-team-takeover",
+   "artistId": "lost-lands-2025:excision-presents-production-team-takeover",
+   "day": 3,
+   "stageId": "lost-lands-2025:raptor-alley",
+   "start": "02:00",
+   "end": "03:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/lost-lands-2025",
-   "title": "Lost Lands 2025 Lineup - Sep 19 - 21, 2025",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/lostlands25/",
+   "title": "Lost Lands 2025 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-09-21",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "63ea22843501d8ebdbcc3074d3afb7b2413beed30d8efddfd3b787cd1bb158df",
-   "bytes": 2588
+   "sha256": "2d9faadded0bad89ddf565926d96c9ca4ce9a37022d31f476009ba886627d49a",
+   "bytes": 8664
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/lost-lands-2025",
-    "fetchedAt": "2026-11-27",
-    "sha256": "63ea22843501d8ebdbcc3074d3afb7b2413beed30d8efddfd3b787cd1bb158df"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/lostlands25/",
+    "fetchedAt": "2026-12-08",
+    "sha256": "2d9faadded0bad89ddf565926d96c9ca4ce9a37022d31f476009ba886627d49a"
    }
   ]
  }

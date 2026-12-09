@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "Asia/Makassar",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,255 +23,35 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "dwp-2025:garuda-land",
+   "name": "Garuda Land"
+  },
+  {
+   "id": "dwp-2025:neon-jungle",
+   "name": "Neon Jungle"
+  },
+  {
+   "id": "dwp-2025:orbit-360",
+   "name": "Orbit 360"
+  },
+  {
+   "id": "dwp-2025:cosmic-station",
+   "name": "Cosmic Station"
+  },
+  {
+   "id": "dwp-2025:the-darker-side",
+   "name": "The Darker Side"
+  }
+ ],
  "artists": [
   {
-   "id": "dwp-2025:calvin-harris",
-   "name": "Calvin Harris",
-   "key": "calvin-harris",
+   "id": "dwp-2025:ride-misslee",
+   "name": "Ride × Misslee",
+   "key": "ride-misslee",
    "performers": [
-    "calvin-harris"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:hugel",
-   "name": "Hugel",
-   "key": "hugel",
-   "performers": [
-    "hugel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:steve-angello",
-   "name": "Steve Angello",
-   "key": "steve-angello",
-   "performers": [
-    "steve-angello"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:odd-mob",
-   "name": "Odd Mob",
-   "key": "odd-mob",
-   "performers": [
-    "odd-mob"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:space-92",
-   "name": "Space 92",
-   "key": "space-92",
-   "performers": [
-    "space-92"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:b455",
-   "name": "B455",
-   "key": "b455",
-   "performers": [
-    "b455"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:blijbeast",
-   "name": "Blijbeast",
-   "key": "blijbeast",
-   "performers": [
-    "blijbeast"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:brett-allen",
-   "name": "Brett Allen",
-   "key": "brett-allen",
-   "performers": [
-    "brett-allen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:deokeyz",
-   "name": "Deokeyz",
-   "key": "deokeyz",
-   "performers": [
-    "deokeyz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:gil-glaze",
-   "name": "Gil Glaze",
-   "key": "gil-glaze",
-   "performers": [
-    "gil-glaze"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:hbrp",
-   "name": "HBRP",
-   "key": "hbrp",
-   "performers": [
-    "hbrp"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:liquid-silva-x-mukarakat",
-   "name": "Liquid Silva x Mukarakat",
-   "key": "liquid-silva-x-mukarakat",
-   "performers": [
-    "liquid-silva-x-mukarakat"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:nikki-frazetta",
-   "name": "Nikki Frazetta",
-   "key": "nikki-frazetta",
-   "performers": [
-    "nikki-frazetta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:rey-putra",
-   "name": "Rey Putra",
-   "key": "rey-putra",
-   "performers": [
-    "rey-putra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:ride-x-misslee",
-   "name": "Ride x Misslee",
-   "key": "ride-x-misslee",
-   "performers": [
-    "ride-x-misslee"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:sihk-b2b-oschie",
-   "name": "SIHK b2b Oschie",
-   "key": "sihk-b2b-oschie",
-   "performers": [
-    "sihk",
-    "oschie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:sphinix",
-   "name": "Sphinix",
-   "key": "sphinix",
-   "performers": [
-    "sphinix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:tomsky",
-   "name": "Tomsky",
-   "key": "tomsky",
-   "performers": [
-    "tomsky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:moji-b2b-tane",
-   "name": "Moji b2b Tane",
-   "key": "moji-b2b-tane",
-   "performers": [
-    "moji",
-    "tane"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ride-misslee"
    ]
   },
   {
@@ -280,39 +60,160 @@
    "key": "w-w",
    "performers": [
     "w-w"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "dwp-2025:charlotte-de-witte",
-   "name": "Charlotte de Witte",
-   "key": "charlotte-de-witte",
+   "id": "dwp-2025:gil-glaze",
+   "name": "Gil Glaze",
+   "key": "gil-glaze",
    "performers": [
-    "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "gil-glaze"
    ]
   },
   {
-   "id": "dwp-2025:dubvision-b2b-matisse-and-sadko-b2b-third-party",
-   "name": "DubVision b2b Matisse & Sadko b2b Third Party",
-   "key": "dubvision-b2b-matisse-and-sadko-b2b-third-party",
+   "id": "dwp-2025:hugel",
+   "name": "Hugel",
+   "key": "hugel",
    "performers": [
-    "dubvision",
-    "matisse-and-sadko",
-    "third-party"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "hugel"
+   ]
+  },
+  {
+   "id": "dwp-2025:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ]
+  },
+  {
+   "id": "dwp-2025:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ]
+  },
+  {
+   "id": "dwp-2025:rey-putra",
+   "name": "Rey Putra",
+   "key": "rey-putra",
+   "performers": [
+    "rey-putra"
+   ]
+  },
+  {
+   "id": "dwp-2025:hbrp",
+   "name": "HBRP",
+   "key": "hbrp",
+   "performers": [
+    "hbrp"
+   ]
+  },
+  {
+   "id": "dwp-2025:blijbeast",
+   "name": "Blijbeast",
+   "key": "blijbeast",
+   "performers": [
+    "blijbeast"
+   ]
+  },
+  {
+   "id": "dwp-2025:sphinix",
+   "name": "Sphinix",
+   "key": "sphinix",
+   "performers": [
+    "sphinix"
+   ]
+  },
+  {
+   "id": "dwp-2025:brett-allen",
+   "name": "Brett Allen",
+   "key": "brett-allen",
+   "performers": [
+    "brett-allen"
+   ]
+  },
+  {
+   "id": "dwp-2025:odd-mob",
+   "name": "Odd Mob",
+   "key": "odd-mob",
+   "performers": [
+    "odd-mob"
+   ]
+  },
+  {
+   "id": "dwp-2025:space-92",
+   "name": "Space 92",
+   "key": "space-92",
+   "performers": [
+    "space-92"
+   ]
+  },
+  {
+   "id": "dwp-2025:deokeyz",
+   "name": "Deokeyz",
+   "key": "deokeyz",
+   "performers": [
+    "deokeyz"
+   ]
+  },
+  {
+   "id": "dwp-2025:b455",
+   "name": "B455",
+   "key": "b455",
+   "performers": [
+    "b455"
+   ]
+  },
+  {
+   "id": "dwp-2025:liquid-silva-mukarakat",
+   "name": "Liquid Silva × Mukarakat",
+   "key": "liquid-silva-mukarakat",
+   "performers": [
+    "liquid-silva-mukarakat"
+   ]
+  },
+  {
+   "id": "dwp-2025:nikki-frazetta",
+   "name": "Nikki Frazetta",
+   "key": "nikki-frazetta",
+   "performers": [
+    "nikki-frazetta"
+   ]
+  },
+  {
+   "id": "dwp-2025:tomsky",
+   "name": "Tomsky",
+   "key": "tomsky",
+   "performers": [
+    "tomsky"
+   ]
+  },
+  {
+   "id": "dwp-2025:sihk-b2b-oschie",
+   "name": "Sihk B2B Oschie",
+   "key": "sihk-b2b-oschie",
+   "performers": [
+    "sihk",
+    "oschie"
+   ]
+  },
+  {
+   "id": "dwp-2025:moji-b2b-tane",
+   "name": "Moji B2B Tane",
+   "key": "moji-b2b-tane",
+   "performers": [
+    "moji",
+    "tane"
+   ]
+  },
+  {
+   "id": "dwp-2025:xyra",
+   "name": "Xyra",
+   "key": "xyra",
+   "performers": [
+    "xyra"
    ]
   },
   {
@@ -321,50 +222,6 @@
    "key": "dipha-barus",
    "performers": [
     "dipha-barus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:nifra",
-   "name": "Nifra",
-   "key": "nifra",
-   "performers": [
-    "nifra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:paul-van-dyk",
-   "name": "Paul Van Dyk",
-   "key": "paul-van-dyk",
-   "performers": [
-    "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:sander-van-doorn",
-   "name": "Sander van Doorn",
-   "key": "sander-van-doorn",
-   "performers": [
-    "sander-van-doorn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -373,63 +230,32 @@
    "key": "whisnu-santika",
    "performers": [
     "whisnu-santika"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "dwp-2025:broertjes",
-   "name": "Broertjes",
-   "key": "broertjes",
+   "id": "dwp-2025:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
    "performers": [
-    "broertjes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "paul-van-dyk"
    ]
   },
   {
-   "id": "dwp-2025:dj-roots",
-   "name": "DJ Roots",
-   "key": "dj-roots",
+   "id": "dwp-2025:dubvision-b3b-matisse-and-sadko-b3b-third-party",
+   "name": "DubVision B3B Matisse & Sadko B3B Third Party",
+   "key": "dubvision-b3b-matisse-and-sadko-b3b-third-party",
    "performers": [
-    "dj-roots"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dubvision",
+    "matisse-and-sadko",
+    "third-party"
    ]
   },
   {
-   "id": "dwp-2025:dj-ten",
-   "name": "DJ Ten",
-   "key": "dj-ten",
+   "id": "dwp-2025:charlotte-de-witte",
+   "name": "Charlotte de Witte",
+   "key": "charlotte-de-witte",
    "performers": [
-    "dj-ten"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:east-blake-x-robstee",
-   "name": "East Blake x Robstee",
-   "key": "east-blake-x-robstee",
-   "performers": [
-    "east-blake-x-robstee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "charlotte-de-witte"
    ]
   },
   {
@@ -438,50 +264,22 @@
    "key": "evan-virgan",
    "performers": [
     "evan-virgan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "dwp-2025:gish",
-   "name": "Gish",
-   "key": "gish",
+   "id": "dwp-2025:dj-ten",
+   "name": "DJ Ten",
+   "key": "dj-ten",
    "performers": [
-    "gish"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-ten"
    ]
   },
   {
-   "id": "dwp-2025:jabi",
-   "name": "Jabi",
-   "key": "jabi",
+   "id": "dwp-2025:dj-roots",
+   "name": "DJ Roots",
+   "key": "dj-roots",
    "performers": [
-    "jabi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:kimm",
-   "name": "Kimm",
-   "key": "kimm",
-   "performers": [
-    "kimm"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-roots"
    ]
   },
   {
@@ -490,11 +288,46 @@
    "key": "ltn",
    "performers": [
     "ltn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "dwp-2025:nifra",
+   "name": "Nifra",
+   "key": "nifra",
+   "performers": [
+    "nifra"
+   ]
+  },
+  {
+   "id": "dwp-2025:sander-van-doorn",
+   "name": "Sander van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ]
+  },
+  {
+   "id": "dwp-2025:broertjes",
+   "name": "Broertjes",
+   "key": "broertjes",
+   "performers": [
+    "broertjes"
+   ]
+  },
+  {
+   "id": "dwp-2025:gish",
+   "name": "Gish",
+   "key": "gish",
+   "performers": [
+    "gish"
+   ]
+  },
+  {
+   "id": "dwp-2025:jabi",
+   "name": "Jabi",
+   "key": "jabi",
+   "performers": [
+    "jabi"
    ]
   },
   {
@@ -503,11 +336,6 @@
    "key": "rba",
    "performers": [
     "rba"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -516,89 +344,22 @@
    "key": "stan",
    "performers": [
     "stan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "dwp-2025:xyra",
-   "name": "XYRA",
-   "key": "xyra",
+   "id": "dwp-2025:east-blake-robstee",
+   "name": "East Blake × RobStee",
+   "key": "east-blake-robstee",
    "performers": [
-    "xyra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "east-blake-robstee"
    ]
   },
   {
-   "id": "dwp-2025:fisher",
-   "name": "Fisher",
-   "key": "fisher",
+   "id": "dwp-2025:kimm",
+   "name": "Kimm",
+   "key": "kimm",
    "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:sammy-virji",
-   "name": "Sammy Virji",
-   "key": "sammy-virji",
-   "performers": [
-    "sammy-virji"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:skrillex",
-   "name": "Skrillex",
-   "key": "skrillex",
-   "performers": [
-    "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:cyril",
-   "name": "Cyril",
-   "key": "cyril",
-   "performers": [
-    "cyril"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:u-uke-yuk1matsu",
-   "name": "¥ØU$UKE YUK1MATSU",
-   "key": "u-uke-yuk1matsu",
-   "performers": [
-    "u-uke-yuk1matsu"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kimm"
    ]
   },
   {
@@ -607,115 +368,38 @@
    "key": "adnan-veron",
    "performers": [
     "adnan-veron"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "dwp-2025:devarra",
-   "name": "Devarra",
-   "key": "devarra",
+   "id": "dwp-2025:u-uk-uk1mat-u",
+   "name": "¥ØU$UK€ ¥UK1MAT$U",
+   "key": "u-uk-uk1mat-u",
    "performers": [
-    "devarra"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "u-uk-uk1mat-u"
    ]
   },
   {
-   "id": "dwp-2025:flip-farb",
-   "name": "Flip Farb",
-   "key": "flip-farb",
+   "id": "dwp-2025:sammy-virji",
+   "name": "Sammy Virji",
+   "key": "sammy-virji",
    "performers": [
-    "flip-farb"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sammy-virji"
    ]
   },
   {
-   "id": "dwp-2025:fvder",
-   "name": "FVDER",
-   "key": "fvder",
+   "id": "dwp-2025:fisher",
+   "name": "FISHER",
+   "key": "fisher",
    "performers": [
-    "fvder"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "fisher"
    ]
   },
   {
-   "id": "dwp-2025:jayjax",
-   "name": "Jayjax",
-   "key": "jayjax",
+   "id": "dwp-2025:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
    "performers": [
-    "jayjax"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:jody-mhr",
-   "name": "Jody MHR",
-   "key": "jody-mhr",
-   "performers": [
-    "jody-mhr"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:k3nli",
-   "name": "K3NLI",
-   "key": "k3nli",
-   "performers": [
-    "k3nli"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:lukas-and-frank-live-mansa",
-   "name": "Lukas and Frank (LIVE MANSA)",
-   "key": "lukas-and-frank-live-mansa",
-   "performers": [
-    "lukas-and-frank-live-mansa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "dwp-2025:ozan-dede",
-   "name": "Ozan Dede",
-   "key": "ozan-dede",
-   "performers": [
-    "ozan-dede"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "skrillex"
    ]
   },
   {
@@ -724,51 +408,569 @@
    "key": "thincut",
    "performers": [
     "thincut"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "dwp-2025:jody-mhr",
+   "name": "Jody MHR",
+   "key": "jody-mhr",
+   "performers": [
+    "jody-mhr"
+   ]
+  },
+  {
+   "id": "dwp-2025:fvader",
+   "name": "Fvader",
+   "key": "fvader",
+   "performers": [
+    "fvader"
+   ]
+  },
+  {
+   "id": "dwp-2025:cyril",
+   "name": "CYRIL",
+   "key": "cyril",
+   "performers": [
+    "cyril"
+   ]
+  },
+  {
+   "id": "dwp-2025:lukas-and-frank",
+   "name": "Lukas & Frank",
+   "key": "lukas-and-frank",
+   "performers": [
+    "lukas-and-frank"
+   ]
+  },
+  {
+   "id": "dwp-2025:devarra",
+   "name": "Devarra",
+   "key": "devarra",
+   "performers": [
+    "devarra"
+   ]
+  },
+  {
+   "id": "dwp-2025:ozan-dede",
+   "name": "Ozan Dede",
+   "key": "ozan-dede",
+   "performers": [
+    "ozan-dede"
+   ]
+  },
+  {
+   "id": "dwp-2025:flip-farb",
+   "name": "Flip Farb",
+   "key": "flip-farb",
+   "performers": [
+    "flip-farb"
+   ]
+  },
+  {
+   "id": "dwp-2025:jayjax",
+   "name": "Jayjax",
+   "key": "jayjax",
+   "performers": [
+    "jayjax"
+   ]
+  },
+  {
+   "id": "dwp-2025:mansa",
+   "name": "Mansa",
+   "key": "mansa",
+   "performers": [
+    "mansa"
    ]
   },
   {
    "id": "dwp-2025:yaksa-b2b-tjo",
-   "name": "Yaksa b2b TJO",
+   "name": "Yaksa B2B TJO",
    "key": "yaksa-b2b-tjo",
    "performers": [
     "yaksa",
     "tjo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "dwp-2025:k3nji",
+   "name": "K3NJI",
+   "key": "k3nji",
+   "performers": [
+    "k3nji"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "dwp-2025:d1:garuda-land:1835:ride-misslee",
+   "artistId": "dwp-2025:ride-misslee",
+   "day": 1,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "18:35",
+   "end": "19:30"
+  },
+  {
+   "id": "dwp-2025:d1:garuda-land:1930:w-w",
+   "artistId": "dwp-2025:w-w",
+   "day": 1,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "19:30",
+   "end": "20:25"
+  },
+  {
+   "id": "dwp-2025:d1:garuda-land:2025:gil-glaze",
+   "artistId": "dwp-2025:gil-glaze",
+   "day": 1,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "20:25",
+   "end": "21:40"
+  },
+  {
+   "id": "dwp-2025:d1:garuda-land:2140:hugel",
+   "artistId": "dwp-2025:hugel",
+   "day": 1,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "21:40",
+   "end": "23:20"
+  },
+  {
+   "id": "dwp-2025:d1:garuda-land:2345:steve-angello",
+   "artistId": "dwp-2025:steve-angello",
+   "day": 1,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "23:45",
+   "end": "01:30"
+  },
+  {
+   "id": "dwp-2025:d1:garuda-land:0130:calvin-harris",
+   "artistId": "dwp-2025:calvin-harris",
+   "day": 1,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "dwp-2025:d1:neon-jungle:1810:rey-putra",
+   "artistId": "dwp-2025:rey-putra",
+   "day": 1,
+   "stageId": "dwp-2025:neon-jungle",
+   "start": "18:10",
+   "end": "19:00"
+  },
+  {
+   "id": "dwp-2025:d1:neon-jungle:1900:hbrp",
+   "artistId": "dwp-2025:hbrp",
+   "day": 1,
+   "stageId": "dwp-2025:neon-jungle",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "dwp-2025:d1:neon-jungle:1955:blijbeast",
+   "artistId": "dwp-2025:blijbeast",
+   "day": 1,
+   "stageId": "dwp-2025:neon-jungle",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "dwp-2025:d1:neon-jungle:2055:sphinix",
+   "artistId": "dwp-2025:sphinix",
+   "day": 1,
+   "stageId": "dwp-2025:neon-jungle",
+   "start": "20:55",
+   "end": "21:50"
+  },
+  {
+   "id": "dwp-2025:d1:neon-jungle:2150:brett-allen",
+   "artistId": "dwp-2025:brett-allen",
+   "day": 1,
+   "stageId": "dwp-2025:neon-jungle",
+   "start": "21:50",
+   "end": "22:55"
+  },
+  {
+   "id": "dwp-2025:d1:neon-jungle:2255:odd-mob",
+   "artistId": "dwp-2025:odd-mob",
+   "day": 1,
+   "stageId": "dwp-2025:neon-jungle",
+   "start": "22:55",
+   "end": "00:45"
+  },
+  {
+   "id": "dwp-2025:d1:neon-jungle:0045:space-92",
+   "artistId": "dwp-2025:space-92",
+   "day": 1,
+   "stageId": "dwp-2025:neon-jungle",
+   "start": "00:45",
+   "end": "02:15"
+  },
+  {
+   "id": "dwp-2025:d1:orbit-360:1800:deokeyz",
+   "artistId": "dwp-2025:deokeyz",
+   "day": 1,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "18:00",
+   "end": "18:50"
+  },
+  {
+   "id": "dwp-2025:d1:orbit-360:1850:b455",
+   "artistId": "dwp-2025:b455",
+   "day": 1,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "18:50",
+   "end": "19:45"
+  },
+  {
+   "id": "dwp-2025:d1:orbit-360:1945:liquid-silva-mukarakat",
+   "artistId": "dwp-2025:liquid-silva-mukarakat",
+   "day": 1,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "19:45",
+   "end": "20:50"
+  },
+  {
+   "id": "dwp-2025:d1:orbit-360:2050:nikki-frazetta",
+   "artistId": "dwp-2025:nikki-frazetta",
+   "day": 1,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "20:50",
+   "end": "21:40"
+  },
+  {
+   "id": "dwp-2025:d1:orbit-360:2140:tomsky",
+   "artistId": "dwp-2025:tomsky",
+   "day": 1,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "dwp-2025:d1:orbit-360:2240:sihk-b2b-oschie",
+   "artistId": "dwp-2025:sihk-b2b-oschie",
+   "day": 1,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "22:40",
+   "end": "23:45"
+  },
+  {
+   "id": "dwp-2025:d1:orbit-360:2345:moji-b2b-tane",
+   "artistId": "dwp-2025:moji-b2b-tane",
+   "day": 1,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "23:45",
+   "end": "01:15"
+  },
+  {
+   "id": "dwp-2025:d2:garuda-land:1825:xyra",
+   "artistId": "dwp-2025:xyra",
+   "day": 2,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "18:25",
+   "end": "19:30"
+  },
+  {
+   "id": "dwp-2025:d2:garuda-land:1930:dipha-barus",
+   "artistId": "dwp-2025:dipha-barus",
+   "day": 2,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "19:30",
+   "end": "20:35"
+  },
+  {
+   "id": "dwp-2025:d2:garuda-land:2035:whisnu-santika",
+   "artistId": "dwp-2025:whisnu-santika",
+   "day": 2,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "20:35",
+   "end": "21:50"
+  },
+  {
+   "id": "dwp-2025:d2:garuda-land:2150:paul-van-dyk",
+   "artistId": "dwp-2025:paul-van-dyk",
+   "day": 2,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "21:50",
+   "end": "23:30"
+  },
+  {
+   "id": "dwp-2025:d2:garuda-land:2355:dubvision-b3b-matisse-and-sadko-b3b-third-party",
+   "artistId": "dwp-2025:dubvision-b3b-matisse-and-sadko-b3b-third-party",
+   "day": 2,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "23:55",
+   "end": "01:30"
+  },
+  {
+   "id": "dwp-2025:d2:garuda-land:0130:charlotte-de-witte",
+   "artistId": "dwp-2025:charlotte-de-witte",
+   "day": 2,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "dwp-2025:d2:cosmic-station:1800:evan-virgan",
+   "artistId": "dwp-2025:evan-virgan",
+   "day": 2,
+   "stageId": "dwp-2025:cosmic-station",
+   "start": "18:00",
+   "end": "19:10"
+  },
+  {
+   "id": "dwp-2025:d2:cosmic-station:1910:dj-ten",
+   "artistId": "dwp-2025:dj-ten",
+   "day": 2,
+   "stageId": "dwp-2025:cosmic-station",
+   "start": "19:10",
+   "end": "20:25"
+  },
+  {
+   "id": "dwp-2025:d2:cosmic-station:2025:dj-roots",
+   "artistId": "dwp-2025:dj-roots",
+   "day": 2,
+   "stageId": "dwp-2025:cosmic-station",
+   "start": "20:25",
+   "end": "21:40"
+  },
+  {
+   "id": "dwp-2025:d2:cosmic-station:2140:ltn",
+   "artistId": "dwp-2025:ltn",
+   "day": 2,
+   "stageId": "dwp-2025:cosmic-station",
+   "start": "21:40",
+   "end": "22:55"
+  },
+  {
+   "id": "dwp-2025:d2:cosmic-station:2255:nifra",
+   "artistId": "dwp-2025:nifra",
+   "day": 2,
+   "stageId": "dwp-2025:cosmic-station",
+   "start": "22:55",
+   "end": "00:30"
+  },
+  {
+   "id": "dwp-2025:d2:cosmic-station:0030:sander-van-doorn",
+   "artistId": "dwp-2025:sander-van-doorn",
+   "day": 2,
+   "stageId": "dwp-2025:cosmic-station",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "dwp-2025:d2:orbit-360:1840:broertjes",
+   "artistId": "dwp-2025:broertjes",
+   "day": 2,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "18:40",
+   "end": "19:35"
+  },
+  {
+   "id": "dwp-2025:d2:orbit-360:1935:gish",
+   "artistId": "dwp-2025:gish",
+   "day": 2,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "19:35",
+   "end": "20:30"
+  },
+  {
+   "id": "dwp-2025:d2:orbit-360:2030:jabi",
+   "artistId": "dwp-2025:jabi",
+   "day": 2,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "20:30",
+   "end": "21:20"
+  },
+  {
+   "id": "dwp-2025:d2:orbit-360:2120:rba",
+   "artistId": "dwp-2025:rba",
+   "day": 2,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "21:20",
+   "end": "22:10"
+  },
+  {
+   "id": "dwp-2025:d2:orbit-360:2210:stan",
+   "artistId": "dwp-2025:stan",
+   "day": 2,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "22:10",
+   "end": "23:20"
+  },
+  {
+   "id": "dwp-2025:d2:orbit-360:2320:east-blake-robstee",
+   "artistId": "dwp-2025:east-blake-robstee",
+   "day": 2,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "23:20",
+   "end": "00:10"
+  },
+  {
+   "id": "dwp-2025:d2:orbit-360:0010:kimm",
+   "artistId": "dwp-2025:kimm",
+   "day": 2,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "00:10",
+   "end": "01:40"
+  },
+  {
+   "id": "dwp-2025:d3:garuda-land:1830:adnan-veron",
+   "artistId": "dwp-2025:adnan-veron",
+   "day": 3,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "18:30",
+   "end": "19:35"
+  },
+  {
+   "id": "dwp-2025:d3:garuda-land:1935:u-uk-uk1mat-u",
+   "artistId": "dwp-2025:u-uk-uk1mat-u",
+   "day": 3,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "19:35",
+   "end": "21:05"
+  },
+  {
+   "id": "dwp-2025:d3:garuda-land:2105:sammy-virji",
+   "artistId": "dwp-2025:sammy-virji",
+   "day": 3,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "21:05",
+   "end": "22:30"
+  },
+  {
+   "id": "dwp-2025:d3:garuda-land:2250:fisher",
+   "artistId": "dwp-2025:fisher",
+   "day": 3,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "22:50",
+   "end": "00:30"
+  },
+  {
+   "id": "dwp-2025:d3:garuda-land:0030:skrillex",
+   "artistId": "dwp-2025:skrillex",
+   "day": 3,
+   "stageId": "dwp-2025:garuda-land",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "dwp-2025:d3:the-darker-side:1805:thincut",
+   "artistId": "dwp-2025:thincut",
+   "day": 3,
+   "stageId": "dwp-2025:the-darker-side",
+   "start": "18:05",
+   "end": "18:55"
+  },
+  {
+   "id": "dwp-2025:d3:the-darker-side:1855:jody-mhr",
+   "artistId": "dwp-2025:jody-mhr",
+   "day": 3,
+   "stageId": "dwp-2025:the-darker-side",
+   "start": "18:55",
+   "end": "19:45"
+  },
+  {
+   "id": "dwp-2025:d3:the-darker-side:1945:fvader",
+   "artistId": "dwp-2025:fvader",
+   "day": 3,
+   "stageId": "dwp-2025:the-darker-side",
+   "start": "19:45",
+   "end": "20:50"
+  },
+  {
+   "id": "dwp-2025:d3:the-darker-side:2050:cyril",
+   "artistId": "dwp-2025:cyril",
+   "day": 3,
+   "stageId": "dwp-2025:the-darker-side",
+   "start": "20:50",
+   "end": "22:25"
+  },
+  {
+   "id": "dwp-2025:d3:the-darker-side:2225:lukas-and-frank",
+   "artistId": "dwp-2025:lukas-and-frank",
+   "day": 3,
+   "stageId": "dwp-2025:the-darker-side",
+   "start": "22:25",
+   "end": "00:00"
+  },
+  {
+   "id": "dwp-2025:d3:the-darker-side:0000:devarra",
+   "artistId": "dwp-2025:devarra",
+   "day": 3,
+   "stageId": "dwp-2025:the-darker-side",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "dwp-2025:d3:orbit-360:1800:ozan-dede",
+   "artistId": "dwp-2025:ozan-dede",
+   "day": 3,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "18:00",
+   "end": "18:50"
+  },
+  {
+   "id": "dwp-2025:d3:orbit-360:1850:flip-farb",
+   "artistId": "dwp-2025:flip-farb",
+   "day": 3,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "18:50",
+   "end": "19:40"
+  },
+  {
+   "id": "dwp-2025:d3:orbit-360:1940:jayjax",
+   "artistId": "dwp-2025:jayjax",
+   "day": 3,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "19:40",
+   "end": "20:30"
+  },
+  {
+   "id": "dwp-2025:d3:orbit-360:2030:mansa",
+   "artistId": "dwp-2025:mansa",
+   "day": 3,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "20:30",
+   "end": "21:40"
+  },
+  {
+   "id": "dwp-2025:d3:orbit-360:2140:yaksa-b2b-tjo",
+   "artistId": "dwp-2025:yaksa-b2b-tjo",
+   "day": 3,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "21:40",
+   "end": "23:00"
+  },
+  {
+   "id": "dwp-2025:d3:orbit-360:2300:k3nji",
+   "artistId": "dwp-2025:k3nji",
+   "day": 3,
+   "stageId": "dwp-2025:orbit-360",
+   "start": "23:00",
+   "end": "00:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "detik.com",
-   "url": "https://www.detik.com/bali/berita/d-8254757/dwp-2025-di-bali-lineup-jadwal-harga-tiket-dan-cara-membeli",
-   "title": "DWP 2025 di Bali: Lineup, Jadwal, Harga Tiket, dan Cara Membeli",
-   "publisher": "detikBali",
-   "published": "2025-12-12",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/djakarta-warehouse-project-2025",
+   "title": "Djakarta Warehouse Project 2025 Set Times & Lineup — December 12 - 14, 2025 • Humble",
+   "publisher": "Humble (tryhumble.com festival listing)",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "c7e593407301fc2c825769a9cfb66f4850fd3018aee69d1f2a76332ebb1d1c5c",
-   "bytes": 4246
+   "sha256": "83de1d17dab88a61804d1f7f6a9bca2b47d83f9a23cd636c4e6822519cd21057",
+   "bytes": 24075
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.detik.com/bali/berita/d-8254757/dwp-2025-di-bali-lineup-jadwal-harga-tiket-dan-cara-membeli",
-    "fetchedAt": "2026-12-02",
-    "sha256": "c7e593407301fc2c825769a9cfb66f4850fd3018aee69d1f2a76332ebb1d1c5c"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/djakarta-warehouse-project-2025",
+    "fetchedAt": "2026-12-08",
+    "sha256": "83de1d17dab88a61804d1f7f6a9bca2b47d83f9a23cd636c4e6822519cd21057"
    }
   ]
  }

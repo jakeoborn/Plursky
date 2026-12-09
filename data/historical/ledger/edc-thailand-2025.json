@@ -1,25 +1,28 @@
 {
   "id": "edc-thailand-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "everythingbkk.com",
-    "url": "https://everythingbkk.com/event/edc-thailand-2025/",
-    "title": "EDC Thailand 2025 (Phuket, Thailand)",
-    "publisher": "EverythingBKK",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/edcthailand2025/",
+    "title": "EDC Thailand 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-01-13",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "e2504c33056c91e3f58cb440872e4de5a24dae8e79c56dafd8f49f442971cf6d",
-    "bytes": 5212
+    "sha256": "817cb2d70851c7a0d9379cc166786787e817112b883790a9e018a0201b86f118",
+    "bytes": 5880
   },
   "printed": {
-    "days": {
-      "1": "17 January 2025 (Friday)",
-      "2": "18 January 2025 (Saturday)",
-      "3": "19 January 2025 (Sunday)"
-    }
+    "title": "EDC Thailand 2025",
+    "days": [
+      "Friday 17th January",
+      "Saturday 18th January",
+      "Sunday 19th January"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,17 +33,18 @@
     "evidence": "https://edmidentity.com/2025/01/27/edc-thailand-2025-review/",
     "published": "2025-01-27"
   },
-  "note": "A Bangkok events-listing page (no publication date) that prints the festival's day-by-day stage schedule; only the acts, days and stages are kept, not the times, and the listing's spellings (e.g. Hedi Lawden) are kept as printed.",
+  "note": "112 sets on 5 stages incl. Boombox Art Car over all 3 days; last edited 4 days before the festival.",
   "verified": {
-    "billings": 112,
-    "inSourceText": true
+    "billings": 111,
+    "inSourceText": true,
+    "sets": 112
   },
   "stageOrder": [
-    "kineticFIELD",
-    "stereoBLOOM",
-    "circuitGROUNDS",
-    "bionicJUNGLE",
-    "boomboxARTCAR"
+    "Kinetic Field",
+    "Circuit Grounds",
+    "Stereo Bloom",
+    "Bionic Jungle",
+    "Boombox Art Car"
   ],
   "dropped": []
 }

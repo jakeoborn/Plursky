@@ -1,26 +1,28 @@
 {
   "id": "kappa-futurfestival-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "billboard.it",
-    "url": "https://billboard.it/eventi/kappa-futurfestival-2025-line-up-2/2025/02/27180047/",
-    "title": "Kappa FuturFestival 2025: ecco la line up completa",
-    "publisher": "Billboard Italia",
-    "published": "2025-02-27",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/kappafuturfestival2025/",
+    "title": "Kappa Futur Festival 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-08-23",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "985ec2f57e3da42ebdfd2f22b06173105582def0f666ad486cfab484d3741258",
-    "bytes": 2822
+    "sha256": "adf1f262f88d884049d3b0c047a341debe33e53b51a5970e0eddf1a5c656d337",
+    "bytes": 7265
   },
   "printed": {
-    "days": {
-      "1": "Venerdì 4 luglio",
-      "2": "Sabato 5 luglio",
-      "3": "Domenica 6 luglio"
-    }
+    "title": "Kappa Futur Festival 2025",
+    "days": [
+      "Friday 4th July",
+      "Saturday 5th July",
+      "Sunday 6th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,48 @@
     "evidence": "https://www.quotidianopiemontese.it/2025/07/07/kappa-futurfestival-2025-torino-impatto-economico/",
     "published": "2025-07-07"
   },
-  "note": "Billboard Italia article printing the full lineup split by day, as announced on 27 February 2025; later changes are not shown. No stages printed. Two list lines that hold two names each (Inner Lakes, Jowi; Lillouis, Lilly Palmer) are split into separate acts.",
+  "note": "135 sets on 7 stages (Futur, Voyager, Starship, Kosmo, Nova, Solar, Lab) over all 3 days; edited after the festival.",
   "verified": {
-    "billings": 104,
-    "inSourceText": true
+    "billings": 120,
+    "inSourceText": true,
+    "sets": 135
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Futur",
+    "Voyager",
+    "Solar",
+    "Nova",
+    "Kosmo",
+    "Lab",
+    "Starship"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Nova",
+      "start": "22:30",
+      "end": "23:00",
+      "billing": "Changeover",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Nova",
+      "start": "22:30",
+      "end": "23:00",
+      "billing": "Changeover",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Nova",
+      "start": "22:30",
+      "end": "23:00",
+      "billing": "Changeover",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

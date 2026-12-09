@@ -1,24 +1,27 @@
 {
   "id": "das-energi-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/das-energi-2025",
-    "title": "Das Energi 2025 Lineup - Aug 8 - 9, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dasenergi2025/",
+    "title": "Das Energi Festival 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-08-04",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "dd12a4035270c80bed4097740ad1cdf721de4ef5be3d39f9f7dddb3bb3912b28",
-    "bytes": 1163
+    "sha256": "13f8bfb98d5792915e3e154f1032f40364c444a1840cdb3619ba13f17e6c6bb0",
+    "bytes": 4123
   },
   "printed": {
-    "days": {
-      "1": "Aug 8, 2025",
-      "2": "Aug 9, 2025"
-    }
+    "title": "Das Energi Festival 2025",
+    "days": [
+      "Friday 8th August",
+      "Saturday 9th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,16 @@
     "evidence": "https://x96.com/life/caitys-concert-recap-das-energi-2025/",
     "published": "2025-09-23"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "Only Clashfinder found for Das Energi 2025 (Clashfinder list search 'Energi'). 51 sets on 3 stages (Energi Field, Galactic Flats, Synergy Station), Fri 8 and Sat 9 August; last edited 4 days before the festival. 24-hour times; late sets run past midnight under the night's day heading.",
   "verified": {
-    "billings": 56,
-    "inSourceText": true
+    "billings": 48,
+    "inSourceText": true,
+    "sets": 48
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Energi Field",
+    "Galactic Flats",
+    "Synergy Station"
+  ],
   "dropped": []
 }

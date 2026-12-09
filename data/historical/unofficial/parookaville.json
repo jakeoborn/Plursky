@@ -173,7 +173,7 @@
     "year": 2025,
     "timezone": "Europe/Berlin",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-07-18",
@@ -187,7 +187,19 @@
         "2025-07-20",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Wednesday 16th July",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Thursday 17th July",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        }
+      ]
+    }
   },
   "parookaville-2026": {
     "festivalId": "parookaville",

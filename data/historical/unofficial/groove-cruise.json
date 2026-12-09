@@ -408,9 +408,8 @@
     "name": "Groove Cruise Miami 2025",
     "year": 2025,
     "timezone": "America/New_York",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "rolloverHour": 10,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-01-23",
@@ -427,12 +426,69 @@
       [
         "2025-01-26",
         "Sunday"
-      ],
-      [
-        "2025-01-27",
-        "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "ARTIST HOSTED YOGA CASHMALIA",
+        "BINGO LOCO",
+        "BLINDFOLD YOGA ARTIST HOSTED ACTIVITY YOTTO",
+        "BUTI YOGA ARTIST HOSTED ACTIVITY PRETTY PINK",
+        "DRISHTI BEATS YOGA ARTIST HOSTED ACTIVITY ALLEY KAY & ANNICKA",
+        "GROOVY PIRATE PARADE",
+        "REL - RELAX, ENGAGE, LENGTHEN YOGA",
+        "SHIBARI ROPE WORKSHOP JULIAN TIES",
+        "DANCE PARTY",
+        "DOWNTEMPO DANCE PARTY",
+        "FINAL SPIRITUAL WORLD HOUSE DANCE PARTY",
+        "WORLD HOUSE DJ DANCE PARTY"
+      ],
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before.",
+      "sets": [
+        {
+          "day": 1,
+          "stage": "SOLARIUM AFTERHOURS DECK 15",
+          "start": "07:30",
+          "billing": "RANGER TRUCCO SUNRISE MARATHON",
+          "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 2,
+          "stage": "SOLARIUM AFTERHOURS DECK 15",
+          "start": "07:30",
+          "billing": "RANGER TRUCCO SUNRISE MARATHON",
+          "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 2,
+          "stage": "SOLARIUM AFTERHOURS DECK 15",
+          "start": "07:00",
+          "billing": "GENE FARRIS",
+          "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 3,
+          "stage": "SOLARIUM AFTERHOURS DECK 15",
+          "start": "07:00",
+          "billing": "GENE FARRIS",
+          "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 3,
+          "stage": "SOLARIUM AFTERHOURS DECK 15",
+          "start": "07:00",
+          "billing": "DOC BROWN",
+          "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 4,
+          "stage": "SOLARIUM AFTERHOURS DECK 15",
+          "start": "07:00",
+          "billing": "DOC BROWN",
+          "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        }
+      ]
+    }
   },
   "groove-cruise-2026": {
     "festivalId": "groove-cruise",

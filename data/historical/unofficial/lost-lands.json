@@ -5,7 +5,7 @@
     "year": 2025,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-09-19",
@@ -19,7 +19,23 @@
         "2025-09-21",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "9/17/2025",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        },
+        {
+          "heading": "9/18/2025",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        }
+      ],
+      "billings": [
+        "Late-Night Silent Disco"
+      ],
+      "why": "The late-night silent disco is a headphone party, not a billed set."
+    }
   },
   "lost-lands-2024": {
     "festivalId": "lost-lands",

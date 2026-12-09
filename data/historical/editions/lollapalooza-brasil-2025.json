@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Sao_Paulo",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,20 +25,20 @@
  ],
  "stages": [
   {
-   "id": "lollapalooza-brasil-2025:palco-budweiser",
-   "name": "Palco Budweiser"
+   "id": "lollapalooza-brasil-2025:bud",
+   "name": "Bud"
   },
   {
-   "id": "lollapalooza-brasil-2025:palco-samsung-galaxy",
-   "name": "Palco Samsung Galaxy"
+   "id": "lollapalooza-brasil-2025:samsung",
+   "name": "Samsung"
   },
   {
-   "id": "lollapalooza-brasil-2025:palco-mike-s-ice",
-   "name": "Palco Mike’s Ice"
+   "id": "lollapalooza-brasil-2025:alternativo",
+   "name": "Alternativo"
   },
   {
-   "id": "lollapalooza-brasil-2025:palco-perry-s-by-fiat",
-   "name": "Palco Perry’s by Fiat"
+   "id": "lollapalooza-brasil-2025:perry-s",
+   "name": "Perry´s"
   }
  ],
  "artists": [
@@ -48,40 +48,22 @@
    "key": "dead-fish",
    "performers": [
     "dead-fish"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:mc-kako",
-   "name": "Mc Kako",
+   "name": "MC Kako",
    "key": "mc-kako",
    "performers": [
     "mc-kako"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:girl-in-red",
-   "name": "Girl In red",
+   "name": "Girl in Red",
    "key": "girl-in-red",
    "performers": [
     "girl-in-red"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -90,12 +72,6 @@
    "key": "empire-of-the-sun",
    "performers": [
     "empire-of-the-sun"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -104,26 +80,14 @@
    "key": "olivia-rodrigo",
    "performers": [
     "olivia-rodrigo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:juye",
-   "name": "Juyè",
+   "name": "Juye",
    "key": "juye",
    "performers": [
     "juye"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -132,12 +96,6 @@
    "key": "inhaler",
    "performers": [
     "inhaler"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -146,26 +104,14 @@
    "key": "jao",
    "performers": [
     "jao"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:rufus-du-sol",
-   "name": "Rüfüs Du Sol",
+   "name": "Rufus du Sol",
    "key": "rufus-du-sol",
    "performers": [
     "rufus-du-sol"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -174,40 +120,14 @@
    "key": "pluma",
    "performers": [
     "pluma"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:jovem-dionisio",
-   "name": "Jovem Dionísio",
+   "name": "Jovem Dionisio",
    "key": "jovem-dionisio",
    "performers": [
     "jovem-dionisio"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2025:white-denim",
-   "name": "White Denim",
-   "key": "white-denim",
-   "performers": [
-    "white-denim"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
@@ -216,12 +136,14 @@
    "key": "nessa-barrett",
    "performers": [
     "nessa-barrett"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2025:fontaines-dc",
+   "name": "Fontaines DC",
+   "key": "fontaines-dc",
+   "performers": [
+    "fontaines-dc"
    ]
   },
   {
@@ -230,12 +152,6 @@
    "key": "caribou",
    "performers": [
     "caribou"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
@@ -244,12 +160,6 @@
    "key": "paula-chalup",
    "performers": [
     "paula-chalup"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -258,26 +168,14 @@
    "key": "cashu",
    "performers": [
     "cashu"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:l-cio",
-   "name": "L_cio",
+   "name": "L_Cio",
    "key": "l-cio",
    "performers": [
     "l-cio"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -286,12 +184,6 @@
    "key": "blancah",
    "performers": [
     "blancah"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -300,12 +192,6 @@
    "key": "tropkillaz",
    "performers": [
     "tropkillaz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -314,12 +200,6 @@
    "key": "dj-gbr",
    "performers": [
     "dj-gbr"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -328,12 +208,6 @@
    "key": "disco-lines",
    "performers": [
     "disco-lines"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -342,12 +216,6 @@
    "key": "jpegmafia",
    "performers": [
     "jpegmafia"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -356,12 +224,6 @@
    "key": "james-hype",
    "performers": [
     "james-hype"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -370,12 +232,6 @@
    "key": "zudizilla",
    "performers": [
     "zudizilla"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -384,40 +240,22 @@
    "key": "drik-barbosa",
    "performers": [
     "drik-barbosa"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:the-marias",
-   "name": "The Marías",
+   "name": "The Marias",
    "key": "the-marias",
    "performers": [
     "the-marias"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:tate-mcrae",
-   "name": "Tate McRae",
+   "name": "Tate Mcrae",
    "key": "tate-mcrae",
    "performers": [
     "tate-mcrae"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -426,12 +264,6 @@
    "key": "shawn-mendes",
    "performers": [
     "shawn-mendes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -440,12 +272,6 @@
    "key": "picanha-de-chernobill",
    "performers": [
     "picanha-de-chernobill"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -454,12 +280,6 @@
    "key": "kamau",
    "performers": [
     "kamau"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -468,12 +288,6 @@
    "key": "marina-lima",
    "performers": [
     "marina-lima"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -482,12 +296,6 @@
    "key": "benson-boone",
    "performers": [
     "benson-boone"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -496,12 +304,6 @@
    "key": "alanis-morissette",
    "performers": [
     "alanis-morissette"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -510,26 +312,14 @@
    "key": "tagua-tagua",
    "performers": [
     "tagua-tagua"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2025:sophia-chablau",
-   "name": "Sophia Chablau",
-   "key": "sophia-chablau",
+   "id": "lollapalooza-brasil-2025:sophia-chablau-e-uma-enorme-perda-de-tempo",
+   "name": "Sophia Chablau e Uma Enorme Perda de Tempo",
+   "key": "sophia-chablau-e-uma-enorme-perda-de-tempo",
    "performers": [
-    "sophia-chablau"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
+    "sophia-chablau-e-uma-enorme-perda-de-tempo"
    ]
   },
   {
@@ -538,12 +328,6 @@
    "key": "artemas",
    "performers": [
     "artemas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
@@ -552,26 +336,14 @@
    "key": "wave-to-earth",
    "performers": [
     "wave-to-earth"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2025:teddy-swims",
-   "name": "Teddy Swims",
-   "key": "teddy-swims",
+   "id": "lollapalooza-brasil-2025:teddy-swins",
+   "name": "Teddy Swins",
+   "key": "teddy-swins",
    "performers": [
-    "teddy-swims"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
+    "teddy-swins"
    ]
   },
   {
@@ -580,12 +352,6 @@
    "key": "fatsync",
    "performers": [
     "fatsync"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -594,12 +360,6 @@
    "key": "etta",
    "performers": [
     "etta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -608,12 +368,6 @@
    "key": "samhara",
    "performers": [
     "samhara"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -622,12 +376,6 @@
    "key": "barja",
    "performers": [
     "barja"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -636,12 +384,6 @@
    "key": "bruno-martini",
    "performers": [
     "bruno-martini"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -650,12 +392,6 @@
    "key": "zerb",
    "performers": [
     "zerb"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -664,12 +400,6 @@
    "key": "kasablanca",
    "performers": [
     "kasablanca"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -678,12 +408,6 @@
    "key": "san-holo",
    "performers": [
     "san-holo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -692,12 +416,6 @@
    "key": "zedd",
    "performers": [
     "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -706,12 +424,6 @@
    "key": "sofia-freire",
    "performers": [
     "sofia-freire"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -720,12 +432,6 @@
    "key": "terno-rei",
    "performers": [
     "terno-rei"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -734,26 +440,14 @@
    "key": "michael-kiwanuka",
    "performers": [
     "michael-kiwanuka"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:foster-the-people",
-   "name": "Foster The People",
+   "name": "Foster the People",
    "key": "foster-the-people",
    "performers": [
     "foster-the-people"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -762,12 +456,6 @@
    "key": "justin-timberlake",
    "performers": [
     "justin-timberlake"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-budweiser"
-    }
    ]
   },
   {
@@ -776,12 +464,6 @@
    "key": "giovanna-moraes",
    "performers": [
     "giovanna-moraes"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -790,12 +472,6 @@
    "key": "clube-dezenove",
    "performers": [
     "clube-dezenove"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -804,12 +480,6 @@
    "key": "neil-frances",
    "performers": [
     "neil-frances"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -818,12 +488,6 @@
    "key": "parcels",
    "performers": [
     "parcels"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -832,12 +496,6 @@
    "key": "tool",
    "performers": [
     "tool"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-samsung-galaxy"
-    }
    ]
   },
   {
@@ -846,12 +504,6 @@
    "key": "charlotte-matou-um-cara",
    "performers": [
     "charlotte-matou-um-cara"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
@@ -860,12 +512,6 @@
    "key": "marina-peralta",
    "performers": [
     "marina-peralta"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
@@ -874,12 +520,6 @@
    "key": "ca7riel-and-paco-amoroso",
    "performers": [
     "ca7riel-and-paco-amoroso"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
@@ -888,12 +528,6 @@
    "key": "bush",
    "performers": [
     "bush"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
@@ -902,12 +536,6 @@
    "key": "sepultura",
    "performers": [
     "sepultura"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-mike-s-ice"
-    }
    ]
   },
   {
@@ -916,12 +544,6 @@
    "key": "nana-kohat",
    "performers": [
     "nana-kohat"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -930,12 +552,6 @@
    "key": "due",
    "performers": [
     "due"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -944,12 +560,6 @@
    "key": "agazero",
    "performers": [
     "agazero"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -958,12 +568,6 @@
    "key": "any-mello",
    "performers": [
     "any-mello"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -972,12 +576,6 @@
    "key": "ruback",
    "performers": [
     "ruback"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -986,26 +584,14 @@
    "key": "ashibah",
    "performers": [
     "ashibah"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:barry-can-t-swim",
-   "name": "Barry Can’t Swim",
+   "name": "Barry Can´t Swim",
    "key": "barry-can-t-swim",
    "performers": [
     "barry-can-t-swim"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
@@ -1014,52 +600,609 @@
    "key": "blond-ish",
    "performers": [
     "blond-ish"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   },
   {
    "id": "lollapalooza-brasil-2025:charlotte-de-witte",
-   "name": "Charlotte De Witte",
+   "name": "Charlotte de Witte",
    "key": "charlotte-de-witte",
    "performers": [
     "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2025:palco-perry-s-by-fiat"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-brasil-2025:d1:bud:1245:dead-fish",
+   "artistId": "lollapalooza-brasil-2025:dead-fish",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "12:45",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:bud:1445:mc-kako",
+   "artistId": "lollapalooza-brasil-2025:mc-kako",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:bud:1655:girl-in-red",
+   "artistId": "lollapalooza-brasil-2025:girl-in-red",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:bud:1905:empire-of-the-sun",
+   "artistId": "lollapalooza-brasil-2025:empire-of-the-sun",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:bud:2130:olivia-rodrigo",
+   "artistId": "lollapalooza-brasil-2025:olivia-rodrigo",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:samsung:1340:juye",
+   "artistId": "lollapalooza-brasil-2025:juye",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "13:40",
+   "end": "14:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:samsung:1550:inhaler",
+   "artistId": "lollapalooza-brasil-2025:inhaler",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "15:50",
+   "end": "16:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:samsung:1800:jao",
+   "artistId": "lollapalooza-brasil-2025:jao",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:samsung:2010:rufus-du-sol",
+   "artistId": "lollapalooza-brasil-2025:rufus-du-sol",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "20:10",
+   "end": "21:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:alternativo:1245:pluma",
+   "artistId": "lollapalooza-brasil-2025:pluma",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "12:45",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:alternativo:1445:jovem-dionisio",
+   "artistId": "lollapalooza-brasil-2025:jovem-dionisio",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:alternativo:1655:nessa-barrett",
+   "artistId": "lollapalooza-brasil-2025:nessa-barrett",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:alternativo:1905:fontaines-dc",
+   "artistId": "lollapalooza-brasil-2025:fontaines-dc",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:alternativo:2130:caribou",
+   "artistId": "lollapalooza-brasil-2025:caribou",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:1200:paula-chalup",
+   "artistId": "lollapalooza-brasil-2025:paula-chalup",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:1300:cashu",
+   "artistId": "lollapalooza-brasil-2025:cashu",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:1415:l-cio",
+   "artistId": "lollapalooza-brasil-2025:l-cio",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:1530:blancah",
+   "artistId": "lollapalooza-brasil-2025:blancah",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:1645:tropkillaz",
+   "artistId": "lollapalooza-brasil-2025:tropkillaz",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:1800:dj-gbr",
+   "artistId": "lollapalooza-brasil-2025:dj-gbr",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:1915:disco-lines",
+   "artistId": "lollapalooza-brasil-2025:disco-lines",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:2030:jpegmafia",
+   "artistId": "lollapalooza-brasil-2025:jpegmafia",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d1:perry-s:2145:james-hype",
+   "artistId": "lollapalooza-brasil-2025:james-hype",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:bud:1245:zudizilla",
+   "artistId": "lollapalooza-brasil-2025:zudizilla",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "12:45",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:bud:1445:drik-barbosa",
+   "artistId": "lollapalooza-brasil-2025:drik-barbosa",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:bud:1655:the-marias",
+   "artistId": "lollapalooza-brasil-2025:the-marias",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:bud:1905:tate-mcrae",
+   "artistId": "lollapalooza-brasil-2025:tate-mcrae",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:bud:2145:shawn-mendes",
+   "artistId": "lollapalooza-brasil-2025:shawn-mendes",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "21:45",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:samsung:1200:picanha-de-chernobill",
+   "artistId": "lollapalooza-brasil-2025:picanha-de-chernobill",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:samsung:1340:kamau",
+   "artistId": "lollapalooza-brasil-2025:kamau",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "13:40",
+   "end": "14:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:samsung:1550:marina-lima",
+   "artistId": "lollapalooza-brasil-2025:marina-lima",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "15:50",
+   "end": "16:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:samsung:1800:benson-boone",
+   "artistId": "lollapalooza-brasil-2025:benson-boone",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:samsung:2010:alanis-morissette",
+   "artistId": "lollapalooza-brasil-2025:alanis-morissette",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "20:10",
+   "end": "21:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:alternativo:1245:tagua-tagua",
+   "artistId": "lollapalooza-brasil-2025:tagua-tagua",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "12:45",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:alternativo:1445:sophia-chablau-e-uma-enorme-perda-de-tempo",
+   "artistId": "lollapalooza-brasil-2025:sophia-chablau-e-uma-enorme-perda-de-tempo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:alternativo:1655:artemas",
+   "artistId": "lollapalooza-brasil-2025:artemas",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:alternativo:1905:wave-to-earth",
+   "artistId": "lollapalooza-brasil-2025:wave-to-earth",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:alternativo:2145:teddy-swins",
+   "artistId": "lollapalooza-brasil-2025:teddy-swins",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:1200:fatsync",
+   "artistId": "lollapalooza-brasil-2025:fatsync",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:1245:etta",
+   "artistId": "lollapalooza-brasil-2025:etta",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "12:45",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:1400:samhara",
+   "artistId": "lollapalooza-brasil-2025:samhara",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:1515:barja",
+   "artistId": "lollapalooza-brasil-2025:barja",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:1630:bruno-martini",
+   "artistId": "lollapalooza-brasil-2025:bruno-martini",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:1745:zerb",
+   "artistId": "lollapalooza-brasil-2025:zerb",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:1915:kasablanca",
+   "artistId": "lollapalooza-brasil-2025:kasablanca",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:2030:san-holo",
+   "artistId": "lollapalooza-brasil-2025:san-holo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d2:perry-s:2145:zedd",
+   "artistId": "lollapalooza-brasil-2025:zedd",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:bud:1240:sofia-freire",
+   "artistId": "lollapalooza-brasil-2025:sofia-freire",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "12:40",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:bud:1430:terno-rei",
+   "artistId": "lollapalooza-brasil-2025:terno-rei",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:bud:1640:michael-kiwanuka",
+   "artistId": "lollapalooza-brasil-2025:michael-kiwanuka",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "16:40",
+   "end": "17:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:bud:1850:foster-the-people",
+   "artistId": "lollapalooza-brasil-2025:foster-the-people",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:bud:2130:justin-timberlake",
+   "artistId": "lollapalooza-brasil-2025:justin-timberlake",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:bud",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:samsung:1200:giovanna-moraes",
+   "artistId": "lollapalooza-brasil-2025:giovanna-moraes",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:samsung:1330:clube-dezenove",
+   "artistId": "lollapalooza-brasil-2025:clube-dezenove",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "13:30",
+   "end": "14:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:samsung:1535:neil-frances",
+   "artistId": "lollapalooza-brasil-2025:neil-frances",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "15:35",
+   "end": "16:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:samsung:1745:parcels",
+   "artistId": "lollapalooza-brasil-2025:parcels",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:samsung:1955:tool",
+   "artistId": "lollapalooza-brasil-2025:tool",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:samsung",
+   "start": "19:55",
+   "end": "21:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:alternativo:1240:charlotte-matou-um-cara",
+   "artistId": "lollapalooza-brasil-2025:charlotte-matou-um-cara",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "12:40",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:alternativo:1430:marina-peralta",
+   "artistId": "lollapalooza-brasil-2025:marina-peralta",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:alternativo:1640:ca7riel-and-paco-amoroso",
+   "artistId": "lollapalooza-brasil-2025:ca7riel-and-paco-amoroso",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "16:40",
+   "end": "17:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:alternativo:1850:bush",
+   "artistId": "lollapalooza-brasil-2025:bush",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:alternativo:2130:sepultura",
+   "artistId": "lollapalooza-brasil-2025:sepultura",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:alternativo",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:1200:nana-kohat",
+   "artistId": "lollapalooza-brasil-2025:nana-kohat",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:1300:due",
+   "artistId": "lollapalooza-brasil-2025:due",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:1400:agazero",
+   "artistId": "lollapalooza-brasil-2025:agazero",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:1515:any-mello",
+   "artistId": "lollapalooza-brasil-2025:any-mello",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:1630:ruback",
+   "artistId": "lollapalooza-brasil-2025:ruback",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:1745:ashibah",
+   "artistId": "lollapalooza-brasil-2025:ashibah",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:1915:barry-can-t-swim",
+   "artistId": "lollapalooza-brasil-2025:barry-can-t-swim",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:2030:blond-ish",
+   "artistId": "lollapalooza-brasil-2025:blond-ish",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2025:d3:perry-s:2145:charlotte-de-witte",
+   "artistId": "lollapalooza-brasil-2025:charlotte-de-witte",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2025:perry-s",
+   "start": "21:45",
+   "end": "22:45"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "g1.globo.com",
-   "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2025/noticia/2025/03/21/lollapalooza-2025-horarios-dos-shows-do-festival-e-line-up-completo.ghtml",
-   "title": "Lollapalooza 2025: horários dos shows do festival e line-up completo",
-   "publisher": "g1",
-   "published": "2025-03-21",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/lollabr/",
+   "title": "Lollapalooza Brasil 2025 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-02-04",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "9aadbdafcd511b9ea823fbc60937893ff93c041cd96fd6bfbb19bab8a287b6f2",
-   "bytes": 4380
+   "sha256": "bf26c4c50ea70073899afa9ad3de848e50e4cdbbdc225e0d8d9f9589f8a76247",
+   "bytes": 4848
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2025/noticia/2025/03/21/lollapalooza-2025-horarios-dos-shows-do-festival-e-line-up-completo.ghtml",
-    "fetchedAt": "2026-12-02",
-    "sha256": "9aadbdafcd511b9ea823fbc60937893ff93c041cd96fd6bfbb19bab8a287b6f2"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/lollabr/",
+    "fetchedAt": "2026-12-08",
+    "sha256": "bf26c4c50ea70073899afa9ad3de848e50e4cdbbdc225e0d8d9f9589f8a76247"
    }
   ]
  }

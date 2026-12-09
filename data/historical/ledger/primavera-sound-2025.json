@@ -1,26 +1,32 @@
 {
   "id": "primavera-sound-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/Primavera_Sound_2025",
-    "title": "Primavera Sound 2025",
-    "publisher": "Wikipedia",
-    "published": "2026-11-04",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/psb2025/",
+    "title": "Primavera Sound Barcelona 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-06-10",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c972b7ab7c3ca53bc66c5b58bd6299d175e1f1848b3fb8681ea1e5e87262ba88",
-    "bytes": 5459
+    "sha256": "72e1e5a1e19b2137e7070da0f2e8c490e8d3aa38a95f05f7ea36f94302105c5b",
+    "bytes": 13290
   },
   "printed": {
-    "days": {
-      "1": "Thursday, 5 June 2025",
-      "2": "Friday, 6 June 2025",
-      "3": "Saturday, 7 June 2025"
-    }
+    "title": "Primavera Sound Barcelona 2025",
+    "days": [
+      "Wednesday 4th June",
+      "Sunday 8th June",
+      "Thursday 5th June",
+      "Friday 6th June",
+      "Saturday 7th June",
+      "Monday 2nd June",
+      "Tuesday 3rd June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,26 +37,640 @@
     "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound_2025&oldid=1383700487",
     "published": "2026-11-04T06:43:23Z rev 1383700487"
   },
-  "note": "The article's Line-up section, by stage and day, as revised on 4 November 2026 (it shows Wolf Alice replacing Clairo). Its tables print each stage's acts in one cell with no separators; the split between names follows the festival's published timetable as listed on loop.fm. The Sala Apollo and Paral·lel 62 city-venue shows and the Primavera a la Ciutat programme are left out.",
+  "note": "309 sets on 24 stage headings, Mon 2 - Sun 8 Jun; Parc del Forum days Thu 5 (79), Fri 6 (80), Sat 7 (74); other days and several headings are city venues (Apolo, Paral-lel 62, LAUT, Razzmatazz, La Nau, CCCB) outside the edition dates. Edit date 2025-06-10 is after the festival. Other versions seen: https://clashfinder.com/m/ps25/ (city/club shows only); /m/primaveraporto25/ and /m/primaverasound2025porto/ are the Porto festival.",
+  "excluded": [
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Parc Del Fórum - Opening Day",
+      "start": "17:35",
+      "end": "18:10",
+      "billing": "Llum",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Parc Del Fórum - Opening Day",
+      "start": "18:40",
+      "end": "19:40",
+      "billing": "Hinds",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Parc Del Fórum - Opening Day",
+      "start": "20:10",
+      "end": "21:10",
+      "billing": "La Casa Azul",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Parc Del Fórum - Opening Day",
+      "start": "21:45",
+      "end": "23:00",
+      "billing": "Caribou",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Sala Apolo",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Nathan Shepherd",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Sala Apolo",
+      "start": "00:15",
+      "end": "01:05",
+      "billing": "Fcukers",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Sala Apolo",
+      "start": "01:05",
+      "end": "03:00",
+      "billing": "Kelly Lee Owens DJ set",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Sala Apolo",
+      "start": "03:00",
+      "end": "06:00",
+      "billing": "Dave P.",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "La [2] Apolo",
+      "start": "22:00",
+      "end": "22:55",
+      "billing": "Boris Bidjan Saberi",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "La [2] Apolo",
+      "start": "23:15",
+      "end": "00:00",
+      "billing": "Jawnino",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "La [2] Apolo",
+      "start": "00:15",
+      "end": "00:55",
+      "billing": "Tommy Wright III",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "La [2] Apolo",
+      "start": "01:20",
+      "end": "02:20",
+      "billing": "AKA HEX",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "La [2] Apolo",
+      "start": "02:40",
+      "end": "04:10",
+      "billing": "Frost Children (DJs)",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "LAUT",
+      "start": "22:00",
+      "end": "23:30",
+      "billing": "Mohama Saz",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "LAUT",
+      "start": "23:50",
+      "end": "01:20",
+      "billing": "Soul Jazz Records Sound System (DJs)",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Enfants",
+      "start": "23:00",
+      "end": "05:00",
+      "billing": "Young Recordings label party",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "Razzmatazz",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "Beach House",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "13:30",
+      "end": "14:00",
+      "billing": "OSKA",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "14:20",
+      "end": "14:50",
+      "billing": "L E M F R E C K",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "15:10",
+      "end": "15:40",
+      "billing": "Francis of Delirium",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "MĖLYNA",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "16:50",
+      "end": "17:20",
+      "billing": "Hypnosis Therapy",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "17:40",
+      "end": "18:10",
+      "billing": "JENYS",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "18:30",
+      "end": "19:00",
+      "billing": "GUINEU",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "19:20",
+      "end": "19:50",
+      "billing": "okdw",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "20:10",
+      "end": "20:40",
+      "billing": "Remei de Ca la Fresca",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 4th June",
+      "stage": "CCCB",
+      "start": "21:00",
+      "end": "21:30",
+      "billing": "xicu",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Primavera Bits x NITSA",
+      "start": "15:00",
+      "end": "16:30",
+      "billing": "Ona",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Primavera Bits x NITSA",
+      "start": "16:30",
+      "end": "18:00",
+      "billing": "Bunt",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Primavera Bits x NITSA",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Carlita",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Primavera Bits x NITSA",
+      "start": "19:00",
+      "end": "21:30",
+      "billing": "Michael Bibi",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Primavera Bits x NITSA",
+      "start": "21:30",
+      "end": "23:00",
+      "billing": "Paul Kalkbrenner",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Sala Apolo",
+      "start": "20:00",
+      "end": "20:40",
+      "billing": "Eterna",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Sala Apolo",
+      "start": "21:10",
+      "end": "22:00",
+      "billing": "Jane Remover",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Sala Apolo",
+      "start": "22:30",
+      "end": "23:25",
+      "billing": "Kneecap",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Sala Apolo",
+      "start": "00:05",
+      "end": "00:55",
+      "billing": "Machine Girl",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Sala Apolo",
+      "start": "01:25",
+      "end": "03:55",
+      "billing": "Dave P.",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "La [2] Apolo",
+      "start": "21:00",
+      "end": "21:40",
+      "billing": "Sal Del Coche",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "La [2] Apolo",
+      "start": "22:05",
+      "end": "22:50",
+      "billing": "Horsegirl",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "La [2] Apolo",
+      "start": "23:20",
+      "end": "00:10",
+      "billing": "Los Campesinos!",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "La [2] Apolo",
+      "start": "00:40",
+      "end": "01:30",
+      "billing": "Dehd",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "La [2] Apolo",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Chat Pile",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Paral·lel 62",
+      "start": "20:30",
+      "end": "21:05",
+      "billing": "Comic Sans",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Paral·lel 62",
+      "start": "21:35",
+      "end": "22:20",
+      "billing": "Cap'n Jazz",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Paral·lel 62",
+      "start": "22:45",
+      "end": "23:40",
+      "billing": "Kim Deal",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "Paral·lel 62",
+      "start": "00:15",
+      "end": "01:15",
+      "billing": "The Jesus Lizard",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "LAUT",
+      "start": "20:00",
+      "end": "20:50",
+      "billing": "Finale",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "LAUT",
+      "start": "21:20",
+      "end": "22:10",
+      "billing": "Belen Natali",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "La Nau",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Momma",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Sunday 8th June",
+      "stage": "La Nau",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Sailor Honeymoon",
+      "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "Sala Apolo",
+      "start": "19:00",
+      "end": "19:35",
+      "billing": "Maig",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "Sala Apolo",
+      "start": "20:00",
+      "end": "20:40",
+      "billing": "Casero",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "Sala Apolo",
+      "start": "21:10",
+      "end": "21:55",
+      "billing": "Luvcat",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "Sala Apolo",
+      "start": "22:30",
+      "end": "23:30",
+      "billing": "Yseult",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "La [2] Apolo",
+      "start": "20:45",
+      "end": "21:35",
+      "billing": "Nadah El Shazly",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "La [2] Apolo",
+      "start": "22:05",
+      "end": "23:05",
+      "billing": "Seefeel",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "Paral·lel 62",
+      "start": "20:00",
+      "end": "20:45",
+      "billing": "Real Farmer",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "Paral·lel 62",
+      "start": "21:15",
+      "end": "22:05",
+      "billing": "Warmduscher",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "Paral·lel 62",
+      "start": "22:35",
+      "end": "23:35",
+      "billing": "Peter Doherty",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "LAUT",
+      "start": "20:00",
+      "end": "20:45",
+      "billing": "damoridemort",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "LAUT",
+      "start": "21:15",
+      "end": "21:55",
+      "billing": "Tristwch Y Fenywod",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "La Nau",
+      "start": "20:00",
+      "end": "20:45",
+      "billing": "Dummy",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Monday 2nd June",
+      "stage": "La Nau",
+      "start": "21:15",
+      "end": "22:05",
+      "billing": "underscores",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "Sala Apolo",
+      "start": "19:00",
+      "end": "19:30",
+      "billing": "Huir",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "Sala Apolo",
+      "start": "20:00",
+      "end": "20:40",
+      "billing": "Christopher Owens",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "Sala Apolo",
+      "start": "21:10",
+      "end": "22:00",
+      "billing": "Youth Lagoon",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "Sala Apolo",
+      "start": "22:30",
+      "end": "23:20",
+      "billing": "Nilufer Yanya",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "La [2] Apolo",
+      "start": "20:00",
+      "end": "20:40",
+      "billing": "Pipiolas",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "La [2] Apolo",
+      "start": "21:10",
+      "end": "22:00",
+      "billing": "Lambrini Girls",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "La [2] Apolo",
+      "start": "22:30",
+      "end": "23:20",
+      "billing": "Allie X",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "Paral·lel 62",
+      "start": "19:00",
+      "end": "19:40",
+      "billing": "Cushla",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "Paral·lel 62",
+      "start": "20:00",
+      "end": "20:50",
+      "billing": "Ganavya",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "Paral·lel 62",
+      "start": "21:20",
+      "end": "22:10",
+      "billing": "Waclaw Zimpel & Saagra",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "Paral·lel 62",
+      "start": "22:40",
+      "end": "23:40",
+      "billing": "Tinariwen",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "LAUT",
+      "start": "20:00",
+      "end": "20:40",
+      "billing": "Good Looks",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    },
+    {
+      "day": "Tuesday 3rd June",
+      "stage": "LAUT",
+      "start": "21:10",
+      "end": "21:50",
+      "billing": "Big Special",
+      "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+    }
+  ],
   "verified": {
-    "billings": 204,
-    "inSourceText": true
+    "billings": 225,
+    "inSourceText": true,
+    "sets": 233
   },
   "stageOrder": [
     "Estrella Damm",
     "Revolut",
+    "Plenitude by Nitsa",
     "Amazon Music",
     "Cupra",
+    "Pulse by Cupra",
     "Schwarzkopf",
     "Trainline",
-    "The Levi's Warehouse",
-    "Plenitude by Nitsa",
-    "Cupra Pulse",
-    "Aperol Island of Joy",
-    "Barcelona Sona by Estrella Damm",
     "Revolut Club",
-    "The 501 Club",
-    "The Levi's Plaza"
+    "Levi's Warehouse",
+    "Levi's 501 Plaza",
+    "Levi's 501 Club",
+    "Aperol Island of Joy",
+    "Barcelona Sona",
+    "Paral·lel 62",
+    "CCCB",
+    "Sala Apolo"
   ],
   "dropped": []
 }

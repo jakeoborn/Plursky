@@ -127,8 +127,19 @@ function readDayHeading(h) {
   if (word && mon < 0) return null;
   return { wd: m[1].toLowerCase(), dom: +m[3], mon, year: m[5] ? +m[5] : null };
 }
-const isDayHeading = h => !!readDayHeading(h);
+// Some views print the date alone, month first ("9/19/2025") or day first
+// ("28/3/2025", "24/5/25"): it names a day only when exactly one of the two
+// readings is one of the edition's dates.
+const NUM_HEADING = /^(\d{1,2})\/(\d{1,2})\/(\d{2}|\d{4})$/;
+const isDayHeading = h => !!readDayHeading(h) || NUM_HEADING.test(h.replace(ZW, "").trim());
 export function clashfinderDay(heading, dates) {
+  const n = NUM_HEADING.exec(heading.replace(ZW, "").trim());
+  if (n) {
+    const y = n[3].length === 2 ? `20${n[3]}` : n[3];
+    const iso = (m, d) => `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    const hits = [...new Set([dates.indexOf(iso(n[1], n[2])), dates.indexOf(iso(n[2], n[1]))])].filter(i => i >= 0);
+    return hits.length === 1 ? hits[0] + 1 : null;
+  }
   const r = readDayHeading(heading);
   if (!r) return null;
   const hits = dates.map((d, i) => [new Date(d + "T12:00:00Z"), i]).filter(([t]) => t.getUTCDate() === r.dom && (r.mon < 0 || t.getUTCMonth() === r.mon) && (!r.year || t.getUTCFullYear() === r.year) && WEEKDAYS[t.getUTCDay()] === r.wd);

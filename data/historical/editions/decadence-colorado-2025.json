@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,45 +18,23 @@
    "label": "Wednesday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "decadence-colorado-2025:mainframe",
+   "name": "Mainframe"
+  },
+  {
+   "id": "decadence-colorado-2025:motherboard",
+   "name": "Motherboard"
+  }
+ ],
  "artists": [
   {
-   "id": "decadence-colorado-2025:disco-lines",
-   "name": "Disco Lines",
-   "key": "disco-lines",
+   "id": "decadence-colorado-2025:mport",
+   "name": "Mport",
+   "key": "mport",
    "performers": [
-    "disco-lines"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:dr-fresch",
-   "name": "Dr Fresch",
-   "key": "dr-fresch",
-   "performers": [
-    "dr-fresch"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:knock2",
-   "name": "Knock2",
-   "key": "knock2",
-   "performers": [
-    "knock2"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "mport"
    ]
   },
   {
@@ -65,76 +43,6 @@
    "key": "level-up",
    "performers": [
     "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:loud-luxury",
-   "name": "Loud Luxury",
-   "key": "loud-luxury",
-   "performers": [
-    "loud-luxury"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:mike-posner",
-   "name": "Mike Posner",
-   "key": "mike-posner",
-   "performers": [
-    "mike-posner"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
-   "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:subtronics",
-   "name": "Subtronics",
-   "key": "subtronics",
-   "performers": [
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:tape-b",
-   "name": "Tape B",
-   "key": "tape-b",
-   "performers": [
-    "tape-b"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -143,11 +51,22 @@
    "key": "troyboi",
    "performers": [
     "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:tape-b",
+   "name": "Tape B",
+   "key": "tape-b",
+   "performers": [
+    "tape-b"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
    ]
   },
   {
@@ -156,66 +75,88 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "decadence-colorado-2025:zeds-dead-b3b-subtronics-b3b-tape-b",
-   "name": "Zeds Dead b3b Subtronics b3b Tape B",
+   "name": "Zeds Dead B3B Subtronics B3B Tape B",
    "key": "zeds-dead-b3b-subtronics-b3b-tape-b",
    "performers": [
     "zeds-dead",
     "subtronics",
     "tape-b"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2025:fisher",
-   "name": "FISHER",
-   "key": "fisher",
+   "id": "decadence-colorado-2025:faybl",
+   "name": "Faybl",
+   "key": "faybl",
    "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "faybl"
    ]
   },
   {
-   "id": "decadence-colorado-2025:gareth-emery",
-   "name": "Gareth Emery",
-   "key": "gareth-emery",
+   "id": "decadence-colorado-2025:knock2",
+   "name": "Knock2",
+   "key": "knock2",
    "performers": [
-    "gareth-emery"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "knock2"
    ]
   },
   {
-   "id": "decadence-colorado-2025:illenium-b2b-excision",
-   "name": "ILLENIUM b2b Excision",
-   "key": "illenium-b2b-excision",
+   "id": "decadence-colorado-2025:dr-fresch",
+   "name": "Dr. Fresch",
+   "key": "dr-fresch",
    "performers": [
-    "illenium",
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dr-fresch"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:mike-posner",
+   "name": "Mike Posner",
+   "key": "mike-posner",
+   "performers": [
+    "mike-posner"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:brondo",
+   "name": "Brondo",
+   "key": "brondo",
+   "performers": [
+    "brondo"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:arius",
+   "name": "Arius",
+   "key": "arius",
+   "performers": [
+    "arius"
    ]
   },
   {
@@ -224,63 +165,6 @@
    "key": "jade-cicada",
    "performers": [
     "jade-cicada"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:louis-the-child",
-   "name": "Louis The Child",
-   "key": "louis-the-child",
-   "performers": [
-    "louis-the-child"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:netsky",
-   "name": "Netsky",
-   "key": "netsky",
-   "performers": [
-    "netsky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2025:of-the-trees",
-   "name": "Of The Trees",
-   "key": "of-the-trees",
-   "performers": [
-    "of-the-trees"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -289,50 +173,337 @@
    "key": "wooli",
    "performers": [
     "wooli"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:illenium-b2b-excision",
+   "name": "ILLENIUM B2B Excision",
+   "key": "illenium-b2b-excision",
+   "performers": [
+    "illenium",
+    "excision"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:ecotek",
+   "name": "Ecotek",
+   "key": "ecotek",
+   "performers": [
+    "ecotek"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:fisher",
+   "name": "FISHER",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:james-egbert",
+   "name": "James Egbert",
+   "key": "james-egbert",
+   "performers": [
+    "james-egbert"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
    ]
   },
   {
    "id": "decadence-colorado-2025:zedd",
-   "name": "ZEDD",
+   "name": "Zedd",
    "key": "zedd",
    "performers": [
     "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2025:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-colorado-2025:d1:mainframe:1830:mport",
+   "artistId": "decadence-colorado-2025:mport",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "18:30",
+   "end": "19:35"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:mainframe:1935:level-up",
+   "artistId": "decadence-colorado-2025:level-up",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "19:35",
+   "end": "20:35"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:mainframe:2035:troyboi",
+   "artistId": "decadence-colorado-2025:troyboi",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "20:35",
+   "end": "21:35"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:mainframe:2140:tape-b",
+   "artistId": "decadence-colorado-2025:tape-b",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:mainframe:2245:subtronics",
+   "artistId": "decadence-colorado-2025:subtronics",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:mainframe:2355:zeds-dead",
+   "artistId": "decadence-colorado-2025:zeds-dead",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "23:55",
+   "end": "00:55"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:mainframe:0100:zeds-dead-b3b-subtronics-b3b-tape-b",
+   "artistId": "decadence-colorado-2025:zeds-dead-b3b-subtronics-b3b-tape-b",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:motherboard:1830:faybl",
+   "artistId": "decadence-colorado-2025:faybl",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "18:30",
+   "end": "19:25"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:motherboard:1930:knock2",
+   "artistId": "decadence-colorado-2025:knock2",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:motherboard:2035:dr-fresch",
+   "artistId": "decadence-colorado-2025:dr-fresch",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "20:35",
+   "end": "21:35"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:motherboard:2145:mike-posner",
+   "artistId": "decadence-colorado-2025:mike-posner",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:motherboard:2250:disco-lines",
+   "artistId": "decadence-colorado-2025:disco-lines",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:motherboard:2355:loud-luxury",
+   "artistId": "decadence-colorado-2025:loud-luxury",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "23:55",
+   "end": "00:55"
+  },
+  {
+   "id": "decadence-colorado-2025:d1:motherboard:0100:steve-aoki",
+   "artistId": "decadence-colorado-2025:steve-aoki",
+   "day": 1,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:mainframe:1830:brondo",
+   "artistId": "decadence-colorado-2025:brondo",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "18:30",
+   "end": "19:35"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:mainframe:1940:arius",
+   "artistId": "decadence-colorado-2025:arius",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "19:40",
+   "end": "20:10"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:mainframe:2015:jade-cicada",
+   "artistId": "decadence-colorado-2025:jade-cicada",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:mainframe:2120:wooli",
+   "artistId": "decadence-colorado-2025:wooli",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "21:20",
+   "end": "22:20"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:mainframe:2220:netsky",
+   "artistId": "decadence-colorado-2025:netsky",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "22:20",
+   "end": "23:20"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:mainframe:2325:illenium-b2b-excision",
+   "artistId": "decadence-colorado-2025:illenium-b2b-excision",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "23:25",
+   "end": "00:40"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:mainframe:0045:of-the-trees",
+   "artistId": "decadence-colorado-2025:of-the-trees",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:mainframe",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:motherboard:1830:ecotek",
+   "artistId": "decadence-colorado-2025:ecotek",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "18:30",
+   "end": "19:25"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:motherboard:1930:fisher",
+   "artistId": "decadence-colorado-2025:fisher",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:motherboard:2030:james-egbert",
+   "artistId": "decadence-colorado-2025:james-egbert",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:motherboard:2115:gareth-emery",
+   "artistId": "decadence-colorado-2025:gareth-emery",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:motherboard:2220:louis-the-child",
+   "artistId": "decadence-colorado-2025:louis-the-child",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "22:20",
+   "end": "23:20"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:motherboard:2325:zedd",
+   "artistId": "decadence-colorado-2025:zedd",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "23:25",
+   "end": "00:40"
+  },
+  {
+   "id": "decadence-colorado-2025:d2:motherboard:0045:kaskade",
+   "artistId": "decadence-colorado-2025:kaskade",
+   "day": 2,
+   "stageId": "decadence-colorado-2025:motherboard",
+   "start": "00:45",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "303magazine.com",
-   "url": "https://303magazine.com/2025/11/illenium-b2b-excision-fisher-disco-lines-and-more-at-decadence-nye/",
-   "title": "Illenium b2b Excision, Fisher, Disco Lines, and more at DECADENCE NYE",
-   "publisher": "303 Magazine",
-   "published": "2025-11-03",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/decadence-co-2025",
+   "title": "Decadence Colorado 2025 Set Times & Lineup — December 30 - 31, 2025 • Humble",
+   "publisher": "Humble (tryhumble.com festival listing)",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "25c87f3cfd168a3d52311057c2fc9294ad05382cf4db9f00a1a7dd0ce9f7b36c",
-   "bytes": 1036
+   "sha256": "06fc6d4a75af3ff4ce1ff4778f1c43d3f2e5666b7d57dd175d79b822d1ce3a63",
+   "bytes": 21542
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://303magazine.com/2025/11/illenium-b2b-excision-fisher-disco-lines-and-more-at-decadence-nye/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "25c87f3cfd168a3d52311057c2fc9294ad05382cf4db9f00a1a7dd0ce9f7b36c"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/decadence-co-2025",
+    "fetchedAt": "2026-12-08",
+    "sha256": "06fc6d4a75af3ff4ce1ff4778f1c43d3f2e5666b7d57dd175d79b822d1ce3a63"
    }
   ]
  }

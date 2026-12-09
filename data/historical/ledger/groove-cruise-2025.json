@@ -1,22 +1,29 @@
 {
   "id": "groove-cruise-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "thatdrop.com",
-    "url": "https://thatdrop.com/groove-cruise-miami-unveils-2025-lineup/",
-    "title": "Groove Cruise Miami Unveils 2025 Lineup",
-    "publisher": "That Drop",
-    "published": "2024-04-10",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "5df62eb1ab0b8e16be6e39694c5685dba4895a249d923e2aa28cb50861d2090e",
-    "bytes": 4000
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/gc2025/",
+    "title": "Groove Cruise 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-01-17",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "1e952ad5be805b4c221ab02dde4d13e33a160ff2282d8172c166603bbb04141c",
+    "bytes": 15733
   },
   "printed": {
-    "days": null
+    "title": "Groove Cruise 2025",
+    "days": [
+      "Thursday 23rd January",
+      "Friday 24th January",
+      "Saturday 25th January",
+      "Sunday 26th January"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +34,295 @@
     "evidence": "https://edmidentity.com/2025/02/06/groove-cruise-miami-2025-review/",
     "published": "2025-02-06"
   },
-  "note": "Lineup announcement of April 2024 naming the acts in running text, with no days; the organizers speak of nearly 100 acts, so this is a partial list. Nilsix (Ørjan Nilsen and Mark Sixma's joint project) is kept beside both solo names, as the article bills all three. Adam Scott is named as host of a takeover. Label takeovers are not counted as acts. Saved text trimmed of site navigation and the later travel and charity paragraphs.",
-  "verified": {
-    "billings": 52,
-    "inSourceText": true
+  "note": "Only Groove Cruise 2025 Clashfinder found (list search 'Groove Cruise'). About 396 entries on 16 ship venues (decks, pools, theaters, terminal), Thu 23 to Sun 26 January; the cruise returned to port Mon 27 January, which has no sets in the grid. Last edited 6 days before sailing. Some entries print a start time only (e.g. sunset sets) and the grid includes non-music items such as comedy shows.",
+  "emptyDays": [
+    "2025-01-27"
+  ],
+  "spellings": {
+    "BUNT.": "BUNT"
   },
-  "stageOrder": [],
-  "dropped": []
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "DANCE PARTY",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 1,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "07:30",
+      "end": "12:00",
+      "billing": "RANGER TRUCCO SUNRISE MARATHON",
+      "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 2,
+      "stage": "AMBER THEATER DECK 4 &5",
+      "start": "17:00",
+      "end": "20:00",
+      "billing": "BINGO LOCO",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 2,
+      "stage": "ROYAL PROMENADE DECK 5",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "GROOVY PIRATE PARADE",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 2,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "07:30",
+      "end": "12:00",
+      "billing": "RANGER TRUCCO SUNRISE MARATHON",
+      "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 2,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "ARTIST HOSTED YOGA CASHMALIA",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 2,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "SHIBARI ROPE WORKSHOP JULIAN TIES",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 2,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "15:30",
+      "end": "16:00",
+      "billing": "REL - RELAX, ENGAGE, LENGTHEN YOGA",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 2,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "BUTI YOGA ARTIST HOSTED ACTIVITY PRETTY PINK",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 2,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "WORLD HOUSE DJ DANCE PARTY",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 2,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "07:00",
+      "end": "12:00",
+      "billing": "GENE FARRIS",
+      "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 3,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "07:00",
+      "end": "12:00",
+      "billing": "GENE FARRIS",
+      "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 3,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "14:30",
+      "end": "16:00",
+      "billing": "SHIBARI ROPE WORKSHOP JULIAN TIES",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 3,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "DOWNTEMPO DANCE PARTY",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 3,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "07:00",
+      "end": "12:00",
+      "billing": "DOC BROWN",
+      "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 4,
+      "stage": "AMBER THEATER DECK 4 &5",
+      "start": "14:00",
+      "end": "17:00",
+      "billing": "BINGO LOCO",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 4,
+      "stage": "ROYAL PROMENADE DECK 5",
+      "start": "11:30",
+      "end": "12:00",
+      "billing": "GROOVY PIRATE PARADE",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 4,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "07:00",
+      "end": "12:00",
+      "billing": "DOC BROWN",
+      "why": "A sunrise set from 07:00 into midday crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 4,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "DRISHTI BEATS YOGA ARTIST HOSTED ACTIVITY ALLEY KAY & ANNICKA",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 4,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "DOWNTEMPO DANCE PARTY",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 4,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "BLINDFOLD YOGA ARTIST HOSTED ACTIVITY YOTTO",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    },
+    {
+      "day": 4,
+      "stage": "SOLARIUM AFTERHOURS DECK 15",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "FINAL SPIRITUAL WORLD HOUSE DANCE PARTY",
+      "why": "Yoga classes, a workshop, a parade and a bingo show are activities, not sets; the dance parties name no act. The ship's afterhours run to midday, so a set before 10:00 belongs to the night before."
+    }
+  ],
+  "verified": {
+    "billings": 255,
+    "inSourceText": true,
+    "sets": 371
+  },
+  "stageOrder": [
+    "AQUATHEATER DECK 6",
+    "AMBER THEATER DECK 4 &5",
+    "STUDIO B - ICE RINK DECK 4",
+    "POOL DECK 15",
+    "ROYAL PROMENADE DECK 5",
+    "DAZZELS DECK 8&9",
+    "BLAZE DECK 4",
+    "COMEDY LIVE DECK 4",
+    "FUEL DECK 15",
+    "CASINO DECK 4",
+    "LIVING ROOM DECK 15",
+    "SOLARIUM AFTERHOURS DECK 15",
+    "CENTRAL PARK DECK 8",
+    "TERMINAL",
+    "NELLIE'S BEACH RISING TIDES STAGE 1",
+    "ADRENALINE BEACH EMBARK STAGE"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "DAZZELS DECK 8&9",
+      "start": "03:00",
+      "end": "04:30",
+      "billing": "SPECIAL GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 1,
+      "stage": "BLAZE DECK 4",
+      "start": "04:00",
+      "end": "05:00",
+      "billing": "SPECIAL GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 1,
+      "stage": "CENTRAL PARK DECK 8",
+      "start": "23:45",
+      "end": "00:00",
+      "billing": "SILENT DISCO",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "BLAZE DECK 4",
+      "start": "01:30",
+      "end": "03:00",
+      "billing": "SPECIAL GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 2,
+      "stage": "CENTRAL PARK DECK 8",
+      "start": "23:45",
+      "end": "00:00",
+      "billing": "SILENT DISCO",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "AQUATHEATER DECK 6",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "SPECIAL GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "DAZZELS DECK 8&9",
+      "start": "03:30",
+      "end": "05:00",
+      "billing": "SPECIAL GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "CENTRAL PARK DECK 8",
+      "start": "23:45",
+      "end": "00:00",
+      "billing": "SILENT DISCO",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "POOL DECK 15",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "SURPRISE GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

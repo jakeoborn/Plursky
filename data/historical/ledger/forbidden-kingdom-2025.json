@@ -1,24 +1,27 @@
 {
   "id": "forbidden-kingdom-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/forbidden-kingdom-music-festival-2025",
-    "title": "Forbidden Kingdom Music Festival 2025 Lineup - May 30 - 31, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/fk2025/",
+    "title": "Forbidden Kingdom 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-05-22",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "25e13d1b4134a4ad81f652aab436d71bba76655094cbd01418ec1a19ea2654fc",
-    "bytes": 1801
+    "sha256": "9e9e0d68943bbcf87902a8b3fcbb729a8fa44b55752430ec5c02cb091209f2ce",
+    "bytes": 4974
   },
   "printed": {
-    "days": {
-      "1": "May 30, 2025",
-      "2": "May 31, 2025"
-    }
+    "title": "Forbidden Kingdom 2025",
+    "days": [
+      "Friday 30th May",
+      "Saturday 31st May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,27 @@
     "evidence": "https://stagehoppers.com/our-experience-in-the-bass-fueled-battlefield-forbidden-kingdom-2025/",
     "published": "2025-06-06"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "76 sets on 4 stages over both days; last edited 8 days before the festival.",
   "verified": {
-    "billings": 89,
-    "inSourceText": true
+    "billings": 76,
+    "inSourceText": true,
+    "sets": 76
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Forbidden Stage",
+    "Mystic Stage",
+    "Cyberian Stage",
+    "Village Stage"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "Forbidden Stage",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Discovery Project",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

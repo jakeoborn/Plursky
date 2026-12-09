@@ -1,24 +1,24 @@
 {
   "id": "bass-canyon-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/bass-canyon-2025",
-    "title": "Bass Canyon 2025 Lineup - Aug 15 - 17, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/bass-canyon-2025-georgewa/set-times",
+    "title": "Bass Canyon 2025 Set Times | Festival Dust",
+    "publisher": "Festival Dust",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "16823703d9ca85868db0353a1160f8bd48ef4787db51d9fff680fb08a7c49d11",
-    "bytes": 1652
+    "sha256": "75ef003ab0330d21744cae12eafe42a37c1dc93a7835b90968f400140a6f456b",
+    "bytes": 12114
   },
   "printed": {
     "days": {
-      "1": "Aug 15, 2025",
-      "2": "Aug 16, 2025",
-      "3": "Aug 17, 2025"
+      "1": "Day 1 · Friday, Aug 15",
+      "2": "Day 2 · Saturday, Aug 16",
+      "3": "Day 3 · Sunday, Aug 17"
     }
   },
   "datesFrom": {
@@ -30,11 +30,16 @@
     "evidence": "https://respectmyregion.com/bass-canyon-2025-recap/",
     "published": "2025-08-23"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "89 sets on 3 stages (Canyon Stage, The Crater, Starlight Stage); stage and day read from the page's embedded data, every artist and time present in source.txt; no 2025 Clashfinder (only 2021).",
   "verified": {
-    "billings": 97,
-    "inSourceText": true
+    "billings": 88,
+    "inSourceText": true,
+    "sets": 89
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Canyon Stage",
+    "Starlight Stage",
+    "The Crater"
+  ],
   "dropped": []
 }

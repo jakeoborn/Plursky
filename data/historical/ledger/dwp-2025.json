@@ -1,25 +1,24 @@
 {
   "id": "dwp-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "detik.com",
-    "url": "https://www.detik.com/bali/berita/d-8254757/dwp-2025-di-bali-lineup-jadwal-harga-tiket-dan-cara-membeli",
-    "title": "DWP 2025 di Bali: Lineup, Jadwal, Harga Tiket, dan Cara Membeli",
-    "publisher": "detikBali",
-    "published": "2025-12-12",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/djakarta-warehouse-project-2025",
+    "title": "Djakarta Warehouse Project 2025 Set Times & Lineup — December 12 - 14, 2025 • Humble",
+    "publisher": "Humble (tryhumble.com festival listing)",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c7e593407301fc2c825769a9cfb66f4850fd3018aee69d1f2a76332ebb1d1c5c",
-    "bytes": 4246
+    "sha256": "83de1d17dab88a61804d1f7f6a9bca2b47d83f9a23cd636c4e6822519cd21057",
+    "bytes": 24075
   },
   "printed": {
     "days": {
-      "1": "Hari Pertama, Jumat, 12 Desember 2025",
-      "2": "Hari Kedua, Sabtu, 13 Desember 2025",
-      "3": "Hari Ketiga, Minggu, 14 Desember 2025"
+      "1": "Friday, December 12",
+      "2": "Saturday, December 13",
+      "3": "Sunday, December 14"
     }
   },
   "datesFrom": {
@@ -31,11 +30,18 @@
     "evidence": "https://denpasar.kompas.com/read/2025/12/15/194459378/3-hari-di-gwk-bali-dwp-2025-dan-cerita-yang-tertinggal-di-hati",
     "published": "2025-12-15"
   },
-  "note": "The complete daily lineup (in Indonesian) published on the festival's first day; the three MCs it lists on day three are left out as hosts, and later changes are not shown.",
+  "note": "No Clashfinder for DWP 2025 (Clashfinder list searches DWP and Warehouse show none). The official set times (GWK Cultural Park, Bali) were posted as images on social media. Humble (updated Dec 15, 2025) prints 56 sets with start and end times on 5 stage names (Garuda Land, Neon Jungle, The Darker Side, Cosmic Station, Orbit 360); the official post speaks of three stages per night, so some stage names appear only on some nights. Times are local (Bali, WITA). After-midnight sets keep the night day number.",
   "verified": {
-    "billings": 55,
-    "inSourceText": true
+    "billings": 56,
+    "inSourceText": true,
+    "sets": 56
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Garuda Land",
+    "Neon Jungle",
+    "Orbit 360",
+    "Cosmic Station",
+    "The Darker Side"
+  ],
   "dropped": []
 }

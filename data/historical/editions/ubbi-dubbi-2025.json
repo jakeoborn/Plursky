@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,149 +18,27 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "ubbi-dubbi-2025:ubbi-s-stage",
+   "name": "Ubbi's Stage"
+  },
+  {
+   "id": "ubbi-dubbi-2025:dubbi-s-stage",
+   "name": "Dubbi's Stage"
+  },
+  {
+   "id": "ubbi-dubbi-2025:zoom-room",
+   "name": "Zoom Room"
+  }
+ ],
  "artists": [
   {
-   "id": "ubbi-dubbi-2025:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
+   "id": "ubbi-dubbi-2025:tamashi",
+   "name": "TAMASHI",
+   "key": "tamashi",
    "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:ahee",
-   "name": "AHEE",
-   "key": "ahee",
-   "performers": [
-    "ahee"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:basstripper",
-   "name": "Basstripper",
-   "key": "basstripper",
-   "performers": [
-    "basstripper"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:sota",
-   "name": "Sota",
-   "key": "sota",
-   "performers": [
-    "sota"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:beauz",
-   "name": "BEAUZ",
-   "key": "beauz",
-   "performers": [
-    "beauz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:bou",
-   "name": "Bou",
-   "key": "bou",
-   "performers": [
-    "bou"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:canabliss",
-   "name": "Canabliss",
-   "key": "canabliss",
-   "performers": [
-    "canabliss"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:common-creation",
-   "name": "Common Creation",
-   "key": "common-creation",
-   "performers": [
-    "common-creation"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:daily-bread",
-   "name": "Daily Bread",
-   "key": "daily-bread",
-   "performers": [
-    "daily-bread"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:gorillat",
-   "name": "GorillaT",
-   "key": "gorillat",
-   "performers": [
-    "gorillat"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:level-up",
-   "name": "Level Up",
-   "key": "level-up",
-   "performers": [
-    "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "tamashi"
    ]
   },
   {
@@ -169,37 +47,38 @@
    "key": "lumasi",
    "performers": [
     "lumasi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:neotek",
-   "name": "Neotek",
-   "key": "neotek",
+   "id": "ubbi-dubbi-2025:basstripper",
+   "name": "Basstripper",
+   "key": "basstripper",
    "performers": [
-    "neotek"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "basstripper"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:riot-ten",
-   "name": "Riot Ten",
-   "key": "riot-ten",
+   "id": "ubbi-dubbi-2025:level-up",
+   "name": "Level Up",
+   "key": "level-up",
    "performers": [
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "level-up"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:bou",
+   "name": "Bou",
+   "key": "bou",
+   "performers": [
+    "bou"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
    ]
   },
   {
@@ -208,37 +87,6 @@
    "key": "seven-lions",
    "performers": [
     "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:skybreak",
-   "name": "Skybreak",
-   "key": "skybreak",
-   "performers": [
-    "skybreak"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:skyler",
-   "name": "Skyler",
-   "key": "skyler",
-   "performers": [
-    "skyler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -247,37 +95,22 @@
    "key": "subtronics",
    "performers": [
     "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:what-so-not",
-   "name": "What So Not",
-   "key": "what-so-not",
+   "id": "ubbi-dubbi-2025:saratonin",
+   "name": "SARATONIN",
+   "key": "saratonin",
    "performers": [
-    "what-so-not"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "saratonin"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:whipped-cream",
-   "name": "Whipped Cream",
-   "key": "whipped-cream",
+   "id": "ubbi-dubbi-2025:common-creation",
+   "name": "Common Creation",
+   "key": "common-creation",
    "performers": [
-    "whipped-cream"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "common-creation"
    ]
   },
   {
@@ -286,11 +119,6 @@
    "key": "wonkywilla",
    "performers": [
     "wonkywilla"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -299,219 +127,118 @@
    "key": "zen-selekta",
    "performers": [
     "zen-selekta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:boogie-t",
-   "name": "Boogie T",
-   "key": "boogie-t",
+   "id": "ubbi-dubbi-2025:canabliss",
+   "name": "CanaBliss",
+   "key": "canabliss",
    "performers": [
-    "boogie-t"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "canabliss"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:dirt-monkey",
-   "name": "Dirt Monkey",
-   "key": "dirt-monkey",
+   "id": "ubbi-dubbi-2025:ahee",
+   "name": "Ahee",
+   "key": "ahee",
    "performers": [
-    "dirt-monkey"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ahee"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:borgore",
-   "name": "Borgore",
-   "key": "borgore",
+   "id": "ubbi-dubbi-2025:gorillat",
+   "name": "GorillaT",
+   "key": "gorillat",
    "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "gorillat"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:brux",
-   "name": "BRUX",
-   "key": "brux",
+   "id": "ubbi-dubbi-2025:daily-bread",
+   "name": "Daily Bread",
+   "key": "daily-bread",
    "performers": [
-    "brux"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "daily-bread"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:dead-x",
-   "name": "Dead X",
-   "key": "dead-x",
+   "id": "ubbi-dubbi-2025:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
    "performers": [
-    "dead-x"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "what-so-not"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:dimension",
-   "name": "Dimension",
-   "key": "dimension",
+   "id": "ubbi-dubbi-2025:hazea",
+   "name": "HAZEA",
+   "key": "hazea",
    "performers": [
-    "dimension"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "hazea"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:dombresky",
-   "name": "Dombresky",
-   "key": "dombresky",
+   "id": "ubbi-dubbi-2025:skyler",
+   "name": "Skyler",
+   "key": "skyler",
    "performers": [
-    "dombresky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "skyler"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:patrick-topping",
-   "name": "Patrick Topping",
-   "key": "patrick-topping",
+   "id": "ubbi-dubbi-2025:neotek",
+   "name": "NEOTEK",
+   "key": "neotek",
    "performers": [
-    "patrick-topping"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "neotek"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:dr-fresch",
-   "name": "Dr. Fresch",
-   "key": "dr-fresch",
+   "id": "ubbi-dubbi-2025:skybreak",
+   "name": "Skybreak",
+   "key": "skybreak",
    "performers": [
-    "dr-fresch"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "skybreak"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:eddie",
-   "name": "EDDIE",
-   "key": "eddie",
+   "id": "ubbi-dubbi-2025:beauz",
+   "name": "BEAUZ",
+   "key": "beauz",
    "performers": [
-    "eddie"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "beauz"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:fisher",
-   "name": "FISHER",
-   "key": "fisher",
+   "id": "ubbi-dubbi-2025:whipped-cream",
+   "name": "WHIPPED CREAM",
+   "key": "whipped-cream",
    "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "whipped-cream"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:gravedgr",
-   "name": "GRAVEDGR",
-   "key": "gravedgr",
+   "id": "ubbi-dubbi-2025:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
    "performers": [
-    "gravedgr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "riot-ten"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:hvdes",
-   "name": "HVDES",
-   "key": "hvdes",
+   "id": "ubbi-dubbi-2025:kindred",
+   "name": "KINDRED",
+   "key": "kindred",
    "performers": [
-    "hvdes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kindred"
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:inzo",
-   "name": "INZO",
-   "key": "inzo",
+   "id": "ubbi-dubbi-2025:tubbi",
+   "name": "TUBBI",
+   "key": "tubbi",
    "performers": [
-    "inzo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:jstjr",
-   "name": "JSTJR",
-   "key": "jstjr",
-   "performers": [
-    "jstjr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "ubbi-dubbi-2025:lil-texas",
-   "name": "Lil Texas",
-   "key": "lil-texas",
-   "performers": [
-    "lil-texas"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tubbi"
    ]
   },
   {
@@ -520,11 +247,6 @@
    "key": "mattilo",
    "performers": [
     "mattilo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -533,24 +255,46 @@
    "key": "sunday-scaries",
    "performers": [
     "sunday-scaries"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "ubbi-dubbi-2025:yosuf",
-   "name": "Yosuf",
-   "key": "yosuf",
+   "id": "ubbi-dubbi-2025:dr-fresch",
+   "name": "Dr. Fresch",
+   "key": "dr-fresch",
    "performers": [
-    "yosuf"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dr-fresch"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:dimension",
+   "name": "DIMENSION",
+   "key": "dimension",
+   "performers": [
+    "dimension"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:fisher",
+   "name": "FISHER",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:mad-muffinz",
+   "name": "MAD MUFFINZ",
+   "key": "mad-muffinz",
+   "performers": [
+    "mad-muffinz"
    ]
   },
   {
@@ -559,36 +303,496 @@
    "key": "zoska",
    "performers": [
     "zoska"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:brux",
+   "name": "BRUX",
+   "key": "brux",
+   "performers": [
+    "brux"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:eddie",
+   "name": "EDDIE",
+   "key": "eddie",
+   "performers": [
+    "eddie"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:hvdes",
+   "name": "Hvdes",
+   "key": "hvdes",
+   "performers": [
+    "hvdes"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:inzo",
+   "name": "Inzo",
+   "key": "inzo",
+   "performers": [
+    "inzo"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:aych",
+   "name": "AYCH",
+   "key": "aych",
+   "performers": [
+    "aych"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:dead-x",
+   "name": "Dead X",
+   "key": "dead-x",
+   "performers": [
+    "dead-x"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:yosuf",
+   "name": "Yosuf",
+   "key": "yosuf",
+   "performers": [
+    "yosuf"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:gravedgr",
+   "name": "GRAVEDGR",
+   "key": "gravedgr",
+   "performers": [
+    "gravedgr"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2025:lil-texas",
+   "name": "Lil Texas",
+   "key": "lil-texas",
+   "performers": [
+    "lil-texas"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "ubbi-dubbi-2025:d1:ubbi-s-stage:1500:tamashi",
+   "artistId": "ubbi-dubbi-2025:tamashi",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "15:00",
+   "end": "16:10"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:ubbi-s-stage:1610:lumasi",
+   "artistId": "ubbi-dubbi-2025:lumasi",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "16:10",
+   "end": "17:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:ubbi-s-stage:1700:basstripper",
+   "artistId": "ubbi-dubbi-2025:basstripper",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:ubbi-s-stage:1800:level-up",
+   "artistId": "ubbi-dubbi-2025:level-up",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:ubbi-s-stage:1900:bou",
+   "artistId": "ubbi-dubbi-2025:bou",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:ubbi-s-stage:2000:adventure-club",
+   "artistId": "ubbi-dubbi-2025:adventure-club",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:ubbi-s-stage:2125:seven-lions",
+   "artistId": "ubbi-dubbi-2025:seven-lions",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "21:25",
+   "end": "22:35"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:ubbi-s-stage:2245:subtronics",
+   "artistId": "ubbi-dubbi-2025:subtronics",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:1500:saratonin",
+   "artistId": "ubbi-dubbi-2025:saratonin",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:1600:common-creation",
+   "artistId": "ubbi-dubbi-2025:common-creation",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:1700:wonkywilla",
+   "artistId": "ubbi-dubbi-2025:wonkywilla",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "17:00",
+   "end": "17:50"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:1750:zen-selekta",
+   "artistId": "ubbi-dubbi-2025:zen-selekta",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "17:50",
+   "end": "18:40"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:1840:canabliss",
+   "artistId": "ubbi-dubbi-2025:canabliss",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "18:40",
+   "end": "19:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:1930:ahee",
+   "artistId": "ubbi-dubbi-2025:ahee",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:2030:gorillat",
+   "artistId": "ubbi-dubbi-2025:gorillat",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:2130:daily-bread",
+   "artistId": "ubbi-dubbi-2025:daily-bread",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:dubbi-s-stage:2245:what-so-not",
+   "artistId": "ubbi-dubbi-2025:what-so-not",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:zoom-room:1500:hazea",
+   "artistId": "ubbi-dubbi-2025:hazea",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:zoom-room:1630:skyler",
+   "artistId": "ubbi-dubbi-2025:skyler",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:zoom-room:1730:neotek",
+   "artistId": "ubbi-dubbi-2025:neotek",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:zoom-room:1830:skybreak",
+   "artistId": "ubbi-dubbi-2025:skybreak",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:zoom-room:1930:beauz",
+   "artistId": "ubbi-dubbi-2025:beauz",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:zoom-room:2030:whipped-cream",
+   "artistId": "ubbi-dubbi-2025:whipped-cream",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:zoom-room:2130:riot-ten",
+   "artistId": "ubbi-dubbi-2025:riot-ten",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d1:zoom-room:2245:kindred",
+   "artistId": "ubbi-dubbi-2025:kindred",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:ubbi-s-stage:1500:tubbi",
+   "artistId": "ubbi-dubbi-2025:tubbi",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:ubbi-s-stage:1530:mattilo",
+   "artistId": "ubbi-dubbi-2025:mattilo",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "15:30",
+   "end": "16:20"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:ubbi-s-stage:1620:sunday-scaries",
+   "artistId": "ubbi-dubbi-2025:sunday-scaries",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "16:20",
+   "end": "17:10"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:ubbi-s-stage:1710:dr-fresch",
+   "artistId": "ubbi-dubbi-2025:dr-fresch",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:ubbi-s-stage:1810:dimension",
+   "artistId": "ubbi-dubbi-2025:dimension",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "18:10",
+   "end": "19:10"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:ubbi-s-stage:1910:dombresky",
+   "artistId": "ubbi-dubbi-2025:dombresky",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "19:10",
+   "end": "20:25"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:ubbi-s-stage:2030:fisher",
+   "artistId": "ubbi-dubbi-2025:fisher",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:ubbi-s-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:dubbi-s-stage:1500:mad-muffinz",
+   "artistId": "ubbi-dubbi-2025:mad-muffinz",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "15:00",
+   "end": "15:40"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:dubbi-s-stage:1540:zoska",
+   "artistId": "ubbi-dubbi-2025:zoska",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "15:40",
+   "end": "16:30"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:dubbi-s-stage:1630:brux",
+   "artistId": "ubbi-dubbi-2025:brux",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "16:30",
+   "end": "17:20"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:dubbi-s-stage:1720:eddie",
+   "artistId": "ubbi-dubbi-2025:eddie",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "17:20",
+   "end": "18:10"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:dubbi-s-stage:1810:hvdes",
+   "artistId": "ubbi-dubbi-2025:hvdes",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "18:10",
+   "end": "19:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:dubbi-s-stage:1900:borgore",
+   "artistId": "ubbi-dubbi-2025:borgore",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:dubbi-s-stage:2000:inzo",
+   "artistId": "ubbi-dubbi-2025:inzo",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:dubbi-s-stage:2100:boogie-t",
+   "artistId": "ubbi-dubbi-2025:boogie-t",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:dubbi-s-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:zoom-room:1500:aych",
+   "artistId": "ubbi-dubbi-2025:aych",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "15:00",
+   "end": "16:05"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:zoom-room:1655:dead-x",
+   "artistId": "ubbi-dubbi-2025:dead-x",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "16:55",
+   "end": "17:45"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:zoom-room:1745:yosuf",
+   "artistId": "ubbi-dubbi-2025:yosuf",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:zoom-room:1845:jstjr",
+   "artistId": "ubbi-dubbi-2025:jstjr",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:zoom-room:1945:gravedgr",
+   "artistId": "ubbi-dubbi-2025:gravedgr",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "ubbi-dubbi-2025:d2:zoom-room:2045:lil-texas",
+   "artistId": "ubbi-dubbi-2025:lil-texas",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2025:zoom-room",
+   "start": "20:45",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2025",
-   "title": "Ubbi Dubbi 2025 Lineup - Apr 26 - 27, 2025",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/ubbi-dubbi-2025",
+   "title": "Ubbi Dubbi 2025 Set Times & Lineup — April 26 - 27, 2025 • Humble",
+   "publisher": "Humble (tryhumble.com festival listing)",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "1602d755e1b02c93832818116497dfc45b57beff3416d9d0bd770ff4f1743d93",
-   "bytes": 946
+   "sha256": "c38317737708aac32973b3ff0675d64e4262267bcb1413e20176fd16788c968a",
+   "bytes": 25163
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2025",
-    "fetchedAt": "2026-12-02",
-    "sha256": "1602d755e1b02c93832818116497dfc45b57beff3416d9d0bd770ff4f1743d93"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/ubbi-dubbi-2025",
+    "fetchedAt": "2026-12-08",
+    "sha256": "c38317737708aac32973b3ff0675d64e4262267bcb1413e20176fd16788c968a"
    }
   ]
  }

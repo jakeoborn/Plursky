@@ -1,25 +1,27 @@
 {
   "id": "lollapalooza-india-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "telegraphindia.com",
-    "url": "https://www.telegraphindia.com/entertainment/all-you-need-to-know-about-lollapalooza-india-2025-featuring-shawn-mendes-and-hanumankind/cid/2087806",
-    "title": "Everything you need to know about Lollapalooza India 2025 featuring Shawn Mendes and Hanumankind",
-    "publisher": "The Telegraph (India)",
-    "published": "2025-03-08",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "b2e9fe842f3156a6f7472f0a9ec4544e25d3e6147270d3007fb7ee4c34c13ca4",
-    "bytes": 2594
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lollaindia25/",
+    "title": "Lollapalooza India 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-02-28",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "530f8d8c514772248231c546490df1aa789ee7506a6a7d4fd2136a1404d93173",
+    "bytes": 4008
   },
   "printed": {
-    "days": {
-      "1": "Day 1",
-      "2": "Day 2"
-    }
+    "title": "Lollapalooza India 2025",
+    "days": [
+      "Saturday 8th March",
+      "Sunday 9th March"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,17 @@
     "evidence": "https://www.thehindu.com/entertainment/music/lollapalooza-india-2025-wraps-up-its-third-edition-in-style/article69312573.ece",
     "published": "2025-03-10"
   },
-  "note": "The Telegraph's day-by-day running order in prose, published on the first morning of the festival; it gives no stages, so none are kept. It names 35 acts; shared slots are split (Kamakshi Rai & Samar Mehdi, Raftaar x KR$NA). It does not name every act on the bill, so the scope is partial.",
+  "note": "Only Lollapalooza India 2025 Clashfinder found (list search 'India'). 37 sets on 4 stages (Corona Sunsets, Keep Walking, NEXA, Perry's x H&M), Sat 8 and Sun 9 March; last edited about a week before the festival. 24-hour times.",
   "verified": {
-    "billings": 35,
-    "inSourceText": true
+    "billings": 34,
+    "inSourceText": true,
+    "sets": 34
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Corona Sunsets Stage",
+    "Keep Walking Stage",
+    "NEXA Stage",
+    "Perry's x H&M Stage"
+  ],
   "dropped": []
 }

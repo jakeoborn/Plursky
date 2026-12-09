@@ -1,25 +1,33 @@
 {
   "id": "movement-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "fox2detroit.com",
-    "url": "https://www.fox2detroit.com/news/movement-detroit-festival-lineup-schedule-stages-2025-concert-weekend",
-    "title": "Movement Detroit Festival: Lineup, schedule, and stages for 2025 concert weekend",
-    "publisher": "FOX 2 Detroit",
-    "published": "2025-04-24",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/movementfestival2025/",
+    "title": "Movement Festival 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-05-15",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "2971b9b81c03ed718a4f4f840c711fb92b9a6240275ad32e543a5f1853c0835a",
-    "bytes": 3383
+    "sha256": "33d72d692e556202574b2a4bc715117faeef7bd33e3803d5cf7127c5dbe7239e",
+    "bytes": 6135
   },
   "printed": {
-    "days": {
-      "1": "DAY 1 (Saturday, May 24)",
-      "2": "DAY 2 (Sunday, May 25)",
-      "3": "DAY 3 (Monday, May 26)"
+    "title": "Movement Festival 2025",
+    "days": [
+      "24/5/25",
+      "25/5/25",
+      "26/5/25"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "be2797de7bf8ce23c307ac25b242d2e4e881bf6a37ff2ebb25dad66b8e51a78f",
+      "sets": 117,
+      "pageOffset": -14400
     }
   },
   "datesFrom": {
@@ -31,18 +39,19 @@
     "evidence": "https://www.edmtunes.com/2025/06/02/event-review-movement-detroit-2025-a-techno-pilgrimage-through-the-heart-of-the-motor-city/",
     "published": "2025-06-02"
   },
-  "note": "The lineup by day and stage as published on 24 April 2025; later changes are not shown. The article lists Jeff Mills under both the Movement and Detroit stages on Saturday, kept as printed; the House Your Life Showcase label is not an act and is left out.",
+  "note": "117 sets on 6 stages over all 3 days; 12-hour view (source.html saved); last edited 9 days before the festival.",
   "verified": {
     "billings": 116,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 117
   },
   "stageOrder": [
-    "Movement Stage",
-    "Waterfront Stage presented by JARS",
-    "Stargate Stage",
-    "Underground Stage",
-    "Pyramid Stage",
-    "Detroit Stage"
+    "Movement",
+    "Waterfront",
+    "Stargate",
+    "Underground",
+    "Pyramid",
+    "Detroit"
   ],
   "dropped": []
 }

@@ -1,23 +1,23 @@
 {
   "id": "iii-points-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/iii-points-2025",
-    "title": "III Points 2025 Lineup - Oct 17 - 18, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/iii-points-2025-miamifl",
+    "title": "III Points Music Festival 2025 Lineup and Set Times | Festival Dust",
+    "publisher": "Festival Dust",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "584efc36e375664e329fc2f940be83f0d16252a7e72cb2323b6a67831c518de6",
-    "bytes": 3673
+    "sha256": "7e05d786f6fbc7b36e175c149cdf3015ec1ae51fa490489a8467f90350715741",
+    "bytes": 27665
   },
   "printed": {
     "days": {
-      "1": "Oct 17, 2025",
-      "2": "Oct 18, 2025"
+      "1": "Day 1",
+      "2": "Day 2"
     }
   },
   "datesFrom": {
@@ -29,11 +29,25 @@
     "evidence": "https://web.archive.org/web/20251017190848/https://www.iiipoints.com/set-times/",
     "published": "2025-10-17"
   },
-  "note": "JamBase's festival listing, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date. Text saved from Exa's search extract of the page.",
+  "note": "207 sets on 12 stages with start and end times, Day 1 (Fri 17 Oct) and Day 2 (Sat 18 Oct); Despacio appears on Day 2 only. Clashfinder https://clashfinder.com/m/iiipoints2023/ is titled for 2025 but now holds the 2026 lineup (first day 16 Oct 2026, edit 2026-10-02), so it was not used. The official set times were published as images. Festival Dust /set-times grid page prints no stage per set, so the lineup page was used.",
   "verified": {
-    "billings": 260,
-    "inSourceText": true
+    "billings": 207,
+    "inSourceText": true,
+    "sets": 207
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "S3QUENC3",
+    "III POINTS RADIO",
+    "SECTOR 3",
+    "HALO 88",
+    "MIND MELT",
+    "PLAYERS CLUB",
+    "ISOTROPIC",
+    "GRAND CENTRAL",
+    "DOOR IV",
+    "R C 9 5",
+    "UNFORESEEN",
+    "DESPACIO"
+  ],
   "dropped": []
 }

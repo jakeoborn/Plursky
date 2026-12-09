@@ -1,24 +1,23 @@
 {
   "id": "decadence-colorado-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "303magazine.com",
-    "url": "https://303magazine.com/2025/11/illenium-b2b-excision-fisher-disco-lines-and-more-at-decadence-nye/",
-    "title": "Illenium b2b Excision, Fisher, Disco Lines, and more at DECADENCE NYE",
-    "publisher": "303 Magazine",
-    "published": "2025-11-03",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/decadence-co-2025",
+    "title": "Decadence Colorado 2025 Set Times & Lineup — December 30 - 31, 2025 • Humble",
+    "publisher": "Humble (tryhumble.com festival listing)",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "25c87f3cfd168a3d52311057c2fc9294ad05382cf4db9f00a1a7dd0ce9f7b36c",
-    "bytes": 1036
+    "sha256": "06fc6d4a75af3ff4ce1ff4778f1c43d3f2e5666b7d57dd175d79b822d1ce3a63",
+    "bytes": 21542
   },
   "printed": {
     "days": {
-      "1": "Tuesday, December 30th",
-      "2": "Wednesday, December 31st"
+      "1": "Tuesday, December 30",
+      "2": "Wednesday, December 31"
     }
   },
   "datesFrom": {
@@ -30,11 +29,15 @@
     "evidence": "https://edmidentity.com/wp-content/uploads/2025/12/605131967_25274900982169415_2235066997218583289_n.jpg",
     "published": ""
   },
-  "note": "The headline lineup by day as announced on 3 November 2025; local support acts are not listed and later changes are not shown. Text saved from the search result's extract of the article.",
+  "note": "No Clashfinder exists for Decadence Colorado 2025 (Clashfinder list search Decadence shows CO only for 2021, 2023, 2024). The official set times were published as an image (EDM Identity article) and via the Global Dance app; Humble listing (updated Dec 27, 2025) prints 28 sets with start and end times on 2 stages, Mainframe and Motherboard, which is the stage count Humble gives for the event; could not confirm there was no third room. The fetch redirected to ?day=2025-12-30 but the page text lists both days. After-midnight sets keep the night day number. Festival Dust listing was also seen (fewer sets).",
   "verified": {
-    "billings": 22,
-    "inSourceText": true
+    "billings": 28,
+    "inSourceText": true,
+    "sets": 28
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Mainframe",
+    "Motherboard"
+  ],
   "dropped": []
 }

@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "Europe/Berlin",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,36 +25,48 @@
  ],
  "stages": [
   {
-   "id": "parookaville-2025:bill-s-factory",
-   "name": "Bill's Factory"
+   "id": "parookaville-2025:mainstage",
+   "name": "Mainstage"
   },
   {
-   "id": "parookaville-2025:brainwash",
-   "name": "Brainwash"
+   "id": "parookaville-2025:bill-s-factory",
+   "name": "Bill's Factory"
   },
   {
    "id": "parookaville-2025:cloud-factory",
    "name": "Cloud Factory"
   },
   {
-   "id": "parookaville-2025:cupra-wacky-shack",
-   "name": "CUPRA Wacky Shack"
+   "id": "parookaville-2025:power-plant",
+   "name": "Power Plant"
+  },
+  {
+   "id": "parookaville-2025:time-lab",
+   "name": "Time Lab"
   },
   {
    "id": "parookaville-2025:desert-valley-stage",
    "name": "Desert Valley Stage"
   },
   {
+   "id": "parookaville-2025:brainwash",
+   "name": "Brainwash"
+  },
+  {
+   "id": "parookaville-2025:theatre",
+   "name": "Theatre"
+  },
+  {
    "id": "parookaville-2025:jukebus",
    "name": "Jukebus"
   },
   {
-   "id": "parookaville-2025:jungle-of-memories",
-   "name": "Jungle of Memories"
+   "id": "parookaville-2025:cupra-wacky-shack",
+   "name": "CUPRA Wacky Shack"
   },
   {
-   "id": "parookaville-2025:mainstage",
-   "name": "Mainstage"
+   "id": "parookaville-2025:jungle-of-memories",
+   "name": "Jungle of Memories"
   },
   {
    "id": "parookaville-2025:penny-dj-tower",
@@ -63,889 +75,15 @@
   {
    "id": "parookaville-2025:ploom-heat-club",
    "name": "Ploom Heat Club"
-  },
-  {
-   "id": "parookaville-2025:power-plant",
-   "name": "Power Plant"
-  },
-  {
-   "id": "parookaville-2025:theatre",
-   "name": "Theatre"
-  },
-  {
-   "id": "parookaville-2025:time-lab",
-   "name": "Time Lab"
   }
  ],
  "artists": [
-  {
-   "id": "parookaville-2025:bunt",
-   "name": "BUNT.",
-   "key": "bunt",
-   "performers": [
-    "bunt"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:le-shuuk",
-   "name": "Le Shuuk",
-   "key": "le-shuuk",
-   "performers": [
-    "le-shuuk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:noel-holler",
-   "name": "Noel Holler",
-   "key": "noel-holler",
-   "performers": [
-    "noel-holler"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:younotus",
-   "name": "YouNotUs",
-   "key": "younotus",
-   "performers": [
-    "younotus"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:glockenbach",
-   "name": "Glockenbach",
-   "key": "glockenbach",
-   "performers": [
-    "glockenbach"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:moguai",
-   "name": "Moguai",
-   "key": "moguai",
-   "performers": [
-    "moguai"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:vize",
-   "name": "VIZE",
-   "key": "vize",
-   "performers": [
-    "vize"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:felix-jaehn",
-   "name": "Felix Jaehn",
-   "key": "felix-jaehn",
-   "performers": [
-    "felix-jaehn"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:gestort-aber-geil",
-   "name": "Gestört aber GeiL",
-   "key": "gestort-aber-geil",
-   "performers": [
-    "gestort-aber-geil"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:lari-luke",
-   "name": "Lari Luke",
-   "key": "lari-luke",
-   "performers": [
-    "lari-luke"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:bill-s-factory"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:evil-jared",
-   "name": "Evil Jared",
-   "key": "evil-jared",
-   "performers": [
-    "evil-jared"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:brainwash"
-    },
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jukebus"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jukebus"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jukebus"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:grungurtelrosen",
-   "name": "Grüngürtelrosen",
-   "key": "grungurtelrosen",
-   "performers": [
-    "grungurtelrosen"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:brainwash"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:eko-fresh",
-   "name": "Eko Fresh",
-   "key": "eko-fresh",
-   "performers": [
-    "eko-fresh"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:brainwash"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:257ers",
-   "name": "257ers",
-   "key": "257ers",
-   "performers": [
-    "257ers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:brainwash"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:ikkimel",
-   "name": "Ikkimel",
-   "key": "ikkimel",
-   "performers": [
-    "ikkimel"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:brainwash"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:filow",
-   "name": "Filow",
-   "key": "filow",
-   "performers": [
-    "filow"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:brainwash"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:teddy-o",
-   "name": "Teddy-O",
-   "key": "teddy-o",
-   "performers": [
-    "teddy-o"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:brainwash"
-    },
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:dual-damage",
-   "name": "Dual Damage",
-   "key": "dual-damage",
-   "performers": [
-    "dual-damage"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:sefa",
-   "name": "Sefa",
-   "key": "sefa",
-   "performers": [
-    "sefa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:deadly-guns-x-n-vitral",
-   "name": "Deadly Guns X N-Vitral",
-   "key": "deadly-guns-x-n-vitral",
-   "performers": [
-    "deadly-guns-x-n-vitral"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:lil-texas",
-   "name": "Lil Texas",
-   "key": "lil-texas",
-   "performers": [
-    "lil-texas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:broken-element",
-   "name": "Broken Element",
-   "key": "broken-element",
-   "performers": [
-    "broken-element"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:devin-wild",
-   "name": "Devin Wild",
-   "key": "devin-wild",
-   "performers": [
-    "devin-wild"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:d-sturb",
-   "name": "D-Sturb",
-   "key": "d-sturb",
-   "performers": [
-    "d-sturb"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:gunz-for-hire",
-   "name": "Gunz for Hire",
-   "key": "gunz-for-hire",
-   "performers": [
-    "gunz-for-hire"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:mish",
-   "name": "Mish",
-   "key": "mish",
-   "performers": [
-    "mish"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:rebelion",
-   "name": "Rebelion",
-   "key": "rebelion",
-   "performers": [
-    "rebelion"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:vertile",
-   "name": "Vertile",
-   "key": "vertile",
-   "performers": [
-    "vertile"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:warface",
-   "name": "Warface",
-   "key": "warface",
-   "performers": [
-    "warface"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:radical-redemption",
-   "name": "Radical Redemption",
-   "key": "radical-redemption",
-   "performers": [
-    "radical-redemption"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:hugel",
-   "name": "Hugel",
-   "key": "hugel",
-   "performers": [
-    "hugel"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    },
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:leon-precek",
-   "name": "Leon Precek",
-   "key": "leon-precek",
-   "performers": [
-    "leon-precek"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:amounka",
-   "name": "Amounka",
-   "key": "amounka",
-   "performers": [
-    "amounka"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:with-u",
-   "name": "With U",
-   "key": "with-u",
-   "performers": [
-    "with-u"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:the-ironix",
-   "name": "The Ironix",
-   "key": "the-ironix",
-   "performers": [
-    "the-ironix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    },
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:kid-simius",
-   "name": "Kid Simius",
-   "key": "kid-simius",
-   "performers": [
-    "kid-simius"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:tujamo-x-lost-identity",
-   "name": "Tujamo X Lost Identity",
-   "key": "tujamo-x-lost-identity",
-   "performers": [
-    "tujamo-x-lost-identity"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:topic",
-   "name": "Topic",
-   "key": "topic",
-   "performers": [
-    "topic"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:rivo",
-   "name": "Rivo",
-   "key": "rivo",
-   "performers": [
-    "rivo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:levi",
-   "name": "Levi",
-   "key": "levi",
-   "performers": [
-    "levi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:alex-wann",
-   "name": "Alex Wann",
-   "key": "alex-wann",
-   "performers": [
-    "alex-wann"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:shimza",
-   "name": "Shimza",
-   "key": "shimza",
-   "performers": [
-    "shimza"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:steven-verrip",
-   "name": "Steven Verrip",
-   "key": "steven-verrip",
-   "performers": [
-    "steven-verrip"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jukebus"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jukebus"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jukebus"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:daniel-danger",
-   "name": "Daniel Danger",
-   "key": "daniel-danger",
-   "performers": [
-    "daniel-danger"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jukebus"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jukebus"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jukebus"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:jc-zeller-s-fun-bus",
-   "name": "JC ZELLER'S FUN BUS",
-   "key": "jc-zeller-s-fun-bus",
-   "performers": [
-    "jc-zeller-s-fun-bus"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jukebus"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:elrajas-x-bishalbacht",
-   "name": "Elrajas X bishalbacht",
-   "key": "elrajas-x-bishalbacht",
-   "performers": [
-    "elrajas-x-bishalbacht"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:stinson",
-   "name": "Stinson",
-   "key": "stinson",
-   "performers": [
-    "stinson"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:mbp",
-   "name": "MBP",
-   "key": "mbp",
-   "performers": [
-    "mbp"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:marvin-s-x-romano",
-   "name": "Marvin S. X Romano",
-   "key": "marvin-s-x-romano",
-   "performers": [
-    "marvin-s-x-romano"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:nena-polap",
-   "name": "Nena Polap",
-   "key": "nena-polap",
-   "performers": [
-    "nena-polap"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:rizzy",
-   "name": "Rizzy",
-   "key": "rizzy",
-   "performers": [
-    "rizzy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
   {
    "id": "parookaville-2025:fast-boy",
    "name": "Fast Boy",
    "key": "fast-boy",
    "performers": [
     "fast-boy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    },
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:simeon",
-   "name": "Simeon",
-   "key": "simeon",
-   "performers": [
-    "simeon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:klara-yard",
-   "name": "Klara Yard",
-   "key": "klara-yard",
-   "performers": [
-    "klara-yard"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:chrissyjeey",
-   "name": "Chrissyjeey",
-   "key": "chrissyjeey",
-   "performers": [
-    "chrissyjeey"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:dimitri-vegas-vinyl-only",
-   "name": "Dimitri Vegas (Vinyl Only)",
-   "key": "dimitri-vegas-vinyl-only",
-   "performers": [
-    "dimitri-vegas-vinyl-only"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:bennett",
-   "name": "Bennett",
-   "key": "bennett",
-   "performers": [
-    "bennett"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
    ]
   },
   {
@@ -954,12 +92,6 @@
    "key": "schrotthagen",
    "performers": [
     "schrotthagen"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -968,16 +100,6 @@
    "key": "lost-identity",
    "performers": [
     "lost-identity"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -986,12 +108,6 @@
    "key": "david-puentez",
    "performers": [
     "david-puentez"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -1000,12 +116,6 @@
    "key": "tujamo",
    "performers": [
     "tujamo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -1014,12 +124,6 @@
    "key": "boris-brejcha",
    "performers": [
     "boris-brejcha"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -1028,12 +132,6 @@
    "key": "robin-schulz",
    "performers": [
     "robin-schulz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -1042,150 +140,214 @@
    "key": "w-and-w",
    "performers": [
     "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
-   "id": "parookaville-2025:monamour",
-   "name": "Monamour",
-   "key": "monamour",
+   "id": "parookaville-2025:dimitri-vegas-vinyl-only",
+   "name": "Dimitri Vegas (Vinyl Only)",
+   "key": "dimitri-vegas-vinyl-only",
    "performers": [
-    "monamour"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    }
+    "dimitri-vegas-vinyl-only"
    ]
   },
   {
-   "id": "parookaville-2025:angie-mill",
-   "name": "Angie Mill",
-   "key": "angie-mill",
+   "id": "parookaville-2025:bennett",
+   "name": "Bennett",
+   "key": "bennett",
    "performers": [
-    "angie-mill"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:mainstage"
-    }
+    "bennett"
    ]
   },
   {
-   "id": "parookaville-2025:felicia-bianco",
-   "name": "Felicia Bianco",
-   "key": "felicia-bianco",
+   "id": "parookaville-2025:noel-holler",
+   "name": "Noel Holler",
+   "key": "noel-holler",
    "performers": [
-    "felicia-bianco"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "noel-holler"
    ]
   },
   {
-   "id": "parookaville-2025:fabee-music",
-   "name": "Fabee Music",
-   "key": "fabee-music",
+   "id": "parookaville-2025:younotus",
+   "name": "YouNotUs",
+   "key": "younotus",
    "performers": [
-    "fabee-music"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "younotus"
    ]
   },
   {
-   "id": "parookaville-2025:blondex",
-   "name": "Blondex",
-   "key": "blondex",
+   "id": "parookaville-2025:glockenbach",
+   "name": "Glockenbach",
+   "key": "glockenbach",
    "performers": [
-    "blondex"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "glockenbach"
    ]
   },
   {
-   "id": "parookaville-2025:ve-ra",
-   "name": "Ve/ra",
-   "key": "ve-ra",
+   "id": "parookaville-2025:moguai",
+   "name": "Moguai",
+   "key": "moguai",
    "performers": [
-    "ve-ra"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "moguai"
    ]
   },
   {
-   "id": "parookaville-2025:luude",
-   "name": "Luude",
-   "key": "luude",
+   "id": "parookaville-2025:vize",
+   "name": "VIZE",
+   "key": "vize",
    "performers": [
-    "luude"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
+    "vize"
    ]
   },
   {
-   "id": "parookaville-2025:malaa-s-alter-ego",
-   "name": "MALAA'S ALTER EGO",
-   "key": "malaa-s-alter-ego",
+   "id": "parookaville-2025:felix-jaehn",
+   "name": "Felix Jaehn",
+   "key": "felix-jaehn",
    "performers": [
-    "malaa-s-alter-ego"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
+    "felix-jaehn"
    ]
   },
   {
-   "id": "parookaville-2025:murdock-and-mc-mota",
-   "name": "MURDOCK & MC MOTA",
-   "key": "murdock-and-mc-mota",
+   "id": "parookaville-2025:opening-ceremony-new-bill-s-factory",
+   "name": "OPENING CEREMONY NEW BILL´S FACTORY",
+   "key": "opening-ceremony-new-bill-s-factory",
    "performers": [
-    "murdock-and-mc-mota"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
+    "opening-ceremony-new-bill-s-factory"
+   ]
+  },
+  {
+   "id": "parookaville-2025:gestort-aber-geil",
+   "name": "Gestört aber GeiL",
+   "key": "gestort-aber-geil",
+   "performers": [
+    "gestort-aber-geil"
+   ]
+  },
+  {
+   "id": "parookaville-2025:lari-luke",
+   "name": "Lari Luke",
+   "key": "lari-luke",
+   "performers": [
+    "lari-luke"
+   ]
+  },
+  {
+   "id": "parookaville-2025:bunt",
+   "name": "BUNT.",
+   "key": "bunt",
+   "performers": [
+    "bunt"
+   ]
+  },
+  {
+   "id": "parookaville-2025:le-shuuk",
+   "name": "Le Shuuk",
+   "key": "le-shuuk",
+   "performers": [
+    "le-shuuk"
+   ]
+  },
+  {
+   "id": "parookaville-2025:broken-element",
+   "name": "Broken Element",
+   "key": "broken-element",
+   "performers": [
+    "broken-element"
+   ]
+  },
+  {
+   "id": "parookaville-2025:devin-wild",
+   "name": "Devin Wild",
+   "key": "devin-wild",
+   "performers": [
+    "devin-wild"
+   ]
+  },
+  {
+   "id": "parookaville-2025:d-sturb",
+   "name": "D-Sturb",
+   "key": "d-sturb",
+   "performers": [
+    "d-sturb"
+   ]
+  },
+  {
+   "id": "parookaville-2025:gunz-for-hire",
+   "name": "Gunz for Hire",
+   "key": "gunz-for-hire",
+   "performers": [
+    "gunz-for-hire"
+   ]
+  },
+  {
+   "id": "parookaville-2025:mish",
+   "name": "Mish",
+   "key": "mish",
+   "performers": [
+    "mish"
+   ]
+  },
+  {
+   "id": "parookaville-2025:rebelion",
+   "name": "Rebelion",
+   "key": "rebelion",
+   "performers": [
+    "rebelion"
+   ]
+  },
+  {
+   "id": "parookaville-2025:vertile",
+   "name": "Vertile",
+   "key": "vertile",
+   "performers": [
+    "vertile"
+   ]
+  },
+  {
+   "id": "parookaville-2025:warface",
+   "name": "Warface",
+   "key": "warface",
+   "performers": [
+    "warface"
+   ]
+  },
+  {
+   "id": "parookaville-2025:radical-redemption",
+   "name": "Radical Redemption",
+   "key": "radical-redemption",
+   "performers": [
+    "radical-redemption"
+   ]
+  },
+  {
+   "id": "parookaville-2025:dual-damage",
+   "name": "Dual Damage",
+   "key": "dual-damage",
+   "performers": [
+    "dual-damage"
+   ]
+  },
+  {
+   "id": "parookaville-2025:sefa",
+   "name": "Sefa",
+   "key": "sefa",
+   "performers": [
+    "sefa"
+   ]
+  },
+  {
+   "id": "parookaville-2025:deadly-guns-x-n-vitral",
+   "name": "Deadly Guns X N-Vitral",
+   "key": "deadly-guns-x-n-vitral",
+   "performers": [
+    "deadly-guns-x-n-vitral"
+   ]
+  },
+  {
+   "id": "parookaville-2025:lil-texas",
+   "name": "Lil Texas",
+   "key": "lil-texas",
+   "performers": [
+    "lil-texas"
    ]
   },
   {
@@ -1194,12 +356,6 @@
    "key": "makla",
    "performers": [
     "makla"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -1208,12 +364,6 @@
    "key": "sekula",
    "performers": [
     "sekula"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -1222,12 +372,6 @@
    "key": "toxsyck",
    "performers": [
     "toxsyck"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -1236,12 +380,6 @@
    "key": "dan-lee",
    "performers": [
     "dan-lee"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -1250,12 +388,6 @@
    "key": "eskei83",
    "performers": [
     "eskei83"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -1264,12 +396,6 @@
    "key": "hol",
    "performers": [
     "hol"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -1278,12 +404,6 @@
    "key": "riot-ten",
    "performers": [
     "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -1292,90 +412,30 @@
    "key": "holy-goof",
    "performers": [
     "holy-goof"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
-   "id": "parookaville-2025:assane-badiane",
-   "name": "Assane Badiane",
-   "key": "assane-badiane",
+   "id": "parookaville-2025:luude",
+   "name": "Luude",
+   "key": "luude",
    "performers": [
-    "assane-badiane"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:theatre"
-    }
+    "luude"
    ]
   },
   {
-   "id": "parookaville-2025:disco-danny-and-the-queens-show",
-   "name": "Disco Danny & The Queens Show",
-   "key": "disco-danny-and-the-queens-show",
+   "id": "parookaville-2025:malaa-s-alter-ego",
+   "name": "MALAA'S ALTER EGO",
+   "key": "malaa-s-alter-ego",
    "performers": [
-    "disco-danny-and-the-queens-show"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:theatre"
-    },
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:theatre"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:theatre"
-    }
+    "malaa-s-alter-ego"
    ]
   },
   {
-   "id": "parookaville-2025:ely-oaks",
-   "name": "Ely Oaks",
-   "key": "ely-oaks",
+   "id": "parookaville-2025:murdock-and-mc-mota",
+   "name": "MURDOCK & MC MOTA",
+   "key": "murdock-and-mc-mota",
    "performers": [
-    "ely-oaks"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:rewi",
-   "name": "Rewi",
-   "key": "rewi",
-   "performers": [
-    "rewi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:chris-el-greco",
-   "name": "Chris el Greco",
-   "key": "chris-el-greco",
-   "performers": [
-    "chris-el-greco"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
+    "murdock-and-mc-mota"
    ]
   },
   {
@@ -1384,12 +444,6 @@
    "key": "henri-pfr",
    "performers": [
     "henri-pfr"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -1398,12 +452,6 @@
    "key": "sarazar",
    "performers": [
     "sarazar"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -1412,12 +460,6 @@
    "key": "felix-krocher",
    "performers": [
     "felix-krocher"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -1426,12 +468,6 @@
    "key": "klaudia-gawlas",
    "performers": [
     "klaudia-gawlas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -1440,12 +476,6 @@
    "key": "sonny-wern",
    "performers": [
     "sonny-wern"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -1454,12 +484,6 @@
    "key": "kxxma",
    "performers": [
     "kxxma"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -1468,684 +492,382 @@
    "key": "niklas-dee",
    "performers": [
     "niklas-dee"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
-   "id": "parookaville-2025:sub-zero-project",
-   "name": "Sub Zero Project",
-   "key": "sub-zero-project",
+   "id": "parookaville-2025:ely-oaks",
+   "name": "Ely Oaks",
+   "key": "ely-oaks",
    "performers": [
-    "sub-zero-project"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "ely-oaks"
    ]
   },
   {
-   "id": "parookaville-2025:ran-d",
-   "name": "Ran-D",
-   "key": "ran-d",
+   "id": "parookaville-2025:rewi",
+   "name": "Rewi",
+   "key": "rewi",
    "performers": [
-    "ran-d"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "rewi"
    ]
   },
   {
-   "id": "parookaville-2025:zelecter",
-   "name": "Zelecter",
-   "key": "zelecter",
+   "id": "parookaville-2025:chris-el-greco",
+   "name": "Chris el Greco",
+   "key": "chris-el-greco",
    "performers": [
-    "zelecter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "chris-el-greco"
    ]
   },
   {
-   "id": "parookaville-2025:tesfy",
-   "name": "TESFY",
-   "key": "tesfy",
+   "id": "parookaville-2025:the-ironix",
+   "name": "The Ironix",
+   "key": "the-ironix",
    "performers": [
-    "tesfy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "the-ironix"
    ]
   },
   {
-   "id": "parookaville-2025:maxtreme",
-   "name": "Maxtreme",
-   "key": "maxtreme",
+   "id": "parookaville-2025:teddy-o",
+   "name": "Teddy-O",
+   "key": "teddy-o",
    "performers": [
-    "maxtreme"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "teddy-o"
    ]
   },
   {
-   "id": "parookaville-2025:jebroer-x-lost-identity-x-teknoclash",
-   "name": "Jebroer X Lost Identity X Teknoclash",
-   "key": "jebroer-x-lost-identity-x-teknoclash",
+   "id": "parookaville-2025:levi",
+   "name": "Levi",
+   "key": "levi",
    "performers": [
-    "jebroer-x-lost-identity-x-teknoclash"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "levi"
    ]
   },
   {
-   "id": "parookaville-2025:harris-and-ford",
-   "name": "Harris & Ford",
-   "key": "harris-and-ford",
+   "id": "parookaville-2025:alex-wann",
+   "name": "Alex Wann",
+   "key": "alex-wann",
    "performers": [
-    "harris-and-ford"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "alex-wann"
    ]
   },
   {
-   "id": "parookaville-2025:coone",
-   "name": "Coone",
-   "key": "coone",
+   "id": "parookaville-2025:shimza",
+   "name": "Shimza",
+   "key": "shimza",
    "performers": [
-    "coone"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "shimza"
    ]
   },
   {
-   "id": "parookaville-2025:da-tweekaz",
-   "name": "Da Tweekaz",
-   "key": "da-tweekaz",
+   "id": "parookaville-2025:hugel",
+   "name": "Hugel",
+   "key": "hugel",
    "performers": [
-    "da-tweekaz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "hugel"
    ]
   },
   {
-   "id": "parookaville-2025:brennan-heart",
-   "name": "Brennan Heart",
-   "key": "brennan-heart",
+   "id": "parookaville-2025:topic",
+   "name": "Topic",
+   "key": "topic",
    "performers": [
-    "brennan-heart"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "topic"
    ]
   },
   {
-   "id": "parookaville-2025:d-block-and-s-te-fan",
-   "name": "D‑Block & S‑te‑Fan",
-   "key": "d-block-and-s-te-fan",
+   "id": "parookaville-2025:rivo",
+   "name": "Rivo",
+   "key": "rivo",
    "performers": [
-    "d-block-and-s-te-fan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "rivo"
    ]
   },
   {
-   "id": "parookaville-2025:frizzo",
-   "name": "Frizzo",
-   "key": "frizzo",
+   "id": "parookaville-2025:evil-jared",
+   "name": "Evil Jared",
+   "key": "evil-jared",
    "performers": [
-    "frizzo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "evil-jared"
    ]
   },
   {
-   "id": "parookaville-2025:evil-jared-and-krogi",
-   "name": "Evil Jared & Krogi",
-   "key": "evil-jared-and-krogi",
+   "id": "parookaville-2025:grungurtelrosen",
+   "name": "Grüngürtelrosen",
+   "key": "grungurtelrosen",
    "performers": [
-    "evil-jared-and-krogi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "grungurtelrosen"
    ]
   },
   {
-   "id": "parookaville-2025:cat-ballou",
-   "name": "Cat Ballou",
-   "key": "cat-ballou",
+   "id": "parookaville-2025:eko-fresh",
+   "name": "Eko Fresh",
+   "key": "eko-fresh",
    "performers": [
-    "cat-ballou"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "eko-fresh"
    ]
   },
   {
-   "id": "parookaville-2025:mambo-kurt",
-   "name": "Mambo Kurt",
-   "key": "mambo-kurt",
+   "id": "parookaville-2025:team-rhythmusgymnastik",
+   "name": "Team Rhythmusgymnastik",
+   "key": "team-rhythmusgymnastik",
    "performers": [
-    "mambo-kurt"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "team-rhythmusgymnastik"
    ]
   },
   {
-   "id": "parookaville-2025:le-fly",
-   "name": "Le Fly",
-   "key": "le-fly",
+   "id": "parookaville-2025:pink-poms",
+   "name": "Pink Poms",
+   "key": "pink-poms",
    "performers": [
-    "le-fly"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "pink-poms"
    ]
   },
   {
-   "id": "parookaville-2025:roberto-blanco",
-   "name": "Roberto Blanco",
-   "key": "roberto-blanco",
+   "id": "parookaville-2025:257ers",
+   "name": "257ers",
+   "key": "257ers",
    "performers": [
-    "roberto-blanco"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "257ers"
    ]
   },
   {
-   "id": "parookaville-2025:blumchen",
-   "name": "Blümchen",
-   "key": "blumchen",
+   "id": "parookaville-2025:ikkimel",
+   "name": "Ikkimel",
+   "key": "ikkimel",
    "performers": [
-    "blumchen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "ikkimel"
    ]
   },
   {
-   "id": "parookaville-2025:pa69",
-   "name": "PA69",
-   "key": "pa69",
+   "id": "parookaville-2025:filow",
+   "name": "Filow",
+   "key": "filow",
    "performers": [
-    "pa69"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "filow"
    ]
   },
   {
-   "id": "parookaville-2025:sara-landry",
-   "name": "Sara Landry",
-   "key": "sara-landry",
+   "id": "parookaville-2025:podcast-max-and-moritz",
+   "name": "PODCAST Max & Moritz",
+   "key": "podcast-max-and-moritz",
    "performers": [
-    "sara-landry"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "podcast-max-and-moritz"
    ]
   },
   {
-   "id": "parookaville-2025:cloudy-x-kuko",
-   "name": "Cloudy X Kuko",
-   "key": "cloudy-x-kuko",
+   "id": "parookaville-2025:akrobatik-show",
+   "name": "Akrobatik Show",
+   "key": "akrobatik-show",
    "performers": [
-    "cloudy-x-kuko"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "akrobatik-show"
    ]
   },
   {
-   "id": "parookaville-2025:christopher-bongard",
-   "name": "Christopher Bongard",
-   "key": "christopher-bongard",
+   "id": "parookaville-2025:assane-badiane",
+   "name": "Assane Badiane",
+   "key": "assane-badiane",
    "performers": [
-    "christopher-bongard"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "assane-badiane"
    ]
   },
   {
-   "id": "parookaville-2025:drumcomplex",
-   "name": "Drumcomplex",
-   "key": "drumcomplex",
+   "id": "parookaville-2025:bezerkus-bingo",
+   "name": "Bezerkus Bingo",
+   "key": "bezerkus-bingo",
    "performers": [
-    "drumcomplex"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "bezerkus-bingo"
    ]
   },
   {
-   "id": "parookaville-2025:amber-broos",
-   "name": "Amber Broos",
-   "key": "amber-broos",
+   "id": "parookaville-2025:disco-danny-and-the-queens-show",
+   "name": "Disco Danny & The Queens Show",
+   "key": "disco-danny-and-the-queens-show",
    "performers": [
-    "amber-broos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "disco-danny-and-the-queens-show"
    ]
   },
   {
-   "id": "parookaville-2025:hector-oaks",
-   "name": "Héctor Oaks",
-   "key": "hector-oaks",
+   "id": "parookaville-2025:steven-verrip",
+   "name": "Steven Verrip",
+   "key": "steven-verrip",
    "performers": [
-    "hector-oaks"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "steven-verrip"
    ]
   },
   {
-   "id": "parookaville-2025:alignment",
-   "name": "Alignment",
-   "key": "alignment",
+   "id": "parookaville-2025:daniel-danger",
+   "name": "Daniel Danger",
+   "key": "daniel-danger",
    "performers": [
-    "alignment"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "daniel-danger"
    ]
   },
   {
-   "id": "parookaville-2025:i-hate-models",
-   "name": "I Hate Models",
-   "key": "i-hate-models",
+   "id": "parookaville-2025:jc-zeller-s-fun-bus",
+   "name": "JC ZELLER'S FUN BUS",
+   "key": "jc-zeller-s-fun-bus",
    "performers": [
-    "i-hate-models"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "jc-zeller-s-fun-bus"
    ]
   },
   {
-   "id": "parookaville-2025:groove-shack",
-   "name": "Groove Shack",
-   "key": "groove-shack",
+   "id": "parookaville-2025:leon-precek",
+   "name": "Leon Precek",
+   "key": "leon-precek",
    "performers": [
-    "groove-shack"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "leon-precek"
    ]
   },
   {
-   "id": "parookaville-2025:ave",
-   "name": "AVE",
-   "key": "ave",
+   "id": "parookaville-2025:amounka",
+   "name": "Amounka",
+   "key": "amounka",
    "performers": [
-    "ave"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "amounka"
    ]
   },
   {
-   "id": "parookaville-2025:crupo",
-   "name": "Crüpo",
-   "key": "crupo",
+   "id": "parookaville-2025:with-u",
+   "name": "With U",
+   "key": "with-u",
    "performers": [
-    "crupo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "with-u"
    ]
   },
   {
-   "id": "parookaville-2025:sam-collins",
-   "name": "Sam Collins",
-   "key": "sam-collins",
+   "id": "parookaville-2025:kid-simius",
+   "name": "Kid Simius",
+   "key": "kid-simius",
    "performers": [
-    "sam-collins"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "kid-simius"
    ]
   },
   {
-   "id": "parookaville-2025:james-hype",
-   "name": "James Hype",
-   "key": "james-hype",
+   "id": "parookaville-2025:tujamo-x-lost-identity",
+   "name": "Tujamo X Lost Identity",
+   "key": "tujamo-x-lost-identity",
    "performers": [
-    "james-hype"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "tujamo-x-lost-identity"
    ]
   },
   {
-   "id": "parookaville-2025:brandon",
-   "name": "Brandon",
-   "key": "brandon",
+   "id": "parookaville-2025:marvin-s-x-romano",
+   "name": "Marvin S. X Romano",
+   "key": "marvin-s-x-romano",
    "performers": [
-    "brandon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "marvin-s-x-romano"
    ]
   },
   {
-   "id": "parookaville-2025:ares-carter",
-   "name": "Ares Carter",
-   "key": "ares-carter",
+   "id": "parookaville-2025:nena-polap",
+   "name": "Nena Polap",
+   "key": "nena-polap",
    "performers": [
-    "ares-carter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "nena-polap"
    ]
   },
   {
-   "id": "parookaville-2025:pajane",
-   "name": "Pajane",
-   "key": "pajane",
+   "id": "parookaville-2025:rizzy",
+   "name": "Rizzy",
+   "key": "rizzy",
    "performers": [
-    "pajane"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "rizzy"
    ]
   },
   {
-   "id": "parookaville-2025:lovra",
-   "name": "Lovra",
-   "key": "lovra",
+   "id": "parookaville-2025:simeon",
+   "name": "Simeon",
+   "key": "simeon",
    "performers": [
-    "lovra"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "simeon"
    ]
   },
   {
-   "id": "parookaville-2025:regard",
-   "name": "Regard",
-   "key": "regard",
+   "id": "parookaville-2025:klara-yard",
+   "name": "Klara Yard",
+   "key": "klara-yard",
    "performers": [
-    "regard"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "klara-yard"
    ]
   },
   {
-   "id": "parookaville-2025:tita-lau",
-   "name": "Tita Lau",
-   "key": "tita-lau",
+   "id": "parookaville-2025:chrissyjeey",
+   "name": "Chrissyjeey",
+   "key": "chrissyjeey",
    "performers": [
-    "tita-lau"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "chrissyjeey"
    ]
   },
   {
-   "id": "parookaville-2025:meduza",
-   "name": "Meduza",
-   "key": "meduza",
+   "id": "parookaville-2025:elrajas-x-bishalbacht",
+   "name": "Elrajas X bishalbacht",
+   "key": "elrajas-x-bishalbacht",
    "performers": [
-    "meduza"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "elrajas-x-bishalbacht"
    ]
   },
   {
-   "id": "parookaville-2025:salvatore-mancuso",
-   "name": "Salvatore Mancuso",
-   "key": "salvatore-mancuso",
+   "id": "parookaville-2025:stinson",
+   "name": "Stinson",
+   "key": "stinson",
    "performers": [
-    "salvatore-mancuso"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jukebus"
-    }
+    "stinson"
    ]
   },
   {
-   "id": "parookaville-2025:steff-da-campo",
-   "name": "Steff da Campo",
-   "key": "steff-da-campo",
+   "id": "parookaville-2025:mbp",
+   "name": "MBP",
+   "key": "mbp",
    "performers": [
-    "steff-da-campo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "mbp"
    ]
   },
   {
-   "id": "parookaville-2025:juf-x",
-   "name": "Juf-X",
-   "key": "juf-x",
+   "id": "parookaville-2025:monamour",
+   "name": "Monamour",
+   "key": "monamour",
    "performers": [
-    "juf-x"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "monamour"
    ]
   },
   {
-   "id": "parookaville-2025:kimberly",
-   "name": "Kimberly",
-   "key": "kimberly",
+   "id": "parookaville-2025:angie-mill",
+   "name": "Angie Mill",
+   "key": "angie-mill",
    "performers": [
-    "kimberly"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "angie-mill"
    ]
   },
   {
-   "id": "parookaville-2025:raphael-nuevo",
-   "name": "Raphael Nuevo",
-   "key": "raphael-nuevo",
+   "id": "parookaville-2025:felicia-bianco",
+   "name": "Felicia Bianco",
+   "key": "felicia-bianco",
    "performers": [
-    "raphael-nuevo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "felicia-bianco"
    ]
   },
   {
-   "id": "parookaville-2025:richard-judge",
-   "name": "Richard Judge",
-   "key": "richard-judge",
+   "id": "parookaville-2025:fabee-music",
+   "name": "Fabee Music",
+   "key": "fabee-music",
    "performers": [
-    "richard-judge"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "fabee-music"
    ]
   },
   {
-   "id": "parookaville-2025:relova",
-   "name": "Relova",
-   "key": "relova",
+   "id": "parookaville-2025:blondex",
+   "name": "Blondex",
+   "key": "blondex",
    "performers": [
-    "relova"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "blondex"
    ]
   },
   {
-   "id": "parookaville-2025:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
+   "id": "parookaville-2025:ve-ra",
+   "name": "Ve/ra",
+   "key": "ve-ra",
    "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
-   ]
-  },
-  {
-   "id": "parookaville-2025:hbz",
-   "name": "HBz",
-   "key": "hbz",
-   "performers": [
-    "hbz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
+    "ve-ra"
    ]
   },
   {
@@ -2154,12 +876,6 @@
    "key": "cyril",
    "performers": [
     "cyril"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -2168,12 +884,6 @@
    "key": "notion",
    "performers": [
     "notion"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -2182,12 +892,6 @@
    "key": "blasterjaxx",
    "performers": [
     "blasterjaxx"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -2196,12 +900,6 @@
    "key": "alle-farben",
    "performers": [
     "alle-farben"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -2210,12 +908,6 @@
    "key": "morten",
    "performers": [
     "morten"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -2224,12 +916,6 @@
    "key": "oliver-heldens",
    "performers": [
     "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -2238,12 +924,6 @@
    "key": "alok",
    "performers": [
     "alok"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -2252,138 +932,182 @@
    "key": "timmy-trumpet",
    "performers": [
     "timmy-trumpet"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
-   "id": "parookaville-2025:mate",
-   "name": "Maté",
-   "key": "mate",
+   "id": "parookaville-2025:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
    "performers": [
-    "mate"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    }
+    "steve-aoki"
    ]
   },
   {
-   "id": "parookaville-2025:lahos",
-   "name": "Lahos",
-   "key": "lahos",
+   "id": "parookaville-2025:grand-parookaville-ceremony",
+   "name": "GRAND PAROOKAVILLE CEREMONY",
+   "key": "grand-parookaville-ceremony",
    "performers": [
-    "lahos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    }
+    "grand-parookaville-ceremony"
    ]
   },
   {
-   "id": "parookaville-2025:bassmassage",
-   "name": "Bassmassage",
-   "key": "bassmassage",
+   "id": "parookaville-2025:hbz",
+   "name": "HBz",
+   "key": "hbz",
    "performers": [
-    "bassmassage"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    }
+    "hbz"
    ]
   },
   {
-   "id": "parookaville-2025:nika-herero",
-   "name": "Nika Herero",
-   "key": "nika-herero",
+   "id": "parookaville-2025:zelecter",
+   "name": "Zelecter",
+   "key": "zelecter",
    "performers": [
-    "nika-herero"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "zelecter"
    ]
   },
   {
-   "id": "parookaville-2025:jasmin-blust",
-   "name": "Jasmin Blust",
-   "key": "jasmin-blust",
+   "id": "parookaville-2025:tesfy",
+   "name": "TESFY",
+   "key": "tesfy",
    "performers": [
-    "jasmin-blust"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "tesfy"
    ]
   },
   {
-   "id": "parookaville-2025:toby-romeo",
-   "name": "Toby Romeo",
-   "key": "toby-romeo",
+   "id": "parookaville-2025:maxtreme",
+   "name": "Maxtreme",
+   "key": "maxtreme",
    "performers": [
-    "toby-romeo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "maxtreme"
    ]
   },
   {
-   "id": "parookaville-2025:atb",
-   "name": "ATB",
-   "key": "atb",
+   "id": "parookaville-2025:jebroer-x-lost-identity-x-teknoclash",
+   "name": "Jebroer X Lost Identity X Teknoclash",
+   "key": "jebroer-x-lost-identity-x-teknoclash",
    "performers": [
-    "atb"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
+    "jebroer-x-lost-identity-x-teknoclash"
    ]
   },
   {
-   "id": "parookaville-2025:fedde-le-grand",
-   "name": "Fedde le Grand",
-   "key": "fedde-le-grand",
+   "id": "parookaville-2025:harris-and-ford",
+   "name": "Harris & Ford",
+   "key": "harris-and-ford",
    "performers": [
-    "fedde-le-grand"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
+    "harris-and-ford"
    ]
   },
   {
-   "id": "parookaville-2025:alex-christensen",
-   "name": "Alex Christensen",
-   "key": "alex-christensen",
+   "id": "parookaville-2025:coone",
+   "name": "Coone",
+   "key": "coone",
    "performers": [
-    "alex-christensen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
+    "coone"
+   ]
+  },
+  {
+   "id": "parookaville-2025:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ]
+  },
+  {
+   "id": "parookaville-2025:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ]
+  },
+  {
+   "id": "parookaville-2025:d-block-and-s-te-fan",
+   "name": "D‑Block & S‑te‑Fan",
+   "key": "d-block-and-s-te-fan",
+   "performers": [
+    "d-block-and-s-te-fan"
+   ]
+  },
+  {
+   "id": "parookaville-2025:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ]
+  },
+  {
+   "id": "parookaville-2025:ran-d",
+   "name": "Ran-D",
+   "key": "ran-d",
+   "performers": [
+    "ran-d"
+   ]
+  },
+  {
+   "id": "parookaville-2025:christopher-bongard",
+   "name": "Christopher Bongard",
+   "key": "christopher-bongard",
+   "performers": [
+    "christopher-bongard"
+   ]
+  },
+  {
+   "id": "parookaville-2025:drumcomplex",
+   "name": "Drumcomplex",
+   "key": "drumcomplex",
+   "performers": [
+    "drumcomplex"
+   ]
+  },
+  {
+   "id": "parookaville-2025:amber-broos",
+   "name": "Amber Broos",
+   "key": "amber-broos",
+   "performers": [
+    "amber-broos"
+   ]
+  },
+  {
+   "id": "parookaville-2025:hector-oaks",
+   "name": "Héctor Oaks",
+   "key": "hector-oaks",
+   "performers": [
+    "hector-oaks"
+   ]
+  },
+  {
+   "id": "parookaville-2025:alignment",
+   "name": "Alignment",
+   "key": "alignment",
+   "performers": [
+    "alignment"
+   ]
+  },
+  {
+   "id": "parookaville-2025:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
+   ]
+  },
+  {
+   "id": "parookaville-2025:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ]
+  },
+  {
+   "id": "parookaville-2025:cloudy-x-kuko",
+   "name": "Cloudy X Kuko",
+   "key": "cloudy-x-kuko",
+   "performers": [
+    "cloudy-x-kuko"
    ]
   },
   {
@@ -2392,12 +1116,6 @@
    "key": "markus-gardeweg",
    "performers": [
     "markus-gardeweg"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -2406,12 +1124,6 @@
    "key": "phats-and-small",
    "performers": [
     "phats-and-small"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -2420,12 +1132,6 @@
    "key": "the-shapeshifters",
    "performers": [
     "the-shapeshifters"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -2434,12 +1140,6 @@
    "key": "mousse-t",
    "performers": [
     "mousse-t"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -2448,12 +1148,6 @@
    "key": "mark-knight",
    "performers": [
     "mark-knight"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -2462,12 +1156,6 @@
    "key": "da-hool",
    "performers": [
     "da-hool"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -2476,58 +1164,30 @@
    "key": "laidback-luke",
    "performers": [
     "laidback-luke"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
-   "id": "parookaville-2025:justin-tinderdate-x-elotrance",
-   "name": "Justin Tinderdate X EloTrance",
-   "key": "justin-tinderdate-x-elotrance",
+   "id": "parookaville-2025:atb",
+   "name": "ATB",
+   "key": "atb",
    "performers": [
-    "justin-tinderdate-x-elotrance"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "atb"
    ]
   },
   {
-   "id": "parookaville-2025:upper90",
-   "name": "Upper90",
-   "key": "upper90",
+   "id": "parookaville-2025:fedde-le-grand",
+   "name": "Fedde le Grand",
+   "key": "fedde-le-grand",
    "performers": [
-    "upper90"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    }
+    "fedde-le-grand"
    ]
   },
   {
-   "id": "parookaville-2025:trancemaster-krause",
-   "name": "Trancemaster Krause",
-   "key": "trancemaster-krause",
+   "id": "parookaville-2025:alex-christensen",
+   "name": "Alex Christensen",
+   "key": "alex-christensen",
    "performers": [
-    "trancemaster-krause"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    }
+    "alex-christensen"
    ]
   },
   {
@@ -2536,12 +1196,6 @@
    "key": "cara-elizabeth",
    "performers": [
     "cara-elizabeth"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -2550,12 +1204,6 @@
    "key": "george-aka-dr-radsport",
    "performers": [
     "george-aka-dr-radsport"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -2564,12 +1212,6 @@
    "key": "prada2000",
    "performers": [
     "prada2000"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -2578,12 +1220,6 @@
    "key": "benwal",
    "performers": [
     "benwal"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -2592,12 +1228,6 @@
    "key": "malugi",
    "performers": [
     "malugi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -2606,520 +1236,318 @@
    "key": "hannah-laing",
    "performers": [
     "hannah-laing"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
-   "id": "parookaville-2025:finch",
-   "name": "FiNCH",
-   "key": "finch",
+   "id": "parookaville-2025:justin-tinderdate-x-elotrance",
+   "name": "Justin Tinderdate X EloTrance",
+   "key": "justin-tinderdate-x-elotrance",
    "performers": [
-    "finch"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "justin-tinderdate-x-elotrance"
    ]
   },
   {
-   "id": "parookaville-2025:stvw-live",
-   "name": "STVW (Live)",
-   "key": "stvw-live",
+   "id": "parookaville-2025:upper90",
+   "name": "Upper90",
+   "key": "upper90",
    "performers": [
-    "stvw-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "upper90"
    ]
   },
   {
-   "id": "parookaville-2025:clockclock",
-   "name": "ClockClock",
-   "key": "clockclock",
+   "id": "parookaville-2025:trancemaster-krause",
+   "name": "Trancemaster Krause",
+   "key": "trancemaster-krause",
    "performers": [
-    "clockclock"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "trancemaster-krause"
    ]
   },
   {
-   "id": "parookaville-2025:meute",
-   "name": "Meute",
-   "key": "meute",
+   "id": "parookaville-2025:ares-carter",
+   "name": "Ares Carter",
+   "key": "ares-carter",
    "performers": [
-    "meute"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "ares-carter"
    ]
   },
   {
-   "id": "parookaville-2025:fritz-kalkbrenner",
-   "name": "Fritz Kalkbrenner",
-   "key": "fritz-kalkbrenner",
+   "id": "parookaville-2025:pajane",
+   "name": "Pajane",
+   "key": "pajane",
    "performers": [
-    "fritz-kalkbrenner"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "pajane"
    ]
   },
   {
-   "id": "parookaville-2025:kshmr-live",
-   "name": "KSHMR (Live)",
-   "key": "kshmr-live",
+   "id": "parookaville-2025:lovra",
+   "name": "Lovra",
+   "key": "lovra",
    "performers": [
-    "kshmr-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "lovra"
    ]
   },
   {
-   "id": "parookaville-2025:15-years-of-dr-peacock-live",
-   "name": "15 years of Dr. Peacock Live",
-   "key": "15-years-of-dr-peacock-live",
+   "id": "parookaville-2025:regard",
+   "name": "Regard",
+   "key": "regard",
    "performers": [
-    "15-years-of-dr-peacock-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:bill-s-factory"
-    }
+    "regard"
    ]
   },
   {
-   "id": "parookaville-2025:steve-marks",
-   "name": "Steve Marks",
-   "key": "steve-marks",
+   "id": "parookaville-2025:tita-lau",
+   "name": "Tita Lau",
+   "key": "tita-lau",
    "performers": [
-    "steve-marks"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "tita-lau"
    ]
   },
   {
-   "id": "parookaville-2025:tons",
-   "name": "Töns",
-   "key": "tons",
+   "id": "parookaville-2025:meduza",
+   "name": "Meduza",
+   "key": "meduza",
    "performers": [
-    "tons"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "meduza"
    ]
   },
   {
-   "id": "parookaville-2025:2-engel-and-charlie",
-   "name": "2 Engel & Charlie",
-   "key": "2-engel-and-charlie",
+   "id": "parookaville-2025:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
    "performers": [
-    "2-engel-and-charlie"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "james-hype"
    ]
   },
   {
-   "id": "parookaville-2025:jan-christian-zeller",
-   "name": "Jan-Christian Zeller",
-   "key": "jan-christian-zeller",
+   "id": "parookaville-2025:secret-b2b",
+   "name": "SECRET B2B",
+   "key": "secret-b2b",
    "performers": [
-    "jan-christian-zeller"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "secret-b2b"
    ]
   },
   {
-   "id": "parookaville-2025:cascada",
-   "name": "Cascada",
-   "key": "cascada",
+   "id": "parookaville-2025:brandon",
+   "name": "Brandon",
+   "key": "brandon",
    "performers": [
-    "cascada"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "brandon"
    ]
   },
   {
-   "id": "parookaville-2025:lorenz-buffel",
-   "name": "Lorenz Büffel",
-   "key": "lorenz-buffel",
+   "id": "parookaville-2025:evil-jared-and-krogi",
+   "name": "Evil Jared & Krogi",
+   "key": "evil-jared-and-krogi",
    "performers": [
-    "lorenz-buffel"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "evil-jared-and-krogi"
    ]
   },
   {
-   "id": "parookaville-2025:mia-julia",
-   "name": "Mia Julia",
-   "key": "mia-julia",
+   "id": "parookaville-2025:cat-ballou",
+   "name": "Cat Ballou",
+   "key": "cat-ballou",
    "performers": [
-    "mia-julia"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "cat-ballou"
    ]
   },
   {
-   "id": "parookaville-2025:domenico-anzaldi",
-   "name": "Domenico Anzaldi",
-   "key": "domenico-anzaldi",
+   "id": "parookaville-2025:mambo-kurt",
+   "name": "Mambo Kurt",
+   "key": "mambo-kurt",
    "performers": [
-    "domenico-anzaldi"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:brainwash"
-    }
+    "mambo-kurt"
    ]
   },
   {
-   "id": "parookaville-2025:benjamin-r",
-   "name": "Benjamin R",
-   "key": "benjamin-r",
+   "id": "parookaville-2025:le-fly",
+   "name": "Le Fly",
+   "key": "le-fly",
    "performers": [
-    "benjamin-r"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "le-fly"
    ]
   },
   {
-   "id": "parookaville-2025:laura-van-dam",
-   "name": "Laura van Dam",
-   "key": "laura-van-dam",
+   "id": "parookaville-2025:roberto-blanco",
+   "name": "Roberto Blanco",
+   "key": "roberto-blanco",
    "performers": [
-    "laura-van-dam"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "roberto-blanco"
    ]
   },
   {
-   "id": "parookaville-2025:cosmic-gate",
-   "name": "Cosmic Gate",
-   "key": "cosmic-gate",
+   "id": "parookaville-2025:blumchen",
+   "name": "Blümchen",
+   "key": "blumchen",
    "performers": [
-    "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "blumchen"
    ]
   },
   {
-   "id": "parookaville-2025:kolsch",
-   "name": "Kölsch",
-   "key": "kolsch",
+   "id": "parookaville-2025:pa69",
+   "name": "PA69",
+   "key": "pa69",
    "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "pa69"
    ]
   },
   {
-   "id": "parookaville-2025:miss-monique",
-   "name": "Miss Monique",
-   "key": "miss-monique",
+   "id": "parookaville-2025:frizzo",
+   "name": "Frizzo",
+   "key": "frizzo",
    "performers": [
-    "miss-monique"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "frizzo"
    ]
   },
   {
-   "id": "parookaville-2025:aaron-hibell",
-   "name": "Aaron Hibell",
-   "key": "aaron-hibell",
+   "id": "parookaville-2025:podcast-die-pochers-frisch-recycelt",
+   "name": "PODCAST Die Pochers - Frisch Recycelt",
+   "key": "podcast-die-pochers-frisch-recycelt",
    "performers": [
-    "aaron-hibell"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cloud-factory"
-    }
+    "podcast-die-pochers-frisch-recycelt"
    ]
   },
   {
-   "id": "parookaville-2025:xetex",
-   "name": "Xetex",
-   "key": "xetex",
+   "id": "parookaville-2025:timon-krause",
+   "name": "Timon Krause",
+   "key": "timon-krause",
    "performers": [
-    "xetex"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "timon-krause"
    ]
   },
   {
-   "id": "parookaville-2025:snoritz",
-   "name": "Snoritz",
-   "key": "snoritz",
+   "id": "parookaville-2025:salvatore-mancuso",
+   "name": "Salvatore Mancuso",
+   "key": "salvatore-mancuso",
    "performers": [
-    "snoritz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "salvatore-mancuso"
    ]
   },
   {
-   "id": "parookaville-2025:maxam",
-   "name": "Maxam",
-   "key": "maxam",
+   "id": "parookaville-2025:groove-shack",
+   "name": "Groove Shack",
+   "key": "groove-shack",
    "performers": [
-    "maxam"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:cupra-wacky-shack"
-    }
+    "groove-shack"
    ]
   },
   {
-   "id": "parookaville-2025:con-tacto-x-christopher-bongard",
-   "name": "Con Tacto X Christopher Bongard",
-   "key": "con-tacto-x-christopher-bongard",
+   "id": "parookaville-2025:ave",
+   "name": "AVE",
+   "key": "ave",
    "performers": [
-    "con-tacto-x-christopher-bongard"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "ave"
    ]
   },
   {
-   "id": "parookaville-2025:levt",
-   "name": "LEVt",
-   "key": "levt",
+   "id": "parookaville-2025:crupo",
+   "name": "Crüpo",
+   "key": "crupo",
    "performers": [
-    "levt"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "crupo"
    ]
   },
   {
-   "id": "parookaville-2025:anfisa-letyago",
-   "name": "Anfisa Letyago",
-   "key": "anfisa-letyago",
+   "id": "parookaville-2025:sam-collins",
+   "name": "Sam Collins",
+   "key": "sam-collins",
    "performers": [
-    "anfisa-letyago"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "sam-collins"
    ]
   },
   {
-   "id": "parookaville-2025:fatima-hajji",
-   "name": "Fatima Hajji",
-   "key": "fatima-hajji",
+   "id": "parookaville-2025:kimberly",
+   "name": "Kimberly",
+   "key": "kimberly",
    "performers": [
-    "fatima-hajji"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "kimberly"
    ]
   },
   {
-   "id": "parookaville-2025:indira-paganotto",
-   "name": "Indira Paganotto",
-   "key": "indira-paganotto",
+   "id": "parookaville-2025:raphael-nuevo",
+   "name": "Raphael Nuevo",
+   "key": "raphael-nuevo",
    "performers": [
-    "indira-paganotto"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "raphael-nuevo"
    ]
   },
   {
-   "id": "parookaville-2025:kalte-liebe-live",
-   "name": "Kalte Liebe (live)",
-   "key": "kalte-liebe-live",
+   "id": "parookaville-2025:richard-judge",
+   "name": "Richard Judge",
+   "key": "richard-judge",
    "performers": [
-    "kalte-liebe-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:desert-valley-stage"
-    }
+    "richard-judge"
    ]
   },
   {
-   "id": "parookaville-2025:ibizza8",
-   "name": "Ibizza8",
-   "key": "ibizza8",
+   "id": "parookaville-2025:relova",
+   "name": "Relova",
+   "key": "relova",
    "performers": [
-    "ibizza8"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jukebus"
-    }
+    "relova"
    ]
   },
   {
-   "id": "parookaville-2025:mexi",
-   "name": "MEXI",
-   "key": "mexi",
+   "id": "parookaville-2025:steff-da-campo",
+   "name": "Steff da Campo",
+   "key": "steff-da-campo",
    "performers": [
-    "mexi"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "steff-da-campo"
    ]
   },
   {
-   "id": "parookaville-2025:otis-x-n-ah",
-   "name": "OTIS X NØAH",
-   "key": "otis-x-n-ah",
+   "id": "parookaville-2025:juf-x",
+   "name": "Juf-X",
+   "key": "juf-x",
    "performers": [
-    "otis-x-n-ah"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "juf-x"
    ]
   },
   {
-   "id": "parookaville-2025:oswald-dj-set",
-   "name": "OSWALD (DJ Set)",
-   "key": "oswald-dj-set",
+   "id": "parookaville-2025:mate",
+   "name": "Maté",
+   "key": "mate",
    "performers": [
-    "oswald-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "mate"
    ]
   },
   {
-   "id": "parookaville-2025:avaion",
-   "name": "Avaion",
-   "key": "avaion",
+   "id": "parookaville-2025:lahos",
+   "name": "Lahos",
+   "key": "lahos",
    "performers": [
-    "avaion"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    },
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
+    "lahos"
    ]
   },
   {
-   "id": "parookaville-2025:sugarlandia-all-stars",
-   "name": "Sugarlandia All-Stars",
-   "key": "sugarlandia-all-stars",
+   "id": "parookaville-2025:bassmassage",
+   "name": "Bassmassage",
+   "key": "bassmassage",
    "performers": [
-    "sugarlandia-all-stars"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:jungle-of-memories"
-    }
+    "bassmassage"
+   ]
+  },
+  {
+   "id": "parookaville-2025:nika-herero",
+   "name": "Nika Herero",
+   "key": "nika-herero",
+   "performers": [
+    "nika-herero"
+   ]
+  },
+  {
+   "id": "parookaville-2025:jasmin-blust",
+   "name": "Jasmin Blust",
+   "key": "jasmin-blust",
+   "performers": [
+    "jasmin-blust"
+   ]
+  },
+  {
+   "id": "parookaville-2025:toby-romeo",
+   "name": "Toby Romeo",
+   "key": "toby-romeo",
+   "performers": [
+    "toby-romeo"
    ]
   },
   {
@@ -3128,12 +1556,6 @@
    "key": "hypaton",
    "performers": [
     "hypaton"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -3142,12 +1564,6 @@
    "key": "artbat",
    "performers": [
     "artbat"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -3156,12 +1572,6 @@
    "key": "dillon-francis-x-marten-h-rger",
    "performers": [
     "dillon-francis-x-marten-h-rger"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -3170,12 +1580,6 @@
    "key": "neelix",
    "performers": [
     "neelix"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -3184,12 +1588,6 @@
    "key": "afrojack",
    "performers": [
     "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -3198,12 +1596,6 @@
    "key": "armin-van-buuren",
    "performers": [
     "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
@@ -3212,124 +1604,118 @@
    "key": "hardwell",
    "performers": [
     "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:mainstage"
-    }
    ]
   },
   {
-   "id": "parookaville-2025:flowa",
-   "name": "Flowa",
-   "key": "flowa",
+   "id": "parookaville-2025:10-years-anniversary-closing-drone-show-by-cupra",
+   "name": "10 YEARS ANNIVERSARY CLOSING DRONE SHOW by Cupra",
+   "key": "10-years-anniversary-closing-drone-show-by-cupra",
    "performers": [
-    "flowa"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    }
+    "10-years-anniversary-closing-drone-show-by-cupra"
    ]
   },
   {
-   "id": "parookaville-2025:dirk-siedhoff",
-   "name": "Dirk Siedhoff",
-   "key": "dirk-siedhoff",
+   "id": "parookaville-2025:stvw-live",
+   "name": "STVW (Live)",
+   "key": "stvw-live",
    "performers": [
-    "dirk-siedhoff"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    }
+    "stvw-live"
    ]
   },
   {
-   "id": "parookaville-2025:sternbush",
-   "name": "Sternbush",
-   "key": "sternbush",
+   "id": "parookaville-2025:clockclock",
+   "name": "ClockClock",
+   "key": "clockclock",
    "performers": [
-    "sternbush"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:penny-dj-tower"
-    }
+    "clockclock"
    ]
   },
   {
-   "id": "parookaville-2025:austin",
-   "name": "Austin",
-   "key": "austin",
+   "id": "parookaville-2025:meute",
+   "name": "Meute",
+   "key": "meute",
    "performers": [
-    "austin"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "meute"
    ]
   },
   {
-   "id": "parookaville-2025:koven",
-   "name": "Koven",
-   "key": "koven",
+   "id": "parookaville-2025:fritz-kalkbrenner",
+   "name": "Fritz Kalkbrenner",
+   "key": "fritz-kalkbrenner",
    "performers": [
-    "koven"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "fritz-kalkbrenner"
    ]
   },
   {
-   "id": "parookaville-2025:marten-h-rger",
-   "name": "Marten Hørger",
-   "key": "marten-h-rger",
+   "id": "parookaville-2025:kshmr-live",
+   "name": "KSHMR (Live)",
+   "key": "kshmr-live",
    "performers": [
-    "marten-h-rger"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "kshmr-live"
    ]
   },
   {
-   "id": "parookaville-2025:sven-tm",
-   "name": "Sven TM",
-   "key": "sven-tm",
+   "id": "parookaville-2025:15-years-of-dr-peacock-live",
+   "name": "15 years of Dr. Peacock Live",
+   "key": "15-years-of-dr-peacock-live",
    "performers": [
-    "sven-tm"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:ploom-heat-club"
-    }
+    "15-years-of-dr-peacock-live"
    ]
   },
   {
-   "id": "parookaville-2025:dr-donk",
-   "name": "Dr Donk",
-   "key": "dr-donk",
+   "id": "parookaville-2025:finch",
+   "name": "FiNCH",
+   "key": "finch",
    "performers": [
-    "dr-donk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
+    "finch"
+   ]
+  },
+  {
+   "id": "parookaville-2025:benjamin-r",
+   "name": "Benjamin R",
+   "key": "benjamin-r",
+   "performers": [
+    "benjamin-r"
+   ]
+  },
+  {
+   "id": "parookaville-2025:laura-van-dam",
+   "name": "Laura van Dam",
+   "key": "laura-van-dam",
+   "performers": [
+    "laura-van-dam"
+   ]
+  },
+  {
+   "id": "parookaville-2025:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ]
+  },
+  {
+   "id": "parookaville-2025:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ]
+  },
+  {
+   "id": "parookaville-2025:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
+   ]
+  },
+  {
+   "id": "parookaville-2025:aaron-hibell",
+   "name": "Aaron Hibell",
+   "key": "aaron-hibell",
+   "performers": [
+    "aaron-hibell"
    ]
   },
   {
@@ -3338,12 +1724,6 @@
    "key": "yamatomaya",
    "performers": [
     "yamatomaya"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -3352,12 +1732,6 @@
    "key": "timbo-x-this-chris",
    "performers": [
     "timbo-x-this-chris"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -3366,12 +1740,6 @@
    "key": "teknoclash",
    "performers": [
     "teknoclash"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -3380,12 +1748,6 @@
    "key": "primeshock",
    "performers": [
     "primeshock"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -3394,12 +1756,6 @@
    "key": "mark-with-a-k-and-mc-chucky",
    "performers": [
     "mark-with-a-k-and-mc-chucky"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -3408,12 +1764,6 @@
    "key": "sound-rush",
    "performers": [
     "sound-rush"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -3422,12 +1772,6 @@
    "key": "hard-driver",
    "performers": [
     "hard-driver"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
@@ -3436,26 +1780,14 @@
    "key": "lny-tnz",
    "performers": [
     "lny-tnz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:power-plant"
-    }
    ]
   },
   {
-   "id": "parookaville-2025:komacasper",
-   "name": "KomaCasper",
-   "key": "komacasper",
+   "id": "parookaville-2025:dr-donk",
+   "name": "Dr Donk",
+   "key": "dr-donk",
    "performers": [
-    "komacasper"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
+    "dr-donk"
    ]
   },
   {
@@ -3464,12 +1796,6 @@
    "key": "phake",
    "performers": [
     "phake"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -3478,12 +1804,6 @@
    "key": "oliver-magenta",
    "performers": [
     "oliver-magenta"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -3492,12 +1812,6 @@
    "key": "tube-and-berger",
    "performers": [
     "tube-and-berger"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -3506,12 +1820,14 @@
    "key": "plastik-funk",
    "performers": [
     "plastik-funk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
+   ]
+  },
+  {
+   "id": "parookaville-2025:avaion",
+   "name": "Avaion",
+   "key": "avaion",
+   "performers": [
+    "avaion"
    ]
   },
   {
@@ -3520,12 +1836,6 @@
    "key": "obs",
    "performers": [
     "obs"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -3534,12 +1844,6 @@
    "key": "mike-williams",
    "performers": [
     "mike-williams"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -3548,12 +1852,6 @@
    "key": "moksi-x-merow",
    "performers": [
     "moksi-x-merow"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
    ]
   },
   {
@@ -3562,37 +1860,2761 @@
    "key": "lizot",
    "performers": [
     "lizot"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "parookaville-2025:time-lab"
-    }
+   ]
+  },
+  {
+   "id": "parookaville-2025:komacasper",
+   "name": "KomaCasper",
+   "key": "komacasper",
+   "performers": [
+    "komacasper"
+   ]
+  },
+  {
+   "id": "parookaville-2025:con-tacto-x-christopher-bongard",
+   "name": "Con Tacto X Christopher Bongard",
+   "key": "con-tacto-x-christopher-bongard",
+   "performers": [
+    "con-tacto-x-christopher-bongard"
+   ]
+  },
+  {
+   "id": "parookaville-2025:levt",
+   "name": "LEVt",
+   "key": "levt",
+   "performers": [
+    "levt"
+   ]
+  },
+  {
+   "id": "parookaville-2025:anfisa-letyago",
+   "name": "Anfisa Letyago",
+   "key": "anfisa-letyago",
+   "performers": [
+    "anfisa-letyago"
+   ]
+  },
+  {
+   "id": "parookaville-2025:fatima-hajji",
+   "name": "Fatima Hajji",
+   "key": "fatima-hajji",
+   "performers": [
+    "fatima-hajji"
+   ]
+  },
+  {
+   "id": "parookaville-2025:indira-paganotto",
+   "name": "Indira Paganotto",
+   "key": "indira-paganotto",
+   "performers": [
+    "indira-paganotto"
+   ]
+  },
+  {
+   "id": "parookaville-2025:kalte-liebe-live",
+   "name": "Kalte Liebe (live)",
+   "key": "kalte-liebe-live",
+   "performers": [
+    "kalte-liebe-live"
+   ]
+  },
+  {
+   "id": "parookaville-2025:steve-marks",
+   "name": "Steve Marks",
+   "key": "steve-marks",
+   "performers": [
+    "steve-marks"
+   ]
+  },
+  {
+   "id": "parookaville-2025:tons",
+   "name": "Töns",
+   "key": "tons",
+   "performers": [
+    "tons"
+   ]
+  },
+  {
+   "id": "parookaville-2025:2-engel-and-charlie",
+   "name": "2 Engel & Charlie",
+   "key": "2-engel-and-charlie",
+   "performers": [
+    "2-engel-and-charlie"
+   ]
+  },
+  {
+   "id": "parookaville-2025:jan-christian-zeller",
+   "name": "Jan-Christian Zeller",
+   "key": "jan-christian-zeller",
+   "performers": [
+    "jan-christian-zeller"
+   ]
+  },
+  {
+   "id": "parookaville-2025:cascada",
+   "name": "Cascada",
+   "key": "cascada",
+   "performers": [
+    "cascada"
+   ]
+  },
+  {
+   "id": "parookaville-2025:lorenz-buffel",
+   "name": "Lorenz Büffel",
+   "key": "lorenz-buffel",
+   "performers": [
+    "lorenz-buffel"
+   ]
+  },
+  {
+   "id": "parookaville-2025:mia-julia",
+   "name": "Mia Julia",
+   "key": "mia-julia",
+   "performers": [
+    "mia-julia"
+   ]
+  },
+  {
+   "id": "parookaville-2025:domenico-anzaldi",
+   "name": "Domenico Anzaldi",
+   "key": "domenico-anzaldi",
+   "performers": [
+    "domenico-anzaldi"
+   ]
+  },
+  {
+   "id": "parookaville-2025:ibizza8",
+   "name": "Ibizza8",
+   "key": "ibizza8",
+   "performers": [
+    "ibizza8"
+   ]
+  },
+  {
+   "id": "parookaville-2025:xetex",
+   "name": "Xetex",
+   "key": "xetex",
+   "performers": [
+    "xetex"
+   ]
+  },
+  {
+   "id": "parookaville-2025:snoritz",
+   "name": "Snoritz",
+   "key": "snoritz",
+   "performers": [
+    "snoritz"
+   ]
+  },
+  {
+   "id": "parookaville-2025:maxam",
+   "name": "Maxam",
+   "key": "maxam",
+   "performers": [
+    "maxam"
+   ]
+  },
+  {
+   "id": "parookaville-2025:mexi",
+   "name": "MEXI",
+   "key": "mexi",
+   "performers": [
+    "mexi"
+   ]
+  },
+  {
+   "id": "parookaville-2025:otis-x-n-ah",
+   "name": "OTIS X NØAH",
+   "key": "otis-x-n-ah",
+   "performers": [
+    "otis-x-n-ah"
+   ]
+  },
+  {
+   "id": "parookaville-2025:oswald-dj-set",
+   "name": "OSWALD (DJ Set)",
+   "key": "oswald-dj-set",
+   "performers": [
+    "oswald-dj-set"
+   ]
+  },
+  {
+   "id": "parookaville-2025:sugarlandia-all-stars",
+   "name": "Sugarlandia All-Stars",
+   "key": "sugarlandia-all-stars",
+   "performers": [
+    "sugarlandia-all-stars"
+   ]
+  },
+  {
+   "id": "parookaville-2025:flowa",
+   "name": "Flowa",
+   "key": "flowa",
+   "performers": [
+    "flowa"
+   ]
+  },
+  {
+   "id": "parookaville-2025:dirk-siedhoff",
+   "name": "Dirk Siedhoff",
+   "key": "dirk-siedhoff",
+   "performers": [
+    "dirk-siedhoff"
+   ]
+  },
+  {
+   "id": "parookaville-2025:sternbush",
+   "name": "Sternbush",
+   "key": "sternbush",
+   "performers": [
+    "sternbush"
+   ]
+  },
+  {
+   "id": "parookaville-2025:austin",
+   "name": "Austin",
+   "key": "austin",
+   "performers": [
+    "austin"
+   ]
+  },
+  {
+   "id": "parookaville-2025:koven",
+   "name": "Koven",
+   "key": "koven",
+   "performers": [
+    "koven"
+   ]
+  },
+  {
+   "id": "parookaville-2025:marten-h-rger",
+   "name": "Marten Hørger",
+   "key": "marten-h-rger",
+   "performers": [
+    "marten-h-rger"
+   ]
+  },
+  {
+   "id": "parookaville-2025:sven-tm",
+   "name": "Sven TM",
+   "key": "sven-tm",
+   "performers": [
+    "sven-tm"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "parookaville-2025:d1:mainstage:1500:fast-boy",
+   "artistId": "parookaville-2025:fast-boy",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:1605:schrotthagen",
+   "artistId": "parookaville-2025:schrotthagen",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "16:05",
+   "end": "17:05"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:1710:lost-identity",
+   "artistId": "parookaville-2025:lost-identity",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:1815:david-puentez",
+   "artistId": "parookaville-2025:david-puentez",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:1920:tujamo",
+   "artistId": "parookaville-2025:tujamo",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:2025:boris-brejcha",
+   "artistId": "parookaville-2025:boris-brejcha",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "20:25",
+   "end": "21:40"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:2145:robin-schulz",
+   "artistId": "parookaville-2025:robin-schulz",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:2250:w-and-w",
+   "artistId": "parookaville-2025:w-and-w",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "22:50",
+   "end": "00:05"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:0010:dimitri-vegas-vinyl-only",
+   "artistId": "parookaville-2025:dimitri-vegas-vinyl-only",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "00:10",
+   "end": "01:10"
+  },
+  {
+   "id": "parookaville-2025:d1:mainstage:0115:bennett",
+   "artistId": "parookaville-2025:bennett",
+   "day": 1,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:1500:noel-holler",
+   "artistId": "parookaville-2025:noel-holler",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:1620:younotus",
+   "artistId": "parookaville-2025:younotus",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "16:20",
+   "end": "17:20"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:1725:glockenbach",
+   "artistId": "parookaville-2025:glockenbach",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "17:25",
+   "end": "18:25"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:1830:moguai",
+   "artistId": "parookaville-2025:moguai",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:1935:vize",
+   "artistId": "parookaville-2025:vize",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "19:35",
+   "end": "20:50"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:2055:felix-jaehn",
+   "artistId": "parookaville-2025:felix-jaehn",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "20:55",
+   "end": "22:20"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:2220:opening-ceremony-new-bill-s-factory",
+   "artistId": "parookaville-2025:opening-ceremony-new-bill-s-factory",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "22:20",
+   "end": "22:30"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:2230:gestort-aber-geil",
+   "artistId": "parookaville-2025:gestort-aber-geil",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:2350:lari-luke",
+   "artistId": "parookaville-2025:lari-luke",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:0055:bunt",
+   "artistId": "parookaville-2025:bunt",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "00:55",
+   "end": "01:55"
+  },
+  {
+   "id": "parookaville-2025:d1:bill-s-factory:0200:le-shuuk",
+   "artistId": "parookaville-2025:le-shuuk",
+   "day": 1,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:1500:broken-element",
+   "artistId": "parookaville-2025:broken-element",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:1600:devin-wild",
+   "artistId": "parookaville-2025:devin-wild",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:1715:d-sturb",
+   "artistId": "parookaville-2025:d-sturb",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:1815:gunz-for-hire",
+   "artistId": "parookaville-2025:gunz-for-hire",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:1900:mish",
+   "artistId": "parookaville-2025:mish",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:2000:rebelion",
+   "artistId": "parookaville-2025:rebelion",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:2100:vertile",
+   "artistId": "parookaville-2025:vertile",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:2200:warface",
+   "artistId": "parookaville-2025:warface",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:2300:radical-redemption",
+   "artistId": "parookaville-2025:radical-redemption",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:0000:dual-damage",
+   "artistId": "parookaville-2025:dual-damage",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:0100:sefa",
+   "artistId": "parookaville-2025:sefa",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:0200:deadly-guns-x-n-vitral",
+   "artistId": "parookaville-2025:deadly-guns-x-n-vitral",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cloud-factory:0300:lil-texas",
+   "artistId": "parookaville-2025:lil-texas",
+   "day": 1,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:1500:makla",
+   "artistId": "parookaville-2025:makla",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:1600:sekula",
+   "artistId": "parookaville-2025:sekula",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:1700:toxsyck",
+   "artistId": "parookaville-2025:toxsyck",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:1800:dan-lee",
+   "artistId": "parookaville-2025:dan-lee",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:1900:eskei83",
+   "artistId": "parookaville-2025:eskei83",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:2015:hol",
+   "artistId": "parookaville-2025:hol",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:2130:riot-ten",
+   "artistId": "parookaville-2025:riot-ten",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:2245:holy-goof",
+   "artistId": "parookaville-2025:holy-goof",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:0000:luude",
+   "artistId": "parookaville-2025:luude",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:0115:malaa-s-alter-ego",
+   "artistId": "parookaville-2025:malaa-s-alter-ego",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "parookaville-2025:d1:power-plant:0230:murdock-and-mc-mota",
+   "artistId": "parookaville-2025:murdock-and-mc-mota",
+   "day": 1,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:1500:henri-pfr",
+   "artistId": "parookaville-2025:henri-pfr",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:1600:sarazar",
+   "artistId": "parookaville-2025:sarazar",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:1730:felix-krocher",
+   "artistId": "parookaville-2025:felix-krocher",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:1900:klaudia-gawlas",
+   "artistId": "parookaville-2025:klaudia-gawlas",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:2030:sonny-wern",
+   "artistId": "parookaville-2025:sonny-wern",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:2200:kxxma",
+   "artistId": "parookaville-2025:kxxma",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:2330:niklas-dee",
+   "artistId": "parookaville-2025:niklas-dee",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:0100:ely-oaks",
+   "artistId": "parookaville-2025:ely-oaks",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:0200:rewi",
+   "artistId": "parookaville-2025:rewi",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "parookaville-2025:d1:time-lab:0300:chris-el-greco",
+   "artistId": "parookaville-2025:chris-el-greco",
+   "day": 1,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d1:desert-valley-stage:1500:the-ironix",
+   "artistId": "parookaville-2025:the-ironix",
+   "day": 1,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d1:desert-valley-stage:1600:teddy-o",
+   "artistId": "parookaville-2025:teddy-o",
+   "day": 1,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d1:desert-valley-stage:1700:levi",
+   "artistId": "parookaville-2025:levi",
+   "day": 1,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d1:desert-valley-stage:1900:alex-wann",
+   "artistId": "parookaville-2025:alex-wann",
+   "day": 1,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d1:desert-valley-stage:2100:shimza",
+   "artistId": "parookaville-2025:shimza",
+   "day": 1,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d1:desert-valley-stage:2300:hugel",
+   "artistId": "parookaville-2025:hugel",
+   "day": 1,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d1:desert-valley-stage:0100:topic",
+   "artistId": "parookaville-2025:topic",
+   "day": 1,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "parookaville-2025:d1:desert-valley-stage:0230:rivo",
+   "artistId": "parookaville-2025:rivo",
+   "day": 1,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:1500:evil-jared",
+   "artistId": "parookaville-2025:evil-jared",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:1645:grungurtelrosen",
+   "artistId": "parookaville-2025:grungurtelrosen",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:1745:eko-fresh",
+   "artistId": "parookaville-2025:eko-fresh",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:1845:team-rhythmusgymnastik",
+   "artistId": "parookaville-2025:team-rhythmusgymnastik",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "18:45",
+   "end": "20:05"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:2005:pink-poms",
+   "artistId": "parookaville-2025:pink-poms",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "20:05",
+   "end": "20:25"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:2040:257ers",
+   "artistId": "parookaville-2025:257ers",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "20:40",
+   "end": "21:35"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:2155:ikkimel",
+   "artistId": "parookaville-2025:ikkimel",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "21:55",
+   "end": "22:40"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:2300:filow",
+   "artistId": "parookaville-2025:filow",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "23:00",
+   "end": "23:45"
+  },
+  {
+   "id": "parookaville-2025:d1:brainwash:2345:teddy-o",
+   "artistId": "parookaville-2025:teddy-o",
+   "day": 1,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "23:45",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d1:theatre:1700:podcast-max-and-moritz",
+   "artistId": "parookaville-2025:podcast-max-and-moritz",
+   "day": 1,
+   "stageId": "parookaville-2025:theatre",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d1:theatre:1835:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 1,
+   "stageId": "parookaville-2025:theatre",
+   "start": "18:35",
+   "end": "19:15"
+  },
+  {
+   "id": "parookaville-2025:d1:theatre:1950:assane-badiane",
+   "artistId": "parookaville-2025:assane-badiane",
+   "day": 1,
+   "stageId": "parookaville-2025:theatre",
+   "start": "19:50",
+   "end": "20:20"
+  },
+  {
+   "id": "parookaville-2025:d1:theatre:2100:bezerkus-bingo",
+   "artistId": "parookaville-2025:bezerkus-bingo",
+   "day": 1,
+   "stageId": "parookaville-2025:theatre",
+   "start": "21:00",
+   "end": "21:30"
+  },
+  {
+   "id": "parookaville-2025:d1:theatre:2210:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 1,
+   "stageId": "parookaville-2025:theatre",
+   "start": "22:10",
+   "end": "22:50"
+  },
+  {
+   "id": "parookaville-2025:d1:theatre:2330:disco-danny-and-the-queens-show",
+   "artistId": "parookaville-2025:disco-danny-and-the-queens-show",
+   "day": 1,
+   "stageId": "parookaville-2025:theatre",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "parookaville-2025:d1:theatre:0120:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 1,
+   "stageId": "parookaville-2025:theatre",
+   "start": "01:20",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:1500:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "15:00",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:1800:evil-jared",
+   "artistId": "parookaville-2025:evil-jared",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "18:00",
+   "end": "18:30"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:1830:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:1900:daniel-danger",
+   "artistId": "parookaville-2025:daniel-danger",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "19:00",
+   "end": "19:30"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:1930:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "19:30",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:2000:jc-zeller-s-fun-bus",
+   "artistId": "parookaville-2025:jc-zeller-s-fun-bus",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "20:00",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:2300:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:0000:evil-jared",
+   "artistId": "parookaville-2025:evil-jared",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "00:00",
+   "end": "00:30"
+  },
+  {
+   "id": "parookaville-2025:d1:jukebus:0030:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 1,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cupra-wacky-shack:1500:leon-precek",
+   "artistId": "parookaville-2025:leon-precek",
+   "day": 1,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d1:cupra-wacky-shack:1705:amounka",
+   "artistId": "parookaville-2025:amounka",
+   "day": 1,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "17:05",
+   "end": "19:05"
+  },
+  {
+   "id": "parookaville-2025:d1:cupra-wacky-shack:1910:with-u",
+   "artistId": "parookaville-2025:with-u",
+   "day": 1,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "19:10",
+   "end": "21:10"
+  },
+  {
+   "id": "parookaville-2025:d1:cupra-wacky-shack:2115:the-ironix",
+   "artistId": "parookaville-2025:the-ironix",
+   "day": 1,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "parookaville-2025:d1:cupra-wacky-shack:2235:kid-simius",
+   "artistId": "parookaville-2025:kid-simius",
+   "day": 1,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "22:35",
+   "end": "23:50"
+  },
+  {
+   "id": "parookaville-2025:d1:cupra-wacky-shack:2355:tujamo-x-lost-identity",
+   "artistId": "parookaville-2025:tujamo-x-lost-identity",
+   "day": 1,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "23:55",
+   "end": "01:10"
+  },
+  {
+   "id": "parookaville-2025:d1:cupra-wacky-shack:0115:hugel",
+   "artistId": "parookaville-2025:hugel",
+   "day": 1,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:1500:marvin-s-x-romano",
+   "artistId": "parookaville-2025:marvin-s-x-romano",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:1630:nena-polap",
+   "artistId": "parookaville-2025:nena-polap",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:1800:rizzy",
+   "artistId": "parookaville-2025:rizzy",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:1930:fast-boy",
+   "artistId": "parookaville-2025:fast-boy",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:2100:simeon",
+   "artistId": "parookaville-2025:simeon",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:2200:klara-yard",
+   "artistId": "parookaville-2025:klara-yard",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:2300:chrissyjeey",
+   "artistId": "parookaville-2025:chrissyjeey",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:0030:elrajas-x-bishalbacht",
+   "artistId": "parookaville-2025:elrajas-x-bishalbacht",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:0130:stinson",
+   "artistId": "parookaville-2025:stinson",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "parookaville-2025:d1:jungle-of-memories:0300:mbp",
+   "artistId": "parookaville-2025:mbp",
+   "day": 1,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d1:penny-dj-tower:1200:monamour",
+   "artistId": "parookaville-2025:monamour",
+   "day": 1,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "parookaville-2025:d1:penny-dj-tower:1300:angie-mill",
+   "artistId": "parookaville-2025:angie-mill",
+   "day": 1,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "parookaville-2025:d1:penny-dj-tower:1400:felicia-bianco",
+   "artistId": "parookaville-2025:felicia-bianco",
+   "day": 1,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "parookaville-2025:d1:ploom-heat-club:1800:fabee-music",
+   "artistId": "parookaville-2025:fabee-music",
+   "day": 1,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d1:ploom-heat-club:2000:blondex",
+   "artistId": "parookaville-2025:blondex",
+   "day": 1,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d1:ploom-heat-club:2200:ve-ra",
+   "artistId": "parookaville-2025:ve-ra",
+   "day": 1,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:1500:cyril",
+   "artistId": "parookaville-2025:cyril",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:1605:notion",
+   "artistId": "parookaville-2025:notion",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "16:05",
+   "end": "17:10"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:1715:blasterjaxx",
+   "artistId": "parookaville-2025:blasterjaxx",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:1820:alle-farben",
+   "artistId": "parookaville-2025:alle-farben",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:1925:morten",
+   "artistId": "parookaville-2025:morten",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "19:25",
+   "end": "20:25"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:2030:oliver-heldens",
+   "artistId": "parookaville-2025:oliver-heldens",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:2150:alok",
+   "artistId": "parookaville-2025:alok",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:2300:timmy-trumpet",
+   "artistId": "parookaville-2025:timmy-trumpet",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "23:00",
+   "end": "00:15"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:0020:steve-aoki",
+   "artistId": "parookaville-2025:steve-aoki",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "00:20",
+   "end": "01:40"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:0140:grand-parookaville-ceremony",
+   "artistId": "parookaville-2025:grand-parookaville-ceremony",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "01:40",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d2:mainstage:0200:hbz",
+   "artistId": "parookaville-2025:hbz",
+   "day": 2,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:1500:zelecter",
+   "artistId": "parookaville-2025:zelecter",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:1550:tesfy",
+   "artistId": "parookaville-2025:tesfy",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "15:50",
+   "end": "16:50"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:1655:maxtreme",
+   "artistId": "parookaville-2025:maxtreme",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:1800:jebroer-x-lost-identity-x-teknoclash",
+   "artistId": "parookaville-2025:jebroer-x-lost-identity-x-teknoclash",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:1905:harris-and-ford",
+   "artistId": "parookaville-2025:harris-and-ford",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:2010:coone",
+   "artistId": "parookaville-2025:coone",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:2115:da-tweekaz",
+   "artistId": "parookaville-2025:da-tweekaz",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "21:15",
+   "end": "22:25"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:2230:brennan-heart",
+   "artistId": "parookaville-2025:brennan-heart",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:2350:d-block-and-s-te-fan",
+   "artistId": "parookaville-2025:d-block-and-s-te-fan",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:0055:sub-zero-project",
+   "artistId": "parookaville-2025:sub-zero-project",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "00:55",
+   "end": "01:55"
+  },
+  {
+   "id": "parookaville-2025:d2:bill-s-factory:0200:ran-d",
+   "artistId": "parookaville-2025:ran-d",
+   "day": 2,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "parookaville-2025:d2:cloud-factory:1500:christopher-bongard",
+   "artistId": "parookaville-2025:christopher-bongard",
+   "day": 2,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d2:cloud-factory:1600:drumcomplex",
+   "artistId": "parookaville-2025:drumcomplex",
+   "day": 2,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d2:cloud-factory:1700:amber-broos",
+   "artistId": "parookaville-2025:amber-broos",
+   "day": 2,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "parookaville-2025:d2:cloud-factory:1830:hector-oaks",
+   "artistId": "parookaville-2025:hector-oaks",
+   "day": 2,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "18:30",
+   "end": "20:30"
+  },
+  {
+   "id": "parookaville-2025:d2:cloud-factory:2030:alignment",
+   "artistId": "parookaville-2025:alignment",
+   "day": 2,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "20:30",
+   "end": "22:30"
+  },
+  {
+   "id": "parookaville-2025:d2:cloud-factory:2230:i-hate-models",
+   "artistId": "parookaville-2025:i-hate-models",
+   "day": 2,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "22:30",
+   "end": "00:30"
+  },
+  {
+   "id": "parookaville-2025:d2:cloud-factory:0030:sara-landry",
+   "artistId": "parookaville-2025:sara-landry",
+   "day": 2,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d2:cloud-factory:0200:cloudy-x-kuko",
+   "artistId": "parookaville-2025:cloudy-x-kuko",
+   "day": 2,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:1500:markus-gardeweg",
+   "artistId": "parookaville-2025:markus-gardeweg",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:1630:phats-and-small",
+   "artistId": "parookaville-2025:phats-and-small",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:1800:the-shapeshifters",
+   "artistId": "parookaville-2025:the-shapeshifters",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:1900:mousse-t",
+   "artistId": "parookaville-2025:mousse-t",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:2000:mark-knight",
+   "artistId": "parookaville-2025:mark-knight",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:2130:da-hool",
+   "artistId": "parookaville-2025:da-hool",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:2230:laidback-luke",
+   "artistId": "parookaville-2025:laidback-luke",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:0000:atb",
+   "artistId": "parookaville-2025:atb",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:0130:fedde-le-grand",
+   "artistId": "parookaville-2025:fedde-le-grand",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "01:30",
+   "end": "02:45"
+  },
+  {
+   "id": "parookaville-2025:d2:power-plant:0245:alex-christensen",
+   "artistId": "parookaville-2025:alex-christensen",
+   "day": 2,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "02:45",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:1500:cara-elizabeth",
+   "artistId": "parookaville-2025:cara-elizabeth",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:1630:george-aka-dr-radsport",
+   "artistId": "parookaville-2025:george-aka-dr-radsport",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:1800:prada2000",
+   "artistId": "parookaville-2025:prada2000",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:1930:benwal",
+   "artistId": "parookaville-2025:benwal",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:2100:malugi",
+   "artistId": "parookaville-2025:malugi",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:2230:hannah-laing",
+   "artistId": "parookaville-2025:hannah-laing",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:0000:justin-tinderdate-x-elotrance",
+   "artistId": "parookaville-2025:justin-tinderdate-x-elotrance",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:0130:upper90",
+   "artistId": "parookaville-2025:upper90",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "parookaville-2025:d2:time-lab:0230:trancemaster-krause",
+   "artistId": "parookaville-2025:trancemaster-krause",
+   "day": 2,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:1500:ares-carter",
+   "artistId": "parookaville-2025:ares-carter",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:1600:pajane",
+   "artistId": "parookaville-2025:pajane",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:1730:lovra",
+   "artistId": "parookaville-2025:lovra",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:1900:regard",
+   "artistId": "parookaville-2025:regard",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:2100:tita-lau",
+   "artistId": "parookaville-2025:tita-lau",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:2300:meduza",
+   "artistId": "parookaville-2025:meduza",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:0030:james-hype",
+   "artistId": "parookaville-2025:james-hype",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:0200:secret-b2b",
+   "artistId": "parookaville-2025:secret-b2b",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "parookaville-2025:d2:desert-valley-stage:0300:brandon",
+   "artistId": "parookaville-2025:brandon",
+   "day": 2,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:1500:evil-jared-and-krogi",
+   "artistId": "parookaville-2025:evil-jared-and-krogi",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:1615:cat-ballou",
+   "artistId": "parookaville-2025:cat-ballou",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:1715:mambo-kurt",
+   "artistId": "parookaville-2025:mambo-kurt",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:1815:le-fly",
+   "artistId": "parookaville-2025:le-fly",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:1915:team-rhythmusgymnastik",
+   "artistId": "parookaville-2025:team-rhythmusgymnastik",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "19:15",
+   "end": "20:55"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:2110:roberto-blanco",
+   "artistId": "parookaville-2025:roberto-blanco",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "21:10",
+   "end": "21:55"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:2215:blumchen",
+   "artistId": "parookaville-2025:blumchen",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "22:15",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:2315:pa69",
+   "artistId": "parookaville-2025:pa69",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "23:15",
+   "end": "00:15"
+  },
+  {
+   "id": "parookaville-2025:d2:brainwash:0015:frizzo",
+   "artistId": "parookaville-2025:frizzo",
+   "day": 2,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "00:15",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d2:theatre:1600:podcast-die-pochers-frisch-recycelt",
+   "artistId": "parookaville-2025:podcast-die-pochers-frisch-recycelt",
+   "day": 2,
+   "stageId": "parookaville-2025:theatre",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "parookaville-2025:d2:theatre:1810:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 2,
+   "stageId": "parookaville-2025:theatre",
+   "start": "18:10",
+   "end": "18:50"
+  },
+  {
+   "id": "parookaville-2025:d2:theatre:1930:timon-krause",
+   "artistId": "parookaville-2025:timon-krause",
+   "day": 2,
+   "stageId": "parookaville-2025:theatre",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "parookaville-2025:d2:theatre:2120:bezerkus-bingo",
+   "artistId": "parookaville-2025:bezerkus-bingo",
+   "day": 2,
+   "stageId": "parookaville-2025:theatre",
+   "start": "21:20",
+   "end": "21:40"
+  },
+  {
+   "id": "parookaville-2025:d2:theatre:2220:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 2,
+   "stageId": "parookaville-2025:theatre",
+   "start": "22:20",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d2:theatre:2340:disco-danny-and-the-queens-show",
+   "artistId": "parookaville-2025:disco-danny-and-the-queens-show",
+   "day": 2,
+   "stageId": "parookaville-2025:theatre",
+   "start": "23:40",
+   "end": "00:40"
+  },
+  {
+   "id": "parookaville-2025:d2:theatre:0120:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 2,
+   "stageId": "parookaville-2025:theatre",
+   "start": "01:20",
+   "end": "02:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:1500:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "15:00",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:1800:daniel-danger",
+   "artistId": "parookaville-2025:daniel-danger",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "18:00",
+   "end": "18:30"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:1830:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:1900:evil-jared",
+   "artistId": "parookaville-2025:evil-jared",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "19:00",
+   "end": "19:30"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:1930:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "19:30",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:2000:salvatore-mancuso",
+   "artistId": "parookaville-2025:salvatore-mancuso",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:2100:evil-jared",
+   "artistId": "parookaville-2025:evil-jared",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "21:00",
+   "end": "21:30"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:2130:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:2230:daniel-danger",
+   "artistId": "parookaville-2025:daniel-danger",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "22:30",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:2300:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:0000:evil-jared",
+   "artistId": "parookaville-2025:evil-jared",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "00:00",
+   "end": "00:30"
+  },
+  {
+   "id": "parookaville-2025:d2:jukebus:0030:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 2,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "00:30",
+   "end": "02:05"
+  },
+  {
+   "id": "parookaville-2025:d2:cupra-wacky-shack:1500:felicia-bianco",
+   "artistId": "parookaville-2025:felicia-bianco",
+   "day": 2,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "parookaville-2025:d2:cupra-wacky-shack:1635:groove-shack",
+   "artistId": "parookaville-2025:groove-shack",
+   "day": 2,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "16:35",
+   "end": "17:55"
+  },
+  {
+   "id": "parookaville-2025:d2:cupra-wacky-shack:1800:ave",
+   "artistId": "parookaville-2025:ave",
+   "day": 2,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "parookaville-2025:d2:cupra-wacky-shack:1935:crupo",
+   "artistId": "parookaville-2025:crupo",
+   "day": 2,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "19:35",
+   "end": "20:50"
+  },
+  {
+   "id": "parookaville-2025:d2:cupra-wacky-shack:2055:sam-collins",
+   "artistId": "parookaville-2025:sam-collins",
+   "day": 2,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "20:55",
+   "end": "22:10"
+  },
+  {
+   "id": "parookaville-2025:d2:cupra-wacky-shack:2215:lari-luke",
+   "artistId": "parookaville-2025:lari-luke",
+   "day": 2,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "parookaville-2025:d2:cupra-wacky-shack:2335:bennett",
+   "artistId": "parookaville-2025:bennett",
+   "day": 2,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "23:35",
+   "end": "00:50"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:1500:kimberly",
+   "artistId": "parookaville-2025:kimberly",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:1700:mbp",
+   "artistId": "parookaville-2025:mbp",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:1830:raphael-nuevo",
+   "artistId": "parookaville-2025:raphael-nuevo",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:2000:richard-judge",
+   "artistId": "parookaville-2025:richard-judge",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:2130:rizzy",
+   "artistId": "parookaville-2025:rizzy",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:2300:relova",
+   "artistId": "parookaville-2025:relova",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:0000:steff-da-campo",
+   "artistId": "parookaville-2025:steff-da-campo",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:0100:juf-x",
+   "artistId": "parookaville-2025:juf-x",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "parookaville-2025:d2:jungle-of-memories:0230:stinson",
+   "artistId": "parookaville-2025:stinson",
+   "day": 2,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "parookaville-2025:d2:penny-dj-tower:1200:mate",
+   "artistId": "parookaville-2025:mate",
+   "day": 2,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "parookaville-2025:d2:penny-dj-tower:1300:lahos",
+   "artistId": "parookaville-2025:lahos",
+   "day": 2,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "parookaville-2025:d2:penny-dj-tower:1400:bassmassage",
+   "artistId": "parookaville-2025:bassmassage",
+   "day": 2,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "parookaville-2025:d2:ploom-heat-club:1800:nika-herero",
+   "artistId": "parookaville-2025:nika-herero",
+   "day": 2,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d2:ploom-heat-club:2000:jasmin-blust",
+   "artistId": "parookaville-2025:jasmin-blust",
+   "day": 2,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d2:ploom-heat-club:2200:toby-romeo",
+   "artistId": "parookaville-2025:toby-romeo",
+   "day": 2,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:1500:angie-mill",
+   "artistId": "parookaville-2025:angie-mill",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "15:00",
+   "end": "16:05"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:1610:hypaton",
+   "artistId": "parookaville-2025:hypaton",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:1715:artbat",
+   "artistId": "parookaville-2025:artbat",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:1820:dillon-francis-x-marten-h-rger",
+   "artistId": "parookaville-2025:dillon-francis-x-marten-h-rger",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:1925:neelix",
+   "artistId": "parookaville-2025:neelix",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "19:25",
+   "end": "20:40"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:2045:afrojack",
+   "artistId": "parookaville-2025:afrojack",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:2150:armin-van-buuren",
+   "artistId": "parookaville-2025:armin-van-buuren",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "21:50",
+   "end": "23:20"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:2330:hardwell",
+   "artistId": "parookaville-2025:hardwell",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d3:mainstage:0100:10-years-anniversary-closing-drone-show-by-cupra",
+   "artistId": "parookaville-2025:10-years-anniversary-closing-drone-show-by-cupra",
+   "day": 3,
+   "stageId": "parookaville-2025:mainstage",
+   "start": "01:00",
+   "end": "01:15"
+  },
+  {
+   "id": "parookaville-2025:d3:bill-s-factory:1500:stvw-live",
+   "artistId": "parookaville-2025:stvw-live",
+   "day": 3,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "parookaville-2025:d3:bill-s-factory:1600:clockclock",
+   "artistId": "parookaville-2025:clockclock",
+   "day": 3,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d3:bill-s-factory:1730:meute",
+   "artistId": "parookaville-2025:meute",
+   "day": 3,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "parookaville-2025:d3:bill-s-factory:1900:fritz-kalkbrenner",
+   "artistId": "parookaville-2025:fritz-kalkbrenner",
+   "day": 3,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "parookaville-2025:d3:bill-s-factory:2045:kshmr-live",
+   "artistId": "parookaville-2025:kshmr-live",
+   "day": 3,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d3:bill-s-factory:2230:15-years-of-dr-peacock-live",
+   "artistId": "parookaville-2025:15-years-of-dr-peacock-live",
+   "day": 3,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d3:bill-s-factory:0015:finch",
+   "artistId": "parookaville-2025:finch",
+   "day": 3,
+   "stageId": "parookaville-2025:bill-s-factory",
+   "start": "00:15",
+   "end": "00:45"
+  },
+  {
+   "id": "parookaville-2025:d3:cloud-factory:1500:benjamin-r",
+   "artistId": "parookaville-2025:benjamin-r",
+   "day": 3,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d3:cloud-factory:1700:laura-van-dam",
+   "artistId": "parookaville-2025:laura-van-dam",
+   "day": 3,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "parookaville-2025:d3:cloud-factory:1830:cosmic-gate",
+   "artistId": "parookaville-2025:cosmic-gate",
+   "day": 3,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "18:30",
+   "end": "20:30"
+  },
+  {
+   "id": "parookaville-2025:d3:cloud-factory:2030:kolsch",
+   "artistId": "parookaville-2025:kolsch",
+   "day": 3,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d3:cloud-factory:2200:miss-monique",
+   "artistId": "parookaville-2025:miss-monique",
+   "day": 3,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "parookaville-2025:d3:cloud-factory:2330:aaron-hibell",
+   "artistId": "parookaville-2025:aaron-hibell",
+   "day": 3,
+   "stageId": "parookaville-2025:cloud-factory",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:1500:yamatomaya",
+   "artistId": "parookaville-2025:yamatomaya",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:1600:timbo-x-this-chris",
+   "artistId": "parookaville-2025:timbo-x-this-chris",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:1700:lost-identity",
+   "artistId": "parookaville-2025:lost-identity",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:1800:teknoclash",
+   "artistId": "parookaville-2025:teknoclash",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:1900:primeshock",
+   "artistId": "parookaville-2025:primeshock",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:2000:mark-with-a-k-and-mc-chucky",
+   "artistId": "parookaville-2025:mark-with-a-k-and-mc-chucky",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:2100:sound-rush",
+   "artistId": "parookaville-2025:sound-rush",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:2200:hard-driver",
+   "artistId": "parookaville-2025:hard-driver",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:2300:lny-tnz",
+   "artistId": "parookaville-2025:lny-tnz",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d3:power-plant:0000:dr-donk",
+   "artistId": "parookaville-2025:dr-donk",
+   "day": 3,
+   "stageId": "parookaville-2025:power-plant",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:1500:phake",
+   "artistId": "parookaville-2025:phake",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:1600:oliver-magenta",
+   "artistId": "parookaville-2025:oliver-magenta",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:1700:tube-and-berger",
+   "artistId": "parookaville-2025:tube-and-berger",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:1800:plastik-funk",
+   "artistId": "parookaville-2025:plastik-funk",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:1900:avaion",
+   "artistId": "parookaville-2025:avaion",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:2000:obs",
+   "artistId": "parookaville-2025:obs",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:2100:mike-williams",
+   "artistId": "parookaville-2025:mike-williams",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:2200:moksi-x-merow",
+   "artistId": "parookaville-2025:moksi-x-merow",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:2300:lizot",
+   "artistId": "parookaville-2025:lizot",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d3:time-lab:0000:komacasper",
+   "artistId": "parookaville-2025:komacasper",
+   "day": 3,
+   "stageId": "parookaville-2025:time-lab",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d3:desert-valley-stage:1500:con-tacto-x-christopher-bongard",
+   "artistId": "parookaville-2025:con-tacto-x-christopher-bongard",
+   "day": 3,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "parookaville-2025:d3:desert-valley-stage:1630:levt",
+   "artistId": "parookaville-2025:levt",
+   "day": 3,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d3:desert-valley-stage:1800:anfisa-letyago",
+   "artistId": "parookaville-2025:anfisa-letyago",
+   "day": 3,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d3:desert-valley-stage:2000:fatima-hajji",
+   "artistId": "parookaville-2025:fatima-hajji",
+   "day": 3,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d3:desert-valley-stage:2200:indira-paganotto",
+   "artistId": "parookaville-2025:indira-paganotto",
+   "day": 3,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "22:00",
+   "end": "23:45"
+  },
+  {
+   "id": "parookaville-2025:d3:desert-valley-stage:2345:kalte-liebe-live",
+   "artistId": "parookaville-2025:kalte-liebe-live",
+   "day": 3,
+   "stageId": "parookaville-2025:desert-valley-stage",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:1500:steve-marks",
+   "artistId": "parookaville-2025:steve-marks",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:1615:tons",
+   "artistId": "parookaville-2025:tons",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:1700:steve-marks",
+   "artistId": "parookaville-2025:steve-marks",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:1800:2-engel-and-charlie",
+   "artistId": "parookaville-2025:2-engel-and-charlie",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:1915:jan-christian-zeller",
+   "artistId": "parookaville-2025:jan-christian-zeller",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "19:15",
+   "end": "19:30"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:1930:cascada",
+   "artistId": "parookaville-2025:cascada",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "19:30",
+   "end": "20:10"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:2010:jan-christian-zeller",
+   "artistId": "parookaville-2025:jan-christian-zeller",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "20:10",
+   "end": "20:25"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:2025:lorenz-buffel",
+   "artistId": "parookaville-2025:lorenz-buffel",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "20:25",
+   "end": "21:05"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:2105:jan-christian-zeller",
+   "artistId": "parookaville-2025:jan-christian-zeller",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "21:05",
+   "end": "21:20"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:2120:mia-julia",
+   "artistId": "parookaville-2025:mia-julia",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "21:20",
+   "end": "22:20"
+  },
+  {
+   "id": "parookaville-2025:d3:brainwash:2220:domenico-anzaldi",
+   "artistId": "parookaville-2025:domenico-anzaldi",
+   "day": 3,
+   "stageId": "parookaville-2025:brainwash",
+   "start": "22:20",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d3:theatre:1630:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 3,
+   "stageId": "parookaville-2025:theatre",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "parookaville-2025:d3:theatre:1745:bezerkus-bingo",
+   "artistId": "parookaville-2025:bezerkus-bingo",
+   "day": 3,
+   "stageId": "parookaville-2025:theatre",
+   "start": "17:45",
+   "end": "18:15"
+  },
+  {
+   "id": "parookaville-2025:d3:theatre:1900:timon-krause",
+   "artistId": "parookaville-2025:timon-krause",
+   "day": 3,
+   "stageId": "parookaville-2025:theatre",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d3:theatre:2030:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 3,
+   "stageId": "parookaville-2025:theatre",
+   "start": "20:30",
+   "end": "21:10"
+  },
+  {
+   "id": "parookaville-2025:d3:theatre:2145:disco-danny-and-the-queens-show",
+   "artistId": "parookaville-2025:disco-danny-and-the-queens-show",
+   "day": 3,
+   "stageId": "parookaville-2025:theatre",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "parookaville-2025:d3:theatre:2320:akrobatik-show",
+   "artistId": "parookaville-2025:akrobatik-show",
+   "day": 3,
+   "stageId": "parookaville-2025:theatre",
+   "start": "23:20",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d3:jukebus:1500:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 3,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d3:jukebus:1700:ibizza8",
+   "artistId": "parookaville-2025:ibizza8",
+   "day": 3,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "17:00",
+   "end": "20:30"
+  },
+  {
+   "id": "parookaville-2025:d3:jukebus:2030:daniel-danger",
+   "artistId": "parookaville-2025:daniel-danger",
+   "day": 3,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "20:30",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d3:jukebus:2200:evil-jared",
+   "artistId": "parookaville-2025:evil-jared",
+   "day": 3,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "22:00",
+   "end": "22:30"
+  },
+  {
+   "id": "parookaville-2025:d3:jukebus:2230:daniel-danger",
+   "artistId": "parookaville-2025:daniel-danger",
+   "day": 3,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "22:30",
+   "end": "23:00"
+  },
+  {
+   "id": "parookaville-2025:d3:jukebus:2300:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 3,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "23:00",
+   "end": "23:30"
+  },
+  {
+   "id": "parookaville-2025:d3:jukebus:2330:evil-jared",
+   "artistId": "parookaville-2025:evil-jared",
+   "day": 3,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "23:30",
+   "end": "00:00"
+  },
+  {
+   "id": "parookaville-2025:d3:jukebus:0000:steven-verrip",
+   "artistId": "parookaville-2025:steven-verrip",
+   "day": 3,
+   "stageId": "parookaville-2025:jukebus",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d3:cupra-wacky-shack:1500:xetex",
+   "artistId": "parookaville-2025:xetex",
+   "day": 3,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "parookaville-2025:d3:cupra-wacky-shack:1705:snoritz",
+   "artistId": "parookaville-2025:snoritz",
+   "day": 3,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "17:05",
+   "end": "19:05"
+  },
+  {
+   "id": "parookaville-2025:d3:cupra-wacky-shack:1910:maxam",
+   "artistId": "parookaville-2025:maxam",
+   "day": 3,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "19:10",
+   "end": "21:10"
+  },
+  {
+   "id": "parookaville-2025:d3:cupra-wacky-shack:2115:justin-tinderdate-x-elotrance",
+   "artistId": "parookaville-2025:justin-tinderdate-x-elotrance",
+   "day": 3,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "21:15",
+   "end": "23:15"
+  },
+  {
+   "id": "parookaville-2025:d3:cupra-wacky-shack:2320:angie-mill",
+   "artistId": "parookaville-2025:angie-mill",
+   "day": 3,
+   "stageId": "parookaville-2025:cupra-wacky-shack",
+   "start": "23:20",
+   "end": "00:20"
+  },
+  {
+   "id": "parookaville-2025:d3:jungle-of-memories:1500:mexi",
+   "artistId": "parookaville-2025:mexi",
+   "day": 3,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "15:00",
+   "end": "16:45"
+  },
+  {
+   "id": "parookaville-2025:d3:jungle-of-memories:1645:stinson",
+   "artistId": "parookaville-2025:stinson",
+   "day": 3,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "parookaville-2025:d3:jungle-of-memories:1745:otis-x-n-ah",
+   "artistId": "parookaville-2025:otis-x-n-ah",
+   "day": 3,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "17:45",
+   "end": "19:15"
+  },
+  {
+   "id": "parookaville-2025:d3:jungle-of-memories:1915:oswald-dj-set",
+   "artistId": "parookaville-2025:oswald-dj-set",
+   "day": 3,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "19:15",
+   "end": "20:45"
+  },
+  {
+   "id": "parookaville-2025:d3:jungle-of-memories:2045:avaion",
+   "artistId": "parookaville-2025:avaion",
+   "day": 3,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "parookaville-2025:d3:jungle-of-memories:2200:chrissyjeey",
+   "artistId": "parookaville-2025:chrissyjeey",
+   "day": 3,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "parookaville-2025:d3:jungle-of-memories:2330:sugarlandia-all-stars",
+   "artistId": "parookaville-2025:sugarlandia-all-stars",
+   "day": 3,
+   "stageId": "parookaville-2025:jungle-of-memories",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "parookaville-2025:d3:penny-dj-tower:1200:flowa",
+   "artistId": "parookaville-2025:flowa",
+   "day": 3,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "parookaville-2025:d3:penny-dj-tower:1300:dirk-siedhoff",
+   "artistId": "parookaville-2025:dirk-siedhoff",
+   "day": 3,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "parookaville-2025:d3:penny-dj-tower:1400:sternbush",
+   "artistId": "parookaville-2025:sternbush",
+   "day": 3,
+   "stageId": "parookaville-2025:penny-dj-tower",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "parookaville-2025:d3:ploom-heat-club:1800:austin",
+   "artistId": "parookaville-2025:austin",
+   "day": 3,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "parookaville-2025:d3:ploom-heat-club:2000:koven",
+   "artistId": "parookaville-2025:koven",
+   "day": 3,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "parookaville-2025:d3:ploom-heat-club:2100:marten-h-rger",
+   "artistId": "parookaville-2025:marten-h-rger",
+   "day": 3,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "parookaville-2025:d3:ploom-heat-club:2230:sven-tm",
+   "artistId": "parookaville-2025:sven-tm",
+   "day": 3,
+   "stageId": "parookaville-2025:ploom-heat-club",
+   "start": "22:30",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "fan_timetable",
-   "site": "festivalviewer.com",
-   "url": "https://festivalviewer.com/parookaville/lineup/2025",
-   "title": "Line-Up 2025 — Parookaville · festivalviewer.com",
-   "publisher": "Festival Viewer (festivalviewer.com)",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/pville25/",
+   "title": "Parookaville 2025 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-07-21",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "7576f2d036d82e0da8df10c427e74c7fc9a64e7edaee2d7051b8e20b327d74bb",
-   "bytes": 56813
+   "sha256": "a1329f2c64feefa4dbbdef2350fb84c612725df238ae8cb6ded0d93de44b112f",
+   "bytes": 13535
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://festivalviewer.com/parookaville/lineup/2025",
-    "fetchedAt": "2026-12-02",
-    "sha256": "7576f2d036d82e0da8df10c427e74c7fc9a64e7edaee2d7051b8e20b327d74bb"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/pville25/",
+    "fetchedAt": "2026-12-08",
+    "sha256": "a1329f2c64feefa4dbbdef2350fb84c612725df238ae8cb6ded0d93de44b112f"
    }
   ]
  }
