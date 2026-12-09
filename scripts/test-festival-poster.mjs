@@ -113,7 +113,8 @@ try {
       check((r.regs > 0) === !!pg.regulars, `${tag}: ${r.regs} regulars, want ${pg.regulars ? 'some' : 'none'}`);
       check((r.bars > 0) === !!pg.numbers, `${tag}: ${r.bars} bars, want ${pg.numbers ? 'some' : 'none'}`);
       for (const href of r.regLinks) check(/^\/artists\/[^/]+\/$/.test(href) && existsSync(join(process.cwd(), decodeURIComponent(href), 'index.html')), `${tag}: regular links ${href}, which has no page`);
-      for (const href of r.barLinks) check(/^\/\?tab=past&edition=[\w-]+$|^\/f\/[\w-]+\/$/.test(href), `${tag}: a year links ${href}`);
+      // A year with its own page (#700) links /past/<id>/, which must exist.
+      for (const href of r.barLinks) check(/^\/\?tab=past&edition=[\w-]+$|^\/f\/[\w-]+\/$/.test(href) || (/^\/past\/[\w-]+\/$/.test(href) && existsSync(join(process.cwd(), href, 'index.html'))), `${tag}: a year links ${href}`);
       check(r.missingTargets.length === 0, `${tag}: in-page links land nowhere: ${r.missingTargets.join(', ')}`);
       check(r.facts >= 3, `${tag}: only ${r.facts} facts`);
       check(r.cards >= 4, `${tag}: only ${r.cards} festivals to explore`);
