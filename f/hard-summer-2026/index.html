@@ -86,6 +86,28 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
+  /* The horizon under the sun (Nano Banana concept festival-A, 2026-12-09):
+     a ridge of hills in the festival's ink and a perspective grid floor. */
+  .poster-art .hills { position:absolute; left:0; right:0; bottom:86px; height:70px;
+                       background:linear-gradient(color-mix(in srgb, var(--fest) 35%, #2F6F86), #2F6F86);
+                       clip-path:polygon(0 100%, 0 62%, 12% 30%, 22% 55%, 36% 12%, 50% 58%, 62% 26%, 76% 60%, 88% 22%, 100% 48%, 100% 100%); }
+  .poster-art .floor { position:absolute; left:-30%; right:-30%; bottom:0; height:120px; transform:perspective(160px) rotateX(58deg); transform-origin:50% 100%;
+                       background:color-mix(in srgb, var(--fest) 22%, var(--cream));
+                       background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
+                       background-size:36px 22px; }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -99,10 +121,13 @@
   .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
   .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
   @media (min-width:760px) {
-    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
-    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
-    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
-    .poster-art .bigyear { font-size:120px; }
+    .poster { grid-template-columns:1fr minmax(300px,46%); }
+    .poster-copy { order:1; }
+    .poster-art { order:2; min-height:380px; border-bottom:0; border-left:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:50%; margin-left:-115px; top:30px; }
+    .poster-art .hills { bottom:96px; height:90px; }
+    .poster-art .floor { height:140px; }
+    .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
     .poster-copy { padding:30px 28px 28px; align-self:center; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
@@ -837,7 +862,7 @@
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">HARD Summer 2026</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">HARD Summer<span class="loc"> · Hollywood Park</span></span></div>
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">HARD Summer<span class="loc"> · Hollywood Park</span></span></div>
    <div class="poster-copy">
   <h1>HARD Summer 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>Aug 1–2, 2026 · Hollywood Park · Inglewood, CA</p>
@@ -852,6 +877,14 @@
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who's playing HARD Summer 2026</h2>
+    <p class="bill-row bill-xl"><a href="/artists/vintage-culture/">Vintage Culture</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte de Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-snake/">DJ Snake (Hip Hop Set)</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/amelie-lens/">Amelie Lens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mau-p/">Mau P</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/maceo-plex/">Maceo Plex</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chris-lorenzo/">Chris Lorenzo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/rl-grime/">RL Grime</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vtss/">VTSS</a></p>
+    <p class="bill-row bill-md"><a href="/artists/sammy-virji/">Sammy Virji</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mary-droppinz/">Mary Droppinz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jon-casey/">Jon Casey</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tiga/">Tiga</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/brutalismus-3000/">Brutalismus 3000</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ranger-trucco/">Ranger Trucco</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bolo/">BOLO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hannah-laing/">Hannah Laing</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/salute/">salute</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/snow-strippers/">Snow Strippers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/you-uk-yuk1mat-u/">¥ØU$UK€ ¥UK1MAT$U</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kali-uchis/">Kali Uchis</a></p>
+    <p class="bill-more"><a href="#lineup-h">+ 70 acts more in the full lineup</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">At a glance</h2>
     <dl class="facts">

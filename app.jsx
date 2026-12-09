@@ -188,13 +188,15 @@ function _onbFoundLine(sum) {
           sum.videos ? _onbCount(sum.videos, "video", "videos") : null].filter(Boolean).join(" and ");
 }
 
+// The first screen's hero: the sun-over-the-crowd print Jacob picked from the
+// Nano Banana concepts (2026-12-09, first-visit-A; generated for Plursky with
+// Gemini, no festival's marks or photos). Decoration only (aria-hidden); the
+// words below carry the meaning. The box keeps the art's 638:768 shape so
+// nothing shifts when it loads.
 function OnbScanArt() {
-  // The Memories "Scan past festivals" mark, at hero size.
   return (
-    <div aria-hidden="true" style={{ display: "grid", placeItems: "center" }}>
-      <div className="duo-well" style={{ width: 120, height: 120, borderRadius: 32, display: "grid", placeItems: "center", color: "var(--acc-ink)" }}>
-        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M4 12 a8 8 0 1 0 2.4-5.7"/><path d="M4 4 v4.5 h4.5"/><path d="M12 8 v4.2 l2.8 1.8"/></svg>
-      </div>
+    <div aria-hidden="true" className="onb-sun">
+      <img src="./first-visit-sun.webp" alt="" width="638" height="768" decoding="async" fetchpriority="high" />
     </div>
   );
 }
@@ -240,7 +242,7 @@ function OnbScanStep({ native, onFound, onNext }) {
   const more = found ? found.sum.years.length - shown.length : 0;
   return (
     <div data-onb-scan={found ? "found" : scanning ? "scanning" : "ask"} style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column" }}>
-      <div style={{ flex: 1, minHeight: 0, overflowY: "auto", padding: "8px 20px 0", display: "flex", flexDirection: "column", justifyContent: "center", animation: "fadeIn .2s" }}>
+      <div style={{ flex: 1, minHeight: 0, overflowY: found ? "auto" : "hidden", padding: found ? "8px 20px 0" : 0, display: "flex", flexDirection: "column", justifyContent: "center", animation: "fadeIn .2s" }}>
         {found ? (
           <div className="duo-card" style={{ padding: "6px 16px" }}>
             {shown.map((y, i) => (
