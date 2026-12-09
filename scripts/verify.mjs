@@ -4116,6 +4116,23 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── 1z-b8f. Past festival year pages ──────────────────────────────────────
+// past/ is generated from the Past Festivals library: --check fails on a stale
+// page, an orphan or a stale sitemap-past.xml, and the test holds every set and
+// act against the edition file, the named source, links, sitemap and robots,
+// each main check against a mutation.
+{
+  console.log("▸ Past pages gate — every set and act, source named, links resolve");
+  try {
+    execFileSync(process.execPath, ["scripts/gen-past-pages.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    const out = execFileSync(process.execPath, ["scripts/test-past-pages.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`past pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
 // ── 1z-b8b. 404 page ──────────────────────────────────────────────────────
 // GitHub Pages serves 404.html at every missing path: noindex, root-absolute
 // links that resolve, and the install path (banner + App Store link).
