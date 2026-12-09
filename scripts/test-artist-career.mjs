@@ -6,7 +6,7 @@
 // comparative. Three layers:
 //   1. data: every career-slice row agrees with billings.json field for
 //      field, and every shared-lineup count recounts from the registry;
-//   2. pages: Cloonee, VNSSA (b2b tab, ARC), Noizu, a single billing (619) and a
+//   2. pages: Cloonee, VNSSA (b2b tab, ARC), Noizu, a single billing (Blind Fish) and a
 //      pending key (EAR) in Dark and Light at 393 and 320, plus Cloonee with
 //      one set served untimed, read back claim by claim against the slice
 //      the page was served;
@@ -87,7 +87,9 @@ const FIX = [
   { name: 'VNSSA', fest: 'arc-2026', id: 'arc-walker-and-royce-b2b-vnssa-midway-d3', tab: 'VNSSA', key: 'vnssa', kind: 'arc', partner: 'Walker & Royce' },
   { name: 'Walker & Royce', fest: 'arc-2026', id: 'arc-walker-and-royce-b2b-vnssa-midway-d3', tab: 'WALKER & ROYCE', key: 'walker-and-royce', kind: 'arc', partner: 'VNSSA' },
   { name: 'Noizu', fest: 'edc-lv-2026', id: 's13', key: 'noizu', kind: 'arc', move: '2025 Kinetic Field 8:00 PM → 2026 Stereo Bloom 11:15 PM' },
-  { name: '619', fest: 'iii-points-2026', id: 'iiip-619', key: '619', kind: 'single' },
+  // 619 was the single-billing fixture until III Points 2025's printed schedule
+  // added a second billing (2026-12-09); Blind Fish has only the 2026 one.
+  { name: 'Blind Fish', fest: 'iii-points-2026', id: 'iiip-blind-fish', key: 'blind-fish', kind: 'single' },
   { name: 'EAR (pending)', fest: 'iii-points-2026', id: 'iiip-ear', key: 'ear', kind: 'pending' },
   { name: 'Cloonee, EDC 2026 untimed', fest: 'iii-points-2026', id: 'iiip-cloonee', key: 'cloonee', kind: 'arc', slice: UNTIMED,
     move: '2025 Circuit Grounds → 2026 Kinetic Field' },
