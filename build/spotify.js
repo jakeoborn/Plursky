@@ -16601,6 +16601,8 @@ function RecapScreen({
   var fmt12 = window.fmt12 || (t => t);
   var [wrappedOpen, setWrappedOpen] = React.useState(false);
   var [extrasPlusOpen, setExtrasPlusOpen] = React.useState(false);
+  var [accentPlusOpen, setAccentPlusOpen] = React.useState(false);
+  var [archivePlusOpen, setArchivePlusOpen] = React.useState(false);
   var back = () => window._popNav ? window._popNav() : setState(s => ({
     ...s,
     tab: "me"
@@ -18108,79 +18110,173 @@ function RecapScreen({
   }, "FREE WITH WATERMARK · REMOVE IT WITH PLURSKY+ ›"), extrasPlusOpen && React.createElement(PlusSheet, {
     feature: "watermark-free exports",
     onClose: () => setExtrasPlusOpen(false)
-  })), _isPlusSub() && React.createElement(RecapCard, {
-    kicker: "YOUR STYLE",
-    paper: "var(--paper)"
-  }, React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 22,
-      lineHeight: 1.1,
-      letterSpacing: -0.3
-    }
-  }, "Pick your ", React.createElement("span", {
-    style: {
-      fontStyle: "italic",
-      color: _getCustomAccent() || "var(--ember-ink)"
-    }
-  }, "accent color"), "."), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      color: "var(--muted)",
-      marginTop: 4,
-      letterSpacing: 1
-    }
-  }, "Applies to all collages, GIFs, and video exports."), React.createElement("div", {
-    style: {
-      display: "flex",
-      gap: 8,
-      marginTop: 12,
-      flexWrap: "wrap"
-    }
-  }, ["#e85d2e", "#6D28D9", "#ec4899", "#2563eb", "#22c55e", "#f97316", "#1a120d", "#14b8a6", "#fbbf24"].map(c => React.createElement("button", {
-    key: c,
-    onClick: () => {
-      _setCustomAccent(c);
-      setState(s => ({
-        ...s
-      }));
-    },
-    style: {
-      width: 32,
-      height: 32,
-      borderRadius: 32,
-      background: c,
-      border: _getCustomAccent() === c ? "3px solid var(--ink)" : "2px solid var(--line)",
-      cursor: "pointer",
-      boxShadow: _getCustomAccent() === c ? "0 0 0 2px var(--paper), 0 0 0 4px var(--ink)" : "none"
-    }
-  })), React.createElement("button", {
-    onClick: () => {
-      _setCustomAccent("");
-      setState(s => ({
-        ...s
-      }));
-    },
-    className: "mono",
-    style: {
-      height: 32,
-      padding: "0 10px",
-      borderRadius: 32,
-      background: "var(--paper-2)",
-      border: "1px solid var(--line-2)",
-      cursor: "pointer",
-      fontSize: 8,
-      letterSpacing: 1,
-      color: "var(--muted)",
-      fontWeight: 700
-    }
-  }, "RESET"))), React.createElement(FestivalYearCard, {
+  })), (() => {
+    var SWATCHES = ["#e85d2e", "#6D28D9", "#ec4899", "#2563eb", "#22c55e", "#f97316", "#1a120d", "#14b8a6", "#fbbf24"];
+    var plus = _isPlusSub();
+    var current = _getCustomAccent();
+    return React.createElement(RecapCard, {
+      kicker: "YOUR STYLE",
+      paper: "var(--paper)"
+    }, React.createElement("div", {
+      className: "serif",
+      style: {
+        fontSize: 22,
+        lineHeight: 1.1,
+        letterSpacing: -0.3
+      }
+    }, "Pick your ", React.createElement("span", {
+      style: {
+        fontStyle: "italic",
+        color: current || "var(--ember-ink)"
+      }
+    }, "accent color"), "."), React.createElement("div", {
+      className: "mono",
+      style: {
+        fontSize: 9,
+        color: "var(--muted)",
+        marginTop: 4,
+        letterSpacing: 1
+      }
+    }, "Colors your collage and GIF shares."), plus ? React.createElement("div", {
+      style: {
+        display: "flex",
+        gap: 8,
+        marginTop: 12,
+        flexWrap: "wrap"
+      }
+    }, SWATCHES.map(c => React.createElement("button", {
+      key: c,
+      "aria-label": `Accent ${c}`,
+      onClick: () => {
+        _setCustomAccent(c);
+        setState(s => ({
+          ...s
+        }));
+      },
+      style: {
+        width: 32,
+        height: 32,
+        borderRadius: 32,
+        background: c,
+        border: current === c ? "3px solid var(--ink)" : "2px solid var(--line)",
+        cursor: "pointer",
+        boxShadow: current === c ? "0 0 0 2px var(--paper), 0 0 0 4px var(--ink)" : "none"
+      }
+    })), React.createElement("button", {
+      onClick: () => {
+        _setCustomAccent("");
+        setState(s => ({
+          ...s
+        }));
+      },
+      className: "mono",
+      style: {
+        height: 32,
+        padding: "0 10px",
+        borderRadius: 32,
+        background: "var(--paper-2)",
+        border: "1px solid var(--line-2)",
+        cursor: "pointer",
+        fontSize: 8,
+        letterSpacing: 1,
+        color: "var(--muted)",
+        fontWeight: 700
+      }
+    }, "RESET")) : React.createElement("button", {
+      "data-plus-accent": true,
+      onClick: () => setAccentPlusOpen(true),
+      style: {
+        display: "block",
+        width: "100%",
+        marginTop: 12,
+        padding: 0,
+        background: "none",
+        border: "none",
+        textAlign: "left",
+        cursor: "pointer",
+        fontFamily: "inherit",
+        color: "inherit"
+      }
+    }, React.createElement("span", {
+      "aria-hidden": "true",
+      style: {
+        display: "flex",
+        gap: 8,
+        flexWrap: "wrap",
+        opacity: 0.4
+      }
+    }, SWATCHES.map(c => React.createElement("span", {
+      key: c,
+      style: {
+        width: 32,
+        height: 32,
+        borderRadius: 32,
+        background: c,
+        border: "2px solid var(--line)",
+        boxSizing: "border-box"
+      }
+    }))), React.createElement("span", {
+      className: "mono",
+      style: {
+        display: "flex",
+        alignItems: "center",
+        minHeight: 44,
+        fontSize: 9,
+        letterSpacing: 1.2,
+        color: "var(--text-2)"
+      }
+    }, "PICK YOUR OWN WITH PLURSKY+ ›")), accentPlusOpen && React.createElement(PlusSheet, {
+      feature: "custom accent colors",
+      onClose: () => setAccentPlusOpen(false)
+    }));
+  })(), React.createElement(FestivalYearCard, {
     yearData: yearData
-  }), _isPlusSub() && (() => {
+  }), (() => {
     var archive = _getRecapArchive();
     var archiveEntries = Object.entries(archive).filter(([id]) => id !== FESTIVAL_CONFIG.id);
     if (!archiveEntries.length) return null;
+    if (!_isPlusSub()) {
+      var n = archiveEntries.length;
+      return React.createElement(RecapCard, {
+        kicker: "PAST FESTIVALS",
+        paper: "var(--paper)"
+      }, React.createElement("div", {
+        className: "serif",
+        style: {
+          fontSize: 22,
+          lineHeight: 1.1,
+          letterSpacing: -0.3
+        }
+      }, n, " past festival ", n === 1 ? "recap is" : "recaps are", " ", React.createElement("span", {
+        style: {
+          fontStyle: "italic",
+          color: "var(--horizon)"
+        }
+      }, "saved"), "."), React.createElement("button", {
+        "data-plus-archive": true,
+        onClick: () => setArchivePlusOpen(true),
+        className: "mono",
+        style: {
+          display: "flex",
+          alignItems: "center",
+          width: "100%",
+          minHeight: 44,
+          marginTop: 4,
+          padding: 0,
+          background: "none",
+          border: "none",
+          color: "var(--text-2)",
+          fontSize: 9,
+          letterSpacing: 1.2,
+          textAlign: "left",
+          cursor: "pointer",
+          fontFamily: "inherit"
+        }
+      }, "SEE YOUR ARCHIVE WITH PLURSKY+ ›"), archivePlusOpen && React.createElement(PlusSheet, {
+        feature: "your festival archive",
+        onClose: () => setArchivePlusOpen(false)
+      }));
+    }
     return React.createElement(RecapCard, {
       kicker: "PAST FESTIVALS",
       paper: "var(--paper)"
@@ -18211,7 +18307,13 @@ function RecapScreen({
       style: {
         fontSize: 16
       }
-    }, id.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase())), React.createElement("div", {
+    }, (() => {
+      try {
+        var e = FESTIVALS_REGISTRY.find(f => f.config.id === id);
+        if (e && e.config.name) return e.config.name;
+      } catch {}
+      return id.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+    })()), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 9,
