@@ -86,7 +86,7 @@
     "year": 2024,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-06-27",
@@ -104,7 +104,10 @@
         "2024-06-30",
         "Sunday"
       ]
-    ]
+    ],
+    "stageSpellings": {
+      "BLUE - Raw Hardstyle (Hosted by Livid )": "BLUE - Raw Hardstyle (Hosted by Livid)"
+    }
   },
   "defqon1-2023": {
     "festivalId": "defqon1",

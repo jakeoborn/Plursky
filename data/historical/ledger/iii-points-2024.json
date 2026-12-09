@@ -1,24 +1,23 @@
 {
   "id": "iii-points-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/iii-points-lineup-and-set-times-15491232/",
-    "title": "Here Are the Set Times for III Points 2024",
-    "publisher": "Miami New Times",
-    "published": "2024-10-18",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/iii-points-2024-miamifl/set-times",
+    "title": "III Points 2024 Set Times | Festival Dust",
+    "publisher": "Festival Dust",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "124be9fa87358ebe56abad8901c897184ea3cc94b78d47d882dddd20389e3fb5",
-    "bytes": 8275
+    "sha256": "ec41b2dee19d4f2c82e59306c74d57d89cef11c65ebc81266c5b54bcdf9cbf7b",
+    "bytes": 27568
   },
   "printed": {
     "days": {
-      "1": "Friday, October 18",
-      "2": "Saturday, October 19"
+      "1": "Day 1 · Friday, Oct 18",
+      "2": "Day 2 · Saturday, Oct 19"
     }
   },
   "datesFrom": {
@@ -30,24 +29,25 @@
     "evidence": "https://web.archive.org/web/20241016012533/https://www.iiipoints.com/lineup/",
     "published": "2024-10-16"
   },
-  "note": "Miami New Times's stage-by-stage schedule for both days, published on the festival's opening day; only who played, the day and the stage are kept, never the times. One Saturday slot the paper prints only as \"???\" is left out.",
+  "note": "201 sets on 12 stages (Mind Melt, Sector 3, R C 9 5, Isotropic, 444, S3QUENC3, Unforseen, Door IV, Object's Don't Dance, Players Club, MCR LIVE, Technique Records Popup), Day 1 (101) and Day 2 (100), read from the page's 'Set Times by Day and Stage' list view; start and end printed for every set; after-midnight sets stay on the night they are listed under. No Clashfinder for 2024 is usable: https://clashfinder.com/m/iiipoints2023/ (the event that held the 2024 grid) is now titled 'iii Points 2025 Line-Up', so the live page no longer shows 2024. The official set times were published as images (Time Out, BrooklynVegan, EDM Identity).",
   "verified": {
-    "billings": 198,
-    "inSourceText": true
+    "billings": 199,
+    "inSourceText": true,
+    "sets": 201
   },
   "stageOrder": [
     "Mind Melt",
     "Sector 3",
-    "RC 95",
+    "R C 9 5",
     "Isotropic",
     "444",
-    "S3quenc3",
-    "Red Bull Unforeseen",
+    "S3QUENC3",
+    "Unforseen",
     "Door IV",
-    "MCR Live",
-    "Objects Don’t Dance",
+    "MCR LIVE",
+    "Object's Don't Dance",
     "Players Club",
-    "Technique Records Pop-Up"
+    "Technique Records Popup"
   ],
   "dropped": []
 }

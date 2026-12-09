@@ -121,11 +121,29 @@ export function extract(id) {
   if (timed && source.scope !== "full") bad.push(`${id}: a ${source.scope} timetable cannot make a schedule; keep its lineup`);
   if (!timed && source.kind === "festival_site") bad.push(`${id}: the festival's own site is read for a lineup from its archived captures, not as an unofficial source`);
   if (timed && !SCHEDULE_KINDS.includes(source.kind)) bad.push(`${id}: a ${source.kind} source is not trusted for set times (${SCHEDULE_KINDS.join(", ")} only)`);
+  // A festival held over two weekends may keep each weekend on its own
+  // Clashfinder page (tml2025w1, tml2025w2). source.json's `parts` names a
+  // folder beside it for each further page, saved the same way; the pages
+  // are read as one timetable and the ledger keeps each page's own hash.
+  const parts = (meta.parts || []).map(name => {
+    const pd = join(dir, name), pm = join(pd, "source.json"), pt = join(pd, "source.txt");
+    if (!/^[\w-]+$/.test(name) || !existsSync(pm) || !existsSync(pt)) throw new Error(`${id}: part "${name}" has no saved source in ${pd}`);
+    const m = JSON.parse(readFileSync(pm, "utf8")), t = readFileSync(pt, "utf8");
+    if (m.kind !== meta.kind || m.format !== meta.format || meta.format !== "clashfinder") throw new Error(`${id}: part "${name}" is not another page of the same Clashfinder timetable`);
+    if (m.scope !== meta.scope || (m.publisher || null) !== (meta.publisher || null)) throw new Error(`${id}: part "${name}" does not have the first page's scope and publisher`);
+    const ps = { url: m.url, title: m.title, ...(m.editDate && { edited: m.editDate }), fetchedAt: m.fetchedAt, fetchedVia: m.fetchedVia, sha256: sha256(Buffer.from(t, "utf8")), bytes: Buffer.byteLength(t, "utf8") };
+    bad.push(...sourceProblems({ ...source, ...ps }, `${id} part ${name}`));
+    if (hostOf(m.url) !== source.site) bad.push(`${id}: part "${name}" is on ${hostOf(m.url)}, not ${source.site}`);
+    return { name, dir: pd, text: t, meta: m, source: ps };
+  });
+  if (!timed && parts.length) bad.push(`${id}: a timetable kept on several pages is only read for its set times`);
+  if (parts.length) source.parts = parts.map(pt => pt.source);
   if (bad.length) throw new Error(bad.join("\n"));
   const HHMM = /^([01]\d|2[0-3]):[0-5]\d$/;
   // A timetable prints a set's time against its billing, stage or day
   // ("18:00 - 18:30Niva", "sáb., 14 de mar13:00"): the checks read them apart.
-  const readable = timed || meta.format === "clashfinder" ? text.replace(/(\d{1,2}:\d{2})/g, " $1 ") : text;
+  const allText = [text, ...parts.map(pt => pt.text)].join("\n");
+  const readable = timed || meta.format === "clashfinder" ? allText.replace(/(\d{1,2}:\d{2})/g, " $1 ") : allText;
   // A listing app prints a tag against the name ("KygoHeadliner",
   // "PADRE GUILHERMEElectronic"); a schedule's billing may also be read with
   // such a join split, never instead of the text as printed.
@@ -135,11 +153,15 @@ export function extract(id) {
   let rows, stageOrder = [], printed;
   const outside = [];
   if (meta.format === "clashfinder") {
-    if (source.site !== "clashfinder.com" || !/^https:\/\/clashfinder\.com\/m\/[\w-]+\/$/.test(source.url)) throw new Error(`${id}: a Clashfinder source must be a line-up view (clashfinder.com/m/<event>/)`);
-    const page = parseClashfinder(text);
-    if (!page.title.includes(String(ed.year)) && !page.title.includes(`'${String(ed.year).slice(2)}`)) throw new Error(`${id}: the timetable's title "${page.title}" does not name ${ed.year}`);
+    const pages = [{ name: null, dir, text, url: source.url }, ...parts.map(pt => ({ name: pt.name, dir: pt.dir, text: pt.text, url: pt.source.url }))];
+    for (const pg of pages) if (!/^https:\/\/clashfinder\.com\/m\/[\w-]+\/$/.test(pg.url) || hostOf(pg.url) !== "clashfinder.com") throw new Error(`${id}: a Clashfinder source must be a line-up view (clashfinder.com/m/<event>/)`);
+    const read = pages.map(pg => ({ ...pg, page: parseClashfinder(pg.text) }));
+    for (const { page: pp } of read) if (!pp.title.includes(String(ed.year)) && !pp.title.includes(`'${String(ed.year).slice(2)}`)) throw new Error(`${id}: the timetable's title "${pp.title}" does not name ${ed.year}`);
+    const page = { title: read[0].page.title, days: read.flatMap(r => r.page.days), twelveHour: read.some(r => r.page.twelveHour) };
+    const headings = page.days.map(d => d.heading);
+    if (new Set(headings).size !== headings.length) throw new Error(`${id}: two pages print the same day heading`);
     rows = [];
-    printed = { title: page.title, days: page.days.map(d => d.heading) };
+    printed = { title: page.title, days: headings, ...(parts.length && { titles: read.map(r => r.page.title) }) };
     // A 12-hour view: each set's time is its own timestamp in the saved page
     // (source.html, the same fetch), read at the page's own offset where it
     // declares one, and in the festival's time zone where it does not. It is
@@ -148,21 +170,27 @@ export function extract(id) {
     let clock = null, times = null, pageOffset = null;
     if (page.twelveHour) {
       if (!timed) throw new Error(`${id}: a 12-hour timetable is only read for its set times`);
-      const hf = join(dir, "source.html");
-      if (!existsSync(hf)) throw new Error(`${id}: the timetable prints 12-hour times with no am or pm; save the page's HTML from the same fetch as ${hf}`);
-      const html = readFileSync(hf, "utf8");
-      times = clashfinderTimes(html);
-      // The page keeps its timestamps against the offset its editor set
-      // (tzOffset, in seconds); its printed clock is that offset's wall time,
-      // which is read here even where the editor set another zone than the
-      // festival's (ARC 2025 printed Chicago's day against UTC+1).
-      const offs = [...new Set([...html.matchAll(/["']?\btzOffset["']?\s*:\s*(-?\d+)/g)].map(m => +m[1]))];
-      if (offs.length > 1) throw new Error(`${id}: source.html declares several tzOffset values (${offs.join(", ")})`);
-      if (offs.length && (Math.abs(offs[0]) > 14 * 3600 || offs[0] % 60)) throw new Error(`${id}: source.html declares tzOffset ${offs[0]}, not an offset in seconds`);
-      if (offs.length) pageOffset = offs[0];
-      const n = page.days.reduce((x, d) => x + d.stages.reduce((y, st) => y + st.acts.length, 0), 0);
-      if (times.length !== n) throw new Error(`${id}: source.html has ${times.length} timed sets, the text ${n}`);
-      clock = { file: "source.html", sha256: sha256(readFileSync(hf)), sets: n, ...(pageOffset !== null ? { pageOffset } : { timezone: ed.timezone }) };
+      times = []; const files = [], offsets = new Set();
+      for (const r of read) {
+        const hf = join(r.dir, "source.html");
+        if (!existsSync(hf)) throw new Error(`${id}: the timetable prints 12-hour times with no am or pm; save the page's HTML from the same fetch as ${hf}`);
+        const html = readFileSync(hf, "utf8"), own = clashfinderTimes(html);
+        // The page keeps its timestamps against the offset its editor set
+        // (tzOffset, in seconds); its printed clock is that offset's wall time,
+        // which is read here even where the editor set another zone than the
+        // festival's (ARC 2025 printed Chicago's day against UTC+1).
+        const offs = [...new Set([...html.matchAll(/["']?\btzOffset["']?\s*:\s*(-?\d+)/g)].map(m => +m[1]))];
+        if (offs.length > 1) throw new Error(`${id}: ${hf} declares several tzOffset values (${offs.join(", ")})`);
+        if (offs.length && (Math.abs(offs[0]) > 14 * 3600 || offs[0] % 60)) throw new Error(`${id}: ${hf} declares tzOffset ${offs[0]}, not an offset in seconds`);
+        offsets.add(offs.length ? offs[0] : null);
+        const n = r.page.days.reduce((x, d) => x + d.stages.reduce((y, st) => y + st.acts.length, 0), 0);
+        if (own.length !== n) throw new Error(`${id}: ${hf} has ${own.length} timed sets, the text ${n}`);
+        times.push(...own);
+        files.push({ file: r.name ? `${r.name}/source.html` : "source.html", sha256: sha256(readFileSync(hf)), sets: n });
+      }
+      if (offsets.size > 1) throw new Error(`${id}: the pages declare different tzOffset values`);
+      pageOffset = [...offsets][0];
+      clock = { ...files[0], ...(pageOffset !== null ? { pageOffset } : { timezone: ed.timezone }), ...(files.length > 1 && { parts: files.slice(1) }) };
     }
     const hm = t => { const [h, m] = t.split(":").map(Number); return `${h % 12}:${m}`; };
     // A set belongs to a day's night when it starts that day, or the next
@@ -205,8 +233,13 @@ export function extract(id) {
       if (!page.days.some(d => d.heading === o.heading)) throw new Error(`${id}: excluded day "${o.heading}" is not printed in the timetable`);
       if (clashfinderDay(o.heading, dates)) throw new Error(`${id}: excluded day "${o.heading}" is one of the edition's dates`);
     }
+    const dayHeading = new Map();
     for (const d of page.days) {
       const day = clashfinderDay(d.heading, dates);
+      // Two headings for one date ("Friday 18th July" on one page, "18/7/2025"
+      // on another) would read one day twice.
+      if (day && dayHeading.has(day)) throw new Error(`${id}: "${dayHeading.get(day)}" and "${d.heading}" are both ${dates[day - 1]}`);
+      if (day) dayHeading.set(day, d.heading);
       const off = offDays.find(o => o.heading === d.heading);
       if (off) { for (const s of d.stages) for (const a of s.acts) outside.push({ day: d.heading, stage: s.name, start: a.start, end: a.end, billing: a.act, why: off.why }); continue; }
       if (!day) { if (d.stages.some(s => s.acts.length)) throw new Error(`${id}: day "${d.heading}" is not one of the edition's dates (${dates.join(", ")})`); continue; }

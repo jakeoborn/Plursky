@@ -93,10 +93,10 @@
    "name": "ARC Music Festival 2024",
    "year": 2024,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "5mag.net",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -118,13 +118,13 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 69,
-    "sets": 0
+    "artists": 70,
+    "sets": 70
    },
    "top": [
-    "THE MARTINEZ BROTHERS",
-    "CHARLOTTE DE WITTE",
-    "SVEN VÄTH"
+    "The Martinez Brothers",
+    "Charlotte de Witte",
+    "Sven Väth"
    ]
   },
   {
@@ -1287,8 +1287,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -1433,7 +1433,7 @@
    "top": [
     "Adam Beyer",
     "Seth Troxler",
-    "Carl Cox"
+    "Joseph Capriati"
    ]
   },
   {
@@ -1464,7 +1464,7 @@
    "top": [
     "Adam Beyer",
     "Loco Dice",
-    "Carl Cox"
+    "Joseph Capriati"
    ]
   },
   {
@@ -1489,8 +1489,8 @@
    },
    "top": [
     "Adam Beyer",
-    "Carl Cox",
-    "Joseph Capriati"
+    "Joseph Capriati",
+    "Carl Cox"
    ]
   },
   {
@@ -1634,10 +1634,10 @@
    "name": "Bass Canyon 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -1653,14 +1653,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 62,
-    "sets": 0
+    "stages": 3,
+    "artists": 60,
+    "sets": 60
    },
    "top": [
     "Excision",
     "ATLiens",
-    "FuntCase"
+    "Ganja White Night"
    ]
   },
   {
@@ -2607,10 +2607,10 @@
    "name": "Beyond Wonderland at The Gorge 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -2626,9 +2626,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 63,
-    "sets": 0
+    "stages": 3,
+    "artists": 59,
+    "sets": 59
    },
    "top": [
     "Zedd",
@@ -2797,8 +2797,8 @@
    },
    "top": [
     "Alesso",
-    "Rezz",
-    "Coone"
+    "Coone",
+    "Rezz"
    ]
   },
   {
@@ -2968,7 +2968,7 @@
    "top": [
     "Hardwell",
     "REZZ",
-    "Vini Vici"
+    "Alison Wonderland"
    ]
   },
   {
@@ -3769,10 +3769,10 @@
    "name": "BottleRock Napa Valley 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "cbsnews.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -3793,9 +3793,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 77,
-    "sets": 0
+    "stages": 4,
+    "artists": 74,
+    "sets": 74
    },
    "top": [
     "St. Vincent",
@@ -4282,10 +4282,10 @@
    "name": "Bumbershoot 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "joyofviolentmovement.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -4301,9 +4301,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 65,
-    "sets": 0
+    "stages": 6,
+    "artists": 69,
+    "sets": 71
    },
    "top": [
     "Carl Cox",
@@ -5645,7 +5645,7 @@
    "top": [
     "Zedd",
     "SLANDER",
-    "Tchami"
+    "Vini Vici"
    ]
   },
   {
@@ -5948,8 +5948,8 @@
    },
    "top": [
     "Martin Garrix",
-    "Jamie Jones",
-    "Adam Beyer"
+    "Adam Beyer",
+    "Jamie Jones"
    ]
   },
   {
@@ -6431,7 +6431,7 @@
    "top": [
     "Afrojack",
     "Alesso",
-    "Dimitri Vegas & Like Mike"
+    "David Guetta"
    ]
   },
   {
@@ -6584,11 +6584,11 @@
    "name": "CRSSD Fest Fall 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Music Festival Wizard",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -6603,9 +6603,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 3,
+    "artists": 56,
+    "sets": 56
    },
    "top": [
     "Adam Beyer",
@@ -6985,10 +6985,10 @@
    "name": "Das Energi 2024",
    "year": 2024,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -7004,13 +7004,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 52,
-    "sets": 0
+    "stages": 3,
+    "artists": 48,
+    "sets": 48
    },
    "top": [
     "Above & Beyond",
-    "Rezz",
+    "REZZ",
     "Subtronics"
    ]
   },
@@ -7480,7 +7480,7 @@
    "top": [
     "Seth Troxler",
     "Black Coffee",
-    "DJ Tennis"
+    "Damian Lazarus"
    ]
   },
   {
@@ -7603,8 +7603,8 @@
    },
    "top": [
     "Black Coffee",
-    "DJ Tennis",
-    "Damian Lazarus"
+    "Damian Lazarus",
+    "DJ Tennis"
    ]
   },
   {
@@ -7815,10 +7815,10 @@
    "name": "Decadence Arizona 2024",
    "year": 2024,
    "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "phoenixnewtimes.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -7835,8 +7835,8 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 48,
-    "sets": 0
+    "artists": 49,
+    "sets": 49
    },
    "top": [
     "Excision",
@@ -7983,8 +7983,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Zeds Dead"
    ]
   },
@@ -8021,7 +8021,7 @@
    "top": [
     "Above & Beyond",
     "REZZ",
-    "Eric Prydz"
+    "Alison Wonderland"
    ]
   },
   {
@@ -8206,10 +8206,10 @@
    "name": "Decadence Colorado 2024",
    "year": 2024,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8225,12 +8225,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
+    "stages": 2,
+    "artists": 26,
+    "sets": 26
    },
    "top": [
-    "Tiësto",
+    "Tiesto",
     "Excision",
     "Zeds Dead"
    ]
@@ -8556,7 +8556,7 @@
    "top": [
     "Armin van Buuren",
     "Zedd",
-    "W&W"
+    "Kaskade"
    ]
   },
   {
@@ -8741,10 +8741,10 @@
    "name": "Defqon.1 2024",
    "year": 2024,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "hardstyle.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8770,9 +8770,9 @@
     }
    ],
    "counts": {
-    "stages": 13,
-    "artists": 344,
-    "sets": 0
+    "stages": 48,
+    "artists": 441,
+    "sets": 463
    },
    "top": [
     "Da Tweekaz",
@@ -10744,8 +10744,8 @@
    },
    "top": [
     "Alesso",
-    "Jamie Jones",
-    "Adam Beyer"
+    "Adam Beyer",
+    "Jamie Jones"
    ]
   },
   {
@@ -10796,10 +10796,10 @@
    "name": "EDC Mexico 2024",
    "year": 2024,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mexico.as.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -10820,9 +10820,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 188,
-    "sets": 0
+    "stages": 10,
+    "artists": 279,
+    "sets": 287
    },
    "top": [
     "Armin Van Buuren",
@@ -12174,8 +12174,8 @@
    },
    "top": [
     "SLANDER",
-    "Tchami",
-    "NGHTMRE"
+    "NGHTMRE",
+    "Tchami"
    ]
   },
   {
@@ -13479,10 +13479,10 @@
    "name": "Forbidden Kingdom 2024",
    "year": 2024,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "festivaldust.com",
     "scope": "full"
    },
    "days": [
@@ -13498,14 +13498,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 101,
-    "sets": 0
+    "stages": 4,
+    "artists": 85,
+    "sets": 86
    },
    "top": [
-    "Excision",
-    "Subtronics",
-    "Black Tiger Sex Machine"
+    "SUBTRONICS",
+    "BLACK TIGER SEX MACHINE",
+    "SULLIVAN KING"
    ]
   },
   {
@@ -15139,7 +15139,7 @@
    "top": [
     "Loco Dice",
     "Deorro",
-    "The Martinez Brothers"
+    "Dillon Francis"
    ]
   },
   {
@@ -15174,8 +15174,8 @@
    },
    "top": [
     "Nicole Moudaber",
-    "Tchami",
-    "Alison Wonderland"
+    "Alison Wonderland",
+    "Tchami"
    ]
   },
   {
@@ -15581,7 +15581,7 @@
    "top": [
     "Seth Troxler",
     "Charlotte de Witte",
-    "Cloonee"
+    "Tiga"
    ]
   },
   {
@@ -15627,10 +15627,10 @@
    "name": "III Points 2024",
    "year": 2024,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "miaminewtimes.com",
+    "name": "festivaldust.com",
     "scope": "full"
    },
    "days": [
@@ -15647,13 +15647,13 @@
    ],
    "counts": {
     "stages": 12,
-    "artists": 198,
-    "sets": 0
+    "artists": 199,
+    "sets": 201
    },
    "top": [
-    "Seth Troxler",
-    "Rezz",
-    "Vintage Culture"
+    "SETH TROXLER",
+    "REZZ",
+    "VINTAGE CULTURE"
    ]
   },
   {
@@ -15761,7 +15761,7 @@
    "top": [
     "Eric Prydz",
     "Maceo Plex",
-    "Black Coffee"
+    "Patrick Topping"
    ]
   },
   {
@@ -16094,10 +16094,10 @@
    "name": "Kappa FuturFestival 2024",
    "year": 2024,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "insidemusic.it",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -16118,14 +16118,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 94,
-    "sets": 0
+    "stages": 6,
+    "artists": 107,
+    "sets": 118
    },
    "top": [
-    "Tiësto",
-    "Jamie Jones",
-    "Adam Beyer"
+    "TIËSTO",
+    "JAMIE JONES",
+    "ADAM BEYER"
    ]
   },
   {
@@ -16607,10 +16607,10 @@
    "name": "Lightning in a Bottle 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "variety.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -16638,22 +16638,17 @@
      "day": 5,
      "date": "2024-05-26",
      "label": "Sunday"
-    },
-    {
-     "day": 6,
-     "date": "2024-05-27",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 70,
-    "sets": 0
+    "stages": 8,
+    "artists": 249,
+    "sets": 276
    },
    "top": [
     "Skrillex",
     "Justin Martin",
-    "Damian Lazarus"
+    "Anna"
    ]
   },
   {
@@ -16963,8 +16958,8 @@
    },
    "top": [
     "Big Gigantic",
-    "Tokimonsta",
-    "Jamie xx"
+    "Jamie xx",
+    "Tokimonsta"
    ]
   },
   {
@@ -17065,8 +17060,8 @@
    },
    "top": [
     "Claude VonStroke",
-    "DJ Tennis",
-    "Damian Lazarus"
+    "Damian Lazarus",
+    "DJ Tennis"
    ]
   },
   {
@@ -17306,10 +17301,10 @@
    "name": "Lights All Night 2024",
    "year": 2024,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "gratefulweb.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -17325,9 +17320,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 60,
-    "sets": 0
+    "stages": 3,
+    "artists": 44,
+    "sets": 44
    },
    "top": [
     "Excision",
@@ -18050,7 +18045,7 @@
    "top": [
     "STEVE AOKI",
     "OLIVER HELDENS",
-    "SLANDER"
+    "ALISON WONDERLAND"
    ]
   },
   {
@@ -18394,7 +18389,7 @@
    "top": [
     "Afrojack",
     "Skrillex",
-    "12th Planet"
+    "Deadmau5"
    ]
   },
   {
@@ -18527,10 +18522,10 @@
    "name": "Lollapalooza Argentina 2024",
    "year": 2024,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "infobae.com",
+    "name": "norteinforma.com.ar",
     "scope": "full"
    },
    "days": [
@@ -18553,7 +18548,7 @@
    "counts": {
     "stages": 4,
     "artists": 90,
-    "sets": 0
+    "sets": 90
    },
    "top": [
     "Above & Beyond",
@@ -18598,8 +18593,8 @@
    },
    "top": [
     "ARMIN VAN BUUREN",
-    "SKRILLEX",
-    "ALISON WONDERLAND"
+    "ALISON WONDERLAND",
+    "SKRILLEX"
    ]
   },
   {
@@ -18753,7 +18748,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Tchami"
+    "Don Diablo"
    ]
   },
   {
@@ -18814,8 +18809,8 @@
    },
    "top": [
     "DJ Snake",
-    "Nicky Romero",
-    "Dillon Francis"
+    "Dillon Francis",
+    "Nicky Romero"
    ]
   },
   {
@@ -18943,10 +18938,10 @@
    "name": "Lollapalooza Brasil 2024",
    "year": 2024,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "g1.globo.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -18968,8 +18963,8 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 80,
-    "sets": 0
+    "artists": 74,
+    "sets": 74
    },
    "top": [
     "Above & Beyond",
@@ -19159,7 +19154,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Tchami"
+    "Vintage Culture"
    ]
   },
   {
@@ -19652,7 +19647,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Tchami"
+    "Don Diablo"
    ]
   },
   {
@@ -19713,8 +19708,8 @@
    },
    "top": [
     "DJ SNAKE",
-    "NICKY ROMERO",
-    "DILLON FRANCIS"
+    "DILLON FRANCIS",
+    "NICKY ROMERO"
    ]
   },
   {
@@ -19935,11 +19930,11 @@
    "name": "Lollapalooza India 2024",
    "year": 2024,
    "timezone": "Asia/Kolkata",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -19954,9 +19949,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 38,
-    "sets": 0
+    "stages": 4,
+    "artists": 41,
+    "sets": 42
    },
    "top": [
     "Malaa",
@@ -20098,10 +20093,10 @@
    "name": "Lost Lands 2024",
    "year": 2024,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20122,14 +20117,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 180,
-    "sets": 0
+    "stages": 6,
+    "artists": 176,
+    "sets": 178
    },
    "top": [
-    "Excision",
     "DJ Snake",
-    "Zeds Dead"
+    "Zeds Dead",
+    "Kayzo"
    ]
   },
   {
@@ -20477,10 +20472,10 @@
    "name": "Medusa Festival 2024",
    "year": 2024,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20501,14 +20496,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 154,
-    "sets": 0
+    "stages": 7,
+    "artists": 144,
+    "sets": 154
    },
    "top": [
-    "Steve Aoki",
-    "Afrojack",
-    "Jamie Jones"
+    "AFROJACK",
+    "ADAM BEYER",
+    "HARDWELL"
    ]
   },
   {
@@ -20549,7 +20544,7 @@
    "top": [
     "W&W",
     "Oliver Heldens",
-    "Dimitri Vegas & Like Mike"
+    "David Guetta"
    ]
   },
   {
@@ -20903,10 +20898,10 @@
    "name": "Movement 2024",
    "year": 2024,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "5mag.net",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20928,13 +20923,13 @@
    ],
    "counts": {
     "stages": 6,
-    "artists": 115,
-    "sets": 0
+    "artists": 114,
+    "sets": 114
    },
    "top": [
-    "Loco Dice",
-    "Richie Hawtin",
-    "Seth Troxler"
+    "Seth Troxler",
+    "Joseph Capriati",
+    "Nicole Moudaber"
    ]
   },
   {
@@ -21137,8 +21132,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Seth Troxler"
    ]
   },
@@ -21344,7 +21339,7 @@
    "top": [
     "Loco Dice",
     "Zeds Dead",
-    "The Martinez Brothers"
+    "Dillon Francis"
    ]
   },
   {
@@ -21585,7 +21580,7 @@
    "top": [
     "NGHTMRE",
     "Seven Lions",
-    "12th Planet"
+    "deadmau5"
    ]
   },
   {
@@ -23931,10 +23926,10 @@
    "name": "Portola 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -23950,14 +23945,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 65,
-    "sets": 0
+    "stages": 4,
+    "artists": 61,
+    "sets": 61
    },
    "top": [
-    "FISHER",
-    "Boys Noize",
-    "DJ Tennis"
+    "Fisher",
+    "Chase & Status",
+    "Sara Landry"
    ]
   },
   {
@@ -24121,10 +24116,10 @@
    "name": "Primavera Sound 2024",
    "year": 2024,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24145,14 +24140,14 @@
     }
    ],
    "counts": {
-    "stages": 8,
-    "artists": 122,
-    "sets": 0
+    "stages": 18,
+    "artists": 230,
+    "sets": 235
    },
    "top": [
     "Peggy Gou",
     "Disclosure",
-    "Charli XCX"
+    "Chloe Caillet"
    ]
   },
   {
@@ -25396,10 +25391,10 @@
    "name": "Sónar Barcelona 2024",
    "year": 2024,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "elperiodico.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -25420,14 +25415,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 112,
-    "sets": 0
+    "stages": 9,
+    "artists": 119,
+    "sets": 120
    },
    "top": [
-    "Richie Hawtin",
     "The Martinez Brothers",
-    "Charlotte de Witte"
+    "DJ Tennis",
+    "Adriatique"
    ]
   },
   {
@@ -25707,8 +25702,8 @@
     "sets": 0
    },
    "top": [
-    "jamie jones",
     "adam beyer",
+    "jamie jones",
     "seth troxler"
    ]
   },
@@ -26164,7 +26159,7 @@
    "top": [
     "Subtronics",
     "Big Wild",
-    "Elderbrook"
+    "Spoon"
    ]
   },
   {
@@ -26245,10 +26240,10 @@
    "name": "Summerfest 2024",
    "year": 2024,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "milwaukeerecord.com",
+    "name": "milwaukeemag.com",
     "scope": "full"
    },
    "days": [
@@ -26299,14 +26294,14 @@
     }
    ],
    "counts": {
-    "stages": 11,
-    "artists": 425,
-    "sets": 0
+    "stages": 10,
+    "artists": 306,
+    "sets": 331
    },
    "top": [
     "Alison Wonderland",
     "Illenium",
-    "Whethan"
+    "Disco Lines"
    ]
   },
   {
@@ -29093,11 +29088,11 @@
    "name": "Tomorrowland 2026",
    "year": 2026,
    "timezone": "Europe/Brussels",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "dodmagazine.es",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -29133,8 +29128,8 @@
    ],
    "counts": {
     "stages": 15,
-    "artists": 597,
-    "sets": 0
+    "artists": 732,
+    "sets": 812
    },
    "top": [
     "Armin van Buuren",
@@ -29149,11 +29144,11 @@
    "name": "Tomorrowland 2025",
    "year": 2025,
    "timezone": "Europe/Brussels",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "djlifemag.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -29188,14 +29183,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 129,
-    "sets": 0
+    "stages": 16,
+    "artists": 711,
+    "sets": 775
    },
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "AFROJACK"
+    "Afrojack"
    ]
   },
   {
@@ -29829,10 +29824,10 @@
    "name": "Tomorrowland Brasil 2024",
    "year": 2024,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "portallineup.com.br",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -29854,8 +29849,8 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 123,
-    "sets": 0
+    "artists": 124,
+    "sets": 124
    },
    "top": [
     "Armin van Buuren",
@@ -30110,10 +30105,10 @@
    "name": "Tomorrowland Winter 2024",
    "year": 2024,
    "timezone": "Europe/Paris",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -30154,12 +30149,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 79,
-    "sets": 0
+    "stages": 10,
+    "artists": 145,
+    "sets": 206
    },
    "top": [
-    "Armin van Buuren",
+    "Armin Van Buuren",
     "Steve Aoki",
     "Afrojack"
    ]
@@ -30421,10 +30416,10 @@
    "name": "Ubbi Dubbi 2024",
    "year": 2024,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "thespacelab.tv",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -30440,12 +30435,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 42,
-    "sets": 0
+    "stages": 3,
+    "artists": 47,
+    "sets": 47
    },
    "top": [
-    "Afrojack",
+    "AFROJACK",
     "Alison Wonderland",
     "Galantis"
    ]
@@ -30586,7 +30581,7 @@
    "top": [
     "Zeds Dead",
     "SLANDER",
-    "Tchami"
+    "Chris Lake"
    ]
   },
   {
@@ -30678,10 +30673,10 @@
    "name": "Ultra Europe 2024",
    "year": 2024,
    "timezone": "Europe/Zagreb",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "shiningbeats.pl",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -30703,8 +30698,8 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 88,
-    "sets": 0
+    "artists": 87,
+    "sets": 87
    },
    "top": [
     "Armin van Buuren",
@@ -30831,8 +30826,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Jamie Jones",
-    "Adam Beyer"
+    "Adam Beyer",
+    "Jamie Jones"
    ]
   },
   {
@@ -31063,7 +31058,7 @@
    "top": [
     "Armin van Buuren",
     "Afrojack",
-    "Jamie Jones"
+    "Adam Beyer"
    ]
   },
   {
@@ -31724,10 +31719,10 @@
    "name": "Ultra South Africa 2024",
    "year": 2024,
    "timezone": "Africa/Johannesburg",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "capetownatnight.co.za",
+    "name": "festtimetable.com",
     "scope": "full"
    },
    "days": [
@@ -31738,9 +31733,9 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 41,
-    "sets": 0
+    "stages": 4,
+    "artists": 40,
+    "sets": 40
    },
    "top": [
     "Steve Aoki",
@@ -32494,7 +32489,7 @@
    "top": [
     "Armin Van Buuren",
     "Adam Beyer",
-    "Dimitri Vegas and Like Mike"
+    "David Guetta"
    ]
   },
   {
@@ -32740,7 +32735,7 @@
    "top": [
     "Armin van Buuren",
     "W&W",
-    "Dimitri Vegas & Like Mike"
+    "David Guetta"
    ]
   },
   {

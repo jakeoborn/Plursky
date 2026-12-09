@@ -1,23 +1,22 @@
 {
   "id": "ultra-south-africa-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "capetownatnight.co.za",
-    "url": "https://capetownatnight.co.za/2024/01/the-full-ultra-south-africa-2024-lineup-is-here/",
-    "title": "The Full Ultra South Africa 2024 Lineup is HERE",
-    "publisher": "Cape Town at Night",
-    "published": "2024-01-25",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festtimetable.com",
+    "url": "https://festtimetable.com/en-GB/events/ultra-southafrica-johannesburg-2024/day-1",
+    "title": "Ultra South Africa 2024‧Johannesburg｜Day 1 Timetable－Sat, 2 Mar",
+    "publisher": "FestTimetable (festtimetable.com listing, transcribed from the official timetable image)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0b89abc48806e6628537411bf75b36824584ff27dedb45711d09ee1c7e4dac4c",
-    "bytes": 2383
+    "sha256": "659a80439f105068b81b15487527805a4da69069e1fd23ac04fd531b036c859f",
+    "bytes": 16808
   },
   "printed": {
     "days": {
-      "1": "Saturday, March 2"
+      "1": "Sat, 2 Mar"
     }
   },
   "datesFrom": {
@@ -29,15 +28,17 @@
     "evidence": "https://www.bona.co.za/entertainment/ultra-south-africa-concludes-its-9th-editions-in-cape-town-and-johannesburg/",
     "published": "2024-03-05"
   },
-  "note": "The final Johannesburg lineup as announced in January 2024; the headliners' stages are not printed for Johannesburg, the Storm Room and Club House acts are listed together except for the Club House's own list, Cape Town-only acts are left out, and later changes are not shown.",
+  "note": "Johannesburg edition (Expo Centre, Nasrec), Sat 2 Mar 2024; the Cape Town show the night before (Fri 1 Mar, Kenilworth Racecourse) is a separate FestTimetable event and is not included. No Clashfinder for 2024 (list searches Ultra and Africa show only 2018 and 2026 South Africa editions). 40 sets on 4 stages (Ultra Main Stage, Resistance, Smirnoff Storm Room, Clubhouse), matching the four stages press announced; FestTimetable's event page says it was updated 29 Feb 2024 and cites the official timetable image. The after-midnight closing sets (printed with a Mar 3 prefix: Skrillex, Vintage Culture, KABZA DE SMALL, DBN GOGO, DAS KAPITAL, VIMO) keep day 1.",
   "verified": {
-    "billings": 41,
-    "inSourceText": true
+    "billings": 40,
+    "inSourceText": true,
+    "sets": 40
   },
   "stageOrder": [
-    "Main Stage",
-    "RESISTANCE Stage",
-    "Club House"
+    "Ultra Main Stage",
+    "Resistance",
+    "Smirnoff Storm Room",
+    "Clubhouse"
   ],
   "dropped": []
 }

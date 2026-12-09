@@ -761,7 +761,7 @@
     "year": 2024,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-06-20",
@@ -810,7 +810,12 @@
       "Weekend 3 · Thursday",
       "Weekend 3 · Friday",
       "Weekend 3 · Saturday"
-    ]
+    ],
+    "stageSpellings": {
+      "Briggs & Stratton, Big Backyard": "Briggs & Stratton Big Backyard",
+      "Uscellular Connection Stage": "UScellular Connection Stage",
+      "UScellular Stage": "UScellular Connection Stage"
+    }
   },
   "summerfest-2025": {
     "festivalId": "summerfest",

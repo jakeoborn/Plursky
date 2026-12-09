@@ -1,19 +1,19 @@
 {
   "id": "lollapalooza-argentina-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "infobae.com",
-    "url": "https://www.infobae.com/teleshow/2024/03/05/horarios-escenarios-y-todo-lo-que-hay-que-saber-antes-de-disfrutar-lollapalooza-argentina-2024/",
-    "title": "Horarios, escenarios y todo lo que hay que saber antes de disfrutar Lollapalooza Argentina 2024",
-    "publisher": "Infobae",
-    "published": "2024-03-05",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "norteinforma.com.ar",
+    "url": "https://norteinforma.com.ar/artistas-del-lollapalooza-2024-horarios-grilla-completa/",
+    "title": "Horarios y Artistas del Lollapalooza 2024 Día por Día • Zona Norte Informa",
+    "publisher": "Zona Norte Informa (norteinforma.com.ar)",
+    "published": "2024-03-16",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "4206d7c4266fc877c82aa6d72ad1a31e67b42f8809b9e210cb755884052f2049",
-    "bytes": 5157
+    "sha256": "b88d32e6d0b33af2459fcfbb1444ba4832012159e14253ed9bc67ab4d7a28a91",
+    "bytes": 21520
   },
   "printed": {
     "days": {
@@ -31,10 +31,157 @@
     "evidence": "https://buenosairesherald.com/culture-ideas/music/lollapalooza-argentina-2024-proves-it-can-be-done-without-pop",
     "published": "2024-03-18"
   },
-  "note": "Infobae's day-by-day grid by stage as published on 4-5 March 2024, ten days before the festival (set times not kept); later changes are not shown. The Kidzapalooza children's stage is left out.",
+  "note": "No 2024 Clashfinder or official timetable page found. Chosen over La Nación (2024-03-01), which prints the same times for the 4 music stages but omits Kidzapalooza. Page prints Gale 14:30-16:15 (La Nación has 14:30-15:15); kept as printed. Page was last modified 2025-11-11.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Escenario Kidzapalooza",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Valentina Cárdenas",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Escenario Kidzapalooza",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Partysani Klezmer Band",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Escenario Kidzapalooza",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "La Veredita Pequeña Orquesta",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Escenario Kidzapalooza",
+      "start": "18:00",
+      "end": "18:45",
+      "billing": "La Bruja y los Luchadores",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Escenario Kidzapalooza",
+      "start": "19:00",
+      "end": "19:45",
+      "billing": "School of Rock",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Escenario Kidzapalooza",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Plim Plim",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Escenario Kidzapalooza",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Mateo Trocca",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Escenario Kidzapalooza",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Maestro Aramis y Orquesta",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Escenario Kidzapalooza",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Agua de Sol",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Escenario Kidzapalooza",
+      "start": "18:00",
+      "end": "18:45",
+      "billing": "Cehache Rap",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Escenario Kidzapalooza",
+      "start": "19:00",
+      "end": "19:45",
+      "billing": "Koufequin",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Escenario Kidzapalooza",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Panam",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Escenario Kidzapalooza",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Bauti Vacx",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Escenario Kidzapalooza",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Miloo Moya y la Orquesta de Beat-Box",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Escenario Kidzapalooza",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Tio Mati y Vale",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Escenario Kidzapalooza",
+      "start": "18:00",
+      "end": "18:45",
+      "billing": "Coté",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Escenario Kidzapalooza",
+      "start": "19:00",
+      "end": "19:45",
+      "billing": "Banda de Tías",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Escenario Kidzapalooza",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Topa",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    }
+  ],
   "verified": {
     "billings": 90,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 90
   },
   "stageOrder": [
     "Escenario Flow",

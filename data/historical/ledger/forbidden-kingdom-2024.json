@@ -1,23 +1,23 @@
 {
   "id": "forbidden-kingdom-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/forbidden-kingdom-music-festival-2024",
-    "title": "Forbidden Kingdom Music Festival 2024 Lineup - Jun 7 - 8, 2024",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/forbidden-kingdom-2024-orlandofl/set-times",
+    "title": "Forbidden Kingdom 2024 Set Times | Festival Dust",
+    "publisher": "Festival Dust",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "7fff588df44d64e09d3f3e4f33fde2ba40c5831fab08c13ce44cdb54f21d0097",
-    "bytes": 1985
+    "sha256": "d6004610d13013e12b76fce9063ecbcf215af6fbcccc1db3aef33c79ef230047",
+    "bytes": 12281
   },
   "printed": {
     "days": {
-      "1": "Jun 7, 2024",
-      "2": "Jun 8, 2024"
+      "1": "Day 1 · Friday, Jun 7",
+      "2": "Day 2 · Saturday, Jun 8"
     }
   },
   "datesFrom": {
@@ -29,11 +29,27 @@
     "evidence": "https://edmmaniac.com/festival-report-card-forbidden-kingdom-2024/",
     "published": "2024-06-25"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "87 sets on 4 stages (Forbidden Stage, Cyberian Stage, Mystic Stage, Village Stage), Day 1 (43) and Day 2 (44), read from the page's 'Set Times by Day and Stage' list view; start and end printed for every set. No Forbidden Kingdom 2024 Clashfinder exists (list search 'kingdom' shows 2025, 2022, 2021, 2020 only). Also seen: tryhumble.com listing (84 artists, 4 stages). A local press report mentions a fifth area, the Dragon's Den Chill Zone, which has no set times here.",
   "verified": {
-    "billings": 101,
-    "inSourceText": true
+    "billings": 86,
+    "inSourceText": true,
+    "sets": 87
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Forbidden Stage",
+    "Cyberian Stage",
+    "Mystic Stage",
+    "Village Stage"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Village Stage",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "DISCOVERY PROJECT",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

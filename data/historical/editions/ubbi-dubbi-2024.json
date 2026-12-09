@@ -5,8 +5,7 @@
  "year": 2024,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -19,206 +18,28 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "ubbi-dubbi-2024:ubbi-s-stage",
+   "name": "Ubbi's Stage"
+  },
+  {
+   "id": "ubbi-dubbi-2024:dubbi-s-stage",
+   "name": "Dubbi's Stage"
+  },
+  {
+   "id": "ubbi-dubbi-2024:zoom-room",
+   "name": "Zoom Room"
+  }
+ ],
  "artists": [
   {
-   "id": "ubbi-dubbi-2024:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
+   "id": "ubbi-dubbi-2024:johnny-funk",
+   "name": "Johnny Funk",
+   "key": "johnny-funk",
    "performers": [
-    "afrojack"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:align",
-   "name": "Align",
-   "key": "align",
-   "performers": [
-    "align"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
-   "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:allecvt",
-   "name": "Allecvt",
-   "key": "allecvt",
-   "performers": [
-    "allecvt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:anabel-englund",
-   "name": "Anabel Englund",
-   "key": "anabel-englund",
-   "performers": [
-    "anabel-englund"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:anyasa",
-   "name": "Anyasa",
-   "key": "anyasa",
-   "performers": [
-    "anyasa"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:audien",
-   "name": "Audien",
-   "key": "audien",
-   "performers": [
-    "audien"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:bear-grillz-b2b-jessica-audiffred",
-   "name": "Bear Grillz B2b Jessica Audiffred",
-   "key": "bear-grillz-b2b-jessica-audiffred",
-   "performers": [
-    "bear-grillz",
-    "jessica-audiffred"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:blanke",
-   "name": "Blanke",
-   "key": "blanke",
-   "performers": [
-    "blanke"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:blossom-d-and-b-set",
-   "name": "Blossom (D&B Set)",
-   "key": "blossom-d-and-b-set",
-   "performers": [
-    "blossom-d-and-b-set"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:crankdat",
-   "name": "Crankdat",
-   "key": "crankdat",
-   "performers": [
-    "crankdat"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:curbi",
-   "name": "Curbi",
-   "key": "curbi",
-   "performers": [
-    "curbi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:dabin",
-   "name": "Dabin",
-   "key": "dabin",
-   "performers": [
-    "dabin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:elderbrook",
-   "name": "Elderbrook",
-   "key": "elderbrook",
-   "performers": [
-    "elderbrook"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:galantis",
-   "name": "Galantis",
-   "key": "galantis",
-   "performers": [
-    "galantis"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:gg-magree",
-   "name": "Gg Magree",
-   "key": "gg-magree",
-   "performers": [
-    "gg-magree"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:holi",
-   "name": "Holi",
-   "key": "holi",
-   "performers": [
-    "holi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:it-s-murph",
-   "name": "It's Murph",
-   "key": "it-s-murph",
-   "performers": [
-    "it-s-murph"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:jon-casey",
-   "name": "Jon Casey",
-   "key": "jon-casey",
-   "performers": [
-    "jon-casey"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:juelz",
-   "name": "Juelz",
-   "key": "juelz",
-   "performers": [
-    "juelz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:kaleena-zanders",
-   "name": "Kaleena Zanders",
-   "key": "kaleena-zanders",
-   "performers": [
-    "kaleena-zanders"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:le-youth",
-   "name": "Le Youth",
-   "key": "le-youth",
-   "performers": [
-    "le-youth"
-   ],
-   "appearances": []
+    "johnny-funk"
+   ]
   },
   {
    "id": "ubbi-dubbi-2024:levity",
@@ -226,100 +47,88 @@
    "key": "levity",
    "performers": [
     "levity"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "ubbi-dubbi-2024:matroda",
-   "name": "Matroda",
-   "key": "matroda",
+   "id": "ubbi-dubbi-2024:jon-casey",
+   "name": "Jon Casey",
+   "key": "jon-casey",
    "performers": [
-    "matroda"
-   ],
-   "appearances": []
+    "jon-casey"
+   ]
   },
   {
-   "id": "ubbi-dubbi-2024:nimino",
-   "name": "Nimino",
-   "key": "nimino",
+   "id": "ubbi-dubbi-2024:anabel-englund",
+   "name": "Anabel Englund",
+   "key": "anabel-englund",
    "performers": [
-    "nimino"
-   ],
-   "appearances": []
+    "anabel-englund"
+   ]
   },
   {
-   "id": "ubbi-dubbi-2024:odd-mob-b2b-omnom",
-   "name": "Odd Mob B2b Omnom",
-   "key": "odd-mob-b2b-omnom",
+   "id": "ubbi-dubbi-2024:juelz",
+   "name": "JUELZ",
+   "key": "juelz",
    "performers": [
-    "odd-mob",
-    "omnom"
-   ],
-   "appearances": []
+    "juelz"
+   ]
   },
   {
-   "id": "ubbi-dubbi-2024:ravenscoon",
-   "name": "Ravenscoon",
-   "key": "ravenscoon",
+   "id": "ubbi-dubbi-2024:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
    "performers": [
-    "ravenscoon"
-   ],
-   "appearances": []
+    "troyboi"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:dabin",
+   "name": "Dabin",
+   "key": "dabin",
+   "performers": [
+    "dabin"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
   },
   {
    "id": "ubbi-dubbi-2024:rl-grime",
-   "name": "Rl Grime",
+   "name": "RL Grime",
    "key": "rl-grime",
    "performers": [
     "rl-grime"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "ubbi-dubbi-2024:rommii",
-   "name": "Rommii",
-   "key": "rommii",
+   "id": "ubbi-dubbi-2024:known",
+   "name": "KNOWN",
+   "key": "known",
    "performers": [
-    "rommii"
-   ],
-   "appearances": []
+    "known"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:siren",
+   "name": "SIREN",
+   "key": "siren",
+   "performers": [
+    "siren"
+   ]
   },
   {
    "id": "ubbi-dubbi-2024:rzrkt-b2b-vastive",
-   "name": "Rzrkt B2b Vastive",
+   "name": "RZRKT B2B Vastive",
    "key": "rzrkt-b2b-vastive",
    "performers": [
     "rzrkt",
     "vastive"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:sabai",
-   "name": "Sabai",
-   "key": "sabai",
-   "performers": [
-    "sabai"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:said-the-sky",
-   "name": "Said The Sky",
-   "key": "said-the-sky",
-   "performers": [
-    "said-the-sky"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:siren",
-   "name": "Siren",
-   "key": "siren",
-   "performers": [
-    "siren"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "ubbi-dubbi-2024:skepsis",
@@ -327,62 +136,40 @@
    "key": "skepsis",
    "performers": [
     "skepsis"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "ubbi-dubbi-2024:svdden-death",
-   "name": "Svdden Death",
-   "key": "svdden-death",
+   "id": "ubbi-dubbi-2024:alleycvt",
+   "name": "Alleycvt",
+   "key": "alleycvt",
    "performers": [
-    "svdden-death"
-   ],
-   "appearances": []
+    "alleycvt"
+   ]
   },
   {
-   "id": "ubbi-dubbi-2024:voyd",
-   "name": "Voyd",
-   "key": "voyd",
+   "id": "ubbi-dubbi-2024:ravenscoon",
+   "name": "Ravenscoon",
+   "key": "ravenscoon",
    "performers": [
-    "voyd"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:tobehonest",
-   "name": "TobeHonest",
-   "key": "tobehonest",
-   "performers": [
-    "tobehonest"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:trivecta",
-   "name": "Trivecta",
-   "key": "trivecta",
-   "performers": [
-    "trivecta"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "ubbi-dubbi-2024:troyboi",
-   "name": "Troyboi",
-   "key": "troyboi",
-   "performers": [
-    "troyboi"
-   ],
-   "appearances": []
+    "ravenscoon"
+   ]
   },
   {
    "id": "ubbi-dubbi-2024:tvboo",
-   "name": "Tvboo",
+   "name": "TVBOO",
    "key": "tvboo",
    "performers": [
     "tvboo"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:bear-grillz-b2b-jessica-audiffred",
+   "name": "Bear Grillz B2B Jessica Audiffred",
+   "key": "bear-grillz-b2b-jessica-audiffred",
+   "performers": [
+    "bear-grillz",
+    "jessica-audiffred"
+   ]
   },
   {
    "id": "ubbi-dubbi-2024:wooli",
@@ -390,8 +177,216 @@
    "key": "wooli",
    "performers": [
     "wooli"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:maddie-scott-b2b-lola",
+   "name": "Maddie Scott B2B Lola",
+   "key": "maddie-scott-b2b-lola",
+   "performers": [
+    "maddie-scott",
+    "lola"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:anyasa",
+   "name": "Anyasa",
+   "key": "anyasa",
+   "performers": [
+    "anyasa"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:rommii",
+   "name": "Rommii",
+   "key": "rommii",
+   "performers": [
+    "rommii"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:nimino",
+   "name": "nimino",
+   "key": "nimino",
+   "performers": [
+    "nimino"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:le-youth",
+   "name": "Le Youth",
+   "key": "le-youth",
+   "performers": [
+    "le-youth"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:it-s-murph",
+   "name": "it's murph",
+   "key": "it-s-murph",
+   "performers": [
+    "it-s-murph"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:elderbrook-presents-dj-set",
+   "name": "Elderbrook presents: DJ Set",
+   "key": "elderbrook-presents-dj-set",
+   "performers": [
+    "elderbrook-presents-dj-set"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:cykx",
+   "name": "CYKX",
+   "key": "cykx",
+   "performers": [
+    "cykx"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:hol",
+   "name": "HOL!",
+   "key": "hol",
+   "performers": [
+    "hol"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:crankdat",
+   "name": "CRANKDAT",
+   "key": "crankdat",
+   "performers": [
+    "crankdat"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:afrojack",
+   "name": "AFROJACK",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:voyd",
+   "name": "VOYD",
+   "key": "voyd",
+   "performers": [
+    "voyd"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:sloth",
+   "name": "Sloth",
+   "key": "sloth",
+   "performers": [
+    "sloth"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:align",
+   "name": "Align",
+   "key": "align",
+   "performers": [
+    "align"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:blossom-presents-d-and-b-set",
+   "name": "Blossom presents: D&B Set",
+   "key": "blossom-presents-d-and-b-set",
+   "performers": [
+    "blossom-presents-d-and-b-set"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:sabai",
+   "name": "SABAI",
+   "key": "sabai",
+   "performers": [
+    "sabai"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:blanke",
+   "name": "Blanke",
+   "key": "blanke",
+   "performers": [
+    "blanke"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:said-the-sky",
+   "name": "Said The Sky",
+   "key": "said-the-sky",
+   "performers": [
+    "said-the-sky"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:thvnks",
+   "name": "THVNKS",
+   "key": "thvnks",
+   "performers": [
+    "thvnks"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:curbi",
+   "name": "Curbi",
+   "key": "curbi",
+   "performers": [
+    "curbi"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:tobehonest",
+   "name": "TOBEHONEST",
+   "key": "tobehonest",
+   "performers": [
+    "tobehonest"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:kaleena-zanders",
+   "name": "Kaleena Zanders",
+   "key": "kaleena-zanders",
+   "performers": [
+    "kaleena-zanders"
+   ]
   },
   {
    "id": "ubbi-dubbi-2024:wuki",
@@ -399,32 +394,425 @@
    "key": "wuki",
    "performers": [
     "wuki"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:odd-mob-b2b-omnom",
+   "name": "Odd Mob B2B OMNOM",
+   "key": "odd-mob-b2b-omnom",
+   "performers": [
+    "odd-mob",
+    "omnom"
+   ]
+  },
+  {
+   "id": "ubbi-dubbi-2024:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:1500:johnny-funk",
+   "artistId": "ubbi-dubbi-2024:johnny-funk",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "15:00",
+   "end": "15:40"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:1540:levity",
+   "artistId": "ubbi-dubbi-2024:levity",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "15:40",
+   "end": "16:30"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:1630:jon-casey",
+   "artistId": "ubbi-dubbi-2024:jon-casey",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "16:30",
+   "end": "17:20"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:1720:anabel-englund",
+   "artistId": "ubbi-dubbi-2024:anabel-englund",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:1820:juelz",
+   "artistId": "ubbi-dubbi-2024:juelz",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:1920:troyboi",
+   "artistId": "ubbi-dubbi-2024:troyboi",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:2027:dabin",
+   "artistId": "ubbi-dubbi-2024:dabin",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "20:27",
+   "end": "21:27"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:2135:alison-wonderland",
+   "artistId": "ubbi-dubbi-2024:alison-wonderland",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "21:35",
+   "end": "22:35"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:ubbi-s-stage:2245:rl-grime",
+   "artistId": "ubbi-dubbi-2024:rl-grime",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:1500:known",
+   "artistId": "ubbi-dubbi-2024:known",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:1545:siren",
+   "artistId": "ubbi-dubbi-2024:siren",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:1645:rzrkt-b2b-vastive",
+   "artistId": "ubbi-dubbi-2024:rzrkt-b2b-vastive",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:1745:skepsis",
+   "artistId": "ubbi-dubbi-2024:skepsis",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:1845:alleycvt",
+   "artistId": "ubbi-dubbi-2024:alleycvt",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:1945:ravenscoon",
+   "artistId": "ubbi-dubbi-2024:ravenscoon",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:2045:tvboo",
+   "artistId": "ubbi-dubbi-2024:tvboo",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:2145:bear-grillz-b2b-jessica-audiffred",
+   "artistId": "ubbi-dubbi-2024:bear-grillz-b2b-jessica-audiffred",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:dubbi-s-stage:2245:wooli",
+   "artistId": "ubbi-dubbi-2024:wooli",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:zoom-room:1500:maddie-scott-b2b-lola",
+   "artistId": "ubbi-dubbi-2024:maddie-scott-b2b-lola",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "15:00",
+   "end": "16:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:zoom-room:1645:anyasa",
+   "artistId": "ubbi-dubbi-2024:anyasa",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:zoom-room:1745:rommii",
+   "artistId": "ubbi-dubbi-2024:rommii",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:zoom-room:1900:nimino",
+   "artistId": "ubbi-dubbi-2024:nimino",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:zoom-room:2015:le-youth",
+   "artistId": "ubbi-dubbi-2024:le-youth",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:zoom-room:2130:it-s-murph",
+   "artistId": "ubbi-dubbi-2024:it-s-murph",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d1:zoom-room:2245:elderbrook-presents-dj-set",
+   "artistId": "ubbi-dubbi-2024:elderbrook-presents-dj-set",
+   "day": 1,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:ubbi-s-stage:1500:cykx",
+   "artistId": "ubbi-dubbi-2024:cykx",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "15:00",
+   "end": "15:50"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:ubbi-s-stage:1550:gg-magree",
+   "artistId": "ubbi-dubbi-2024:gg-magree",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "15:50",
+   "end": "16:40"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:ubbi-s-stage:1640:hol",
+   "artistId": "ubbi-dubbi-2024:hol",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "16:40",
+   "end": "17:40"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:ubbi-s-stage:1740:crankdat",
+   "artistId": "ubbi-dubbi-2024:crankdat",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:ubbi-s-stage:1840:afrojack",
+   "artistId": "ubbi-dubbi-2024:afrojack",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:ubbi-s-stage:1950:galantis",
+   "artistId": "ubbi-dubbi-2024:galantis",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:ubbi-s-stage:2100:voyd",
+   "artistId": "ubbi-dubbi-2024:voyd",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:ubbi-s-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:dubbi-s-stage:1500:sloth",
+   "artistId": "ubbi-dubbi-2024:sloth",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:dubbi-s-stage:1530:align",
+   "artistId": "ubbi-dubbi-2024:align",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "15:30",
+   "end": "16:20"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:dubbi-s-stage:1620:blossom-presents-d-and-b-set",
+   "artistId": "ubbi-dubbi-2024:blossom-presents-d-and-b-set",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "16:20",
+   "end": "17:00"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:dubbi-s-stage:1700:sabai",
+   "artistId": "ubbi-dubbi-2024:sabai",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "17:00",
+   "end": "17:50"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:dubbi-s-stage:1750:blanke",
+   "artistId": "ubbi-dubbi-2024:blanke",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "17:50",
+   "end": "18:50"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:dubbi-s-stage:1850:trivecta",
+   "artistId": "ubbi-dubbi-2024:trivecta",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:dubbi-s-stage:1950:audien",
+   "artistId": "ubbi-dubbi-2024:audien",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:dubbi-s-stage:2100:said-the-sky",
+   "artistId": "ubbi-dubbi-2024:said-the-sky",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:dubbi-s-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:zoom-room:1500:thvnks",
+   "artistId": "ubbi-dubbi-2024:thvnks",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:zoom-room:1545:curbi",
+   "artistId": "ubbi-dubbi-2024:curbi",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:zoom-room:1645:tobehonest",
+   "artistId": "ubbi-dubbi-2024:tobehonest",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:zoom-room:1745:kaleena-zanders",
+   "artistId": "ubbi-dubbi-2024:kaleena-zanders",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:zoom-room:1845:wuki",
+   "artistId": "ubbi-dubbi-2024:wuki",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:zoom-room:1945:odd-mob-b2b-omnom",
+   "artistId": "ubbi-dubbi-2024:odd-mob-b2b-omnom",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "ubbi-dubbi-2024:d2:zoom-room:2045:matroda",
+   "artistId": "ubbi-dubbi-2024:matroda",
+   "day": 2,
+   "stageId": "ubbi-dubbi-2024:zoom-room",
+   "start": "20:45",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "thespacelab.tv",
-   "url": "https://www.thespacelab.tv/spaceLAB/theSHOW/MusicFestivals/Ubbi-Dubbi-2024-Lineup-Tickets-Schedule-Dates.html",
-   "title": "Ubbi Dubbi 2024 | Lineup | Tickets | Schedule | Dates | Map",
-   "publisher": "Spacelab Festival Guide",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/ubbi-dubbi-2024",
+   "title": "Ubbi Dubbi 2024 Set Times & Lineup — May 25 - 26, 2024 • Humble",
+   "publisher": "Humble (tryhumble.com festival listing)",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "e2ef608be6a1f4638109d88ac02865b82801e0a20a05e6c5a4e5bd48ae47c4f7",
-   "bytes": 2421
+   "sha256": "2d53a3da21729b2481ed02df4ef3920e576c970564ee0d0f89df6d769f34ddb6",
+   "bytes": 22423
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.thespacelab.tv/spaceLAB/theSHOW/MusicFestivals/Ubbi-Dubbi-2024-Lineup-Tickets-Schedule-Dates.html",
-    "fetchedAt": "2026-12-02",
-    "sha256": "e2ef608be6a1f4638109d88ac02865b82801e0a20a05e6c5a4e5bd48ae47c4f7"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/ubbi-dubbi-2024",
+    "fetchedAt": "2026-12-09",
+    "sha256": "2d53a3da21729b2481ed02df4ef3920e576c970564ee0d0f89df6d769f34ddb6"
    }
   ]
  }

@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 12,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,292 +18,27 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
- "artists": [
+ "stages": [
   {
-   "id": "beyond-wonderland-gorge-2024:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
-   "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
+   "id": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "name": "Queen's Valley"
   },
+  {
+   "id": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "name": "Mad Hatter's Castle"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "name": "Caterpillar's Garden"
+  }
+ ],
+ "artists": [
   {
    "id": "beyond-wonderland-gorge-2024:alex-bosi",
    "name": "Alex Bosi",
    "key": "alex-bosi",
    "performers": [
     "alex-bosi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
-   "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:audien",
-   "name": "Audien",
-   "key": "audien",
-   "performers": [
-    "audien"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:basstripper",
-   "name": "Basstripper",
-   "key": "basstripper",
-   "performers": [
-    "basstripper"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:cherry-tooth",
-   "name": "Cherry Tooth",
-   "key": "cherry-tooth",
-   "performers": [
-    "cherry-tooth"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:crankdat",
-   "name": "Crankdat",
-   "key": "crankdat",
-   "performers": [
-    "crankdat"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:dabin",
-   "name": "Dabin",
-   "key": "dabin",
-   "performers": [
-    "dabin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:deorro",
-   "name": "Deorro",
-   "key": "deorro",
-   "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:dimension",
-   "name": "Dimension",
-   "key": "dimension",
-   "performers": [
-    "dimension"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:disco-lines",
-   "name": "Disco Lines",
-   "key": "disco-lines",
-   "performers": [
-    "disco-lines"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:graymatter",
-   "name": "Graymatter",
-   "key": "graymatter",
-   "performers": [
-    "graymatter"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:kaivon",
-   "name": "Kaivon",
-   "key": "kaivon",
-   "performers": [
-    "kaivon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:kayzo",
-   "name": "Kayzo",
-   "key": "kayzo",
-   "performers": [
-    "kayzo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:marten-h-rger",
-   "name": "Marten Hørger",
-   "key": "marten-h-rger",
-   "performers": [
-    "marten-h-rger"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:matroda",
-   "name": "Matroda",
-   "key": "matroda",
-   "performers": [
-    "matroda"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:max-styler",
-   "name": "Max Styler",
-   "key": "max-styler",
-   "performers": [
-    "max-styler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:mellodeath",
-   "name": "MelloDeath",
-   "key": "mellodeath",
-   "performers": [
-    "mellodeath"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:midnight-tyrannosaurus",
-   "name": "Midnight Tyrannosaurus",
-   "key": "midnight-tyrannosaurus",
-   "performers": [
-    "midnight-tyrannosaurus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:odd-mob",
-   "name": "Odd Mob",
-   "key": "odd-mob",
-   "performers": [
-    "odd-mob"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:omnom",
-   "name": "OMNOM",
-   "key": "omnom",
-   "performers": [
-    "omnom"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:of-the-trees",
-   "name": "Of The Trees",
-   "key": "of-the-trees",
-   "performers": [
-    "of-the-trees"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -312,76 +47,62 @@
    "key": "pauline-herr",
    "performers": [
     "pauline-herr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:riot-ten",
-   "name": "Riot Ten",
-   "key": "riot-ten",
+   "id": "beyond-wonderland-gorge-2024:yetep",
+   "name": "yetep",
+   "key": "yetep",
    "performers": [
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "yetep"
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:saka",
-   "name": "SAKA",
-   "key": "saka",
+   "id": "beyond-wonderland-gorge-2024:kaivon",
+   "name": "Kaivon",
+   "key": "kaivon",
    "performers": [
-    "saka"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kaivon"
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:sidepiece",
-   "name": "Sidepiece",
-   "key": "sidepiece",
+   "id": "beyond-wonderland-gorge-2024:deorro",
+   "name": "Deorro",
+   "key": "deorro",
    "performers": [
-    "sidepiece"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "deorro"
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:smoakland",
-   "name": "Smoakland",
-   "key": "smoakland",
+   "id": "beyond-wonderland-gorge-2024:dabin",
+   "name": "Dabin",
+   "key": "dabin",
    "performers": [
-    "smoakland"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dabin"
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:sippy",
-   "name": "SIPPY",
-   "key": "sippy",
+   "id": "beyond-wonderland-gorge-2024:kayzo-presents-unleashed-xl",
+   "name": "Kayzo presents: Unleashed XL",
+   "key": "kayzo-presents-unleashed-xl",
    "performers": [
-    "sippy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kayzo-presents-unleashed-xl"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:mellodeath",
+   "name": "MELLODEATH",
+   "key": "mellodeath",
+   "performers": [
+    "mellodeath"
    ]
   },
   {
@@ -390,24 +111,119 @@
    "key": "vrg",
    "performers": [
     "vrg"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:basstripper",
+   "name": "Basstripper",
+   "key": "basstripper",
+   "performers": [
+    "basstripper"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:saka",
+   "name": "Saka",
+   "key": "saka",
+   "performers": [
+    "saka"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:smoakland-b2b-sippy",
+   "name": "SMOAKLAND B2B Sippy",
+   "key": "smoakland-b2b-sippy",
+   "performers": [
+    "smoakland",
+    "sippy"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:midnight-tyrannosaurus",
+   "name": "Midnight Tyrannosaurus",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:dimension",
+   "name": "DIMENSION",
+   "key": "dimension",
+   "performers": [
+    "dimension"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:crankdat",
+   "name": "CRANKDAT",
+   "key": "crankdat",
+   "performers": [
+    "crankdat"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:grayson-rose",
+   "name": "Grayson Rose",
+   "key": "grayson-rose",
+   "performers": [
+    "grayson-rose"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:cherry-tooth",
+   "name": "Cherry Tooth",
+   "key": "cherry-tooth",
+   "performers": [
+    "cherry-tooth"
    ]
   },
   {
    "id": "beyond-wonderland-gorge-2024:miss-dre",
-   "name": "Miss Dre",
+   "name": "MISS DRE",
    "key": "miss-dre",
    "performers": [
     "miss-dre"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:max-styler",
+   "name": "Max Styler",
+   "key": "max-styler",
+   "performers": [
+    "max-styler"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:marten-h-rger",
+   "name": "Marten Hørger",
+   "key": "marten-h-rger",
+   "performers": [
+    "marten-h-rger"
    ]
   },
   {
@@ -416,362 +232,38 @@
    "key": "nostalgix",
    "performers": [
     "nostalgix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:ac-slater",
-   "name": "AC Slater",
-   "key": "ac-slater",
+   "id": "beyond-wonderland-gorge-2024:odd-mob-omnom-presents-hyperbeam",
+   "name": "Odd Mob × OMNOM presents: Hyperbeam",
+   "key": "odd-mob-omnom-presents-hyperbeam",
    "performers": [
-    "ac-slater"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "odd-mob-omnom-presents-hyperbeam"
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:andy-c",
-   "name": "Andy C",
-   "key": "andy-c",
+   "id": "beyond-wonderland-gorge-2024:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
    "performers": [
-    "andy-c"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "disco-lines"
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:armnhmr",
-   "name": "ARMNHMR",
-   "key": "armnhmr",
+   "id": "beyond-wonderland-gorge-2024:matroda",
+   "name": "Matroda",
+   "key": "matroda",
    "performers": [
-    "armnhmr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "matroda"
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:biscits",
-   "name": "Biscits",
-   "key": "biscits",
+   "id": "beyond-wonderland-gorge-2024:sidepiece",
+   "name": "SIDEPIECE",
+   "key": "sidepiece",
    "performers": [
-    "biscits"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:boogie-t",
-   "name": "Boogie T",
-   "key": "boogie-t",
-   "performers": [
-    "boogie-t"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:calcium",
-   "name": "Calcium",
-   "key": "calcium",
-   "performers": [
-    "calcium"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:delta-heavy",
-   "name": "Delta Heavy",
-   "key": "delta-heavy",
-   "performers": [
-    "delta-heavy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:dj-diesel-shaquille-o-neal",
-   "name": "DJ Diesel (Shaquille O'Neal)",
-   "key": "dj-diesel-shaquille-o-neal",
-   "performers": [
-    "dj-diesel-shaquille-o-neal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:dillon-francis",
-   "name": "Dillon Francis",
-   "key": "dillon-francis",
-   "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:dombresky",
-   "name": "Dombresky",
-   "key": "dombresky",
-   "performers": [
-    "dombresky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:fame-sounds",
-   "name": "FAME Sounds",
-   "key": "fame-sounds",
-   "performers": [
-    "fame-sounds"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:gene-farris",
-   "name": "Gene Farris",
-   "key": "gene-farris",
-   "performers": [
-    "gene-farris"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:haylee-wood",
-   "name": "Haylee Wood",
-   "key": "haylee-wood",
-   "performers": [
-    "haylee-wood"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:jessica-audiffred",
-   "name": "Jessica Audiffred",
-   "key": "jessica-audiffred",
-   "performers": [
-    "jessica-audiffred"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:josh-butler",
-   "name": "Josh Butler",
-   "key": "josh-butler",
-   "performers": [
-    "josh-butler"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:option4",
-   "name": "option4",
-   "key": "option4",
-   "performers": [
-    "option4"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:oliverse",
-   "name": "Oliverse",
-   "key": "oliverse",
-   "performers": [
-    "oliverse"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:rezz",
-   "name": "Rezz",
-   "key": "rezz",
-   "performers": [
-    "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:sam-divine",
-   "name": "Sam Divine",
-   "key": "sam-divine",
-   "performers": [
-    "sam-divine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:samplifire",
-   "name": "Samplifire",
-   "key": "samplifire",
-   "performers": [
-    "samplifire"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:shiba-san",
-   "name": "Shiba San",
-   "key": "shiba-san",
-   "performers": [
-    "shiba-san"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:cid",
-   "name": "Cid",
-   "key": "cid",
-   "performers": [
-    "cid"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:sullivan-king",
-   "name": "Sullivan King",
-   "key": "sullivan-king",
-   "performers": [
-    "sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:tobehonest",
-   "name": "TOBEHONEST",
-   "key": "tobehonest",
-   "performers": [
-    "tobehonest"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:troyboi",
-   "name": "TroyBoi",
-   "key": "troyboi",
-   "performers": [
-    "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:virtual-riot",
-   "name": "Virtual Riot",
-   "key": "virtual-riot",
-   "performers": [
-    "virtual-riot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-gorge-2024:zedd",
-   "name": "Zedd",
-   "key": "zedd",
-   "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sidepiece"
    ]
   },
   {
@@ -780,37 +272,22 @@
    "key": "hyperfunk",
    "performers": [
     "hyperfunk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "beyond-wonderland-gorge-2024:poni",
-   "name": "Poni",
-   "key": "poni",
+   "id": "beyond-wonderland-gorge-2024:oliverse",
+   "name": "Oliverse",
+   "key": "oliverse",
    "performers": [
-    "poni"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "oliverse"
    ]
   },
   {
    "id": "beyond-wonderland-gorge-2024:reaper",
-   "name": "Reaper",
+   "name": "REAPER",
    "key": "reaper",
    "performers": [
     "reaper"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -819,11 +296,62 @@
    "key": "wuki",
    "performers": [
     "wuki"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:armnhmr",
+   "name": "ARMNHMR",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:poni",
+   "name": "Poni",
+   "key": "poni",
+   "performers": [
+    "poni"
    ]
   },
   {
@@ -832,36 +360,650 @@
    "key": "ydg",
    "performers": [
     "ydg"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:samplifire",
+   "name": "SampliFire",
+   "key": "samplifire",
+   "performers": [
+    "samplifire"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:calcium",
+   "name": "Calcium",
+   "key": "calcium",
+   "performers": [
+    "calcium"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:delta-heavy",
+   "name": "Delta Heavy",
+   "key": "delta-heavy",
+   "performers": [
+    "delta-heavy"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:virtual-riot",
+   "name": "Virtual Riot",
+   "key": "virtual-riot",
+   "performers": [
+    "virtual-riot"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:dj-diesel",
+   "name": "DJ DIESEL",
+   "key": "dj-diesel",
+   "performers": [
+    "dj-diesel"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:fame-sounds",
+   "name": "FAME Sounds",
+   "key": "fame-sounds",
+   "performers": [
+    "fame-sounds"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:haylee-wood",
+   "name": "Haylee Wood",
+   "key": "haylee-wood",
+   "performers": [
+    "haylee-wood"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:tobehonest",
+   "name": "TOBEHONEST",
+   "key": "tobehonest",
+   "performers": [
+    "tobehonest"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:josh-butler-b2b-option4",
+   "name": "Josh Butler B2B Option4",
+   "key": "josh-butler-b2b-option4",
+   "performers": [
+    "josh-butler",
+    "option4"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:gene-farris",
+   "name": "Gene Farris",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:sam-divine",
+   "name": "Sam Divine",
+   "key": "sam-divine",
+   "performers": [
+    "sam-divine"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:biscits",
+   "name": "Biscits",
+   "key": "biscits",
+   "performers": [
+    "biscits"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:shiba-san-b2b-cid",
+   "name": "Shiba San B2B CID",
+   "key": "shiba-san-b2b-cid",
+   "performers": [
+    "shiba-san",
+    "cid"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:1600:alex-bosi",
+   "artistId": "beyond-wonderland-gorge-2024:alex-bosi",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "16:00",
+   "end": "16:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:1720:pauline-herr",
+   "artistId": "beyond-wonderland-gorge-2024:pauline-herr",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:1820:yetep",
+   "artistId": "beyond-wonderland-gorge-2024:yetep",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:1920:kaivon",
+   "artistId": "beyond-wonderland-gorge-2024:kaivon",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:2020:deorro",
+   "artistId": "beyond-wonderland-gorge-2024:deorro",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:2125:dabin",
+   "artistId": "beyond-wonderland-gorge-2024:dabin",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "21:25",
+   "end": "22:25"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:2230:kayzo-presents-unleashed-xl",
+   "artistId": "beyond-wonderland-gorge-2024:kayzo-presents-unleashed-xl",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:2330:alison-wonderland",
+   "artistId": "beyond-wonderland-gorge-2024:alison-wonderland",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:queen-s-valley:0030:mellodeath",
+   "artistId": "beyond-wonderland-gorge-2024:mellodeath",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:1500:vrg",
+   "artistId": "beyond-wonderland-gorge-2024:vrg",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:1630:basstripper",
+   "artistId": "beyond-wonderland-gorge-2024:basstripper",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:1730:saka",
+   "artistId": "beyond-wonderland-gorge-2024:saka",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:1830:smoakland-b2b-sippy",
+   "artistId": "beyond-wonderland-gorge-2024:smoakland-b2b-sippy",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:1930:midnight-tyrannosaurus",
+   "artistId": "beyond-wonderland-gorge-2024:midnight-tyrannosaurus",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:2030:dimension",
+   "artistId": "beyond-wonderland-gorge-2024:dimension",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:2130:crankdat",
+   "artistId": "beyond-wonderland-gorge-2024:crankdat",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:2230:riot-ten",
+   "artistId": "beyond-wonderland-gorge-2024:riot-ten",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:2330:of-the-trees",
+   "artistId": "beyond-wonderland-gorge-2024:of-the-trees",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:0030:adventure-club",
+   "artistId": "beyond-wonderland-gorge-2024:adventure-club",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:1600:grayson-rose",
+   "artistId": "beyond-wonderland-gorge-2024:grayson-rose",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:1630:cherry-tooth",
+   "artistId": "beyond-wonderland-gorge-2024:cherry-tooth",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:1730:miss-dre",
+   "artistId": "beyond-wonderland-gorge-2024:miss-dre",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:1830:max-styler",
+   "artistId": "beyond-wonderland-gorge-2024:max-styler",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:1930:marten-h-rger",
+   "artistId": "beyond-wonderland-gorge-2024:marten-h-rger",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:2030:nostalgix",
+   "artistId": "beyond-wonderland-gorge-2024:nostalgix",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:2130:odd-mob-omnom-presents-hyperbeam",
+   "artistId": "beyond-wonderland-gorge-2024:odd-mob-omnom-presents-hyperbeam",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:2230:disco-lines",
+   "artistId": "beyond-wonderland-gorge-2024:disco-lines",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:2330:matroda",
+   "artistId": "beyond-wonderland-gorge-2024:matroda",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:0030:sidepiece",
+   "artistId": "beyond-wonderland-gorge-2024:sidepiece",
+   "day": 1,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:1600:hyperfunk",
+   "artistId": "beyond-wonderland-gorge-2024:hyperfunk",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "16:00",
+   "end": "16:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:1620:oliverse",
+   "artistId": "beyond-wonderland-gorge-2024:oliverse",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "16:20",
+   "end": "17:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:1720:reaper",
+   "artistId": "beyond-wonderland-gorge-2024:reaper",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:1820:wuki",
+   "artistId": "beyond-wonderland-gorge-2024:wuki",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:1920:armnhmr",
+   "artistId": "beyond-wonderland-gorge-2024:armnhmr",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:2020:troyboi",
+   "artistId": "beyond-wonderland-gorge-2024:troyboi",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:2120:dillon-francis",
+   "artistId": "beyond-wonderland-gorge-2024:dillon-francis",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "21:20",
+   "end": "22:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:2220:sullivan-king",
+   "artistId": "beyond-wonderland-gorge-2024:sullivan-king",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "22:20",
+   "end": "23:20"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:2325:rezz",
+   "artistId": "beyond-wonderland-gorge-2024:rezz",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "23:25",
+   "end": "00:25"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:queen-s-valley:0030:zedd",
+   "artistId": "beyond-wonderland-gorge-2024:zedd",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:queen-s-valley",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:1500:poni",
+   "artistId": "beyond-wonderland-gorge-2024:poni",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:1630:ydg",
+   "artistId": "beyond-wonderland-gorge-2024:ydg",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:1730:samplifire",
+   "artistId": "beyond-wonderland-gorge-2024:samplifire",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:1830:calcium",
+   "artistId": "beyond-wonderland-gorge-2024:calcium",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:1930:delta-heavy",
+   "artistId": "beyond-wonderland-gorge-2024:delta-heavy",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:2030:jessica-audiffred",
+   "artistId": "beyond-wonderland-gorge-2024:jessica-audiffred",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:2130:boogie-t",
+   "artistId": "beyond-wonderland-gorge-2024:boogie-t",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:2230:andy-c",
+   "artistId": "beyond-wonderland-gorge-2024:andy-c",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:2330:virtual-riot",
+   "artistId": "beyond-wonderland-gorge-2024:virtual-riot",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:0030:dj-diesel",
+   "artistId": "beyond-wonderland-gorge-2024:dj-diesel",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:mad-hatter-s-castle",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:1600:fame-sounds",
+   "artistId": "beyond-wonderland-gorge-2024:fame-sounds",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:1630:haylee-wood",
+   "artistId": "beyond-wonderland-gorge-2024:haylee-wood",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:1730:tobehonest",
+   "artistId": "beyond-wonderland-gorge-2024:tobehonest",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:1830:josh-butler-b2b-option4",
+   "artistId": "beyond-wonderland-gorge-2024:josh-butler-b2b-option4",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:1930:gene-farris",
+   "artistId": "beyond-wonderland-gorge-2024:gene-farris",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:2030:sam-divine",
+   "artistId": "beyond-wonderland-gorge-2024:sam-divine",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:2130:biscits",
+   "artistId": "beyond-wonderland-gorge-2024:biscits",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:2230:shiba-san-b2b-cid",
+   "artistId": "beyond-wonderland-gorge-2024:shiba-san-b2b-cid",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:2330:dombresky",
+   "artistId": "beyond-wonderland-gorge-2024:dombresky",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:0030:ac-slater",
+   "artistId": "beyond-wonderland-gorge-2024:ac-slater",
+   "day": 2,
+   "stageId": "beyond-wonderland-gorge-2024:caterpillar-s-garden",
+   "start": "00:30",
+   "end": "01:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/beyond-wonderland-at-the-gorge-2024",
-   "title": "Beyond Wonderland at The Gorge 2024 Lineup - Jun 22 - 23, 2024",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/beyond-wonderland-gorge-2024",
+   "title": "Beyond Wonderland at the Gorge 2024 Set Times & Lineup — June 22 - 23, 2024 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "28fa2592193049bb16af2587008f633b1a25389649df08148db79e5f3a518d3b",
-   "bytes": 1488
+   "sha256": "e47d54322fd086477a7ddc000e386b2c115c5202e7ef67fe07015eee6a3fa815",
+   "bytes": 38255
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/beyond-wonderland-at-the-gorge-2024",
-    "fetchedAt": "2026-12-03",
-    "sha256": "28fa2592193049bb16af2587008f633b1a25389649df08148db79e5f3a518d3b"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-gorge-2024",
+    "fetchedAt": "2026-12-09",
+    "sha256": "e47d54322fd086477a7ddc000e386b2c115c5202e7ef67fe07015eee6a3fa815"
    }
   ]
  }

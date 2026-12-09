@@ -1,24 +1,23 @@
 {
   "id": "decadence-arizona-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "phoenixnewtimes.com",
-    "url": "https://www.phoenixnewtimes.com/music/decadence-arizona-guide-12709170/",
-    "title": "Your guide to EDM festival Decadence Arizona: Set times, tickets and more",
-    "publisher": "Phoenix New Times",
-    "published": "2024-12-27",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/decadence-az-2024",
+    "title": "Decadence Arizona 2024 Set Times & Lineup — December 30 - 31, 2024 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6f4a3be2465f1d55b612cf2f6933ffb7ee1a6b079eaee1442c74cc9b1b092b32",
-    "bytes": 4636
+    "sha256": "b5579c5c2f53ff21332a5f72fabaca4313fba4658a6c045cd9061440165c5854",
+    "bytes": 24507
   },
   "printed": {
     "days": {
-      "1": "Monday, Dec. 30",
-      "2": "Tuesday, Dec. 31"
+      "1": "Monday, December 30",
+      "2": "Tuesday, December 31"
     }
   },
   "datesFrom": {
@@ -30,10 +29,11 @@
     "evidence": "https://www.phoenixnewtimes.com/music/10th-annual-phoenix-decadence-edm-event-was-a-hit-20902419/",
     "published": "2025-01-06"
   },
-  "note": "The full schedule by day and stage as published on 27 December 2024 (set times not used); the Quiet Quarters Silent Disco slots are left out (shared three-DJ slots on a silent-disco stage). Text saved from the article's intro and schedule (ticket and venue-rules sections trimmed).",
+  "note": "49 sets on 4 stages (Grand Palace, Royal Ballroom, Playhouse, The Bazaar), Mon 30 and Tue 31 Dec, running to 03:00; after-midnight sets kept on the night they belong to. Clashfinder seen but not used: https://clashfinder.com/m/az2024/ (Decadence AZ 2024, edit 2024-12-26, only 11 sets: Grand Palace Monday plus placeholder New Act entries). Other press seen: Phoenix New Times 2024 guide and festivaldust.com (not fetched). Rows parsed from the page's set-times section; every artist and stage is in source.txt.",
   "verified": {
-    "billings": 48,
-    "inSourceText": true
+    "billings": 49,
+    "inSourceText": true,
+    "sets": 49
   },
   "stageOrder": [
     "Grand Palace",

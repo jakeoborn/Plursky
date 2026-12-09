@@ -1,26 +1,28 @@
 {
   "id": "ultra-europe-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "shiningbeats.pl",
-    "url": "https://shiningbeats.pl/ultra-europe-2024-lineup-i-timetable/",
-    "title": "Ultra Europe 2024 – pełny lineup i timetable",
-    "publisher": "Shining Beats",
-    "published": "2024-07-12",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/umfeurope24/",
+    "title": "Ultra Music Festival Europe 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-07-20",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c4a5c630369c6a2838b622685a2cbe0ff79078f0261894dd8ffdbafbabc14034",
-    "bytes": 4186
+    "sha256": "3e25dcd285c453f8745500bb54265a6936e1984aeb5dd3cf0f424af3d7afcc70",
+    "bytes": 5244
   },
   "printed": {
-    "days": {
-      "1": "piątek, 12 lipca",
-      "2": "sobota, 13 lipca",
-      "3": "niedziela, 14 lipca"
-    }
+    "title": "Ultra Music Festival Europe 2024",
+    "days": [
+      "Friday 12th July",
+      "Saturday 13th July",
+      "Sunday 14th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,13 +33,14 @@
     "evidence": "https://magazin.hrt.hr/zabava/vatrometom-zavrsio-ultra-europe-festival-11661220",
     "published": "2024-07-15"
   },
-  "note": "A Polish dance-music magazine's full running order by day and stage, published on the festival's first day; set times are not used, and Sebastian Ingrosso, listed for Friday, was reported to have dropped off the bill that day.",
+  "note": "87 sets on 4 stages (Main Stage, Resistance, UMF Radio, Oasis): Fri 12 (29), Sat 13 (30), Sun 14 Jul (28). Edit date 2024-07-20 is after the festival. Other version seen: https://clashfinder.com/m/umfeu24/ (36 acts, Main Stage and Resistance only, edit 2024-07-12).",
   "verified": {
-    "billings": 88,
-    "inSourceText": true
+    "billings": 87,
+    "inSourceText": true,
+    "sets": 87
   },
   "stageOrder": [
-    "Ultra Mainstage",
+    "Main Stage",
     "Resistance",
     "UMF Radio",
     "Oasis"

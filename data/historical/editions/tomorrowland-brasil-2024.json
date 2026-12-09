@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "America/Sao_Paulo",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -52,12 +52,6 @@
    "key": "jessica-brankka",
    "performers": [
     "jessica-brankka"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -66,12 +60,6 @@
    "key": "mariana-bo",
    "performers": [
     "mariana-bo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -80,12 +68,6 @@
    "key": "dubdogz",
    "performers": [
     "dubdogz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -94,12 +76,6 @@
    "key": "carola",
    "performers": [
     "carola"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -108,12 +84,6 @@
    "key": "yves-v",
    "performers": [
     "yves-v"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -122,12 +92,6 @@
    "key": "b-jones",
    "performers": [
     "b-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -136,12 +100,6 @@
    "key": "sunnery-james-and-ryan-marciano",
    "performers": [
     "sunnery-james-and-ryan-marciano"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -150,26 +108,14 @@
    "key": "afrojack",
    "performers": [
     "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
    "id": "tomorrowland-brasil-2024:anna",
-   "name": "Anna",
+   "name": "ANNA",
    "key": "anna",
    "performers": [
     "anna"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -178,12 +124,6 @@
    "key": "armin-van-buuren",
    "performers": [
     "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -192,12 +132,6 @@
    "key": "hardwell",
    "performers": [
     "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -206,12 +140,6 @@
    "key": "due",
    "performers": [
     "due"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -220,12 +148,6 @@
    "key": "gop-tun-djs",
    "performers": [
     "gop-tun-djs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -234,12 +156,6 @@
    "key": "dino-lenny",
    "performers": [
     "dino-lenny"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -248,12 +164,6 @@
    "key": "cormac",
    "performers": [
     "cormac"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -262,12 +172,6 @@
    "key": "dan-shake",
    "performers": [
     "dan-shake"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -276,26 +180,14 @@
    "key": "eliza-rose",
    "performers": [
     "eliza-rose"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
-   "id": "tomorrowland-brasil-2024:bonobo",
-   "name": "Bonobo",
-   "key": "bonobo",
+   "id": "tomorrowland-brasil-2024:bonobo-dj-set",
+   "name": "Bonobo (DJ Set)",
+   "key": "bonobo-dj-set",
    "performers": [
-    "bonobo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
+    "bonobo-dj-set"
    ]
   },
   {
@@ -304,12 +196,6 @@
    "key": "jp-castro",
    "performers": [
     "jp-castro"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -318,12 +204,6 @@
    "key": "riascode",
    "performers": [
     "riascode"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -332,12 +212,6 @@
    "key": "pretty-pink",
    "performers": [
     "pretty-pink"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -346,12 +220,6 @@
    "key": "mees-salome",
    "performers": [
     "mees-salome"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -360,12 +228,6 @@
    "key": "nils-hoffmann",
    "performers": [
     "nils-hoffmann"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -374,12 +236,6 @@
    "key": "cristoph",
    "performers": [
     "cristoph"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -388,12 +244,6 @@
    "key": "d-nox",
    "performers": [
     "d-nox"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -402,12 +252,6 @@
    "key": "jan-blomqvist",
    "performers": [
     "jan-blomqvist"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -416,12 +260,6 @@
    "key": "fernanda-pistelli",
    "performers": [
     "fernanda-pistelli"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -430,12 +268,6 @@
    "key": "ekanta-and-swarup",
    "performers": [
     "ekanta-and-swarup"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -444,12 +276,6 @@
    "key": "wrecked-machines",
    "performers": [
     "wrecked-machines"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -458,12 +284,6 @@
    "key": "freedom-fighters",
    "performers": [
     "freedom-fighters"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -472,12 +292,6 @@
    "key": "liquid-soul",
    "performers": [
     "liquid-soul"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -486,12 +300,6 @@
    "key": "neelix",
    "performers": [
     "neelix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -500,12 +308,6 @@
    "key": "vegas",
    "performers": [
     "vegas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -514,12 +316,6 @@
    "key": "blastoyz",
    "performers": [
     "blastoyz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -528,26 +324,14 @@
    "key": "giorgia-angiuli",
    "performers": [
     "giorgia-angiuli"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
    "id": "tomorrowland-brasil-2024:mandy",
-   "name": "Mandy",
+   "name": "MANDY",
    "key": "mandy",
    "performers": [
     "mandy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -556,12 +340,6 @@
    "key": "fatsync",
    "performers": [
     "fatsync"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -570,12 +348,6 @@
    "key": "brisotti-and-viot",
    "performers": [
     "brisotti-and-viot"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -584,40 +356,6 @@
    "key": "capoon",
    "performers": [
     "capoon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-brasil-2024:bhaskar",
-   "name": "Bhaskar",
-   "key": "bhaskar",
-   "performers": [
-    "bhaskar"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-brasil-2024:moritz-hofbauer",
-   "name": "Moritz Hofbauer",
-   "key": "moritz-hofbauer",
-   "performers": [
-    "moritz-hofbauer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -626,12 +364,22 @@
    "key": "bakermat",
    "performers": [
     "bakermat"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
+   ]
+  },
+  {
+   "id": "tomorrowland-brasil-2024:moritz-hofbauer",
+   "name": "Moritz Hofbauer",
+   "key": "moritz-hofbauer",
+   "performers": [
+    "moritz-hofbauer"
+   ]
+  },
+  {
+   "id": "tomorrowland-brasil-2024:bhaskar",
+   "name": "Bhaskar",
+   "key": "bhaskar",
+   "performers": [
+    "bhaskar"
    ]
   },
   {
@@ -640,12 +388,6 @@
    "key": "boris-brejcha",
    "performers": [
     "boris-brejcha"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -654,12 +396,6 @@
    "key": "malifoo",
    "performers": [
     "malifoo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -668,12 +404,6 @@
    "key": "illusionize",
    "performers": [
     "illusionize"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -682,12 +412,6 @@
    "key": "cat-dealers",
    "performers": [
     "cat-dealers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -696,12 +420,6 @@
    "key": "ownboss",
    "performers": [
     "ownboss"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -710,12 +428,6 @@
    "key": "amber-broos",
    "performers": [
     "amber-broos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -724,12 +436,6 @@
    "key": "nervo",
    "performers": [
     "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -738,12 +444,6 @@
    "key": "adriatique",
    "performers": [
     "adriatique"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -752,12 +452,6 @@
    "key": "lost-frequencies",
    "performers": [
     "lost-frequencies"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -766,12 +460,6 @@
    "key": "axwell",
    "performers": [
     "axwell"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -780,12 +468,6 @@
    "key": "dimitri-vegas",
    "performers": [
     "dimitri-vegas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -794,26 +476,14 @@
    "key": "timmy-trumpet",
    "performers": [
     "timmy-trumpet"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
-   "id": "tomorrowland-brasil-2024:cersv",
-   "name": "Cersv",
-   "key": "cersv",
+   "id": "tomorrowland-brasil-2024:cesrv",
+   "name": "CESRV",
+   "key": "cesrv",
    "performers": [
-    "cersv"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
+    "cesrv"
    ]
   },
   {
@@ -822,12 +492,6 @@
    "key": "mila-journee",
    "performers": [
     "mila-journee"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -836,12 +500,6 @@
    "key": "bibi-seck",
    "performers": [
     "bibi-seck"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -850,12 +508,6 @@
    "key": "fka-m4a",
    "performers": [
     "fka-m4a"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -864,12 +516,6 @@
    "key": "denis-sulta",
    "performers": [
     "denis-sulta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -878,26 +524,14 @@
    "key": "ellen-allien-and-badsista",
    "performers": [
     "ellen-allien-and-badsista"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
-   "id": "tomorrowland-brasil-2024:ame",
-   "name": "Âme",
-   "key": "ame",
+   "id": "tomorrowland-brasil-2024:ame-live",
+   "name": "Âme (Live)",
+   "key": "ame-live",
    "performers": [
-    "ame"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
+    "ame-live"
    ]
   },
   {
@@ -906,12 +540,6 @@
    "key": "kallel",
    "performers": [
     "kallel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -920,12 +548,6 @@
    "key": "teddy-killerz",
    "performers": [
     "teddy-killerz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -934,12 +556,6 @@
    "key": "justin-hawkes",
    "performers": [
     "justin-hawkes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -948,12 +564,6 @@
    "key": "murdock",
    "performers": [
     "murdock"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -962,12 +572,6 @@
    "key": "dj-marky",
    "performers": [
     "dj-marky"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -976,12 +580,6 @@
    "key": "koven",
    "performers": [
     "koven"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -990,12 +588,6 @@
    "key": "nghtmre",
    "performers": [
     "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -1004,12 +596,6 @@
    "key": "netsky",
    "performers": [
     "netsky"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -1018,26 +604,14 @@
    "key": "krewella",
    "performers": [
     "krewella"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
-   "id": "tomorrowland-brasil-2024:rampage",
-   "name": "Rampage",
-   "key": "rampage",
+   "id": "tomorrowland-brasil-2024:rampage-b2b",
+   "name": "Rampage b2b",
+   "key": "rampage-b2b",
    "performers": [
-    "rampage"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
+    "rampage-b2b"
    ]
   },
   {
@@ -1046,12 +620,6 @@
    "key": "doozie",
    "performers": [
     "doozie"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1060,12 +628,6 @@
    "key": "meca",
    "performers": [
     "meca"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1074,26 +636,14 @@
    "key": "arielle-free",
    "performers": [
     "arielle-free"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
    "id": "tomorrowland-brasil-2024:zerb",
-   "name": "Zerb",
+   "name": "ZERB",
    "key": "zerb",
    "performers": [
     "zerb"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1102,12 +652,6 @@
    "key": "alex-wann",
    "performers": [
     "alex-wann"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1116,26 +660,14 @@
    "key": "acraze",
    "performers": [
     "acraze"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
-   "id": "tomorrowland-brasil-2024:tchami-and-malaa",
-   "name": "Tchami & Malaa",
-   "key": "tchami-and-malaa",
+   "id": "tomorrowland-brasil-2024:tchami-and-malaa-no-redemption",
+   "name": "Tchami & Malaa (No Redemption)",
+   "key": "tchami-and-malaa-no-redemption",
    "performers": [
-    "tchami-and-malaa"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
+    "tchami-and-malaa-no-redemption"
    ]
   },
   {
@@ -1144,12 +676,6 @@
    "key": "morten",
    "performers": [
     "morten"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1158,12 +684,6 @@
    "key": "beltran",
    "performers": [
     "beltran"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1172,12 +692,6 @@
    "key": "classmatic",
    "performers": [
     "classmatic"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1186,12 +700,6 @@
    "key": "dezko",
    "performers": [
     "dezko"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1200,12 +708,6 @@
    "key": "gabe",
    "performers": [
     "gabe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1214,12 +716,6 @@
    "key": "juliet-fox",
    "performers": [
     "juliet-fox"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1228,12 +724,6 @@
    "key": "anfisa-letyago",
    "performers": [
     "anfisa-letyago"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1242,12 +732,6 @@
    "key": "reinier-zonneveld",
    "performers": [
     "reinier-zonneveld"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1256,12 +740,6 @@
    "key": "giu",
    "performers": [
     "giu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1270,12 +748,6 @@
    "key": "liu",
    "performers": [
     "liu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1284,12 +756,6 @@
    "key": "andromedik",
    "performers": [
     "andromedik"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1298,12 +764,6 @@
    "key": "da-tweekaz",
    "performers": [
     "da-tweekaz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1312,12 +772,6 @@
    "key": "vini-vici",
    "performers": [
     "vini-vici"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1326,12 +780,6 @@
    "key": "don-diablo",
    "performers": [
     "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1340,12 +788,6 @@
    "key": "steve-aoki",
    "performers": [
     "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1354,26 +796,14 @@
    "key": "alesso",
    "performers": [
     "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
    "id": "tomorrowland-brasil-2024:alok",
-   "name": "Alok",
+   "name": "ALOK",
    "key": "alok",
    "performers": [
     "alok"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1382,12 +812,6 @@
    "key": "charlotte-de-witte",
    "performers": [
     "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:mainstage"
-    }
    ]
   },
   {
@@ -1396,12 +820,6 @@
    "key": "soldera",
    "performers": [
     "soldera"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -1410,12 +828,6 @@
    "key": "curol",
    "performers": [
     "curol"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -1424,12 +836,6 @@
    "key": "samm",
    "performers": [
     "samm"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -1439,12 +845,6 @@
    "performers": [
     "antdot",
     "maz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -1453,12 +853,6 @@
    "key": "mochakk",
    "performers": [
     "mochakk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -1467,12 +861,6 @@
    "key": "vintage-culture",
    "performers": [
     "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:core"
-    }
    ]
   },
   {
@@ -1481,12 +869,6 @@
    "key": "ananda",
    "performers": [
     "ananda"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -1495,12 +877,6 @@
    "key": "vido",
    "performers": [
     "vido"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -1509,12 +885,6 @@
    "key": "novah",
    "performers": [
     "novah"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -1523,12 +893,6 @@
    "key": "alignment",
    "performers": [
     "alignment"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -1537,12 +901,6 @@
    "key": "nico-moreno",
    "performers": [
     "nico-moreno"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -1551,12 +909,6 @@
    "key": "dyen",
    "performers": [
     "dyen"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:tulip"
-    }
    ]
   },
   {
@@ -1565,12 +917,6 @@
    "key": "deadline",
    "performers": [
     "deadline"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1579,12 +925,6 @@
    "key": "chapter-and-verse",
    "performers": [
     "chapter-and-verse"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1593,12 +933,6 @@
    "key": "junkie-kid",
    "performers": [
     "junkie-kid"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1607,12 +941,14 @@
    "key": "marnik",
    "performers": [
     "marnik"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
+   ]
+  },
+  {
+   "id": "tomorrowland-brasil-2024:surprise-possibly-dimitri-vegas-and-friends",
+   "name": "Surprise (possibly Dimitri Vegas & Friends)",
+   "key": "surprise-possibly-dimitri-vegas-and-friends",
+   "performers": [
+    "surprise-possibly-dimitri-vegas-and-friends"
    ]
   },
   {
@@ -1621,12 +957,6 @@
    "key": "sub-zero-project",
    "performers": [
     "sub-zero-project"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1635,12 +965,6 @@
    "key": "bassjackers",
    "performers": [
     "bassjackers"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1649,12 +973,6 @@
    "key": "gabry-ponte",
    "performers": [
     "gabry-ponte"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1663,12 +981,6 @@
    "key": "diego-miranda",
    "performers": [
     "diego-miranda"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:youphoria"
-    }
    ]
   },
   {
@@ -1677,12 +989,6 @@
    "key": "pricila-diaz",
    "performers": [
     "pricila-diaz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1691,12 +997,6 @@
    "key": "mary-mesk",
    "performers": [
     "mary-mesk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1705,12 +1005,6 @@
    "key": "rose-ringed",
    "performers": [
     "rose-ringed"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1719,12 +1013,6 @@
    "key": "brina-knauss",
    "performers": [
     "brina-knauss"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1733,12 +1021,6 @@
    "key": "agents-of-time",
    "performers": [
     "agents-of-time"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1747,12 +1029,6 @@
    "key": "kevin-de-vries",
    "performers": [
     "kevin-de-vries"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   },
   {
@@ -1761,38 +1037,1025 @@
    "key": "mathame",
    "performers": [
     "mathame"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "tomorrowland-brasil-2024:freedom"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:1300:jessica-brankka",
+   "artistId": "tomorrowland-brasil-2024:jessica-brankka",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:1430:mariana-bo",
+   "artistId": "tomorrowland-brasil-2024:mariana-bo",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:1530:dubdogz",
+   "artistId": "tomorrowland-brasil-2024:dubdogz",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:1635:carola",
+   "artistId": "tomorrowland-brasil-2024:carola",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "16:35",
+   "end": "17:35"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:1740:yves-v",
+   "artistId": "tomorrowland-brasil-2024:yves-v",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:1840:b-jones",
+   "artistId": "tomorrowland-brasil-2024:b-jones",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:1940:sunnery-james-and-ryan-marciano",
+   "artistId": "tomorrowland-brasil-2024:sunnery-james-and-ryan-marciano",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:2045:afrojack",
+   "artistId": "tomorrowland-brasil-2024:afrojack",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:2150:anna",
+   "artistId": "tomorrowland-brasil-2024:anna",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:2250:armin-van-buuren",
+   "artistId": "tomorrowland-brasil-2024:armin-van-buuren",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:mainstage:2350:hardwell",
+   "artistId": "tomorrowland-brasil-2024:hardwell",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:core:1300:due",
+   "artistId": "tomorrowland-brasil-2024:due",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:core:1430:gop-tun-djs",
+   "artistId": "tomorrowland-brasil-2024:gop-tun-djs",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:core:1600:dino-lenny",
+   "artistId": "tomorrowland-brasil-2024:dino-lenny",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:core:1730:cormac",
+   "artistId": "tomorrowland-brasil-2024:cormac",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:core:1900:dan-shake",
+   "artistId": "tomorrowland-brasil-2024:dan-shake",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:core:2100:eliza-rose",
+   "artistId": "tomorrowland-brasil-2024:eliza-rose",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:core:2300:bonobo-dj-set",
+   "artistId": "tomorrowland-brasil-2024:bonobo-dj-set",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:tulip:1300:jp-castro",
+   "artistId": "tomorrowland-brasil-2024:jp-castro",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:tulip:1430:riascode",
+   "artistId": "tomorrowland-brasil-2024:riascode",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:tulip:1600:pretty-pink",
+   "artistId": "tomorrowland-brasil-2024:pretty-pink",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:tulip:1730:mees-salome",
+   "artistId": "tomorrowland-brasil-2024:mees-salome",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:tulip:1900:nils-hoffmann",
+   "artistId": "tomorrowland-brasil-2024:nils-hoffmann",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:tulip:2030:cristoph",
+   "artistId": "tomorrowland-brasil-2024:cristoph",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:tulip:2200:d-nox",
+   "artistId": "tomorrowland-brasil-2024:d-nox",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:tulip:2330:jan-blomqvist",
+   "artistId": "tomorrowland-brasil-2024:jan-blomqvist",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:1400:fernanda-pistelli",
+   "artistId": "tomorrowland-brasil-2024:fernanda-pistelli",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:1500:ekanta-and-swarup",
+   "artistId": "tomorrowland-brasil-2024:ekanta-and-swarup",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:1600:wrecked-machines",
+   "artistId": "tomorrowland-brasil-2024:wrecked-machines",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:1700:freedom-fighters",
+   "artistId": "tomorrowland-brasil-2024:freedom-fighters",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:1800:liquid-soul",
+   "artistId": "tomorrowland-brasil-2024:liquid-soul",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:1900:neelix",
+   "artistId": "tomorrowland-brasil-2024:neelix",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:2000:vegas",
+   "artistId": "tomorrowland-brasil-2024:vegas",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:2100:blastoyz",
+   "artistId": "tomorrowland-brasil-2024:blastoyz",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:2200:giorgia-angiuli",
+   "artistId": "tomorrowland-brasil-2024:giorgia-angiuli",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:youphoria:2300:mandy",
+   "artistId": "tomorrowland-brasil-2024:mandy",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:freedom:1300:fatsync",
+   "artistId": "tomorrowland-brasil-2024:fatsync",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:freedom:1430:brisotti-and-viot",
+   "artistId": "tomorrowland-brasil-2024:brisotti-and-viot",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:freedom:1600:capoon",
+   "artistId": "tomorrowland-brasil-2024:capoon",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:freedom:1730:bakermat",
+   "artistId": "tomorrowland-brasil-2024:bakermat",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:freedom:1900:moritz-hofbauer",
+   "artistId": "tomorrowland-brasil-2024:moritz-hofbauer",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:freedom:2100:bhaskar",
+   "artistId": "tomorrowland-brasil-2024:bhaskar",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d1:freedom:2300:boris-brejcha",
+   "artistId": "tomorrowland-brasil-2024:boris-brejcha",
+   "day": 1,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:1300:malifoo",
+   "artistId": "tomorrowland-brasil-2024:malifoo",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:1430:illusionize",
+   "artistId": "tomorrowland-brasil-2024:illusionize",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:1530:cat-dealers",
+   "artistId": "tomorrowland-brasil-2024:cat-dealers",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:1635:ownboss",
+   "artistId": "tomorrowland-brasil-2024:ownboss",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "16:35",
+   "end": "17:35"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:1740:amber-broos",
+   "artistId": "tomorrowland-brasil-2024:amber-broos",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:1840:nervo",
+   "artistId": "tomorrowland-brasil-2024:nervo",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:1940:adriatique",
+   "artistId": "tomorrowland-brasil-2024:adriatique",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:2045:lost-frequencies",
+   "artistId": "tomorrowland-brasil-2024:lost-frequencies",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:2150:axwell",
+   "artistId": "tomorrowland-brasil-2024:axwell",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:2250:dimitri-vegas",
+   "artistId": "tomorrowland-brasil-2024:dimitri-vegas",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:mainstage:2350:timmy-trumpet",
+   "artistId": "tomorrowland-brasil-2024:timmy-trumpet",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:core:1300:cesrv",
+   "artistId": "tomorrowland-brasil-2024:cesrv",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:core:1430:mila-journee",
+   "artistId": "tomorrowland-brasil-2024:mila-journee",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:core:1600:bibi-seck",
+   "artistId": "tomorrowland-brasil-2024:bibi-seck",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:core:1730:fka-m4a",
+   "artistId": "tomorrowland-brasil-2024:fka-m4a",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "17:30",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:core:1930:denis-sulta",
+   "artistId": "tomorrowland-brasil-2024:denis-sulta",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "19:30",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:core:2130:ellen-allien-and-badsista",
+   "artistId": "tomorrowland-brasil-2024:ellen-allien-and-badsista",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "21:30",
+   "end": "23:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:core:2330:ame-live",
+   "artistId": "tomorrowland-brasil-2024:ame-live",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:1400:kallel",
+   "artistId": "tomorrowland-brasil-2024:kallel",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:1530:teddy-killerz",
+   "artistId": "tomorrowland-brasil-2024:teddy-killerz",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:1630:justin-hawkes",
+   "artistId": "tomorrowland-brasil-2024:justin-hawkes",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:1730:murdock",
+   "artistId": "tomorrowland-brasil-2024:murdock",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:1830:dj-marky",
+   "artistId": "tomorrowland-brasil-2024:dj-marky",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:2000:koven",
+   "artistId": "tomorrowland-brasil-2024:koven",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:2100:nghtmre",
+   "artistId": "tomorrowland-brasil-2024:nghtmre",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:2200:netsky",
+   "artistId": "tomorrowland-brasil-2024:netsky",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:2300:krewella",
+   "artistId": "tomorrowland-brasil-2024:krewella",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:tulip:0000:rampage-b2b",
+   "artistId": "tomorrowland-brasil-2024:rampage-b2b",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:youphoria:1400:doozie",
+   "artistId": "tomorrowland-brasil-2024:doozie",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:youphoria:1500:meca",
+   "artistId": "tomorrowland-brasil-2024:meca",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:youphoria:1600:arielle-free",
+   "artistId": "tomorrowland-brasil-2024:arielle-free",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:youphoria:1700:zerb",
+   "artistId": "tomorrowland-brasil-2024:zerb",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:youphoria:1800:alex-wann",
+   "artistId": "tomorrowland-brasil-2024:alex-wann",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:youphoria:1930:acraze",
+   "artistId": "tomorrowland-brasil-2024:acraze",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:youphoria:2100:tchami-and-malaa-no-redemption",
+   "artistId": "tomorrowland-brasil-2024:tchami-and-malaa-no-redemption",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:youphoria:2230:morten",
+   "artistId": "tomorrowland-brasil-2024:morten",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:freedom:1300:beltran",
+   "artistId": "tomorrowland-brasil-2024:beltran",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:freedom:1500:classmatic",
+   "artistId": "tomorrowland-brasil-2024:classmatic",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:freedom:1630:dezko",
+   "artistId": "tomorrowland-brasil-2024:dezko",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:freedom:1800:gabe",
+   "artistId": "tomorrowland-brasil-2024:gabe",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:freedom:1930:juliet-fox",
+   "artistId": "tomorrowland-brasil-2024:juliet-fox",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "19:30",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:freedom:2130:anfisa-letyago",
+   "artistId": "tomorrowland-brasil-2024:anfisa-letyago",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d2:freedom:2300:reinier-zonneveld",
+   "artistId": "tomorrowland-brasil-2024:reinier-zonneveld",
+   "day": 2,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:1300:giu",
+   "artistId": "tomorrowland-brasil-2024:giu",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:1430:liu",
+   "artistId": "tomorrowland-brasil-2024:liu",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:1535:andromedik",
+   "artistId": "tomorrowland-brasil-2024:andromedik",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "15:35",
+   "end": "16:35"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:1640:da-tweekaz",
+   "artistId": "tomorrowland-brasil-2024:da-tweekaz",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "16:40",
+   "end": "17:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:1740:vini-vici",
+   "artistId": "tomorrowland-brasil-2024:vini-vici",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:1840:don-diablo",
+   "artistId": "tomorrowland-brasil-2024:don-diablo",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:1940:steve-aoki",
+   "artistId": "tomorrowland-brasil-2024:steve-aoki",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:2045:alesso",
+   "artistId": "tomorrowland-brasil-2024:alesso",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:2150:alok",
+   "artistId": "tomorrowland-brasil-2024:alok",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:mainstage:2250:charlotte-de-witte",
+   "artistId": "tomorrowland-brasil-2024:charlotte-de-witte",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:mainstage",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:core:1300:soldera",
+   "artistId": "tomorrowland-brasil-2024:soldera",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:core:1430:curol",
+   "artistId": "tomorrowland-brasil-2024:curol",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:core:1600:samm",
+   "artistId": "tomorrowland-brasil-2024:samm",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:core:1800:antdot-b2b-maz",
+   "artistId": "tomorrowland-brasil-2024:antdot-b2b-maz",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:core:2000:mochakk",
+   "artistId": "tomorrowland-brasil-2024:mochakk",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:core:2200:vintage-culture",
+   "artistId": "tomorrowland-brasil-2024:vintage-culture",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:core",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:tulip:1400:ananda",
+   "artistId": "tomorrowland-brasil-2024:ananda",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:tulip:1530:vido",
+   "artistId": "tomorrowland-brasil-2024:vido",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:tulip:1630:novah",
+   "artistId": "tomorrowland-brasil-2024:novah",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:tulip:1800:alignment",
+   "artistId": "tomorrowland-brasil-2024:alignment",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:tulip:2000:nico-moreno",
+   "artistId": "tomorrowland-brasil-2024:nico-moreno",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:tulip:2200:dyen",
+   "artistId": "tomorrowland-brasil-2024:dyen",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:tulip",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:1400:deadline",
+   "artistId": "tomorrowland-brasil-2024:deadline",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:1500:chapter-and-verse",
+   "artistId": "tomorrowland-brasil-2024:chapter-and-verse",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:1600:junkie-kid",
+   "artistId": "tomorrowland-brasil-2024:junkie-kid",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:1700:marnik",
+   "artistId": "tomorrowland-brasil-2024:marnik",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:1800:surprise-possibly-dimitri-vegas-and-friends",
+   "artistId": "tomorrowland-brasil-2024:surprise-possibly-dimitri-vegas-and-friends",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:1900:sub-zero-project",
+   "artistId": "tomorrowland-brasil-2024:sub-zero-project",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:2000:bassjackers",
+   "artistId": "tomorrowland-brasil-2024:bassjackers",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:2100:gabry-ponte",
+   "artistId": "tomorrowland-brasil-2024:gabry-ponte",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:youphoria:2200:diego-miranda",
+   "artistId": "tomorrowland-brasil-2024:diego-miranda",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:youphoria",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:freedom:1300:pricila-diaz",
+   "artistId": "tomorrowland-brasil-2024:pricila-diaz",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:freedom:1400:mary-mesk",
+   "artistId": "tomorrowland-brasil-2024:mary-mesk",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:freedom:1530:rose-ringed",
+   "artistId": "tomorrowland-brasil-2024:rose-ringed",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:freedom:1700:brina-knauss",
+   "artistId": "tomorrowland-brasil-2024:brina-knauss",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:freedom:1830:agents-of-time",
+   "artistId": "tomorrowland-brasil-2024:agents-of-time",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:freedom:2000:kevin-de-vries",
+   "artistId": "tomorrowland-brasil-2024:kevin-de-vries",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-brasil-2024:d3:freedom:2200:mathame",
+   "artistId": "tomorrowland-brasil-2024:mathame",
+   "day": 3,
+   "stageId": "tomorrowland-brasil-2024:freedom",
+   "start": "22:00",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "portallineup.com.br",
-   "url": "https://portallineup.com.br/shows-no-brasil/tomorrowland-brasil-2024-veja-todos-os-horarios-de-shows-desta-edicao/",
-   "title": "Tomorrowland Brasil 2024: veja todos os horários de shows desta edição",
-   "publisher": "Portal Lineup",
-   "published": "2024-10-11",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/tomorrlandbrasil2024/",
+   "title": "Tomorrowland Brasil 2024 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2024-10-11",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "7f4d5af93ce52ca63d6cc05f019fb40ccace9c46f045a033b69e2d84e550b489",
-   "bytes": 6645
+   "sha256": "64a129b0bab4537177fc8dc2fef2f36644626db4f39946a81a05d5b4cfc5e752",
+   "bytes": 6756
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://portallineup.com.br/shows-no-brasil/tomorrowland-brasil-2024-veja-todos-os-horarios-de-shows-desta-edicao/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "7f4d5af93ce52ca63d6cc05f019fb40ccace9c46f045a033b69e2d84e550b489"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/tomorrlandbrasil2024/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "64a129b0bab4537177fc8dc2fef2f36644626db4f39946a81a05d5b4cfc5e752"
    }
   ]
  }

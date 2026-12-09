@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "Europe/Madrid",
  "rolloverHour": 10,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,123 +23,51 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "sonar-2024:sonarvillage",
+   "name": "SonarVillage"
+  },
+  {
+   "id": "sonar-2024:sonarhall",
+   "name": "SonarHall"
+  },
+  {
+   "id": "sonar-2024:sonarpark",
+   "name": "SonarPark"
+  },
+  {
+   "id": "sonar-2024:sonarcomplex-d",
+   "name": "SonarComplex+D"
+  },
+  {
+   "id": "sonar-2024:stage-d",
+   "name": "Stage+D"
+  },
+  {
+   "id": "sonar-2024:sonarclub",
+   "name": "SonarClub"
+  },
+  {
+   "id": "sonar-2024:sonarpub",
+   "name": "SonarPub"
+  },
+  {
+   "id": "sonar-2024:sonarlab-x-printworks",
+   "name": "SonarLab x Printworks"
+  },
+  {
+   "id": "sonar-2024:sonarcar",
+   "name": "SonarCar"
+  }
+ ],
  "artists": [
   {
-   "id": "sonar-2024:folamour-a-v",
-   "name": "Folamour A/V",
-   "key": "folamour-a-v",
+   "id": "sonar-2024:rumbler",
+   "name": "Rumbler",
+   "key": "rumbler",
    "performers": [
-    "folamour-a-v"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:sevdaliza",
-   "name": "Sevdaliza",
-   "key": "sevdaliza",
-   "performers": [
-    "sevdaliza"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:olof-dreijer-and-diva-cruz",
-   "name": "Olof Dreijer & Diva Cruz",
-   "key": "olof-dreijer-and-diva-cruz",
-   "performers": [
-    "olof-dreijer-and-diva-cruz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:skin-on-skin",
-   "name": "Skin on Skin",
-   "key": "skin-on-skin",
-   "performers": [
-    "skin-on-skin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:aisha-devi-and-emmanuel-biard",
-   "name": "Aïsha Devi & Emmanuel Biard",
-   "key": "aisha-devi-and-emmanuel-biard",
-   "performers": [
-    "aisha-devi-and-emmanuel-biard"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:bikoko",
-   "name": "Bikôkô",
-   "key": "bikoko",
-   "performers": [
-    "bikoko"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:blackhaine",
-   "name": "Blackhaine",
-   "key": "blackhaine",
-   "performers": [
-    "blackhaine"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:c-o-u",
-   "name": "C.O.U",
-   "key": "c-o-u",
-   "performers": [
-    "c-o-u"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:dyce",
-   "name": "Dyce",
-   "key": "dyce",
-   "performers": [
-    "dyce"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "rumbler"
    ]
   },
   {
@@ -148,50 +76,54 @@
    "key": "huda",
    "performers": [
     "huda"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sonar-2024:judeline",
-   "name": "Judeline",
-   "key": "judeline",
+   "id": "sonar-2024:olof-dreijer-and-diva-cruz",
+   "name": "Olof Dreijer & Diva Cruz",
+   "key": "olof-dreijer-and-diva-cruz",
    "performers": [
-    "judeline"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "olof-dreijer-and-diva-cruz"
    ]
   },
   {
-   "id": "sonar-2024:meritxell-de-soto",
-   "name": "Meritxell de Soto",
-   "key": "meritxell-de-soto",
+   "id": "sonar-2024:toya-delay",
+   "name": "Toya Delay",
+   "key": "toya-delay",
    "performers": [
-    "meritxell-de-soto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "toya-delay"
    ]
   },
   {
-   "id": "sonar-2024:u-uk-uk1mat-u",
-   "name": "¥ØU$UK€ ¥UK1MAT$U",
-   "key": "u-uk-uk1mat-u",
+   "id": "sonar-2024:surusigne",
+   "name": "Surusigne",
+   "key": "surusigne",
    "performers": [
-    "u-uk-uk1mat-u"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "surusigne"
+   ]
+  },
+  {
+   "id": "sonar-2024:yune-pinku-live",
+   "name": "Yunè pinku live",
+   "key": "yune-pinku-live",
+   "performers": [
+    "yune-pinku-live"
+   ]
+  },
+  {
+   "id": "sonar-2024:folamour-a-v",
+   "name": "Folamour A/V",
+   "key": "folamour-a-v",
+   "performers": [
+    "folamour-a-v"
+   ]
+  },
+  {
+   "id": "sonar-2024:bikoko",
+   "name": "Bikôkô",
+   "key": "bikoko",
+   "performers": [
+    "bikoko"
    ]
   },
   {
@@ -200,24 +132,62 @@
    "key": "pablopablo",
    "performers": [
     "pablopablo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sonar-2024:rumbler",
-   "name": "Rumbler",
-   "key": "rumbler",
+   "id": "sonar-2024:sevdaliza",
+   "name": "Sevdaliza",
+   "key": "sevdaliza",
    "performers": [
-    "rumbler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sevdaliza"
+   ]
+  },
+  {
+   "id": "sonar-2024:blackhaine",
+   "name": "Blackhaine",
+   "key": "blackhaine",
+   "performers": [
+    "blackhaine"
+   ]
+  },
+  {
+   "id": "sonar-2024:meritxell-de-soto",
+   "name": "Meritxell de Soto",
+   "key": "meritxell-de-soto",
+   "performers": [
+    "meritxell-de-soto"
+   ]
+  },
+  {
+   "id": "sonar-2024:dyce",
+   "name": "Dyce",
+   "key": "dyce",
+   "performers": [
+    "dyce"
+   ]
+  },
+  {
+   "id": "sonar-2024:judeline",
+   "name": "Judeline",
+   "key": "judeline",
+   "performers": [
+    "judeline"
+   ]
+  },
+  {
+   "id": "sonar-2024:u-uk-uk1mat-u",
+   "name": "¥ØU$UK€ ¥UK1MAT$U",
+   "key": "u-uk-uk1mat-u",
+   "performers": [
+    "u-uk-uk1mat-u"
+   ]
+  },
+  {
+   "id": "sonar-2024:skin-on-skin",
+   "name": "Skin on Skin",
+   "key": "skin-on-skin",
+   "performers": [
+    "skin-on-skin"
    ]
   },
   {
@@ -226,258 +196,70 @@
    "key": "shyboi",
    "performers": [
     "shyboi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sonar-2024:surusinghe",
-   "name": "Surusinghe",
-   "key": "surusinghe",
+   "id": "sonar-2024:c-o-u",
+   "name": "C.O.U.",
+   "key": "c-o-u",
    "performers": [
-    "surusinghe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "c-o-u"
    ]
   },
   {
-   "id": "sonar-2024:team-rolfes-and-lil-mariko",
-   "name": "Team Rolfes & Lil Mariko",
-   "key": "team-rolfes-and-lil-mariko",
+   "id": "sonar-2024:valentina-magaletti-and-teresa-baumgartner-present-lucha-libre",
+   "name": "Valentina Magaletti & Teresa Baumgartner present \"Lucha Libre\"",
+   "key": "valentina-magaletti-and-teresa-baumgartner-present-lucha-libre",
    "performers": [
-    "team-rolfes-and-lil-mariko"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "valentina-magaletti-and-teresa-baumgartner-present-lucha-libre"
    ]
   },
   {
-   "id": "sonar-2024:toya-delazy",
-   "name": "Toya Delazy",
-   "key": "toya-delazy",
+   "id": "sonar-2024:aisha-devi-emmanuel-biard-present-les-immortelles",
+   "name": "Aïsha Devi + Emmanuel Biard }§{ present 'Les Immortelles'",
+   "key": "aisha-devi-emmanuel-biard-present-les-immortelles",
    "performers": [
-    "toya-delazy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "aisha-devi-emmanuel-biard-present-les-immortelles"
    ]
   },
   {
-   "id": "sonar-2024:valentina-magaletti-and-theresa-baumgartner",
-   "name": "Valentina Magaletti & Theresa Baumgartner",
-   "key": "valentina-magaletti-and-theresa-baumgartner",
+   "id": "sonar-2024:introducing-stage-d-2024",
+   "name": "Introducing Stage+D 2024",
+   "key": "introducing-stage-d-2024",
    "performers": [
-    "valentina-magaletti-and-theresa-baumgartner"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "introducing-stage-d-2024"
    ]
   },
   {
-   "id": "sonar-2024:yune-pinku",
-   "name": "yuné pinku",
-   "key": "yune-pinku",
+   "id": "sonar-2024:vibrational-intelligences-nicole-l-hulier-talk",
+   "name": "\"Vibrational Intelligences\" Nicole L'Hulier talk",
+   "key": "vibrational-intelligences-nicole-l-hulier-talk",
    "performers": [
-    "yune-pinku"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "vibrational-intelligences-nicole-l-hulier-talk"
    ]
   },
   {
-   "id": "sonar-2024:laurent-garnier",
-   "name": "Laurent Garnier",
-   "key": "laurent-garnier",
+   "id": "sonar-2024:sasha-costanza-chock-presented-by-seidor-talk",
+   "name": "Sasha Costanza-Chock Presented by Seidor talk",
+   "key": "sasha-costanza-chock-presented-by-seidor-talk",
    "performers": [
-    "laurent-garnier"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sasha-costanza-chock-presented-by-seidor-talk"
    ]
   },
   {
-   "id": "sonar-2024:dj-gigola",
-   "name": "DJ Gigola",
-   "key": "dj-gigola",
+   "id": "sonar-2024:myriam-bleau-and-nien-tzu-weng-present-second-self-exclusive-av-talk-by-myriam-bleau",
+   "name": "Myriam Bleau & Nien Tzu Weng present 'Second Self' + exclusive AV talk by Myriam Bleau",
+   "key": "myriam-bleau-and-nien-tzu-weng-present-second-self-exclusive-av-talk-by-myriam-bleau",
    "performers": [
-    "dj-gigola"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "myriam-bleau-and-nien-tzu-weng-present-second-self-exclusive-av-talk-by-myriam-bleau"
    ]
   },
   {
-   "id": "sonar-2024:kabeaushe",
-   "name": "Kabeaushé",
-   "key": "kabeaushe",
+   "id": "sonar-2024:team-rolfes-present-321rule-live-av-starring-lil-mariko",
+   "name": "Team Rolfes present ‘321Rule’ live AV starring Lil Mariko",
+   "key": "team-rolfes-present-321rule-live-av-starring-lil-mariko",
    "performers": [
-    "kabeaushe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:surgeon-and-speedy-j",
-   "name": "Surgeon & Speedy J",
-   "key": "surgeon-and-speedy-j",
-   "performers": [
-    "surgeon-and-speedy-j"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:adelaida",
-   "name": "Adelaida",
-   "key": "adelaida",
-   "performers": [
-    "adelaida"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:akazie",
-   "name": "Akazie",
-   "key": "akazie",
-   "performers": [
-    "akazie"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:amore",
-   "name": "AMORE",
-   "key": "amore",
-   "performers": [
-    "amore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:coco-em",
-   "name": "Coco Em",
-   "key": "coco-em",
-   "performers": [
-    "coco-em"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:daniel-benza-and-d-mochevsky",
-   "name": "Daniel Benza & Dømochevsky",
-   "key": "daniel-benza-and-d-mochevsky",
-   "performers": [
-    "daniel-benza-and-d-mochevsky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:dj-fucci",
-   "name": "Dj Fucci",
-   "key": "dj-fucci",
-   "performers": [
-    "dj-fucci"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:ela-minus",
-   "name": "Ela Minus",
-   "key": "ela-minus",
-   "performers": [
-    "ela-minus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:hadren",
-   "name": "Hadren",
-   "key": "hadren",
-   "performers": [
-    "hadren"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:kelly-moran",
-   "name": "Kelly Moran",
-   "key": "kelly-moran",
-   "performers": [
-    "kelly-moran"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:kiani-del-valle-performance-group",
-   "name": "Kianí Del Valle Performance Group",
-   "key": "kiani-del-valle-performance-group",
-   "performers": [
-    "kiani-del-valle-performance-group"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "team-rolfes-present-321rule-live-av-starring-lil-mariko"
    ]
   },
   {
@@ -486,50 +268,6 @@
    "key": "lanav",
    "performers": [
     "lanav"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:marie-davidson",
-   "name": "Marie Davidson",
-   "key": "marie-davidson",
-   "performers": [
-    "marie-davidson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:moktar",
-   "name": "moktar",
-   "key": "moktar",
-   "performers": [
-    "moktar"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:slim-soledad",
-   "name": "Slim Soledad",
-   "key": "slim-soledad",
-   "performers": [
-    "slim-soledad"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -538,416 +276,182 @@
    "key": "uto",
    "performers": [
     "uto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sonar-2024:v-m-o-aka-violent-magic-orchestra",
-   "name": "V.M.O aka Violent Magic Orchestra",
-   "key": "v-m-o-aka-violent-magic-orchestra",
+   "id": "sonar-2024:coco-em",
+   "name": "Coco Em",
+   "key": "coco-em",
    "performers": [
-    "v-m-o-aka-violent-magic-orchestra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "coco-em"
    ]
   },
   {
-   "id": "sonar-2024:yerai-cortes",
-   "name": "Yerai Cortés",
-   "key": "yerai-cortes",
+   "id": "sonar-2024:kabeaushe",
+   "name": "Kabeaushé",
+   "key": "kabeaushe",
    "performers": [
-    "yerai-cortes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kabeaushe"
    ]
   },
   {
-   "id": "sonar-2024:kittin-b2b-david-vunk",
-   "name": "Kittin b2b David Vunk",
-   "key": "kittin-b2b-david-vunk",
+   "id": "sonar-2024:laurent-garnier",
+   "name": "Laurent Garnier",
+   "key": "laurent-garnier",
    "performers": [
-    "kittin",
-    "david-vunk"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "laurent-garnier"
    ]
   },
   {
-   "id": "sonar-2024:jehia",
-   "name": "Jehia",
-   "key": "jehia",
+   "id": "sonar-2024:moktar",
+   "name": "Moktar",
+   "key": "moktar",
    "performers": [
-    "jehia"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "moktar"
    ]
   },
   {
-   "id": "sonar-2024:lee-gamble-and-candela-capitan",
-   "name": "Lee Gamble & Candela Capitán",
-   "key": "lee-gamble-and-candela-capitan",
+   "id": "sonar-2024:hadren",
+   "name": "Hadren",
+   "key": "hadren",
    "performers": [
-    "lee-gamble-and-candela-capitan"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hadren"
    ]
   },
   {
-   "id": "sonar-2024:horsegiirl",
-   "name": "horsegiirL",
-   "key": "horsegiirl",
+   "id": "sonar-2024:ela-minus",
+   "name": "Ela Minus",
+   "key": "ela-minus",
    "performers": [
-    "horsegiirl"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ela-minus"
    ]
   },
   {
-   "id": "sonar-2024:gabber-eleganza",
-   "name": "Gabber Eleganza",
-   "key": "gabber-eleganza",
+   "id": "sonar-2024:surgeon-and-speedy-j-present-multiples-live",
+   "name": "Surgeon & Speedy J present ‘MULTIPLES’ live",
+   "key": "surgeon-and-speedy-j-present-multiples-live",
    "performers": [
-    "gabber-eleganza"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "surgeon-and-speedy-j-present-multiples-live"
    ]
   },
   {
-   "id": "sonar-2024:stacey-hotwaxx-hale-and-dj-paulette",
-   "name": "Stacey Hotwaxx Hale & DJ Paulette",
-   "key": "stacey-hotwaxx-hale-and-dj-paulette",
+   "id": "sonar-2024:vmo-a-k-a-violent-magic-orchestra",
+   "name": "VMO a.k.a. Violent Magic Orchestra",
+   "key": "vmo-a-k-a-violent-magic-orchestra",
    "performers": [
-    "stacey-hotwaxx-hale-and-dj-paulette"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "vmo-a-k-a-violent-magic-orchestra"
    ]
   },
   {
-   "id": "sonar-2024:abhir",
-   "name": "ABHIR",
-   "key": "abhir",
+   "id": "sonar-2024:akazie",
+   "name": "Akazie",
+   "key": "akazie",
    "performers": [
-    "abhir"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "akazie"
    ]
   },
   {
-   "id": "sonar-2024:asiandopeboys",
-   "name": "ASIANDOPEBOYS",
-   "key": "asiandopeboys",
+   "id": "sonar-2024:amore",
+   "name": "Amore",
+   "key": "amore",
    "performers": [
-    "asiandopeboys"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "amore"
    ]
   },
   {
-   "id": "sonar-2024:blck-mamba",
-   "name": "Blck Mamba",
-   "key": "blck-mamba",
+   "id": "sonar-2024:dj-fucci",
+   "name": "Dj Fucci",
+   "key": "dj-fucci",
    "performers": [
-    "blck-mamba"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-fucci"
    ]
   },
   {
-   "id": "sonar-2024:dj-gatasanta",
-   "name": "DJ Gatasanta",
-   "key": "dj-gatasanta",
+   "id": "sonar-2024:marie-davidson-live",
+   "name": "Marie Davidson live",
+   "key": "marie-davidson-live",
    "performers": [
-    "dj-gatasanta"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "marie-davidson-live"
    ]
   },
   {
-   "id": "sonar-2024:emptyset",
-   "name": "EMPTYSET",
-   "key": "emptyset",
+   "id": "sonar-2024:dj-gigola",
+   "name": "DJ Gigola",
+   "key": "dj-gigola",
    "performers": [
-    "emptyset"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-gigola"
    ]
   },
   {
-   "id": "sonar-2024:laurel-halo",
-   "name": "Laurel Halo",
-   "key": "laurel-halo",
+   "id": "sonar-2024:slim-soledad",
+   "name": "Slim Soledad",
+   "key": "slim-soledad",
    "performers": [
-    "laurel-halo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "slim-soledad"
    ]
   },
   {
-   "id": "sonar-2024:iceboy-violet-and-nueen",
-   "name": "Iceboy Violet & Nueen",
-   "key": "iceboy-violet-and-nueen",
+   "id": "sonar-2024:adelaide-presents-muerdago",
+   "name": "Adelaide presents \"Muerdago\"",
+   "key": "adelaide-presents-muerdago",
    "performers": [
-    "iceboy-violet-and-nueen"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "adelaide-presents-muerdago"
    ]
   },
   {
-   "id": "sonar-2024:loraine-james",
-   "name": "Loraine James",
-   "key": "loraine-james",
+   "id": "sonar-2024:verde-prato",
+   "name": "Verde Prato",
+   "key": "verde-prato",
    "performers": [
-    "loraine-james"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "verde-prato"
    ]
   },
   {
-   "id": "sonar-2024:mainline-magic-orchestra",
-   "name": "Mainline Magic Orchestra",
-   "key": "mainline-magic-orchestra",
+   "id": "sonar-2024:kelly-moran",
+   "name": "Kelly Moran",
+   "key": "kelly-moran",
    "performers": [
-    "mainline-magic-orchestra"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kelly-moran"
    ]
   },
   {
-   "id": "sonar-2024:natural-wonder-beauty-concept",
-   "name": "Natural Wonder Beauty Concept",
-   "key": "natural-wonder-beauty-concept",
+   "id": "sonar-2024:diving-into-liquid-strata-by-entangled-others-daphne-xanthopoulou-and-joan-llort",
+   "name": "Diving into ‘Liquid Strata’ by Entangled Others, Daphne Xanthopoulou and Joan Llort",
+   "key": "diving-into-liquid-strata-by-entangled-others-daphne-xanthopoulou-and-joan-llort",
    "performers": [
-    "natural-wonder-beauty-concept"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "diving-into-liquid-strata-by-entangled-others-daphne-xanthopoulou-and-joan-llort"
    ]
   },
   {
-   "id": "sonar-2024:rob-clouth",
-   "name": "Rob Clouth",
-   "key": "rob-clouth",
+   "id": "sonar-2024:joanne-mcneil-stories-from-the-ai-underclass",
+   "name": "Joanne McNeil ‘Stories from the AI Underclass’",
+   "key": "joanne-mcneil-stories-from-the-ai-underclass",
    "performers": [
-    "rob-clouth"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "joanne-mcneil-stories-from-the-ai-underclass"
    ]
   },
   {
-   "id": "sonar-2024:taahliah",
-   "name": "TAAHLIAH",
-   "key": "taahliah",
+   "id": "sonar-2024:tim-maughan-2-tired-2-prompt",
+   "name": "Tim Maughan ‘2 tired 2 prompt’",
+   "key": "tim-maughan-2-tired-2-prompt",
    "performers": [
-    "taahliah"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "tim-maughan-2-tired-2-prompt"
    ]
   },
   {
-   "id": "sonar-2024:tommy-cash",
-   "name": "TOMMY CASH",
-   "key": "tommy-cash",
+   "id": "sonar-2024:kiani-del-valle-performance-group-presents-cortex-with-tayhana-and-hamill-industries",
+   "name": "Kianí Del Valle Performance Group presents 'CORTEX' with Tayhana & Hamill Industries",
+   "key": "kiani-del-valle-performance-group-presents-cortex-with-tayhana-and-hamill-industries",
    "performers": [
-    "tommy-cash"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kiani-del-valle-performance-group-presents-cortex-with-tayhana-and-hamill-industries"
    ]
   },
   {
-   "id": "sonar-2024:toro",
-   "name": "TORO",
-   "key": "toro",
+   "id": "sonar-2024:daniel-benza-and-d-mochevsky-present-cortical",
+   "name": "Daniel Benza & Dømochevsky present ‘Cortical’",
+   "key": "daniel-benza-and-d-mochevsky-present-cortical",
    "performers": [
-    "toro"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:air",
-   "name": "Air",
-   "key": "air",
-   "performers": [
-    "air"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:kaytranada",
-   "name": "Kaytranada",
-   "key": "kaytranada",
-   "performers": [
-    "kaytranada"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:jessie-ware",
-   "name": "Jessie Ware",
-   "key": "jessie-ware",
-   "performers": [
-    "jessie-ware"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:adriatique",
-   "name": "Adriatique",
-   "key": "adriatique",
-   "performers": [
-    "adriatique"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:jennifer-cardini-b2b-haai",
-   "name": "Jennifer Cardini b2b HAAI",
-   "key": "jennifer-cardini-b2b-haai",
-   "performers": [
-    "jennifer-cardini",
-    "haai"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:ben-bohmer",
-   "name": "Ben Böhmer",
-   "key": "ben-bohmer",
-   "performers": [
-    "ben-bohmer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:dj-flight-and-mc-chickaboo",
-   "name": "DJ Flight & MC Chickaboo",
-   "key": "dj-flight-and-mc-chickaboo",
-   "performers": [
-    "dj-flight-and-mc-chickaboo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:danny-tenaglia",
-   "name": "Danny Tenaglia",
-   "key": "danny-tenaglia",
-   "performers": [
-    "danny-tenaglia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:vtss",
-   "name": "VTSS",
-   "key": "vtss",
-   "performers": [
-    "vtss"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "daniel-benza-and-d-mochevsky-present-cortical"
    ]
   },
   {
@@ -956,38 +460,87 @@
    "key": "arnau-obiols",
    "performers": [
     "arnau-obiols"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sonar-2024:casisdead",
-   "name": "CASISDEAD",
-   "key": "casisdead",
+   "id": "sonar-2024:air-play-moon-safari",
+   "name": "Air play \"Moon Safari\"",
+   "key": "air-play-moon-safari",
    "performers": [
-    "casisdead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "air-play-moon-safari"
    ]
   },
   {
-   "id": "sonar-2024:c-frim-b2b-bambii",
-   "name": "C. FRIM b2b BAMBII",
-   "key": "c-frim-b2b-bambii",
+   "id": "sonar-2024:jennifer-cardini-b2b-haai",
+   "name": "Jennifer Cardini b2b HAAi",
+   "key": "jennifer-cardini-b2b-haai",
    "performers": [
-    "c-frim",
-    "bambii"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jennifer-cardini",
+    "haai"
+   ]
+  },
+  {
+   "id": "sonar-2024:ben-bomer-live",
+   "name": "Ben Bömer live",
+   "key": "ben-bomer-live",
+   "performers": [
+    "ben-bomer-live"
+   ]
+  },
+  {
+   "id": "sonar-2024:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ]
+  },
+  {
+   "id": "sonar-2024:richie-hawtin-dex-efx-x0x",
+   "name": "Richie Hawtin DEX EFX X0X",
+   "key": "richie-hawtin-dex-efx-x0x",
+   "performers": [
+    "richie-hawtin-dex-efx-x0x"
+   ]
+  },
+  {
+   "id": "sonar-2024:vtss",
+   "name": "VTSS",
+   "key": "vtss",
+   "performers": [
+    "vtss"
+   ]
+  },
+  {
+   "id": "sonar-2024:spacer",
+   "name": "Spacer",
+   "key": "spacer",
+   "performers": [
+    "spacer"
+   ]
+  },
+  {
+   "id": "sonar-2024:jessie-ware",
+   "name": "Jessie Ware",
+   "key": "jessie-ware",
+   "performers": [
+    "jessie-ware"
+   ]
+  },
+  {
+   "id": "sonar-2024:toy-tonics-jam-kapote-and-sam-ruffillo",
+   "name": "Toy Tonics Jam: Kapote & Sam Ruffillo",
+   "key": "toy-tonics-jam-kapote-and-sam-ruffillo",
+   "performers": [
+    "toy-tonics-jam-kapote-and-sam-ruffillo"
+   ]
+  },
+  {
+   "id": "sonar-2024:kaytranda",
+   "name": "Kaytranda",
+   "key": "kaytranda",
+   "performers": [
+    "kaytranda"
    ]
   },
   {
@@ -996,11 +549,30 @@
    "key": "dj-tennis",
    "performers": [
     "dj-tennis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "sonar-2024:danny-tenaglia",
+   "name": "Danny Tenaglia",
+   "key": "danny-tenaglia",
+   "performers": [
+    "danny-tenaglia"
+   ]
+  },
+  {
+   "id": "sonar-2024:tntc",
+   "name": "TNTC",
+   "key": "tntc",
+   "performers": [
+    "tntc"
+   ]
+  },
+  {
+   "id": "sonar-2024:casisdead",
+   "name": "CASISDEAD",
+   "key": "casisdead",
+   "performers": [
+    "casisdead"
    ]
   },
   {
@@ -1011,11 +583,63 @@
     "eliza-rose",
     "dan-shake",
     "sally-c"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "sonar-2024:salute",
+   "name": "Salute",
+   "key": "salute",
+   "performers": [
+    "salute"
+   ]
+  },
+  {
+   "id": "sonar-2024:c-frimm-b2b-bambii",
+   "name": "C.FRIMM b2b BAMBII",
+   "key": "c-frimm-b2b-bambii",
+   "performers": [
+    "c-frimm",
+    "bambii"
+   ]
+  },
+  {
+   "id": "sonar-2024:dj-flight-and-mc-chickaboo",
+   "name": "DJ Flight & MC Chickaboo",
+   "key": "dj-flight-and-mc-chickaboo",
+   "performers": [
+    "dj-flight-and-mc-chickaboo"
+   ]
+  },
+  {
+   "id": "sonar-2024:verushka",
+   "name": "Verushka",
+   "key": "verushka",
+   "performers": [
+    "verushka"
+   ]
+  },
+  {
+   "id": "sonar-2024:la-goony-chong",
+   "name": "La Goony Chong",
+   "key": "la-goony-chong",
+   "performers": [
+    "la-goony-chong"
+   ]
+  },
+  {
+   "id": "sonar-2024:yosef",
+   "name": "Yosef",
+   "key": "yosef",
+   "performers": [
+    "yosef"
+   ]
+  },
+  {
+   "id": "sonar-2024:tayhana-presents-club-latinx-w-simona-slim-soledad-and-mare-advertencia",
+   "name": "TAYHANA presents Club Latinx w/Simona, Slim Soledad & Mare Advertencia",
+   "key": "tayhana-presents-club-latinx-w-simona-slim-soledad-and-mare-advertencia",
+   "performers": [
+    "tayhana-presents-club-latinx-w-simona-slim-soledad-and-mare-advertencia"
    ]
   },
   {
@@ -1025,154 +649,176 @@
    "performers": [
     "gazzi",
     "dalila"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sonar-2024:la-goony-chonga",
-   "name": "La Goony Chonga",
-   "key": "la-goony-chonga",
+   "id": "sonar-2024:dj-gatasanta",
+   "name": "DJ Gatasanta",
+   "key": "dj-gatasanta",
    "performers": [
-    "la-goony-chonga"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-gatasanta"
    ]
   },
   {
-   "id": "sonar-2024:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
+   "id": "sonar-2024:mainline-magic-orchestra",
+   "name": "Mainline Magic Orchestra",
+   "key": "mainline-magic-orchestra",
    "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mainline-magic-orchestra"
    ]
   },
   {
-   "id": "sonar-2024:salute",
-   "name": "salute",
-   "key": "salute",
+   "id": "sonar-2024:horsegiirl",
+   "name": "horsegiirL",
+   "key": "horsegiirl",
    "performers": [
-    "salute"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "horsegiirl"
    ]
   },
   {
-   "id": "sonar-2024:spacer",
-   "name": "Spacer",
-   "key": "spacer",
+   "id": "sonar-2024:tommy-cash",
+   "name": "TOMMY CASH",
+   "key": "tommy-cash",
    "performers": [
-    "spacer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tommy-cash"
    ]
   },
   {
-   "id": "sonar-2024:tayhana-and-simona-slim-soledad-and-mare-advertencia",
-   "name": "TAYHANA & Simona, Slim Soledad and Mare Advertencia",
-   "key": "tayhana-and-simona-slim-soledad-and-mare-advertencia",
+   "id": "sonar-2024:kittin-b2b-david-funk",
+   "name": "Kittin b2b David Funk",
+   "key": "kittin-b2b-david-funk",
    "performers": [
-    "tayhana-and-simona-slim-soledad-and-mare-advertencia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kittin",
+    "david-funk"
    ]
   },
   {
-   "id": "sonar-2024:tntc",
-   "name": "TNTC",
-   "key": "tntc",
+   "id": "sonar-2024:stacey-hotwaxx-hale-b2b-dj-paulette",
+   "name": "Stacey Hotwaxx Hale b2b DJ Paulette",
+   "key": "stacey-hotwaxx-hale-b2b-dj-paulette",
    "performers": [
-    "tntc"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "stacey-hotwaxx-hale",
+    "dj-paulette"
    ]
   },
   {
-   "id": "sonar-2024:toy-tonics-jam-kapote-and-sam-ruffillo",
-   "name": "Toy Tonics Jam: Kapote & Sam Ruffillo",
-   "key": "toy-tonics-jam-kapote-and-sam-ruffillo",
+   "id": "sonar-2024:rob-clouth",
+   "name": "Rob Clouth",
+   "key": "rob-clouth",
    "performers": [
-    "toy-tonics-jam-kapote-and-sam-ruffillo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "rob-clouth"
    ]
   },
   {
-   "id": "sonar-2024:verushka",
-   "name": "Verushka",
-   "key": "verushka",
+   "id": "sonar-2024:loraine-james",
+   "name": "Loraine James",
+   "key": "loraine-james",
    "performers": [
-    "verushka"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "loraine-james"
    ]
   },
   {
-   "id": "sonar-2024:yosef",
-   "name": "Yosef",
-   "key": "yosef",
+   "id": "sonar-2024:lee-gamble-presents-models-with-candela-capitan",
+   "name": "Lee Gamble presents \"Models\" with Candela Capitan",
+   "key": "lee-gamble-presents-models-with-candela-capitan",
    "performers": [
-    "yosef"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lee-gamble-presents-models-with-candela-capitan"
    ]
   },
   {
-   "id": "sonar-2024:vince-staples",
-   "name": "Vince Staples",
-   "key": "vince-staples",
+   "id": "sonar-2024:emptyset",
+   "name": "EMPTYSET",
+   "key": "emptyset",
    "performers": [
-    "vince-staples"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "emptyset"
    ]
   },
   {
-   "id": "sonar-2024:charlotte-de-witte",
-   "name": "Charlotte de Witte",
-   "key": "charlotte-de-witte",
+   "id": "sonar-2024:jehia",
+   "name": "Jehia",
+   "key": "jehia",
    "performers": [
-    "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jehia"
+   ]
+  },
+  {
+   "id": "sonar-2024:abhir",
+   "name": "ABHIR",
+   "key": "abhir",
+   "performers": [
+    "abhir"
+   ]
+  },
+  {
+   "id": "sonar-2024:blck-mamba",
+   "name": "Blck Mamba",
+   "key": "blck-mamba",
+   "performers": [
+    "blck-mamba"
+   ]
+  },
+  {
+   "id": "sonar-2024:toro-presents-softchaos-engalanan-wicboyx",
+   "name": "TORO Presents: softchaos, engalanan, wicboyx",
+   "key": "toro-presents-softchaos-engalanan-wicboyx",
+   "performers": [
+    "toro-presents-softchaos-engalanan-wicboyx"
+   ]
+  },
+  {
+   "id": "sonar-2024:gabber-eleganza-presents-the-hakke-show",
+   "name": "Gabber Eleganza presents 'The Hakke Show´",
+   "key": "gabber-eleganza-presents-the-hakke-show",
+   "performers": [
+    "gabber-eleganza-presents-the-hakke-show"
+   ]
+  },
+  {
+   "id": "sonar-2024:taahlia",
+   "name": "TAAHLIA",
+   "key": "taahlia",
+   "performers": [
+    "taahlia"
+   ]
+  },
+  {
+   "id": "sonar-2024:iceboy-violet-and-nueen-present-you-said-you-d-hold-my-hand-through-the-fire",
+   "name": "Iceboy Violet & Nueen present 'You Said You'd Hold My Hand Through The Fire'",
+   "key": "iceboy-violet-and-nueen-present-you-said-you-d-hold-my-hand-through-the-fire",
+   "performers": [
+    "iceboy-violet-and-nueen-present-you-said-you-d-hold-my-hand-through-the-fire"
+   ]
+  },
+  {
+   "id": "sonar-2024:natural-wonder-beauty-concept",
+   "name": "Natural Wonder Beauty Concept",
+   "key": "natural-wonder-beauty-concept",
+   "performers": [
+    "natural-wonder-beauty-concept"
+   ]
+  },
+  {
+   "id": "sonar-2024:laurel-halo-presents-atlas-live",
+   "name": "Laurel Halo presents \"Atlas\" live",
+   "key": "laurel-halo-presents-atlas-live",
+   "performers": [
+    "laurel-halo-presents-atlas-live"
+   ]
+  },
+  {
+   "id": "sonar-2024:asiandopeboys-present-physis",
+   "name": "ASIANDOPEBOYS present 'PHYSIS'",
+   "key": "asiandopeboys-present-physis",
+   "performers": [
+    "asiandopeboys-present-physis"
+   ]
+  },
+  {
+   "id": "sonar-2024:raxon",
+   "name": "Raxon",
+   "key": "raxon",
+   "performers": [
+    "raxon"
    ]
   },
   {
@@ -1181,102 +827,47 @@
    "key": "paul-kalkbrenner",
    "performers": [
     "paul-kalkbrenner"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "sonar-2024:floating-points",
-   "name": "Floating Points",
-   "key": "floating-points",
+   "id": "sonar-2024:anthea",
+   "name": "Anthea",
+   "key": "anthea",
    "performers": [
-    "floating-points"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "anthea"
    ]
   },
   {
-   "id": "sonar-2024:soto-asa",
-   "name": "Soto Asa",
-   "key": "soto-asa",
+   "id": "sonar-2024:charlotte-de-witte-presents-overdrive",
+   "name": "Charlotte de Witte presents 'Overdrive'",
+   "key": "charlotte-de-witte-presents-overdrive",
    "performers": [
-    "soto-asa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "charlotte-de-witte-presents-overdrive"
    ]
   },
   {
-   "id": "sonar-2024:anetha",
-   "name": "Anetha",
-   "key": "anetha",
+   "id": "sonar-2024:marlon-hofstaat-aka-dj-daddy-trance",
+   "name": "Marlon Hofstaat aka DJ Daddy Trance",
+   "key": "marlon-hofstaat-aka-dj-daddy-trance",
    "performers": [
-    "anetha"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "marlon-hofstaat-aka-dj-daddy-trance"
    ]
   },
   {
-   "id": "sonar-2024:blex-filip-custic-virgen-maria-naive-supreme-and-hundred-tauro",
-   "name": "BLEX: Filip Custic, Virgen Maria, Naive Supreme & Hundred Tauro",
-   "key": "blex-filip-custic-virgen-maria-naive-supreme-and-hundred-tauro",
+   "id": "sonar-2024:reinier-zonneveld-live",
+   "name": "Reinier Zonneveld live",
+   "key": "reinier-zonneveld-live",
    "performers": [
-    "blex-filip-custic-virgen-maria-naive-supreme-and-hundred-tauro"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "reinier-zonneveld-live"
    ]
   },
   {
-   "id": "sonar-2024:cinthie",
-   "name": "Cinthie",
-   "key": "cinthie",
+   "id": "sonar-2024:hector-oaks-b2b-partyboi69",
+   "name": "Héctor Oaks b2b Partyboi69",
+   "key": "hector-oaks-b2b-partyboi69",
    "performers": [
-    "cinthie"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:club-cringe",
-   "name": "Club Cringe",
-   "key": "club-cringe",
-   "performers": [
-    "club-cringe"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sonar-2024:drazzit",
-   "name": "Drazzit",
-   "key": "drazzit",
-   "performers": [
-    "drazzit"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hector-oaks",
+    "partyboi69"
    ]
   },
   {
@@ -1285,90 +876,78 @@
    "key": "drea",
    "performers": [
     "drea"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "sonar-2024:hector-oaks-b2b-partiboi69",
-   "name": "Héctor Oaks b2b Partiboi69",
-   "key": "hector-oaks-b2b-partiboi69",
+   "id": "sonar-2024:vince-staples",
+   "name": "Vince Staples",
+   "key": "vince-staples",
    "performers": [
-    "hector-oaks",
-    "partiboi69"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "vince-staples"
    ]
   },
   {
-   "id": "sonar-2024:jass",
-   "name": "JASS",
-   "key": "jass",
+   "id": "sonar-2024:river-moon",
+   "name": "River Moon",
+   "key": "river-moon",
    "performers": [
-    "jass"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "river-moon"
    ]
   },
   {
-   "id": "sonar-2024:julietta-ferrari",
-   "name": "Julietta Ferrari",
-   "key": "julietta-ferrari",
+   "id": "sonar-2024:floating-points",
+   "name": "Floating Points",
+   "key": "floating-points",
    "performers": [
-    "julietta-ferrari"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "floating-points"
    ]
   },
   {
-   "id": "sonar-2024:kerri-chandler",
-   "name": "Kerri Chandler",
-   "key": "kerri-chandler",
+   "id": "sonar-2024:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
    "performers": [
-    "kerri-chandler"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-martinez-brothers"
    ]
   },
   {
-   "id": "sonar-2024:ki-ki",
-   "name": "KI/KI",
-   "key": "ki-ki",
+   "id": "sonar-2024:kerri-chandler-presents-reel-2-reel-live",
+   "name": "Kerri Chandler presents ‘Reel-2-Reel’ live",
+   "key": "kerri-chandler-presents-reel-2-reel-live",
    "performers": [
-    "ki-ki"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kerri-chandler-presents-reel-2-reel-live"
    ]
   },
   {
-   "id": "sonar-2024:la-francessa",
-   "name": "La Francessa",
-   "key": "la-francessa",
+   "id": "sonar-2024:swoose",
+   "name": "Swoose",
+   "key": "swoose",
    "performers": [
-    "la-francessa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "swoose"
+   ]
+  },
+  {
+   "id": "sonar-2024:octave-one-live",
+   "name": "Octave One live",
+   "key": "octave-one-live",
+   "performers": [
+    "octave-one-live"
+   ]
+  },
+  {
+   "id": "sonar-2024:sepehr-live",
+   "name": "Sepehr live",
+   "key": "sepehr-live",
+   "performers": [
+    "sepehr-live"
+   ]
+  },
+  {
+   "id": "sonar-2024:cinthie-live",
+   "name": "Cinthie live",
+   "key": "cinthie-live",
+   "performers": [
+    "cinthie-live"
    ]
   },
   {
@@ -1378,141 +957,1057 @@
    "performers": [
     "marie-montexier",
     "mor-elian"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "sonar-2024:marlon-hoffstadt-aka-dj-daddy-trance",
-   "name": "Marlon Hoffstadt aka DJ Daddy Trance",
-   "key": "marlon-hoffstadt-aka-dj-daddy-trance",
+   "id": "sonar-2024:ki-ki-live",
+   "name": "KI/KI live",
+   "key": "ki-ki-live",
    "performers": [
-    "marlon-hoffstadt-aka-dj-daddy-trance"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ki-ki-live"
    ]
   },
   {
-   "id": "sonar-2024:octave-one",
-   "name": "Octave One",
-   "key": "octave-one",
+   "id": "sonar-2024:jasss",
+   "name": "JASSS",
+   "key": "jasss",
    "performers": [
-    "octave-one"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jasss"
    ]
   },
   {
-   "id": "sonar-2024:raxon",
-   "name": "Raxon",
-   "key": "raxon",
+   "id": "sonar-2024:lafrancesssa",
+   "name": "LaFrancesssa",
+   "key": "lafrancesssa",
    "performers": [
-    "raxon"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "lafrancesssa"
    ]
   },
   {
-   "id": "sonar-2024:reinier-zonneveld",
-   "name": "Reinier Zonneveld",
-   "key": "reinier-zonneveld",
+   "id": "sonar-2024:club-cringe",
+   "name": "Club Cringe",
+   "key": "club-cringe",
    "performers": [
-    "reinier-zonneveld"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "club-cringe"
    ]
   },
   {
-   "id": "sonar-2024:river-moon",
-   "name": "River Moon",
-   "key": "river-moon",
+   "id": "sonar-2024:julietta-ferrari",
+   "name": "Julietta Ferrari",
+   "key": "julietta-ferrari",
    "performers": [
-    "river-moon"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "julietta-ferrari"
    ]
   },
   {
-   "id": "sonar-2024:sepehr",
-   "name": "Sepehr",
-   "key": "sepehr",
+   "id": "sonar-2024:soto-asa",
+   "name": "Soto Asa",
+   "key": "soto-asa",
    "performers": [
-    "sepehr"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "soto-asa"
    ]
   },
   {
-   "id": "sonar-2024:swoose",
-   "name": "Swoose",
-   "key": "swoose",
+   "id": "sonar-2024:drazzit",
+   "name": "Drazzit",
+   "key": "drazzit",
    "performers": [
-    "swoose"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "drazzit"
    ]
   },
   {
-   "id": "sonar-2024:the-martinez-brothers",
-   "name": "The Martinez Brothers",
-   "key": "the-martinez-brothers",
+   "id": "sonar-2024:blex-filip-custic-virgen-maria-naive-supreme-and-hundred-tauro",
+   "name": "BLEX: Filip Custic, Virgen Maria, Naive Supreme & Hundred Tauro",
+   "key": "blex-filip-custic-virgen-maria-naive-supreme-and-hundred-tauro",
    "performers": [
-    "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "blex-filip-custic-virgen-maria-naive-supreme-and-hundred-tauro"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "sonar-2024:d1:sonarvillage:1500:rumbler",
+   "artistId": "sonar-2024:rumbler",
+   "day": 1,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "sonar-2024:d1:sonarvillage:1605:huda",
+   "artistId": "sonar-2024:huda",
+   "day": 1,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "16:05",
+   "end": "16:50"
+  },
+  {
+   "id": "sonar-2024:d1:sonarvillage:1700:olof-dreijer-and-diva-cruz",
+   "artistId": "sonar-2024:olof-dreijer-and-diva-cruz",
+   "day": 1,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "17:00",
+   "end": "18:10"
+  },
+  {
+   "id": "sonar-2024:d1:sonarvillage:1820:toya-delay",
+   "artistId": "sonar-2024:toya-delay",
+   "day": 1,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "18:20",
+   "end": "19:05"
+  },
+  {
+   "id": "sonar-2024:d1:sonarvillage:1910:surusigne",
+   "artistId": "sonar-2024:surusigne",
+   "day": 1,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "19:10",
+   "end": "20:30"
+  },
+  {
+   "id": "sonar-2024:d1:sonarvillage:2040:yune-pinku-live",
+   "artistId": "sonar-2024:yune-pinku-live",
+   "day": 1,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "sonar-2024:d1:sonarvillage:2200:folamour-a-v",
+   "artistId": "sonar-2024:folamour-a-v",
+   "day": 1,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sonar-2024:d1:sonarhall:1530:bikoko",
+   "artistId": "sonar-2024:bikoko",
+   "day": 1,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "sonar-2024:d1:sonarhall:1700:pablopablo",
+   "artistId": "sonar-2024:pablopablo",
+   "day": 1,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "sonar-2024:d1:sonarhall:1845:sevdaliza",
+   "artistId": "sonar-2024:sevdaliza",
+   "day": 1,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "sonar-2024:d1:sonarhall:2045:blackhaine",
+   "artistId": "sonar-2024:blackhaine",
+   "day": 1,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "sonar-2024:d1:sonarpark:1545:meritxell-de-soto",
+   "artistId": "sonar-2024:meritxell-de-soto",
+   "day": 1,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "sonar-2024:d1:sonarpark:1655:dyce",
+   "artistId": "sonar-2024:dyce",
+   "day": 1,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "16:55",
+   "end": "17:40"
+  },
+  {
+   "id": "sonar-2024:d1:sonarpark:1750:judeline",
+   "artistId": "sonar-2024:judeline",
+   "day": 1,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "17:50",
+   "end": "18:35"
+  },
+  {
+   "id": "sonar-2024:d1:sonarpark:1845:u-uk-uk1mat-u",
+   "artistId": "sonar-2024:u-uk-uk1mat-u",
+   "day": 1,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "18:45",
+   "end": "19:50"
+  },
+  {
+   "id": "sonar-2024:d1:sonarpark:1955:skin-on-skin",
+   "artistId": "sonar-2024:skin-on-skin",
+   "day": 1,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "sonar-2024:d1:sonarpark:2100:shyboi",
+   "artistId": "sonar-2024:shyboi",
+   "day": 1,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sonar-2024:d1:sonarcomplex-d:1615:c-o-u",
+   "artistId": "sonar-2024:c-o-u",
+   "day": 1,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "sonar-2024:d1:sonarcomplex-d:1745:valentina-magaletti-and-teresa-baumgartner-present-lucha-libre",
+   "artistId": "sonar-2024:valentina-magaletti-and-teresa-baumgartner-present-lucha-libre",
+   "day": 1,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "sonar-2024:d1:sonarcomplex-d:1945:aisha-devi-emmanuel-biard-present-les-immortelles",
+   "artistId": "sonar-2024:aisha-devi-emmanuel-biard-present-les-immortelles",
+   "day": 1,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "sonar-2024:d1:stage-d:1600:introducing-stage-d-2024",
+   "artistId": "sonar-2024:introducing-stage-d-2024",
+   "day": 1,
+   "stageId": "sonar-2024:stage-d",
+   "start": "16:00",
+   "end": "16:15"
+  },
+  {
+   "id": "sonar-2024:d1:stage-d:1630:vibrational-intelligences-nicole-l-hulier-talk",
+   "artistId": "sonar-2024:vibrational-intelligences-nicole-l-hulier-talk",
+   "day": 1,
+   "stageId": "sonar-2024:stage-d",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "sonar-2024:d1:stage-d:1730:sasha-costanza-chock-presented-by-seidor-talk",
+   "artistId": "sonar-2024:sasha-costanza-chock-presented-by-seidor-talk",
+   "day": 1,
+   "stageId": "sonar-2024:stage-d",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "sonar-2024:d1:stage-d:1900:myriam-bleau-and-nien-tzu-weng-present-second-self-exclusive-av-talk-by-myriam-bleau",
+   "artistId": "sonar-2024:myriam-bleau-and-nien-tzu-weng-present-second-self-exclusive-av-talk-by-myriam-bleau",
+   "day": 1,
+   "stageId": "sonar-2024:stage-d",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sonar-2024:d1:stage-d:2100:team-rolfes-present-321rule-live-av-starring-lil-mariko",
+   "artistId": "sonar-2024:team-rolfes-present-321rule-live-av-starring-lil-mariko",
+   "day": 1,
+   "stageId": "sonar-2024:stage-d",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarvillage:1500:lanav",
+   "artistId": "sonar-2024:lanav",
+   "day": 2,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarvillage:1605:uto",
+   "artistId": "sonar-2024:uto",
+   "day": 2,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "16:05",
+   "end": "16:50"
+  },
+  {
+   "id": "sonar-2024:d2:sonarvillage:1700:coco-em",
+   "artistId": "sonar-2024:coco-em",
+   "day": 2,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarvillage:1805:kabeaushe",
+   "artistId": "sonar-2024:kabeaushe",
+   "day": 2,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "18:05",
+   "end": "18:45"
+  },
+  {
+   "id": "sonar-2024:d2:sonarvillage:1855:laurent-garnier",
+   "artistId": "sonar-2024:laurent-garnier",
+   "day": 2,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "18:55",
+   "end": "21:55"
+  },
+  {
+   "id": "sonar-2024:d2:sonarvillage:2200:moktar",
+   "artistId": "sonar-2024:moktar",
+   "day": 2,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarhall:1530:hadren",
+   "artistId": "sonar-2024:hadren",
+   "day": 2,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "sonar-2024:d2:sonarhall:1700:ela-minus",
+   "artistId": "sonar-2024:ela-minus",
+   "day": 2,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "sonar-2024:d2:sonarhall:1845:surgeon-and-speedy-j-present-multiples-live",
+   "artistId": "sonar-2024:surgeon-and-speedy-j-present-multiples-live",
+   "day": 2,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "sonar-2024:d2:sonarhall:2045:vmo-a-k-a-violent-magic-orchestra",
+   "artistId": "sonar-2024:vmo-a-k-a-violent-magic-orchestra",
+   "day": 2,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpark:1545:akazie",
+   "artistId": "sonar-2024:akazie",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpark:1655:amore",
+   "artistId": "sonar-2024:amore",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "16:55",
+   "end": "17:40"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpark:1750:dj-fucci",
+   "artistId": "sonar-2024:dj-fucci",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "17:50",
+   "end": "18:35"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpark:1845:marie-davidson-live",
+   "artistId": "sonar-2024:marie-davidson-live",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpark:1940:dj-gigola",
+   "artistId": "sonar-2024:dj-gigola",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpark:2050:slim-soledad",
+   "artistId": "sonar-2024:slim-soledad",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "20:50",
+   "end": "22:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarcomplex-d:1615:adelaide-presents-muerdago",
+   "artistId": "sonar-2024:adelaide-presents-muerdago",
+   "day": 2,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarcomplex-d:1745:verde-prato",
+   "artistId": "sonar-2024:verde-prato",
+   "day": 2,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "sonar-2024:d2:sonarcomplex-d:1945:kelly-moran",
+   "artistId": "sonar-2024:kelly-moran",
+   "day": 2,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "sonar-2024:d2:stage-d:1530:introducing-stage-d-2024",
+   "artistId": "sonar-2024:introducing-stage-d-2024",
+   "day": 2,
+   "stageId": "sonar-2024:stage-d",
+   "start": "15:30",
+   "end": "15:45"
+  },
+  {
+   "id": "sonar-2024:d2:stage-d:1600:diving-into-liquid-strata-by-entangled-others-daphne-xanthopoulou-and-joan-llort",
+   "artistId": "sonar-2024:diving-into-liquid-strata-by-entangled-others-daphne-xanthopoulou-and-joan-llort",
+   "day": 2,
+   "stageId": "sonar-2024:stage-d",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "sonar-2024:d2:stage-d:1700:joanne-mcneil-stories-from-the-ai-underclass",
+   "artistId": "sonar-2024:joanne-mcneil-stories-from-the-ai-underclass",
+   "day": 2,
+   "stageId": "sonar-2024:stage-d",
+   "start": "17:00",
+   "end": "17:30"
+  },
+  {
+   "id": "sonar-2024:d2:stage-d:1730:tim-maughan-2-tired-2-prompt",
+   "artistId": "sonar-2024:tim-maughan-2-tired-2-prompt",
+   "day": 2,
+   "stageId": "sonar-2024:stage-d",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "sonar-2024:d2:stage-d:1900:kiani-del-valle-performance-group-presents-cortex-with-tayhana-and-hamill-industries",
+   "artistId": "sonar-2024:kiani-del-valle-performance-group-presents-cortex-with-tayhana-and-hamill-industries",
+   "day": 2,
+   "stageId": "sonar-2024:stage-d",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sonar-2024:d2:stage-d:2100:daniel-benza-and-d-mochevsky-present-cortical",
+   "artistId": "sonar-2024:daniel-benza-and-d-mochevsky-present-cortical",
+   "day": 2,
+   "stageId": "sonar-2024:stage-d",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarclub:2050:arnau-obiols",
+   "artistId": "sonar-2024:arnau-obiols",
+   "day": 2,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "sonar-2024:d2:sonarclub:2200:air-play-moon-safari",
+   "artistId": "sonar-2024:air-play-moon-safari",
+   "day": 2,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "22:00",
+   "end": "23:10"
+  },
+  {
+   "id": "sonar-2024:d2:sonarclub:2320:jennifer-cardini-b2b-haai",
+   "artistId": "sonar-2024:jennifer-cardini-b2b-haai",
+   "day": 2,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "23:20",
+   "end": "00:55"
+  },
+  {
+   "id": "sonar-2024:d2:sonarclub:0105:ben-bomer-live",
+   "artistId": "sonar-2024:ben-bomer-live",
+   "day": 2,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "01:05",
+   "end": "02:20"
+  },
+  {
+   "id": "sonar-2024:d2:sonarclub:0230:adriatique",
+   "artistId": "sonar-2024:adriatique",
+   "day": 2,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarclub:0410:richie-hawtin-dex-efx-x0x",
+   "artistId": "sonar-2024:richie-hawtin-dex-efx-x0x",
+   "day": 2,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "04:10",
+   "end": "05:20"
+  },
+  {
+   "id": "sonar-2024:d2:sonarclub:0530:vtss",
+   "artistId": "sonar-2024:vtss",
+   "day": 2,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpub:2200:spacer",
+   "artistId": "sonar-2024:spacer",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "22:00",
+   "end": "23:20"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpub:2330:jessie-ware",
+   "artistId": "sonar-2024:jessie-ware",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpub:0035:toy-tonics-jam-kapote-and-sam-ruffillo",
+   "artistId": "sonar-2024:toy-tonics-jam-kapote-and-sam-ruffillo",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "00:35",
+   "end": "02:15"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpub:0225:kaytranda",
+   "artistId": "sonar-2024:kaytranda",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "02:25",
+   "end": "03:25"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpub:0330:dj-tennis",
+   "artistId": "sonar-2024:dj-tennis",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "03:30",
+   "end": "05:25"
+  },
+  {
+   "id": "sonar-2024:d2:sonarpub:0530:danny-tenaglia",
+   "artistId": "sonar-2024:danny-tenaglia",
+   "day": 2,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarlab-x-printworks:2130:tntc",
+   "artistId": "sonar-2024:tntc",
+   "day": 2,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "sonar-2024:d2:sonarlab-x-printworks:2240:casisdead",
+   "artistId": "sonar-2024:casisdead",
+   "day": 2,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "22:40",
+   "end": "23:40"
+  },
+  {
+   "id": "sonar-2024:d2:sonarlab-x-printworks:2345:eliza-rose-b2b-dan-shake-b2b-sally-c",
+   "artistId": "sonar-2024:eliza-rose-b2b-dan-shake-b2b-sally-c",
+   "day": 2,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "23:45",
+   "end": "01:45"
+  },
+  {
+   "id": "sonar-2024:d2:sonarlab-x-printworks:0150:salute",
+   "artistId": "sonar-2024:salute",
+   "day": 2,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "01:50",
+   "end": "03:20"
+  },
+  {
+   "id": "sonar-2024:d2:sonarlab-x-printworks:0325:c-frimm-b2b-bambii",
+   "artistId": "sonar-2024:c-frimm-b2b-bambii",
+   "day": 2,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "03:25",
+   "end": "05:25"
+  },
+  {
+   "id": "sonar-2024:d2:sonarlab-x-printworks:0530:dj-flight-and-mc-chickaboo",
+   "artistId": "sonar-2024:dj-flight-and-mc-chickaboo",
+   "day": 2,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "sonar-2024:d2:sonarcar:0000:verushka",
+   "artistId": "sonar-2024:verushka",
+   "day": 2,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "00:00",
+   "end": "00:50"
+  },
+  {
+   "id": "sonar-2024:d2:sonarcar:0100:la-goony-chong",
+   "artistId": "sonar-2024:la-goony-chong",
+   "day": 2,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "01:00",
+   "end": "01:50"
+  },
+  {
+   "id": "sonar-2024:d2:sonarcar:0155:yosef",
+   "artistId": "sonar-2024:yosef",
+   "day": 2,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "01:55",
+   "end": "03:05"
+  },
+  {
+   "id": "sonar-2024:d2:sonarcar:0315:tayhana-presents-club-latinx-w-simona-slim-soledad-and-mare-advertencia",
+   "artistId": "sonar-2024:tayhana-presents-club-latinx-w-simona-slim-soledad-and-mare-advertencia",
+   "day": 2,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "03:15",
+   "end": "04:35"
+  },
+  {
+   "id": "sonar-2024:d2:sonarcar:0440:gazzi-b2b-dalila",
+   "artistId": "sonar-2024:gazzi-b2b-dalila",
+   "day": 2,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "04:40",
+   "end": "06:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarvillage:1500:dj-gatasanta",
+   "artistId": "sonar-2024:dj-gatasanta",
+   "day": 3,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "sonar-2024:d3:sonarvillage:1620:mainline-magic-orchestra",
+   "artistId": "sonar-2024:mainline-magic-orchestra",
+   "day": 3,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "16:20",
+   "end": "17:05"
+  },
+  {
+   "id": "sonar-2024:d3:sonarvillage:1715:horsegiirl",
+   "artistId": "sonar-2024:horsegiirl",
+   "day": 3,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "sonar-2024:d3:sonarvillage:1835:tommy-cash",
+   "artistId": "sonar-2024:tommy-cash",
+   "day": 3,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "18:35",
+   "end": "19:30"
+  },
+  {
+   "id": "sonar-2024:d3:sonarvillage:1935:kittin-b2b-david-funk",
+   "artistId": "sonar-2024:kittin-b2b-david-funk",
+   "day": 3,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "19:35",
+   "end": "21:15"
+  },
+  {
+   "id": "sonar-2024:d3:sonarvillage:2120:stacey-hotwaxx-hale-b2b-dj-paulette",
+   "artistId": "sonar-2024:stacey-hotwaxx-hale-b2b-dj-paulette",
+   "day": 3,
+   "stageId": "sonar-2024:sonarvillage",
+   "start": "21:20",
+   "end": "23:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarhall:1530:rob-clouth",
+   "artistId": "sonar-2024:rob-clouth",
+   "day": 3,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "sonar-2024:d3:sonarhall:1700:loraine-james",
+   "artistId": "sonar-2024:loraine-james",
+   "day": 3,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarhall:1845:lee-gamble-presents-models-with-candela-capitan",
+   "artistId": "sonar-2024:lee-gamble-presents-models-with-candela-capitan",
+   "day": 3,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "sonar-2024:d3:sonarhall:2045:emptyset",
+   "artistId": "sonar-2024:emptyset",
+   "day": 3,
+   "stageId": "sonar-2024:sonarhall",
+   "start": "20:45",
+   "end": "21:35"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpark:1545:jehia",
+   "artistId": "sonar-2024:jehia",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpark:1650:abhir",
+   "artistId": "sonar-2024:abhir",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "16:50",
+   "end": "17:35"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpark:1745:blck-mamba",
+   "artistId": "sonar-2024:blck-mamba",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpark:1850:toro-presents-softchaos-engalanan-wicboyx",
+   "artistId": "sonar-2024:toro-presents-softchaos-engalanan-wicboyx",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpark:1955:gabber-eleganza-presents-the-hakke-show",
+   "artistId": "sonar-2024:gabber-eleganza-presents-the-hakke-show",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "19:55",
+   "end": "20:40"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpark:2050:taahlia",
+   "artistId": "sonar-2024:taahlia",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpark",
+   "start": "20:50",
+   "end": "22:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcomplex-d:1615:iceboy-violet-and-nueen-present-you-said-you-d-hold-my-hand-through-the-fire",
+   "artistId": "sonar-2024:iceboy-violet-and-nueen-present-you-said-you-d-hold-my-hand-through-the-fire",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcomplex-d:1745:natural-wonder-beauty-concept",
+   "artistId": "sonar-2024:natural-wonder-beauty-concept",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcomplex-d:1945:laurel-halo-presents-atlas-live",
+   "artistId": "sonar-2024:laurel-halo-presents-atlas-live",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcomplex-d",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "sonar-2024:d3:stage-d:1600:asiandopeboys-present-physis",
+   "artistId": "sonar-2024:asiandopeboys-present-physis",
+   "day": 3,
+   "stageId": "sonar-2024:stage-d",
+   "start": "16:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarclub:2050:raxon",
+   "artistId": "sonar-2024:raxon",
+   "day": 3,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "sonar-2024:d3:sonarclub:2200:paul-kalkbrenner",
+   "artistId": "sonar-2024:paul-kalkbrenner",
+   "day": 3,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "sonar-2024:d3:sonarclub:2335:anthea",
+   "artistId": "sonar-2024:anthea",
+   "day": 3,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "23:35",
+   "end": "01:05"
+  },
+  {
+   "id": "sonar-2024:d3:sonarclub:0115:charlotte-de-witte-presents-overdrive",
+   "artistId": "sonar-2024:charlotte-de-witte-presents-overdrive",
+   "day": 3,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "sonar-2024:d3:sonarclub:0235:marlon-hofstaat-aka-dj-daddy-trance",
+   "artistId": "sonar-2024:marlon-hofstaat-aka-dj-daddy-trance",
+   "day": 3,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "02:35",
+   "end": "03:55"
+  },
+  {
+   "id": "sonar-2024:d3:sonarclub:0405:reinier-zonneveld-live",
+   "artistId": "sonar-2024:reinier-zonneveld-live",
+   "day": 3,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "04:05",
+   "end": "05:25"
+  },
+  {
+   "id": "sonar-2024:d3:sonarclub:0530:hector-oaks-b2b-partyboi69",
+   "artistId": "sonar-2024:hector-oaks-b2b-partyboi69",
+   "day": 3,
+   "stageId": "sonar-2024:sonarclub",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpub:2200:drea",
+   "artistId": "sonar-2024:drea",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "22:00",
+   "end": "23:20"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpub:2330:vince-staples",
+   "artistId": "sonar-2024:vince-staples",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpub:0035:river-moon",
+   "artistId": "sonar-2024:river-moon",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "00:35",
+   "end": "02:20"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpub:0230:floating-points",
+   "artistId": "sonar-2024:floating-points",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "02:30",
+   "end": "03:50"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpub:0355:the-martinez-brothers",
+   "artistId": "sonar-2024:the-martinez-brothers",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "03:55",
+   "end": "05:25"
+  },
+  {
+   "id": "sonar-2024:d3:sonarpub:0530:kerri-chandler-presents-reel-2-reel-live",
+   "artistId": "sonar-2024:kerri-chandler-presents-reel-2-reel-live",
+   "day": 3,
+   "stageId": "sonar-2024:sonarpub",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarlab-x-printworks:2130:swoose",
+   "artistId": "sonar-2024:swoose",
+   "day": 3,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "sonar-2024:d3:sonarlab-x-printworks:2240:octave-one-live",
+   "artistId": "sonar-2024:octave-one-live",
+   "day": 3,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "22:40",
+   "end": "23:40"
+  },
+  {
+   "id": "sonar-2024:d3:sonarlab-x-printworks:2350:sepehr-live",
+   "artistId": "sonar-2024:sepehr-live",
+   "day": 3,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "sonar-2024:d3:sonarlab-x-printworks:0055:cinthie-live",
+   "artistId": "sonar-2024:cinthie-live",
+   "day": 3,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "00:55",
+   "end": "01:55"
+  },
+  {
+   "id": "sonar-2024:d3:sonarlab-x-printworks:0200:marie-montexier-b2b-mor-elian",
+   "artistId": "sonar-2024:marie-montexier-b2b-mor-elian",
+   "day": 3,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarlab-x-printworks:0405:ki-ki-live",
+   "artistId": "sonar-2024:ki-ki-live",
+   "day": 3,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "04:05",
+   "end": "05:05"
+  },
+  {
+   "id": "sonar-2024:d3:sonarlab-x-printworks:0510:jasss",
+   "artistId": "sonar-2024:jasss",
+   "day": 3,
+   "stageId": "sonar-2024:sonarlab-x-printworks",
+   "start": "05:10",
+   "end": "07:00"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcar:0000:lafrancesssa",
+   "artistId": "sonar-2024:lafrancesssa",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "00:00",
+   "end": "00:55"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcar:0105:club-cringe",
+   "artistId": "sonar-2024:club-cringe",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "01:05",
+   "end": "01:55"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcar:0205:julietta-ferrari",
+   "artistId": "sonar-2024:julietta-ferrari",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "02:05",
+   "end": "02:55"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcar:0305:soto-asa",
+   "artistId": "sonar-2024:soto-asa",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "03:05",
+   "end": "03:55"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcar:0400:drazzit",
+   "artistId": "sonar-2024:drazzit",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "04:00",
+   "end": "04:50"
+  },
+  {
+   "id": "sonar-2024:d3:sonarcar:0500:blex-filip-custic-virgen-maria-naive-supreme-and-hundred-tauro",
+   "artistId": "sonar-2024:blex-filip-custic-virgen-maria-naive-supreme-and-hundred-tauro",
+   "day": 3,
+   "stageId": "sonar-2024:sonarcar",
+   "start": "05:00",
+   "end": "06:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "elperiodico.com",
-   "url": "https://www.elperiodico.com/es/ocio-y-cultura/20240613/sonar-2024-barcelona-festival-guia-horarios-actuaciones-dia-noche-entradas-102085821",
-   "title": "Guía del Sónar Barcelona 2024: programación, actuaciones de día y noche, horarios y entradas",
-   "publisher": "El Periódico",
-   "published": "2024-06-13",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/sonar24/",
+   "title": "Sónar 2024 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-04-21",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "e604386bee6cf225059b65144a7bcf8eec342c75e45ebf2fd9eb7af92f0099bd",
-   "bytes": 4835
+   "sha256": "be5c18c27174c193f0b56abf6114e9ceed67228405a4e56cf14716ee587eac08",
+   "bytes": 7708
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.elperiodico.com/es/ocio-y-cultura/20240613/sonar-2024-barcelona-festival-guia-horarios-actuaciones-dia-noche-entradas-102085821",
-    "fetchedAt": "2026-11-27",
-    "sha256": "e604386bee6cf225059b65144a7bcf8eec342c75e45ebf2fd9eb7af92f0099bd"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/sonar24/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "be5c18c27174c193f0b56abf6114e9ceed67228405a4e56cf14716ee587eac08"
    }
   ]
  }

@@ -271,7 +271,7 @@
     "year": 2024,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-05-25",
@@ -285,7 +285,13 @@
         "2024-05-27",
         "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "VIP"
+      ],
+      "why": "The VIP row lists pop-up parties by a crew or label, not billed sets."
+    }
   },
   "movement-2025": {
     "festivalId": "movement",

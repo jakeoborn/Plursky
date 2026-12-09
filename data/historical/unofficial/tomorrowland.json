@@ -5,8 +5,7 @@
     "year": 2025,
     "timezone": "Europe/Brussels",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-07-18",
@@ -40,7 +39,33 @@
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday",
       "Weekend 2 · Sunday"
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 17th July",
+          "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+        },
+        {
+          "heading": "Thursday 24th July",
+          "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+        }
+      ],
+      "sets": [
+        {
+          "day": 6,
+          "stage": "The Rose Garden",
+          "start": "12:00",
+          "billing": "Villain",
+          "why": "Printed as 12:00 - 12:00, a set with no length, so its time cannot be read."
+        }
+      ]
+    },
+    "stageSpellings": {
+      "House Of Fortune By Jbl": "House of Fortune by JBL",
+      "Melodia By Corona": "Melodia by Corona",
+      "Rise By Coca-Cola": "Rise by Coca-Cola"
+    }
   },
   "tomorrowland-2026": {
     "festivalId": "tomorrowland",
@@ -48,7 +73,7 @@
     "year": 2026,
     "timezone": "Europe/Brussels",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-07-17",
@@ -82,6 +107,18 @@
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday",
       "Weekend 2 · Sunday"
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 16th July",
+          "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+        },
+        {
+          "heading": "Thursday 23rd July",
+          "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+        }
+      ]
+    }
   }
 }

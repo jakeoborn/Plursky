@@ -1,25 +1,27 @@
 {
   "id": "lights-all-night-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "gratefulweb.com",
-    "url": "https://www.gratefulweb.com/articles/disco-presents-takes-over-dallas-for-new-years-week-december-27-31-countdown-to-2025-with-lights-all-night-festival-silo-dallas/",
-    "title": "Disco Presents Takes Over Dallas For New Year’s Week: December 27–31 Countdown To 2025 With Lights All Night Festival & SILO Dallas",
-    "publisher": "Gratefulweb",
-    "published": "2024-12-17",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lightsallnight2024/",
+    "title": "Lights All Night 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-12-10",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6e522f15b380e418bb6aaddba2f815bdf66fe82e882e958feb40b6555e9132ee",
-    "bytes": 2036
+    "sha256": "c910442f03a4ec0a5ce0a8fda60190bc1eb95cf4c7a51d3b7f085d12c9f86755",
+    "bytes": 4043
   },
   "printed": {
-    "days": {
-      "1": "Saturday, December 28",
-      "2": "Sunday, December 29"
-    }
+    "title": "Lights All Night 2024",
+    "days": [
+      "12/28/2024",
+      "12/29/2024"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,16 @@
     "evidence": "https://weraveyou.com/2025/01/lights-all-night-2024-review/",
     "published": "2025-01-15"
   },
-  "note": "The lineup by day, headliners and local support, in a promoter announcement published 17 December 2024; later changes are not shown. Text saved from the search result's extract of the article.",
+  "note": "Only Lights All Night 2024 Clashfinder found (list search 'lights'). 44 sets on 3 stages (METROPLEX, LONESTAR, DISCO RODEO) on 12/28/2024 and 12/29/2024; last edited 2024-12-10, before the festival. Stage count not cross-checked against another source (2025 had 4 stages). 24-hour times.",
   "verified": {
-    "billings": 60,
-    "inSourceText": true
+    "billings": 44,
+    "inSourceText": true,
+    "sets": 44
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "METROPLEX",
+    "LONESTAR",
+    "DISCO RODEO"
+  ],
   "dropped": []
 }

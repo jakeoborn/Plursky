@@ -1,26 +1,28 @@
 {
   "id": "sonar-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "elperiodico.com",
-    "url": "https://www.elperiodico.com/es/ocio-y-cultura/20240613/sonar-2024-barcelona-festival-guia-horarios-actuaciones-dia-noche-entradas-102085821",
-    "title": "Guía del Sónar Barcelona 2024: programación, actuaciones de día y noche, horarios y entradas",
-    "publisher": "El Periódico",
-    "published": "2024-06-13",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sonar24/",
+    "title": "Sónar 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-04-21",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "e604386bee6cf225059b65144a7bcf8eec342c75e45ebf2fd9eb7af92f0099bd",
-    "bytes": 4835
+    "sha256": "be5c18c27174c193f0b56abf6114e9ceed67228405a4e56cf14716ee587eac08",
+    "bytes": 7708
   },
   "printed": {
-    "days": {
-      "1": "Jueves 13 de junio",
-      "2": "Viernes 14 de junio",
-      "3": "Sábado 15 de junio"
-    }
+    "title": "Sónar 2024",
+    "days": [
+      "Thursday 13th June",
+      "Friday 14th June",
+      "Saturday 15th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,22 @@
     "evidence": "https://www.eldiario.es/cultura/sonar-cierra-edicion-2024-record-asistentes-hardcore-tecno-danza-cat_129_11452303.html",
     "published": "2024-06-16"
   },
-  "note": "El Periódico's day-by-day guide to the Sónar by Day and Sónar by Night music programme, published on the opening day; the article prints names in short form and with slot times, which are not used, and its separate Sónar+D list of talks and workshops is left out. Text saved from the guide's music section (Sónar+D and ticket paragraphs trimmed).",
+  "note": "120 sets on 9 stages (SonarVillage, SonarHall, SonarPark, SonarComplex+D, Stage+D, SonarClub, SonarPub, SonarLab x Printworks, SonarCar): Thu 13 (25), Fri 14 (49), Sat 15 Jun (46). Edit date 2025-04-21 is after the festival. Only 2024 version found.",
   "verified": {
-    "billings": 112,
-    "inSourceText": true
+    "billings": 119,
+    "inSourceText": true,
+    "sets": 120
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "SonarVillage",
+    "SonarHall",
+    "SonarPark",
+    "SonarComplex+D",
+    "Stage+D",
+    "SonarClub",
+    "SonarPub",
+    "SonarLab x Printworks",
+    "SonarCar"
+  ],
   "dropped": []
 }

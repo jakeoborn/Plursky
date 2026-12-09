@@ -47,7 +47,7 @@
     "year": 2024,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-05-30",
@@ -61,7 +61,27 @@
         "2024-06-01",
         "Saturday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Monday 27th May",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Tuesday 28th May",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Wednesday 29th May",
+          "why": "a city concert before the Parc del Fòrum days, so it is not counted as part of this edition"
+        },
+        {
+          "heading": "Sunday 2nd June",
+          "why": "a city concert after the Parc del Fòrum days, so it is not counted as part of this edition"
+        }
+      ]
+    }
   },
   "primavera-sound-2023": {
     "festivalId": "primavera-sound",

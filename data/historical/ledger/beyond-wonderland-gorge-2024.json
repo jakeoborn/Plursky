@@ -1,23 +1,23 @@
 {
   "id": "beyond-wonderland-gorge-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/beyond-wonderland-at-the-gorge-2024",
-    "title": "Beyond Wonderland at The Gorge 2024 Lineup - Jun 22 - 23, 2024",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-gorge-2024",
+    "title": "Beyond Wonderland at the Gorge 2024 Set Times & Lineup — June 22 - 23, 2024 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "28fa2592193049bb16af2587008f633b1a25389649df08148db79e5f3a518d3b",
-    "bytes": 1488
+    "sha256": "e47d54322fd086477a7ddc000e386b2c115c5202e7ef67fe07015eee6a3fa815",
+    "bytes": 38255
   },
   "printed": {
     "days": {
-      "1": "Jun 22, 2024",
-      "2": "Jun 23, 2024"
+      "1": "Saturday, June 22",
+      "2": "Sunday, June 23"
     }
   },
   "datesFrom": {
@@ -29,11 +29,16 @@
     "evidence": "https://www.insomniac.com/events/our-world/beyond-wonderland/",
     "published": ""
   },
-  "note": "JamBase's festival listing page, which prints the lineup by day and names back-to-back and joint sets as their separate artists; no publication date. The dated lineup articles found print the lineup only as an image.",
+  "note": "59 sets on 3 stages (Queen's Valley, Mad Hatter's Castle, Caterpillar's Garden), Sat 22 (29) and Sun 23 Jun (30); 00:30 closing sets kept on the night they belong to. No Beyond Wonderland Gorge 2024 Clashfinder found (search turned up only SoCal 2024 and Gorge 2021). The site redirected to ?day=2024-06-22; url recorded without it. Rows parsed from the page's set-times section; every artist and stage is in source.txt.",
   "verified": {
-    "billings": 63,
-    "inSourceText": true
+    "billings": 59,
+    "inSourceText": true,
+    "sets": 59
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Queen's Valley",
+    "Mad Hatter's Castle",
+    "Caterpillar's Garden"
+  ],
   "dropped": []
 }

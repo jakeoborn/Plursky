@@ -82,7 +82,7 @@
     "year": 2024,
     "timezone": "America/Sao_Paulo",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-10-11",
@@ -96,7 +96,15 @@
         "2024-10-13",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 10th October 2024",
+          "why": "The Gathering, the campsite's pre-party on the Thursday before the festival, is outside the edition's dates."
+        }
+      ]
+    }
   },
   "tomorrowland-brasil-2025": {
     "festivalId": "tomorrowland-brasil",
