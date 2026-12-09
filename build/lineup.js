@@ -2808,7 +2808,7 @@ function ScheduleWatch({
       cursor: "pointer",
       flexShrink: 0
     }
-  }, "×")), document.body);
+  }, "×")), sheetHost());
 }
 function _schedSlotText(slot, cfg) {
   if (!slot) return "";
@@ -3155,7 +3155,7 @@ function ScheduleReviewSheet({
   }, actions)), plusOpen && React.createElement(PlusSheet, {
     feature: "schedule alerts",
     onClose: () => setPlusOpen(false)
-  }))), document.body);
+  }))), sheetHost());
 }
 function toNightMin(hhmm) {
   if (typeof hhmm !== "string") return NaN;
@@ -5483,10 +5483,10 @@ function ShareLineupButton({
       setDone(k);
       setTimeout(() => setDone(null), 1800);
     }
-  }), document.body), PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(React.createElement(PlanShareLinkSheet, {
+  }), sheetHost()), PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(React.createElement(PlanShareLinkSheet, {
     saved: savedInLineup(state.saved),
     onClose: () => setLinkOpen(false)
-  }), document.body));
+  }), sheetHost()));
 }
 function ShareMenuItem({
   icon,

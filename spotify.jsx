@@ -10544,7 +10544,9 @@ function PlusSheet({ feature, onClose }) {
           scroll from its top. Never centred: a centred sheet taller than the
           window clipped RESTORE (Guideline 3.1.1) on 2026-09-07. */}
       <div role="dialog" aria-modal="true" aria-label="Plursky+" onClick={stop} style={{
-        marginTop: "auto", width: "100%", flexShrink: 0, position: "relative",
+        // Capped and centred on a wide window, like the other bottom sheets;
+        // a phone (<560px) is unchanged.
+        marginTop: "auto", width: "100%", maxWidth: 560, alignSelf: "center", boxSizing: "border-box", flexShrink: 0, position: "relative",
         background: "var(--paper-3)", color: "var(--ink)", borderRadius: "14px 14px 0 0",
         padding: "8px 20px calc(24px + env(safe-area-inset-bottom, 0px))",
       }}>
@@ -10567,7 +10569,7 @@ function PlusSheet({ feature, onClose }) {
         <PlusGate feature={feature} layout="sheet" step={step} onStep={setStep} />
       </div>
     </div>,
-    document.body
+    sheetHost()
   );
 }
 
@@ -12783,7 +12785,7 @@ function LiveCheckinSheet({ st, onPick, onSave, onCancel }) {
         </div>
       </div>
     </div>,
-    document.body
+    sheetHost()
   );
 }
 

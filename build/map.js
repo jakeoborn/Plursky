@@ -6205,7 +6205,7 @@ function OfflinePacksSheet({
   }, Object.keys(packs).length ? `${Object.keys(packs).length} saved · ${_packFmtBytes(used)} on this phone` : "Nothing saved yet.", !online && " You're offline, so saving waits for a connection.")), plusOpen && React.createElement(PlusSheet, {
     feature: "offline festival maps",
     onClose: () => setPlusOpen(false)
-  })), document.body);
+  })), sheetHost());
 }
 function _validGps(g) {
   return !!g && Number.isFinite(g.lat) && Number.isFinite(g.lng) && Math.abs(g.lat) <= 90 && Math.abs(g.lng) <= 180;

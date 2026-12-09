@@ -14983,6 +14983,9 @@ function PlusSheet({
     style: {
       marginTop: "auto",
       width: "100%",
+      maxWidth: 560,
+      alignSelf: "center",
+      boxSizing: "border-box",
       flexShrink: 0,
       position: "relative",
       background: "var(--paper-3)",
@@ -15056,7 +15059,7 @@ function PlusSheet({
     layout: "sheet",
     step: step,
     onStep: setStep
-  }))), document.body);
+  }))), sheetHost());
 }
 function _payoffMoments() {
   try {
@@ -18989,7 +18992,7 @@ function LiveCheckinSheet({
       justifyContent: "flex-end",
       flexWrap: "wrap"
     }
-  }, btn("CANCEL", onCancel), !choosing && btn("CHANGE SET", () => setChoosing(true)), btn("SAVE CHECK-IN", onSave, true, mustChoose || !res.night))))), document.body);
+  }, btn("CANCEL", onCancel), !choosing && btn("CHANGE SET", () => setChoosing(true)), btn("SAVE CHECK-IN", onSave, true, mustChoose || !res.night))))), sheetHost());
 }
 function NowPlayingBar() {
   var [liveState, setLiveState] = React.useState({

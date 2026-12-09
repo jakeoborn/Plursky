@@ -4397,7 +4397,7 @@ function OfflinePacksSheet({ onClose }) {
       </div>
       {plusOpen && <PlusSheet feature="offline festival maps" onClose={() => setPlusOpen(false)} />}
     </div>,
-    document.body
+    sheetHost()
   );
 }
 

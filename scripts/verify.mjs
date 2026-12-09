@@ -2713,6 +2713,17 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Sheet host — portalled sheets open in the app column, not across a desktop window");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-sheet-host.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Sheet host failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Promo-code redeem — offer-code entry ships off, fits the paywall row, re-reads the entitlement (SPEC-183 2b)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-promo-code-redeem.mjs"],
