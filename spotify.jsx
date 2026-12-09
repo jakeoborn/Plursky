@@ -10637,12 +10637,20 @@ function RecapPayoff({ moments, total }) {
 
 function LockedCardPreview({ artist }) {
   const [url, setUrl] = React.useState(null);
+  // "none": the artist has no licensed photo, so the card would be a plain dark
+  // block under "Your card, locked" (walkthrough W16). Show no preview then.
+  const [none, setNone] = React.useState(false);
   React.useEffect(() => {
     let live = true, u = null;
     (async () => {
       let c = null;
-      try { c = await _renderHeroCard(artist); } catch {}
-      if (!live || !c) return;
+      try {
+        const src = typeof _heroCardSource === "function" ? await _heroCardSource(artist) : true;
+        try { src?.revoke?.(); } catch {}
+        if (!src) { if (live) setNone(true); return; }
+        c = await _renderHeroCard(artist);
+      } catch {}
+      if (!live || !c) { if (live) setNone(true); return; }
       const b = await new Promise(r => c.toBlob(r, "image/png"));
       if (!live || !b) return;
       u = URL.createObjectURL(b);
@@ -10650,6 +10658,7 @@ function LockedCardPreview({ artist }) {
     })();
     return () => { live = false; if (u) try { URL.revokeObjectURL(u); } catch {} };
   }, [artist && artist.id]);
+  if (none) return <div style={{ height: 40 }} />;
   return (
     <div style={{ position: "relative", width: "100%", height: 220, borderRadius: 16, overflow: "hidden", background: "var(--paper-2)", margin: "36px 0 20px" }}>
       {url && <img src={url} alt="" aria-hidden="true" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 78%" }} />}
@@ -10870,7 +10879,9 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
   const content = (
     <div style={{ width: "100%", padding: sheet ? 0 : "20px 16px", color: "var(--ink)", textAlign: "left" }}>
       <div style={{ fontSize: 11, lineHeight: "14px", fontWeight: 600, letterSpacing: "0.04em", textTransform: "uppercase", color: "var(--text-2)" }}>
-        Plursky+{feature ? ` · unlocks ${feature}` : ""}
+        {/* "everything in Plursky+" would read "Plursky+ · unlocks everything
+            in Plursky+" (walkthrough W16): name the product once. */}
+        Plursky+{feature ? ` · unlocks ${feature.replace(/\s+in Plursky\+$/i, "")}` : ""}
       </div>
       <h2 style={{ margin: "6px 0 0", fontSize: sheet ? 28 : 22, lineHeight: sheet ? "34px" : "28px", fontWeight: 700 }}>{showBenefits ? "Keep the full weekend." : "Choose a plan"}</h2>
       {showBenefits && <div style={{ marginTop: 12 }}>

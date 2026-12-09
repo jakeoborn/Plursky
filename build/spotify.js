@@ -15189,15 +15189,27 @@ function LockedCardPreview({
   artist
 }) {
   var [url, setUrl] = React.useState(null);
+  var [none, setNone] = React.useState(false);
   React.useEffect(() => {
     var live = true,
       u = null;
     (async () => {
       var c = null;
       try {
+        var src = typeof _heroCardSource === "function" ? await _heroCardSource(artist) : true;
+        try {
+          src?.revoke?.();
+        } catch {}
+        if (!src) {
+          if (live) setNone(true);
+          return;
+        }
         c = await _renderHeroCard(artist);
       } catch {}
-      if (!live || !c) return;
+      if (!live || !c) {
+        if (live) setNone(true);
+        return;
+      }
       var b = await new Promise(r => c.toBlob(r, "image/png"));
       if (!live || !b) return;
       u = URL.createObjectURL(b);
@@ -15210,6 +15222,11 @@ function LockedCardPreview({
       } catch {}
     };
   }, [artist && artist.id]);
+  if (none) return React.createElement("div", {
+    style: {
+      height: 40
+    }
+  });
   return React.createElement("div", {
     style: {
       position: "relative",
@@ -15513,7 +15530,7 @@ function PlusGate({
       textTransform: "uppercase",
       color: "var(--text-2)"
     }
-  }, "Plursky+", feature ? ` · unlocks ${feature}` : ""), React.createElement("h2", {
+  }, "Plursky+", feature ? ` · unlocks ${feature.replace(/\s+in Plursky\+$/i, "")}` : ""), React.createElement("h2", {
     style: {
       margin: "6px 0 0",
       fontSize: sheet ? 28 : 22,
