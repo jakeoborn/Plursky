@@ -18,55 +18,51 @@
 // the last act of each stage-day ends at that day's close.
 //
 // SPATIAL MODEL — read this before moving any coordinate.
-// Each stage carries ONE authored position: its real-world lat/lng. The 0-100
-// grid x/y below is DERIVED from that lat/lng against `footprint`, and
-// gpsAnchors is the same lat/lng echoed back. So feeding any anchor through
-// map.jsx's gpsToMap() returns that stage's own x/y exactly — the map art and
-// the pin layer cannot drift apart, because they are the same transform.
-// (EDC LV and ACL were authored the other way round — art and pins registered
-// independently — and both had stages tens of metres out. Don't repeat it.)
-// Positions marked "prov" are placed from the published site layout and are
-// NOT satellite-verified; "osm" are measured OpenStreetMap features.
-// Round-trip residual for this festival: 0.083 grid units (~0.5 m),
-// which is entirely the cost of printing x/y to one decimal for readability.
+// Each stage carries ONE authored position: its real-world lat/lng, in
+// gpsAnchors below. The 0-100 grid x/y of every stage AND amenity is DERIVED
+// by scripts/build-ultra-map-2026.mjs (north up, 7 m per unit), which also
+// draws ultra-2026.svg from the same projection, so the plate, the pins and
+// the anchors cannot drift apart. Never hand-edit an x/y here: change the
+// lat/lng (anchor, or ULTRA_AMENITIES_GEO in that script), rerun it, and
+// paste the table it prints. verify.mjs runs its --check.
 (function () {
   "use strict";
 
   const STAGES = [
     { id: "main",          name: "ULTRA Main Stage", short: "MAIN", color: "#38bdf8",
-      x: 46.7, y: 13.8, size: 1.7, desc: "North lawn · headliners",
-      vibe: "The Big Screen", vibeNote: "Every closer, every pyro cue, every phone in the air. Bayfront's north lawn holds the whole festival at once.", peak: "20:00–24:00" },
+      x: 54, y: 60, size: 1.7, desc: "Central lawn · headliners",
+      vibe: "The Big Screen", vibeNote: "Every closer, every pyro cue, every phone in the air. Bayfront's central lawn holds the whole festival at once.", peak: "20:00–24:00" },
     { id: "worldwide",     name: "Worldwide Stage", short: "WW", color: "#a855f7",
-      x: 33.3, y: 83.7, size: 1.2, desc: "South lawn · bass, trance, hard",
+      x: 39.7, y: 42.4, size: 1.2, labelAnchor: "S", desc: "West side, on Biscayne · bass, trance, hard",
       vibe: "Bass Cathedral", vibeNote: "Dubstep and hard dance from noon. The crowd that never leaves the rail.", peak: "19:00–24:00" },
     { id: "megastructure", name: "Megastructure", short: "MEGA", color: "#f97316",
-      x: 63.3, y: 90, size: 1.3, desc: "RESISTANCE Megastructure · south-east, techno + house",
+      x: 35.7, y: 20.5, size: 1.3, desc: "RESISTANCE Megastructure · north end, techno + house",
       vibe: "Techno Cathedral", vibeNote: "The Megastructure is the reason people fly in. Long sets, real selectors, no filler.", peak: "18:00–24:00" },
     { id: "cove",          name: "The Cove", short: "COVE", color: "#14b8a6",
-      x: 75, y: 56.3, size: 1, desc: "Bayfront · underground takeovers",
+      x: 58, y: 38.4, size: 1, labelAnchor: "E", desc: "Bayfront · underground takeovers",
       vibe: "Water's Edge", vibeNote: "Backs onto the bay. Smallest crowd, deepest selections, best breeze.", peak: "17:00–24:00" },
     { id: "live",          name: "Live Stage", short: "LIVE", color: "#ec4899",
-      x: 49, y: 35, size: 1.1, desc: "FPL Solar Amphitheater · live acts",
+      x: 52.1, y: 38.1, size: 1.1, labelAnchor: "W", desc: "FPL Solar Amphitheater · live acts",
       vibe: "Actual Instruments", vibeNote: "The amphitheater. Live sets, real drums, the one place at Ultra with fixed seating.", peak: "18:00–23:00" },
     { id: "umfradio",      name: "UMF Radio Stage", short: "RADIO", color: "#facc15",
-      x: 20, y: 25, size: 0.95, desc: "North-west · takeover stage",
-      vibe: "Label Takeovers", vibeNote: "A different crew every day. Hard, fast, and closest to the gate.", peak: "18:00–24:00" },
+      x: 55.3, y: 84.5, size: 0.95, labelAnchor: "W", desc: "South end · takeover stage",
+      vibe: "Label Takeovers", vibeNote: "A different crew every day. Hard, fast, and tucked into the park's south end.", peak: "18:00–24:00" },
     { id: "oasis",         name: "Oasis", short: "OASIS", color: "#22c55e",
-      x: 25, y: 58.8, size: 0.85, desc: "Mid-park · local + rising",
+      x: 61.3, y: 83.2, size: 0.85, labelAnchor: "E", desc: "South-east, by the bay · local + rising",
       vibe: "First Slot Energy", vibeNote: "Where Miami's own get their Ultra debut. Turn up early and you'll catch someone before they blow up.", peak: "16:00–22:00" },
   ];
 
   const AMENITIES = [
-    { id: "ultra1", type: "water", label: "Hydration Station", x: 33.3, y: 37.5 },
-    { id: "ultra2", type: "water", label: "Hydration Station", x: 43.3, y: 75 },
-    { id: "ultra3", type: "med", label: "Medical", x: 23.3, y: 52.5 },
-    { id: "ultra4", type: "med", label: "Medical", x: 50, y: 81.2 },
-    { id: "ultra5", type: "toilet", label: "Restrooms", x: 40, y: 27.5 },
-    { id: "ultra6", type: "toilet", label: "Restrooms", x: 30, y: 68.8 },
-    { id: "ultra7", type: "food", label: "Food Court", x: 36.7, y: 47.5 },
-    { id: "ultra8", type: "info", label: "Info / Lost & Found", x: 16.7, y: 20 },
-    { id: "ultra9", type: "locker", label: "Lockers", x: 26.7, y: 23.7 },
-    { id: "ultra10", type: "art", label: "Torch of Friendship", x: 44, y: 53.2 },  // OSM
+    { id: "ultra1", type: "water", label: "Hydration Station", x: 45.6, y: 39.6 },
+    { id: "ultra2", type: "water", label: "Hydration Station", x: 44.5, y: 75.2 },
+    { id: "ultra3", type: "med", label: "Medical", x: 32.1, y: 44.1 },
+    { id: "ultra4", type: "med", label: "Medical", x: 39.8, y: 63.3 },
+    { id: "ultra5", type: "toilet", label: "Restrooms", x: 57, y: 29.3 },
+    { id: "ultra6", type: "toilet", label: "Restrooms", x: 36.1, y: 55.3 },
+    { id: "ultra7", type: "food", label: "Food Court", x: 50.7, y: 51 },
+    { id: "ultra8", type: "info", label: "Info / Lost & Found", x: 39.8, y: 61.1 },
+    { id: "ultra9", type: "locker", label: "Lockers", x: 33.5, y: 61.7 },
+    { id: "ultra10", type: "art", label: "Torch of Friendship", x: 47.9, y: 61.2 },  // OSM
   ];
 
   // tier: 3 = headline slot (21:00+), 2 = prime (18:00–20:59), 1 = earlier.
@@ -334,17 +330,10 @@
     // The street labels are all collinear, so the amphitheater is the only
     // off-line tie point — do not drop `live` from the fit.
     //
-    // ⚠ x/y are NOT updated to match, on founder call 2026-09-06 (Q2:
-    // "adopt now, redraw later"). ultra-2026.svg is drawn art with no
-    // generator, and the real layout is not an affine image of it: pushed
-    // through this basis, `main` lands 387 m from where the art draws it,
-    // `live` 343 m, `umfradio` 310 m. Keeping the old x/y keeps every pin on
-    // its drawn structure. The consequence is that this festival CANNOT
-    // support a distance readout — corroboration fails by design here, not by
-    // accident — and the follow-up is to redraw the SVG from this layout.
-    // Until then the anchors earn their keep in photo-tag.jsx, which matches
-    // photo EXIF against real-world stage positions and was previously
-    // mis-tagging by up to 650 m.
+    // Stage x/y are projected from these anchors by
+    // scripts/build-ultra-map-2026.mjs (2026-12-09), which also generates
+    // ultra-2026.svg, so the art is an exact affine image of them and the
+    // ART_WAIVERS entry that stood in for this redraw is gone.
     gpsAnchors: [
       // Leading triple spans the largest triangle — _solveMapAffine reads only
       // the first three, and a thin triple is unstable. Do not reorder.
@@ -362,8 +351,9 @@
     ],
     weatherEndpoint: "https://api.weather.gov/points/25.78,-80.19",
     mainStageId: "main",
-    // Generated abstract overlay, authored in the same 0-100 frame as the
-    // stages above; the poster view and the stage pins use it.
+    // Generated ground plate (scripts/build-ultra-map-2026.mjs), projected in
+    // the same 0-100 frame as the stages above; the poster view and the stage
+    // pins use it.
     // The real map lays the festival's OWN 2026 site map (Jake, 2026-11-12:
     // "let's try to get each map overlayed on top of the real ground"), bent
     // onto the streets by a thin-plate fit over

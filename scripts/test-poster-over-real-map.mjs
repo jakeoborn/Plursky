@@ -16,8 +16,9 @@
 //      CHECKED (REAL_MAP_PLACES_CHECKED = affine + geometryVerifiedFor). #313
 //      review, Instinct's lane: "Stage pins OFF on unchecked festivals ... pins
 //      off, full stop." An unchecked affine still turns poster art into
-//      coordinates (Ultra's land up to 387 m off), so ACL, Gov Ball, Ultra,
-//      EDC LV and EDC Orlando read STAGES PENDING exactly like III Points. With
+//      coordinates (Ultra's landed up to 387 m off before its 2026-12-09
+//      redraw), so ACL, Gov Ball, EDC LV and EDC Orlando read STAGES PENDING
+//      exactly like III Points. With
 //      no affine at all mapToGps() returns the venue centre.
 //   3. MapScreen hands RealMap the tier's stages and poster; the poster's
 //      opacity follows the tier; the posture label names it.
@@ -84,7 +85,9 @@ function load(fid, mapSrc = MAP) {
 // Today's answer. A festival moves up ONLY by measured anchors (first-party
 // evidence per anchor); edit this table in the same PR that registers them.
 const EXPECTED = {
-  checked:   ["summerfest-2026", "lollapalooza-2026", "outside-lands-2026"],
+  // Ultra Miami joined 2026-12-09: its plate and x/y are now projected from its
+  // seven osm anchors (scripts/build-ultra-map-2026.mjs), so they agree.
+  checked:   ["summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "ultra-miami-2026"],
   unchecked: [],
   // The festival's own art fitted to the ground by street ties
   // (scripts/build-geo-plate.py, map-sources/<id>-geo-ties.json). The ART is
@@ -96,14 +99,14 @@ const EXPECTED = {
   // Escape, ACL and Gov Ball as APPROXIMATE fits (art too far out of
   // proportion to agree within 15 m, pinned at every tie).
   fitted:    ["edc-orlando-2026", "hard-summer-2026", "iii-points-2026",
-              "ultra-miami-2026", "edc-lv-2026", "dreamstate-socal-2026", "crssd-fall-2026",
+              "edc-lv-2026", "dreamstate-socal-2026", "crssd-fall-2026",
               "escape-halloween-2026", "acl-2026", "governors-ball-2026"],
 };
 // Festivals whose own official art is fitted to the streets, whatever their
 // tier: the real map lays the warped plate at its measured bounds. A checked
 // festival keeps its stage pins; the art placement is separate (Jake,
 // 2026-11-11: "use the map we do it for other festivals").
-const GEOREFFED = [...EXPECTED.fitted, "summerfest-2026", "lollapalooza-2026", "outside-lands-2026"];
+const GEOREFFED = [...EXPECTED.fitted, "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "ultra-miami-2026"];
 const expectedTier = id => EXPECTED.checked.includes(id) ? "checked" : EXPECTED.unchecked.includes(id) ? "unchecked"
   : EXPECTED.fitted.includes(id) ? "fitted" : "none";
 
@@ -200,7 +203,7 @@ function source(s) {
 function targets(mapSrc = MAP) {
   const out = [];
   const T = { lat: 25.7765, lng: -80.1866 };     // a raw fix (Bayfront Park)
-  for (const fid of ["ultra-miami-2026", "acl-2026", "iii-points-2026", "governors-ball-2026"]) {
+  for (const fid of ["edc-lv-2026", "acl-2026", "iii-points-2026", "governors-ball-2026"]) {
     const P = load(fid, mapSrc);
     if (P.id !== fid) { out.push(`${fid}: loaded ${P.id}`); continue; }
     // A festival with no stage x/y at all gets a forced grid point (it would land on the venue centre).
@@ -223,7 +226,7 @@ function targets(mapSrc = MAP) {
     if (P._realMapTarget({ x: 50, y: 50, gps: { lat: 91, lng: 0 } })) out.push(`${fid}: an out-of-range fix placed`);
   }
   // Positive control: checked geometry still places stages (else the above is vacuous).
-  for (const fid of ["summerfest-2026", "lollapalooza-2026"]) {
+  for (const fid of ["summerfest-2026", "lollapalooza-2026", "ultra-miami-2026"]) {
     const P = load(fid, mapSrc);
     const st = P.stagesAll.filter(s => Number.isFinite(s.x));
     const placed = st.filter(s => P._realMapTarget({ x: s.x, y: s.y }));
@@ -259,11 +262,12 @@ function targets(mapSrc = MAP) {
   // f73 ruling: the demo dot shows only where checked geometry places it.
   {
     const el = () => { const e = { style: {}, attrs: {}, setAttribute(k, v) { this.attrs[k] = v; } }; return e; };
-    const U = load("ultra-miami-2026", mapSrc), Sf = load("summerfest-2026", mapSrc);
+    // ACL stands in for the unchecked case since Ultra's plate became a projection (2026-12-09).
+    const U = load("acl-2026", mapSrc), Sf = load("summerfest-2026", mapSrc);
     const a = el(); U._showYou(a, { x: 40, y: 60 });
-    if (a.style.display !== "none") out.push("ultra: the demo dot shows at a poster position");
-    const b = el(); U._showYou(b, { x: 40, y: 60, live: true, gps: { lat: 25.7765, lng: -80.1866 } });
-    if (b.style.display === "none") out.push("ultra: a live fix is hidden");
+    if (a.style.display !== "none") out.push("acl: the demo dot shows at a poster position");
+    const b = el(); U._showYou(b, { x: 40, y: 60, live: true, gps: { lat: 30.2669, lng: -97.7705 } });
+    if (b.style.display === "none") out.push("acl: a live fix is hidden");
     const c = el(); Sf._showYou(c, { x: 40, y: 60 });
     if (c.style.display === "none") out.push("summerfest: control — the demo dot hides on checked geometry");
   }
