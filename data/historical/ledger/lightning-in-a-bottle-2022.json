@@ -1,22 +1,36 @@
 {
   "id": "lightning-in-a-bottle-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "festivalsquad.com",
-    "url": "https://festivalsquad.com/2021/11/lib-announces-2022-lineup-for-memorial-day-weekend-in-buena-vista-california/",
-    "title": "LIB Announces 2022 Lineup for Memorial Day Weekend in Buena Vista, California",
-    "publisher": "Festival Squad",
-    "published": "2021-11-19",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lib2022/",
+    "title": "Lightning in a Bottle 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-05-26",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b281ff764ff20891e510298bc93de3a04ae4c630b874e383fe6fd25a0ef1c6ab",
-    "bytes": 4141
+    "sha256": "3e54068bebb007c081d9e2874465a2320f985db24a20150b0099b2e746d309f2",
+    "bytes": 24463
   },
   "printed": {
-    "days": null
+    "title": "Lightning in a Bottle 2022",
+    "days": [
+      "Friday 27th May",
+      "Saturday 28th May",
+      "Sunday 29th May",
+      "Thursday 26th May",
+      "Wednesday 25th May"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "037d498a9151e813e16a7a2bea4e5d16492a6bc2ce740582d4c3ea86543bf9ff",
+      "sets": 571,
+      "pageOffset": -25200
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,15 +41,2880 @@
     "evidence": "https://festivalsquad.com/2022/06/you-me-and-lib-the-2022-recap/",
     "published": "2022-06-04"
   },
-  "note": "The lineup for the three main stages (Lightning, Thunder, Woogie) as announced in November 2021, with no days; the community stages announced later and any later changes are not shown.",
+  "note": "571 sets on 19 stages; Wednesday 25th May (16), Thursday 26th (99), Friday 27th (154), Saturday 28th (159), Sunday 29th (143); nothing on Mon 30 May (departure day). The markdown prints 12-hour times without am/pm, so source.html (the page's rawHtml, with data-start-time epoch values) is saved beside it. Several stages are non-music programming (Yoga Sol, Luna Yoga, Meditation, Learning Kitchen, E.R.A.: Ecological Renewal Alliance, Oracle Cauldron, Memory Palace talks, Artclave workshops, LIBEACH). A Humble page (tryhumble.com/festivals/lightning-in-a-bottle-2022) also exists.",
+  "emptyDays": [
+    "2022-05-30"
+  ],
+  "excluded": [
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "11:00",
+      "end": "12:15",
+      "billing": "Traditional Culture of the Tulamni Yokuts & & the Archaeology of Buena Vista Lake Panel Discussion w/ Tribal Leaders",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Foundations of Ancestral Reverence and Ritual",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "13:45",
+      "end": "14:45",
+      "billing": "NEOshamanism: Arctic Siberian Ancient Techniques of Living in Modern Life",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "The Mystery Teachings of Magdalene",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "16:15",
+      "end": "17:15",
+      "billing": "Decolonizing Yoga",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "17:30",
+      "end": "18:45",
+      "billing": "Making Contact and Creating a Close Encounter Experience",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "18:45",
+      "end": "19:30",
+      "billing": "Sunset Ceremony @ the Fire",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "20:30",
+      "end": "21:15",
+      "billing": "ELIJAH BADUA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "21:35",
+      "end": "22:25",
+      "billing": "JHENE AIKO",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "22:30",
+      "end": "23:25",
+      "billing": "GIANNI",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "23:25",
+      "end": "00:20",
+      "billing": "AABO",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "00:20",
+      "end": "01:15",
+      "billing": "COCO & BREEZY",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "01:15",
+      "end": "02:10",
+      "billing": "FULL CRATE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "02:10",
+      "end": "03:05",
+      "billing": "SASHA MARIE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Beacon",
+      "start": "03:05",
+      "end": "04:00",
+      "billing": "ANDRE POWER",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Sound Healing",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "13:15",
+      "end": "14:30",
+      "billing": "The Art of Benevolent Leadership",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Prophecy Codes: Deeper into the Shaking",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "15:40",
+      "end": "16:40",
+      "billing": "Movement Alchemy",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Boundaries. Desires. Communication: Simpify & Deepen into Authentic Relating",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "GISELLE WORLD",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "23:30",
+      "end": "00:45",
+      "billing": "SUKIRA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "01:00",
+      "end": "02:15",
+      "billing": "SAQI w/ SIREN & SEER",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "02:15",
+      "end": "02:45",
+      "billing": "KING KURT",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Crossroads",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "EL PAPCHANGO",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Memory Palace",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Manifesting the Utopian Mind",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Memory Palace",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "The Medicine of 2022",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Memory Palace",
+      "start": "13:45",
+      "end": "14:45",
+      "billing": "How Ritual and a Relationship to Nature Changes Everything for Teenagers",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Memory Palace",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "The Unconscious Sedation of the Heart & Mind",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Memory Palace",
+      "start": "16:15",
+      "end": "17:15",
+      "billing": "The Ethics of Exponential Tech, From AI to Carbon Removal",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Memory Palace",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "Web 3: NFTs, Crypto, and the Metaverse",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Memory Palace",
+      "start": "21:55",
+      "end": "23:55",
+      "billing": "ALCHEMIXED",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Memory Palace",
+      "start": "23:55",
+      "end": "01:30",
+      "billing": "MIKE TUMALO",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Oracle Cauldron",
+      "start": "11:30",
+      "end": "12:00",
+      "billing": "Tea with August",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Oracle Cauldron",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "The Way of Grace: Reclaiming Your Intuition",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Oracle Cauldron",
+      "start": "13:30",
+      "end": "14:45",
+      "billing": "The Heroine's Journey: Quest of the Feminine Psyche",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Oracle Cauldron",
+      "start": "14:55",
+      "end": "16:10",
+      "billing": "Crystal Gridding",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Oracle Cauldron",
+      "start": "16:25",
+      "end": "17:55",
+      "billing": "Warriors of Light: Ascension into the Lineages of Light",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Oracle Cauldron",
+      "start": "20:55",
+      "end": "22:25",
+      "billing": "Community Evening Ritual",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Fostering Hope in the Anthropocene",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "Restoring the Earth - The Great Work of Our Time",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "13:30",
+      "end": "14:45",
+      "billing": "Regenerating Soil with Microbes",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "15:00",
+      "end": "16:15",
+      "billing": "Standing for the Sacred Against Psychedelic Capitalism",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "16:30",
+      "end": "17:30",
+      "billing": "Traditional Ecological Knowledge",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "17:45",
+      "end": "18:45",
+      "billing": "Unearthed: Tejon Tribal Documentary",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "A Smoother Smoothie",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Radical Botanicals Presents: DNA of Elixirs",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Sprouted Nut N.O.G: Nectar of the Gods",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Curry Deconstructed: Ayurveda & the Spices of Life",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Learning Kitchen",
+      "start": "18:00",
+      "end": "19:30",
+      "billing": "Slow Food & Sourdough Pizza",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "08:30",
+      "end": "09:45",
+      "billing": "Yin/Yang Mandala Flow & Visualization",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "AfroBeat Yoga Flow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "11:45",
+      "end": "13:15",
+      "billing": "Move Like Nature",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "13:30",
+      "end": "15:00",
+      "billing": "Amplified Yoga",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "15:15",
+      "end": "16:30",
+      "billing": "Unlock your Jiggle Potential - TwerkShop",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "16:45",
+      "end": "18:15",
+      "billing": "Nourish & Restore",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Sol",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Serpentine Dream - Yoga & Dance",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Luna Yoga",
+      "start": "08:30",
+      "end": "09:45",
+      "billing": "Functional Movement Flow!",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Luna Yoga",
+      "start": "10:00",
+      "end": "11:15",
+      "billing": "Prana Flow Soul Session: Return to True Nature",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Luna Yoga",
+      "start": "11:30",
+      "end": "12:45",
+      "billing": "Connecting Meditation to Powerful Movement: Yoga as Union",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Luna Yoga",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Contact Improv",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Luna Yoga",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "Somatic Ecstatic Embodiment Journey",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Luna Yoga",
+      "start": "15:30",
+      "end": "16:45",
+      "billing": "Unlock Your Shakti: Yoga, Fusion Belly Dance, & Flow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Luna Yoga",
+      "start": "17:00",
+      "end": "18:15",
+      "billing": "The Space",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Luna Yoga",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "The Sacred Profane - Party Yoga",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Meditation",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Mindful Visualization Journey",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Meditation",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Radiant Channel Radiant Heart: Metaphysics, Movement, Meditation, Mindfulness",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Meditation",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Empowering Expression: Vocal Activation",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Meditation",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Sound Immersion Experience",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Weave Eyes of God: Mandala Weaving",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Get Jelly With It: Intro to Gelli Printmaking",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Suminagashi: The Ancient Art of Japanese Marbling",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Body Art & Beyond Body Painting",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "16:05",
+      "end": "17:00",
+      "billing": "Sketchplorations: Playful Collaboration",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Artclave",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Let Go & Manifest with Art",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Playa Relampago",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Creative Fuego Panel",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Playa Relampago",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Queen Nyanza",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Playa Relampago",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "SASHA MARIE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Playa Relampago",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "AUSTIN MILLZ",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Playa Relampago",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Reggaeton Dance Class",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Playa Relampago",
+      "start": "22:30",
+      "end": "23:30",
+      "billing": "Twerk n' Whine",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Playa Relampago",
+      "start": "00:00",
+      "end": "02:00",
+      "billing": "ZURI ADIA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Playa Relampago",
+      "start": "02:00",
+      "end": "04:00",
+      "billing": "SUBSUELO w/ SURPRISE GUESTS",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "14:00",
+      "end": "17:00",
+      "billing": "Casual Entertainment",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "VITO FUN",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "MADRE GUIA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "20:00",
+      "end": "20:15",
+      "billing": "Lichen White",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "20:15",
+      "end": "20:30",
+      "billing": "Femme Brulee",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "20:30",
+      "end": "21:00",
+      "billing": "Cirque Lunaire",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "AHFEMME",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Unicorn Palace Variety Show",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "GHOSTMiLK",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "PRINCE XZIST",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Unicorn Palace Variety Show",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 3,
+      "stage": "Unicorn Palace",
+      "start": "02:30",
+      "end": "03:00",
+      "billing": "DJ Playlist",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "11:00",
+      "end": "12:15",
+      "billing": "Psychedelic State of the Union",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "The Difference Between a Lightning Bug and Lightning: Creating Social Change at Scale",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "13:45",
+      "end": "15:00",
+      "billing": "Indigenous Cultural Revival In the Amazon",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Womb Wellness",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "16:15",
+      "end": "17:30",
+      "billing": "Emergence of Venus",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "17:45",
+      "end": "19:00",
+      "billing": "Revolution of Wealth In the Age of Aquarius",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "19:15",
+      "end": "20:15",
+      "billing": "Sunset Ceremony @ the Fire",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "20:15",
+      "end": "21:20",
+      "billing": "SIMRIT",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "21:45",
+      "end": "22:45",
+      "billing": "Rites of Lightning Ritual Theater: Unveiling the Magdalene",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "22:45",
+      "end": "23:45",
+      "billing": "NII TEI",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "23:45",
+      "end": "01:00",
+      "billing": "29 PALMS",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "01:00",
+      "end": "02:15",
+      "billing": "WHOMADEWHO (hybrid DJ)",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Beacon",
+      "start": "02:15",
+      "end": "03:55",
+      "billing": "SG Lewis (dj set)",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Clown Heart",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "13:45",
+      "end": "15:00",
+      "billing": "Cultivating Intimacy and Emotional Maturity",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "15:15",
+      "end": "16:15",
+      "billing": "Ceremonial Song Workshop",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "16:30",
+      "end": "17:30",
+      "billing": "Cacao and the Laws of Nature",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "17:45",
+      "end": "19:00",
+      "billing": "Human Connection on the Dancefloor",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "21:15",
+      "end": "22:45",
+      "billing": "ELIJAH BADUA (dj set)",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "22:45",
+      "end": "00:00",
+      "billing": "KIERAN BEHAN",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "00:00",
+      "end": "01:15",
+      "billing": "TIMO GRANZOTTI",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "01:15",
+      "end": "02:30",
+      "billing": "LITTLE DINOSAUR",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Crossroads",
+      "start": "02:30",
+      "end": "04:00",
+      "billing": "SWEET ANOMALY",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Memory Palace",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Magic Hands: American Sign Language Workshop",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Memory Palace",
+      "start": "12:15",
+      "end": "13:15",
+      "billing": "Inner Space Exploration Meditation",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Memory Palace",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "Solving Mystery Gut Issues",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Memory Palace",
+      "start": "14:45",
+      "end": "15:45",
+      "billing": "Facial Gua Sha With Wildling Beauty",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Memory Palace",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Self Seduction : The Path Back to Self-Love",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Memory Palace",
+      "start": "17:15",
+      "end": "18:15",
+      "billing": "Embodied Information BDSM Negotiation",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Memory Palace",
+      "start": "22:00",
+      "end": "00:00",
+      "billing": "KRIKOR ANDONIAN",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Memory Palace",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "LUKE MANDALA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Oracle Cauldron",
+      "start": "11:30",
+      "end": "12:00",
+      "billing": "Tea with August",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Oracle Cauldron",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Ancient Future: Rewriting our Destiny in the Beauty Way",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Oracle Cauldron",
+      "start": "13:30",
+      "end": "14:45",
+      "billing": "Technology of Prayer",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Oracle Cauldron",
+      "start": "15:00",
+      "end": "16:15",
+      "billing": "Connection with Mother Earth Through Harvesting and Foraging",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Oracle Cauldron",
+      "start": "16:30",
+      "end": "18:00",
+      "billing": "The Sacred Path of Plant Medicines",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Oracle Cauldron",
+      "start": "21:00",
+      "end": "22:30",
+      "billing": "Community Evening Ritual",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Fire Adapted Communities: Building a Wildfire Resilient Future",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "12:15",
+      "end": "13:30",
+      "billing": "Protecting Native Elders and Biulding Capacity to Meet Furture Challenges with IndigeHub",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Co-Evolving with Plants: How Biological Communities Shape One Another",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "15:15",
+      "end": "16:30",
+      "billing": "Global Cooling via Ecological Intelligence",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "16:45",
+      "end": "18:00",
+      "billing": "Mushrooms as Medicine",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Chai Demystified",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Regenerative Soil Practices & Juice",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Green Keto: Bye Bye Brain Fog & Sugar Cravings",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Praise Cheezus! Elevated Nut Cheese",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Learning Kitchen",
+      "start": "18:00",
+      "end": "19:30",
+      "billing": "Incredible Food, Impossible Conditions",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "08:30",
+      "end": "09:45",
+      "billing": "Bhakti Vinyasa",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Deep Exhale - A Yoga Dance Experience",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "11:45",
+      "end": "13:00",
+      "billing": "Kundalini: Total System Recharge",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "13:15",
+      "end": "14:45",
+      "billing": "Messy Asana: Unperfecting Your Flow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "15:00",
+      "end": "16:30",
+      "billing": "Ignite Abundance - Lakshmi Yoga Flow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "16:45",
+      "end": "18:15",
+      "billing": "AfroBeat Yoga Flow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Sol",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Somatic Ecstatic Dance",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Luna Yoga",
+      "start": "08:00",
+      "end": "09:00",
+      "billing": "Meditation for Resilience and Compassion",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Luna Yoga",
+      "start": "09:15",
+      "end": "10:45",
+      "billing": "Awaken Vinyasa Soulflow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Luna Yoga",
+      "start": "11:00",
+      "end": "12:15",
+      "billing": "Regenerative Vinyasa Flow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Luna Yoga",
+      "start": "12:30",
+      "end": "14:00",
+      "billing": "Juicy Hips & Shoulders",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Luna Yoga",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "Partner Yoga",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Luna Yoga",
+      "start": "15:00",
+      "end": "16:30",
+      "billing": "Body Awake Kundalini",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Luna Yoga",
+      "start": "17:00",
+      "end": "18:15",
+      "billing": "FreeYourStyle - Guided Movement Exploration",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Luna Yoga",
+      "start": "19:05",
+      "end": "20:20",
+      "billing": "Mindful Flow & Breath with Live Music",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Meditation",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Meditative Movement and Experience in Bliss",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Meditation",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "Meditation for All",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Meditation",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "BreathPlay",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Meditation",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Meditation of Self Inquiry",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Meditation",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Authentic Relating Skills & Games",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Fractal Calligraphy: Intro to Calligraphy",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Weaving with Intention: Circular Loom and Weave Creating",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Body of Canvas Body Painting",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Watercolor Fundamentals & Experimental Watercolor Painting",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Digital Visualizations of the Spirit Animal",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Artclave",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Make Your Own Pasties",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Playa Relampago",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Book Club Meeting: Nereida",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Playa Relampago",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Queen Nyanza",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Playa Relampago",
+      "start": "19:00",
+      "end": "20:55",
+      "billing": "NNEOMA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Playa Relampago",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Salsa",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Playa Relampago",
+      "start": "22:30",
+      "end": "23:30",
+      "billing": "Bachata",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Playa Relampago",
+      "start": "00:00",
+      "end": "01:55",
+      "billing": "SUBSUELO",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Playa Relampago",
+      "start": "02:00",
+      "end": "04:00",
+      "billing": "BLAQ PAGES",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "14:00",
+      "end": "17:00",
+      "billing": "Casual Entertainment",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "17:00",
+      "end": "18:15",
+      "billing": "SURPRISE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "18:00",
+      "end": "19:05",
+      "billing": "Regularassdude",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "19:00",
+      "end": "19:45",
+      "billing": "Steers & Queers",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "19:45",
+      "end": "20:30",
+      "billing": "HYJINX",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "20:30",
+      "end": "21:30",
+      "billing": "Fuzzwald & The Rabbit",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "21:30",
+      "end": "22:00",
+      "billing": "Cirque Lunaire",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Unicorn Palace Variety Show",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "AHFEMME",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "LAURA LOW/LOW DIVISION",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Unicorn Palace Variety Show",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 4,
+      "stage": "Unicorn Palace",
+      "start": "02:30",
+      "end": "03:00",
+      "billing": "DJ Playlist",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "LIGHTCODE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "12:00",
+      "end": "13:45",
+      "billing": "Activating Your Magnetism",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "ERA presents: Weaving A Resilient Future Panel",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "15:15",
+      "end": "16:20",
+      "billing": "Psychedelics in Aftica: The Untold Story",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "16:30",
+      "end": "17:25",
+      "billing": "Hip Hop Culture & White Accountability",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "17:45",
+      "end": "19:00",
+      "billing": "Critical Musings from the Black Underground",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "19:15",
+      "end": "20:15",
+      "billing": "Sunset Ceremony @ the Fire",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "20:15",
+      "end": "21:00",
+      "billing": "SIIKA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "21:15",
+      "end": "22:30",
+      "billing": "AYLA NEREO",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "22:45",
+      "end": "00:00",
+      "billing": "YEMANJO",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "00:00",
+      "end": "01:15",
+      "billing": "ITAI (live)",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "01:15",
+      "end": "02:30",
+      "billing": "CHRISTIAN LÖFFLER",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Beacon",
+      "start": "02:30",
+      "end": "04:00",
+      "billing": "PARRA FOR CUVA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "11:45",
+      "end": "13:00",
+      "billing": "Sound Healing",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "13:30",
+      "end": "14:15",
+      "billing": "Thrive Choir",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "14:30",
+      "end": "15:45",
+      "billing": "Groove Sermon",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Astrological New Moon Findings & Group Ritual",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "17:45",
+      "end": "19:00",
+      "billing": "Transform Self-Fulfilling Prophecies Into Love",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "20:15",
+      "end": "21:45",
+      "billing": "SIMRIT SELECTS VINTAGE ROOTS",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "21:45",
+      "end": "23:00",
+      "billing": "DJ SHOW PONY",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "LIZZY JEFF",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "KOOZE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Crossroads",
+      "start": "01:30",
+      "end": "04:00",
+      "billing": "ALI FARAHANI b2b PATRIK KHACH",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Memory Palace",
+      "start": "10:45",
+      "end": "12:15",
+      "billing": "High Tech Medicines & Healing Long Term Relationships",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Memory Palace",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Healing the Polarization Divide: A Panel",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Memory Palace",
+      "start": "13:45",
+      "end": "14:45",
+      "billing": "No Means No - How to (Not) Talk to Cops",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Memory Palace",
+      "start": "15:00",
+      "end": "16:15",
+      "billing": "Old Drugs, New Tricks: Imagining a Post Prohibition World",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Memory Palace",
+      "start": "16:30",
+      "end": "17:45",
+      "billing": "Cryptocurrency: The Ownership Economy",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Memory Palace",
+      "start": "22:00",
+      "end": "00:00",
+      "billing": "JOEY GREINER",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Memory Palace",
+      "start": "00:00",
+      "end": "01:25",
+      "billing": "JAH SUN",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Oracle Cauldron",
+      "start": "11:30",
+      "end": "12:00",
+      "billing": "Tea with August",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Oracle Cauldron",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Elemental Expression",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Oracle Cauldron",
+      "start": "13:30",
+      "end": "14:45",
+      "billing": "A History of Witches",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Oracle Cauldron",
+      "start": "15:00",
+      "end": "16:15",
+      "billing": "Potions and Practices to Expand Our Electromagnetic Field",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Oracle Cauldron",
+      "start": "16:30",
+      "end": "18:00",
+      "billing": "Fundamentals of Tarot",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Oracle Cauldron",
+      "start": "21:00",
+      "end": "22:30",
+      "billing": "Community Evening Ritual",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "You Are A Mushroom Having A Human Experience",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Indigenous Wisdom & Regenerative Water Systems",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "ERA Presents: Weaving A Resilient Future - A Panel Discussion",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "15:15",
+      "end": "16:30",
+      "billing": "Compost: The Path to Fertile Soil",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "E.R.A.: Ecological Renewal Alliance",
+      "start": "17:30",
+      "end": "19:15",
+      "billing": "SunTea Sessions: An Afrobeat Experience",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Superfood Pancake Party with Living Prana!",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Sensuous Raw Chocolate Aphrodisiacs",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Fun with Fermentation",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Plant Based Tuna Salad Party",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Learning Kitchen",
+      "start": "18:00",
+      "end": "19:30",
+      "billing": "How to Create & Celebrate Regeneratively, with Mead",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "08:30",
+      "end": "09:45",
+      "billing": "Sukkha Yoga: Cultivating Ease & Good Space",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "10:00",
+      "end": "11:45",
+      "billing": "Acroyoga: Therapeutic Flying Flow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "12:00",
+      "end": "14:00",
+      "billing": "Ecstatic Dance",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "14:15",
+      "end": "15:30",
+      "billing": "Hoop to HEAL",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "15:45",
+      "end": "17:00",
+      "billing": "The Serpent Embodied: Fusion Belly Dance / Divine Feminine",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "17:15",
+      "end": "18:30",
+      "billing": "Spiral Flow from the Seed",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Sol",
+      "start": "18:45",
+      "end": "20:00",
+      "billing": "Mystic Sunset Journey: A Sonic Kundalini Experience",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Luna Yoga",
+      "start": "08:00",
+      "end": "08:55",
+      "billing": "Morning Cup of Flow",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Luna Yoga",
+      "start": "09:15",
+      "end": "10:45",
+      "billing": "Healing the Heart Bhakti Yoga",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Luna Yoga",
+      "start": "11:00",
+      "end": "12:15",
+      "billing": "Chakra Rituals",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Luna Yoga",
+      "start": "12:30",
+      "end": "14:00",
+      "billing": "Embody Resilience",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Luna Yoga",
+      "start": "14:15",
+      "end": "15:15",
+      "billing": "Yoga as a Path of Enlightenment & Service",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Luna Yoga",
+      "start": "15:30",
+      "end": "16:45",
+      "billing": "Love + Yin",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Luna Yoga",
+      "start": "17:00",
+      "end": "18:15",
+      "billing": "Bhakti Nidra & Sound Healing",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Luna Yoga",
+      "start": "18:25",
+      "end": "20:00",
+      "billing": "Buti Yoga",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Meditation",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Sunday Morning Refresh with Branayama & Meditation",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Meditation",
+      "start": "10:30",
+      "end": "11:30",
+      "billing": "See it, Breathe it, Bee it",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Meditation",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Jedi Mind Training: Utilizing The Force in the Quantum Field",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Meditation",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Surrendering Into the Spaciousness Within",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Artclave",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Finding Your Way w/ Crochet",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Artclave",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Hoop Dreams Hoop Earing Design",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Artclave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Spiral Into Sacred Geometry: Learn, Design, Create!",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Artclave",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Renaissance Red Slushy Portraits: A Portrait Mix Media Painting Class",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Playa Relampago",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Queen Nyanza",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Playa Relampago",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Word54",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Playa Relampago",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "ZURI ADIA",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Playa Relampago",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Afrobeats",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Playa Relampago",
+      "start": "22:30",
+      "end": "23:30",
+      "billing": "Dancehall",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Playa Relampago",
+      "start": "00:00",
+      "end": "02:00",
+      "billing": "BLAQ PAGES",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Playa Relampago",
+      "start": "02:00",
+      "end": "04:00",
+      "billing": "Nneoma",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "MUZI",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "MAYARI",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "19:00",
+      "end": "20:30",
+      "billing": "RADIATELOVE x DROPYOURILLUSION",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "20:30",
+      "end": "22:00",
+      "billing": "Vourteque",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Unicorn Palace Variety Show",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "NAUGHTY PRINCESS",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "00:30",
+      "end": "01:30",
+      "billing": "DOS BOIZ",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Unicorn Palace Variety Show",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 5,
+      "stage": "Unicorn Palace",
+      "start": "02:30",
+      "end": "03:00",
+      "billing": "DJ Playlist",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Beacon",
+      "start": "18:30",
+      "end": "19:00",
+      "billing": "Opening Ceremony",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Beacon",
+      "start": "20:15",
+      "end": "21:15",
+      "billing": "Encountering UFOs & Cosmic Cultures",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Beacon",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "SHAWNI",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Beacon",
+      "start": "22:30",
+      "end": "23:45",
+      "billing": "YOHM",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Beacon",
+      "start": "23:45",
+      "end": "01:15",
+      "billing": "O S O",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Beacon",
+      "start": "01:15",
+      "end": "02:45",
+      "billing": "SWEET ANOMALY",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Beacon",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "EL SUCHI",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Movement, Animation, Isolation, & Funkyness",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "14:15",
+      "end": "15:45",
+      "billing": "Psychedelic JEDI Training",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "16:15",
+      "end": "18:15",
+      "billing": "Tantric Force: An Ecstatic Kundalini Journey",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "LiB Opening Ceremony",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "20:15",
+      "end": "21:30",
+      "billing": "80s Aerobic Dance Party",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "21:30",
+      "end": "22:00",
+      "billing": "Ash",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "22:15",
+      "end": "22:45",
+      "billing": "THE DELLA KIT & FRIENDS",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "RASU YAWANAWA & FRIENDS",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "FREE CREATURES",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "01:30",
+      "end": "02:45",
+      "billing": "ANDREASONE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Crossroads",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "PHARROH & DELPHI",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Memory Palace",
+      "start": "15:30",
+      "end": "16:30",
+      "billing": "How to Save a Life: Exploring Our Endorphins",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Memory Palace",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Moving Towards a Rational Drug Policy",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Oracle Cauldron",
+      "start": "11:30",
+      "end": "12:00",
+      "billing": "Tea with August",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Oracle Cauldron",
+      "start": "14:00",
+      "end": "16:15",
+      "billing": "Doorway into Oracle Arts w/ the Oracle Divination Board",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Oracle Cauldron",
+      "start": "16:30",
+      "end": "18:00",
+      "billing": "Queering the Liminal",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Oracle Cauldron",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Community Evening Ritual",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Cacao: Honoring the Roots",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Open Wide: Sensual Awakening of Tasting, Smelling, Licking, Sucking",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Sacred Wildcrafting",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Sexy Summer Salads",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Learning Kitchen",
+      "start": "18:00",
+      "end": "19:30",
+      "billing": "GooDDeeds Presents: SweetDeeds Camping Confections",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "09:00",
+      "end": "10:15",
+      "billing": "I Am a Force of Nature",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "10:30",
+      "end": "11:45",
+      "billing": "Reset Your Nervous System",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Power + Joy",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "13:30",
+      "end": "14:45",
+      "billing": "ACROYOGA101: From Fear to Flying FUN!",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "15:00",
+      "end": "16:15",
+      "billing": "Buti Yoga",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "16:30",
+      "end": "17:45",
+      "billing": "Yin-Thai Massage",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "18:00",
+      "end": "19:15",
+      "billing": "Embodying Yoga as Liberation",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Prana Flow Soul Session: Circulation of the Heart",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Sol",
+      "start": "20:45",
+      "end": "23:45",
+      "billing": "Ecstatic Dance",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Luna Yoga",
+      "start": "15:30",
+      "end": "16:45",
+      "billing": "Rest & Reconnect: A Restorative Practice",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Luna Yoga",
+      "start": "17:00",
+      "end": "18:15",
+      "billing": "Unfucked Yoga: Come Get Yourself Right",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Luna Yoga",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Hoop Alive",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Meditation",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Meditation for Parens",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Meditation",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Jedi Mind Training: Cultivating The Force",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Meditation",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Meditations for Feminine Magnetism",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Artclave",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Life Curation: Designing Your Daily Routine",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Artclave",
+      "start": "14:30",
+      "end": "15:30",
+      "billing": "Creative Notebook Binding",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Artclave",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Stitched in Dreams: Hand Embroidery",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Artclave",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Freedom Through Rope Bondage",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Playa Relampago",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Mind Body Espiritu",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Playa Relampago",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "Subsuelo",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Playa Relampago",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Dance Class: Salsa",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Playa Relampago",
+      "start": "22:30",
+      "end": "23:30",
+      "billing": "Dance Class: Bachata",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Playa Relampago",
+      "start": "00:00",
+      "end": "02:00",
+      "billing": "Madre Guia",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Playa Relampago",
+      "start": "02:00",
+      "end": "04:00",
+      "billing": "Zuri Adia",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "14:00",
+      "end": "17:00",
+      "billing": "Workshop & Presentations",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Surprise",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Tommy Hyjinx",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "NUNYA x Feral Williams x Regularassdude",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "AHFEMME",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "21:00",
+      "end": "21:15",
+      "billing": "Live Laugh Ladder",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "21:15",
+      "end": "21:30",
+      "billing": "Lichen White",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "21:30",
+      "end": "22:00",
+      "billing": "Cirque Lunaire",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Unicorn Palace Variety Show",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "BrittanyFromEarlier (dj set)",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "Vito Fun",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Unicorn Palace",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 2,
+      "stage": "Unicorn Palace",
+      "start": "02:30",
+      "end": "03:00",
+      "billing": "DJ Playlist",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Crossroads",
+      "start": "20:30",
+      "end": "23:00",
+      "billing": "MAYA TZ'UTUJIL CACAO CEREMONY",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Crossroads",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "JOEY GREINER",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Crossroads",
+      "start": "00:45",
+      "end": "01:45",
+      "billing": "RUBY CHASE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Crossroads",
+      "start": "01:45",
+      "end": "02:45",
+      "billing": "MUSICA NEBULOSA SOUND HEALING",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Yoga Sol",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "OPENING DANCE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Yoga Sol",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "LIVE: ECSTATIC JOYRIDE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Yoga Sol",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "ECSTATIC ALCHEMY DANCE",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Unicorn Palace",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "LIB is Actually Happening Kick Off",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Unicorn Palace",
+      "start": "20:00",
+      "end": "20:20",
+      "billing": "Weekend Start on Wednesdays Extravaganza",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Unicorn Palace",
+      "start": "21:00",
+      "end": "21:15",
+      "billing": "Unicorn Palace 2022 Soft Opening",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    },
+    {
+      "day": 1,
+      "stage": "Unicorn Palace",
+      "start": "22:00",
+      "end": "22:15",
+      "billing": "Pre-Party After Party",
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    }
+  ],
   "verified": {
-    "billings": 70,
-    "inSourceText": true
+    "billings": 209,
+    "inSourceText": true,
+    "sets": 221
   },
   "stageOrder": [
     "Lightning",
     "Thunder",
-    "Woogie"
+    "Woogie",
+    "Grand Artique",
+    "The Stacks",
+    "The Junkyard",
+    "LIBEACH"
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "The Stacks",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "SURPRISE GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "The Stacks",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "SURPRISE GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "The Stacks",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "SURPRISE GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "The Stacks",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "SURPRISE GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 5,
+      "stage": "The Stacks",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "SURPRISE GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 2,
+      "stage": "The Stacks",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "SURPRISE GUEST",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

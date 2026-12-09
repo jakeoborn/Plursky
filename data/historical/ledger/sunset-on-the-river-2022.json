@@ -1,25 +1,28 @@
 {
   "id": "sunset-on-the-river-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/sunset-music-festival-2022",
-    "title": "Sunset Music Festival 2022 Lineup - May 27 - 29, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sunsetmusicfestival2022/",
+    "title": "Sunset Music Festival 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-05-17",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "a9b289f04db6607c2195ab9f80a5b5eb9f97dfdafce9a241743005013231ae0f",
-    "bytes": 1794
+    "sha256": "49e26a61a81f710f8061e2d4cf4f9a6e090467659f34fe748f493c40fb978f9e",
+    "bytes": 5167
   },
   "printed": {
-    "days": {
-      "1": "May 27, 2022",
-      "2": "May 28, 2022",
-      "3": "May 29, 2022"
-    }
+    "title": "Sunset Music Festival 2022",
+    "days": [
+      "Friday 27th May",
+      "Saturday 28th May",
+      "Sunday 29th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +33,17 @@
     "evidence": "https://edmtilt.com/sunset-music-festival-2022-shines-bright-festival-review/",
     "published": "2022-06-06"
   },
-  "note": "JamBase's festival listing page, which prints the daily lineup; no publication date. Galo is listed on both Saturday and Sunday, as printed.",
+  "note": "83 sets on 4 stages (Sunset Stage, Eclipse Stage, Horizon Stage, Cooldown Tent) over all three days Fri 27 (29), Sat 28 (30), Sun 29 May (24), Raymond James Stadium North Lot, Tampa. Edit date 2022-05-17, ten days before the festival (official set times were released about 2022-05-16), so later changes are missing; the only 2022 version found. Sunday ends earlier (22:00). Many sets are printed several to a line in the raw text.",
   "verified": {
-    "billings": 83,
-    "inSourceText": true
+    "billings": 82,
+    "inSourceText": true,
+    "sets": 83
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Sunset Stage",
+    "Eclipse Stage",
+    "Horizon Stage",
+    "Cooldown Tent"
+  ],
   "dropped": []
 }

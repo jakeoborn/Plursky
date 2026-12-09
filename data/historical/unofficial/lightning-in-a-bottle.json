@@ -253,8 +253,7 @@
     "year": 2022,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-05-25",
@@ -275,12 +274,25 @@
       [
         "2022-05-29",
         "Sunday"
-      ],
-      [
-        "2022-05-30",
-        "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Memory Palace",
+        "Oracle Cauldron",
+        "E.R.A.: Ecological Renewal Alliance",
+        "Learning Kitchen",
+        "Yoga Sol",
+        "Luna Yoga",
+        "Meditation",
+        "Artclave",
+        "Unicorn Palace",
+        "Beacon",
+        "Crossroads",
+        "Playa Relampago"
+      ],
+      "why": "These rows are talks, workshops, classes, ceremonies and yoga, or programme stages where those outnumber the music, not the festival's billed music stages."
+    }
   },
   "lightning-in-a-bottle-2023": {
     "festivalId": "lightning-in-a-bottle",

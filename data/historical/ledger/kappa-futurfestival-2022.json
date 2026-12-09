@@ -1,25 +1,24 @@
 {
   "id": "kappa-futurfestival-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "billboard.it",
-    "url": "https://billboard.it/eventi/kappa-futurfestival-line-up-definitiva/2022/03/0885331/",
-    "title": "Kappa FuturFestival, annunciata la line up definitiva",
-    "publisher": "Billboard Italia",
-    "published": "2022-03-08",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tuttomoltofestival.com",
+    "url": "https://www.tuttomoltofestival.com/it_IT/48722/kappa-futur-festival-2022-torino",
+    "title": "Kappa FuturFestival 2022 | Torino",
+    "publisher": "Tuttomoltofestival (tuttomoltofestival.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0aa5dab15fbbd42e9647a4ee1e63b64bca447d8a32a152a5067534232a728e19",
-    "bytes": 3386
+    "sha256": "9af133dbc7b73eff73edecebb5d39852079183877b7f3948c5a005c128bf3484",
+    "bytes": 12657
   },
   "printed": {
     "days": {
-      "1": "Venerdì 1 luglio",
-      "2": "Sabato 2 luglio",
-      "3": "Domenica 3 luglio"
+      "1": "ven 01 lug 2022",
+      "2": "sab 02 lug 2022",
+      "3": "dom 03 lug 2022"
     }
   },
   "datesFrom": {
@@ -31,11 +30,17 @@
     "evidence": "https://www.ansa.it/piemonte/notizie/2022/07/04/kappa-futurfestival-85.000-persone-a-torino-da-105-nazioni_e333ca2d-3cb3-4032-8f9a-b1a2a8758243.html",
     "published": "2022-07-04"
   },
-  "note": "Billboard Italia article printing the final lineup split by day, as announced on 8 March 2022; later changes are not shown. No stages printed. Names the article joins with \" I \" (e.g. Camelphat I Craig Richards) and the acts of the Nyege Nyege showcase are listed separately.",
+  "note": "Start times only (end blank). 93 rows on 4 stages (FUTUR STAGE 26, JÄGER STAGE 24, LATZ STAGE 23, DORA STAGE 20); ven 01 (30), sab 02 (32), dom 03 lug (31). Where the page prints two times for one act ('16:00 22:00', a solo set then a closing b2b) there is one row per time: Craig Richards, Sonja Moonear, Ricardo Villalobos (Latz, Sat), Carl Cox and Joseph Capriati (Futur, Sun). Untimed Cybotron, Pawsa and Anotr listed on Futur Sunday are skipped (Pawsa and Anotr have timed Latz sets). The Thu 30 giu opening party at Centralino Club is outside the dates and not included. No Clashfinder or Humble page exists; the official timetable was app-only.",
   "verified": {
-    "billings": 61,
-    "inSourceText": true
+    "billings": 84,
+    "inSourceText": true,
+    "sets": 93
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "FUTUR STAGE",
+    "JÄGER STAGE",
+    "LATZ STAGE",
+    "DORA STAGE"
+  ],
   "dropped": []
 }

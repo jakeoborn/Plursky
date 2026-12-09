@@ -1,23 +1,23 @@
 {
   "id": "dreamstate-socal-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/dreamstate-socal-2022",
-    "title": "Dreamstate SoCal 2022 Lineup - Nov 18 - 19, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/dreamstate-socal-2022",
+    "title": "Dreamstate SoCal 2022 Set Times & Lineup — November 18 - 19, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b2a90cf2b0cb4eb1b1b45a627b0955f40ac47b4b71f3a3143e0e2f1d94a1a024",
-    "bytes": 1569
+    "sha256": "b01636d2cf8c1d6d902c7b556d8b8d206c2d3a8eca55946373e7b60d6c2a08a8",
+    "bytes": 39265
   },
   "printed": {
     "days": {
-      "1": "Nov 18, 2022",
-      "2": "Nov 19, 2022"
+      "1": "Friday, November 18",
+      "2": "Saturday, November 19"
     }
   },
   "datesFrom": {
@@ -29,11 +29,17 @@
     "evidence": "https://web.archive.org/web/20230128133638/https://socal.dreamstateusa.com/lineup/",
     "published": "2023-01-28"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "66 sets on 4 stages (The Dream, The Sequence, The Vision, The Void), Fri 18 (33) and Sat 19 Nov (33), start and end times, 5pm to 2am; sets after midnight kept on the night they belong to. Rows parsed from the page's list section ('Dreamstate SoCal 2022 set times · 66 sets · 4 stages', page updated Sep 16, 2026). No Dreamstate SoCal 2022 Clashfinder found. The site redirected to ?day=2022-11-18; url recorded without it.",
   "verified": {
-    "billings": 68,
-    "inSourceText": true
+    "billings": 66,
+    "inSourceText": true,
+    "sets": 66
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "The Dream",
+    "The Sequence",
+    "The Vision",
+    "The Void"
+  ],
   "dropped": []
 }

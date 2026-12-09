@@ -1,25 +1,24 @@
 {
   "id": "lollapalooza-argentina-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "tycsports.com",
-    "url": "https://www.tycsports.com/interes-general/lollapalooza-argentina-2022-la-grilla-completa-y-horarios-id419910.html",
-    "title": "Lollapalooza Argentina 2022: grilla completa, horarios y quiénes cantan",
-    "publisher": "TyC Sports",
-    "published": "2022-03-20",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-argentina-2022",
+    "title": "Lollapalooza Argentina 2022 Set Times & Lineup — March 18 - 20, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c49894ce1c214646be2ff3356d59255a0f1882caf6ef3d3b6bc628a4f9f75b00",
-    "bytes": 3992
+    "sha256": "a882c57fba85f8b63cf51052606a75f05ffe583464ebb014312eb7501402e88d",
+    "bytes": 38691
   },
   "printed": {
     "days": {
-      "1": "viernes 18",
-      "2": "sábado 19",
-      "3": "domingo 20"
+      "1": "Friday, March 18",
+      "2": "Saturday, March 19",
+      "3": "Sunday, March 20"
     }
   },
   "datesFrom": {
@@ -31,16 +30,147 @@
     "evidence": "https://www.infobae.com/teleshow/2022/03/21/lollapalooza-argentina-2022-finalizo-con-exito-mas-de-300-mil-personas-disfrutaron-del-festival/",
     "published": "2022-03-21"
   },
-  "note": "TyC Sports' day-by-day grid by stage as updated on the festival's last day, 20 March 2022 (set times not kept), with Two Feet in place of King Gizzard & the Lizard Wizard; the article prints Perry's both with a curly and an acute apostrophe, kept here as one stage.",
+  "note": "107 sets on 5 stages (Flow, Samsung, Alternative, Perry's, Kidzapalooza with 16 sets); Fri 18 (38), Sat 19 (35), Sun 20 Mar (34). Reflects final changes (Alesso for C. Tangana, Jhay Cortez for Jane's Addiction). Rows from the list section ('Lollapalooza Argentina 2022 set times · 107 sets · 5 stages', updated Oct 29, 2026). No Clashfinder found; a La Nueva press list (3 Mar, 93 sets on 4 stages, a Foo Fighters time typo) is older and smaller.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "DJ Monti",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Les Ivans",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Rudy Guemes",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Aguafiestas",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Los Raviolis",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "18:00",
+      "end": "18:45",
+      "billing": "Nilocos",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "DJ Uopa Nachi",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Mundo Arlequín",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Rock N' Learn",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Pequeño Pez",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "DJ Sista V",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Laberinto Masticable",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Rock Sin Frenos",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Mecache Rock",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Panceta y los Papafritas",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza",
+      "start": "18:00",
+      "end": "18:45",
+      "billing": "Koufequin",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    }
+  ],
   "verified": {
     "billings": 91,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 91
   },
   "stageOrder": [
-    "Escenario 1",
-    "Escenario 2",
-    "Escenario Alternative",
-    "Escenario Perry’s"
+    "Flow",
+    "Samsung",
+    "Alternative",
+    "Perry's"
   ],
   "dropped": []
 }

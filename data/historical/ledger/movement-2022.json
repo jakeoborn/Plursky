@@ -1,26 +1,28 @@
 {
   "id": "movement-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "metrotimes.com",
-    "url": "https://www.metrotimes.com/music-2/detroits-movement-festival-announces-2022-set-times-30033154/",
-    "title": "Detroit’s Movement festival announces 2022 set times",
-    "publisher": "Detroit Metro Times",
-    "published": "2022-05-12",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/movement2022official/",
+    "title": "Movement 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-05-20",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "27ad6a37845b13204659fac2452e42ff8c99874721931671f253b2033b8b996b",
-    "bytes": 6004
+    "sha256": "6667ea47691325ab16ad1202b764cc2220ff5f9e14a59708dd4e53b6fa627685",
+    "bytes": 6300
   },
   "printed": {
-    "days": {
-      "1": "Saturday, May 28",
-      "2": "Sunday, May 29",
-      "3": "Monday, May 30"
-    }
+    "title": "Movement 2022",
+    "days": [
+      "Saturday 28th May",
+      "Sunday 29th May",
+      "Monday 30th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,10 +33,11 @@
     "evidence": "https://www.metrotimes.com/music-2/everyone-we-saw-partying-at-the-return-of-movement-music-festival-at-detroits-hart-plaza-in-2022-30189385/",
     "published": "2022-05-31"
   },
-  "note": "The final lineup by day and stage as published on 12 May 2022, after Skrillex withdrew and GRiZ was added; later changes are not shown. The article prints set times, which are not used; showcase titles are left out.",
+  "note": "103 sets on 6 stages (Movement, Waterfront, Stargate, Underground, Pyramid, Detroit); Saturday 28th (37), Sunday 29th (35), Monday 30th May (31). Another version, movement2022 (113 sets, edit 2022-04-28, different stage names), looks like a pre-release mock, so the 'official' one is used.",
   "verified": {
-    "billings": 110,
-    "inSourceText": true
+    "billings": 103,
+    "inSourceText": true,
+    "sets": 103
   },
   "stageOrder": [
     "Movement Stage",
@@ -42,8 +45,7 @@
     "Stargate Stage",
     "Underground Stage",
     "Pyramid Stage",
-    "Detroit Stage presented by JARS",
-    "VIP Area Pop Up"
+    "Detroit Stage"
   ],
   "dropped": []
 }

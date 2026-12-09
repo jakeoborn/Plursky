@@ -1,26 +1,28 @@
 {
   "id": "world-club-dome-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "swp.de",
-    "url": "https://www.swp.de/panorama/big-city-beats-world-club-dome-wcd-2022-frankfurt-line-up-tickets-preise-64491923.html",
-    "title": "World Club Dome 2022 Frankfurt: Aftermovie, Timtable, Programm, Lineup, Tickets",
-    "publisher": "Südwest Presse (swp.de)",
-    "published": "2022-06-07",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "cbcf82edefd8f29ad15e545c5676b4ad4a6d91d03ade747215c0490cfc786f8e",
-    "bytes": 2497
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/wcd2022/",
+    "title": "World Club Dome 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-05-28",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "9351feb519e4483a65d1ec2dd52436a2ab9cc59ec15ffd06b96bc6a43f0692ff",
+    "bytes": 9213
   },
   "printed": {
-    "days": {
-      "1": "Freitag, 3.6.2022",
-      "2": "Samstag, 04.06.2022",
-      "3": "Sonntag, 05.06.2022"
-    }
+    "title": "World Club Dome 2022",
+    "days": [
+      "Friday 3rd June",
+      "Saturday 4th June",
+      "Sunday 5th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,13 +33,77 @@
     "evidence": "https://stagr.de/festivals/world-club-dome-2022-was-in-las-vegas-passiert-bleibt-in-frankfurt/",
     "published": "2022-06-06"
   },
-  "note": "A report published two days after the Las Vegas Edition that prints only the mainstage lineup for each day; the other stages (about 200 artists on 25 stages in all) are not shown.",
+  "note": "217 sets on 19 stage headings (Main Stage, Outdoor Stage, Pool Stage, Masquerade, Frankfurter Berg, Forrest Stage, Zombie Stage, Bedrud Live, Dixie Stage, VIP Floor and nine CMC club-takeover stages), Fri 3 (39), Sat 4 (88), Sun 5 Jun (90). Friday is a shorter day on 8 stages; CMC stages run only Sat or Sun. Edit date 2022-05-28 is six days before the festival; the only 2022 version found. Non-music rows to skip: Opening Show, Closing Show, CMC Mainstage Takeover (a block), Hyper Hyper (Dixie Stage 11:30-22:00 block), DJ-Contest Gewinner (placeholder). VIP Floor sets run past midnight.",
+  "spellings": {
+    "Dan le Blonde": "Dan Le Blonde"
+  },
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Main Stage",
+      "start": "17:35",
+      "end": "18:35",
+      "billing": "CMC Mainstage Takeover",
+      "why": "Opening and closing shows, an unnamed contest winner, a takeover slot and an all-day themed block, not billed sets by a named act."
+    },
+    {
+      "day": 1,
+      "stage": "Main Stage",
+      "start": "21:25",
+      "end": "21:45",
+      "billing": "Opening Show",
+      "why": "Opening and closing shows, an unnamed contest winner, a takeover slot and an all-day themed block, not billed sets by a named act."
+    },
+    {
+      "day": 2,
+      "stage": "CMC: We rave you Stage",
+      "start": "11:30",
+      "end": "13:00",
+      "billing": "DJ-Contest Gewinner",
+      "why": "Opening and closing shows, an unnamed contest winner, a takeover slot and an all-day themed block, not billed sets by a named act."
+    },
+    {
+      "day": 2,
+      "stage": "Dixie Stage",
+      "start": "11:30",
+      "end": "22:00",
+      "billing": "Hyper Hyper",
+      "why": "Opening and closing shows, an unnamed contest winner, a takeover slot and an all-day themed block, not billed sets by a named act."
+    },
+    {
+      "day": 3,
+      "stage": "Main Stage",
+      "start": "21:15",
+      "end": "21:30",
+      "billing": "Closing Show",
+      "why": "Opening and closing shows, an unnamed contest winner, a takeover slot and an all-day themed block, not billed sets by a named act."
+    }
+  ],
   "verified": {
-    "billings": 17,
-    "inSourceText": true
+    "billings": 206,
+    "inSourceText": true,
+    "sets": 212
   },
   "stageOrder": [
-    "Mainstage"
+    "Main Stage",
+    "Outdoor Stage",
+    "Pool Stage",
+    "Frankfurter Berg",
+    "Forrest Stage",
+    "Zombie Stage",
+    "Bedrud Live",
+    "VIP Floor",
+    "CMC: Global Stage",
+    "CMC: Panama Stage",
+    "CMC: Dorian Gray",
+    "CMC: We rave you Stage",
+    "Dixie Stage",
+    "Masquerade",
+    "CMC: Mausio & Friends",
+    "CMC: Hypercat",
+    "CMC: DJ Mag",
+    "CMC: Hip Hop Stage",
+    "CMC: Endless Music"
   ],
   "dropped": []
 }

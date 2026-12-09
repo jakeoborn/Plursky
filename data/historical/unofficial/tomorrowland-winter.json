@@ -43,7 +43,7 @@
     "year": 2022,
     "timezone": "Europe/Paris",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-03-19",
@@ -73,7 +73,14 @@
         "2022-03-25",
         "Friday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Glorious Winter Melodies",
+        "Surprise"
+      ],
+      "why": "Unbilled background music slots and an unnamed surprise slot, not billed sets by a named act."
+    }
   },
   "tomorrowland-winter-2023": {
     "festivalId": "tomorrowland-winter",

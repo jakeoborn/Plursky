@@ -1,25 +1,29 @@
 {
   "id": "parookaville-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
     "kind": "fan_timetable",
-    "site": "festivalviewer.com",
-    "url": "https://festivalviewer.com/parookaville/lineup/2022",
-    "title": "Line-Up 2022 — Parookaville · festivalviewer.com",
-    "publisher": "Festival Viewer (festivalviewer.com)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/pv2022/",
+    "title": "Parookaville 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-06-22",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "43f3acfbeee9f5e0a768e163aa3eef180ad424f2546a9c2c1bc478c32e166b3d",
-    "bytes": 40617
+    "sha256": "1a7f312e4a232fabc6f42d65717accac7186607969ae17780bbfb130a3855a9c",
+    "bytes": 10097
   },
   "printed": {
-    "days": {
-      "1": "22 July | Friday",
-      "2": "23 July | Saturday",
-      "3": "24 July | Sunday"
-    }
+    "title": "Parookaville 2022",
+    "days": [
+      "Friday 22nd Jul",
+      "Saturday 23rd Jul",
+      "Sunday 24th Jul",
+      "Thursday 21st Jul"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,22 +34,265 @@
     "evidence": "https://de.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Parookaville&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-09T22:31:31Z rev 272028857"
   },
-  "note": "Community-sourced festival database table of every set (stage, date, time); the site says its data may not be fully accurate. Times are not used. Sets after midnight are dated with the festival night they belong to. Pre-party and arrival-day sets outside the festival days, and non-music items (ceremonies, comedy, games, contests, fitness shows, surprise slots) are left out.",
+  "note": "253 sets on 10 stages (Mainstage, Bill`s Factory, Cloud Factory, Power Plant, Time Lab, Desert Valley Stage, Wacky Shack, Brainwash, Casa Bacardí, Penny DJ Tower). Edition days Fri 22 - Sun 24 Jul hold 229 (86/79/64). Also prints Thursday 21st Jul (24 sets on Desert Valley Stage, Casa Bacardí and Penny DJ Tower), the campers' warm-up day before the edition's dates. Edit date 2022-06-22 is a month before the festival (timetable published 2022-06-09), so later changes are missing; the only 2022 version found. Non-music rows to skip: Offizial Parookaville Ceremony, Blacklist Intro Show, Rave Aerobic, Koelnistkool Bier Olympics, Bingolinchen. Placeholder rows: 'suprise Act' (Mainstage Sunday), '999999999' is a real act. Some sets on one line in the raw text (e.g. Cloud Factory Saturday, Wacky Shack).",
+  "excluded": [
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Desert Valley Stage",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Brandon",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Desert Valley Stage",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Sandro Silva",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Desert Valley Stage",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "KEVU",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Desert Valley Stage",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Blasterjaxx",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Desert Valley Stage",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "W&W",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Desert Valley Stage",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Ben Nicky pres. Xtreme",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Desert Valley Stage",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "AXMO",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Casa Bacardí",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Blinders",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Casa Bacardí",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Phil Fulder",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Casa Bacardí",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "HUGEL",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Casa Bacardí",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "Dark Chanell",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Casa Bacardí",
+      "start": "22:30",
+      "end": "00:00",
+      "billing": "AKA AKA",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Dominik Koislmeyer",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Max Bering",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Markt Bale",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Tiefblau",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Oliver Magenta",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "FRDY",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Jan-Christian Zeller",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Lovra",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "David Puentez",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "le Shuuk",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Moksi",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 21st Jul",
+      "stage": "Penny DJ Tower",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Lost Identity",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": 1,
+      "stage": "Cloud Factory",
+      "start": "16:45",
+      "end": "17:00",
+      "billing": "Blacklist Intro Show",
+      "why": "Ceremonies, games, an aerobics class and an unnamed surprise slot, not billed music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Brainwash",
+      "start": "16:30",
+      "end": "17:00",
+      "billing": "Rave Aerobic",
+      "why": "Ceremonies, games, an aerobics class and an unnamed surprise slot, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Mainstage",
+      "start": "00:30",
+      "end": "00:45",
+      "billing": "Offizial Parookaville Ceremony",
+      "why": "Ceremonies, games, an aerobics class and an unnamed surprise slot, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Brainwash",
+      "start": "15:00",
+      "end": "16:30",
+      "billing": "Koelnistkool Bier Olympics",
+      "why": "Ceremonies, games, an aerobics class and an unnamed surprise slot, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Mainstage",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "suprise Act",
+      "why": "Ceremonies, games, an aerobics class and an unnamed surprise slot, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Brainwash",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Bingolinchen",
+      "why": "Ceremonies, games, an aerobics class and an unnamed surprise slot, not billed music sets."
+    }
+  ],
   "verified": {
-    "billings": 215,
-    "inSourceText": true
+    "billings": 216,
+    "inSourceText": true,
+    "sets": 223
   },
   "stageOrder": [
-    "Bill's Factory",
-    "Brainwash",
-    "Casa Bacardi",
-    "Cloud Factory",
-    "Desert Valley Stage",
     "Mainstage",
-    "Penny DJ Tower",
+    "Bill`s Factory",
+    "Cloud Factory",
     "Power Plant",
     "Time Lab",
-    "Wacky Shack"
+    "Desert Valley Stage",
+    "Wacky Shack",
+    "Brainwash",
+    "Casa Bacardí",
+    "Penny DJ Tower"
   ],
   "dropped": []
 }

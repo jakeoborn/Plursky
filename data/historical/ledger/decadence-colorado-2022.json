@@ -1,23 +1,23 @@
 {
   "id": "decadence-colorado-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/decadence-colorado-2022",
-    "title": "Decadence Colorado 2022 Lineup - Dec 30 - 31, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/decadence-co-2022",
+    "title": "Decadence Colorado 2022 Set Times & Lineup — December 30 - 31, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6fbea3d709b0925bb78724fae84eb87cd021d75c299b4cfe6451afd3a2f72acb",
-    "bytes": 728
+    "sha256": "068590ed08dd1b682bebfd2f4fdb58c18f89d078fc7016a2011c599491e95484",
+    "bytes": 19909
   },
   "printed": {
     "days": {
-      "1": "Dec 30, 2022",
-      "2": "Dec 31, 2022"
+      "1": "Friday, December 30",
+      "2": "Saturday, December 31"
     }
   },
   "datesFrom": {
@@ -29,11 +29,15 @@
     "evidence": "https://decadencenye.com/wp-content/uploads/2022/12/Decadence_2022_SetTimes_Square.jpg",
     "published": ""
   },
-  "note": "JamBase festival listing page (no publication date) with the headline lineup by day; silent-disco and local support acts are not listed.",
+  "note": "26 sets on 2 stages (Motherboard, Mainframe): Fri 30 (13), Sat 31 Dec (13). Rows parsed from the page's list section (page updated Sep 17, 2026). The page lists only these 2 stages. No Decadence Colorado 2022 Clashfinder found; EDM.com prints the set times only as an image. The site redirected to ?day=...; url recorded without it.",
   "verified": {
-    "billings": 24,
-    "inSourceText": true
+    "billings": 26,
+    "inSourceText": true,
+    "sets": 26
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Motherboard",
+    "Mainframe"
+  ],
   "dropped": []
 }

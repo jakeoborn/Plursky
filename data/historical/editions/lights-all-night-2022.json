@@ -5,7 +5,7 @@
  "year": 2022,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,84 +18,27 @@
    "label": "Friday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lights-all-night-2022:the-metroplex",
+   "name": "The Metroplex"
+  },
+  {
+   "id": "lights-all-night-2022:disco-rodeo",
+   "name": "Disco Rodeo"
+  },
+  {
+   "id": "lights-all-night-2022:the-lonestar",
+   "name": "The Lonestar"
+  }
+ ],
  "artists": [
   {
-   "id": "lights-all-night-2022:excision",
-   "name": "Excision",
-   "key": "excision",
+   "id": "lights-all-night-2022:synymata",
+   "name": "Synymata",
+   "key": "synymata",
    "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:porter-robinson",
-   "name": "Porter Robinson",
-   "key": "porter-robinson",
-   "performers": [
-    "porter-robinson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:said-the-sky",
-   "name": "Said the Sky",
-   "key": "said-the-sky",
-   "performers": [
-    "said-the-sky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:svdden-death",
-   "name": "SVDDEN DEATH",
-   "key": "svdden-death",
-   "performers": [
-    "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:boogie-t",
-   "name": "Boogie T",
-   "key": "boogie-t",
-   "performers": [
-    "boogie-t"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:surf-mesa",
-   "name": "Surf Mesa",
-   "key": "surf-mesa",
-   "performers": [
-    "surf-mesa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "synymata"
    ]
   },
   {
@@ -104,102 +47,54 @@
    "key": "aszewo",
    "performers": [
     "aszewo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2022:synymata",
-   "name": "Synymata",
-   "key": "synymata",
+   "id": "lights-all-night-2022:surf-mesa",
+   "name": "Surf Mesa",
+   "key": "surf-mesa",
    "performers": [
-    "synymata"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "surf-mesa"
    ]
   },
   {
-   "id": "lights-all-night-2022:gordo",
-   "name": "Gordo",
-   "key": "gordo",
+   "id": "lights-all-night-2022:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
    "performers": [
-    "gordo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "boogie-t"
    ]
   },
   {
-   "id": "lights-all-night-2022:lee-foss",
-   "name": "Lee Foss",
-   "key": "lee-foss",
+   "id": "lights-all-night-2022:said-the-sky",
+   "name": "Said The Sky",
+   "key": "said-the-sky",
    "performers": [
-    "lee-foss"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "said-the-sky"
    ]
   },
   {
-   "id": "lights-all-night-2022:joshwa",
-   "name": "Joshwa",
-   "key": "joshwa",
+   "id": "lights-all-night-2022:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
    "performers": [
-    "joshwa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "svdden-death"
    ]
   },
   {
-   "id": "lights-all-night-2022:honeyluv",
-   "name": "HoneyLuv",
-   "key": "honeyluv",
+   "id": "lights-all-night-2022:porter-robinson-presents-dj-set",
+   "name": "Porter Robinson presents: DJ Set",
+   "key": "porter-robinson-presents-dj-set",
    "performers": [
-    "honeyluv"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "porter-robinson-presents-dj-set"
    ]
   },
   {
-   "id": "lights-all-night-2022:gettoblaster",
-   "name": "Gettoblaster",
-   "key": "gettoblaster",
+   "id": "lights-all-night-2022:excision",
+   "name": "Excision",
+   "key": "excision",
    "performers": [
-    "gettoblaster"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:charles-feelgood",
-   "name": "Charles Feelgood",
-   "key": "charles-feelgood",
-   "performers": [
-    "charles-feelgood"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "excision"
    ]
   },
   {
@@ -208,89 +103,54 @@
    "key": "pass-the-40",
    "performers": [
     "pass-the-40"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2022:dirtysnatcha",
-   "name": "DirtySnatcha",
-   "key": "dirtysnatcha",
+   "id": "lights-all-night-2022:charles-feelgood",
+   "name": "Charles Feelgood",
+   "key": "charles-feelgood",
    "performers": [
-    "dirtysnatcha"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "charles-feelgood"
    ]
   },
   {
-   "id": "lights-all-night-2022:he-h",
-   "name": "HE$H",
-   "key": "he-h",
+   "id": "lights-all-night-2022:gettoblaster",
+   "name": "Gettoblaster",
+   "key": "gettoblaster",
    "performers": [
-    "he-h"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "gettoblaster"
    ]
   },
   {
-   "id": "lights-all-night-2022:subdocta",
-   "name": "SubDocta",
-   "key": "subdocta",
+   "id": "lights-all-night-2022:honeyluv",
+   "name": "HoneyLuv",
+   "key": "honeyluv",
    "performers": [
-    "subdocta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "honeyluv"
    ]
   },
   {
-   "id": "lights-all-night-2022:tiedye-ky",
-   "name": "Tiedye Ky",
-   "key": "tiedye-ky",
+   "id": "lights-all-night-2022:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
    "performers": [
-    "tiedye-ky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "joshwa"
    ]
   },
   {
-   "id": "lights-all-night-2022:canabliss",
-   "name": "Canabliss",
-   "key": "canabliss",
+   "id": "lights-all-night-2022:lee-foss",
+   "name": "Lee Foss",
+   "key": "lee-foss",
    "performers": [
-    "canabliss"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "lee-foss"
    ]
   },
   {
-   "id": "lights-all-night-2022:vctre",
-   "name": "VCTRE",
-   "key": "vctre",
+   "id": "lights-all-night-2022:gordo",
+   "name": "Gordo",
+   "key": "gordo",
    "performers": [
-    "vctre"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "gordo"
    ]
   },
   {
@@ -299,11 +159,14 @@
    "key": "molokai",
    "performers": [
     "molokai"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:canabliss",
+   "name": "CanaBliss",
+   "key": "canabliss",
+   "performers": [
+    "canabliss"
    ]
   },
   {
@@ -312,284 +175,46 @@
    "key": "veil",
    "performers": [
     "veil"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2022:tension",
-   "name": "Tension",
-   "key": "tension",
+   "id": "lights-all-night-2022:vctre",
+   "name": "VCTRE",
+   "key": "vctre",
    "performers": [
-    "tension"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "vctre"
    ]
   },
   {
-   "id": "lights-all-night-2022:within-the-void",
-   "name": "Within The Void",
-   "key": "within-the-void",
+   "id": "lights-all-night-2022:tiedye-ky",
+   "name": "Tiedye Ky",
+   "key": "tiedye-ky",
    "performers": [
-    "within-the-void"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "tiedye-ky"
    ]
   },
   {
-   "id": "lights-all-night-2022:lee-leprechaun",
-   "name": "Lee Leprechaun",
-   "key": "lee-leprechaun",
+   "id": "lights-all-night-2022:subdocta",
+   "name": "Subdocta",
+   "key": "subdocta",
    "performers": [
-    "lee-leprechaun"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "subdocta"
    ]
   },
   {
-   "id": "lights-all-night-2022:thomas-black",
-   "name": "Thomas Black",
-   "key": "thomas-black",
+   "id": "lights-all-night-2022:he-h",
+   "name": "HE$H",
+   "key": "he-h",
    "performers": [
-    "thomas-black"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "he-h"
    ]
   },
   {
-   "id": "lights-all-night-2022:radwulf",
-   "name": "Radwulf",
-   "key": "radwulf",
+   "id": "lights-all-night-2022:dirtysnatcha",
+   "name": "DirtySnatcha",
+   "key": "dirtysnatcha",
    "performers": [
-    "radwulf"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:baelien",
-   "name": "Baelien",
-   "key": "baelien",
-   "performers": [
-    "baelien"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:grant-curtis",
-   "name": "Grant Curtis",
-   "key": "grant-curtis",
-   "performers": [
-    "grant-curtis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:dj-ari",
-   "name": "DJ Ari",
-   "key": "dj-ari",
-   "performers": [
-    "dj-ari"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:anden",
-   "name": "Anden",
-   "key": "anden",
-   "performers": [
-    "anden"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:atliens",
-   "name": "ATLiens",
-   "key": "atliens",
-   "performers": [
-    "atliens"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:cassian",
-   "name": "Cassian",
-   "key": "cassian",
-   "performers": [
-    "cassian"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:chapter-and-verse",
-   "name": "Chapter & Verse",
-   "key": "chapter-and-verse",
-   "performers": [
-    "chapter-and-verse"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:cid",
-   "name": "Cid",
-   "key": "cid",
-   "performers": [
-    "cid"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:dosem",
-   "name": "Dosem",
-   "key": "dosem",
-   "performers": [
-    "dosem"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:g-jones",
-   "name": "G Jones",
-   "key": "g-jones",
-   "performers": [
-    "g-jones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:ganja-white-night",
-   "name": "Ganja White Night",
-   "key": "ganja-white-night",
-   "performers": [
-    "ganja-white-night"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:griz",
-   "name": "GRiZ",
-   "key": "griz",
-   "performers": [
-    "griz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:james-hype",
-   "name": "James Hype",
-   "key": "james-hype",
-   "performers": [
-    "james-hype"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:jerro",
-   "name": "Jerro",
-   "key": "jerro",
-   "performers": [
-    "jerro"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:john-summit",
-   "name": "John Summit",
-   "key": "john-summit",
-   "performers": [
-    "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:kasablanca",
-   "name": "Kasablanca",
-   "key": "kasablanca",
-   "performers": [
-    "kasablanca"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dirtysnatcha"
    ]
   },
   {
@@ -598,11 +223,6 @@
    "key": "kill-script",
    "performers": [
     "kill-script"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -611,50 +231,30 @@
    "key": "lucii",
    "performers": [
     "lucii"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lights-all-night-2022:matroda",
-   "name": "Matroda",
-   "key": "matroda",
+   "id": "lights-all-night-2022:griz",
+   "name": "GRiZ",
+   "key": "griz",
    "performers": [
-    "matroda"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "griz"
    ]
   },
   {
-   "id": "lights-all-night-2022:maxinne",
-   "name": "Maxinne",
-   "key": "maxinne",
+   "id": "lights-all-night-2022:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
    "performers": [
-    "maxinne"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "atliens"
    ]
   },
   {
-   "id": "lights-all-night-2022:spencer-brown",
-   "name": "Spencer Brown",
-   "key": "spencer-brown",
+   "id": "lights-all-night-2022:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
    "performers": [
-    "spencer-brown"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "g-jones"
    ]
   },
   {
@@ -663,11 +263,14 @@
    "key": "tchami",
    "performers": [
     "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
    ]
   },
   {
@@ -676,11 +279,62 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:garvey",
+   "name": "Garvey",
+   "key": "garvey",
+   "performers": [
+    "garvey"
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:maxinne",
+   "name": "Maxinne",
+   "key": "maxinne",
+   "performers": [
+    "maxinne"
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:chapter-and-verse",
+   "name": "Chapter & Verse",
+   "key": "chapter-and-verse",
+   "performers": [
+    "chapter-and-verse"
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:cid",
+   "name": "CID",
+   "key": "cid",
+   "performers": [
+    "cid"
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ]
+  },
+  {
+   "id": "lights-all-night-2022:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
    ]
   },
   {
@@ -689,140 +343,440 @@
    "key": "cookie-doe",
    "performers": [
     "cookie-doe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lights-all-night-2022:jfrank",
-   "name": "JFrank",
-   "key": "jfrank",
+   "id": "lights-all-night-2022:anden",
+   "name": "Anden",
+   "key": "anden",
    "performers": [
-    "jfrank"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anden"
    ]
   },
   {
-   "id": "lights-all-night-2022:vanilla-guerillaz",
-   "name": "Vanilla Guerillaz",
-   "key": "vanilla-guerillaz",
+   "id": "lights-all-night-2022:jerro",
+   "name": "Jerro",
+   "key": "jerro",
    "performers": [
-    "vanilla-guerillaz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jerro"
    ]
   },
   {
-   "id": "lights-all-night-2022:madnoize",
-   "name": "Madnoize",
-   "key": "madnoize",
+   "id": "lights-all-night-2022:dosem",
+   "name": "Dosem",
+   "key": "dosem",
    "performers": [
-    "madnoize"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dosem"
    ]
   },
   {
-   "id": "lights-all-night-2022:hexaphex",
-   "name": "Hexaphex",
-   "key": "hexaphex",
+   "id": "lights-all-night-2022:kasablanca",
+   "name": "Kasablanca",
+   "key": "kasablanca",
    "performers": [
-    "hexaphex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kasablanca"
    ]
   },
   {
-   "id": "lights-all-night-2022:paths",
-   "name": "Paths",
-   "key": "paths",
+   "id": "lights-all-night-2022:spencer-brown",
+   "name": "Spencer Brown",
+   "key": "spencer-brown",
    "performers": [
-    "paths"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "spencer-brown"
    ]
   },
   {
-   "id": "lights-all-night-2022:thicc-boy",
-   "name": "Thicc Boy",
-   "key": "thicc-boy",
+   "id": "lights-all-night-2022:cassian",
+   "name": "Cassian",
+   "key": "cassian",
    "performers": [
-    "thicc-boy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:sir-alex",
-   "name": "Sir Alex",
-   "key": "sir-alex",
-   "performers": [
-    "sir-alex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2022:psychoacoustics",
-   "name": "Psychoacoustics",
-   "key": "psychoacoustics",
-   "performers": [
-    "psychoacoustics"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cassian"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lights-all-night-2022:d1:the-metroplex:1800:synymata",
+   "artistId": "lights-all-night-2022:synymata",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "18:00",
+   "end": "18:40"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-metroplex:1840:aszewo",
+   "artistId": "lights-all-night-2022:aszewo",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "18:40",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-metroplex:1930:surf-mesa",
+   "artistId": "lights-all-night-2022:surf-mesa",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-metroplex:2030:boogie-t",
+   "artistId": "lights-all-night-2022:boogie-t",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-metroplex:2130:said-the-sky",
+   "artistId": "lights-all-night-2022:said-the-sky",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-metroplex:2230:svdden-death",
+   "artistId": "lights-all-night-2022:svdden-death",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-metroplex:2330:porter-robinson-presents-dj-set",
+   "artistId": "lights-all-night-2022:porter-robinson-presents-dj-set",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-metroplex:0045:excision",
+   "artistId": "lights-all-night-2022:excision",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:disco-rodeo:1800:pass-the-40",
+   "artistId": "lights-all-night-2022:pass-the-40",
+   "day": 1,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:disco-rodeo:1900:charles-feelgood",
+   "artistId": "lights-all-night-2022:charles-feelgood",
+   "day": 1,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "lights-all-night-2022:d1:disco-rodeo:2015:gettoblaster",
+   "artistId": "lights-all-night-2022:gettoblaster",
+   "day": 1,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2022:d1:disco-rodeo:2115:honeyluv",
+   "artistId": "lights-all-night-2022:honeyluv",
+   "day": 1,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2022:d1:disco-rodeo:2215:joshwa",
+   "artistId": "lights-all-night-2022:joshwa",
+   "day": 1,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2022:d1:disco-rodeo:2315:lee-foss",
+   "artistId": "lights-all-night-2022:lee-foss",
+   "day": 1,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2022:d1:disco-rodeo:0030:gordo",
+   "artistId": "lights-all-night-2022:gordo",
+   "day": 1,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-lonestar:1800:molokai",
+   "artistId": "lights-all-night-2022:molokai",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-lonestar:1900:canabliss",
+   "artistId": "lights-all-night-2022:canabliss",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-lonestar:2000:veil",
+   "artistId": "lights-all-night-2022:veil",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-lonestar:2100:vctre",
+   "artistId": "lights-all-night-2022:vctre",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-lonestar:2200:tiedye-ky",
+   "artistId": "lights-all-night-2022:tiedye-ky",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-lonestar:2300:subdocta",
+   "artistId": "lights-all-night-2022:subdocta",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-lonestar:0000:he-h",
+   "artistId": "lights-all-night-2022:he-h",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "lights-all-night-2022:d1:the-lonestar:0100:dirtysnatcha",
+   "artistId": "lights-all-night-2022:dirtysnatcha",
+   "day": 1,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-metroplex:1800:kill-script",
+   "artistId": "lights-all-night-2022:kill-script",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-metroplex:1845:lucii",
+   "artistId": "lights-all-night-2022:lucii",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "18:45",
+   "end": "19:25"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-metroplex:1935:griz",
+   "artistId": "lights-all-night-2022:griz",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "19:35",
+   "end": "20:35"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-metroplex:2040:atliens",
+   "artistId": "lights-all-night-2022:atliens",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-metroplex:2140:g-jones",
+   "artistId": "lights-all-night-2022:g-jones",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-metroplex:2240:tchami",
+   "artistId": "lights-all-night-2022:tchami",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "22:40",
+   "end": "23:40"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-metroplex:2350:ganja-white-night",
+   "artistId": "lights-all-night-2022:ganja-white-night",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-metroplex:0100:zeds-dead",
+   "artistId": "lights-all-night-2022:zeds-dead",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-metroplex",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2022:d2:disco-rodeo:1800:garvey",
+   "artistId": "lights-all-night-2022:garvey",
+   "day": 2,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2022:d2:disco-rodeo:1900:maxinne",
+   "artistId": "lights-all-night-2022:maxinne",
+   "day": 2,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2022:d2:disco-rodeo:2000:chapter-and-verse",
+   "artistId": "lights-all-night-2022:chapter-and-verse",
+   "day": 2,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2022:d2:disco-rodeo:2100:cid",
+   "artistId": "lights-all-night-2022:cid",
+   "day": 2,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2022:d2:disco-rodeo:2200:matroda",
+   "artistId": "lights-all-night-2022:matroda",
+   "day": 2,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2022:d2:disco-rodeo:2315:james-hype",
+   "artistId": "lights-all-night-2022:james-hype",
+   "day": 2,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2022:d2:disco-rodeo:0030:john-summit",
+   "artistId": "lights-all-night-2022:john-summit",
+   "day": 2,
+   "stageId": "lights-all-night-2022:disco-rodeo",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-lonestar:1800:cookie-doe",
+   "artistId": "lights-all-night-2022:cookie-doe",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-lonestar:1845:anden",
+   "artistId": "lights-all-night-2022:anden",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-lonestar:1945:jerro",
+   "artistId": "lights-all-night-2022:jerro",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-lonestar:2100:dosem",
+   "artistId": "lights-all-night-2022:dosem",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-lonestar:2215:kasablanca",
+   "artistId": "lights-all-night-2022:kasablanca",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-lonestar:2330:spencer-brown",
+   "artistId": "lights-all-night-2022:spencer-brown",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "lights-all-night-2022:d2:the-lonestar:0045:cassian",
+   "artistId": "lights-all-night-2022:cassian",
+   "day": 2,
+   "stageId": "lights-all-night-2022:the-lonestar",
+   "start": "00:45",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/lights-all-night-2022",
-   "title": "Lights All Night 2022 Lineup - Dec 29 - 30, 2022",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/lights-all-night-2022",
+   "title": "Lights All Night 2022 Set Times & Lineup — December 29 - 30, 2022 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "37532676bc2336d52fbb41cfc26ed8aebd16b038848abfa924d82ae2becd6d1d",
-   "bytes": 1245
+   "sha256": "702bbbabf4261ab55dae33b68449b469c742fe4f4f9aa4ce5ba59560c27b0a93",
+   "bytes": 27318
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/lights-all-night-2022",
-    "fetchedAt": "2026-12-02",
-    "sha256": "37532676bc2336d52fbb41cfc26ed8aebd16b038848abfa924d82ae2becd6d1d"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/lights-all-night-2022",
+    "fetchedAt": "2026-12-09",
+    "sha256": "702bbbabf4261ab55dae33b68449b469c742fe4f4f9aa4ce5ba59560c27b0a93"
    }
   ]
  }

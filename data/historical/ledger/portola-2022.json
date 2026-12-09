@@ -1,24 +1,32 @@
 {
   "id": "portola-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2022/05/16/portola-festival-2022-lineup/",
-    "title": "Portola Festival Releases Massive Lineup For Debut Edition",
-    "publisher": "EDM Identity",
-    "published": "2022-05-16",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/portolafestival2022/",
+    "title": "Portola Festival 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-09-21",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "45b7efdd425564bd2737560d86e73002f50b98e96ad74e7590b36754d0cb0539",
-    "bytes": 1755
+    "sha256": "fb6084a1d292f5cad7651df6f5088f8d93be3be23cf5171ba9a0cdc91233a69b",
+    "bytes": 4627
   },
   "printed": {
-    "days": {
-      "1": "Saturday, September 24",
-      "2": "Sunday, September 25"
+    "title": "Portola Festival 2022",
+    "days": [
+      "Saturday 24th September",
+      "Sunday 25th September"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "2ddcbbdba225b8e9f896f13618ef4ed352b55c0fcfbc0a1805d2e288f21fcead",
+      "sets": 66,
+      "pageOffset": -25200
     }
   },
   "datesFrom": {
@@ -30,11 +38,17 @@
     "evidence": "https://web.archive.org/web/20220926200426/https://portolamusicfestival.com/set-times/",
     "published": "2022-09-26"
   },
-  "note": "EDM Identity's day-by-day list of the debut lineup as announced on 16 May 2022; later changes are not shown. Text saved from Exa's search extract of the article.",
+  "note": "66 sets on 4 stages (Pier, Crane Tent, Warehouse, Ship Tent), Sat 24 (32) and Sun 25 Sep (34). Times are printed 12-hour with no am/pm (e.g. '8:45 - 10:00Flume' = 20:45-22:00), so source.html from the same scrape is saved; its data-start-time/data-end-time attributes carry epoch ms. Chosen over the 24-hour version https://clashfinder.com/m/port2022/ (66 sets, same stages, edit 2022-09-08, 4 edits) because this later edit reflects lineup changes the older one lacks: M.I.A. (Crane Tent Sat 18:10) replaced by Toro Y Moi, and Oneohtrix Point Never in Toro Y Moi's old Sunday slot (21:10-22:00), plus small time shifts (Charli XCX 18:45, George Fitzgerald 14:50-15:40). Edit date is three days before the festival.",
   "verified": {
-    "billings": 64,
-    "inSourceText": true
+    "billings": 66,
+    "inSourceText": true,
+    "sets": 66
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Pier",
+    "Warehouse",
+    "Ship Tent",
+    "Crane Tent"
+  ],
   "dropped": []
 }

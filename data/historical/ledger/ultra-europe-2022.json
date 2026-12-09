@@ -1,25 +1,24 @@
 {
   "id": "ultra-europe-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2022/06/15/ultra-europe-daily-stage-lineups-2022/",
-    "title": "Ultra Europe Announces Daily Stage Lineups for 2022 Edition",
-    "publisher": "EDM Identity",
-    "published": "2022-06-15",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ultra-europe-2022",
+    "title": "Ultra Europe 2022 Set Times & Lineup — July 8 - 10, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "55a8fc7ffec1b32d7b3a030d7b0c9843ea60b2fe25f5eb916ef286e5a1a9c517",
-    "bytes": 3294
+    "sha256": "719eceecfcd5d066f1805575be77134dbe3b0a4c13e0b3094437ffcdbebef48c",
+    "bytes": 37563
   },
   "printed": {
     "days": {
-      "1": "Friday",
-      "2": "Saturday",
-      "3": "Sunday"
+      "1": "Friday, July 8",
+      "2": "Saturday, July 9",
+      "3": "Sunday, July 10"
     }
   },
   "datesFrom": {
@@ -31,14 +30,17 @@
     "evidence": "https://ultraeurope.com/worldwide/ultra-europe-makes-star-studded-return-to-split-croatia-for-eighth-edition/",
     "published": "2022-07-18"
   },
-  "note": "The full lineup as announced on 15 June 2022, listed by artist (the daily stage lineups were shown only as images), so only the Main Stage closers and Resistance headliners the article names for each day carry a day; later changes are not shown, and the article prints Tigi and Tomo In Der Muhlen run together as one name.",
+  "note": "86 sets on 4 stages (Main Stage, Resistance, UMF Radio Stage, Oasis Stage), Fri 8 (29), Sat 9 (28), Sun 10 Jul (29), start and end times; nights run 7:00p to 5:00a, so sets after midnight keep the day of their night. Rows parsed from the page's list section ('Ultra Europe 2022 set times · 86 sets · 4 stages', page updated Nov 13, 2026). No Ultra Europe 2022 Clashfinder exists (Clashfinder event index checked). festtimetable.com has the same four stages but on three separate day pages; festivalviewer returned 404. The site redirected to ?day=2022-07-08; url recorded without it.",
   "verified": {
-    "billings": 85,
-    "inSourceText": true
+    "billings": 86,
+    "inSourceText": true,
+    "sets": 86
   },
   "stageOrder": [
-    "Ultra Main Stage",
-    "Resistance"
+    "Main Stage",
+    "Resistance",
+    "UMF Radio Stage",
+    "Oasis Stage"
   ],
   "dropped": []
 }

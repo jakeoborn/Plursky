@@ -128,8 +128,8 @@
     "name": "Medusa Festival 2022",
     "year": 2022,
     "timezone": "Europe/Madrid",
-    "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "rolloverHour": 9,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-08-12",
@@ -163,7 +163,13 @@
           "fetchedAt": "2026-12-02"
         }
       }
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Warm Up"
+      ],
+      "why": "Warm Up marks an unnamed opening slot, not a set by a named act."
+    }
   },
   "medusa-2023": {
     "festivalId": "medusa",

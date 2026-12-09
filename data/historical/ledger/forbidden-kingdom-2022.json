@@ -1,23 +1,32 @@
 {
   "id": "forbidden-kingdom-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/forbidden-kingdom-music-festival-2022",
-    "title": "Forbidden Kingdom Music Festival 2022 Lineup - May 6 - 7, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/forbiddenkingdom2022fk22/",
+    "title": "Forbidden Kingdom 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-05-03",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "133eceb0c8b1d36c67ec343fef985ff6e90a0e838004e00dbf707738c53c7d08",
-    "bytes": 2303
+    "sha256": "952a85adc1ea6d6c8da6d7ab93a799b878f9e9289bbee98a3103387533127058",
+    "bytes": 4962
   },
   "printed": {
-    "days": {
-      "1": "May 6, 2022",
-      "2": "May 7, 2022"
+    "title": "Forbidden Kingdom 2022",
+    "days": [
+      "Friday 6th May",
+      "Saturday 7th May"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "c899b1778017f244162d1d4a15995724095db5225329cdbde73b1dc093e975df",
+      "sets": 89,
+      "pageOffset": -14400
     }
   },
   "datesFrom": {
@@ -29,11 +38,17 @@
     "evidence": "https://www.iheartraves.com/blogs/post/forbidden-kingdom-2022-recap",
     "published": "2022-06-02"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "89 sets on 4 stages (Forbidden, Cyberian, Mystic, Village); Friday 6th May (44), Saturday 7th May (45). The markdown prints 12-hour times without am/pm, so source.html (rawHtml with data-start-time epoch values) is saved beside it. Only version found; edit date three days before the festival. Humble (tryhumble.com/festivals/forbidden-kingdom-2022) has 90 sets with am/pm times as a cross-check.",
   "verified": {
-    "billings": 131,
-    "inSourceText": true
+    "billings": 89,
+    "inSourceText": true,
+    "sets": 89
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Forbidden Stage",
+    "Cyberian Stage",
+    "Mystic Stage",
+    "Village Stage"
+  ],
   "dropped": []
 }
