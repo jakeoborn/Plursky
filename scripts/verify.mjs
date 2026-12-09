@@ -1421,18 +1421,14 @@ const REGISTRATION_TOL_M = 25;
   let hard = 0, soft = 0, checked = 0, blind = 0, unsourced = 0;
   // ── Waiver: art that provably cannot carry an affine ──────────────────
   // Different in kind from every other waiver in this file, because the
-  // defect is in the ART, not the anchors. Ultra's anchors are all `osm`,
-  // measured against the official 2026 site map registered through the OSM
-  // street grid. The drawn SVG simply is not an affine image of Bayfront
-  // Park, so pushing the real layout through it puts `main` 53 grid units
-  // (~387 m) from where the art draws it. No better survey fixes that —
-  // only redrawing the map does.
+  // defect is in the ART, not the anchors: measured anchors that the drawn
+  // map is not an affine image of. No better survey fixes that, only
+  // redrawing the map (or re-deriving x/y) does.
   //
-  // Founder call 2026-09-06 (Q2): adopt the measured anchors now, redraw
-  // later. The anchors are already earning their keep in photo-tag.jsx,
-  // which was mis-attributing photos by up to 650 m; distance readouts stay
-  // suppressed either way, because MAP_REGISTRATION_SOURCED needs a sourced
-  // anchor that AGREES with the art and this festival has none.
+  // Ultra Miami 2026 was the first entry (founder call 2026-09-06: adopt the
+  // measured anchors now, redraw later). It cleared 2026-12-09: ultra-2026.svg
+  // and every Ultra x/y are now projected from the anchors by
+  // scripts/build-ultra-map-2026.mjs, gated by its --check further down.
   //
   // Closed in both directions, like the registration waivers below: an
   // uncovered failure is fatal, an expired waiver is fatal, and a waiver
@@ -1446,8 +1442,8 @@ const REGISTRATION_TOL_M = 25;
     // Grove. The measured stage structure sits 5.19 grid units (~35 m) from
     // where the basis affine draws SNAPCHAT; the desk survey found the same
     // 34 m on 2026-09-06. The defect is in the ART, not the anchors, so
-    // this is the same kind of waiver as Ultra's. Distance readouts stay
-    // off either way: snapchat is 35 m out, past the 25 m readout gate.
+    // this is the same kind of waiver Ultra's was (cleared 2026-12-09).
+    // Distance readouts stay off either way: snapchat is 35 m out, past the 25 m readout gate.
     // Clears by re-measuring the plate (a redraw is not ours to make — the
     // art is the festival's own patron map) or by re-deriving stage x/y so
     // the shipped art coordinates agree with the measured world.
@@ -1460,14 +1456,6 @@ const REGISTRATION_TOL_M = 25;
       // is distorted at its NE and S edges too, the same defect that put
       // poster-derived positions in the lake. Same waiver, same fix.
       note: "acl-park-2026.webp art is locally distorted (The Grove, NE lake edge, S lobe); the satellite-measured snapchat/titos/bmi/beatbox anchors sit 35-101 m off the affine. Re-derive stage x/y against the measured anchors, then delete this waiver.",
-    },
-    "ultra-miami-2026": {
-      // Chosen to force the redraw into the quiet window before the 2027
-      // festival roll, rather than into Ultra flip week.
-      expires: "2027-02-01",
-      // Re-dated 2026-11-13 (was 2026-12-01): about eight weeks before Ultra
-      // 2027 (announced for Mar 26-28, 2027). Re-check if that changes.
-      note: "ultra-2026.svg is drawn art, not a projection; redraw it from the surveyed layout, then delete this waiver.",
     },
   };
   const artWaived = new Set();
@@ -1589,9 +1577,9 @@ const REGISTRATION_TOL_M = 25;
     // sourced and still have nothing independent to check it against, and
     // that is the condition that keeps distance readouts off.
     // ultra-miami-2026 is NO LONGER HERE. Its basis is measured and it has
-    // four independent osm anchors, so it has neither registration finding.
-    // Its problem moved up a gate: those four anchors DISAGREE with the drawn
-    // art by up to 53 grid units, which is ART_WAIVERS above, not this.
+    // four independent osm anchors, so it has neither registration finding;
+    // since 2026-12-09 its art is projected from them, so it passes the
+    // affine gate above too.
     "governors-ball-2026": {
       excuses: ["blind"],
       // Re-dated 2026-10-18 (was 2026-10-19): the dated-out half of the
@@ -4002,6 +3990,9 @@ for (const [label, file] of [
     const out = execFileSync(process.execPath, ["scripts/test-artist-pages.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
+    // The career look-back: every time, move and count traced to the rows.
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-career-lookback.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
   } catch (e) {
     const detail = gateDetail(e);
     fail(`artist pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
@@ -4714,6 +4705,23 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`ACL 2026 map failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── Ultra Miami 2026 ground plate is a projection, not a drawing ─────────
+// ultra-2026.svg and every Ultra stage/amenity x/y come out of one transform
+// (scripts/build-ultra-map-2026.mjs). A hand edit to either, or an anchor
+// moved without rerunning the script, fails here: that drift is exactly what
+// the retired ART_WAIVERS entry for this festival was excusing.
+{
+  console.log("▸ Ultra plate gate — ultra-2026.svg and Ultra x/y are the projection of its anchors");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/build-ultra-map-2026.mjs", "--check"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Ultra plate failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

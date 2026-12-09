@@ -9176,6 +9176,7 @@ function TopDownMap({
     if (label === null) return null;
     var liveArtist = savedHere?.isLive ? savedHere.artist : null;
     var anchor = (() => {
+      if (/^[NSEW]$/.test(s.labelAnchor || "")) return s.labelAnchor;
       var edgeX = s.x < 22 || s.x > 78;
       if (edgeX) {
         if (s.y >= 40 && s.y <= 60) return "N";

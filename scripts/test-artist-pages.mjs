@@ -32,7 +32,7 @@ const fail = m => { checks++; failed++; console.log(`  ✗  ${m}`); };
 const ok = () => { checks++; };
 if (!existsSync(DIR) || Object.keys(careers.artists).length < 1000) { console.log('  ✗  HARNESS DEAD: artists/ missing or careers.json is short'); process.exit(1); }
 
-const FOOT = "Past schedules are shown as each festival printed them on its official site or its own social account, as of the dates shown, not final schedules.";
+const FOOT = "Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.";
 const NEVER = /\b(final|complete|confirmed|official final)\b|full schedule|every set|all sets/i;
 const decode = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 const visible = h => decode(h.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
