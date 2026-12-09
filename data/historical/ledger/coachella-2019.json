@@ -1,29 +1,48 @@
 {
   "id": "coachella-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/Coachella_2019",
-    "title": "Coachella 2019",
-    "publisher": "Wikipedia",
-    "published": "2026-11-04",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/coachella2019w1/",
+    "title": "Coachella Valley Music and Arts Festival Weekend 1 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-04-20",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "tinyfish",
     "scope": "full",
-    "sha256": "5ce9c66c5bf15569269b67e29e76e86cfcf5ac988eab4478e0272d7787f56b09",
-    "bytes": 7837
+    "sha256": "0a854fdb9ddee56a0ddf471611d6585e8967569d32d42e5bbd9184bd5c330159",
+    "bytes": 8021,
+    "parts": [
+      {
+        "url": "https://clashfinder.com/m/coachella2019w2/",
+        "title": "Coachella Valley Music and Arts Festival Weekend 2 2019 Line-Up",
+        "edited": "2019-04-24",
+        "fetchedAt": "2026-12-09",
+        "fetchedVia": "tinyfish",
+        "sha256": "0b64dc6e330cd2fef7ff53ba97141346577708c822d6e9db1727dbb62ee9a5c4",
+        "bytes": 8095
+      }
+    ]
   },
   "printed": {
-    "days": {
-      "1": "Friday",
-      "2": "Saturday",
-      "3": "Sunday",
-      "4": "Friday",
-      "5": "Saturday",
-      "6": "Sunday"
-    }
+    "title": "Coachella Valley Music and Arts Festival Weekend 1 2019",
+    "days": [
+      "Friday 12th April",
+      "Saturday 13th April",
+      "Sunday 14th April",
+      "Thursday 11th April",
+      "Friday 19th April",
+      "Saturday 20th April",
+      "Sunday 21st April",
+      "Thursday 18th April"
+    ],
+    "titles": [
+      "Coachella Valley Music and Arts Festival Weekend 1 2019",
+      "Coachella Valley Music and Arts Festival Weekend 2 2019"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,19 +53,641 @@
     "evidence": "https://en.wikipedia.org/wiki/Coachella",
     "published": "2026-11-04T02:48:15Z rev 1383675426"
   },
-  "note": "Wikipedia's lineup tables by stage and day (revision of 4 November 2026). The tables cover both weekends; an act marked \"(Weekend 1)\" or \"(Weekend 2)\" is listed on that weekend only and every other act on both. Solange, who cancelled, is not in the tables.",
+  "spellings": {
+    "Kolsch": "Kölsch",
+    "Tynan": "TYNAN",
+    "Ubur": "UBUR",
+    "Whipped Cream": "WHIPPED CREAM"
+  },
+  "billingSpellings": {
+    "Nicole Moubader": "Nicole Moudaber"
+  },
+  "billingSpellingsWhy": "Both weekend pages print \"Nicole Moubader\" in the Yuma slot that the lineup bills as Nicole Moudaber; the letters b and d are swapped.",
+  "excluded": [
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Dome",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Ericalandia",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Dome",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Demonslayer",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Dome",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Ugly Primo",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Dome",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Alf Alpha",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Dome",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "R3LL",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Tuff Ghost",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Dome",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "John Beaver b2b DJ Durty",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Turn Down",
+      "start": "21:00",
+      "end": "22:15",
+      "billing": "CPTN KIRK",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Turn Down",
+      "start": "22:15",
+      "end": "23:30",
+      "billing": "Elusive",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Turn Down",
+      "start": "23:30",
+      "end": "00:45",
+      "billing": "SUNJET",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Turn Down",
+      "start": "00:45",
+      "end": "02:00",
+      "billing": "Otherr",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 11th April",
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Ras Dude",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Dome",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Jaden Smith",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Dome",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "CVSS",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Dome",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Disco Sam",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Dome",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Jimbo Jenkins",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Dome",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Alf Alpha",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Dome",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Subsuelo",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Cre-8",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Dome",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Justin Cornwall",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Turn Down",
+      "start": "21:00",
+      "end": "22:15",
+      "billing": "Fortune",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Turn Down",
+      "start": "22:15",
+      "end": "23:30",
+      "billing": "Lealani",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Turn Down",
+      "start": "23:30",
+      "end": "00:45",
+      "billing": "Craneuhm.",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Turn Down",
+      "start": "00:45",
+      "end": "02:00",
+      "billing": "Yourself In Peace",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th April",
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "bu.re_",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": 1,
+      "stage": "The Dome",
+      "start": "23:30",
+      "end": "01:00",
+      "billing": "VAMPFINGAZ",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 1,
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Yeti Out",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 1,
+      "stage": "The Dome",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Tuff Ghost",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 1,
+      "stage": "The Dome",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "DIME",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 1,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "DMM",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 1,
+      "stage": "The Turn Down",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Mike Sytles",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 1,
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "CPTN KIRK",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 1,
+      "stage": "Art Studios",
+      "start": "10:00",
+      "end": "14:00",
+      "billing": "Ericalandia",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 2,
+      "stage": "The Dome",
+      "start": "23:30",
+      "end": "01:00",
+      "billing": "Demonslayer",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 2,
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "R3LL",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 2,
+      "stage": "The Dome",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Jared Jackson",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 2,
+      "stage": "The Dome",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Yeti Out",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 2,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Mike Styles",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 2,
+      "stage": "The Turn Down",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Jimbo Jenkins",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 2,
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Otherr",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 2,
+      "stage": "Art Studios",
+      "start": "10:00",
+      "end": "14:00",
+      "billing": "Gingee",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "The Dome",
+      "start": "23:30",
+      "end": "01:00",
+      "billing": "Tiffany Tyson",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "DIME",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "The Dome",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "John Beaver b2b DJ Durty",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "The Dome",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Jimbo Jenkins",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "DMM",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "The Turn Down",
+      "start": "00:15",
+      "end": "01:15",
+      "billing": "Ras Dude",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "The Turn Down",
+      "start": "01:15",
+      "end": "02:15",
+      "billing": "Elusive",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "The Turn Down",
+      "start": "02:15",
+      "end": "03:15",
+      "billing": "SUNJET",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 3,
+      "stage": "Art Studios",
+      "start": "10:00",
+      "end": "14:00",
+      "billing": "Francesca Harding",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 4,
+      "stage": "The Dome",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Francesca Harding",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 4,
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Subsuelo",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 4,
+      "stage": "The Dome",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "DJ Susan",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 4,
+      "stage": "The Dome",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Cre-8",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 4,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Rick G",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 4,
+      "stage": "The Turn Down",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Lobo Incognito",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 4,
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Fortune",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 4,
+      "stage": "Art Studios",
+      "start": "10:00",
+      "end": "14:00",
+      "billing": "Francesca Harding",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 5,
+      "stage": "The Dome",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Nostradahm",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 5,
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Kynda Black",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 5,
+      "stage": "The Dome",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Andres",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 5,
+      "stage": "The Dome",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "DJ Susan",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 5,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Craneuhm.",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 5,
+      "stage": "The Turn Down",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Jimbo Jenkins",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 5,
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Lobo Incognito",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 5,
+      "stage": "Art Studios",
+      "start": "11:00",
+      "end": "15:00",
+      "billing": "Gingee",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Dome",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Justin Cornwall",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "CVSS",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Dome",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Kinda Black",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Dome",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Loboman",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Rick G",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Turn Down",
+      "start": "00:15",
+      "end": "01:15",
+      "billing": "Lealani",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Turn Down",
+      "start": "01:15",
+      "end": "02:15",
+      "billing": "bu.re_",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Turn Down",
+      "start": "02:15",
+      "end": "03:15",
+      "billing": "Yourself In Peace",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "Art Studios",
+      "start": "10:00",
+      "end": "14:00",
+      "billing": "Tamara Palmer",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    {
+      "day": 6,
+      "stage": "The Mountain",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Sunday Service",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    }
+  ],
   "verified": {
-    "billings": 186,
-    "inSourceText": true
+    "billings": 266,
+    "inSourceText": true,
+    "sets": 461
   },
   "stageOrder": [
     "Coachella Stage",
     "Outdoor Theatre",
-    "Sonora Tent",
-    "Gobi Tent",
-    "Mojave Tent",
-    "Sahara Tent",
-    "Yuma Tent"
+    "Sonora",
+    "Gobi",
+    "Mojave",
+    "Sahara",
+    "Yuma",
+    "Do LaB",
+    "Heineken House"
   ],
   "dropped": []
 }

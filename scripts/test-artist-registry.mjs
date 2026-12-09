@@ -308,6 +308,8 @@ const out = build();
     'ultra-miami-2016:d2:ultra-main-stage:1915:tiesto-sunset-slot',
     'ultra-miami-2019:d1:worldwide-stage:2330:dog-blood-skrillex-boys-noize',
     'ultra-miami-2022:d2:live-stage:2300:kshmr-the-live-experience',
+    // A fan timetable's row (Clashfinder, coachella-2019): it has no first-party page of its own.
+    'coachella-2019:d5:do-lab:1830:escapade-walker-and-royce-ardalan',
   ]);
   {
     const rulingOf = new Map((ov.billing || []).map(o => [o.printed, [].concat(o.source)]));

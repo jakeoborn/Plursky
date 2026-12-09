@@ -539,6 +539,76 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "coachella-2018:d2:mojave:1350:chloe-x-halle",
+  "printed": "Chloe x Halle",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"x\" is not sourced (it can be one name: never split on \"x\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2018:d3:gobi:1310:westside-gunn-conway",
+  "printed": "Westside Gunn + Conway",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2018:d5:coachella-stage:1325:gabe-real-juicewon",
+  "printed": "Gabe Real + Juicewon",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2018:d5:mojave:1350:chloe-x-halle",
+  "printed": "Chloe x Halle",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"x\" is not sourced (it can be one name: never split on \"x\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2018:d6:gobi:1310:westside-gunn-conway",
+  "printed": "Westside Gunn + Conway",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2019:d2:sahara:1225:john-beaver-dj-durty",
+  "printed": "John Beaver + DJ Durty",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2019:d3:sahara:1620:sob-x-rbe",
+  "printed": "SOB X RBE",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"x\" is not sourced (it can be one name: never split on \"x\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2019:d3:heineken-house:1200:niiko-x-swae",
+  "printed": "Niiko x SWAE",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"x\" is not sourced (it can be one name: never split on \"x\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2019:d6:sahara:1620:sob-x-rbe",
+  "printed": "SOB X RBE",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"x\" is not sourced (it can be one name: never split on \"x\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "coachella-2019:d6:heineken-house:1200:niiko-x-swae",
+  "printed": "Niiko x SWAE",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"x\" is not sourced (it can be one name: never split on \"x\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "coachella-2022:d3:mojave:2240:the-blessed-madonna-honey-dijon",
   "printed": "The Blessed Madonna + Honey Dijon",
   "reason": "\"+\" billing",
@@ -4172,6 +4242,27 @@
   "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "ultra-miami-2018:d1:ultra-worldwide:1900:nghtmre-slander-pres-gud-vibrations",
+  "printed": "NGHTMRE + Slander pres. Gud Vibrations",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "ultra-miami-2018:d2:live-stage:2230:tchami-x-malaa-no-redemption",
+  "printed": "Tchami x Malaa: No Redemption",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "ultra-miami-2018:d3:live-stage:1730:the-wailers-feat-julian-marley",
+  "printed": "The Wailers feat. Julian Marley",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "ultra-miami-2019:d2:live-arena:1400:bonnie-x-clyde",
   "printed": "BONNIE X CLYDE",
   "reason": "\"x\" billing whose sides are not both known acts",
@@ -4942,6 +5033,41 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:xie",
+  "printed": "Xie",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:sir",
+  "printed": "SiR",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:h-e-r",
+  "printed": "H.E.R.",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:yg",
+  "printed": "YG",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:paz",
+  "printed": "PAZ",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:pup",
   "printed": "PUP",
   "reason": "very short name billed at more than one festival brand",
@@ -5028,13 +5154,6 @@
  {
   "id": "key:lau",
   "printed": "Lau",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:xie",
-  "printed": "Xie",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -5231,13 +5350,6 @@
  {
   "id": "key:zia",
   "printed": "Zia",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:yg",
-  "printed": "YG",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
