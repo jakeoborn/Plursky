@@ -2948,6 +2948,7 @@ function CrewChat({
   var [reportMsg, setReportMsg] = React.useState(null);
   var [reportSent, setReportSent] = React.useState(false);
   var [blockedPids, setBlockedPids] = React.useState(() => sbGetBlockedPids());
+  var [plusOpen, setPlusOpen] = React.useState(false);
   var [online, setOnline] = React.useState(() => typeof navigator !== "undefined" ? navigator.onLine : true);
   var [queueSize, setQueueSize] = React.useState(() => sbOutboxList().filter(e => e.type === "crew_msg" && e.code === code).length);
   var threadRef = React.useRef(null);
@@ -3302,14 +3303,21 @@ function CrewChat({
       lineHeight: 1.4
     }
   }, msgs.length === 0 ? "Be the first to drop a message." : "All messages are from blocked users.")) : visibleMsgs.map((m, _msgIdx) => {
-    var _promoCard = !window._isPlusSub?.() && _msgIdx > 0 && _msgIdx % 15 === 0 ? React.createElement("div", {
+    var _promoCard = !window._isPlusSub?.() && typeof PlusSheet === "function" && _msgIdx > 0 && _msgIdx % 15 === 0 ? React.createElement("button", {
       key: `promo-${_msgIdx}`,
+      "data-crew-plus-promo": true,
+      onClick: () => setPlusOpen(true),
       style: {
+        display: "block",
+        width: "100%",
+        minHeight: 44,
         padding: "10px 14px",
         borderRadius: 12,
         marginBottom: 6,
         textAlign: "center",
-        background: "linear-gradient(135deg, rgba(var(--signal-rgb),0.08), rgba(var(--signal-rgb),0.08))",
+        cursor: "pointer",
+        fontFamily: "inherit",
+        background: "rgba(var(--signal-rgb),0.08)",
         border: "1px solid rgba(var(--signal-rgb),0.12)"
       }
     }, React.createElement("div", {
@@ -3320,14 +3328,14 @@ function CrewChat({
         color: "var(--signal-ink)",
         fontWeight: 700
       }
-    }, "✨ PLURSKY+ · CREW SHOWDOWN · FESTIVAL DNA · NO WATERMARKS"), React.createElement("div", {
+    }, "✨ PLURSKY+ · NO WATERMARKS · 1080P · CLOUD BACKUP"), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 8,
         color: "var(--muted)",
         marginTop: 3
       }
-    }, "$14.99 · SEASON PASS")) : null;
+    }, "SEE PLANS ›")) : null;
     if (_parseVote(m.body)) return null;
     var parsedPoll = _parsePoll(m.body);
     var mine = m.sender_pid === myPid;
@@ -3730,7 +3738,10 @@ function CrewChat({
       letterSpacing: 1.1,
       fontWeight: 700
     }
-  }, "SEND")));
+  }, "SEND")), plusOpen && React.createElement(PlusSheet, {
+    feature: "everything in Plursky+",
+    onClose: () => setPlusOpen(false)
+  }));
 }
 function CrewCard({
   state

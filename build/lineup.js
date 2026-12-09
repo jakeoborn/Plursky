@@ -2836,6 +2836,8 @@ function ScheduleReviewSheet({
     phase: "checking"
   });
   var [showAll, setShowAll] = React.useState(false);
+  var [plusOpen, setPlusOpen] = React.useState(false);
+  var plus = typeof _isPlusSub === "function" && _isPlusSub();
   var check = React.useCallback(() => {
     setSt({
       phase: "checking"
@@ -3126,13 +3128,34 @@ function ScheduleReviewSheet({
       marginBottom: 8,
       lineHeight: 1.4
     }
-  }, "Nothing changes until you apply. Your saved sets and reminders then follow the new times."), React.createElement("div", {
+  }, "Nothing changes until you apply. Your saved sets and reminders then follow the new times."), !plus && typeof PlusSheet === "function" && (st.phase === "ready" || st.phase === "current") && React.createElement("button", {
+    "data-sched-watch-upsell": true,
+    onClick: () => setPlusOpen(true),
+    style: {
+      display: "block",
+      width: "100%",
+      minHeight: 44,
+      marginBottom: 8,
+      padding: "0",
+      background: "none",
+      border: "none",
+      textAlign: "left",
+      fontSize: 12,
+      lineHeight: 1.4,
+      color: "var(--ember-ink)",
+      cursor: "pointer",
+      fontFamily: "inherit"
+    }
+  }, "Plursky+ checks for you and alerts you when a set you saved moves ›"), React.createElement("div", {
     style: {
       display: "flex",
       gap: 8,
       justifyContent: "flex-end"
     }
-  }, actions)))), document.body);
+  }, actions)), plusOpen && React.createElement(PlusSheet, {
+    feature: "schedule alerts",
+    onClose: () => setPlusOpen(false)
+  }))), document.body);
 }
 function toNightMin(hhmm) {
   if (typeof hhmm !== "string") return NaN;
