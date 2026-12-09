@@ -26,6 +26,7 @@ import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
 import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
+import { pastPageIds } from './lib/past-pages.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -626,6 +627,10 @@ function ymdLabel(a, b) {
 // artist, so a count of lines is never printed as "artists" (f56).
 const actsN = n => `${n} act${n === 1 ? '' : 's'}`;
 const editionHref = e => `/?tab=past&amp;edition=${esc(e.id)}`;
+// A year that has its own crawlable page (scripts/lib/past-pages.mjs) links
+// there; that page opens the edition in Plursky. Any other year opens in the app.
+const PAST_PAGES = pastPageIds(root, new Set(REG.map(f => f.config.id)));
+const pastHref = e => PAST_PAGES.has(e.id) ? `/past/${esc(e.id)}/` : editionHref(e);
 const missingList = ms => { const p = ms.map(m => `${esc(m.stage)} (${esc(m.when)})`); return p.length < 2 ? p.join('') : `${p.slice(0, -1).join(', ')} and ${p[p.length - 1]}`; };
 function editionSummary(e) {
   return e.lineupOnly
@@ -681,7 +686,7 @@ function pastSection(entry, editions, story, { isPast, next }) {
   const tiles = [
     ...editions.map(e => ({ year: e.year, html: e.datesOnly
       ? `      <li>${yr(e.year)}<a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.venue ? `, ${esc(e.venue)}` : ''}, lineup coming</li>`
-      : `      <li>${yr(e.year)}<a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, unofficial lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : e.unofficial ? `, ${e.ownSite ? '' : 'unofficial '}set times from ${esc(e.unofficial)}` : ''}${e.missingStages ? ', selected stages' : ''}</li>` })),
+      : `      <li>${yr(e.year)}<a href="${pastHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, unofficial lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : e.unofficial ? `, ${e.ownSite ? '' : 'unofficial '}set times from ${esc(e.unofficial)}` : ''}${e.missingStages ? ', selected stages' : ''}</li>` })),
     ...story.gaps.filter(g => !editions.some(e => e.year === g.year)).map(g => ({ year: g.year,
       html: `      <li class="gap">${yr(g.year)}<span class="stamp">${esc(g.label)}</span> <span class="what">${esc(nameNoYear(cfg))} ${g.year}</span>${g.evidence ? ` <a class="src" href="${esc(g.evidence)}" rel="noopener">Source</a>` : ''}</li>` })),
   ].sort((a, b) => b.year - a.year);
@@ -689,11 +694,11 @@ function pastSection(entry, editions, story, { isPast, next }) {
   return `
   <section aria-labelledby="past-h">
     <h2 id="past-h">${esc(nameNoYear(cfg))} through the years</h2>
-    <p class="note">${yearsN(editions.length)} on Plursky, back to ${first}. Pick a year to open its lineup${datesOnly ? ' or dates' : ''} in Past Festivals.</p>
+    <p class="note">${yearsN(editions.length)} on Plursky, back to ${first}. Pick a year to see its lineup and set times${datesOnly ? ', or its dates' : ''}.</p>
     <ul class="ribbon">
 ${[lead, own, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky.${datesOnly ? ' A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.' : ''}${story.gaps.length ? ' A stamped year is one the festival did not hold, with the source that says so.' : ''}</p>
+    <p class="note">Each year's page opens that edition in Past Festivals in Plursky.${datesOnly ? ' A year marked lineup coming shows its dates, venue and your photos from it until its lineup is added.' : ''}${story.gaps.length ? ' A stamped year is one the festival did not hold, with the source that says so.' : ''}</p>
   </section>`;
 }
 
@@ -768,7 +773,7 @@ function numbersSection(entry, story) {
   const first = yrs[0].year, last = yrs[yrs.length - 1].year;
   const bars = Array.from({ length: last - first + 1 }, (_, i) => first + i).map(y => {
     const e = yrs.find(x => x.year === y);
-    if (e) return `      <li style="--p:${Math.max(0.03, e.acts / max).toFixed(3)}"><a href="${editionHref(e)}" aria-label="${esc(nameNoYear(cfg))} ${y}: ${actsN(e.acts)}"><span class="v">${e.acts}</span><span class="b"></span><span class="y">’${String(y).slice(2)}</span></a></li>`;
+    if (e) return `      <li style="--p:${Math.max(0.03, e.acts / max).toFixed(3)}"><a href="${pastHref(e)}" aria-label="${esc(nameNoYear(cfg))} ${y}: ${actsN(e.acts)}"><span class="v">${e.acts}</span><span class="b"></span><span class="y">’${String(y).slice(2)}</span></a></li>`;
     const g = story.gaps.find(x => x.year === y);
     return `      <li class="${g ? 'gap' : 'none'}"><span class="v">${g ? '×' : ''}</span><span class="b"></span><span class="y">’${String(y).slice(2)}</span>${g ? `<span class="sr"> ${y}: ${esc(g.label)}</span>` : `<span class="sr"> ${y}: not in Plursky's library</span>`}</li>`;
   });
@@ -1889,6 +1894,7 @@ ${live.map(line).join('\n')}
 - [All festivals](${ORIGIN}/welcome/): upcoming festivals and their past years
 - [Festival artists](${ORIGIN}/artists/): one page per artist, with the festivals they play
 - [Festival genres](${ORIGIN}/genres/): artists grouped by genre
+- [Past festivals](${ORIGIN}/past/): earlier years of each festival, with the lineup, set times where published, and the source
 
 ## Optional
 

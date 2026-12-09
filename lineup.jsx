@@ -1981,6 +1981,10 @@ function ScheduleReviewSheet({ saved, onClose }) {
   const { perm } = useNotifications();
   const [st, setSt] = React.useState({ phase: "checking" });
   const [showAll, setShowAll] = React.useState(false);
+  // Free users check by hand here; Plus has ScheduleWatch do it for them. Say
+  // so where the need is felt, or nobody free ever learns it exists (#115).
+  const [plusOpen, setPlusOpen] = React.useState(false);
+  const plus = typeof _isPlusSub === "function" && _isPlusSub();
   const check = React.useCallback(() => {
     setSt({ phase: "checking" });
     fetchScheduleFeed(fid).then(feed => {
@@ -2109,8 +2113,15 @@ function ScheduleReviewSheet({ saved, onClose }) {
               Nothing changes until you apply. Your saved sets and reminders then follow the new times.
             </div>
           )}
+          {!plus && typeof PlusSheet === "function" && (st.phase === "ready" || st.phase === "current") && (
+            <button data-sched-watch-upsell onClick={() => setPlusOpen(true)} style={{
+              display: "block", width: "100%", minHeight: 44, marginBottom: 8, padding: "0", background: "none", border: "none",
+              textAlign: "left", fontSize: 12, lineHeight: 1.4, color: "var(--ember-ink)", cursor: "pointer", fontFamily: "inherit",
+            }}>Plursky+ checks for you and alerts you when a set you saved moves ›</button>
+          )}
           <div style={{ display: "flex", gap: 8, justifyContent: "flex-end" }}>{actions}</div>
         </div>
+        {plusOpen && <PlusSheet feature="schedule alerts" onClose={() => setPlusOpen(false)} />}
       </div>
     </div>,
     document.body

@@ -2550,6 +2550,8 @@ function CrewChat({ code, myPid, myName }) {
   const [reportMsg,   setReportMsg]   = React.useState(null);  // message being reported (opens reason sheet)
   const [reportSent,  setReportSent]  = React.useState(false);
   const [blockedPids, setBlockedPids] = React.useState(() => sbGetBlockedPids());
+  // The in-thread Plursky+ card opens the paywall sheet (#115: no dead ends).
+  const [plusOpen, setPlusOpen] = React.useState(false);
   // Connection + outbox banner state. The connection comes from
   // `navigator.onLine` (and the online/offline events). The queue size
   // comes from the outbox so the user can see "3 messages waiting" even
@@ -2844,20 +2846,22 @@ function CrewChat({ code, myPid, myName }) {
             </div>
           </div>
         ) : visibleMsgs.map((m, _msgIdx) => {
-          // P6: subtle promo card every 15 messages for free users
-          const _promoCard = (!window._isPlusSub?.() && _msgIdx > 0 && _msgIdx % 15 === 0) ? React.createElement("div", {
-            key: `promo-${_msgIdx}`, style: {
-              padding: "10px 14px", borderRadius: 12, marginBottom: 6, textAlign: "center",
-              background: "linear-gradient(135deg, rgba(var(--signal-rgb),0.08), rgba(var(--signal-rgb),0.08))",
+          // P6: subtle promo card every 15 messages for free users. A button
+          // that opens the paywall (#115 audit, 2026-12-09). It used to be a
+          // static div naming Crew Showdown and Festival DNA as Plus perks,
+          // but both export free with a watermark, and it hard-coded the US
+          // price, which is wrong on every other storefront. The sheet shows
+          // the store's own price; this names only what Plus really adds.
+          const _promoCard = (!window._isPlusSub?.() && typeof PlusSheet === "function" && _msgIdx > 0 && _msgIdx % 15 === 0) ? (
+            <button key={`promo-${_msgIdx}`} data-crew-plus-promo onClick={() => setPlusOpen(true)} style={{
+              display: "block", width: "100%", minHeight: 44, padding: "10px 14px", borderRadius: 12, marginBottom: 6,
+              textAlign: "center", cursor: "pointer", fontFamily: "inherit",
+              background: "rgba(var(--signal-rgb),0.08)",
               border: "1px solid rgba(var(--signal-rgb),0.12)",
-            },
-          },
-            React.createElement("div", { className: "mono", style: { fontSize: 9, letterSpacing: 1.2, color: "var(--signal-ink)", fontWeight: 700 } }, "✨ PLURSKY+ · CREW SHOWDOWN · FESTIVAL DNA · NO WATERMARKS"),
-            // Price must match a product that is actually in the RevenueCat offering.
-            // "$4.99 / festival" matched none: festival is $2.99 AND deferred (never
-            // created in ASC), and $4.99 is the MONTHLY price. Mirror the paywall's
-            // primary CTA so the teaser and the sheet quote the same number.
-            React.createElement("div", { className: "mono", style: { fontSize: 8, color: "var(--muted)", marginTop: 3 } }, "$14.99 · SEASON PASS"),
+            }}>
+              <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--signal-ink)", fontWeight: 700 }}>✨ PLURSKY+ · NO WATERMARKS · 1080P · CLOUD BACKUP</div>
+              <div className="mono" style={{ fontSize: 8, color: "var(--muted)", marginTop: 3 }}>SEE PLANS ›</div>
+            </button>
           ) : null;
           // Hide raw VOTE messages — their data is reflected in the poll
           // tally card. Poll messages render as a special card.
@@ -3129,6 +3133,7 @@ function CrewChat({ code, myPid, myName }) {
           fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.1, fontWeight: 700,
         }}>SEND</button>
       </div>
+      {plusOpen && <PlusSheet feature="everything in Plursky+" onClose={() => setPlusOpen(false)} />}
     </div>
   );
 }
