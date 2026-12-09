@@ -474,6 +474,21 @@ function preEventCountdown(savedIds) {
     mins: Math.floor(diff / 60000 % 60),
     secs: Math.floor(diff / 1000 % 60),
     weekend: FESTIVAL_CONFIG.weekendStartMs ? targetMs === FESTIVAL_CONFIG.weekendStartMs?.W2 ? "W2" : "W1" : null,
+    calDays: (() => {
+      if (typeof _calendarDaysUntil !== "function") return null;
+      var ymd = null;
+      try {
+        if (FESTIVAL_CONFIG.tz) ymd = new Intl.DateTimeFormat("en-CA", {
+          timeZone: FESTIVAL_CONFIG.tz,
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit"
+        }).format(targetMs);
+      } catch (e) {
+        ymd = null;
+      }
+      return ymd ? _calendarDaysUntil(ymd, now) : null;
+    })(),
     targetMs
   };
 }
@@ -2152,7 +2167,7 @@ function HomeScreen({
   var tba = typeof isScheduleTBA === "function" && isScheduleTBA(FESTIVAL_CONFIG.id);
   var savedRows = activeLineup(savedIds).filter(a => savedIds.includes(a.id)).sort((a, b) => (a.day ?? 99) - (b.day ?? 99) || (a.start ? toNightMin(a.start) : 9999) - (b.start ? toNightMin(b.start) : 9999));
   var liveCount = liveStrip.filter(s => s.artist).length;
-  var stampText = countdown ? countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN` : "";
+  var stampText = countdown ? countdown.days > 0 && countdown.calDays > 0 ? `IN ${countdown.calDays} DAY${countdown.calDays === 1 ? "" : "S"}` : countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN` : "";
   var steps = [{
     id: "people",
     title: ["Pick your", "people."],
@@ -2443,8 +2458,8 @@ function HeadlinerHighlights({
       paddingRight: 16
     }
   }, dayGroups.map(g => {
-    var gateMs = g.meta?.midnightUtc ? g.meta.midnightUtc + 18 * 3600000 : 0;
-    var daysUntil = gateMs > Date.now() ? Math.ceil((gateMs - Date.now()) / 86400000) : 0;
+    var ymd = g.meta && g.meta.y ? `${g.meta.y}-${String(g.meta.m + 1).padStart(2, "0")}-${String(g.meta.d).padStart(2, "0")}` : null;
+    var daysUntil = Math.max(0, _calendarDaysUntil(ymd, Date.now()) || 0);
     return React.createElement("div", {
       key: g.day,
       style: {

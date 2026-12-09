@@ -2117,6 +2117,16 @@ function _festivalEventDates(cfg) {
   }
   return null;
 }
+function _calendarDaysUntil(ymd, now) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd || "")) return null;
+  var [y, m, d] = ymd.split("-").map(Number);
+  var t = new Date(now);
+  return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 86400000);
+}
+function _festivalDaysToGo(cfg, now) {
+  var ev = cfg ? _festivalEventDates(cfg) : null;
+  return ev ? _calendarDaysUntil(ev.start, now) : null;
+}
 function _festivalWindow(c) {
   if (!c) return null;
   if (typeof c.startMs === "number" && typeof c.endMs === "number") return {

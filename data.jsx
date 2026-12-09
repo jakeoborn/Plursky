@@ -2242,6 +2242,24 @@ function _festivalEventDates(cfg) {
   return null;
 }
 
+// Whole calendar days from the viewer's today to a festival's first printed
+// day: 0 = starts today, 1 = tomorrow, null = no dates. Every "In N days"
+// label counts with this (board W02). startMs cannot be the input: it is gates
+// where a festival published hours (Tomorrowland Thailand, 13:00 ICT) and
+// local midnight where it did not (DWP), so subtracting it put two festivals
+// with the same printed dates a day apart. Same rule as the static /f/ pages'
+// "N days to go": the printed date against the viewer's own calendar.
+function _calendarDaysUntil(ymd, now) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd || "")) return null;
+  const [y, m, d] = ymd.split("-").map(Number);
+  const t = new Date(now);
+  return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 86400000);
+}
+function _festivalDaysToGo(cfg, now) {
+  const ev = cfg ? _festivalEventDates(cfg) : null;
+  return ev ? _calendarDaysUntil(ev.start, now) : null;
+}
+
 // A festival's window for ordering: its real startMs/endMs when it has both,
 // else whole UTC days from its printed `dates` (a 2027 stub announces dates
 // long before gate times exist). null = dates TBA, never sorted as epoch 0.
