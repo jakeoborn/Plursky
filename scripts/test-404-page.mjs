@@ -34,7 +34,7 @@ function problems(html) {
 const html = readFileSync(join(ROOT, '404.html'), 'utf8');
 for (const p of problems(html)) check(false, `404.html: ${p}`);
 check(true, '404.html scanned');
-for (const sm of ['sitemap.xml', 'sitemap-artists.xml', 'sitemap-genres.xml']) {
+for (const sm of ['sitemap.xml', 'sitemap-artists.xml', 'sitemap-genres.xml', 'sitemap-past.xml']) {
   const f = join(ROOT, sm);
   check(!existsSync(f) || !readFileSync(f, 'utf8').includes('/404.html'), `${sm} does not list 404.html`);
 }

@@ -1,0 +1,125 @@
+#!/usr/bin/env node
+// Past festival year pages (/past/), read from the committed files, no browser.
+//
+//   - exactly the editions pastPageIds() names have a page, and no other;
+//   - each page's schedule lists every set the edition file holds (day,
+//     stage, start), and its lineup every act, so nothing is dropped or added;
+//   - the source is said in the intro: an unofficial source by name, and a
+//     lineup-only edition says set times were not verified and prints no
+//     schedule;
+//   - canonical, h1 and title name the edition; every internal link lands on
+//     a file on disk; each page opens its edition in Plursky;
+//   - sitemap-past.xml lists exactly the pages + the index, robots.txt points
+//     at it, and festival pages link each paged year to its /past/ page.
+// Mutations at the end prove the main checks can fail.
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { pastPageIds } from './lib/past-pages.mjs';
+
+const ROOT = process.cwd();
+const H = p => JSON.parse(readFileSync(join(ROOT, 'data/historical', p), 'utf8'));
+const idx = H('index.json').editions;
+const want = pastPageIds(ROOT);
+let checks = 0, failed = 0;
+const check = (ok, msg) => { checks++; if (!ok) { failed++; if (failed <= 30) console.log(`  ✗  ${msg}`); } return ok; };
+const unesc = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+
+const dirs = new Set(readdirSync(join(ROOT, 'past'), { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name));
+check(want.size > 700, `only ${want.size} editions qualify for a page`);
+for (const id of want) check(dirs.has(id), `${id} qualifies but has no page`);
+for (const d of dirs) check(want.has(d), `past/${d}/ is not an edition that qualifies`);
+
+function problems(row, html) {
+  const out = [];
+  const ed = H(`editions/${row.id}.json`);
+  const timed = row.completeness !== 'lineup_only' && ed.sets.length > 0;
+  const name = `${row.festivalName} ${row.year}`;
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  if (!html.includes(`<link rel="canonical" href="https://plursky.com/past/${row.id}/">`)) out.push('canonical');
+  if (!html.includes(`<h1>${esc(name)}</h1>`)) out.push('h1');
+  if (!html.includes(`<title>${esc(name)} `)) out.push('title');
+  if (!html.includes(`href="/?tab=past&amp;edition=${row.id}"`)) out.push('no Open in Plursky link');
+  const intro = (/<p class="intro">([\s\S]*?)<\/p>/.exec(html) || [])[1] || '';
+  if (row.unofficialSource && !intro.includes(esc(row.unofficialSource.name))) out.push(`intro does not name the source ${row.unofficialSource.name}`);
+  if (row.unofficialSource && row.unofficialSource.kind !== 'festival_site' && !intro.includes('unofficial source')) out.push('intro does not say unofficial');
+  if (!timed && !intro.includes('Set times were not verified')) out.push('lineup-only intro does not say set times were not verified');
+  if (!timed && html.includes('id="sched-h"')) out.push('lineup-only page prints a schedule');
+  // Schedule: every set, under its day and stage, with its start.
+  const sched = (/<section aria-labelledby="sched-h">([\s\S]*?)<\/section>/.exec(html) || [])[1] || '';
+  const got = [];
+  let day = null, stage = null;
+  for (const line of sched.split('\n')) {
+    let m;
+    if ((m = /<h3 id="day-(\d+)">/.exec(line))) day = +m[1];
+    else if ((m = /<h4>(.*)<\/h4>/.exec(line))) stage = unesc(m[1]);
+    else if ((m = /<li><time (?:datetime="[^"]+T([0-9:]+)"|class="untimed")>/.exec(line))) {
+      const act = unesc((/<span>(?:<a [^>]+>)?([^<]*)/.exec(line) || [])[1] || '');
+      got.push(`${day}|${stage}|${m[1] || ''}|${act}`);
+    }
+  }
+  if (timed) {
+    const stageName = new Map(ed.stages.map(s => [s.id, s.name])), actName = new Map(ed.artists.map(a => [a.id, a.name]));
+    const exp = ed.sets.map(s => `${s.day}|${stageName.get(s.stageId) || 'Stage'}|${s.start || ''}|${actName.get(s.artistId) || s.artistId}`).sort();
+    const g = [...got].sort();
+    if (g.length !== exp.length || g.some((x, i) => x !== exp[i])) out.push(`schedule has ${g.length} sets, edition has ${exp.length}${g.find((x, i) => x !== exp[i]) ? ` (first diff ${g.find((x, i) => x !== exp[i])})` : ''}`);
+  }
+  // Lineup: every act once.
+  const lineup = (/<section aria-labelledby="lineup-h">([\s\S]*?)<\/section>/.exec(html) || [])[1] || '';
+  const acts = [...lineup.matchAll(/<li>(?:<a [^>]+>)?([^<]*)/g)].map(m => unesc(m[1])).sort();
+  const expActs = ed.artists.map(a => a.name).sort();
+  if (acts.length !== expActs.length || acts.some((x, i) => x !== expActs[i])) out.push(`lineup has ${acts.length} acts, edition has ${expActs.length}`);
+  // Internal links land on files.
+  for (const [, h] of html.matchAll(/href="(\/[^"#?]*)(?:#[^"]*)?"/g)) {
+    if (h === '/' || h.startsWith('/?')) continue;
+    const f = join(ROOT, decodeURIComponent(h), h.endsWith('/') ? 'index.html' : '');
+    if (!existsSync(f)) out.push(`dead link ${h}`);
+  }
+  return out;
+}
+
+const byId = new Map(idx.map(e => [e.id, e]));
+let sample = null;
+for (const id of [...want].sort()) {
+  const f = join(ROOT, 'past', id, 'index.html');
+  if (!existsSync(f)) continue;
+  const html = readFileSync(f, 'utf8');
+  for (const p of problems(byId.get(id), html)) check(false, `past/${id}/: ${p}`);
+  checks++;
+  if (!sample && byId.get(id).unofficialSource && byId.get(id).completeness !== 'lineup_only') sample = [byId.get(id), html];
+}
+
+// The index links every edition: a page when it has one, the app otherwise.
+const index = readFileSync(join(ROOT, 'past/index.html'), 'utf8');
+for (const e of idx) check(index.includes(`href="/past/${e.id}/"`) || index.includes(`href="/f/${e.id}/"`) || index.includes(`href="/f/${e.festivalId}-${e.year}/"`) || index.includes(`href="/?tab=past&amp;edition=${e.id}"`), `/past/ does not link ${e.id}`);
+
+// Sitemap and robots.
+const sm = readFileSync(join(ROOT, 'sitemap-past.xml'), 'utf8');
+const locs = new Set([...sm.matchAll(/<loc>https:\/\/plursky\.com\/past\/([^<]*)<\/loc>/g)].map(m => m[1].replace(/\/$/, '')));
+check(locs.has('') && locs.size === dirs.size + 1 && [...dirs].every(d => locs.has(d)), `sitemap-past.xml lists ${locs.size} URLs for ${dirs.size} pages + the index`);
+check(/^Sitemap: https:\/\/plursky\.com\/sitemap-past\.xml$/m.test(readFileSync(join(ROOT, 'robots.txt'), 'utf8')), 'robots.txt does not point at sitemap-past.xml');
+
+// Festival pages link each paged year to its page, never to the app instead.
+for (const d of readdirSync(join(ROOT, 'f'))) {
+  const f = join(ROOT, 'f', d, 'index.html');
+  if (!existsSync(f)) continue;
+  const html = readFileSync(f, 'utf8');
+  const ribbon = (/<ul class="ribbon">([\s\S]*?)<\/ul>/.exec(html) || [])[1] || '';
+  for (const [, id] of ribbon.matchAll(/href="\/\?tab=past&amp;edition=([^"]+)"/g)) check(!want.has(id), `f/${d}/ links ${id} to the app, not its /past/ page`);
+  for (const [, id] of ribbon.matchAll(/href="\/past\/([^"/]+)\/"/g)) check(dirs.has(id), `f/${d}/ links /past/${id}/, which has no page`);
+}
+
+// Mutations: each must be caught.
+if (sample) {
+  const [row, html] = sample;
+  const MUTANTS = [
+    ['a dropped set', h => h.replace(/\n      <li><time [^\n]*/, '')],
+    ['the source unnamed', h => h.replace(/(<p class="intro">[\s\S]*?)unofficial source, [^,]*,/, '$1a source,')],
+    ['a dropped act', h => h.replace(/(<section aria-labelledby="lineup-h">[\s\S]*?)\n      <li>[^\n]*/, '$1')],
+    ['a dead link', h => h.replace('href="/past/"', 'href="/pasts/"')],
+    ['no app link', h => h.replaceAll(`href="/?tab=past&amp;edition=${row.id}"`, 'href="/"')],
+  ];
+  for (const [what, mut] of MUTANTS) check(problems(row, mut(html)).length > 0, `mutation not caught: ${what}`);
+} else check(false, 'no unofficial timed edition to mutate');
+
+if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 5 mutations caught)`);
