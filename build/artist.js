@@ -44,6 +44,20 @@ async function fetchSetlists(artistName) {
     return [];
   }
 }
+function _slNewestFirst(list) {
+  var key = sl => {
+    var m = /^(\d{2})-(\d{2})-(\d{4})$/.exec(sl?.eventDate || "");
+    return m ? `${m[3]}${m[2]}${m[1]}` : "";
+  };
+  return list.slice().sort((a, b) => key(b).localeCompare(key(a)));
+}
+function _slRegion(city) {
+  if (!city) return "";
+  var cc = city.country?.code || "";
+  var sc = city.stateCode || "";
+  if ((cc === "US" || cc === "CA") && /^[A-Z]{2}$/.test(sc)) return sc;
+  return city.country?.name || cc || "";
+}
 function _slDate(d) {
   var [day, m, y] = d.split("-");
   return `${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m - 1]} ${+day}, ${y}`;
@@ -3266,7 +3280,7 @@ function ArtistScreen({
       color: "var(--ink-2)",
       marginTop: 3
     }
-  }, ev.location, ev.time ? ` · ${ev.time.slice(0, 5)}` : "")), ev.url && React.createElement("a", {
+  }, ev.location, ev.time ? ` · ${typeof fmt12 === "function" ? fmt12(ev.time.slice(0, 5)) : ev.time.slice(0, 5)}` : "")), ev.url && React.createElement("a", {
     href: tmAffiliateUrl(ev.url, "artist_shows"),
     target: "_blank",
     rel: tmAffiliateUrl(ev.url, "artist_shows") !== ev.url ? "sponsored noopener noreferrer" : "noopener noreferrer",
@@ -3405,14 +3419,14 @@ function ArtistScreen({
       fontWeight: 700,
       cursor: "pointer"
     }
-  }, "↻ RETRY")), Array.isArray(setlists) && setlists.map((sl, idx) => {
+  }, "↻ RETRY")), Array.isArray(setlists) && _slNewestFirst(setlists).map((sl, idx) => {
     var songs = (sl.sets?.set || []).flatMap(s => s.song || []);
     var isOpen = !!slExpanded[idx];
     var displaySongs = isOpen ? songs : songs.slice(0, 5);
     var isFest = _slIsThisFestival(sl);
     var venue = sl.venue?.name || "";
     var city = sl.venue?.city?.name || "";
-    var state = sl.venue?.city?.stateCode || sl.venue?.city?.country?.code || "";
+    var state = _slRegion(sl.venue?.city);
     return React.createElement("div", {
       key: idx,
       style: {
