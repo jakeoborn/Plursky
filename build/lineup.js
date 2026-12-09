@@ -1555,7 +1555,7 @@ function LineupScreen({
     id: "now",
     label: "Live",
     n: NOW.night === day ? (NOW.liveIds || []).length : 0
-  }].map(o => {
+  }].filter(o => !(o.id === "now" && _untimed)).map(o => {
     var on = filter === o.id;
     return React.createElement("button", {
       key: o.id,

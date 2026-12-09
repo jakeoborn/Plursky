@@ -1235,7 +1235,10 @@ function LineupScreen({ state, setState }) {
           ))}
         </div>
       )}
-      {[{ id: "saved", label: _untimed ? "Shortlist" : "My plan", n: _untimed ? totalSaved : dayStats.find(x => x.n === day)?.count }, { id: "now", label: "Live", n: NOW.night === day ? (NOW.liveIds || []).length : 0 }].map(o => {
+      {[{ id: "saved", label: _untimed ? "Shortlist" : "My plan", n: _untimed ? totalSaved : dayStats.find(x => x.n === day)?.count }, { id: "now", label: "Live", n: NOW.night === day ? (NOW.liveIds || []).length : 0 }]
+        // No set times yet means nothing can be live: a "Live" chip there is a
+        // dead filter (walkthrough W13, DWP before its times were published).
+        .filter(o => !(o.id === "now" && _untimed)).map(o => {
         const on = filter === o.id;
         return (
           <button key={o.id} aria-pressed={on} className="duo-chip" style={{ flex: "none" }}
