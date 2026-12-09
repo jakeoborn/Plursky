@@ -206,6 +206,10 @@ lineup-only edition already bills.
 | 164 | forbidden-kingdom-2021 | 67 | [`fk2021`](https://clashfinder.com/m/fk2021/) | 2/3/21 | 2021-06-04 |  |
 | 165 | lost-lands-2017 | 57 | [`lostlands2017`](https://clashfinder.com/m/lostlands2017/) | 2/1/10 | 2017-09-22 |  |
 
+## In progress
+
+- coachella-2018, coachella-2019, ultra-miami-2018: #711 (another window, opened 12-09).
+
 ## Done
 
 - tomorrowland-2024 — #705, `tml2024w1` + `tml2024w2`, 782 sets.
