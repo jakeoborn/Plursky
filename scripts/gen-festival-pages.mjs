@@ -1795,7 +1795,7 @@ ${JSON.stringify(crumbLd, null, 2)}
 </div></div>
 <div class="wrap">
 ${sections}
-  <footer><p><a href="/artists/">Festival artists</a> · <a href="/genres/">Genres</a> · <a href="${appStoreHref(ct)}">Get the app</a></p></footer>
+  <footer><p><a href="/past/">Past festival years</a> · <a href="/artists/">Festival artists</a> · <a href="/genres/">Genres</a> · <a href="${appStoreHref(ct)}">Get the app</a></p></footer>
 </div>
 </main>
 <script>(function(){var t=new Date(),y=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);document.querySelectorAll('ul.sets').forEach(function(ul){[].slice.call(ul.children).forEach(function(li){var e=li.getAttribute('data-end');if(e&&e<y){li.classList.add('past');ul.appendChild(li);}});});})();</script>
