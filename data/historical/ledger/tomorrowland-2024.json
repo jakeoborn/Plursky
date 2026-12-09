@@ -1,16 +1,419 @@
 {
   "id": "tomorrowland-2024",
-  "method": "official_lineup_html",
-  "official": "https://www.tomorrowland.com/en/festival/line-up/stages/friday-19-july-2024",
-  "chosen": "20240513185007",
-  "archivedUrl": "https://web.archive.org/web/20240513185007/https://www.tomorrowland.com/en/festival/line-up/stages/friday-19-july-2024",
-  "sha256": "765ef903ffd5e7c658b6b189657d67c8179eecf2185dc6fee1de862fbbb6543a",
-  "title": "Line-up - Festival - Tomorrowland",
-  "relayedVia": "firecrawl",
-  "tabs": [
-    "Stages 775",
-    "Artists 680"
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tml2024w1/",
+    "title": "Tomorrowland - Weekend 1 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-08-01",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "tinyfish",
+    "scope": "full",
+    "sha256": "ac17c6ef5df8179c49bdd63caf8e6152997e67eaf4616a50f03e137f2b8e8e76",
+    "bytes": 12689,
+    "parts": [
+      {
+        "url": "https://clashfinder.com/m/tml2024w2/",
+        "title": "Tomorrowland - Weekend 2 2024 Line-Up",
+        "edited": "2024-08-01",
+        "fetchedAt": "2026-12-09",
+        "fetchedVia": "tinyfish",
+        "sha256": "7c47fa3e9d1730b525922aa3edb2bdb24ab72bc407d120ba9348a356e1b797e0",
+        "bytes": 12971
+      }
+    ]
+  },
+  "printed": {
+    "title": "Tomorrowland - Weekend 1 2024",
+    "days": [
+      "Thursday 18th July",
+      "Friday 19th July",
+      "Saturday 20th July",
+      "Sunday 21st July",
+      "Thursday 25th July",
+      "Friday 26th July",
+      "Saturday 27th July",
+      "Sunday 28th July"
+    ],
+    "titles": [
+      "Tomorrowland - Weekend 1 2024",
+      "Tomorrowland - Weekend 2 2024"
+    ],
+    "clock": "24-hour"
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "tomorrowland",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "W1 2024-07-19..2024-07-21; W2 2024-07-26..2024-07-28",
+    "evidence": "https://en.wikipedia.org/wiki/Tomorrowland_(festival)",
+    "published": "2026-11-04T04:51:44Z rev 1383688823"
+  },
+  "spellings": {
+    "DJ HEARTSTRING": "DJ Heartstring",
+    "Daybreak session: Laidback Luke presents Wayback Luke": "Daybreak Session: Laidback Luke presents Wayback Luke"
+  },
+  "stageHosts": {
+    "Mainstage hosted by MC Stretch": "Mainstage",
+    "Afterlife @ Freedom by Bud": "Freedom by Bud",
+    "Rampage @ The Rose Garden hosted by MC Mota": "The Rose Garden",
+    "Bonzai @ The Rose Garden": "The Rose Garden",
+    "Sub Zero Project @ The Rose Garden": "The Rose Garden",
+    "Mangrove @ Elixir": "Elixir",
+    "RADS @ Elixir": "Elixir",
+    "Team DAMP @ Elixir": "Elixir",
+    "Footworxx @ Cage": "Cage",
+    "One87 presents @ Cage hosted by MC Gusto, MC Nice & Visinobi": "Cage",
+    "Crystal @ The Rave Cave": "The Rave Cave",
+    "Weareoneworld @ The Rave Cave": "The Rave Cave",
+    "Sunnery James & Ryan Marciano present Amazone project @ Planaxis": "Planaxis",
+    "2010 - 2012 @ Planaxis": "Planaxis",
+    "Glitterbox @ Rise by Coke Studio": "Rise by Coke Studio",
+    "Psygathering @ Rise by Coke Studio": "Rise by Coke Studio",
+    "Teletech @ Atmosphere": "Atmosphere",
+    "Andromedik Invites @ Atmosphere": "Atmosphere",
+    "Amber Broos @ Atmosphere": "Atmosphere",
+    "Sulta Selects @ Core": "Core",
+    "Bonobo Outlier @ Core": "Core",
+    "Keinemusik presents @ Crystal Garden": "Crystal Garden",
+    "Label x Selected @ Crystal Garden": "Crystal Garden",
+    "Smash The House @ The Library": "The Library",
+    "Terra Solis @ Melodia by Casa Corona": "Melodia by Casa Corona",
+    "Shomi @ Melodia by Casa Corona": "Melodia by Casa Corona",
+    "Rampage x UKF @ The Rose Garden hosted by MC Mota": "The Rose Garden",
+    "Tweekamania @ The Rose Garden hosted by MC Villain": "The Rose Garden",
+    "Flavasoul @ Elixir hosted by MC Rim": "Elixir",
+    "Vunzige Deuntjes @ Elixir hosted by Eddiethehost & MC Claudio": "Elixir",
+    "Brownies & Lemonade @ Cage": "Cage",
+    "Winterclubbing @ The Rave Cave": "The Rave Cave",
+    "Monstercat @ Planaxis": "Planaxis",
+    "Cafeina @ Rise by Coke Studio": "Rise by Coke Studio",
+    "Yves V presents V SESSIONS @ Rise by Coke Studio": "Rise by Coke Studio",
+    "Drumcode @ Atmosphere": "Atmosphere",
+    "Exhale @ Atmosphere": "Atmosphere",
+    "Planet Eliza @ Core": "Core",
+    "hosted by DJ Boring @ Core": "Core",
+    "Zamna @ Crystal Garden": "Crystal Garden",
+    "Tomorrowland Music @ The Library": "The Library",
+    "Lost Frequencies & Friends @ The Library": "The Library",
+    "With Love From Ibiza @ Melodia by Casa Corona": "Melodia by Casa Corona",
+    "Disco Zonderdag @ Melodia by Casa Corona": "Melodia by Casa Corona"
+  },
+  "excluded": [
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "13:30",
+      "end": "14:15",
+      "billing": "DJ Mars",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "14:15",
+      "end": "15:00",
+      "billing": "Bosart",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Dietro",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "15:45",
+      "end": "16:30",
+      "billing": "Voltage",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "16:30",
+      "end": "17:15",
+      "billing": "Elfigo",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "17:15",
+      "end": "18:00",
+      "billing": "Arthur Lewis ft. Gerben Tuerlinckx",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "18:00",
+      "end": "18:45",
+      "billing": "Nina Black",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "18:45",
+      "end": "19:30",
+      "billing": "Michael Amani",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "19:30",
+      "end": "20:15",
+      "billing": "The Oddword",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "20:15",
+      "end": "20:45",
+      "billing": "Andromedik",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "20:45",
+      "end": "21:15",
+      "billing": "Mandy",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "21:15",
+      "end": "22:00",
+      "billing": "Agents Of Time",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "22:00",
+      "end": "22:45",
+      "billing": "Quintino",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "22:45",
+      "end": "23:30",
+      "billing": "Salvatore Ganacci",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 18th July",
+      "stage": "The Gathering hosted by MC Gunner",
+      "start": "23:30",
+      "end": "00:00",
+      "billing": "Da Tweekaz",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "13:30",
+      "end": "14:15",
+      "billing": "Troublemen",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "14:15",
+      "end": "14:45",
+      "billing": "Magik",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "14:45",
+      "end": "15:30",
+      "billing": "5napback",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "Prinz",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "16:15",
+      "end": "17:00",
+      "billing": "Delafino & DJ Licious",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Manuals b2b Meaghan",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "17:45",
+      "end": "18:30",
+      "billing": "Julian Cross",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "18:30",
+      "end": "19:15",
+      "billing": "Henri PFR",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "19:15",
+      "end": "20:00",
+      "billing": "MATTN",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "20:00",
+      "end": "20:45",
+      "billing": "Regi & Yves V",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "20:45",
+      "end": "21:30",
+      "billing": "Nicky Romero",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "21:30",
+      "end": "22:15",
+      "billing": "Afrojack",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "22:15",
+      "end": "23:00",
+      "billing": "Amelie Lens",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 25th July",
+      "stage": "The Gathering",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Dimitri Vegas (vinyl set)",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": 1,
+      "stage": "The Library",
+      "start": "00:35",
+      "end": "00:45",
+      "billing": "Q DANCE End show",
+      "why": "Not a performer: \"Q DANCE End show\" is the night's closing show segment and \"Mainstage Livestream\" is the Mainstage broadcast shown on The Library screen."
+    },
+    {
+      "day": 2,
+      "stage": "Rise by Coke Studio",
+      "start": "12:30",
+      "end": "14:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 2,
+      "stage": "House of Fortune by JBL",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Core",
+      "start": "13:00",
+      "end": "14:30",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Core",
+      "start": "14:30",
+      "end": "16:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "The Library",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Mainstage Livestream",
+      "why": "Not a performer: \"Q DANCE End show\" is the night's closing show segment and \"Mainstage Livestream\" is the Mainstage broadcast shown on The Library screen."
+    },
+    {
+      "day": 3,
+      "stage": "House of Fortune by JBL",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "The Library",
+      "start": "00:35",
+      "end": "00:45",
+      "billing": "Q DANCE End show",
+      "why": "Not a performer: \"Q DANCE End show\" is the night's closing show segment and \"Mainstage Livestream\" is the Mainstage broadcast shown on The Library screen."
+    },
+    {
+      "day": 6,
+      "stage": "The Library",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Mainstage Livestream",
+      "why": "Not a performer: \"Q DANCE End show\" is the night's closing show segment and \"Mainstage Livestream\" is the Mainstage broadcast shown on The Library screen."
+    }
   ],
+  "verified": {
+    "billings": 683,
+    "inSourceText": true,
+    "sets": 782
+  },
   "stageOrder": [
     "Mainstage",
     "Freedom by Bud",
@@ -19,377 +422,14 @@
     "Cage",
     "The Rave Cave",
     "Planaxis",
-    "Melodia by Casa Corona",
     "Rise by Coke Studio",
     "Atmosphere",
     "Core",
-    "House of Fortune by JBL",
     "Crystal Garden",
     "The Library",
+    "Melodia by Casa Corona",
+    "House of Fortune by JBL",
     "Moosebar"
   ],
-  "hosts": [
-    {
-      "day": 1,
-      "stage": "The Rose Garden",
-      "host": "Rampage"
-    },
-    {
-      "day": 1,
-      "stage": "Elixir",
-      "host": "Mangrove"
-    },
-    {
-      "day": 1,
-      "stage": "Cage",
-      "host": "Footworxx"
-    },
-    {
-      "day": 1,
-      "stage": "Planaxis",
-      "host": "Sunnery James & Ryan Marciano present Amazone project"
-    },
-    {
-      "day": 1,
-      "stage": "Melodia by Casa Corona",
-      "host": "Terra Solis"
-    },
-    {
-      "day": 1,
-      "stage": "Atmosphere",
-      "host": "Teletech"
-    },
-    {
-      "day": 1,
-      "stage": "Core",
-      "host": "Sulta Selects"
-    },
-    {
-      "day": 1,
-      "stage": "Crystal Garden",
-      "host": "Keinemusik presents"
-    },
-    {
-      "day": 2,
-      "stage": "The Rose Garden",
-      "host": "Bonzai"
-    },
-    {
-      "day": 2,
-      "stage": "Elixir",
-      "host": "RADS"
-    },
-    {
-      "day": 2,
-      "stage": "The Rave Cave",
-      "host": "Crystal"
-    },
-    {
-      "day": 2,
-      "stage": "Rise by Coke Studio",
-      "host": "Glitterbox"
-    },
-    {
-      "day": 2,
-      "stage": "Atmosphere",
-      "host": "Andromedik Invites"
-    },
-    {
-      "day": 2,
-      "stage": "Core",
-      "host": "Bonobo Outlier"
-    },
-    {
-      "day": 2,
-      "stage": "The Library",
-      "host": "Lost Frequencies & Friends"
-    },
-    {
-      "day": 3,
-      "stage": "Freedom by Bud",
-      "host": "Afterlife"
-    },
-    {
-      "day": 3,
-      "stage": "The Rose Garden",
-      "host": "Sub Zero Project"
-    },
-    {
-      "day": 3,
-      "stage": "Elixir",
-      "host": "Team DAMP"
-    },
-    {
-      "day": 3,
-      "stage": "Cage",
-      "host": "One87 presents"
-    },
-    {
-      "day": 3,
-      "stage": "The Rave Cave",
-      "host": "Weareoneworld"
-    },
-    {
-      "day": 3,
-      "stage": "Planaxis",
-      "host": "2010 - 2012"
-    },
-    {
-      "day": 3,
-      "stage": "Melodia by Casa Corona",
-      "host": "Shomi"
-    },
-    {
-      "day": 3,
-      "stage": "Rise by Coke Studio",
-      "host": "Psygathering"
-    },
-    {
-      "day": 3,
-      "stage": "Atmosphere",
-      "host": "Amber Broos"
-    },
-    {
-      "day": 3,
-      "stage": "Crystal Garden",
-      "host": "Label x Selected"
-    },
-    {
-      "day": 3,
-      "stage": "The Library",
-      "host": "Smash The House"
-    },
-    {
-      "day": 4,
-      "stage": "The Rose Garden",
-      "host": "Rampage x UKF"
-    },
-    {
-      "day": 4,
-      "stage": "Elixir",
-      "host": "Flavasoul"
-    },
-    {
-      "day": 4,
-      "stage": "Cage",
-      "host": "Footworxx"
-    },
-    {
-      "day": 4,
-      "stage": "The Rave Cave",
-      "host": "Winterclubbing"
-    },
-    {
-      "day": 4,
-      "stage": "Melodia by Casa Corona",
-      "host": "Terra Solis"
-    },
-    {
-      "day": 4,
-      "stage": "Rise by Coke Studio",
-      "host": "Cafeina"
-    },
-    {
-      "day": 4,
-      "stage": "Atmosphere",
-      "host": "Drumcode"
-    },
-    {
-      "day": 5,
-      "stage": "The Rose Garden",
-      "host": "Bonzai"
-    },
-    {
-      "day": 5,
-      "stage": "Elixir",
-      "host": "Vunzige Deuntjes"
-    },
-    {
-      "day": 5,
-      "stage": "Planaxis",
-      "host": "Monstercat"
-    },
-    {
-      "day": 5,
-      "stage": "Melodia by Casa Corona",
-      "host": "With Love From Ibiza"
-    },
-    {
-      "day": 5,
-      "stage": "Rise by Coke Studio",
-      "host": "Yves V presents V SESSIONS"
-    },
-    {
-      "day": 5,
-      "stage": "Core",
-      "host": "Planet Eliza"
-    },
-    {
-      "day": 5,
-      "stage": "Crystal Garden",
-      "host": "Zamna"
-    },
-    {
-      "day": 5,
-      "stage": "The Library",
-      "host": "Lost Frequencies & Friends"
-    },
-    {
-      "day": 6,
-      "stage": "Freedom by Bud",
-      "host": "Afterlife"
-    },
-    {
-      "day": 6,
-      "stage": "The Rose Garden",
-      "host": "Tweekamania"
-    },
-    {
-      "day": 6,
-      "stage": "Elixir",
-      "host": "Team DAMP"
-    },
-    {
-      "day": 6,
-      "stage": "Cage",
-      "host": "Brownies & Lemonade"
-    },
-    {
-      "day": 6,
-      "stage": "Planaxis",
-      "host": "2010 - 2012"
-    },
-    {
-      "day": 6,
-      "stage": "Melodia by Casa Corona",
-      "host": "DiscoZonderdag"
-    },
-    {
-      "day": 6,
-      "stage": "Rise by Coke Studio",
-      "host": "Psygathering"
-    },
-    {
-      "day": 6,
-      "stage": "Atmosphere",
-      "host": "Exhale"
-    },
-    {
-      "day": 6,
-      "stage": "Core",
-      "host": "hosted by DJ Boring"
-    },
-    {
-      "day": 6,
-      "stage": "The Library",
-      "host": "Smash The House"
-    }
-  ],
-  "crossTab": [],
-  "considered": [
-    {
-      "captureTimestamp": "20240507140059",
-      "archivedUrl": "https://web.archive.org/web/20240507140059/https://www.tomorrowland.com/en/festival/line-up/stages/friday-19-july-2024",
-      "sha256": "f1b5e0c2596c4a5c75a40a4a6250e04b7703f64ce9d8a88b8490b458c7fe71a9",
-      "bytes": 495903,
-      "via": "firecrawl",
-      "title": "Line-up - Festival - Tomorrowland",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Friday 19 July 2024",
-        "Saturday 20 July 2024",
-        "Sunday 21 July 2024",
-        "Friday 26 July 2024",
-        "Saturday 27 July 2024",
-        "Sunday 28 July 2024"
-      ],
-      "billings": 675,
-      "diffVsChosen": [
-        "added by the final: Funktastix",
-        "added by the final: PARISI (live)",
-        "added by the final: Matisse & Sadko",
-        "added by the final: Tigerlily",
-        "added by the final: Sickzombies",
-        "added by the final: SUNZZ",
-        "removed by the final: Funtastix",
-        "removed by the final: Parisi (Live)",
-        "removed by the final: TigerLily",
-        "removed by the final: Sick Zombies",
-        "removed by the final: Sunzz"
-      ]
-    },
-    {
-      "captureTimestamp": "20240512060510",
-      "archivedUrl": "https://web.archive.org/web/20240512060510/https://www.tomorrowland.com/en/festival/line-up/stages/friday-19-july-2024",
-      "sha256": "427c5cf43c45fe820ac3a699824c5e4ed9fd20f830746cbd58856d4eff16d29d",
-      "bytes": 511780,
-      "via": "firecrawl",
-      "title": "Line-up - Festival - Tomorrowland",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Friday 19 July 2024",
-        "Saturday 20 July 2024",
-        "Sunday 21 July 2024",
-        "Friday 26 July 2024",
-        "Saturday 27 July 2024",
-        "Sunday 28 July 2024"
-      ],
-      "billings": 676,
-      "diffVsChosen": []
-    },
-    {
-      "captureTimestamp": "20240513185007",
-      "archivedUrl": "https://web.archive.org/web/20240513185007/https://www.tomorrowland.com/en/festival/line-up/stages/friday-19-july-2024",
-      "sha256": "765ef903ffd5e7c658b6b189657d67c8179eecf2185dc6fee1de862fbbb6543a",
-      "bytes": 511781,
-      "via": "firecrawl",
-      "title": "Line-up - Festival - Tomorrowland",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Friday 19 July 2024",
-        "Saturday 20 July 2024",
-        "Sunday 21 July 2024",
-        "Friday 26 July 2024",
-        "Saturday 27 July 2024",
-        "Sunday 28 July 2024"
-      ],
-      "billings": 676
-    }
-  ],
-  "dropped": [
-    {
-      "day": 2,
-      "stage": "House of Fortune by JBL",
-      "billing": "To be announced",
-      "category": "unnamed-slot",
-      "reason": "unnamed slot: no performer was billed"
-    },
-    {
-      "day": 3,
-      "stage": "Core",
-      "billing": "To be announced",
-      "category": "unnamed-slot",
-      "reason": "unnamed slot: no performer was billed"
-    },
-    {
-      "day": 3,
-      "stage": "House of Fortune by JBL",
-      "billing": "To be announced",
-      "category": "unnamed-slot",
-      "reason": "unnamed slot: no performer was billed"
-    },
-    {
-      "day": 4,
-      "stage": "Planaxis",
-      "billing": "To be announced",
-      "category": "unnamed-slot",
-      "reason": "unnamed slot: no performer was billed"
-    }
-  ]
+  "dropped": []
 }
