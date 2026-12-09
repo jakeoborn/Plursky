@@ -35,6 +35,8 @@ import vm from 'node:vm';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { pageEligible } from './lib/artist-pages.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
+import { lookback, chartFrame, clockOfNight, yearRange } from './lib/career-lookback.mjs';
+import { sourceShort } from './historical/unofficial.mjs';
 
 const ROOT = process.cwd();
 const CHECK = process.argv.includes('--check');
@@ -52,6 +54,25 @@ const photoCtx = { window: {} };
 vm.runInNewContext(readFileSync(path.join(ROOT, 'data/artist-photos.js'), 'utf8'), photoCtx);
 const PHOTOS = photoCtx.window.PLURSKY_ARTIST_PHOTOS || {};
 const hasFestPage = id => existsSync(path.join(ROOT, 'f', id, 'index.html'));
+// A past edition's own page (/past/<id>/), once that generator has written it.
+const hasPastPage = id => existsSync(path.join(ROOT, 'past', id, 'index.html'));
+const festHref = id => hasFestPage(id) ? `/f/${id}/` : hasPastPage(id) ? `/past/${id}/` : null;
+const festLink = f => { const h = festHref(f.id); return h ? `<a href="${esc(h)}">${esc(f.name)}</a>` : esc(f.name); };
+
+// The library's edition files say where a past year's times came from. A
+// year read from a fan timetable or an article names that source on its row.
+const HIST = path.join(ROOT, 'data/historical/editions');
+const viaOf = new Map();
+let LIB_LAST = '';
+for (const fn of readdirSync(HIST).filter(f => f.endsWith('.json'))) {
+  const ed = JSON.parse(readFileSync(path.join(HIST, fn), 'utf8'));
+  for (const d of ed.days || []) if (d.date > LIB_LAST) LIB_LAST = d.date;
+  if (ed.provenance?.unofficial && ed.provenance.source && ed.sets?.length) viaOf.set(ed.id, sourceShort(ed.provenance.source));
+}
+// The look-back compares only what has been played: rows dated up to the last
+// day the library holds. Read from the data, never from today, so --check
+// gives the same answer on any day.
+const AS_OF = (() => { const d = new Date(`${LIB_LAST}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); })();
 
 // careers billing row: [id, festIdx, date, stage, start, end, setTag, role, closing,
 //   mainStage, partners, published, openEnd, liveId, date2?]
@@ -135,7 +156,7 @@ ${later.map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLabel(b.dat
   const archived = past.some(b => b.published);
   const history = [...byYear.keys()].sort((x, y) => y - x).map(y => `    <h3>${y}</h3>
     <ul class="sets">
-${byYear.get(y).map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLabel(b.date))}</time><span><strong>${hasFestPage(b.fest.id) ? `<a href="/f/${esc(b.fest.id)}/">${esc(b.fest.name)}</a>` : esc(b.fest.name)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published ${esc(dayLabel(b.published))}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
+${byYear.get(y).map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLabel(b.date))}</time><span><strong>${festLink(b.fest)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published ${esc(dayLabel(b.published))}</span>` : ''}${viaOf.has(b.fest.id) ? ` <span class="via">via ${esc(viaOf.get(b.fest.id))}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
     </ul>
 `).join('');
 
@@ -144,6 +165,9 @@ ${byYear.get(y).map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLab
   for (const b of bs) for (const p of b.partners) pc.set(p, (pc.get(p) || 0) + 1);
   const partners = [...pc].sort((x, y) => y[1] - x[1] || nameOf(x[0]).localeCompare(nameOf(y[0])));
   const also = [...(r.parents || []), ...(r.projects || [])].filter(k => k !== key);
+
+  const L = lookback(a.b, careers.festivals, AS_OF);
+  const look = lookbackHtml(name, L);
 
   const photo = photoFor(key);
   const tile = `<div class="tile" aria-hidden="true">${esc((name.match(/[\p{L}\p{N}]/u) || ['?'])[0].toUpperCase())}</div>`;
@@ -180,14 +204,117 @@ ${byYear.get(y).map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLab
   <div class="head">${pic}<div>
   <h1>${esc(name)}</h1>
   <p class="intro">${esc(intro)}</p>
-${also.length ? `  <p class="note">Also billed as ${also.map(link).join(', ')}.</p>\n` : ''}  <p class="go"><a class="btn primary" href="${openHref}">Open in Plursky</a></p>
+${heroStats(L, bs)}${also.length ? `  <p class="note">Also billed as ${also.map(link).join(', ')}.</p>\n` : ''}  <p class="go"><a class="btn primary" href="${openHref}">Open in Plursky</a></p>
   </div></div>
 </div></div>
 <div class="wrap">
-${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
+${look}${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
 </div>
 </main>`;
   return { title, desc: intro, url, ld: [ld, crumbs], body };
+}
+
+// ── The career look-back (scripts/lib/career-lookback.mjs) ────────────
+// Hero numbers, the start-time chart, the claims and one timeline per
+// festival played in two or more years. Markup only: no <ul class="sets">,
+// so the billing rows below stay the one list the page gate counts.
+function heroStats(L, bs) {
+  const brands = new Set(bs.map(b => b.fest.brand)).size, eds = new Set(bs.map(b => b.fest.id)).size;
+  const ys = L.played.map(x => x.year).filter(Boolean);
+  const cells = [[brands, brands === 1 ? 'festival' : 'festivals'], [eds, eds === 1 ? 'festival edition' : 'festival editions']];
+  if (ys.length) cells.push([Math.min(...ys) === Math.max(...ys) ? `${ys[0]}` : `${Math.min(...ys)}–${String(Math.max(...ys)).slice(2)}`, 'years on lineups']);
+  if (L.timed.length) cells.push([L.timed.length, L.timed.length === 1 ? 'timed set played' : 'timed sets played']);
+  return `  <dl class="stats">${cells.map(([v, k]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>\n`;
+}
+
+function chartHtml(name, L) {
+  if (L.byYear.length < 2) return '';
+  const fr = chartFrame(L.timed), y0 = L.byYear[0].year, y1 = L.byYear[L.byYear.length - 1].year, N = y1 - y0 + 1;
+  const top = n => ((fr.hi - n) / (fr.hi - fr.lo) * 100).toFixed(2), left = i => ((i + 0.5) / N * 100).toFixed(2);
+  const hours = [];
+  for (let h = fr.lo; h <= fr.hi; h += 60) hours.push(h);
+  const step = hours.length > 8 ? 2 : 1;
+  const dots = L.byYear.flatMap(b => {
+    const k = b.sets.length, band = 100 / N, gap = Math.min(band * 0.55 / Math.max(k, 1), 1.8);
+    return [...b.sets].sort((p, q) => String(p.date).localeCompare(String(q.date))).map((x, j) => {
+      const l = (Number(left(b.year - y0)) + (j - (k - 1) / 2) * gap).toFixed(2);
+      const t = `${x.fest.name}${x.stage ? `, ${x.stage}` : ''}, ${clockOfNight(x.n)}${x.main ? ', main stage' : ''}${x.closing ? ', closed the stage' : ''}`;
+      return `<span class="dot${x.main ? ' main' : ''}${x.closing ? ' close' : ''}" style="left:${l}%;top:${top(x.n)}%" title="${esc(t)}"></span>`;
+    });
+  });
+  const pts = L.byYear.map(b => `${(Number(left(b.year - y0)) * 10).toFixed(1)},${(Number(top(b.median)) * 10).toFixed(1)}`).join(' ');
+  const yrs = [];
+  for (let y = y0; y <= y1; y++) yrs.push(y);
+  const lab = (y, i) => (N > 10 && i % 2 === 1 && y !== y1) ? '' : (N > 6 ? `’${String(y).slice(2)}` : `${y}`);
+  const a = L.byYear[0], z = L.byYear[L.byYear.length - 1];
+  const aria = `${name}'s set start times by year, ${y0} to ${y1}. Median start ${clockOfNight(a.median)} in ${a.year}, ${clockOfNight(z.median)} in ${z.year}.`;
+  return `    <figure class="chart" aria-label="${esc(aria)}">
+      <div class="plot">
+${hours.map((h, i) => `        <span class="grid" style="top:${top(h)}%"></span>${i % step === 0 ? `<span class="yl" style="top:${top(h)}%">${esc(clockOfNight(h).replace(':00', ''))}</span>` : ''}`).join('\n')}
+        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" vector-effect="non-scaling-stroke"/></svg>
+        ${dots.join('')}
+      </div>
+      <div class="xl" aria-hidden="true">${yrs.map((y, i) => `<span style="left:${left(i)}%">${lab(y, i)}</span>`).join('')}</div>
+      <figcaption><span><i class="k dot-k"></i>a timed set</span><span><i class="k line-k"></i>median start that year</span>${L.timed.some(x => x.closing) ? '<span><i class="k close-k"></i>closed the stage</span>' : ''}${L.timed.some(x => x.main) ? '<span><i class="k main-k"></i>main stage</span>' : ''}<span>Later sets sit higher. A set after midnight counts with the night before.</span></figcaption>
+    </figure>
+`;
+}
+
+// One line per distinct set in a year: a set printed the same on both
+// weekends (ACL, Coachella) reads once, with "both weekends" or "×N".
+function setChips(sets) {
+  const groups = [];
+  for (const x of sets) {
+    const g = groups.find(g => g.x.stage === x.stage && g.x.start === x.start && g.x.end === x.end && g.x.closing === x.closing && g.x.main === x.main);
+    if (g) { g.n++; g.dates.push(x.date); } else groups.push({ x, n: 1, dates: [x.date] });
+  }
+  return groups.map(({ x, n, dates }) => {
+    const weeks = n === 2 && dates[0] && dates[1] && Math.abs(Date.parse(dates[1]) - Date.parse(dates[0])) === 7 * 864e5;
+    const t = x.start ? `${clock(x.start)}${x.end && !x.openEnd ? `–${clock(x.end)}` : ''}` : 'time TBA';
+    return `<span class="set"><span class="stg">${esc(x.stage || 'Stage TBA')}</span><span class="tm">${esc(t)}</span>${weeks ? '<span class="rep">both weekends</span>' : n > 1 ? `<span class="rep">×${n}</span>` : ''}${x.main ? '<span class="tag">main stage</span>' : ''}${x.closing ? '<span class="tag close">closed the stage</span>' : ''}</span>`;
+  }).join('');
+}
+
+function festTimeline(F) {
+  const head = F.steps[F.steps.length - 1].sets[0].fest;
+  return `      <article class="fest">
+        <h4>${esc(F.name)} <span>${F.years.length} years · ${esc(yearRange(F.years))}</span></h4>
+        <ol class="steps">
+${F.steps.map(st => {
+    const mv = st.move, bits = [];
+    if (mv?.text) bits.push(mv.shift >= 15 ? `<b class="up">↑ ${esc(mv.text)}</b>` : mv.shift <= -15 ? `<b class="dn">↓ ${esc(mv.text)}</b>` : `<b>${esc(mv.text)}</b>`);
+    if (mv?.stageChange) bits.push('new stage');
+    if (mv?.toMain) bits.push('to the main stage');
+    const yr = festHref(st.sets[0].fest.id) ? `<a href="${esc(festHref(st.sets[0].fest.id))}">${st.year}</a>` : `${st.year}`;
+    return `          <li><span class="yr">${yr}</span><span class="body">${bits.length ? `<span class="mv">${bits.join(' · ')}</span>` : ''}${setChips(st.sets)}</span></li>`;
+  }).join('\n')}
+        </ol>
+      </article>
+`;
+}
+
+function lookbackHtml(name, L) {
+  if (L.played.length < 2) return '';
+  const facts = L.facts.length ? `    <dl class="facts">
+${L.facts.map(f => `      <div data-fact="${f.k}"><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd><dd class="sub">${esc(f.sub)}</dd></div>`).join('\n')}
+    </dl>
+` : '';
+  const shown = L.festivals.slice(0, 6), more = L.festivals.slice(6);
+  const fests = L.festivals.length ? `    <h3>Year by year at each festival</h3>
+    <p class="note">Each year's stages and start times. The arrow compares that year's latest set with the year before's. Times are as each source printed them, in the festival's own time zone.</p>
+    <div class="fests">
+${shown.map(festTimeline).join('')}    </div>
+${more.length ? `    <details class="more"><summary>${more.length} more festival${more.length === 1 ? '' : 's'}</summary>
+    <div class="fests">
+${more.map(festTimeline).join('')}    </div>
+    </details>
+` : ''}` : '';
+  const chart = chartHtml(name, L);
+  return `  <section aria-labelledby="look-h" class="look">
+    <h2 id="look-h">Career look-back</h2>
+    <p class="lede">When and where ${esc(name)} has played, from ${new Set(L.played.map(x => x.fest.id)).size} festival editions in Plursky's records.</p>
+${facts}${chart ? `    <h3>Start time by year</h3>\n${chart}` : ''}${fests}  </section>
+`;
 }
 
 function link(k) { return onSite.has(k) ? `<a href="/artists/${esc(k)}/">${esc(nameOf(k))}</a>` : esc(nameOf(k)); }
@@ -295,6 +422,59 @@ ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(-
 ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; }
 ul.sets li time { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
 .tz, .pub, .with { color:var(--text-2); font-size:13px; }
+.via { color:var(--text-3); font-size:12px; font-style:italic; }
+dl.stats { display:flex; flex-wrap:wrap; gap:10px 28px; margin:16px 0 0; }
+dl.stats div { display:flex; flex-direction:column-reverse; }
+dl.stats dt { color:var(--text-3); font-size:11px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
+dl.stats dd { margin:0; font-size:26px; font-weight:600; line-height:1.15; font-variant-numeric:tabular-nums; }
+.look .lede { color:var(--text-2); margin:0 0 18px; }
+dl.facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; margin:0 0 8px; }
+dl.facts div { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+dl.facts dt { color:var(--text-3); font-size:11px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
+dl.facts dd { margin:4px 0 0; font-size:19px; font-weight:600; line-height:1.25; overflow-wrap:anywhere; }
+dl.facts dd.sub { font-size:13px; font-weight:400; color:var(--text-2); }
+dl.facts div[data-fact="shift"] { border-color:var(--signal); }
+figure.chart { margin:10px 0 0; padding:18px 16px 14px 0; background:var(--paper-2); border:1px solid var(--line); border-radius:8px; }
+.plot { position:relative; height:240px; margin:8px 8px 0 64px; }
+.plot .grid { position:absolute; left:0; right:0; border-top:1px solid var(--line); }
+.plot .yl { position:absolute; left:-58px; width:50px; text-align:right; transform:translateY(-50%); color:var(--text-3); font-size:11px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.plot svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.plot polyline { stroke:var(--signal); stroke-width:2; stroke-linejoin:round; opacity:.9; }
+.plot .dot { position:absolute; width:10px; height:10px; margin:-5px 0 0 -5px; border-radius:50%; background:var(--text-2); opacity:.85; }
+.plot .dot.main { background:var(--signal); opacity:1; }
+.plot .dot.close { box-shadow:0 0 0 2px var(--paper-2), 0 0 0 3.5px var(--flare); }
+.xl { position:relative; height:22px; margin:6px 8px 0 64px; }
+.xl span { position:absolute; transform:translateX(-50%); color:var(--text-3); font-size:11px; font-variant-numeric:tabular-nums; white-space:nowrap; top:4px; }
+figure.chart figcaption { display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0 16px; color:var(--text-3); font-size:12px; }
+figure.chart figcaption span { display:inline-flex; align-items:center; gap:6px; }
+.k { display:inline-block; flex:none; }
+.dot-k { width:9px; height:9px; border-radius:50%; background:var(--text-2); }
+.main-k { width:9px; height:9px; border-radius:50%; background:var(--signal); }
+.close-k { width:9px; height:9px; border-radius:50%; border:1.5px solid var(--flare); }
+.line-k { width:16px; height:2px; background:var(--signal); }
+.fests { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:12px; margin-top:12px; }
+article.fest { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:14px 16px 6px; min-width:0; }
+article.fest h4 { margin:0 0 10px; font-size:16px; font-weight:600; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
+article.fest h4 span { color:var(--text-3); font-size:12px; font-weight:500; }
+ol.steps { list-style:none; margin:0; padding:0; position:relative; }
+ol.steps li { display:flex; gap:12px; padding:0 0 12px; position:relative; }
+ol.steps li::before { content:""; position:absolute; left:21px; top:22px; bottom:0; width:2px; background:var(--line-2); }
+ol.steps li:last-child::before { display:none; }
+ol.steps .yr { flex:none; width:44px; height:22px; border-radius:11px; background:var(--paper); border:1px solid var(--line-2); font-size:12px; font-weight:600; display:flex; align-items:center; justify-content:center; font-variant-numeric:tabular-nums; position:relative; z-index:1; }
+ol.steps .yr a { color:var(--ink); text-decoration:none; }
+ol.steps .body { display:flex; flex-direction:column; gap:3px; min-width:0; padding-top:1px; }
+ol.steps .mv { font-size:12px; color:var(--text-2); }
+ol.steps .mv b { font-weight:600; color:var(--text-2); }
+ol.steps .mv b.up { color:var(--signal); }
+ol.steps .mv b.dn { color:var(--flare); }
+.set { display:flex; flex-wrap:wrap; gap:2px 8px; font-size:14px; line-height:1.4; }
+.set .stg { font-weight:500; overflow-wrap:anywhere; }
+.set .tm { color:var(--text-2); font-variant-numeric:tabular-nums; }
+.set .rep { color:var(--text-3); font-size:12px; }
+.set .tag.close { background:transparent; color:var(--flare); border:1px solid var(--flare); }
+.set .tag { font-size:11px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--on-signal); background:var(--signal); border-radius:3px; padding:1px 6px; align-self:center; }
+details.more { margin-top:12px; }
+details.more summary { cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:600; color:var(--signal); }
 ul.partners { padding-left:18px; columns:2 220px; }
 ul.partners li { padding:4px 0; break-inside:avoid; }
 nav.letters { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
@@ -305,7 +485,7 @@ ul.az a { color:var(--ink); text-decoration:none; }
 ul.az a:hover { color:var(--signal); text-decoration:underline; }
 footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
 footer a { color:var(--text-2); }
-@media (max-width:640px) { .top nav a.lnk { display:none; } .tile { width:84px; height:84px; font-size:38px; } figure.pic, figure.pic img { width:120px; } figure.pic img { height:120px; } }
+@media (max-width:640px) { .plot { height:200px; margin-left:52px; } .plot .yl { left:-48px; width:42px; } .xl { margin-left:52px; } dl.stats dd { font-size:22px; } .top nav a.lnk { display:none; } .tile { width:84px; height:84px; font-size:38px; } figure.pic, figure.pic img { width:120px; } figure.pic img { height:120px; } }
 `;
 
 // ── Build, with a content-fingerprinted lastmod per page ─────────────
