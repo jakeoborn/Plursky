@@ -2,7 +2,8 @@
 // Every festival page links Plursky's data for that festival (Jake,
 // 2026-12-05: "make sure our data is linked to each festival page"):
 //   - each year the Past Festivals library holds for the festival, the page's
-//     own finished year included, opens from the page (?tab=past&edition=<id>);
+//     own finished year included, opens from the page (?tab=past&edition=<id>),
+//     or through its own /past/<id>/ page, which must exist and open it;
 //   - each dates-only year the scan calendar holds opens the same way;
 //   - each artist link lands on an artist page on disk.
 // Reads the committed pages; no browser.
@@ -29,7 +30,11 @@ for (const id of pages) {
     ...idx.filter(e => e.festivalId === base && e.year <= year),
     ...cal.filter(e => e.festivalId === base && e.year < year && !held.has(`${base}:${e.year}`) && e.days?.length),
   ];
-  for (const e of want) check(links.has(`/?tab=past&edition=${e.id}`), `${id}: ${e.name || e.id} is in Plursky but the page does not link it`);
+  for (const e of want) {
+    const viaPage = links.has(`/past/${e.id}/`) && existsSync(join(ROOT, 'past', e.id, 'index.html'))
+      && readFileSync(join(ROOT, 'past', e.id, 'index.html'), 'utf8').includes(`href="/?tab=past&amp;edition=${e.id}"`);
+    check(viaPage || links.has(`/?tab=past&edition=${e.id}`), `${id}: ${e.name || e.id} is in Plursky but the page does not link it`);
+  }
   for (const h of links) if (h.startsWith('/artists/'))
     check(existsSync(join(ROOT, decodeURIComponent(h.split('#')[0]), 'index.html')), `${id}: links ${h}, which has no page`);
 }
