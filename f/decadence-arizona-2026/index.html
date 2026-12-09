@@ -86,6 +86,19 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -594,6 +607,14 @@ two.parentNode.insertBefore(twenty, two);
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who's playing Decadence Arizona 2026</h2>
+    <p class="bill-row bill-xl"><a href="/artists/steve-aoki/">Steve Aoki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/coone/">Coone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chris-lake/">Chris Lake</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/eli-brown/">Eli Brown</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/slander/">Slander</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/i-hate-models/">I Hate Models</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/gorgon-city/">Gorgon City</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/zomboy/">Zomboy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/disclosure/">Disclosure (DJ Set)</a></p>
+    <p class="bill-row bill-md"><a href="/artists/beltran/">Beltran</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kettama/">KETTAMA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/patrick-topping/">Patrick Topping</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/levity/">Levity</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bunt/">Bunt.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/isoxo/">ISOxo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/azzecca/">Azzecca</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lyny/">LYNY</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sosa/">SOSA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jkyl-and-hyde/">Jkyl &amp; Hyde</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/polo-and-pan/">Polo &amp; Pan</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/daily-bread/">daily bread</a></p>
+    <p class="bill-more"><a href="#lineup-h">+ 18 acts more in the full lineup</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
     <dl class="facts">

@@ -86,6 +86,19 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -1026,6 +1039,14 @@
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who's playing Outside Lands 2026</h2>
+    <p class="bill-row bill-xl"><a href="/artists/boys-noize/">Boys Noize</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/miss-monique/">Miss Monique</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boris-brejcha/">Boris Brejcha</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/disco-lines/">Disco Lines</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alleycvt/">Alleycvt</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/carlita/">Carlita</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/empire-of-the-sun/">Empire of the Sun</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ben-bohmer/">Ben Böhmer</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charli-xcx/">Charli xcx</a></p>
+    <p class="bill-row bill-md"><a href="/artists/dj-minx/">DJ Minx</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lane-8/">Lane 8</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/it-s-murph/">It’s murph</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/rufus-du-sol/">RÜFÜS DU SOL</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/snow-strippers/">Snow Strippers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/turnstile/">Turnstile</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/you-uk-yuk1mat-u/">¥ØU$UK€ ¥UK1MAT$U</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ki-ki/">Ki/Ki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-strokes/">The Strokes</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/x-club/">X Club.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-xx/">The xx</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/geese/">Geese</a></p>
+    <p class="bill-more"><a href="#lineup-h">+ 104 acts more in the full lineup</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">At a glance</h2>
     <dl class="facts">
@@ -1621,7 +1642,7 @@
       <li>Official site: <a href="https://www.sfoutsidelands.com/" rel="noopener">https://www.sfoutsidelands.com/</a> (read 2026-11-11)</li>
       <li>Set times: <a href="https://inmusicblog.com/" rel="noopener">https://inmusicblog.com/</a> (community source, checked 2026-08-28)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-08">2026-12-08</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
   </section>
 
   <footer>

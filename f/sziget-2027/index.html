@@ -86,6 +86,19 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -386,6 +399,15 @@ two.parentNode.insertBefore(twenty, two);
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who played Sziget 2026</h2>
+    <p class="note">Sziget 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
+    <p class="bill-row bill-xl"><a href="/artists/dom-dolla/">Dom Dolla</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/richie-hawtin/">Richie Hawtin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/skrillex/">Skrillex</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/boys-noize/">Boys Noize</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sara-landry/">Sara Landry</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/anna/">ANNA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/joris-voorn/">Joris Voorn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/peggy-gou/">Peggy Gou</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dimension/">Dimension</a></p>
+    <p class="bill-row bill-md"><a href="/artists/zomboy/">Zomboy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/indira-paganotto/">Indira Paganotto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/pan-pot/">Pan-Pot</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bunt/">BUNT.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dixon/">Dixon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/anfisa-letyago/">Anfisa Letyago</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/argy/">Argy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sub-focus/">Sub Focus</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tiga/">Tiga</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fcukers/">Fcukers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/haai/">Haai</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/patrick-mason/">Patrick Mason</a></p>
+    <p class="bill-more"><a href="/?tab=past&amp;edition=sziget-2026">Open Sziget 2026 in Plursky</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
     <dl class="facts">
@@ -544,7 +566,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://szigetfestival.com/en/festival-info" rel="noopener">https://szigetfestival.com/en/festival-info</a> (read 2026-11-11)</li>
       <li>Tickets: <a href="https://szigetfestival.com/en/tickets" rel="noopener">https://szigetfestival.com/en/tickets</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-08">2026-12-08</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
   </section>
 
   <footer>

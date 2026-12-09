@@ -390,6 +390,19 @@
   .spot-when{color:var(--media-ink)}
   .spot-when>i{width:7px;height:7px;border-radius:50%;background:#3DF5A0;animation:duo-breathe 1.6s ease-in-out infinite}
   @media (prefers-reduced-motion:reduce){.spot-when>i,.me-pass-stamp>i{animation:none}.spot-item{animation:none}.spot-media>img{transition:none}}
+  /* First-run hero: the festival photo wall (OnbScanArt, app.jsx). */
+  .onb-wall{position:relative;flex:1;min-height:180px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 10px;overflow:hidden;
+    -webkit-mask:linear-gradient(180deg,transparent 0,#000 14%,#000 70%,transparent 100%);mask:linear-gradient(180deg,transparent 0,#000 14%,#000 70%,transparent 100%)}
+  .onb-wall-col{display:flex;flex-direction:column;gap:10px;animation:onb-drift 38s linear infinite;will-change:transform}
+  .onb-wall-col.rev{animation-direction:reverse;animation-duration:46s;margin-top:-60px}
+  .onb-wall-tile{position:relative;flex:none;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:#1C1B19}
+  .onb-wall-tile>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .onb-wall-tile>span{position:absolute;left:8px;right:8px;bottom:8px;font:400 15px/1 var(--f-display);letter-spacing:.04em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+  .onb-wall-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.6))}
+  .onb-wall-tile>span{z-index:1}
+  @media (min-width:700px){.onb-wall{grid-template-columns:repeat(3,minmax(0,210px));justify-content:center;gap:14px}.onb-wall-col{gap:14px}}
+  @keyframes onb-drift{from{transform:translateY(0)}to{transform:translateY(calc(-50% - 5px))}}
+  @media (prefers-reduced-motion:reduce){.onb-wall-col{animation:none}}
   .spot-text{position:relative;align-self:stretch;margin-top:24px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:4px}
   .spot-name{font:400 34px/1.02 var(--f-display);letter-spacing:.01em;text-transform:uppercase;overflow-wrap:break-word;text-wrap:balance;text-shadow:0 2px 12px rgba(0,0,0,.35)}
   .spot-name.long{font-size:28px;line-height:1.04}

@@ -86,6 +86,19 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -391,6 +404,15 @@ two.parentNode.insertBefore(twenty, two);
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who played Lollapalooza India 2026</h2>
+    <p class="note">Lollapalooza India 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
+    <p class="bill-row bill-xl"><a href="/artists/hamdi/">Hamdi</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sammy-virji/">Sammy Virji</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bunt/">Bunt.</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/knock2/">Knock2</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kehlani/">Kehlani</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/yungblud/">Yungblud</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lany/">LANY</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/playboi-carti/">Playboi Carti</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mother-mother/">Mother Mother</a></p>
+    <p class="bill-row bill-md"><a href="/artists/fujii-kaze/">Fujii Kaze</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hot-milk/">Hot Milk</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bloodywood/">Bloodywood</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/baalti/">Baalti</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nucleya/">Nucleya</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-midnight/">The Midnight</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ankur-tewari-and-the-ghalat-family/">Ankur Tewari &amp; The Ghalat Family</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/calum-scott/">Calum Scott</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/excise-dept/">Excise Dept</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/gauley-bhai/">Gauley Bhai</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/gini/">Gini</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/karsh-kale/">Karsh Kale</a></p>
+    <p class="bill-more"><a href="/?tab=past&amp;edition=lollapalooza-india-2026">Open Lollapalooza India 2026 in Plursky</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
     <dl class="facts">
