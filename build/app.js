@@ -250,36 +250,15 @@ function _onbFoundLine(sum) {
 function OnbScanArt() {
   return React.createElement("div", {
     "aria-hidden": "true",
-    style: {
-      display: "grid",
-      placeItems: "center"
-    }
-  }, React.createElement("div", {
-    className: "duo-well",
-    style: {
-      width: 120,
-      height: 120,
-      borderRadius: 32,
-      display: "grid",
-      placeItems: "center",
-      color: "var(--acc-ink)"
-    }
-  }, React.createElement("svg", {
-    width: "56",
-    height: "56",
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: "currentColor",
-    strokeWidth: "1.6",
-    strokeLinecap: "round",
-    strokeLinejoin: "round"
-  }, React.createElement("path", {
-    d: "M4 12 a8 8 0 1 0 2.4-5.7"
-  }), React.createElement("path", {
-    d: "M4 4 v4.5 h4.5"
-  }), React.createElement("path", {
-    d: "M12 8 v4.2 l2.8 1.8"
-  }))));
+    className: "onb-sun"
+  }, React.createElement("img", {
+    src: "./first-visit-sun.webp",
+    alt: "",
+    width: "638",
+    height: "768",
+    decoding: "async",
+    fetchpriority: "high"
+  }));
 }
 function OnbScanStep({
   native,
@@ -354,8 +333,8 @@ function OnbScanStep({
     style: {
       flex: 1,
       minHeight: 0,
-      overflowY: "auto",
-      padding: "8px 20px 0",
+      overflowY: found ? "auto" : "hidden",
+      padding: found ? "8px 20px 0" : 0,
       display: "flex",
       flexDirection: "column",
       justifyContent: "center",

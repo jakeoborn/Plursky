@@ -645,6 +645,122 @@ function useFittedPlaceholder(full, short) {
   }, [el, full, short]);
   return [text, ref];
 }
+function _posterColors(hex) {
+  var m = /^#([0-9a-f]{6})$/i.exec(hex || "");
+  var base = m ? [parseInt(m[1].slice(0, 2), 16), parseInt(m[1].slice(2, 4), 16), parseInt(m[1].slice(4), 16)] : [136, 215, 200];
+  var lum = c => {
+    var v = c.map(x => {
+      x /= 255;
+      return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2];
+  };
+  var ratio = (a, b) => {
+    var [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
+    return (x + 0.05) / (y + 0.05);
+  };
+  var INK = [26, 24, 20],
+    CREAM = [243, 234, 214],
+    hexOf = c => "#" + c.map(v => Math.round(v).toString(16).padStart(2, "0")).join("");
+  if (ratio(base, INK) >= 4.8) return {
+    bg: hexOf(base),
+    ink: "#1A1814"
+  };
+  if (ratio(base, CREAM) >= 4.8) return {
+    bg: hexOf(base),
+    ink: "#F3EAD6"
+  };
+  var _loop2 = function (t) {
+      var c = base.map((v, i) => v + (INK[i] - v) * t);
+      if (ratio(c, CREAM) >= 4.8) return {
+        v: {
+          bg: hexOf(c),
+          ink: "#F3EAD6"
+        }
+      };
+    },
+    _ret;
+  for (var t = 0.05; t <= 1; t += 0.05) {
+    _ret = _loop2(t);
+    if (_ret) return _ret.v;
+  }
+  return {
+    bg: "#1A1814",
+    ink: "#F3EAD6"
+  };
+}
+function _posterWallPicks(ordered, now, plus, skip, max = 6) {
+  var phase = f => typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming";
+  return (ordered || []).filter(f => {
+    var ph = phase(f);
+    return (ph === "live" || ph === "upcoming") && landingCanEnter(f, now, plus) && !skip.has(f.config.id);
+  }).slice(0, max);
+}
+function LandingPosterWall({
+  ordered,
+  now,
+  plus,
+  onEnter
+}) {
+  var skip = new Set(_spotlightPicks(ordered, now, plus).map(f => f.config.id));
+  var picks = _posterWallPicks(ordered, now, plus, skip);
+  if (picks.length < 2) return null;
+  return React.createElement("section", {
+    "data-landing-posters": true,
+    "aria-label": "Later on the calendar",
+    style: {
+      marginTop: 22
+    }
+  }, React.createElement("h2", {
+    className: "duo-sect",
+    style: {
+      margin: "0 0 10px"
+    }
+  }, "Later on the calendar"), React.createElement("div", {
+    className: "pw-grid"
+  }, picks.map(f => {
+    var c = f.config;
+    var {
+      bg: accent,
+      ink
+    } = _posterColors(f.accent);
+    var when = _spotlightWhen(f, now);
+    var days = c.startMs ? Math.floor((c.startMs - now) / 86400000) : null;
+    var title = String(c.name || c.shortName || "").replace(/\s+(19|20)\d{2}$/, "");
+    var year = (/(19|20)\d{2}$/.exec(c.name || "") || [""])[0];
+    return React.createElement("button", {
+      key: c.id,
+      "data-landing-poster": c.id,
+      className: "pw-card",
+      onClick: () => onEnter(c.id, f),
+      "aria-label": `${c.name}. ${when.label}. ${c.location || ""}`,
+      style: {
+        "--pw": accent,
+        "--pw-ink": ink
+      }
+    }, React.createElement("span", {
+      className: "pw-art",
+      "aria-hidden": "true"
+    }, React.createElement("span", {
+      className: "pw-sun"
+    })), React.createElement("span", {
+      className: "pw-name",
+      style: {
+        "--pw-fit": `${(120 / Math.max(6, ...title.split(/\s+/).map(w => w.length))).toFixed(1)}cqi`
+      }
+    }, title), year && React.createElement("span", {
+      className: "pw-year",
+      "aria-hidden": "true"
+    }, year), React.createElement("span", {
+      className: "pw-meta"
+    }, c.dates || ""), React.createElement("span", {
+      className: "pw-sticker",
+      "aria-hidden": "true"
+    }, days != null && days >= 1 && !when.live ? React.createElement(React.Fragment, null, React.createElement("b", null, days), days === 1 ? "DAY TO GO" : "DAYS TO GO") : React.createElement("b", {
+      className: "pw-now"
+    }, when.label)));
+  })));
+}
 function _spotlightWhen(entry, now) {
   var phase = typeof _festivalPhase === "function" ? _festivalPhase(entry, now) : "upcoming";
   if (phase === "live") return {
@@ -1093,6 +1209,11 @@ function GeneralLandingScreen({
       opacity: 0.85
     }
   }, phaseOf(primary) === "live" ? "Happening now" : primary.config.dates || "Upcoming"))), !term && React.createElement(LandingSpotlight, {
+    ordered: ordered,
+    now: now,
+    plus: plus,
+    onEnter: enterFestival
+  }), !term && React.createElement(LandingPosterWall, {
     ordered: ordered,
     now: now,
     plus: plus,

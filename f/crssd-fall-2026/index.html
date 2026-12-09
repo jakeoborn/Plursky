@@ -86,6 +86,28 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
+  /* The horizon under the sun (Nano Banana concept festival-A, 2026-12-09):
+     a ridge of hills in the festival's ink and a perspective grid floor. */
+  .poster-art .hills { position:absolute; left:0; right:0; bottom:86px; height:70px;
+                       background:linear-gradient(color-mix(in srgb, var(--fest) 35%, #2F6F86), #2F6F86);
+                       clip-path:polygon(0 100%, 0 62%, 12% 30%, 22% 55%, 36% 12%, 50% 58%, 62% 26%, 76% 60%, 88% 22%, 100% 48%, 100% 100%); }
+  .poster-art .floor { position:absolute; left:-30%; right:-30%; bottom:0; height:120px; transform:perspective(160px) rotateX(58deg); transform-origin:50% 100%;
+                       background:color-mix(in srgb, var(--fest) 22%, var(--cream));
+                       background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
+                       background-size:36px 22px; }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -99,10 +121,13 @@
   .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
   .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
   @media (min-width:760px) {
-    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
-    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
-    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
-    .poster-art .bigyear { font-size:120px; }
+    .poster { grid-template-columns:1fr minmax(300px,46%); }
+    .poster-copy { order:1; }
+    .poster-art { order:2; min-height:380px; border-bottom:0; border-left:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:50%; margin-left:-115px; top:30px; }
+    .poster-art .hills { bottom:96px; height:90px; }
+    .poster-art .floor { height:140px; }
+    .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
     .poster-copy { padding:30px 28px 28px; align-self:center; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
@@ -655,7 +680,7 @@
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">CRSSD Fest Fall 2026</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">CRSSD Fest Fall<span class="loc"> · Waterfront Park</span></span></div>
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">CRSSD Fest Fall<span class="loc"> · Waterfront Park</span></span></div>
    <div class="poster-copy">
   <h1>CRSSD Fest Fall 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>Sep 26–27, 2026 · Waterfront Park · San Diego, CA</p>
@@ -670,6 +695,14 @@
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who's playing CRSSD Fest Fall 2026</h2>
+    <p class="bill-row bill-xl"><a href="/artists/i-hate-models/">I Hate Models</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boys-noize/">Boys Noize</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mochakk/">Mochakk</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/chris-lorenzo/">Chris Lorenzo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/999999999/">999999999</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vtss/">VTSS</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kettama/">KETTAMA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mathame/">Mathame</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/layton-giordani/">Layton Giordani</a></p>
+    <p class="bill-row bill-md"><a href="/artists/prospa/">Prospa</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sonny-fodera/">Sonny Fodera</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ayybo/">AYYBO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ben-ufo/">Ben UFO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/big-wild/">Big Wild</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/horsegiirl/">horsegiirL (live)</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/salute/">salute</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ahadadream/">Ahadadream</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/helena-hauff/">Helena Hauff</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/marlon-hoffstadt/">Marlon Hoffstadt</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chasewest/">CHASEWEST</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/notion/">Notion</a></p>
+    <p class="bill-more"><a href="#lineup-h">+ 32 acts more in the full lineup</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">At a glance</h2>
     <dl class="facts">
@@ -877,22 +910,22 @@
 
   <section aria-labelledby="past-h">
     <h2 id="past-h">CRSSD Fest Fall through the years</h2>
-    <p class="note">10 years on Plursky, back to 2015. Pick a year to open its lineup in Past Festivals.</p>
+    <p class="note">10 years on Plursky, back to 2015. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2026</span><a href="/?tab=past&amp;edition=crssd-fall-2026">CRSSD Fest Fall 2026</a> <span class="chip">This page</span> Sep 26–27, 2026, 53 acts</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/?tab=past&amp;edition=crssd-fall-2025">CRSSD Fest Fall 2025</a><span class="sep"> — </span>Sep 27–28, 2025, 52 acts, 52 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/?tab=past&amp;edition=crssd-fall-2024">CRSSD Fest Fall 2024</a><span class="sep"> — </span>Sep 28–29, 2024, 56 acts, 56 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/?tab=past&amp;edition=crssd-fall-2023">CRSSD Fest Fall 2023</a><span class="sep"> — </span>Sep 23–24, 2023, 52 acts, 52 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/?tab=past&amp;edition=crssd-fall-2022">CRSSD Fest Fall 2022</a><span class="sep"> — </span>Sep 24–25, 2022, 51 acts, 51 sets, unofficial set times from tryhumble.com</li>
-      <li><span class="yr" aria-hidden="true">2021</span><a href="/?tab=past&amp;edition=crssd-fall-2021">CRSSD Fest Fall 2021</a><span class="sep"> — </span>Sep 25–26, 2021, 44 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/crssd-fall-2025/">CRSSD Fest Fall 2025</a><span class="sep"> — </span>Sep 27–28, 2025, 52 acts, 52 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/crssd-fall-2024/">CRSSD Fest Fall 2024</a><span class="sep"> — </span>Sep 28–29, 2024, 56 acts, 56 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/crssd-fall-2023/">CRSSD Fest Fall 2023</a><span class="sep"> — </span>Sep 23–24, 2023, 52 acts, 52 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/crssd-fall-2022/">CRSSD Fest Fall 2022</a><span class="sep"> — </span>Sep 24–25, 2022, 51 acts, 51 sets, unofficial set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2021</span><a href="/past/crssd-fall-2021/">CRSSD Fest Fall 2021</a><span class="sep"> — </span>Sep 25–26, 2021, 44 acts, unofficial lineup from Wikipedia, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">CRSSD Fest Fall 2020</span> <a class="src" href="https://www.sandiegouniontribune.com/2021/12/29/crssds-spring-edition-returns-for-first-time-since-march-2020/" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/?tab=past&amp;edition=crssd-fall-2019">CRSSD Fest Fall 2019</a><span class="sep"> — </span>Sep 28–29, 2019, 50 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/?tab=past&amp;edition=crssd-fall-2018">CRSSD Fest Fall 2018</a><span class="sep"> — </span>Sep 29–30, 2018, 44 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/?tab=past&amp;edition=crssd-fall-2017">CRSSD Fest Fall 2017</a><span class="sep"> — </span>Sep 30 – Oct 1, 2017, 42 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/?tab=past&amp;edition=crssd-fall-2016">CRSSD Fest Fall 2016</a><span class="sep"> — </span>Oct 1–2, 2016, 51 acts, unofficial lineup from thissongslaps.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2015</span><a href="/?tab=past&amp;edition=crssd-fall-2015">CRSSD Fest Fall 2015</a><span class="sep"> — </span>Oct 10–11, 2015, 59 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/crssd-fall-2019/">CRSSD Fest Fall 2019</a><span class="sep"> — </span>Sep 28–29, 2019, 50 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/crssd-fall-2018/">CRSSD Fest Fall 2018</a><span class="sep"> — </span>Sep 29–30, 2018, 44 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/crssd-fall-2017/">CRSSD Fest Fall 2017</a><span class="sep"> — </span>Sep 30 – Oct 1, 2017, 42 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/crssd-fall-2016/">CRSSD Fest Fall 2016</a><span class="sep"> — </span>Oct 1–2, 2016, 51 acts, unofficial lineup from thissongslaps.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/crssd-fall-2015/">CRSSD Fest Fall 2015</a><span class="sep"> — </span>Oct 10–11, 2015, 59 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
+    <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
   <section class="numbers" aria-labelledby="numbers-h">
     <h2 id="numbers-h">CRSSD Fest Fall in numbers</h2>
@@ -904,17 +937,17 @@
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:1.000"><a href="/?tab=past&amp;edition=crssd-fall-2015" aria-label="CRSSD Fest Fall 2015: 59 acts"><span class="v">59</span><span class="b"></span><span class="y">’15</span></a></li>
-      <li style="--p:0.864"><a href="/?tab=past&amp;edition=crssd-fall-2016" aria-label="CRSSD Fest Fall 2016: 51 acts"><span class="v">51</span><span class="b"></span><span class="y">’16</span></a></li>
-      <li style="--p:0.712"><a href="/?tab=past&amp;edition=crssd-fall-2017" aria-label="CRSSD Fest Fall 2017: 42 acts"><span class="v">42</span><span class="b"></span><span class="y">’17</span></a></li>
-      <li style="--p:0.746"><a href="/?tab=past&amp;edition=crssd-fall-2018" aria-label="CRSSD Fest Fall 2018: 44 acts"><span class="v">44</span><span class="b"></span><span class="y">’18</span></a></li>
-      <li style="--p:0.847"><a href="/?tab=past&amp;edition=crssd-fall-2019" aria-label="CRSSD Fest Fall 2019: 50 acts"><span class="v">50</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:1.000"><a href="/past/crssd-fall-2015/" aria-label="CRSSD Fest Fall 2015: 59 acts"><span class="v">59</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.864"><a href="/past/crssd-fall-2016/" aria-label="CRSSD Fest Fall 2016: 51 acts"><span class="v">51</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.712"><a href="/past/crssd-fall-2017/" aria-label="CRSSD Fest Fall 2017: 42 acts"><span class="v">42</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.746"><a href="/past/crssd-fall-2018/" aria-label="CRSSD Fest Fall 2018: 44 acts"><span class="v">44</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.847"><a href="/past/crssd-fall-2019/" aria-label="CRSSD Fest Fall 2019: 50 acts"><span class="v">50</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
-      <li style="--p:0.746"><a href="/?tab=past&amp;edition=crssd-fall-2021" aria-label="CRSSD Fest Fall 2021: 44 acts"><span class="v">44</span><span class="b"></span><span class="y">’21</span></a></li>
-      <li style="--p:0.864"><a href="/?tab=past&amp;edition=crssd-fall-2022" aria-label="CRSSD Fest Fall 2022: 51 acts"><span class="v">51</span><span class="b"></span><span class="y">’22</span></a></li>
-      <li style="--p:0.881"><a href="/?tab=past&amp;edition=crssd-fall-2023" aria-label="CRSSD Fest Fall 2023: 52 acts"><span class="v">52</span><span class="b"></span><span class="y">’23</span></a></li>
-      <li style="--p:0.949"><a href="/?tab=past&amp;edition=crssd-fall-2024" aria-label="CRSSD Fest Fall 2024: 56 acts"><span class="v">56</span><span class="b"></span><span class="y">’24</span></a></li>
-      <li style="--p:0.881"><a href="/?tab=past&amp;edition=crssd-fall-2025" aria-label="CRSSD Fest Fall 2025: 52 acts"><span class="v">52</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:0.746"><a href="/past/crssd-fall-2021/" aria-label="CRSSD Fest Fall 2021: 44 acts"><span class="v">44</span><span class="b"></span><span class="y">’21</span></a></li>
+      <li style="--p:0.864"><a href="/past/crssd-fall-2022/" aria-label="CRSSD Fest Fall 2022: 51 acts"><span class="v">51</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.881"><a href="/past/crssd-fall-2023/" aria-label="CRSSD Fest Fall 2023: 52 acts"><span class="v">52</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.949"><a href="/past/crssd-fall-2024/" aria-label="CRSSD Fest Fall 2024: 56 acts"><span class="v">56</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.881"><a href="/past/crssd-fall-2025/" aria-label="CRSSD Fest Fall 2025: 52 acts"><span class="v">52</span><span class="b"></span><span class="y">’25</span></a></li>
     </ol>
   </section>
 

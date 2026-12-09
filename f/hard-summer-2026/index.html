@@ -86,6 +86,28 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
+  /* The horizon under the sun (Nano Banana concept festival-A, 2026-12-09):
+     a ridge of hills in the festival's ink and a perspective grid floor. */
+  .poster-art .hills { position:absolute; left:0; right:0; bottom:86px; height:70px;
+                       background:linear-gradient(color-mix(in srgb, var(--fest) 35%, #2F6F86), #2F6F86);
+                       clip-path:polygon(0 100%, 0 62%, 12% 30%, 22% 55%, 36% 12%, 50% 58%, 62% 26%, 76% 60%, 88% 22%, 100% 48%, 100% 100%); }
+  .poster-art .floor { position:absolute; left:-30%; right:-30%; bottom:0; height:120px; transform:perspective(160px) rotateX(58deg); transform-origin:50% 100%;
+                       background:color-mix(in srgb, var(--fest) 22%, var(--cream));
+                       background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
+                       background-size:36px 22px; }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -99,10 +121,13 @@
   .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
   .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
   @media (min-width:760px) {
-    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
-    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
-    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
-    .poster-art .bigyear { font-size:120px; }
+    .poster { grid-template-columns:1fr minmax(300px,46%); }
+    .poster-copy { order:1; }
+    .poster-art { order:2; min-height:380px; border-bottom:0; border-left:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:50%; margin-left:-115px; top:30px; }
+    .poster-art .hills { bottom:96px; height:90px; }
+    .poster-art .floor { height:140px; }
+    .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
     .poster-copy { padding:30px 28px 28px; align-self:center; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
@@ -837,7 +862,7 @@
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">HARD Summer 2026</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">HARD Summer<span class="loc"> · Hollywood Park</span></span></div>
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">HARD Summer<span class="loc"> · Hollywood Park</span></span></div>
    <div class="poster-copy">
   <h1>HARD Summer 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>Aug 1–2, 2026 · Hollywood Park · Inglewood, CA</p>
@@ -852,6 +877,14 @@
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who's playing HARD Summer 2026</h2>
+    <p class="bill-row bill-xl"><a href="/artists/vintage-culture/">Vintage Culture</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte de Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-snake/">DJ Snake (Hip Hop Set)</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/amelie-lens/">Amelie Lens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mau-p/">Mau P</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/maceo-plex/">Maceo Plex</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chris-lorenzo/">Chris Lorenzo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/rl-grime/">RL Grime</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vtss/">VTSS</a></p>
+    <p class="bill-row bill-md"><a href="/artists/sammy-virji/">Sammy Virji</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mary-droppinz/">Mary Droppinz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jon-casey/">Jon Casey</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tiga/">Tiga</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/brutalismus-3000/">Brutalismus 3000</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ranger-trucco/">Ranger Trucco</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bolo/">BOLO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hannah-laing/">Hannah Laing</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/salute/">salute</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/snow-strippers/">Snow Strippers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/you-uk-yuk1mat-u/">¥ØU$UK€ ¥UK1MAT$U</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kali-uchis/">Kali Uchis</a></p>
+    <p class="bill-more"><a href="#lineup-h">+ 70 acts more in the full lineup</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">At a glance</h2>
     <dl class="facts">
@@ -1219,27 +1252,27 @@
 
   <section aria-labelledby="past-h">
     <h2 id="past-h">HARD Summer through the years</h2>
-    <p class="note">15 years on Plursky, back to 2010. Pick a year to open its lineup in Past Festivals.</p>
+    <p class="note">15 years on Plursky, back to 2010. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2026</span><a href="/?tab=past&amp;edition=hard-summer-2026">HARD Summer 2026</a> <span class="chip">This page</span> Aug 1–2, 2026, 91 acts</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/?tab=past&amp;edition=hard-summer-2025">HARD Summer 2025</a><span class="sep"> — </span>Aug 2–3, 2025, 91 acts, 91 sets</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/?tab=past&amp;edition=hard-summer-2024">HARD Summer 2024</a><span class="sep"> — </span>Aug 3–4, 2024, 96 acts, 100 sets</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/?tab=past&amp;edition=hard-summer-2023">HARD Summer 2023</a><span class="sep"> — </span>Aug 5–6, 2023, 80 acts, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/?tab=past&amp;edition=hard-summer-2022">HARD Summer 2022</a><span class="sep"> — </span>Jul 29–31, 2022, 126 acts, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2021</span><a href="/?tab=past&amp;edition=hard-summer-2021">HARD Summer 2021</a><span class="sep"> — </span>Jul 31 – Aug 1, 2021, 87 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/hard-summer-2025/">HARD Summer 2025</a><span class="sep"> — </span>Aug 2–3, 2025, 91 acts, 91 sets</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/hard-summer-2024/">HARD Summer 2024</a><span class="sep"> — </span>Aug 3–4, 2024, 96 acts, 100 sets</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/hard-summer-2023/">HARD Summer 2023</a><span class="sep"> — </span>Aug 5–6, 2023, 80 acts, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/hard-summer-2022/">HARD Summer 2022</a><span class="sep"> — </span>Jul 29–31, 2022, 126 acts, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2021</span><a href="/past/hard-summer-2021/">HARD Summer 2021</a><span class="sep"> — </span>Jul 31 – Aug 1, 2021, 87 acts, unofficial lineup from EDM Identity, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">HARD Summer 2020</span> <a class="src" href="https://en.wikipedia.org/wiki/Hard_(music_festival)" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/?tab=past&amp;edition=hard-summer-2019">HARD Summer 2019</a><span class="sep"> — </span>Aug 3–4, 2019, 104 acts, 111 sets</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/?tab=past&amp;edition=hard-summer-2018">HARD Summer 2018</a><span class="sep"> — </span>Aug 4–5, 2018, 82 acts, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/?tab=past&amp;edition=hard-summer-2017">HARD Summer 2017</a><span class="sep"> — </span>Aug 5–6, 2017, 109 acts, unofficial lineup from EDM Identity, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/?tab=past&amp;edition=hard-summer-2016">HARD Summer 2016</a><span class="sep"> — </span>Jul 30–31, 2016, 80 acts, unofficial lineup from news.pollstar.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2015</span><a href="/?tab=past&amp;edition=hard-summer-2015">HARD Summer 2015</a><span class="sep"> — </span>Aug 1–2, 2015, 90 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/?tab=past&amp;edition=hard-summer-2014">HARD Summer 2014</a><span class="sep"> — </span>Aug 2–3, 2014, 94 acts, unofficial lineup from festivalsherpa.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2013</span><a href="/?tab=past&amp;edition=hard-summer-2013">HARD Summer 2013</a><span class="sep"> — </span>Aug 3–4, 2013, 57 acts, unofficial lineup from Dancing Astronaut, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2012</span><a href="/?tab=past&amp;edition=hard-summer-2012">HARD Summer 2012</a><span class="sep"> — </span>Aug 3–4, 2012, 56 acts, 57 sets</li>
-      <li><span class="yr" aria-hidden="true">2011</span><a href="/?tab=past&amp;edition=hard-summer-2011">HARD Summer 2011</a><span class="sep"> — </span>Aug 6, 2011, 26 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2010</span><a href="/?tab=past&amp;edition=hard-summer-2010">HARD Summer 2010</a><span class="sep"> — </span>Aug 7, 2010, 24 acts, unofficial lineup from laist.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/hard-summer-2019/">HARD Summer 2019</a><span class="sep"> — </span>Aug 3–4, 2019, 104 acts, 111 sets</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/hard-summer-2018/">HARD Summer 2018</a><span class="sep"> — </span>Aug 4–5, 2018, 82 acts, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/hard-summer-2017/">HARD Summer 2017</a><span class="sep"> — </span>Aug 5–6, 2017, 109 acts, unofficial lineup from EDM Identity, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/hard-summer-2016/">HARD Summer 2016</a><span class="sep"> — </span>Jul 30–31, 2016, 80 acts, unofficial lineup from news.pollstar.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/hard-summer-2015/">HARD Summer 2015</a><span class="sep"> — </span>Aug 1–2, 2015, 90 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/hard-summer-2014/">HARD Summer 2014</a><span class="sep"> — </span>Aug 2–3, 2014, 94 acts, unofficial lineup from festivalsherpa.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/hard-summer-2013/">HARD Summer 2013</a><span class="sep"> — </span>Aug 3–4, 2013, 57 acts, unofficial lineup from Dancing Astronaut, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2012</span><a href="/past/hard-summer-2012/">HARD Summer 2012</a><span class="sep"> — </span>Aug 3–4, 2012, 56 acts, 57 sets</li>
+      <li><span class="yr" aria-hidden="true">2011</span><a href="/past/hard-summer-2011/">HARD Summer 2011</a><span class="sep"> — </span>Aug 6, 2011, 26 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2010</span><a href="/past/hard-summer-2010/">HARD Summer 2010</a><span class="sep"> — </span>Aug 7, 2010, 24 acts, unofficial lineup from laist.com, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
+    <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
   <section class="numbers" aria-labelledby="numbers-h">
     <h2 id="numbers-h">HARD Summer in numbers</h2>
@@ -1251,22 +1284,22 @@
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:0.190"><a href="/?tab=past&amp;edition=hard-summer-2010" aria-label="HARD Summer 2010: 24 acts"><span class="v">24</span><span class="b"></span><span class="y">’10</span></a></li>
-      <li style="--p:0.206"><a href="/?tab=past&amp;edition=hard-summer-2011" aria-label="HARD Summer 2011: 26 acts"><span class="v">26</span><span class="b"></span><span class="y">’11</span></a></li>
-      <li style="--p:0.444"><a href="/?tab=past&amp;edition=hard-summer-2012" aria-label="HARD Summer 2012: 56 acts"><span class="v">56</span><span class="b"></span><span class="y">’12</span></a></li>
-      <li style="--p:0.452"><a href="/?tab=past&amp;edition=hard-summer-2013" aria-label="HARD Summer 2013: 57 acts"><span class="v">57</span><span class="b"></span><span class="y">’13</span></a></li>
-      <li style="--p:0.746"><a href="/?tab=past&amp;edition=hard-summer-2014" aria-label="HARD Summer 2014: 94 acts"><span class="v">94</span><span class="b"></span><span class="y">’14</span></a></li>
-      <li style="--p:0.714"><a href="/?tab=past&amp;edition=hard-summer-2015" aria-label="HARD Summer 2015: 90 acts"><span class="v">90</span><span class="b"></span><span class="y">’15</span></a></li>
-      <li style="--p:0.635"><a href="/?tab=past&amp;edition=hard-summer-2016" aria-label="HARD Summer 2016: 80 acts"><span class="v">80</span><span class="b"></span><span class="y">’16</span></a></li>
-      <li style="--p:0.865"><a href="/?tab=past&amp;edition=hard-summer-2017" aria-label="HARD Summer 2017: 109 acts"><span class="v">109</span><span class="b"></span><span class="y">’17</span></a></li>
-      <li style="--p:0.651"><a href="/?tab=past&amp;edition=hard-summer-2018" aria-label="HARD Summer 2018: 82 acts"><span class="v">82</span><span class="b"></span><span class="y">’18</span></a></li>
-      <li style="--p:0.825"><a href="/?tab=past&amp;edition=hard-summer-2019" aria-label="HARD Summer 2019: 104 acts"><span class="v">104</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:0.190"><a href="/past/hard-summer-2010/" aria-label="HARD Summer 2010: 24 acts"><span class="v">24</span><span class="b"></span><span class="y">’10</span></a></li>
+      <li style="--p:0.206"><a href="/past/hard-summer-2011/" aria-label="HARD Summer 2011: 26 acts"><span class="v">26</span><span class="b"></span><span class="y">’11</span></a></li>
+      <li style="--p:0.444"><a href="/past/hard-summer-2012/" aria-label="HARD Summer 2012: 56 acts"><span class="v">56</span><span class="b"></span><span class="y">’12</span></a></li>
+      <li style="--p:0.452"><a href="/past/hard-summer-2013/" aria-label="HARD Summer 2013: 57 acts"><span class="v">57</span><span class="b"></span><span class="y">’13</span></a></li>
+      <li style="--p:0.746"><a href="/past/hard-summer-2014/" aria-label="HARD Summer 2014: 94 acts"><span class="v">94</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.714"><a href="/past/hard-summer-2015/" aria-label="HARD Summer 2015: 90 acts"><span class="v">90</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.635"><a href="/past/hard-summer-2016/" aria-label="HARD Summer 2016: 80 acts"><span class="v">80</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.865"><a href="/past/hard-summer-2017/" aria-label="HARD Summer 2017: 109 acts"><span class="v">109</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.651"><a href="/past/hard-summer-2018/" aria-label="HARD Summer 2018: 82 acts"><span class="v">82</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.825"><a href="/past/hard-summer-2019/" aria-label="HARD Summer 2019: 104 acts"><span class="v">104</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
-      <li style="--p:0.690"><a href="/?tab=past&amp;edition=hard-summer-2021" aria-label="HARD Summer 2021: 87 acts"><span class="v">87</span><span class="b"></span><span class="y">’21</span></a></li>
-      <li style="--p:1.000"><a href="/?tab=past&amp;edition=hard-summer-2022" aria-label="HARD Summer 2022: 126 acts"><span class="v">126</span><span class="b"></span><span class="y">’22</span></a></li>
-      <li style="--p:0.635"><a href="/?tab=past&amp;edition=hard-summer-2023" aria-label="HARD Summer 2023: 80 acts"><span class="v">80</span><span class="b"></span><span class="y">’23</span></a></li>
-      <li style="--p:0.762"><a href="/?tab=past&amp;edition=hard-summer-2024" aria-label="HARD Summer 2024: 96 acts"><span class="v">96</span><span class="b"></span><span class="y">’24</span></a></li>
-      <li style="--p:0.722"><a href="/?tab=past&amp;edition=hard-summer-2025" aria-label="HARD Summer 2025: 91 acts"><span class="v">91</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:0.690"><a href="/past/hard-summer-2021/" aria-label="HARD Summer 2021: 87 acts"><span class="v">87</span><span class="b"></span><span class="y">’21</span></a></li>
+      <li style="--p:1.000"><a href="/past/hard-summer-2022/" aria-label="HARD Summer 2022: 126 acts"><span class="v">126</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.635"><a href="/past/hard-summer-2023/" aria-label="HARD Summer 2023: 80 acts"><span class="v">80</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.762"><a href="/past/hard-summer-2024/" aria-label="HARD Summer 2024: 96 acts"><span class="v">96</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.722"><a href="/past/hard-summer-2025/" aria-label="HARD Summer 2025: 91 acts"><span class="v">91</span><span class="b"></span><span class="y">’25</span></a></li>
     </ol>
   </section>
 
@@ -1318,7 +1351,7 @@
       <li>Set times: <a href="https://hardsummer.com/lineup/set-times/day-1/" rel="noopener">https://hardsummer.com/lineup/set-times/day-1/</a> (official, checked 2026-09-06)</li>
       <li>Map: <a href="https://www.hardsummer.com/festival-map/" rel="noopener">https://www.hardsummer.com/festival-map/</a> (official, checked 2026-09-24)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-08">2026-12-08</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
   </section>
 
   <footer>

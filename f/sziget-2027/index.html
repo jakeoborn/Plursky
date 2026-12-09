@@ -86,6 +86,28 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
+  /* The horizon under the sun (Nano Banana concept festival-A, 2026-12-09):
+     a ridge of hills in the festival's ink and a perspective grid floor. */
+  .poster-art .hills { position:absolute; left:0; right:0; bottom:86px; height:70px;
+                       background:linear-gradient(color-mix(in srgb, var(--fest) 35%, #2F6F86), #2F6F86);
+                       clip-path:polygon(0 100%, 0 62%, 12% 30%, 22% 55%, 36% 12%, 50% 58%, 62% 26%, 76% 60%, 88% 22%, 100% 48%, 100% 100%); }
+  .poster-art .floor { position:absolute; left:-30%; right:-30%; bottom:0; height:120px; transform:perspective(160px) rotateX(58deg); transform-origin:50% 100%;
+                       background:color-mix(in srgb, var(--fest) 22%, var(--cream));
+                       background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
+                       background-size:36px 22px; }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -99,10 +121,13 @@
   .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
   .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
   @media (min-width:760px) {
-    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
-    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
-    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
-    .poster-art .bigyear { font-size:120px; }
+    .poster { grid-template-columns:1fr minmax(300px,46%); }
+    .poster-copy { order:1; }
+    .poster-art { order:2; min-height:380px; border-bottom:0; border-left:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:50%; margin-left:-115px; top:30px; }
+    .poster-art .hills { bottom:96px; height:90px; }
+    .poster-art .floor { height:140px; }
+    .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
     .poster-copy { padding:30px 28px 28px; align-self:center; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
@@ -369,7 +394,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Sziget 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Sziget<span class="loc"> · Budapest</span></span></div>
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Sziget<span class="loc"> · Budapest</span></span></div>
    <div class="poster-copy">
   <h1>Sziget 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Aug 10–14, 2027 · Budapest, Hungary</p>
@@ -386,6 +411,15 @@ two.parentNode.insertBefore(twenty, two);
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who played Sziget 2026</h2>
+    <p class="note">Sziget 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
+    <p class="bill-row bill-xl"><a href="/artists/dom-dolla/">Dom Dolla</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/richie-hawtin/">Richie Hawtin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/skrillex/">Skrillex</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/boys-noize/">Boys Noize</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sara-landry/">Sara Landry</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/anna/">ANNA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/joris-voorn/">Joris Voorn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dimension/">Dimension</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/peggy-gou/">Peggy Gou</a></p>
+    <p class="bill-row bill-md"><a href="/artists/zomboy/">Zomboy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/indira-paganotto/">Indira Paganotto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dixon/">Dixon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/pan-pot/">Pan-Pot</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bunt/">BUNT.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/anfisa-letyago/">Anfisa Letyago</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/argy/">Argy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/haai/">Haai</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/patrick-mason/">Patrick Mason</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sub-focus/">Sub Focus</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tiga/">Tiga</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fcukers/">Fcukers</a></p>
+    <p class="bill-more"><a href="/?tab=past&amp;edition=sziget-2026">Open Sziget 2026 in Plursky</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
     <dl class="facts">
@@ -444,28 +478,28 @@ two.parentNode.insertBefore(twenty, two);
 
   <section aria-labelledby="past-h">
     <h2 id="past-h">Sziget through the years</h2>
-    <p class="note">15 years on Plursky, back to 2010. Pick a year to open its lineup in Past Festivals.</p>
+    <p class="note">15 years on Plursky, back to 2010. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Sziget 2027</strong> <span class="chip">This page</span> Aug 10–14, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/?tab=past&amp;edition=sziget-2026">Sziget 2026</a><span class="sep"> — </span>Aug 11–15, 2026, 397 acts, 446 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/?tab=past&amp;edition=sziget-2025">Sziget 2025</a><span class="sep"> — </span>Aug 6–11, 2025, 137 acts, unofficial lineup from youbeat.it, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/?tab=past&amp;edition=sziget-2024">Sziget 2024</a><span class="sep"> — </span>Aug 7–12, 2024, 192 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/?tab=past&amp;edition=sziget-2023">Sziget 2023</a><span class="sep"> — </span>Aug 10–15, 2023, 40 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/?tab=past&amp;edition=sziget-2022">Sziget 2022</a><span class="sep"> — </span>Aug 10–15, 2022, 101 acts, unofficial lineup from eska.pl, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/sziget-2026/">Sziget 2026</a><span class="sep"> — </span>Aug 11–15, 2026, 397 acts, 446 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/sziget-2025/">Sziget 2025</a><span class="sep"> — </span>Aug 6–11, 2025, 137 acts, unofficial lineup from youbeat.it, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/sziget-2024/">Sziget 2024</a><span class="sep"> — </span>Aug 7–12, 2024, 192 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/sziget-2023/">Sziget 2023</a><span class="sep"> — </span>Aug 10–15, 2023, 40 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/sziget-2022/">Sziget 2022</a><span class="sep"> — </span>Aug 10–15, 2022, 101 acts, unofficial lineup from eska.pl, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Sziget 2021</span> <a class="src" href="https://www.reuters.com/world/europe/with-sadness-our-heart-sziget-cancels-budapest-music-festival-2021-05-06/" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">Sziget 2020</span> <a class="src" href="https://www.reuters.com/article/us-health-coronavirus-hungary-restrictio/hungarys-sziget-and-other-festivals-cancelled-schools-stay-shut-idUSKBN22C1I7/" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/?tab=past&amp;edition=sziget-2019">Sziget 2019</a><span class="sep"> — </span>Aug 7–13, 2019, 132 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/?tab=past&amp;edition=sziget-2018">Sziget 2018</a><span class="sep"> — </span>Aug 8–15, 2018, 187 acts, unofficial lineup from eFestivals, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/?tab=past&amp;edition=sziget-2017">Sziget 2017</a><span class="sep"> — </span>Aug 9–15, 2017 (the source listed 7 of the 8 days), 142 acts, unofficial lineup from eFestivals, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/?tab=past&amp;edition=sziget-2016">Sziget 2016</a><span class="sep"> — </span>Aug 10–16, 2016 (the source listed 7 of the 8 days), 192 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2015</span><a href="/?tab=past&amp;edition=sziget-2015">Sziget 2015</a><span class="sep"> — </span>Aug 10–17, 2015, 185 acts, unofficial lineup from eFestivals, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/?tab=past&amp;edition=sziget-2014">Sziget 2014</a><span class="sep"> — </span>Aug 11–17, 2014 (the source listed 7 of the 8 days), 79 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2013</span><a href="/?tab=past&amp;edition=sziget-2013">Sziget 2013</a><span class="sep"> — </span>Aug 7–11, 2013 (the source listed 5 of the 6 days), 99 acts, unofficial lineup from eFestivals, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2012</span><a href="/?tab=past&amp;edition=sziget-2012">Sziget 2012</a><span class="sep"> — </span>Aug 8–12, 2012 (the source listed 5 of the 6 days), 160 acts, unofficial lineup from jatekok.hu, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2011</span><a href="/?tab=past&amp;edition=sziget-2011">Sziget 2011</a><span class="sep"> — </span>Aug 8–14, 2011, 105 acts, 105 sets, selected stages</li>
-      <li><span class="yr" aria-hidden="true">2010</span><a href="/?tab=past&amp;edition=sziget-2010">Sziget 2010</a><span class="sep"> — </span>Aug 9–15, 2010, 146 acts, 146 sets, selected stages</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/sziget-2019/">Sziget 2019</a><span class="sep"> — </span>Aug 7–13, 2019, 132 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/sziget-2018/">Sziget 2018</a><span class="sep"> — </span>Aug 8–15, 2018, 187 acts, unofficial lineup from eFestivals, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/sziget-2017/">Sziget 2017</a><span class="sep"> — </span>Aug 9–15, 2017 (the source listed 7 of the 8 days), 142 acts, unofficial lineup from eFestivals, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/sziget-2016/">Sziget 2016</a><span class="sep"> — </span>Aug 10–16, 2016 (the source listed 7 of the 8 days), 192 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/sziget-2015/">Sziget 2015</a><span class="sep"> — </span>Aug 10–17, 2015, 185 acts, unofficial lineup from eFestivals, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/sziget-2014/">Sziget 2014</a><span class="sep"> — </span>Aug 11–17, 2014 (the source listed 7 of the 8 days), 79 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/sziget-2013/">Sziget 2013</a><span class="sep"> — </span>Aug 7–11, 2013 (the source listed 5 of the 6 days), 99 acts, unofficial lineup from eFestivals, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2012</span><a href="/past/sziget-2012/">Sziget 2012</a><span class="sep"> — </span>Aug 8–12, 2012 (the source listed 5 of the 6 days), 160 acts, unofficial lineup from jatekok.hu, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2011</span><a href="/past/sziget-2011/">Sziget 2011</a><span class="sep"> — </span>Aug 8–14, 2011, 105 acts, 105 sets, selected stages</li>
+      <li><span class="yr" aria-hidden="true">2010</span><a href="/past/sziget-2010/">Sziget 2010</a><span class="sep"> — </span>Aug 9–15, 2010, 146 acts, 146 sets, selected stages</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
+    <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
   <section class="numbers" aria-labelledby="numbers-h">
     <h2 id="numbers-h">Sziget in numbers</h2>
@@ -477,23 +511,23 @@ two.parentNode.insertBefore(twenty, two);
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:0.368"><a href="/?tab=past&amp;edition=sziget-2010" aria-label="Sziget 2010: 146 acts"><span class="v">146</span><span class="b"></span><span class="y">’10</span></a></li>
-      <li style="--p:0.264"><a href="/?tab=past&amp;edition=sziget-2011" aria-label="Sziget 2011: 105 acts"><span class="v">105</span><span class="b"></span><span class="y">’11</span></a></li>
-      <li style="--p:0.403"><a href="/?tab=past&amp;edition=sziget-2012" aria-label="Sziget 2012: 160 acts"><span class="v">160</span><span class="b"></span><span class="y">’12</span></a></li>
-      <li style="--p:0.249"><a href="/?tab=past&amp;edition=sziget-2013" aria-label="Sziget 2013: 99 acts"><span class="v">99</span><span class="b"></span><span class="y">’13</span></a></li>
-      <li style="--p:0.199"><a href="/?tab=past&amp;edition=sziget-2014" aria-label="Sziget 2014: 79 acts"><span class="v">79</span><span class="b"></span><span class="y">’14</span></a></li>
-      <li style="--p:0.466"><a href="/?tab=past&amp;edition=sziget-2015" aria-label="Sziget 2015: 185 acts"><span class="v">185</span><span class="b"></span><span class="y">’15</span></a></li>
-      <li style="--p:0.484"><a href="/?tab=past&amp;edition=sziget-2016" aria-label="Sziget 2016: 192 acts"><span class="v">192</span><span class="b"></span><span class="y">’16</span></a></li>
-      <li style="--p:0.358"><a href="/?tab=past&amp;edition=sziget-2017" aria-label="Sziget 2017: 142 acts"><span class="v">142</span><span class="b"></span><span class="y">’17</span></a></li>
-      <li style="--p:0.471"><a href="/?tab=past&amp;edition=sziget-2018" aria-label="Sziget 2018: 187 acts"><span class="v">187</span><span class="b"></span><span class="y">’18</span></a></li>
-      <li style="--p:0.332"><a href="/?tab=past&amp;edition=sziget-2019" aria-label="Sziget 2019: 132 acts"><span class="v">132</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:0.368"><a href="/past/sziget-2010/" aria-label="Sziget 2010: 146 acts"><span class="v">146</span><span class="b"></span><span class="y">’10</span></a></li>
+      <li style="--p:0.264"><a href="/past/sziget-2011/" aria-label="Sziget 2011: 105 acts"><span class="v">105</span><span class="b"></span><span class="y">’11</span></a></li>
+      <li style="--p:0.403"><a href="/past/sziget-2012/" aria-label="Sziget 2012: 160 acts"><span class="v">160</span><span class="b"></span><span class="y">’12</span></a></li>
+      <li style="--p:0.249"><a href="/past/sziget-2013/" aria-label="Sziget 2013: 99 acts"><span class="v">99</span><span class="b"></span><span class="y">’13</span></a></li>
+      <li style="--p:0.199"><a href="/past/sziget-2014/" aria-label="Sziget 2014: 79 acts"><span class="v">79</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.466"><a href="/past/sziget-2015/" aria-label="Sziget 2015: 185 acts"><span class="v">185</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.484"><a href="/past/sziget-2016/" aria-label="Sziget 2016: 192 acts"><span class="v">192</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.358"><a href="/past/sziget-2017/" aria-label="Sziget 2017: 142 acts"><span class="v">142</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.471"><a href="/past/sziget-2018/" aria-label="Sziget 2018: 187 acts"><span class="v">187</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.332"><a href="/past/sziget-2019/" aria-label="Sziget 2019: 132 acts"><span class="v">132</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’21</span><span class="sr"> 2021: Canceled</span></li>
-      <li style="--p:0.254"><a href="/?tab=past&amp;edition=sziget-2022" aria-label="Sziget 2022: 101 acts"><span class="v">101</span><span class="b"></span><span class="y">’22</span></a></li>
-      <li style="--p:0.101"><a href="/?tab=past&amp;edition=sziget-2023" aria-label="Sziget 2023: 40 acts"><span class="v">40</span><span class="b"></span><span class="y">’23</span></a></li>
-      <li style="--p:0.484"><a href="/?tab=past&amp;edition=sziget-2024" aria-label="Sziget 2024: 192 acts"><span class="v">192</span><span class="b"></span><span class="y">’24</span></a></li>
-      <li style="--p:0.345"><a href="/?tab=past&amp;edition=sziget-2025" aria-label="Sziget 2025: 137 acts"><span class="v">137</span><span class="b"></span><span class="y">’25</span></a></li>
-      <li style="--p:1.000"><a href="/?tab=past&amp;edition=sziget-2026" aria-label="Sziget 2026: 397 acts"><span class="v">397</span><span class="b"></span><span class="y">’26</span></a></li>
+      <li style="--p:0.254"><a href="/past/sziget-2022/" aria-label="Sziget 2022: 101 acts"><span class="v">101</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.101"><a href="/past/sziget-2023/" aria-label="Sziget 2023: 40 acts"><span class="v">40</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.484"><a href="/past/sziget-2024/" aria-label="Sziget 2024: 192 acts"><span class="v">192</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.345"><a href="/past/sziget-2025/" aria-label="Sziget 2025: 137 acts"><span class="v">137</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:1.000"><a href="/past/sziget-2026/" aria-label="Sziget 2026: 397 acts"><span class="v">397</span><span class="b"></span><span class="y">’26</span></a></li>
     </ol>
   </section>
 
@@ -544,7 +578,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://szigetfestival.com/en/festival-info" rel="noopener">https://szigetfestival.com/en/festival-info</a> (read 2026-11-11)</li>
       <li>Tickets: <a href="https://szigetfestival.com/en/tickets" rel="noopener">https://szigetfestival.com/en/tickets</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-08">2026-12-08</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
   </section>
 
   <footer>

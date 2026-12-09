@@ -86,6 +86,28 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
+  /* The horizon under the sun (Nano Banana concept festival-A, 2026-12-09):
+     a ridge of hills in the festival's ink and a perspective grid floor. */
+  .poster-art .hills { position:absolute; left:0; right:0; bottom:86px; height:70px;
+                       background:linear-gradient(color-mix(in srgb, var(--fest) 35%, #2F6F86), #2F6F86);
+                       clip-path:polygon(0 100%, 0 62%, 12% 30%, 22% 55%, 36% 12%, 50% 58%, 62% 26%, 76% 60%, 88% 22%, 100% 48%, 100% 100%); }
+  .poster-art .floor { position:absolute; left:-30%; right:-30%; bottom:0; height:120px; transform:perspective(160px) rotateX(58deg); transform-origin:50% 100%;
+                       background:color-mix(in srgb, var(--fest) 22%, var(--cream));
+                       background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
+                       background-size:36px 22px; }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -99,10 +121,13 @@
   .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
   .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
   @media (min-width:760px) {
-    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
-    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
-    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
-    .poster-art .bigyear { font-size:120px; }
+    .poster { grid-template-columns:1fr minmax(300px,46%); }
+    .poster-copy { order:1; }
+    .poster-art { order:2; min-height:380px; border-bottom:0; border-left:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:50%; margin-left:-115px; top:30px; }
+    .poster-art .hills { bottom:96px; height:90px; }
+    .poster-art .floor { height:140px; }
+    .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
     .poster-copy { padding:30px 28px 28px; align-self:center; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
@@ -374,7 +399,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Shambhala 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Shambhala<span class="loc"> · Salmo River Ranch</span></span></div>
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Shambhala<span class="loc"> · Salmo River Ranch</span></span></div>
    <div class="poster-copy">
   <h1>Shambhala 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jul 23–26, 2027 · Salmo River Ranch · BC, Canada</p>
@@ -391,6 +416,15 @@ two.parentNode.insertBefore(twenty, two);
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who played Shambhala 2026</h2>
+    <p class="note">Shambhala 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
+    <p class="bill-row bill-xl"><a href="/artists/excision/">Excision</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/eli-brown/">Eli Brown</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/level-up/">LEVEL UP</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/seven-lions/">Seven Lions</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/black-tiger-sex-machine/">Black Tiger Sex Machine</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/liquid-stranger/">Liquid Stranger</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/matroda/">MATRODA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boris-brejcha/">Boris Brejcha</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cloonee/">Cloonee</a></p>
+    <p class="bill-row bill-md"><a href="/artists/hamdi/">Hamdi</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dimension/">Dimension</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/crankdat/">Crankdat</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sidepiece/">SIDEPIECE</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dr-fresch/">Dr. Fresch</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/peekaboo/">Peekaboo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/a-trak/">A-Trak</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/justin-martin/">Justin Martin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/louis-the-child/">Louis The Child</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/westend/">Westend</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/damian-lazarus/">Damian Lazarus</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ganja-white-night/">Ganja White Night</a></p>
+    <p class="bill-more"><a href="/?tab=past&amp;edition=shambhala-2026">Open Shambhala 2026 in Plursky</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
     <dl class="facts">
@@ -449,28 +483,28 @@ two.parentNode.insertBefore(twenty, two);
 
   <section aria-labelledby="past-h">
     <h2 id="past-h">Shambhala through the years</h2>
-    <p class="note">15 years on Plursky, back to 2010. Pick a year to open its lineup in Past Festivals.</p>
+    <p class="note">15 years on Plursky, back to 2010. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Shambhala 2027</strong> <span class="chip">This page</span> Jul 23–26, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/?tab=past&amp;edition=shambhala-2026">Shambhala 2026</a><span class="sep"> — </span>Jul 24–27, 2026, 251 acts, 259 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/?tab=past&amp;edition=shambhala-2025">Shambhala 2025</a><span class="sep"> — </span>Jul 24–27, 2025, 239 acts, 240 sets</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/?tab=past&amp;edition=shambhala-2024">Shambhala 2024</a><span class="sep"> — </span>Jul 25–28, 2024, 236 acts, 242 sets</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/?tab=past&amp;edition=shambhala-2023">Shambhala 2023</a><span class="sep"> — </span>Jul 20–23, 2023 (the source listed 4 of the 5 days), 241 acts, 253 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/?tab=past&amp;edition=shambhala-2022">Shambhala 2022</a><span class="sep"> — </span>Jul 22–25, 2022, 213 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/shambhala-2026/">Shambhala 2026</a><span class="sep"> — </span>Jul 24–27, 2026, 251 acts, 259 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/shambhala-2025/">Shambhala 2025</a><span class="sep"> — </span>Jul 24–27, 2025, 239 acts, 240 sets</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/shambhala-2024/">Shambhala 2024</a><span class="sep"> — </span>Jul 25–28, 2024, 236 acts, 242 sets</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/shambhala-2023/">Shambhala 2023</a><span class="sep"> — </span>Jul 20–23, 2023 (the source listed 4 of the 5 days), 241 acts, 253 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/shambhala-2022/">Shambhala 2022</a><span class="sep"> — </span>Jul 22–25, 2022, 213 acts, unofficial lineup from jambase.com, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Shambhala 2021</span> <a class="src" href="https://www.dancemusicnw.com/shambhala-music-festival-postpones-2021-to-next-year/" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">Shambhala 2020</span> <a class="src" href="https://www.castanet.net/news/BC/297858/Shambhala-and-Kaslo-Jazz-Fest-officially-cancelled-due-to-COVID-19" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/?tab=past&amp;edition=shambhala-2019">Shambhala 2019</a><span class="sep"> — </span>Aug 9–12, 2019, 88 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/?tab=past&amp;edition=shambhala-2018">Shambhala 2018</a><span class="sep"> — </span>Aug 10–13, 2018, 141 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/?tab=past&amp;edition=shambhala-2017">Shambhala 2017</a><span class="sep"> — </span>Aug 11–14, 2017, 15 acts, unofficial lineup from vice.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/?tab=past&amp;edition=shambhala-2016">Shambhala 2016</a><span class="sep"> — </span>Aug 4–7, 2016, 219 acts, 229 sets</li>
-      <li><span class="yr" aria-hidden="true">2015</span><a href="/?tab=past&amp;edition=shambhala-2015">Shambhala 2015</a><span class="sep"> — </span>Aug 6–9, 2015, 237 acts, 242 sets</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/?tab=past&amp;edition=shambhala-2014">Shambhala 2014</a><span class="sep"> — </span>Aug 7–10, 2014, 238 acts, 247 sets</li>
-      <li><span class="yr" aria-hidden="true">2013</span><a href="/?tab=past&amp;edition=shambhala-2013">Shambhala 2013</a><span class="sep"> — </span>Aug 8–11, 2013, 261 acts, 277 sets</li>
-      <li><span class="yr" aria-hidden="true">2012</span><a href="/?tab=past&amp;edition=shambhala-2012">Shambhala 2012</a><span class="sep"> — </span>Aug 9–12, 2012, 234 acts, 260 sets</li>
-      <li><span class="yr" aria-hidden="true">2011</span><a href="/?tab=past&amp;edition=shambhala-2011">Shambhala 2011</a><span class="sep"> — </span>Aug 4–7, 2011, 214 acts, 230 sets</li>
-      <li><span class="yr" aria-hidden="true">2010</span><a href="/?tab=past&amp;edition=shambhala-2010">Shambhala 2010</a><span class="sep"> — </span>Aug 6–9, 2010, 15 acts, unofficial lineup from sarahberms.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/shambhala-2019/">Shambhala 2019</a><span class="sep"> — </span>Aug 9–12, 2019, 88 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/shambhala-2018/">Shambhala 2018</a><span class="sep"> — </span>Aug 10–13, 2018, 141 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/shambhala-2017/">Shambhala 2017</a><span class="sep"> — </span>Aug 11–14, 2017, 15 acts, unofficial lineup from vice.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/shambhala-2016/">Shambhala 2016</a><span class="sep"> — </span>Aug 4–7, 2016, 219 acts, 229 sets</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/shambhala-2015/">Shambhala 2015</a><span class="sep"> — </span>Aug 6–9, 2015, 237 acts, 242 sets</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/shambhala-2014/">Shambhala 2014</a><span class="sep"> — </span>Aug 7–10, 2014, 238 acts, 247 sets</li>
+      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/shambhala-2013/">Shambhala 2013</a><span class="sep"> — </span>Aug 8–11, 2013, 261 acts, 277 sets</li>
+      <li><span class="yr" aria-hidden="true">2012</span><a href="/past/shambhala-2012/">Shambhala 2012</a><span class="sep"> — </span>Aug 9–12, 2012, 234 acts, 260 sets</li>
+      <li><span class="yr" aria-hidden="true">2011</span><a href="/past/shambhala-2011/">Shambhala 2011</a><span class="sep"> — </span>Aug 4–7, 2011, 214 acts, 230 sets</li>
+      <li><span class="yr" aria-hidden="true">2010</span><a href="/past/shambhala-2010/">Shambhala 2010</a><span class="sep"> — </span>Aug 6–9, 2010, 15 acts, unofficial lineup from sarahberms.com, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
+    <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
   <section class="numbers" aria-labelledby="numbers-h">
     <h2 id="numbers-h">Shambhala in numbers</h2>
@@ -482,23 +516,23 @@ two.parentNode.insertBefore(twenty, two);
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:0.057"><a href="/?tab=past&amp;edition=shambhala-2010" aria-label="Shambhala 2010: 15 acts"><span class="v">15</span><span class="b"></span><span class="y">’10</span></a></li>
-      <li style="--p:0.820"><a href="/?tab=past&amp;edition=shambhala-2011" aria-label="Shambhala 2011: 214 acts"><span class="v">214</span><span class="b"></span><span class="y">’11</span></a></li>
-      <li style="--p:0.897"><a href="/?tab=past&amp;edition=shambhala-2012" aria-label="Shambhala 2012: 234 acts"><span class="v">234</span><span class="b"></span><span class="y">’12</span></a></li>
-      <li style="--p:1.000"><a href="/?tab=past&amp;edition=shambhala-2013" aria-label="Shambhala 2013: 261 acts"><span class="v">261</span><span class="b"></span><span class="y">’13</span></a></li>
-      <li style="--p:0.912"><a href="/?tab=past&amp;edition=shambhala-2014" aria-label="Shambhala 2014: 238 acts"><span class="v">238</span><span class="b"></span><span class="y">’14</span></a></li>
-      <li style="--p:0.908"><a href="/?tab=past&amp;edition=shambhala-2015" aria-label="Shambhala 2015: 237 acts"><span class="v">237</span><span class="b"></span><span class="y">’15</span></a></li>
-      <li style="--p:0.839"><a href="/?tab=past&amp;edition=shambhala-2016" aria-label="Shambhala 2016: 219 acts"><span class="v">219</span><span class="b"></span><span class="y">’16</span></a></li>
-      <li style="--p:0.057"><a href="/?tab=past&amp;edition=shambhala-2017" aria-label="Shambhala 2017: 15 acts"><span class="v">15</span><span class="b"></span><span class="y">’17</span></a></li>
-      <li style="--p:0.540"><a href="/?tab=past&amp;edition=shambhala-2018" aria-label="Shambhala 2018: 141 acts"><span class="v">141</span><span class="b"></span><span class="y">’18</span></a></li>
-      <li style="--p:0.337"><a href="/?tab=past&amp;edition=shambhala-2019" aria-label="Shambhala 2019: 88 acts"><span class="v">88</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:0.057"><a href="/past/shambhala-2010/" aria-label="Shambhala 2010: 15 acts"><span class="v">15</span><span class="b"></span><span class="y">’10</span></a></li>
+      <li style="--p:0.820"><a href="/past/shambhala-2011/" aria-label="Shambhala 2011: 214 acts"><span class="v">214</span><span class="b"></span><span class="y">’11</span></a></li>
+      <li style="--p:0.897"><a href="/past/shambhala-2012/" aria-label="Shambhala 2012: 234 acts"><span class="v">234</span><span class="b"></span><span class="y">’12</span></a></li>
+      <li style="--p:1.000"><a href="/past/shambhala-2013/" aria-label="Shambhala 2013: 261 acts"><span class="v">261</span><span class="b"></span><span class="y">’13</span></a></li>
+      <li style="--p:0.912"><a href="/past/shambhala-2014/" aria-label="Shambhala 2014: 238 acts"><span class="v">238</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.908"><a href="/past/shambhala-2015/" aria-label="Shambhala 2015: 237 acts"><span class="v">237</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.839"><a href="/past/shambhala-2016/" aria-label="Shambhala 2016: 219 acts"><span class="v">219</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.057"><a href="/past/shambhala-2017/" aria-label="Shambhala 2017: 15 acts"><span class="v">15</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.540"><a href="/past/shambhala-2018/" aria-label="Shambhala 2018: 141 acts"><span class="v">141</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.337"><a href="/past/shambhala-2019/" aria-label="Shambhala 2019: 88 acts"><span class="v">88</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’21</span><span class="sr"> 2021: Canceled</span></li>
-      <li style="--p:0.816"><a href="/?tab=past&amp;edition=shambhala-2022" aria-label="Shambhala 2022: 213 acts"><span class="v">213</span><span class="b"></span><span class="y">’22</span></a></li>
-      <li style="--p:0.923"><a href="/?tab=past&amp;edition=shambhala-2023" aria-label="Shambhala 2023: 241 acts"><span class="v">241</span><span class="b"></span><span class="y">’23</span></a></li>
-      <li style="--p:0.904"><a href="/?tab=past&amp;edition=shambhala-2024" aria-label="Shambhala 2024: 236 acts"><span class="v">236</span><span class="b"></span><span class="y">’24</span></a></li>
-      <li style="--p:0.916"><a href="/?tab=past&amp;edition=shambhala-2025" aria-label="Shambhala 2025: 239 acts"><span class="v">239</span><span class="b"></span><span class="y">’25</span></a></li>
-      <li style="--p:0.962"><a href="/?tab=past&amp;edition=shambhala-2026" aria-label="Shambhala 2026: 251 acts"><span class="v">251</span><span class="b"></span><span class="y">’26</span></a></li>
+      <li style="--p:0.816"><a href="/past/shambhala-2022/" aria-label="Shambhala 2022: 213 acts"><span class="v">213</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.923"><a href="/past/shambhala-2023/" aria-label="Shambhala 2023: 241 acts"><span class="v">241</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.904"><a href="/past/shambhala-2024/" aria-label="Shambhala 2024: 236 acts"><span class="v">236</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.916"><a href="/past/shambhala-2025/" aria-label="Shambhala 2025: 239 acts"><span class="v">239</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:0.962"><a href="/past/shambhala-2026/" aria-label="Shambhala 2026: 251 acts"><span class="v">251</span><span class="b"></span><span class="y">’26</span></a></li>
     </ol>
   </section>
 

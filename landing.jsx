@@ -517,6 +517,73 @@ function useFittedPlaceholder(full, short) {
   return [text, ref];
 }
 
+// ── Poster wall: the festivals after the spotlight, as print posters ──
+// Nano Banana concept chooser-B (Jacob, 2026-12-09: full autonomy, "All looks
+// great"). The spotlight shows the next festivals as photos; the ones after
+// it (and any without a photo) follow as a wall of 1980s print posters, each
+// in its own registry accent, with a striped sun and a days-to-go sticker.
+// Drawn in CSS: no festival's marks, no artwork. Only enterable festivals, so
+// every poster opens; Browse below still lists every festival exactly once.
+// The poster's paper and ink: ink or cream on the festival's own accent,
+// whichever contrasts more, with a 4.8:1 floor (AA plus room for the grid
+// lines). A mid-tone accent that neither reaches (a bright purple gives
+// 4.41:1 either way) is darkened toward the print ink until cream does.
+function _posterColors(hex) {
+  const m = /^#([0-9a-f]{6})$/i.exec(hex || "");
+  const base = m ? [parseInt(m[1].slice(0, 2), 16), parseInt(m[1].slice(2, 4), 16), parseInt(m[1].slice(4), 16)] : [136, 215, 200];
+  const lum = (c) => { const v = c.map(x => { x /= 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; }); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+  const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+  const INK = [26, 24, 20], CREAM = [243, 234, 214], hexOf = (c) => "#" + c.map(v => Math.round(v).toString(16).padStart(2, "0")).join("");
+  if (ratio(base, INK) >= 4.8) return { bg: hexOf(base), ink: "#1A1814" };
+  if (ratio(base, CREAM) >= 4.8) return { bg: hexOf(base), ink: "#F3EAD6" };
+  for (let t = 0.05; t <= 1; t += 0.05) {
+    const c = base.map((v, i) => v + (INK[i] - v) * t);
+    if (ratio(c, CREAM) >= 4.8) return { bg: hexOf(c), ink: "#F3EAD6" };
+  }
+  return { bg: "#1A1814", ink: "#F3EAD6" };
+}
+function _posterWallPicks(ordered, now, plus, skip, max = 6) {
+  const phase = (f) => (typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming");
+  return (ordered || []).filter(f => {
+    const ph = phase(f);
+    return (ph === "live" || ph === "upcoming") && landingCanEnter(f, now, plus) && !skip.has(f.config.id);
+  }).slice(0, max);
+}
+function LandingPosterWall({ ordered, now, plus, onEnter }) {
+  const skip = new Set(_spotlightPicks(ordered, now, plus).map(f => f.config.id));
+  const picks = _posterWallPicks(ordered, now, plus, skip);
+  if (picks.length < 2) return null;
+  return (
+    <section data-landing-posters aria-label="Later on the calendar" style={{ marginTop: 22 }}>
+      <h2 className="duo-sect" style={{ margin: "0 0 10px" }}>Later on the calendar</h2>
+      <div className="pw-grid">
+        {picks.map(f => {
+          const c = f.config;
+          const { bg: accent, ink } = _posterColors(f.accent);
+          const when = _spotlightWhen(f, now);
+          const days = c.startMs ? Math.floor((c.startMs - now) / 86400000) : null;
+          const title = String(c.name || c.shortName || "").replace(/\s+(19|20)\d{2}$/, "");
+          const year = (/(19|20)\d{2}$/.exec(c.name || "") || [""])[0];
+          return (
+            <button key={c.id} data-landing-poster={c.id} className="pw-card" onClick={() => onEnter(c.id, f)}
+              aria-label={`${c.name}. ${when.label}. ${c.location || ""}`}
+              style={{ "--pw": accent, "--pw-ink": ink }}>
+              <span className="pw-art" aria-hidden="true"><span className="pw-sun" /></span>
+              {/* Sized to the card (container units) and its longest word (--pw-fit), so a name never breaks mid-word or pans, at any text size. */}
+              <span className="pw-name" style={{ "--pw-fit": `${(120 / Math.max(6, ...title.split(/\s+/).map(w => w.length))).toFixed(1)}cqi` }}>{title}</span>
+              {year && <span className="pw-year" aria-hidden="true">{year}</span>}
+              <span className="pw-meta">{c.dates || ""}</span>
+              <span className="pw-sticker" aria-hidden="true">
+                {days != null && days >= 1 && !when.live ? <><b>{days}</b>{days === 1 ? "DAY TO GO" : "DAYS TO GO"}</> : <b className="pw-now">{when.label}</b>}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
 // ── Spotlight: the next festivals, as photographs ──
 // Jake, Nov 17: "make everything top tier with a wow factor". The front door
 // was a text list; the first thing on it is now the next few festivals you
@@ -871,6 +938,7 @@ function GeneralLandingScreen({ state, setState }) {
         )}
 
         {!term && <LandingSpotlight ordered={ordered} now={now} plus={plus} onEnter={enterFestival} />}
+        {!term && <LandingPosterWall ordered={ordered} now={now} plus={plus} onEnter={enterFestival} />}
 
         {/* ── Saved festivals ──────────────────────────────────────────── */}
         <h2 className="duo-sect" style={eyebrow}>Saved festivals</h2>

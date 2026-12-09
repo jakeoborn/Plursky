@@ -86,6 +86,28 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the bill: the lineup as a poster wall */
+  .bill { text-align:center; }
+  .bill h2 { text-align:left; }
+  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row a { color:var(--ink); text-decoration:none; }
+  .bill-row a:hover { color:var(--fest); }
+  .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
+  .bill-xl { font-size:clamp(30px,6.2vw,60px); max-width:none; letter-spacing:-.035em; }
+  .bill-lg { font-size:clamp(19px,3.2vw,32px); max-width:40ch; }
+  .bill-md { font-size:clamp(14px,1.9vw,18px); max-width:60ch; letter-spacing:.02em; }
+  .bill-md a { color:var(--text-2); }
+  .bill-more { margin:18px 0 0; font-size:14px; font-weight:600; }
+  .bill .note { margin-top:14px; font-size:12px; color:var(--text-3); }
+  /* The horizon under the sun (Nano Banana concept festival-A, 2026-12-09):
+     a ridge of hills in the festival's ink and a perspective grid floor. */
+  .poster-art .hills { position:absolute; left:0; right:0; bottom:86px; height:70px;
+                       background:linear-gradient(color-mix(in srgb, var(--fest) 35%, #2F6F86), #2F6F86);
+                       clip-path:polygon(0 100%, 0 62%, 12% 30%, 22% 55%, 36% 12%, 50% 58%, 62% 26%, 76% 60%, 88% 22%, 100% 48%, 100% 100%); }
+  .poster-art .floor { position:absolute; left:-30%; right:-30%; bottom:0; height:120px; transform:perspective(160px) rotateX(58deg); transform-origin:50% 100%;
+                       background:color-mix(in srgb, var(--fest) 22%, var(--cream));
+                       background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
+                       background-size:36px 22px; }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -99,10 +121,13 @@
   .countdown { margin:16px 0 0; font-size:15px; color:var(--cream-2); }
   .countdown b { display:inline-block; font-size:30px; line-height:1; color:var(--cream-ink); background:var(--flare); padding:4px 10px 5px; margin-right:6px; box-shadow:3px 3px 0 var(--cream-ink); font-variant-numeric:tabular-nums; }
   @media (min-width:760px) {
-    .poster { grid-template-columns:minmax(260px,42%) 1fr; }
-    .poster-art { min-height:360px; border-bottom:0; border-right:2px solid var(--cream-ink); }
-    .poster-art .sun { width:230px; height:230px; right:auto; left:14%; top:36px; }
-    .poster-art .bigyear { font-size:120px; }
+    .poster { grid-template-columns:1fr minmax(300px,46%); }
+    .poster-copy { order:1; }
+    .poster-art { order:2; min-height:380px; border-bottom:0; border-left:2px solid var(--cream-ink); }
+    .poster-art .sun { width:230px; height:230px; right:auto; left:50%; margin-left:-115px; top:30px; }
+    .poster-art .hills { bottom:96px; height:90px; }
+    .poster-art .floor { height:140px; }
+    .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
     .poster-copy { padding:30px 28px 28px; align-self:center; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
@@ -369,7 +394,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Boom Festival 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Boom Festival<span class="loc"> · Idanha-a-Nova</span></span></div>
+   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Boom Festival<span class="loc"> · Idanha-a-Nova</span></span></div>
    <div class="poster-copy">
   <h1>Boom Festival 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jul 18–25, 2027 · Idanha-a-Nova, Portugal</p>
@@ -386,6 +411,15 @@ two.parentNode.insertBefore(twenty, two);
 <nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
+  <section class="bill" aria-labelledby="bill-h">
+    <h2 id="bill-h">Who played Boom Festival 2025</h2>
+    <p class="note">Boom Festival 2027's lineup is not on Plursky yet. These acts played the 2025 edition.</p>
+    <p class="bill-row bill-xl"><a href="/artists/richie-hawtin/">Richie Hawtin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/anna/">Anna</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/astrix/">Astrix</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/ida-engberg/">Ida Engberg</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/outsiders/">Outsiders</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ace-ventura/">Ace Ventura</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/avalon/">Avalon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/john-00-fleming/">John 00 Fleming</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/patrice-baumel/">Patrice Bäumel</a></p>
+    <p class="bill-row bill-md"><a href="/artists/captain-hook/">Captain Hook</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-marky/">DJ Marky</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/freedom-fighters/">Freedom Fighters</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/magik/">Magik</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fernanda-pistelli/">Fernanda Pistelli</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ritmo/">Ritmo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-maria/">DJ Maria</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kaufmann/">Kaufmann</a></p>
+    <p class="bill-more"><a href="/?tab=past&amp;edition=boom-festival-2025">Open Boom Festival 2025 in Plursky</a></p>
+    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
     <dl class="facts">
@@ -444,28 +478,28 @@ two.parentNode.insertBefore(twenty, two);
 
   <section aria-labelledby="past-h">
     <h2 id="past-h">Boom Festival through the years</h2>
-    <p class="note">8 years on Plursky, back to 2010. Pick a year to open its lineup in Past Festivals.</p>
+    <p class="note">8 years on Plursky, back to 2010. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Boom Festival 2027</strong> <span class="chip">This page</span> Jul 18–25, 2027</li>
       <li class="gap"><span class="yr" aria-hidden="true">2026</span><span class="stamp">No edition that year</span> <span class="what">Boom Festival 2026</span> <a class="src" href="https://en.wikipedia.org/w/api.php?action=query&amp;prop=revisions&amp;titles=Boom_Festival&amp;rvprop=ids|timestamp|content&amp;rvslots=main&amp;format=json" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/?tab=past&amp;edition=boom-festival-2025">Boom Festival 2025</a><span class="sep"> — </span>Jul 17–24, 2025, 117 acts, unofficial lineup from psychedelicmagazine.org, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/boom-festival-2025/">Boom Festival 2025</a><span class="sep"> — </span>Jul 17–24, 2025, 117 acts, unofficial lineup from psychedelicmagazine.org, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2024</span><span class="stamp">No edition that year</span> <span class="what">Boom Festival 2024</span> <a class="src" href="https://en.wikipedia.org/w/api.php?action=query&amp;prop=revisions&amp;titles=Boom_Festival&amp;rvprop=ids|timestamp|content&amp;rvslots=main&amp;format=json" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/?tab=past&amp;edition=boom-festival-2023">Boom Festival 2023</a><span class="sep"> — </span>Jul 20–26, 2023 (the source listed 7 of the 8 days), 81 acts, unofficial lineup from raveradar.com.br, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/?tab=past&amp;edition=boom-festival-2022">Boom Festival 2022</a><span class="sep"> — </span>Jul 22–29, 2022, 195 acts, unofficial lineup from toupeiras.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/boom-festival-2023/">Boom Festival 2023</a><span class="sep"> — </span>Jul 20–26, 2023 (the source listed 7 of the 8 days), 81 acts, unofficial lineup from raveradar.com.br, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/boom-festival-2022/">Boom Festival 2022</a><span class="sep"> — </span>Jul 22–29, 2022, 195 acts, unofficial lineup from toupeiras.com, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Boom Festival 2021</span> <a class="src" href="https://www.nit.pt/cultura/musica/boom-festival-foi-adiado-outra-vez-por-causa-da-pandemia-se-vai-realizar-em-2022" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">Boom Festival 2020</span> <a class="src" href="https://www.nit.pt/cultura/musica/boom-festival-adiado-2021" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2019</span><span class="stamp">No edition that year</span> <span class="what">Boom Festival 2019</span> <a class="src" href="https://en.wikipedia.org/w/api.php?action=query&amp;prop=revisions&amp;titles=Boom_Festival&amp;rvprop=ids|timestamp|content&amp;rvslots=main&amp;format=json" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/?tab=past&amp;edition=boom-festival-2018">Boom Festival 2018</a><span class="sep"> — </span>Jul 22–29, 2018, 139 acts, unofficial lineup from eFestivals, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/boom-festival-2018/">Boom Festival 2018</a><span class="sep"> — </span>Jul 22–29, 2018, 139 acts, unofficial lineup from eFestivals, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2017</span><span class="stamp">No edition that year</span> <span class="what">Boom Festival 2017</span> <a class="src" href="https://en.wikipedia.org/w/api.php?action=query&amp;prop=revisions&amp;titles=Boom_Festival&amp;rvprop=ids|timestamp|content&amp;rvslots=main&amp;format=json" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/?tab=past&amp;edition=boom-festival-2016">Boom Festival 2016</a><span class="sep"> — </span>Aug 11–18, 2016, 41 acts, unofficial lineup from eFestivals, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/boom-festival-2016/">Boom Festival 2016</a><span class="sep"> — </span>Aug 11–18, 2016, 41 acts, unofficial lineup from eFestivals, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2015</span><span class="stamp">No edition that year</span> <span class="what">Boom Festival 2015</span> <a class="src" href="https://en.wikipedia.org/w/api.php?action=query&amp;prop=revisions&amp;titles=Boom_Festival&amp;rvprop=ids|timestamp|content&amp;rvslots=main&amp;format=json" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/?tab=past&amp;edition=boom-festival-2014">Boom Festival 2014</a><span class="sep"> — </span>Aug 4–11, 2014, 52 acts, unofficial lineup from psicodelia.org, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/boom-festival-2014/">Boom Festival 2014</a><span class="sep"> — </span>Aug 4–11, 2014, 52 acts, unofficial lineup from psicodelia.org, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2013</span><span class="stamp">No edition that year</span> <span class="what">Boom Festival 2013</span> <a class="src" href="https://en.wikipedia.org/w/api.php?action=query&amp;prop=revisions&amp;titles=Boom_Festival&amp;rvprop=ids|timestamp|content&amp;rvslots=main&amp;format=json" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2012</span><a href="/?tab=past&amp;edition=boom-festival-2012">Boom Festival 2012</a><span class="sep"> — </span>Jul 28 – Aug 4, 2012, 155 acts, unofficial lineup from festivalticker.de, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2012</span><a href="/past/boom-festival-2012/">Boom Festival 2012</a><span class="sep"> — </span>Jul 28 – Aug 4, 2012, 155 acts, unofficial lineup from festivalticker.de, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2011</span><span class="stamp">No edition that year</span> <span class="what">Boom Festival 2011</span> <a class="src" href="https://en.wikipedia.org/w/api.php?action=query&amp;prop=revisions&amp;titles=Boom_Festival&amp;rvprop=ids|timestamp|content&amp;rvslots=main&amp;format=json" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2010</span><a href="/?tab=past&amp;edition=boom-festival-2010">Boom Festival 2010</a><span class="sep"> — </span>Aug 18–26, 2010, 73 acts, unofficial lineup from festivalticker.de, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2010</span><a href="/past/boom-festival-2010/">Boom Festival 2010</a><span class="sep"> — </span>Aug 18–26, 2010, 73 acts, unofficial lineup from festivalticker.de, set times not verified</li>
     </ul>
-    <p class="note">Each link opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
+    <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
   <section class="numbers" aria-labelledby="numbers-h">
     <h2 id="numbers-h">Boom Festival in numbers</h2>
@@ -477,22 +511,22 @@ two.parentNode.insertBefore(twenty, two);
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:0.374"><a href="/?tab=past&amp;edition=boom-festival-2010" aria-label="Boom Festival 2010: 73 acts"><span class="v">73</span><span class="b"></span><span class="y">’10</span></a></li>
+      <li style="--p:0.374"><a href="/past/boom-festival-2010/" aria-label="Boom Festival 2010: 73 acts"><span class="v">73</span><span class="b"></span><span class="y">’10</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’11</span><span class="sr"> 2011: No edition that year</span></li>
-      <li style="--p:0.795"><a href="/?tab=past&amp;edition=boom-festival-2012" aria-label="Boom Festival 2012: 155 acts"><span class="v">155</span><span class="b"></span><span class="y">’12</span></a></li>
+      <li style="--p:0.795"><a href="/past/boom-festival-2012/" aria-label="Boom Festival 2012: 155 acts"><span class="v">155</span><span class="b"></span><span class="y">’12</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’13</span><span class="sr"> 2013: No edition that year</span></li>
-      <li style="--p:0.267"><a href="/?tab=past&amp;edition=boom-festival-2014" aria-label="Boom Festival 2014: 52 acts"><span class="v">52</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.267"><a href="/past/boom-festival-2014/" aria-label="Boom Festival 2014: 52 acts"><span class="v">52</span><span class="b"></span><span class="y">’14</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’15</span><span class="sr"> 2015: No edition that year</span></li>
-      <li style="--p:0.210"><a href="/?tab=past&amp;edition=boom-festival-2016" aria-label="Boom Festival 2016: 41 acts"><span class="v">41</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.210"><a href="/past/boom-festival-2016/" aria-label="Boom Festival 2016: 41 acts"><span class="v">41</span><span class="b"></span><span class="y">’16</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’17</span><span class="sr"> 2017: No edition that year</span></li>
-      <li style="--p:0.713"><a href="/?tab=past&amp;edition=boom-festival-2018" aria-label="Boom Festival 2018: 139 acts"><span class="v">139</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.713"><a href="/past/boom-festival-2018/" aria-label="Boom Festival 2018: 139 acts"><span class="v">139</span><span class="b"></span><span class="y">’18</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’19</span><span class="sr"> 2019: No edition that year</span></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’21</span><span class="sr"> 2021: Canceled</span></li>
-      <li style="--p:1.000"><a href="/?tab=past&amp;edition=boom-festival-2022" aria-label="Boom Festival 2022: 195 acts"><span class="v">195</span><span class="b"></span><span class="y">’22</span></a></li>
-      <li style="--p:0.415"><a href="/?tab=past&amp;edition=boom-festival-2023" aria-label="Boom Festival 2023: 81 acts"><span class="v">81</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:1.000"><a href="/past/boom-festival-2022/" aria-label="Boom Festival 2022: 195 acts"><span class="v">195</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.415"><a href="/past/boom-festival-2023/" aria-label="Boom Festival 2023: 81 acts"><span class="v">81</span><span class="b"></span><span class="y">’23</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’24</span><span class="sr"> 2024: No edition that year</span></li>
-      <li style="--p:0.600"><a href="/?tab=past&amp;edition=boom-festival-2025" aria-label="Boom Festival 2025: 117 acts"><span class="v">117</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:0.600"><a href="/past/boom-festival-2025/" aria-label="Boom Festival 2025: 117 acts"><span class="v">117</span><span class="b"></span><span class="y">’25</span></a></li>
     </ol>
   </section>
 
@@ -543,7 +577,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.boomfestival.org/" rel="noopener">https://www.boomfestival.org/</a> (read 2026-11-11)</li>
       <li>Tickets: <a href="https://www.boomfestival.org/tickets/tickets-info" rel="noopener">https://www.boomfestival.org/tickets/tickets-info</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-08">2026-12-08</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
   </section>
 
   <footer>

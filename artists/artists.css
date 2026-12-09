@@ -38,6 +38,59 @@ ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(-
 ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; }
 ul.sets li time { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
 .tz, .pub, .with { color:var(--text-2); font-size:13px; }
+.via { color:var(--text-3); font-size:12px; font-style:italic; }
+dl.stats { display:flex; flex-wrap:wrap; gap:10px 28px; margin:16px 0 0; }
+dl.stats div { display:flex; flex-direction:column-reverse; }
+dl.stats dt { color:var(--text-3); font-size:11px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
+dl.stats dd { margin:0; font-size:26px; font-weight:600; line-height:1.15; font-variant-numeric:tabular-nums; }
+.look .lede { color:var(--text-2); margin:0 0 18px; }
+dl.facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; margin:0 0 8px; }
+dl.facts div { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+dl.facts dt { color:var(--text-3); font-size:11px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
+dl.facts dd { margin:4px 0 0; font-size:19px; font-weight:600; line-height:1.25; overflow-wrap:anywhere; }
+dl.facts dd.sub { font-size:13px; font-weight:400; color:var(--text-2); }
+dl.facts div[data-fact="shift"] { border-color:var(--signal); }
+figure.chart { margin:10px 0 0; padding:18px 16px 14px 0; background:var(--paper-2); border:1px solid var(--line); border-radius:8px; }
+.plot { position:relative; height:240px; margin:8px 8px 0 64px; }
+.plot .grid { position:absolute; left:0; right:0; border-top:1px solid var(--line); }
+.plot .yl { position:absolute; left:-58px; width:50px; text-align:right; transform:translateY(-50%); color:var(--text-3); font-size:11px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.plot svg { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.plot polyline { stroke:var(--signal); stroke-width:2; stroke-linejoin:round; opacity:.9; }
+.plot .dot { position:absolute; width:10px; height:10px; margin:-5px 0 0 -5px; border-radius:50%; background:var(--text-2); opacity:.85; }
+.plot .dot.main { background:var(--signal); opacity:1; }
+.plot .dot.close { box-shadow:0 0 0 2px var(--paper-2), 0 0 0 3.5px var(--flare); }
+.xl { position:relative; height:22px; margin:6px 8px 0 64px; }
+.xl span { position:absolute; transform:translateX(-50%); color:var(--text-3); font-size:11px; font-variant-numeric:tabular-nums; white-space:nowrap; top:4px; }
+figure.chart figcaption { display:flex; flex-wrap:wrap; gap:4px 16px; margin:8px 0 0 16px; color:var(--text-3); font-size:12px; }
+figure.chart figcaption span { display:inline-flex; align-items:center; gap:6px; }
+.k { display:inline-block; flex:none; }
+.dot-k { width:9px; height:9px; border-radius:50%; background:var(--text-2); }
+.main-k { width:9px; height:9px; border-radius:50%; background:var(--signal); }
+.close-k { width:9px; height:9px; border-radius:50%; border:1.5px solid var(--flare); }
+.line-k { width:16px; height:2px; background:var(--signal); }
+.fests { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:12px; margin-top:12px; }
+article.fest { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:14px 16px 6px; min-width:0; }
+article.fest h4 { margin:0 0 10px; font-size:16px; font-weight:600; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
+article.fest h4 span { color:var(--text-3); font-size:12px; font-weight:500; }
+ol.steps { list-style:none; margin:0; padding:0; position:relative; }
+ol.steps li { display:flex; gap:12px; padding:0 0 12px; position:relative; }
+ol.steps li::before { content:""; position:absolute; left:21px; top:22px; bottom:0; width:2px; background:var(--line-2); }
+ol.steps li:last-child::before { display:none; }
+ol.steps .yr { flex:none; width:44px; height:22px; border-radius:11px; background:var(--paper); border:1px solid var(--line-2); font-size:12px; font-weight:600; display:flex; align-items:center; justify-content:center; font-variant-numeric:tabular-nums; position:relative; z-index:1; }
+ol.steps .yr a { color:var(--ink); text-decoration:none; }
+ol.steps .body { display:flex; flex-direction:column; gap:3px; min-width:0; padding-top:1px; }
+ol.steps .mv { font-size:12px; color:var(--text-2); }
+ol.steps .mv b { font-weight:600; color:var(--text-2); }
+ol.steps .mv b.up { color:var(--signal); }
+ol.steps .mv b.dn { color:var(--flare); }
+.set { display:flex; flex-wrap:wrap; gap:2px 8px; font-size:14px; line-height:1.4; }
+.set .stg { font-weight:500; overflow-wrap:anywhere; }
+.set .tm { color:var(--text-2); font-variant-numeric:tabular-nums; }
+.set .rep { color:var(--text-3); font-size:12px; }
+.set .tag.close { background:transparent; color:var(--flare); border:1px solid var(--flare); }
+.set .tag { font-size:11px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--on-signal); background:var(--signal); border-radius:3px; padding:1px 6px; align-self:center; }
+details.more { margin-top:12px; }
+details.more summary { cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:600; color:var(--signal); }
 ul.partners { padding-left:18px; columns:2 220px; }
 ul.partners li { padding:4px 0; break-inside:avoid; }
 nav.letters { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
@@ -48,4 +101,4 @@ ul.az a { color:var(--ink); text-decoration:none; }
 ul.az a:hover { color:var(--signal); text-decoration:underline; }
 footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
 footer a { color:var(--text-2); }
-@media (max-width:640px) { .top nav a.lnk { display:none; } .tile { width:84px; height:84px; font-size:38px; } figure.pic, figure.pic img { width:120px; } figure.pic img { height:120px; } }
+@media (max-width:640px) { .plot { height:200px; margin-left:52px; } .plot .yl { left:-48px; width:42px; } .xl { margin-left:52px; } dl.stats dd { font-size:22px; } .top nav a.lnk { display:none; } .tile { width:84px; height:84px; font-size:38px; } figure.pic, figure.pic img { width:120px; } figure.pic img { height:120px; } }
