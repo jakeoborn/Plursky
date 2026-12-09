@@ -602,8 +602,8 @@
    },
    "top": [
     "FISHER",
-    "TroyBoi",
-    "GRiZ"
+    "RL Grime",
+    "TroyBoi"
    ]
   },
   {
@@ -1905,8 +1905,8 @@
    },
    "top": [
     "The Librarian",
-    "The Funk Hunters",
-    "VNSSA"
+    "VNSSA",
+    "The Funk Hunters"
    ]
   },
   {
@@ -2253,8 +2253,8 @@
    },
    "top": [
     "The Librarian",
-    "Ekali",
-    "The Funk Hunters"
+    "The Funk Hunters",
+    "Ekali"
    ]
   },
   {
@@ -2483,8 +2483,8 @@
    },
    "top": [
     "The Librarian",
-    "Mat the Alien",
-    "EPROM"
+    "EPROM",
+    "Mat the Alien"
    ]
   },
   {
@@ -5019,10 +5019,10 @@
    "name": "Coachella 2019",
    "year": 2019,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -5058,9 +5058,9 @@
     }
    ],
    "counts": {
-    "stages": 7,
-    "artists": 186,
-    "sets": 0
+    "stages": 9,
+    "artists": 266,
+    "sets": 461
    },
    "top": [
     "Zedd",
@@ -5075,10 +5075,10 @@
    "name": "Coachella 2018",
    "year": 2018,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Pitchfork",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -5114,9 +5114,9 @@
     }
    ],
    "counts": {
-    "stages": 7,
-    "artists": 188,
-    "sets": 0
+    "stages": 9,
+    "artists": 273,
+    "sets": 473
    },
    "top": [
     "Jamie Jones",
@@ -8381,7 +8381,7 @@
    "top": [
     "Steve Aoki",
     "Tiesto",
-    "Zeds Dead"
+    "Oliver Heldens"
    ]
   },
   {
@@ -13474,7 +13474,7 @@
    "top": [
     "Excision",
     "BORGORE",
-    "Wooli"
+    "ZOMBOY"
    ]
   },
   {
@@ -13690,7 +13690,7 @@
    "top": [
     "Excision",
     "12th Planet",
-    "Sullivan King"
+    "Zomboy"
    ]
   },
   {
@@ -15180,7 +15180,7 @@
    "top": [
     "Nicole Moudaber",
     "Alison Wonderland",
-    "Tchami"
+    "Chris Lake"
    ]
   },
   {
@@ -15314,7 +15314,7 @@
    "top": [
     "DJ Snake",
     "Zeds Dead",
-    "Tchami"
+    "Chris Lake"
    ]
   },
   {
@@ -15730,7 +15730,7 @@
    "top": [
     "Loco Dice",
     "FISHER",
-    "Nina Kraviz"
+    "Chris Lake"
    ]
   },
   {
@@ -16048,7 +16048,7 @@
    "top": [
     "Armin Van Buuren",
     "Seth Troxler",
-    "Maceo Plex"
+    "Chris Lake"
    ]
   },
   {
@@ -16952,9 +16952,9 @@
     "sets": 0
    },
    "top": [
+    "Tokimonsta",
     "Big Gigantic",
-    "Jamie xx",
-    "Tokimonsta"
+    "Jamie xx"
    ]
   },
   {
@@ -17003,9 +17003,9 @@
     "sets": 0
    },
    "top": [
+    "RL Grime",
     "GRiZ",
-    "John Digweed",
-    "RL Grime"
+    "John Digweed"
    ]
   },
   {
@@ -17357,8 +17357,8 @@
    },
    "top": [
     "SKRILLEX",
-    "NGHTMRE",
-    "CHRIS LAKE"
+    "CHRIS LAKE",
+    "NGHTMRE"
    ]
   },
   {
@@ -18080,8 +18080,8 @@
    },
    "top": [
     "Alesso",
-    "Deorro",
-    "FISHER"
+    "FISHER",
+    "Deorro"
    ]
   },
   {
@@ -21334,7 +21334,7 @@
    "top": [
     "Loco Dice",
     "Zeds Dead",
-    "Dillon Francis"
+    "The Martinez Brothers"
    ]
   },
   {
@@ -21668,7 +21668,7 @@
    "top": [
     "EXCISION",
     "DILLON FRANCIS",
-    "VALENTINO KHAN"
+    "ZOMBOY"
    ]
   },
   {
@@ -23263,8 +23263,8 @@
     "sets": 107
    },
    "top": [
-    "Porter Robinson",
     "RL Grime",
+    "Porter Robinson",
     "ODESZA"
    ]
   },
@@ -23983,7 +23983,7 @@
    "top": [
     "Carl Cox",
     "Eric Prydz",
-    "Skrillex"
+    "Chris Lake"
    ]
   },
   {
@@ -24731,7 +24731,7 @@
    "top": [
     "Excision",
     "Rezz",
-    "Slander"
+    "Chris Lake"
    ]
   },
   {
@@ -24862,8 +24862,8 @@
     "sets": 0
    },
    "top": [
-    "SLANDER",
     "Chris Lake",
+    "SLANDER",
     "Subtronics"
    ]
   },
@@ -24954,8 +24954,8 @@
     "sets": 0
    },
    "top": [
-    "Rezz",
     "FISHER",
+    "Rezz",
     "Justin Martin"
    ]
   },
@@ -26154,7 +26154,7 @@
    "top": [
     "Subtronics",
     "Big Wild",
-    "Spoon"
+    "Elderbrook"
    ]
   },
   {
@@ -26367,7 +26367,7 @@
    "top": [
     "Gryffin",
     "Odesza",
-    "Sofi Tukker"
+    "Sam Feldt"
    ]
   },
   {
@@ -27440,8 +27440,8 @@
    },
    "top": [
     "Alesso",
-    "Zeds Dead",
-    "Oliver Heldens"
+    "Oliver Heldens",
+    "Zeds Dead"
    ]
   },
   {
@@ -31288,10 +31288,10 @@
    "name": "Ultra Miami 2018",
    "year": 2018,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "miaminewtimes.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -31312,14 +31312,14 @@
     }
    ],
    "counts": {
-    "stages": 9,
-    "artists": 198,
-    "sets": 0
+    "stages": 11,
+    "artists": 197,
+    "sets": 199
    },
    "top": [
-    "Armin van Buuren",
+    "Armin Van Buuren",
     "Steve Aoki",
-    "Afrojack"
+    "Tiësto"
    ]
   },
   {
