@@ -15749,7 +15749,7 @@ function PlusGate({
       "data-plan-name": true,
       style: {
         flex: "1 1 120px",
-        minWidth: 0
+        overflowWrap: "anywhere"
       }
     }, React.createElement("span", {
       style: {
@@ -15769,11 +15769,13 @@ function PlusGate({
       "data-plan-price": true,
       style: {
         marginLeft: "auto",
+        maxWidth: "100%",
+        textAlign: "right",
+        overflowWrap: "anywhere",
         fontSize: 17,
         lineHeight: "22px",
         fontWeight: 600,
-        fontVariantNumeric: "tabular-nums",
-        whiteSpace: "nowrap"
+        fontVariantNumeric: "tabular-nums"
       }
     }, price ? `${price}${p.unit}` : React.createElement("span", {
       style: {
