@@ -4002,6 +4002,9 @@ for (const [label, file] of [
     const out = execFileSync(process.execPath, ["scripts/test-artist-pages.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
+    // The career look-back: every time, move and count traced to the rows.
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-career-lookback.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
   } catch (e) {
     const detail = gateDetail(e);
     fail(`artist pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
