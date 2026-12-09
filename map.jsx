@@ -6990,6 +6990,10 @@ function TopDownMap({ avatar, heading, friends, stages, saved = [], showLabels =
           // their labels don't collide with the central Rainbow Road / plaza
           // landmarks. Pure top/bottom edges fall back to inward push.
           const anchor = (() => {
+            // A festival whose real layout puts two stages a few units apart
+            // (Ultra's Live/Cove and UMF Radio/Oasis, 40-60 m on the ground)
+            // names the side per stage; the geometric guess sends both one way.
+            if (/^[NSEW]$/.test(s.labelAnchor || "")) return s.labelAnchor;
             const edgeX = s.x < 22 || s.x > 78;
             if (edgeX) {
               // Mid-height edge (cosmic / neon): push UP, away from the busy

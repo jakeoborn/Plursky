@@ -56,8 +56,10 @@ const CASES = [
   { fid: "outside-lands-2026", at: "2026-08-08T23:00:00Z", pins: true, overlay: "checked", georef: true },
   // Ultra's is the longest posture label; at 393 pt it is the one that fits
   // beside a shrinking title and printed over it. III Points runs at 320 pt.
-  // Its official 2026 site map is now fitted to Bayfront Park (tps, map-sources/ultra-miami-2026-geo-ties.json).
-  { fid: "ultra-miami-2026", at: "2026-03-28T23:00:00Z", pins: false, overlay: "fitted" },
+  // Its official 2026 site map is fitted to Bayfront Park (tps, map-sources/ultra-miami-2026-geo-ties.json),
+  // and since 2026-12-09 its stage x/y are projected from its osm anchors
+  // (scripts/build-ultra-map-2026.mjs), so its geometry is checked and it pins.
+  { fid: "ultra-miami-2026", at: "2026-03-28T23:00:00Z", pins: true, overlay: "checked", georef: true },
   // III Points' official art is fitted to the streets (map-sources/iii-points-2026-geo-ties.json):
   // the warped plate is drawn at its measured bounds, still with no stage pins.
   { fid: "iii-points-2026",  at: "2026-10-17T02:00:00Z", pins: false, overlay: "fitted", w: 320 },
@@ -267,8 +269,17 @@ try {
     const z1 = await z();
     check(z1 > z0 + 0.5, `${tag}: + zooms the real map (${z0.toFixed(2)} → ${z1.toFixed(2)})`);
     if (C.pins) {
-      const more = await page.evaluate(() => [...document.querySelectorAll("[data-realmap-stage]")].filter(p => getComputedStyle(p).visibility !== "hidden").length);
-      check(r.shown.length === r.stages || more > r.shown.length, `${tag}: zooming in brings hidden names back (${r.shown.length} → ${more} of ${r.stages})`);
+      const visible = () => page.evaluate(() => [...document.querySelectorAll("[data-realmap-stage]")].filter(p => getComputedStyle(p).visibility !== "hidden").length);
+      let more = await visible(), steps = 1;
+      // Stages 40-60 m apart (Ultra's Live/Cove, UMF Radio/Oasis) need a
+      // second step; take it, then step back so the zoom-out checks below
+      // still start one step in from the opening view.
+      if (more <= r.shown.length && r.shown.length < r.stages) {
+        await page.click('button[aria-label="Zoom in"]'); await settled();
+        more = await visible(); steps = 2;
+        await page.click('button[aria-label="Zoom out"]'); await settled();
+      }
+      check(r.shown.length === r.stages || more > r.shown.length, `${tag}: zooming in (${steps} step${steps > 1 ? "s" : ""}) brings hidden names back (${r.shown.length} → ${more} of ${r.stages})`);
     }
     const resetShown = await page.locator('button[aria-label="Reset zoom"]').count();
     check(resetShown === 1, `${tag}: Reset appears once the camera moved`);
@@ -304,7 +315,8 @@ try {
       check(!card, `${tag}: a failed overlay puts no error card over the map (${card})`);
     }
     // 7. targets from poster art: none on unchecked festivals; Summerfest is the control.
-    if (C.fid === "summerfest-2026" || C.fid === "ultra-miami-2026") {
+    // III Points is the unchecked case (Ultra was, until its 2026-12-09 redraw).
+    if (C.fid === "summerfest-2026" || C.fid === "iii-points-2026") {
       const want = C.pins;   // checked geometry places; unchecked must not
       const st = await page.evaluate(() => window.__gateStage);
       const state = () => page.evaluate(() => {
