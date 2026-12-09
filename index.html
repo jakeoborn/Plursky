@@ -372,6 +372,28 @@
   .duo-avp>.duo-av.cl+.duo-av.cl{box-shadow:0 0 0 2px var(--ring-bg,var(--bg)),0 0 0 4px var(--clash)}
   /* Landing row state chip (Item 6): filled = open, accent outline = lineup in with times to come, neutral = closed or over. Wraps in its own box, never squeezes the name. */
   /* Landing spotlight (landing.jsx LandingSpotlight): the next festivals as swipeable photo cards. */
+  /* Poster wall (LandingPosterWall, landing.jsx): each festival as a print poster in its own accent. */
+  /* Columns are at least 7em wide (two on a 280 px phone), so at large text the wall drops to fewer, wider posters instead of breaking names. */
+  .pw-grid{display:grid;font-size:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,7em),1fr));gap:14px}
+  @media (min-width:700px){.pw-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,13em),1fr))}}
+  .pw-card{container-type:inline-size;position:relative;box-sizing:border-box;min-width:0;width:auto;display:flex;flex-direction:column;align-items:flex-start;gap:4px;aspect-ratio:3/4;padding:12px 12px 10px;margin:0 4px 4px 0;text-align:left;cursor:pointer;
+    font-family:inherit;color:var(--pw-ink);background:var(--pw);border:2px solid #1A1814;border-radius:4px;box-shadow:4px 4px 0 #1A1814;
+    background-image:linear-gradient(rgba(26,24,20,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(26,24,20,.08) 1px,transparent 1px);background-size:18px 18px}
+  .pw-card:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #1A1814}
+  .pw-art{position:absolute;inset:0;overflow:hidden;border-radius:2px;pointer-events:none}
+  .pw-sun{position:absolute;left:50%;bottom:10%;width:56%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:linear-gradient(#FFD25A,#F0607A);opacity:.95;
+    -webkit-mask:linear-gradient(#000 50%,transparent 50% 56%,#000 56% 65%,transparent 65% 71%,#000 71% 80%,transparent 80% 86%,#000 86%);mask:linear-gradient(#000 50%,transparent 50% 56%,#000 56% 65%,transparent 65% 71%,#000 71% 80%,transparent 80% 86%,#000 86%)}
+  .pw-card{font-size:16px}
+  .pw-name{position:relative;font:400 22px/1.05 var(--f-display);letter-spacing:.02em;text-transform:uppercase;text-wrap:balance;max-width:100%}
+  /* The poster title fits its card by design: never larger than its longest word allows, whatever the text size. */
+  .pw-card .pw-name{font-size:min(1.375em,var(--pw-fit,1.375em)) !important}
+  .pw-year{position:relative;font:400 min(22px,16cqi)/1.05 var(--f-display);letter-spacing:.02em}
+  .pw-meta{position:relative;max-width:100%;font:600 11px/1.3 var(--f-ui);letter-spacing:.04em;text-transform:uppercase}
+  .pw-sticker{position:relative;margin-top:auto;align-self:flex-end;display:flex;flex-direction:column;align-items:center;padding:5px 8px 6px;background:#F3EAD6;color:#1A1814;border:2px solid #1A1814;border-radius:6px;transform:rotate(-6deg);
+    font:700 9px/1.1 var(--f-ui);letter-spacing:.08em;box-shadow:2px 2px 0 #1A1814}
+  .pw-sticker b{font:400 min(26px,17cqi)/1.05 var(--f-display);letter-spacing:0}
+  .pw-sticker b.pw-now{font:700 11px/1.25 var(--f-ui);letter-spacing:.04em;text-transform:uppercase}
+  @media (prefers-reduced-motion:no-preference){.pw-card{transition:transform .12s ease,box-shadow .12s ease}}
   .spot-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;padding:0 16px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
   .spot-rail::-webkit-scrollbar{display:none}
   .spot-item{flex:0 0 min(78%,340px);scroll-snap-align:start;min-width:min-content;animation:spotIn .45s ease-out both}
