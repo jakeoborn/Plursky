@@ -93,7 +93,7 @@ for (const f of REG) {
     const lf = join(ROOT, "data/historical/ledger", `${e.id}.json`);
     const empty = existsSync(lf) ? (JSON.parse(readFileSync(lf, "utf8")).emptyDays || []).length : 0;
     // The past-years row, or the look-back panel's date line when it leads.
-    const li = (new RegExp(`<li>(?:<span class="yr" aria-hidden="true">\\d{4}</span>)?<a href="/\\?tab=past&amp;edition=${e.id}">[^\\n]*`).exec(html) || [])[0]
+    const li = (new RegExp(`<li>(?:<span class="yr" aria-hidden="true">\\d{4}</span>)?<a href="(?:/\\?tab=past&amp;edition=${e.id}|/past/${e.id}/)">[^\\n]*`).exec(html) || [])[0]
       || html.split("\n").find(l => l.includes(`chip-past">Past edition</span>${e.name} · `)) || "";
     const n = H(`editions/${e.id}.json`).days.length, note = `(the source listed ${n} of the ${n + empty} days)`;
     ok(empty ? li.includes(note) : !li.includes("(the source listed"), `/f/${id}/ ${e.id}: ${empty ? `missing "${note}"` : "claims a partial source with no empty day"}`);
