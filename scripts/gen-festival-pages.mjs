@@ -1080,7 +1080,7 @@ function stub(entry, statusOverride, lastmod) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Plursky', item: `${ORIGIN}/` },
-      { '@type': 'ListItem', position: 2, name: 'Festivals', item: `${ORIGIN}/welcome/#festivals` },
+      { '@type': 'ListItem', position: 2, name: 'Festivals', item: `${ORIGIN}/f/` },
       { '@type': 'ListItem', position: 3, name: cfg.name, item: url },
     ],
   };
@@ -1417,7 +1417,7 @@ ${stayScript(isPast)}</head>
 <main>
 <div class="hero">
  <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/f/">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
   <div class="poster">
    <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">${esc(String(cfg.year || id.slice(-4)))}</span><span class="vert">${esc(nameNoYear(cfg))}${cfg.locationShort ? `<span class="loc"> · ${esc(cfg.locationShort)}</span>` : ''}</span></div>
    <div class="poster-copy">
@@ -1453,7 +1453,7 @@ ${entry.available
     <ul class="cards">
 ${shownNear.map(cardOf).join('\n')}
     </ul>
-${shownRegion.length ? `    <h3>Also in ${esc(entry.region)}</h3>\n    <ul class="cards">\n${shownRegion.map(cardOf).join('\n')}\n    </ul>\n` : ''}    <p class="note"><a href="/welcome/#festivals">See every festival on Plursky</a></p>
+${shownRegion.length ? `    <h3>Also in ${esc(entry.region)}</h3>\n    <ul class="cards">\n${shownRegion.map(cardOf).join('\n')}\n    </ul>\n` : ''}    <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
   <section class="sources" aria-labelledby="sources-h">
@@ -1700,6 +1700,109 @@ for (const [marker, indent] of [['FESTIVAL-LIST', '        '], ['NOSCRIPT-LIST',
 emit(INDEX, idx);
 if (!CHECK) console.log(`[gen] index.html festival lists refreshed (${REG.length} entries x2)`);
 
+// ── /f/ — every festival guide, grouped by region ────────────────────
+// The hub the festival pages' "Festivals" breadcrumb points at. Built from the
+// registry alone (no "today": the order is by date, not by what is upcoming),
+// so only a commit moves it, and it is a COMMIT_ROWS row below. It lives after
+// `const rows = [];` on purpose: this markup is outside the template slice, so
+// editing it does not re-date every festival page's lastmod.
+const FESTIVAL_REGIONS = ['North America', 'Europe', 'Latin America', 'Asia', 'Africa'];
+const regionSlug = (r) => String(r).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+function festivalIndexHtml() {
+  const startOf = (f) => { const d = eventDates(f.config); return d ? d.start : null; };
+  const byRegion = new Map();
+  for (const f of REG) {
+    const r = f.region || 'Elsewhere';
+    if (!byRegion.has(r)) byRegion.set(r, []);
+    byRegion.get(r).push(f);
+  }
+  const order = [...FESTIVAL_REGIONS.filter(r => byRegion.has(r)), ...[...byRegion.keys()].filter(r => !FESTIVAL_REGIONS.includes(r)).sort()];
+  for (const r of order) byRegion.get(r).sort((a, b) => {
+    const x = startOf(a), y = startOf(b);
+    return x && y ? x.localeCompare(y) || a.config.name.localeCompare(b.config.name) : x ? -1 : y ? 1 : a.config.name.localeCompare(b.config.name);
+  });
+  const when = (f) => { const d = eventDates(f.config); return d ? ymdLabel(d.start, d.end) : (f.config.dates || 'Dates TBA'); };
+  const endOf = (f) => { const d = eventDates(f.config); return d ? d.end : null; };
+  const where = (f) => String(f.config.location || '').split('·').map(s => s.trim()).filter(Boolean).join(', ');
+  const ct = 'web-festivals';
+  const title = 'Festival guides · Plursky';
+  const desc = `${REG.length} music festivals by region, each with its lineup, set times where published, maps and official links.`;
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Festival guides',
+    url: `${ORIGIN}/f/`,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: REG.length,
+      itemListElement: order.flatMap(r => byRegion.get(r)).map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.config.name, url: `${ORIGIN}/f/${f.config.id}/` })),
+    },
+  };
+  const crumbLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Plursky', item: `${ORIGIN}/` },
+      { '@type': 'ListItem', position: 2, name: 'Festivals', item: `${ORIGIN}/f/` },
+    ],
+  };
+  const sections = order.map(r => {
+    const id = `r-${regionSlug(r)}`;
+    const items = byRegion.get(r).map(f =>
+      `      <li${endOf(f) ? ` data-end="${endOf(f)}"` : ''}><time>${esc(when(f))}</time><span><a href="/f/${f.config.id}/">${esc(f.config.name)}</a>${where(f) ? ` <span class="pub">${esc(where(f))}</span>` : ''}</span></li>`).join('\n');
+    return `  <section aria-labelledby="${id}">\n    <h2 id="${id}">${esc(r)} <span class="pub">${byRegion.get(r).length}</span></h2>\n    <ul class="sets">\n${items}\n    </ul>\n  </section>`;
+  }).join('\n');
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+${appBannerMeta(ct)}
+<title>${title}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${ORIGIN}/f/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Plursky">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${ORIGIN}/f/">
+<meta property="og:image" content="${ORIGIN}/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#151C1D">
+<link rel="stylesheet" href="/artists/artists.css">
+<style>ul.sets li time { min-width:180px; } ul.sets li > span { display:flex; flex-wrap:wrap; column-gap:8px; } ul.sets li.past { opacity:.55; } h2 .pub { font-weight:500; } nav.letters a { padding:0 12px; } @media (max-width:640px) { ul.sets li { flex-direction:column; gap:2px; } ul.sets li time { min-width:0; } }</style>
+<script type="application/ld+json">
+${JSON.stringify(ld, null, 2)}
+</script>
+<script type="application/ld+json">
+${JSON.stringify(crumbLd, null, 2)}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="lnk" href="/artists/">Artists</a><a class="btn primary" href="${appStoreHref(ct)}">Get the app</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Festivals</span></nav>
+  <h1>Festival guides</h1>
+  <p class="intro">${esc(desc)}</p>
+  <nav class="letters" aria-label="Jump to region">${order.map(r => `<a href="#r-${regionSlug(r)}">${esc(r)}</a>`).join('')}</nav>
+</div></div>
+<div class="wrap">
+${sections}
+  <footer><p><a href="/artists/">Festival artists</a> · <a href="/genres/">Genres</a> · <a href="${appStoreHref(ct)}">Get the app</a></p></footer>
+</div>
+</main>
+<script>(function(){var t=new Date(),y=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);document.querySelectorAll('ul.sets').forEach(function(ul){[].slice.call(ul.children).forEach(function(li){var e=li.getAttribute('data-end');if(e&&e<y){li.classList.add('past');ul.appendChild(li);}});});})();</script>
+<script src="/analytics.js" defer></script>
+</body>
+</html>
+`;
+}
+const FESTIVAL_INDEX = festivalIndexHtml();
+emit(path.join(OUT_DIR, 'index.html'), FESTIVAL_INDEX);
+if (!CHECK) console.log(`[gen] f/index.html  ${REG.length} festivals by region`);
+
 // ── sitemap lastmod — a content fingerprint, not a clock ──────────────
 // Generated here so the sitemap can never drift from the pages above.
 //
@@ -1735,6 +1838,8 @@ const urls = [
   // only moves when the template or the registry does, so the fingerprint is
   // the generated file itself.
   { loc: `${ORIGIN}/welcome/`, pri: '0.9', lastmod: lastmodFor(`${ORIGIN}/welcome/`, fileFp('welcome/index.html')) },
+  // The festival hub above: registry-only content, so its fingerprint is the page itself.
+  { loc: `${ORIGIN}/f/`, pri: '0.9', lastmod: lastmodFor(`${ORIGIN}/f/`, fp(FESTIVAL_INDEX)) },
   // A noindex page (pageIndexable: no lineup, and no officially dated
   // edition with a past lineup beside it) stays out of the sitemap until it
   // qualifies; its ledger row is kept so its date survives the wait.
@@ -1780,6 +1885,7 @@ ${live.map(line).join('\n')}
 
 ## Directories
 
+- [Festival guides](${ORIGIN}/f/): every festival guide, grouped by region
 - [All festivals](${ORIGIN}/welcome/): upcoming festivals and their past years
 - [Festival artists](${ORIGIN}/artists/): one page per artist, with the festivals they play
 - [Festival genres](${ORIGIN}/genres/): artists grouped by genre
@@ -1796,7 +1902,7 @@ ${live.map(line).join('\n')}
 // gen-welcome-page.mjs puts no "today" in the file, so only a commit moves it.
 // Without it, running this script BEFORE gen-welcome-page left the welcome row
 // fingerprinting the old page, and plain --check passed anyway (#563).
-const COMMIT_ROWS = [`${ORIGIN}/`, `${ORIGIN}/welcome/`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`];
+const COMMIT_ROWS = [`${ORIGIN}/`, `${ORIGIN}/welcome/`, `${ORIGIN}/f/`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`];
 if (CHECK && !CHECK_STRICT) {
   const committed = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {};
   const published = {};

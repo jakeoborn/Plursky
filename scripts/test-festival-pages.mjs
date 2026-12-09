@@ -38,10 +38,11 @@ const fail = (msg) => { checks++; failed++; console.log(`  ✗  ${msg}`); };
 const ok = () => { checks++; };
 const QR_OK = appQrIsPinned(ROOT);
 
-// Where a page's "Festivals" breadcrumb leads: the welcome page's list, whose
-// anchor must exist or the breadcrumb lands mid-page on nothing.
-const FEST_LIST = '/welcome/#festivals';
-if (!/\bid="festivals"/.test(readFileSync(join(ROOT, 'welcome/index.html'), 'utf8'))) fail(`welcome/index.html has no id="festivals" for ${FEST_LIST}`); else ok();
+// Where a page's "Festivals" breadcrumb leads: the /f/ hub, which must exist
+// and list this festival, or the breadcrumb lands on a 404 or a page without it.
+const FEST_LIST = '/f/';
+const FEST_HUB = existsSync(join(ROOT, 'f/index.html')) ? readFileSync(join(ROOT, 'f/index.html'), 'utf8') : '';
+if (!FEST_HUB.includes('<h1>Festival guides</h1>')) fail(`f/index.html is missing for ${FEST_LIST}`); else ok();
 
 const decode = (s) => String(s)
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
@@ -263,8 +264,9 @@ function checkPage(entry, html, { verified }) {
   if (!text.includes(decode(cfg.dates))) out.push('the visible dates string is not on the page');
   const crumbs = lds.find(x => x['@type'] === 'BreadcrumbList');
   if (!crumbs) out.push('no BreadcrumbList JSON-LD');
-  // "Festivals" leads to the festival list a person can read (/welcome/), not
-  // the app root, whose static list the SPA replaces on boot.
+  // "Festivals" leads to the festival hub a person can read (/f/), not the
+  // app root, whose static list the SPA replaces on boot; the hub must list it.
+  if (!FEST_HUB.includes(`<a href="/f/${cfg.id}/">`)) out.push(`f/index.html does not list /f/${cfg.id}/`);
   const festCrumb = crumbs?.itemListElement?.find(x => x.name === 'Festivals');
   if (crumbs && festCrumb?.item !== `https://plursky.com${FEST_LIST}`) out.push(`BreadcrumbList "Festivals" is ${festCrumb?.item}, not ${FEST_LIST}`);
   if (!html.includes(`<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="${FEST_LIST}">Festivals</a>`)) out.push(`visible breadcrumb "Festivals" does not link ${FEST_LIST}`);
