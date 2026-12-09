@@ -10834,12 +10834,17 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
     }
   };
 
-  // Three benefits, each a shipped capability (checked against the gates that
-  // enforce them): export quality + share allowance, backup, card/recap access.
+  // Four benefits, each a shipped capability (checked against the gates that
+  // enforce them, #115 audit 2026-12-09): export quality + share allowance,
+  // backup, card/recap access, and the two planning features (Offline map
+  // packs in map.jsx OfflinePacksSheet, Schedule Watch in lineup.jsx). Early
+  // festival access stays OFF this list while no festival is previewOnly:
+  // naming a perk nobody can use is the untruthful copy #115 set out to fix.
   const _PLUS_BENEFITS = [
     ["Full-quality exports", "1080p, no watermark, unlimited shares"],
     ["Cloud backup", "Your photos and clips, restored on any device"],
     ["Every card and recap", "Set-card exports, premium recap styles and all Hidden Gems"],
+    ["Offline maps + schedule alerts", "Festival maps saved for no signal, and a heads-up when a set you saved moves"],
   ];
 
   // Both layers occupy the SAME grid cell, so this box is as tall as whichever
@@ -11466,6 +11471,8 @@ function RecapScreen({ state, setState }) {
   const CFG   = window.FESTIVAL_CONFIG || {};
   const fmt12 = window.fmt12 || ((t) => t);
   const [wrappedOpen, setWrappedOpen] = React.useState(false);
+  // The paywall for the free extras' "remove the watermark" line (#115).
+  const [extrasPlusOpen, setExtrasPlusOpen] = React.useState(false);
 
   const back = () => window._popNav ? window._popNav() : setState(s => ({ ...s, tab: "me" }));
 
@@ -11940,7 +11947,7 @@ function RecapScreen({ state, setState }) {
                   );
                 })}
               </div>
-              {vidPlusOpen && <PlusSheet feature="premium video styles" onClose={() => setVidPlusOpen(false)} />}
+              {vidPlusOpen && <PlusSheet feature={typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles"} onClose={() => setVidPlusOpen(false)} />}
               <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 8, letterSpacing: 1 }}>
                 {vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."}
               </div>
@@ -11969,9 +11976,11 @@ function RecapScreen({ state, setState }) {
                   🎵 {selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"}
                 </div>
                 {!_isPlusSub() && !selectedTrack ? (
-                  <div className="mono" style={{ padding: "8px 12px", borderRadius: 10, background: "rgba(var(--ink-rgb),0.04)", border: "1px solid rgba(var(--ink-rgb),0.08)", color: "var(--text-3)", fontSize: 10, textAlign: "center" }}>
-                    Upgrade to Plursky+ to pick your own soundtrack
-                  </div>
+                  // A button, not a note: a locked control must open the offer
+                  // at the point of intent (#115), never dead-end.
+                  <button data-plus-soundtrack onClick={() => setVidPlusOpen("custom soundtrack")} className="mono" style={{ display: "block", width: "100%", minHeight: 44, padding: "8px 12px", borderRadius: 10, background: "rgba(var(--ink-rgb),0.04)", border: "1px solid rgba(var(--ink-rgb),0.08)", color: "var(--text-2)", fontSize: 10, textAlign: "center", cursor: "pointer", fontFamily: "inherit" }}>
+                    Pick your own soundtrack with Plursky+ ›
+                  </button>
                 ) : selectedTrack ? (
                   <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 10px", borderRadius: 10, background: "rgba(var(--signal-rgb),0.2)" }}>
                     {selectedTrack.album?.images?.[0]?.url && (
@@ -12229,9 +12238,11 @@ function RecapScreen({ state, setState }) {
           </RecapCard>
         )}
 
-        {/* PLURSKY+ WOW FEATURES */}
+        {/* Extra share cards. NOT Plus-exclusive: every one exports free with
+            a watermark, and Plus removes it (#115 "keep preview model"), so
+            the kicker must not say "exclusive". */}
         {recap.momentsCount > 0 && (
-          <RecapCard kicker="PLURSKY+ EXCLUSIVES" paper="#1a120d" accent="#fff">
+          <RecapCard kicker="MORE TO SHARE" paper="#1a120d" accent="#fff">
             <div className="serif" style={{ fontSize: 24, lineHeight: 1.1, color: "var(--ink)", letterSpacing: -0.3 }}>
               Your weekend, <span style={{ fontStyle: "italic", color: "var(--signal-ink)" }}>elevated</span>.
             </div>
@@ -12258,10 +12269,12 @@ function RecapScreen({ state, setState }) {
               }}>🎞️ FILM STRIP — RETRO PHOTO REEL</button>
             </div>
             {!_isPlusSub() && (
-              <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 10, textAlign: "center", letterSpacing: 1.2 }}>
-                FREE PREVIEW WITH WATERMARK · UPGRADE TO REMOVE
-              </div>
+              <button data-plus-extras onClick={() => setExtrasPlusOpen(true)} className="mono" style={{
+                display: "block", width: "100%", minHeight: 44, marginTop: 6, padding: "0 8px", background: "none", border: "none",
+                color: "var(--text-2)", fontSize: 9, textAlign: "center", letterSpacing: 1.2, cursor: "pointer", fontFamily: "inherit",
+              }}>FREE WITH WATERMARK · REMOVE IT WITH PLURSKY+ ›</button>
             )}
+            {extrasPlusOpen && <PlusSheet feature="watermark-free exports" onClose={() => setExtrasPlusOpen(false)} />}
           </RecapCard>
         )}
 

@@ -15478,7 +15478,7 @@ function PlusGate({
       setBusy(false);
     }
   };
-  var _PLUS_BENEFITS = [["Full-quality exports", "1080p, no watermark, unlimited shares"], ["Cloud backup", "Your photos and clips, restored on any device"], ["Every card and recap", "Set-card exports, premium recap styles and all Hidden Gems"]];
+  var _PLUS_BENEFITS = [["Full-quality exports", "1080p, no watermark, unlimited shares"], ["Cloud backup", "Your photos and clips, restored on any device"], ["Every card and recap", "Set-card exports, premium recap styles and all Hidden Gems"], ["Offline maps + schedule alerts", "Festival maps saved for no signal, and a heads-up when a set you saved moves"]];
   var isNative = !!window.Capacitor?.isNativePlatform?.();
   var priceOf = id => live && live[id] || null;
   var PLANS = [{
@@ -16600,6 +16600,7 @@ function RecapScreen({
   var CFG = window.FESTIVAL_CONFIG || {};
   var fmt12 = window.fmt12 || (t => t);
   var [wrappedOpen, setWrappedOpen] = React.useState(false);
+  var [extrasPlusOpen, setExtrasPlusOpen] = React.useState(false);
   var back = () => window._popNav ? window._popNav() : setState(s => ({
     ...s,
     tab: "me"
@@ -17418,7 +17419,7 @@ function RecapScreen({
         }
       }, t === "highlight" ? "HIGHLIGHT REEL" : t === "diary" ? "🔒 FESTIVAL DIARY" : "🔒 DAY IN THE LIFE", locked ? "" : "");
     })), vidPlusOpen && React.createElement(PlusSheet, {
-      feature: "premium video styles",
+      feature: typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles",
       onClose: () => setVidPlusOpen(false)
     }), React.createElement("div", {
       className: "mono",
@@ -17469,18 +17470,25 @@ function RecapScreen({
         color: "var(--text-3)",
         marginBottom: 6
       }
-    }, "🎵 ", selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"), !_isPlusSub() && !selectedTrack ? React.createElement("div", {
+    }, "🎵 ", selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"), !_isPlusSub() && !selectedTrack ? React.createElement("button", {
+      "data-plus-soundtrack": true,
+      onClick: () => setVidPlusOpen("custom soundtrack"),
       className: "mono",
       style: {
+        display: "block",
+        width: "100%",
+        minHeight: 44,
         padding: "8px 12px",
         borderRadius: 10,
         background: "rgba(var(--ink-rgb),0.04)",
         border: "1px solid rgba(var(--ink-rgb),0.08)",
-        color: "var(--text-3)",
+        color: "var(--text-2)",
         fontSize: 10,
-        textAlign: "center"
+        textAlign: "center",
+        cursor: "pointer",
+        fontFamily: "inherit"
       }
-    }, "Upgrade to Plursky+ to pick your own soundtrack") : selectedTrack ? React.createElement("div", {
+    }, "Pick your own soundtrack with Plursky+ ›") : selectedTrack ? React.createElement("div", {
       style: {
         display: "flex",
         alignItems: "center",
@@ -17999,7 +18007,7 @@ function RecapScreen({
       marginTop: 10
     }
   }, "✓ LIVE · POWERED BY SETLIST.FM")), recap.momentsCount > 0 && React.createElement(RecapCard, {
-    kicker: "PLURSKY+ EXCLUSIVES",
+    kicker: "MORE TO SHARE",
     paper: "#1a120d",
     accent: "#fff"
   }, React.createElement("div", {
@@ -18078,16 +18086,29 @@ function RecapScreen({
       letterSpacing: 1.4,
       fontWeight: 700
     }
-  }, "🎞️ FILM STRIP — RETRO PHOTO REEL")), !_isPlusSub() && React.createElement("div", {
+  }, "🎞️ FILM STRIP — RETRO PHOTO REEL")), !_isPlusSub() && React.createElement("button", {
+    "data-plus-extras": true,
+    onClick: () => setExtrasPlusOpen(true),
     className: "mono",
     style: {
+      display: "block",
+      width: "100%",
+      minHeight: 44,
+      marginTop: 6,
+      padding: "0 8px",
+      background: "none",
+      border: "none",
+      color: "var(--text-2)",
       fontSize: 9,
-      color: "var(--text-3)",
-      marginTop: 10,
       textAlign: "center",
-      letterSpacing: 1.2
+      letterSpacing: 1.2,
+      cursor: "pointer",
+      fontFamily: "inherit"
     }
-  }, "FREE PREVIEW WITH WATERMARK · UPGRADE TO REMOVE")), _isPlusSub() && React.createElement(RecapCard, {
+  }, "FREE WITH WATERMARK · REMOVE IT WITH PLURSKY+ ›"), extrasPlusOpen && React.createElement(PlusSheet, {
+    feature: "watermark-free exports",
+    onClose: () => setExtrasPlusOpen(false)
+  })), _isPlusSub() && React.createElement(RecapCard, {
     kicker: "YOUR STYLE",
     paper: "var(--paper)"
   }, React.createElement("div", {
