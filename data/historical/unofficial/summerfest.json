@@ -704,7 +704,7 @@
     "year": 2023,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-06-22",
@@ -753,7 +753,20 @@
       "Weekend 3 · Thursday",
       "Weekend 3 · Friday",
       "Weekend 3 · Saturday"
-    ]
+    ],
+    "stageSpellings": {
+      "US Cellular Connection Stage": "UScellular Connection Stage",
+      "US Cellular Connection State": "UScellular Connection Stage",
+      "Generic Power Stage": "Generac Power Stage",
+      "Miller Lite Oasis State": "Miller Lite Oasis Stage",
+      "Amfam House Stage": "AmFam House Stage",
+      "Am Fam House Stage": "AmFam House Stage",
+      "Sounds Waves Stage": "Sound Waves Stage",
+      "Sound Wave Stage": "Sound Waves Stage",
+      "Johnsonville Summer Ville": "Johnsonville Summerville",
+      "Briggs and Stratton Big Backyard": "Briggs & Stratton Big Backyard",
+      "BMO PAVILION": "BMO Pavilion"
+    }
   },
   "summerfest-2024": {
     "festivalId": "summerfest",

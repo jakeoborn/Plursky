@@ -1,24 +1,27 @@
 {
   "id": "das-energi-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/das-energi-2023",
-    "title": "Das Energi 2023 Lineup - Aug 11 - 12, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dasenergi2023/",
+    "title": "Das Energi Festival 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-08-09",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "7f0023e8a0ab3a9f943213d0f34b34339479bf2b263905af93d6092e7333a37e",
-    "bytes": 1119
+    "sha256": "bf043bd04de4b3deeac39bffa9ec99985e669816c574dc53e136b07efd4737f4",
+    "bytes": 4039
   },
   "printed": {
-    "days": {
-      "1": "Aug 11, 2023",
-      "2": "Aug 12, 2023"
-    }
+    "title": "Das Energi Festival 2023",
+    "days": [
+      "Friday 11th August",
+      "Saturday 12th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,16 @@
     "evidence": "https://edmidentity.com/2023/08/21/the-evolution-of-das-energi-festival-reflections-after-the-2023-event/",
     "published": "2023-08-21"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "48 sets on 3 stages (Galactic Flats, Energi Field, Synergy Station), Fri 11 and Sat 12 Aug (24 + 24). Edit 2023-08-09, two days before the festival. Only 2023 Das Energi Clashfinder found.",
   "verified": {
-    "billings": 51,
-    "inSourceText": true
+    "billings": 48,
+    "inSourceText": true,
+    "sets": 48
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Galactic Flats",
+    "Energi Field",
+    "Synergy Station"
+  ],
   "dropped": []
 }

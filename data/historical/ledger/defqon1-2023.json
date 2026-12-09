@@ -1,27 +1,29 @@
 {
   "id": "defqon1-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "hard-facts.de",
-    "url": "https://www.hard-facts.de/2023/02/23/defqon-1-2023-path-of-the-warrior-line-up/",
-    "title": "Das ist das Defqon.1 2023 – Path of the Warrior Line-up",
-    "publisher": "Hard-Facts",
-    "published": "2023-02-23",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/defqon12023pathofthewarrior/",
+    "title": "Defqon.1 Festival 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-06-18",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "efbcf138c527870b9488e1bdd1aa80828714b9d209a4859ab9d67036fbbc07c4",
-    "bytes": 8440
+    "sha256": "d14ca6212cd6e24ed5cc20d8f377473f6a270acf80468ffb46ee6ed3d4fa2bb5",
+    "bytes": 16005
   },
   "printed": {
-    "days": {
-      "1": "DONNERSTAG",
-      "2": "FREITAG",
-      "3": "SAMSTAG",
-      "4": "SONNTAG"
-    }
+    "title": "Defqon.1 Festival 2023",
+    "days": [
+      "Friday 23rd June",
+      "Saturday 24th June",
+      "Sunday 25th June",
+      "Thursday 22nd June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,25 +34,31 @@
     "evidence": "https://www.omroepflevoland.nl/gemist/radio/338525/organisatie-defqon-1-kijkt-weer-terug-op-geslaagde-editie",
     "published": "2023-06-26"
   },
-  "note": "A German hardstyle magazine's transcription of the full lineup per day and stage as announced on 23 February 2023, with its own spellings; later changes are not shown, and hosts, the Sunday \"Closing Ceremony\" label, the Warrior Workout and the Harderclass contest slots are left out.",
+  "note": "425 sets on 14 stage headings (RED, BLUE, BLACK, UV, MAGENTA, INDIGO, YELLOW, GOLD, GREEN / SILVER, ORANGE / PURPLE, THE BIG CHILL, THE WASTED LANDS 1-3), Thu 22 - Sun 25 Jun (29/143/147/106). Edit 2023-06-18, four days before the festival, so late changes may be missing. Other version seen: https://clashfinder.com/m/dq23/ (346 sets on 12 stages, no Big Chill or Wasted Lands, edit 2024-06-22, a year after the festival) - less complete; many of its extra names are only show-title spellings (e.g. \"Coone: A New Decade\").",
+  "spellings": {
+    "Geck-o": "Geck-O",
+    "Røza": "RØZA"
+  },
   "verified": {
-    "billings": 342,
-    "inSourceText": true
+    "billings": 409,
+    "inSourceText": true,
+    "sets": 425
   },
   "stageOrder": [
+    "RED",
     "BLUE",
     "BLACK",
-    "INDIGO",
-    "THE BIG CHILL",
-    "RED",
     "UV",
-    "GREEN",
-    "ORANGE",
     "MAGENTA",
+    "INDIGO",
     "YELLOW",
     "GOLD",
-    "SILVER",
-    "PURPLE"
+    "GREEN / SILVER",
+    "ORANGE / PURPLE",
+    "THE BIG CHILL",
+    "THE WASTED LANDS 1",
+    "THE WASTED LANDS 2",
+    "THE WASTED LANDS 3"
   ],
   "dropped": []
 }

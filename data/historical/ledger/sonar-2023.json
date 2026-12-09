@@ -1,26 +1,28 @@
 {
   "id": "sonar-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "highxtar.com",
-    "url": "https://highxtar.com/en/schedules-everything-you-need-to-know-about-sonar-2023/",
-    "title": "Schedules: everything you need to know about Sónar 2023",
-    "publisher": "HIGHXTAR",
-    "published": "2023-05-10",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sonarbcn2023/",
+    "title": "Sónar Barcelona 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-06-12",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "434e4ffbf69a2d6e42685ab62c3f455f319f8b3fc4204347c87c769ebaaf18ba",
-    "bytes": 4927
+    "sha256": "fbc02265c7176523936bd3a88ac74477bcae7d93128cf5d64211a81297dd0757",
+    "bytes": 7469
   },
   "printed": {
-    "days": {
-      "1": "Thursday 15th June",
-      "2": "Friday 16th June",
-      "3": "Saturday 17th June"
-    }
+    "title": "Sónar Barcelona 2023",
+    "days": [
+      "Thursday 15th June",
+      "Friday 16th June",
+      "Saturday 17th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,22 @@
     "evidence": "https://electronicgroove.com/sonar-is-once-again-consolidated-as-the-pioneering-festival/",
     "published": "2023-06-22"
   },
-  "note": "HIGHXTAR's day-and-night programme for the 30th edition as published on 10 May 2023; later changes are not shown. Only the musical performances are listed; the Sónar+D masterclasses, talks and forums the article prints under each day are left out.",
+  "note": "122 sets on 9 stages (SonarVillage, SonarHall, SonarPark, SonarComplex+D, Stage+D, SonarClub, SonarPub, SonarLab, SonarCar), day and night programmes: Thu 15 Jun (25), Fri 16 (47), Sat 17 (50). Edited 2023-06-12, before the festival; it is the only Sónar Barcelona 2023 Clashfinder in the full Clashfinder list (the other 2023 Sónar views are for Sónar Lisboa).",
   "verified": {
-    "billings": 114,
-    "inSourceText": true
+    "billings": 121,
+    "inSourceText": true,
+    "sets": 122
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "SonarVillage",
+    "SonarHall",
+    "SonarPark",
+    "SonarComplex+D",
+    "Stage+D",
+    "SonarClub",
+    "SonarPub",
+    "SonarLab",
+    "SonarCar"
+  ],
   "dropped": []
 }

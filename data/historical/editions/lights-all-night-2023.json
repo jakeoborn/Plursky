@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,136 +18,127 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lights-all-night-2023:the-lonestar",
+   "name": "The Lonestar"
+  },
+  {
+   "id": "lights-all-night-2023:disco-rodeo",
+   "name": "Disco Rodeo"
+  },
+  {
+   "id": "lights-all-night-2023:the-metroplex",
+   "name": "The Metroplex"
+  },
+  {
+   "id": "lights-all-night-2023:the-watering-hole",
+   "name": "The Watering Hole"
+  }
+ ],
  "artists": [
   {
-   "id": "lights-all-night-2023:ac-slater",
-   "name": "AC Slater",
-   "key": "ac-slater",
+   "id": "lights-all-night-2023:known",
+   "name": "KNOWN",
+   "key": "known",
    "performers": [
-    "ac-slater"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:ahadadream",
-   "name": "Ahadadream",
-   "key": "ahadadream",
-   "performers": [
-    "ahadadream"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:apashe",
-   "name": "Apashe",
-   "key": "apashe",
-   "performers": [
-    "apashe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "known"
    ]
   },
   {
    "id": "lights-all-night-2023:bexxie",
-   "name": "Bexxie",
+   "name": "BEXXIE",
    "key": "bexxie",
    "performers": [
     "bexxie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2023:brondo",
-   "name": "Brondo",
-   "key": "brondo",
+   "id": "lights-all-night-2023:massane",
+   "name": "MASSANE",
+   "key": "massane",
    "performers": [
-    "brondo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:chris-lake",
-   "name": "Chris Lake",
-   "key": "chris-lake",
-   "performers": [
-    "chris-lake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:chris-lorenzo",
-   "name": "Chris Lorenzo",
-   "key": "chris-lorenzo",
-   "performers": [
-    "chris-lorenzo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:j-worra",
-   "name": "J. Worra",
-   "key": "j-worra",
-   "performers": [
-    "j-worra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "massane"
    ]
   },
   {
    "id": "lights-all-night-2023:jody-wisternoff",
-   "name": "Jody Wisternoff",
+   "name": "JODY WISTERNOFF",
    "key": "jody-wisternoff",
    "performers": [
     "jody-wisternoff"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2023:kordhell",
-   "name": "Kordhell",
-   "key": "kordhell",
+   "id": "lights-all-night-2023:luttrell",
+   "name": "LUTTRELL",
+   "key": "luttrell",
    "performers": [
-    "kordhell"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "luttrell"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:sultan-shepard",
+   "name": "SULTAN + SHEPARD",
+   "key": "sultan-shepard",
+   "performers": [
+    "sultan-shepard"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:marsh",
+   "name": "MARSH",
+   "key": "marsh",
+   "performers": [
+    "marsh"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:cab",
+   "name": "CAB",
+   "key": "cab",
+   "performers": [
+    "cab"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:ky-william",
+   "name": "KY WILLIAM",
+   "key": "ky-william",
+   "performers": [
+    "ky-william"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:tom-and-collins",
+   "name": "TOM & COLLINS",
+   "key": "tom-and-collins",
+   "performers": [
+    "tom-and-collins"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:matt-sassari",
+   "name": "MATT SASSARI",
+   "key": "matt-sassari",
+   "performers": [
+    "matt-sassari"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:j-worra",
+   "name": "J. WORRA",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:chris-lorenzo",
+   "name": "CHRIS LORENZO",
+   "key": "chris-lorenzo",
+   "performers": [
+    "chris-lorenzo"
    ]
   },
   {
@@ -156,401 +147,174 @@
    "key": "kream",
    "performers": [
     "kream"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2023:ky-william",
-   "name": "Ky William",
-   "key": "ky-william",
+   "id": "lights-all-night-2023:ac-slater",
+   "name": "AC SLATER",
+   "key": "ac-slater",
    "performers": [
-    "ky-william"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ac-slater"
    ]
   },
   {
-   "id": "lights-all-night-2023:luttrell",
-   "name": "Luttrell",
-   "key": "luttrell",
+   "id": "lights-all-night-2023:brondo",
+   "name": "BRONDO",
+   "key": "brondo",
    "performers": [
-    "luttrell"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "brondo"
    ]
   },
   {
-   "id": "lights-all-night-2023:marsh",
-   "name": "Marsh",
-   "key": "marsh",
+   "id": "lights-all-night-2023:ahadadream",
+   "name": "AHADADREAM",
+   "key": "ahadadream",
    "performers": [
-    "marsh"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:massane",
-   "name": "Massane",
-   "key": "massane",
-   "performers": [
-    "massane"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:matt-sassari",
-   "name": "Matt Sassari",
-   "key": "matt-sassari",
-   "performers": [
-    "matt-sassari"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ahadadream"
    ]
   },
   {
    "id": "lights-all-night-2023:nurko",
-   "name": "Nurko",
+   "name": "NURKO",
    "key": "nurko",
    "performers": [
     "nurko"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2023:skrillex",
-   "name": "Skrillex",
-   "key": "skrillex",
+   "id": "lights-all-night-2023:kordhell",
+   "name": "KORDHELL",
+   "key": "kordhell",
    "performers": [
-    "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kordhell"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:apashe",
+   "name": "APASHE",
+   "key": "apashe",
+   "performers": [
+    "apashe"
    ]
   },
   {
    "id": "lights-all-night-2023:sullivan-king",
-   "name": "Sullivan King",
+   "name": "SULLIVAN KING",
    "key": "sullivan-king",
    "performers": [
     "sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2023:sultan-shepard",
-   "name": "Sultan + Shepard",
-   "key": "sultan-shepard",
+   "id": "lights-all-night-2023:chris-lake",
+   "name": "CHRIS LAKE",
+   "key": "chris-lake",
    "performers": [
-    "sultan-shepard"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "chris-lake"
    ]
   },
   {
-   "id": "lights-all-night-2023:tom-and-collins",
-   "name": "Tom and Collins",
-   "key": "tom-and-collins",
+   "id": "lights-all-night-2023:skrillex",
+   "name": "SKRILLEX",
+   "key": "skrillex",
    "performers": [
-    "tom-and-collins"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "skrillex"
    ]
   },
   {
-   "id": "lights-all-night-2023:acraze",
-   "name": "ACRAZE",
-   "key": "acraze",
+   "id": "lights-all-night-2023:vance-lawrence",
+   "name": "VANCE LAWRENCE",
+   "key": "vance-lawrence",
    "performers": [
-    "acraze"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "vance-lawrence"
    ]
   },
   {
-   "id": "lights-all-night-2023:armnhmr",
-   "name": "ARMNHMR",
-   "key": "armnhmr",
+   "id": "lights-all-night-2023:daryl-ignacio",
+   "name": "DARYL IGNACIO",
+   "key": "daryl-ignacio",
    "performers": [
-    "armnhmr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "daryl-ignacio"
    ]
   },
   {
-   "id": "lights-all-night-2023:austeria",
-   "name": "Austeria",
-   "key": "austeria",
+   "id": "lights-all-night-2023:xilla",
+   "name": "XILLA",
+   "key": "xilla",
    "performers": [
-    "austeria"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "xilla"
    ]
   },
   {
-   "id": "lights-all-night-2023:ayybo",
-   "name": "AYYBO",
-   "key": "ayybo",
+   "id": "lights-all-night-2023:thvnks",
+   "name": "THVNKS",
+   "key": "thvnks",
    "performers": [
-    "ayybo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "thvnks"
    ]
   },
   {
-   "id": "lights-all-night-2023:baby-weight",
-   "name": "Baby Weight",
-   "key": "baby-weight",
+   "id": "lights-all-night-2023:wes-walz",
+   "name": "WES WALZ",
+   "key": "wes-walz",
    "performers": [
-    "baby-weight"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "wes-walz"
    ]
   },
   {
-   "id": "lights-all-night-2023:barely-alive",
-   "name": "Barely Alive",
-   "key": "barely-alive",
+   "id": "lights-all-night-2023:kause",
+   "name": "KAUSE",
+   "key": "kause",
    "performers": [
-    "barely-alive"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kause"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:phon",
+   "name": "PHON",
+   "key": "phon",
+   "performers": [
+    "phon"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:xyan",
+   "name": "XYAN",
+   "key": "xyan",
+   "performers": [
+    "xyan"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:martini",
+   "name": "MARTINI",
+   "key": "martini",
+   "performers": [
+    "martini"
    ]
   },
   {
    "id": "lights-all-night-2023:canvas",
-   "name": "Canvas",
+   "name": "CANVAS",
    "key": "canvas",
    "performers": [
     "canvas"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lights-all-night-2023:champagne-drip",
-   "name": "Champagne Drip",
-   "key": "champagne-drip",
+   "id": "lights-all-night-2023:austeria",
+   "name": "AUSTERIA",
+   "key": "austeria",
    "performers": [
-    "champagne-drip"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:grabbitz",
-   "name": "Grabbitz",
-   "key": "grabbitz",
-   "performers": [
-    "grabbitz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:hugel",
-   "name": "Hugel",
-   "key": "hugel",
-   "performers": [
-    "hugel"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:integrate",
-   "name": "Integrate",
-   "key": "integrate",
-   "performers": [
-    "integrate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:jantsen",
-   "name": "Jantsen",
-   "key": "jantsen",
-   "performers": [
-    "jantsen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:kyle-watson",
-   "name": "Kyle Watson",
-   "key": "kyle-watson",
-   "performers": [
-    "kyle-watson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:level-up",
-   "name": "Level Up",
-   "key": "level-up",
-   "performers": [
-    "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:local-singles",
-   "name": "Local Singles",
-   "key": "local-singles",
-   "performers": [
-    "local-singles"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:nghtmre",
-   "name": "NGHTMRE",
-   "key": "nghtmre",
-   "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:dj-diesel-shaquille-o-neal",
-   "name": "DJ Diesel (Shaquille O'Neal)",
-   "key": "dj-diesel-shaquille-o-neal",
-   "performers": [
-    "dj-diesel-shaquille-o-neal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:peekaboo",
-   "name": "Peekaboo",
-   "key": "peekaboo",
-   "performers": [
-    "peekaboo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2023:subtronics",
-   "name": "Subtronics",
-   "key": "subtronics",
-   "performers": [
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "austeria"
    ]
   },
   {
    "id": "lights-all-night-2023:sully",
-   "name": "Sully",
+   "name": "SULLY",
    "key": "sully",
    "performers": [
     "sully"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -559,49 +323,768 @@
    "key": "truth",
    "performers": [
     "truth"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:jantsen",
+   "name": "JANTSEN",
+   "key": "jantsen",
+   "performers": [
+    "jantsen"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:champagne-drip",
+   "name": "CHAMPAGNE DRIP",
+   "key": "champagne-drip",
+   "performers": [
+    "champagne-drip"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:integrate",
+   "name": "INTEGRATE",
+   "key": "integrate",
+   "performers": [
+    "integrate"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:havoc",
+   "name": "HAVOC",
+   "key": "havoc",
+   "performers": [
+    "havoc"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:local-singles",
+   "name": "LOCAL SINGLES",
+   "key": "local-singles",
+   "performers": [
+    "local-singles"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:baby-weight",
+   "name": "BABY WEIGHT",
+   "key": "baby-weight",
+   "performers": [
+    "baby-weight"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:ayybo",
+   "name": "AYYBO",
+   "key": "ayybo",
+   "performers": [
+    "ayybo"
    ]
   },
   {
    "id": "lights-all-night-2023:westend",
-   "name": "Westend",
+   "name": "WESTEND",
    "key": "westend",
    "performers": [
     "westend"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:kyle-watson",
+   "name": "KYLE WATSON",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:hugel",
+   "name": "HUGEL",
+   "key": "hugel",
+   "performers": [
+    "hugel"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:acraze",
+   "name": "ACRAZE",
+   "key": "acraze",
+   "performers": [
+    "acraze"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:chris-schambacher",
+   "name": "CHRIS SCHAMBACHER",
+   "key": "chris-schambacher",
+   "performers": [
+    "chris-schambacher"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:grabbitz",
+   "name": "GRABBITZ",
+   "key": "grabbitz",
+   "performers": [
+    "grabbitz"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:level-up",
+   "name": "LEVEL UP",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:barely-alive",
+   "name": "BARELY ALIVE",
+   "key": "barely-alive",
+   "performers": [
+    "barely-alive"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:peekaboo",
+   "name": "PEEKABOO",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:diesel",
+   "name": "DIESEL",
+   "key": "diesel",
+   "performers": [
+    "diesel"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:armnhmr",
+   "name": "ARMNHMR",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:subtronics",
+   "name": "SUBTRONICS",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:reydex",
+   "name": "REYDEX",
+   "key": "reydex",
+   "performers": [
+    "reydex"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:cxstle-cvstle",
+   "name": "CXSTLE CVSTLE",
+   "key": "cxstle-cvstle",
+   "performers": [
+    "cxstle-cvstle"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:ched",
+   "name": "CHED",
+   "key": "ched",
+   "performers": [
+    "ched"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:chris-vipe",
+   "name": "CHRIS VIPE",
+   "key": "chris-vipe",
+   "performers": [
+    "chris-vipe"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:pure-static",
+   "name": "PURE STATIC",
+   "key": "pure-static",
+   "performers": [
+    "pure-static"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:matthew-dunn",
+   "name": "MATTHEW DUNN",
+   "key": "matthew-dunn",
+   "performers": [
+    "matthew-dunn"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:sasa",
+   "name": "SASA",
+   "key": "sasa",
+   "performers": [
+    "sasa"
+   ]
+  },
+  {
+   "id": "lights-all-night-2023:aalioura",
+   "name": "AALIOURA",
+   "key": "aalioura",
+   "performers": [
+    "aalioura"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lights-all-night-2023:d1:the-lonestar:1800:known",
+   "artistId": "lights-all-night-2023:known",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-lonestar:1845:bexxie",
+   "artistId": "lights-all-night-2023:bexxie",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-lonestar:1945:massane",
+   "artistId": "lights-all-night-2023:massane",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-lonestar:2100:jody-wisternoff",
+   "artistId": "lights-all-night-2023:jody-wisternoff",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-lonestar:2215:luttrell",
+   "artistId": "lights-all-night-2023:luttrell",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-lonestar:2330:sultan-shepard",
+   "artistId": "lights-all-night-2023:sultan-shepard",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-lonestar:0045:marsh",
+   "artistId": "lights-all-night-2023:marsh",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:disco-rodeo:1800:cab",
+   "artistId": "lights-all-night-2023:cab",
+   "day": 1,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "18:00",
+   "end": "18:30"
+  },
+  {
+   "id": "lights-all-night-2023:d1:disco-rodeo:1830:ky-william",
+   "artistId": "lights-all-night-2023:ky-william",
+   "day": 1,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2023:d1:disco-rodeo:1930:tom-and-collins",
+   "artistId": "lights-all-night-2023:tom-and-collins",
+   "day": 1,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2023:d1:disco-rodeo:2030:matt-sassari",
+   "artistId": "lights-all-night-2023:matt-sassari",
+   "day": 1,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2023:d1:disco-rodeo:2130:j-worra",
+   "artistId": "lights-all-night-2023:j-worra",
+   "day": 1,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2023:d1:disco-rodeo:2230:chris-lorenzo",
+   "artistId": "lights-all-night-2023:chris-lorenzo",
+   "day": 1,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2023:d1:disco-rodeo:2330:kream",
+   "artistId": "lights-all-night-2023:kream",
+   "day": 1,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "lights-all-night-2023:d1:disco-rodeo:0045:ac-slater",
+   "artistId": "lights-all-night-2023:ac-slater",
+   "day": 1,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-metroplex:1800:brondo",
+   "artistId": "lights-all-night-2023:brondo",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-metroplex:1845:ahadadream",
+   "artistId": "lights-all-night-2023:ahadadream",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "18:45",
+   "end": "19:35"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-metroplex:1935:nurko",
+   "artistId": "lights-all-night-2023:nurko",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "19:35",
+   "end": "20:25"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-metroplex:2025:kordhell",
+   "artistId": "lights-all-night-2023:kordhell",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "20:25",
+   "end": "21:25"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-metroplex:2125:apashe",
+   "artistId": "lights-all-night-2023:apashe",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "21:25",
+   "end": "22:25"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-metroplex:2225:sullivan-king",
+   "artistId": "lights-all-night-2023:sullivan-king",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "22:25",
+   "end": "23:35"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-metroplex:2335:chris-lake",
+   "artistId": "lights-all-night-2023:chris-lake",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "23:35",
+   "end": "00:35"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-metroplex:0045:skrillex",
+   "artistId": "lights-all-night-2023:skrillex",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-watering-hole:1800:vance-lawrence",
+   "artistId": "lights-all-night-2023:vance-lawrence",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-watering-hole:1900:daryl-ignacio",
+   "artistId": "lights-all-night-2023:daryl-ignacio",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-watering-hole:2000:xilla",
+   "artistId": "lights-all-night-2023:xilla",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-watering-hole:2100:thvnks",
+   "artistId": "lights-all-night-2023:thvnks",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-watering-hole:2200:wes-walz",
+   "artistId": "lights-all-night-2023:wes-walz",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-watering-hole:2300:kause",
+   "artistId": "lights-all-night-2023:kause",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-watering-hole:0000:phon",
+   "artistId": "lights-all-night-2023:phon",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "lights-all-night-2023:d1:the-watering-hole:0100:xyan",
+   "artistId": "lights-all-night-2023:xyan",
+   "day": 1,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-lonestar:1800:martini",
+   "artistId": "lights-all-night-2023:martini",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-lonestar:1900:canvas",
+   "artistId": "lights-all-night-2023:canvas",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-lonestar:2000:austeria",
+   "artistId": "lights-all-night-2023:austeria",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-lonestar:2100:sully",
+   "artistId": "lights-all-night-2023:sully",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-lonestar:2200:truth",
+   "artistId": "lights-all-night-2023:truth",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-lonestar:2300:jantsen",
+   "artistId": "lights-all-night-2023:jantsen",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-lonestar:0000:champagne-drip",
+   "artistId": "lights-all-night-2023:champagne-drip",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-lonestar:0100:integrate",
+   "artistId": "lights-all-night-2023:integrate",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-lonestar",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:disco-rodeo:1800:havoc",
+   "artistId": "lights-all-night-2023:havoc",
+   "day": 2,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "18:00",
+   "end": "18:30"
+  },
+  {
+   "id": "lights-all-night-2023:d2:disco-rodeo:1830:local-singles",
+   "artistId": "lights-all-night-2023:local-singles",
+   "day": 2,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2023:d2:disco-rodeo:1930:baby-weight",
+   "artistId": "lights-all-night-2023:baby-weight",
+   "day": 2,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2023:d2:disco-rodeo:2030:ayybo",
+   "artistId": "lights-all-night-2023:ayybo",
+   "day": 2,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2023:d2:disco-rodeo:2130:westend",
+   "artistId": "lights-all-night-2023:westend",
+   "day": 2,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2023:d2:disco-rodeo:2230:kyle-watson",
+   "artistId": "lights-all-night-2023:kyle-watson",
+   "day": 2,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2023:d2:disco-rodeo:2330:hugel",
+   "artistId": "lights-all-night-2023:hugel",
+   "day": 2,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "lights-all-night-2023:d2:disco-rodeo:0045:acraze",
+   "artistId": "lights-all-night-2023:acraze",
+   "day": 2,
+   "stageId": "lights-all-night-2023:disco-rodeo",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:1800:chris-schambacher",
+   "artistId": "lights-all-night-2023:chris-schambacher",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "18:00",
+   "end": "18:20"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:1820:grabbitz",
+   "artistId": "lights-all-night-2023:grabbitz",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "18:20",
+   "end": "19:05"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:1905:level-up",
+   "artistId": "lights-all-night-2023:level-up",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:2005:barely-alive",
+   "artistId": "lights-all-night-2023:barely-alive",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "20:05",
+   "end": "21:05"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:2105:peekaboo",
+   "artistId": "lights-all-night-2023:peekaboo",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "21:05",
+   "end": "22:05"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:2205:diesel",
+   "artistId": "lights-all-night-2023:diesel",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "22:05",
+   "end": "23:05"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:2305:armnhmr",
+   "artistId": "lights-all-night-2023:armnhmr",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "23:05",
+   "end": "23:55"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:2355:nghtmre",
+   "artistId": "lights-all-night-2023:nghtmre",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "23:55",
+   "end": "00:45"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-metroplex:0045:subtronics",
+   "artistId": "lights-all-night-2023:subtronics",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-metroplex",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-watering-hole:1800:reydex",
+   "artistId": "lights-all-night-2023:reydex",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-watering-hole:1900:cxstle-cvstle",
+   "artistId": "lights-all-night-2023:cxstle-cvstle",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-watering-hole:2000:ched",
+   "artistId": "lights-all-night-2023:ched",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-watering-hole:2100:chris-vipe",
+   "artistId": "lights-all-night-2023:chris-vipe",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-watering-hole:2200:pure-static",
+   "artistId": "lights-all-night-2023:pure-static",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-watering-hole:2300:matthew-dunn",
+   "artistId": "lights-all-night-2023:matthew-dunn",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-watering-hole:0000:sasa",
+   "artistId": "lights-all-night-2023:sasa",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "lights-all-night-2023:d2:the-watering-hole:0100:aalioura",
+   "artistId": "lights-all-night-2023:aalioura",
+   "day": 2,
+   "stageId": "lights-all-night-2023:the-watering-hole",
+   "start": "01:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/lights-all-night-2023",
-   "title": "Lights All Night 2023 Lineup - Dec 30 - 31, 2023",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "festivaldust.com",
+   "url": "https://www.festivaldust.com/festivals/lights-all-night-2023-dallastx/set-times",
+   "title": "Lights All Night 2023 Set Times | Festival Dust",
+   "publisher": "Festival Dust (festivaldust.com)",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "cf056cc42e7b5ea0ad9113f6a4fa4075e79b62450152df1d0eacabc702281b2a",
-   "bytes": 1033
+   "sha256": "e66e2943f393641d1593e5db0e12373dd8529c8e1aee8a091be1a5ec95ef3c62",
+   "bytes": 9288
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/lights-all-night-2023",
-    "fetchedAt": "2026-12-02",
-    "sha256": "cf056cc42e7b5ea0ad9113f6a4fa4075e79b62450152df1d0eacabc702281b2a"
+    "page": "schedule",
+    "url": "https://www.festivaldust.com/festivals/lights-all-night-2023-dallastx/set-times",
+    "fetchedAt": "2026-12-09",
+    "sha256": "e66e2943f393641d1593e5db0e12373dd8529c8e1aee8a091be1a5ec95ef3c62"
    }
   ]
  }

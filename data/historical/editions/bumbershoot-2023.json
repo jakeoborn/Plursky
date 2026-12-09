@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,357 +18,35 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bumbershoot-2023:kexp",
+   "name": "KEXP"
+  },
+  {
+   "id": "bumbershoot-2023:fountain",
+   "name": "Fountain"
+  },
+  {
+   "id": "bumbershoot-2023:fisher",
+   "name": "Fisher"
+  },
+  {
+   "id": "bumbershoot-2023:mural",
+   "name": "Mural"
+  },
+  {
+   "id": "bumbershoot-2023:vera",
+   "name": "Vera"
+  }
+ ],
  "artists": [
   {
-   "id": "bumbershoot-2023:sleater-kinney",
-   "name": "Sleater-Kinney",
-   "key": "sleater-kinney",
+   "id": "bumbershoot-2023:breaks-and-swells",
+   "name": "Breaks & Swells",
+   "key": "breaks-and-swells",
    "performers": [
-    "sleater-kinney"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:zhu",
-   "name": "ZHU",
-   "key": "zhu",
-   "performers": [
-    "zhu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:afi",
-   "name": "AFI",
-   "key": "afi",
-   "performers": [
-    "afi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:brittany-howard",
-   "name": "Brittany Howard",
-   "key": "brittany-howard",
-   "performers": [
-    "brittany-howard"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:sunny-day-real-estate",
-   "name": "Sunny Day Real Estate",
-   "key": "sunny-day-real-estate",
-   "performers": [
-    "sunny-day-real-estate"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:durand-jones",
-   "name": "Durand Jones",
-   "key": "durand-jones",
-   "performers": [
-    "durand-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:matt-and-kim",
-   "name": "Matt and Kim",
-   "key": "matt-and-kim",
-   "performers": [
-    "matt-and-kim"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:maya-jane-coles",
-   "name": "Maya Jane Coles",
-   "key": "maya-jane-coles",
-   "performers": [
-    "maya-jane-coles"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:ride",
-   "name": "Ride",
-   "key": "ride",
-   "performers": [
-    "ride"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:jacob-banks",
-   "name": "Jacob Banks",
-   "key": "jacob-banks",
-   "performers": [
-    "jacob-banks"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:major-league-djz",
-   "name": "Major League DJz",
-   "key": "major-league-djz",
-   "performers": [
-    "major-league-djz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:domi-and-jd-beck",
-   "name": "DOMi & JD Beck",
-   "key": "domi-and-jd-beck",
-   "performers": [
-    "domi-and-jd-beck"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:the-dip",
-   "name": "The Dip",
-   "key": "the-dip",
-   "performers": [
-    "the-dip"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:puddles-pity-party",
-   "name": "Puddles Pity Party",
-   "key": "puddles-pity-party",
-   "performers": [
-    "puddles-pity-party"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:anabel-englund",
-   "name": "Anabel Englund",
-   "key": "anabel-englund",
-   "performers": [
-    "anabel-englund"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:destroy-boys",
-   "name": "Destroy Boys",
-   "key": "destroy-boys",
-   "performers": [
-    "destroy-boys"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:hunx-and-his-punx",
-   "name": "Hunx and his Punx",
-   "key": "hunx-and-his-punx",
-   "performers": [
-    "hunx-and-his-punx"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:thunderpussy",
-   "name": "Thunderpussy",
-   "key": "thunderpussy",
-   "performers": [
-    "thunderpussy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:reignwolf",
-   "name": "Reignwolf",
-   "key": "reignwolf",
-   "performers": [
-    "reignwolf"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:screaming-females",
-   "name": "Screaming Females",
-   "key": "screaming-females",
-   "performers": [
-    "screaming-females"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:morgan-and-the-organ-donors",
-   "name": "Morgan and the Organ Donors",
-   "key": "morgan-and-the-organ-donors",
-   "performers": [
-    "morgan-and-the-organ-donors"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:sweet-water",
-   "name": "Sweet Water",
-   "key": "sweet-water",
-   "performers": [
-    "sweet-water"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:chong-the-nomad",
-   "name": "Chong the Nomad",
-   "key": "chong-the-nomad",
-   "performers": [
-    "chong-the-nomad"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:slift",
-   "name": "Slift",
-   "key": "slift",
-   "performers": [
-    "slift"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:girl-trouble",
-   "name": "Girl Trouble",
-   "key": "girl-trouble",
-   "performers": [
-    "girl-trouble"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:radioactivity",
-   "name": "Radioactivity",
-   "key": "radioactivity",
-   "performers": [
-    "radioactivity"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:dave-b",
-   "name": "Dave B.",
-   "key": "dave-b",
-   "performers": [
-    "dave-b"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "breaks-and-swells"
    ]
   },
   {
@@ -377,37 +55,126 @@
    "key": "chimurenga-renaissance",
    "performers": [
     "chimurenga-renaissance"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2023:spirit-award",
-   "name": "Spirit Award",
-   "key": "spirit-award",
+   "id": "bumbershoot-2023:dave-b",
+   "name": "Dave B",
+   "key": "dave-b",
    "performers": [
-    "spirit-award"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dave-b"
    ]
   },
   {
-   "id": "bumbershoot-2023:pressha",
-   "name": "Pressha",
-   "key": "pressha",
+   "id": "bumbershoot-2023:reignwolf",
+   "name": "Reignwolf",
+   "key": "reignwolf",
    "performers": [
-    "pressha"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "reignwolf"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:destroy-boys",
+   "name": "Destroy Boys",
+   "key": "destroy-boys",
+   "performers": [
+    "destroy-boys"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:morgan-and-the-organ-donors",
+   "name": "Morgan and The Organ Donors",
+   "key": "morgan-and-the-organ-donors",
+   "performers": [
+    "morgan-and-the-organ-donors"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:warpaint",
+   "name": "Warpaint",
+   "key": "warpaint",
+   "performers": [
+    "warpaint"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:major-league-djz",
+   "name": "Major League DJZ",
+   "key": "major-league-djz",
+   "performers": [
+    "major-league-djz"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:ride",
+   "name": "RIDE",
+   "key": "ride",
+   "performers": [
+    "ride"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:afi",
+   "name": "AFI",
+   "key": "afi",
+   "performers": [
+    "afi"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:sleater-kinney",
+   "name": "Sleater-Kinney",
+   "key": "sleater-kinney",
+   "performers": [
+    "sleater-kinney"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:preessha",
+   "name": "Preessha",
+   "key": "preessha",
+   "performers": [
+    "preessha"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:the-dip",
+   "name": "The Dip",
+   "key": "the-dip",
+   "performers": [
+    "the-dip"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:jacob-banks",
+   "name": "Jacob Banks",
+   "key": "jacob-banks",
+   "performers": [
+    "jacob-banks"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:anabel-englund",
+   "name": "Anabel Englund",
+   "key": "anabel-englund",
+   "performers": [
+    "anabel-englund"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:durand-jones",
+   "name": "Durand Jones",
+   "key": "durand-jones",
+   "performers": [
+    "durand-jones"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:brittany-howard",
+   "name": "Brittany Howard",
+   "key": "brittany-howard",
+   "performers": [
+    "brittany-howard"
    ]
   },
   {
@@ -416,37 +183,78 @@
    "key": "long-dark-moon",
    "performers": [
     "long-dark-moon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2023:breaks-and-swells",
-   "name": "Breaks and Swells",
-   "key": "breaks-and-swells",
+   "id": "bumbershoot-2023:chong-the-nomad",
+   "name": "Chong The Nomad",
+   "key": "chong-the-nomad",
    "performers": [
-    "breaks-and-swells"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "chong-the-nomad"
    ]
   },
   {
-   "id": "bumbershoot-2023:wimps",
-   "name": "Wimps",
-   "key": "wimps",
+   "id": "bumbershoot-2023:slift",
+   "name": "SLIFT",
+   "key": "slift",
    "performers": [
-    "wimps"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "slift"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:sweet-water",
+   "name": "Sweet Water",
+   "key": "sweet-water",
+   "performers": [
+    "sweet-water"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:thunderpussy",
+   "name": "Thunderpussy",
+   "key": "thunderpussy",
+   "performers": [
+    "thunderpussy"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:puddles-pity-party",
+   "name": "Puddles Pity Party",
+   "key": "puddles-pity-party",
+   "performers": [
+    "puddles-pity-party"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:matt-and-kim",
+   "name": "Matt and Kim",
+   "key": "matt-and-kim",
+   "performers": [
+    "matt-and-kim"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:sunny-day-real-estate",
+   "name": "Sunny Day Real Estate",
+   "key": "sunny-day-real-estate",
+   "performers": [
+    "sunny-day-real-estate"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:zhu",
+   "name": "ZHU",
+   "key": "zhu",
+   "performers": [
+    "zhu"
    ]
   },
   {
@@ -455,414 +263,14 @@
    "key": "scarves",
    "performers": [
     "scarves"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2023:the-revivalists",
-   "name": "The Revivalists",
-   "key": "the-revivalists",
+   "id": "bumbershoot-2023:wimps",
+   "name": "Wimps",
+   "key": "wimps",
    "performers": [
-    "the-revivalists"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:jawbreaker",
-   "name": "Jawbreaker",
-   "key": "jawbreaker",
-   "performers": [
-    "jawbreaker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:fatboy-slim",
-   "name": "Fatboy Slim",
-   "key": "fatboy-slim",
-   "performers": [
-    "fatboy-slim"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:phantogram",
-   "name": "Phantogram",
-   "key": "phantogram",
-   "performers": [
-    "phantogram"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:band-of-horses",
-   "name": "Band of Horses",
-   "key": "band-of-horses",
-   "performers": [
-    "band-of-horses"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:descendents",
-   "name": "Descendents",
-   "key": "descendents",
-   "performers": [
-    "descendents"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:bomba-estereo",
-   "name": "Bomba Estereo",
-   "key": "bomba-estereo",
-   "performers": [
-    "bomba-estereo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:uncle-waffles",
-   "name": "Uncle Waffles",
-   "key": "uncle-waffles",
-   "performers": [
-    "uncle-waffles"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:a-trak",
-   "name": "A-Trak",
-   "key": "a-trak",
-   "performers": [
-    "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:valerie-june",
-   "name": "Valerie June",
-   "key": "valerie-june",
-   "performers": [
-    "valerie-june"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:pussy-riot",
-   "name": "Pussy Riot",
-   "key": "pussy-riot",
-   "performers": [
-    "pussy-riot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:benny-the-butcher",
-   "name": "Benny the Butcher",
-   "key": "benny-the-butcher",
-   "performers": [
-    "benny-the-butcher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:the-rebirth-brass-band",
-   "name": "The Rebirth Brass Band",
-   "key": "the-rebirth-brass-band",
-   "performers": [
-    "the-rebirth-brass-band"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:shannon-and-the-clams",
-   "name": "Shannon and the Clams",
-   "key": "shannon-and-the-clams",
-   "performers": [
-    "shannon-and-the-clams"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:temples",
-   "name": "Temples",
-   "key": "temples",
-   "performers": [
-    "temples"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:dandy-warhols",
-   "name": "Dandy Warhols",
-   "key": "dandy-warhols",
-   "performers": [
-    "dandy-warhols"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:algernon-cadwallader",
-   "name": "Algernon Cadwallader",
-   "key": "algernon-cadwallader",
-   "performers": [
-    "algernon-cadwallader"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:sol",
-   "name": "Sol",
-   "key": "sol",
-   "performers": [
-    "sol"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:gustaf",
-   "name": "Gustaf",
-   "key": "gustaf",
-   "performers": [
-    "gustaf"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:trinix",
-   "name": "Trinix",
-   "key": "trinix",
-   "performers": [
-    "trinix"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:debby-friday",
-   "name": "Debby Friday",
-   "key": "debby-friday",
-   "performers": [
-    "debby-friday"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:true-loves",
-   "name": "True Loves",
-   "key": "true-loves",
-   "performers": [
-    "true-loves"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:modernlove",
-   "name": "Modernlove.",
-   "key": "modernlove",
-   "performers": [
-    "modernlove"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:the-black-tones",
-   "name": "The Black Tones",
-   "key": "the-black-tones",
-   "performers": [
-    "the-black-tones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:king-youngblood",
-   "name": "King Youngblood",
-   "key": "king-youngblood",
-   "performers": [
-    "king-youngblood"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:massy-ferguson",
-   "name": "Massy Ferguson",
-   "key": "massy-ferguson",
-   "performers": [
-    "massy-ferguson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:cassandra-lewis",
-   "name": "Cassandra Lewis",
-   "key": "cassandra-lewis",
-   "performers": [
-    "cassandra-lewis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:them",
-   "name": "Them",
-   "key": "them",
-   "performers": [
-    "them"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:simone-bg",
-   "name": "Simone BG",
-   "key": "simone-bg",
-   "performers": [
-    "simone-bg"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:fouad-masoud",
-   "name": "Fouad Masoud",
-   "key": "fouad-masoud",
-   "performers": [
-    "fouad-masoud"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2023:black-ends",
-   "name": "Black Ends",
-   "key": "black-ends",
-   "performers": [
-    "black-ends"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "wimps"
    ]
   },
   {
@@ -871,24 +279,254 @@
    "key": "tv-star",
    "performers": [
     "tv-star"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "bumbershoot-2023:pink-boa",
-   "name": "Pink Boa",
-   "key": "pink-boa",
+   "id": "bumbershoot-2023:radioactivity",
+   "name": "Radioactivity",
+   "key": "radioactivity",
    "performers": [
-    "pink-boa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "radioactivity"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:girl-trouble",
+   "name": "Girl Trouble",
+   "key": "girl-trouble",
+   "performers": [
+    "girl-trouble"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:screaming-females",
+   "name": "Screaming Females",
+   "key": "screaming-females",
+   "performers": [
+    "screaming-females"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:hunx-and-his-punx",
+   "name": "Hunx & His Punx",
+   "key": "hunx-and-his-punx",
+   "performers": [
+    "hunx-and-his-punx"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:cassandra-lewis",
+   "name": "Cassandra Lewis",
+   "key": "cassandra-lewis",
+   "performers": [
+    "cassandra-lewis"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:massy-ferguson",
+   "name": "Massy Ferguson",
+   "key": "massy-ferguson",
+   "performers": [
+    "massy-ferguson"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:modernlove",
+   "name": "Modernlove",
+   "key": "modernlove",
+   "performers": [
+    "modernlove"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:the-dandy-warhols",
+   "name": "The Dandy Warhols",
+   "key": "the-dandy-warhols",
+   "performers": [
+    "the-dandy-warhols"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:temples",
+   "name": "Temples",
+   "key": "temples",
+   "performers": [
+    "temples"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:true-loves",
+   "name": "True Loves",
+   "key": "true-loves",
+   "performers": [
+    "true-loves"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:rebirth-brass-band",
+   "name": "Rebirth Brass Band",
+   "key": "rebirth-brass-band",
+   "performers": [
+    "rebirth-brass-band"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:uncle-waffles",
+   "name": "Uncle Waffles",
+   "key": "uncle-waffles",
+   "performers": [
+    "uncle-waffles"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:valerie-june",
+   "name": "Valerie June",
+   "key": "valerie-june",
+   "performers": [
+    "valerie-june"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:band-of-horses",
+   "name": "Band of Horses",
+   "key": "band-of-horses",
+   "performers": [
+    "band-of-horses"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:the-revivalists",
+   "name": "The Revivalists",
+   "key": "the-revivalists",
+   "performers": [
+    "the-revivalists"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:fouad-masoud",
+   "name": "Fouad Masoud",
+   "key": "fouad-masoud",
+   "performers": [
+    "fouad-masoud"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:shannon-and-the-clams",
+   "name": "Shannon and The Clams",
+   "key": "shannon-and-the-clams",
+   "performers": [
+    "shannon-and-the-clams"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:pussy-riot",
+   "name": "Pussy Riot",
+   "key": "pussy-riot",
+   "performers": [
+    "pussy-riot"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:descendents",
+   "name": "Descendents",
+   "key": "descendents",
+   "performers": [
+    "descendents"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:jawbreaker",
+   "name": "Jawbreaker",
+   "key": "jawbreaker",
+   "performers": [
+    "jawbreaker"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:simone-bg",
+   "name": "Simone BG",
+   "key": "simone-bg",
+   "performers": [
+    "simone-bg"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:king-youngblood",
+   "name": "King Youngblood",
+   "key": "king-youngblood",
+   "performers": [
+    "king-youngblood"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:the-black-tones",
+   "name": "The Black Tones",
+   "key": "the-black-tones",
+   "performers": [
+    "the-black-tones"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:tinix",
+   "name": "Tinix",
+   "key": "tinix",
+   "performers": [
+    "tinix"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:debby-friday",
+   "name": "Debby Friday",
+   "key": "debby-friday",
+   "performers": [
+    "debby-friday"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:sol",
+   "name": "SOL",
+   "key": "sol",
+   "performers": [
+    "sol"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:benny-the-butcher",
+   "name": "Benny The Butcher",
+   "key": "benny-the-butcher",
+   "performers": [
+    "benny-the-butcher"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:bomba-estereo",
+   "name": "Bomba Estéreo",
+   "key": "bomba-estereo",
+   "performers": [
+    "bomba-estereo"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:phantogram",
+   "name": "Phantogram",
+   "key": "phantogram",
+   "performers": [
+    "phantogram"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
    ]
   },
   {
@@ -897,37 +535,625 @@
    "key": "beverly-crusher",
    "performers": [
     "beverly-crusher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:pink-boa",
+   "name": "Pink Boa",
+   "key": "pink-boa",
+   "performers": [
+    "pink-boa"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:spirit-award",
+   "name": "Spirit Award",
+   "key": "spirit-award",
+   "performers": [
+    "spirit-award"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:rub",
+   "name": "Rub",
+   "key": "rub",
+   "performers": [
+    "rub"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:them",
+   "name": "Them",
+   "key": "them",
+   "performers": [
+    "them"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:gustaf",
+   "name": "Gustaf",
+   "key": "gustaf",
+   "performers": [
+    "gustaf"
+   ]
+  },
+  {
+   "id": "bumbershoot-2023:algernon-cadwallader",
+   "name": "Algernon Cadwallader",
+   "key": "algernon-cadwallader",
+   "performers": [
+    "algernon-cadwallader"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bumbershoot-2023:d1:kexp:1530:breaks-and-swells",
+   "artistId": "bumbershoot-2023:breaks-and-swells",
+   "day": 1,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "bumbershoot-2023:d1:kexp:1630:chimurenga-renaissance",
+   "artistId": "bumbershoot-2023:chimurenga-renaissance",
+   "day": 1,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2023:d1:kexp:1730:dave-b",
+   "artistId": "bumbershoot-2023:dave-b",
+   "day": 1,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "bumbershoot-2023:d1:kexp:1845:reignwolf",
+   "artistId": "bumbershoot-2023:reignwolf",
+   "day": 1,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "bumbershoot-2023:d1:kexp:2000:destroy-boys",
+   "artistId": "bumbershoot-2023:destroy-boys",
+   "day": 1,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fountain:1325:morgan-and-the-organ-donors",
+   "artistId": "bumbershoot-2023:morgan-and-the-organ-donors",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "13:25",
+   "end": "13:55"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fountain:1435:warpaint",
+   "artistId": "bumbershoot-2023:warpaint",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "14:35",
+   "end": "15:15"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fountain:1555:major-league-djz",
+   "artistId": "bumbershoot-2023:major-league-djz",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "15:55",
+   "end": "16:45"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fountain:1735:ride",
+   "artistId": "bumbershoot-2023:ride",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "17:35",
+   "end": "18:35"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fountain:1930:afi",
+   "artistId": "bumbershoot-2023:afi",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fountain:2140:sleater-kinney",
+   "artistId": "bumbershoot-2023:sleater-kinney",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "21:40",
+   "end": "22:50"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fisher:1300:preessha",
+   "artistId": "bumbershoot-2023:preessha",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fisher:1355:the-dip",
+   "artistId": "bumbershoot-2023:the-dip",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "13:55",
+   "end": "14:35"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fisher:1505:jacob-banks",
+   "artistId": "bumbershoot-2023:jacob-banks",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "15:05",
+   "end": "16:05"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fisher:1645:anabel-englund",
+   "artistId": "bumbershoot-2023:anabel-englund",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "16:45",
+   "end": "17:35"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fisher:1835:durand-jones",
+   "artistId": "bumbershoot-2023:durand-jones",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "18:35",
+   "end": "19:25"
+  },
+  {
+   "id": "bumbershoot-2023:d1:fisher:2035:brittany-howard",
+   "artistId": "bumbershoot-2023:brittany-howard",
+   "day": 1,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "20:35",
+   "end": "21:35"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:1300:long-dark-moon",
+   "artistId": "bumbershoot-2023:long-dark-moon",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:1340:chong-the-nomad",
+   "artistId": "bumbershoot-2023:chong-the-nomad",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "13:40",
+   "end": "14:10"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:1425:slift",
+   "artistId": "bumbershoot-2023:slift",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "14:25",
+   "end": "15:05"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:1520:sweet-water",
+   "artistId": "bumbershoot-2023:sweet-water",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "15:20",
+   "end": "16:00"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:1620:thunderpussy",
+   "artistId": "bumbershoot-2023:thunderpussy",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "16:20",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:1715:puddles-pity-party",
+   "artistId": "bumbershoot-2023:puddles-pity-party",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:1815:maya-jane-coles",
+   "artistId": "bumbershoot-2023:maya-jane-coles",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:1915:matt-and-kim",
+   "artistId": "bumbershoot-2023:matt-and-kim",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:2045:sunny-day-real-estate",
+   "artistId": "bumbershoot-2023:sunny-day-real-estate",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "bumbershoot-2023:d1:mural:2215:zhu",
+   "artistId": "bumbershoot-2023:zhu",
+   "day": 1,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "bumbershoot-2023:d1:vera:1345:scarves",
+   "artistId": "bumbershoot-2023:scarves",
+   "day": 1,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "13:45",
+   "end": "14:15"
+  },
+  {
+   "id": "bumbershoot-2023:d1:vera:1445:wimps",
+   "artistId": "bumbershoot-2023:wimps",
+   "day": 1,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "14:45",
+   "end": "15:15"
+  },
+  {
+   "id": "bumbershoot-2023:d1:vera:1545:tv-star",
+   "artistId": "bumbershoot-2023:tv-star",
+   "day": 1,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "15:45",
+   "end": "16:25"
+  },
+  {
+   "id": "bumbershoot-2023:d1:vera:1655:radioactivity",
+   "artistId": "bumbershoot-2023:radioactivity",
+   "day": 1,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "16:55",
+   "end": "17:35"
+  },
+  {
+   "id": "bumbershoot-2023:d1:vera:1805:girl-trouble",
+   "artistId": "bumbershoot-2023:girl-trouble",
+   "day": 1,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "18:05",
+   "end": "18:50"
+  },
+  {
+   "id": "bumbershoot-2023:d1:vera:1920:screaming-females",
+   "artistId": "bumbershoot-2023:screaming-females",
+   "day": 1,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "bumbershoot-2023:d1:vera:2050:hunx-and-his-punx",
+   "artistId": "bumbershoot-2023:hunx-and-his-punx",
+   "day": 1,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "bumbershoot-2023:d2:kexp:1530:cassandra-lewis",
+   "artistId": "bumbershoot-2023:cassandra-lewis",
+   "day": 2,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "bumbershoot-2023:d2:kexp:1630:massy-ferguson",
+   "artistId": "bumbershoot-2023:massy-ferguson",
+   "day": 2,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2023:d2:kexp:1730:modernlove",
+   "artistId": "bumbershoot-2023:modernlove",
+   "day": 2,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "bumbershoot-2023:d2:kexp:1845:the-dandy-warhols",
+   "artistId": "bumbershoot-2023:the-dandy-warhols",
+   "day": 2,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "bumbershoot-2023:d2:kexp:2000:temples",
+   "artistId": "bumbershoot-2023:temples",
+   "day": 2,
+   "stageId": "bumbershoot-2023:kexp",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fountain:1325:true-loves",
+   "artistId": "bumbershoot-2023:true-loves",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "13:25",
+   "end": "13:55"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fountain:1435:rebirth-brass-band",
+   "artistId": "bumbershoot-2023:rebirth-brass-band",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "14:35",
+   "end": "15:15"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fountain:1555:uncle-waffles",
+   "artistId": "bumbershoot-2023:uncle-waffles",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "15:55",
+   "end": "16:45"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fountain:1735:valerie-june",
+   "artistId": "bumbershoot-2023:valerie-june",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "17:35",
+   "end": "18:35"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fountain:1930:band-of-horses",
+   "artistId": "bumbershoot-2023:band-of-horses",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fountain:2140:the-revivalists",
+   "artistId": "bumbershoot-2023:the-revivalists",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fountain",
+   "start": "21:40",
+   "end": "23:00"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fisher:1300:fouad-masoud",
+   "artistId": "bumbershoot-2023:fouad-masoud",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fisher:1355:shannon-and-the-clams",
+   "artistId": "bumbershoot-2023:shannon-and-the-clams",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "13:55",
+   "end": "14:35"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fisher:1505:pussy-riot",
+   "artistId": "bumbershoot-2023:pussy-riot",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "15:05",
+   "end": "16:05"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fisher:1645:a-trak",
+   "artistId": "bumbershoot-2023:a-trak",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "16:45",
+   "end": "17:35"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fisher:1830:descendents",
+   "artistId": "bumbershoot-2023:descendents",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "bumbershoot-2023:d2:fisher:2035:jawbreaker",
+   "artistId": "bumbershoot-2023:jawbreaker",
+   "day": 2,
+   "stageId": "bumbershoot-2023:fisher",
+   "start": "20:35",
+   "end": "21:35"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:1300:simone-bg",
+   "artistId": "bumbershoot-2023:simone-bg",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:1345:king-youngblood",
+   "artistId": "bumbershoot-2023:king-youngblood",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "13:45",
+   "end": "14:15"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:1435:the-black-tones",
+   "artistId": "bumbershoot-2023:the-black-tones",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "14:35",
+   "end": "15:05"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:1520:tinix",
+   "artistId": "bumbershoot-2023:tinix",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "15:20",
+   "end": "16:05"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:1620:debby-friday",
+   "artistId": "bumbershoot-2023:debby-friday",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "16:20",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:1715:sol",
+   "artistId": "bumbershoot-2023:sol",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:1815:benny-the-butcher",
+   "artistId": "bumbershoot-2023:benny-the-butcher",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:1915:bomba-estereo",
+   "artistId": "bumbershoot-2023:bomba-estereo",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:2045:phantogram",
+   "artistId": "bumbershoot-2023:phantogram",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "bumbershoot-2023:d2:mural:2215:fatboy-slim",
+   "artistId": "bumbershoot-2023:fatboy-slim",
+   "day": 2,
+   "stageId": "bumbershoot-2023:mural",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "bumbershoot-2023:d2:vera:1345:beverly-crusher",
+   "artistId": "bumbershoot-2023:beverly-crusher",
+   "day": 2,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "13:45",
+   "end": "14:15"
+  },
+  {
+   "id": "bumbershoot-2023:d2:vera:1445:pink-boa",
+   "artistId": "bumbershoot-2023:pink-boa",
+   "day": 2,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "14:45",
+   "end": "15:15"
+  },
+  {
+   "id": "bumbershoot-2023:d2:vera:1545:spirit-award",
+   "artistId": "bumbershoot-2023:spirit-award",
+   "day": 2,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "15:45",
+   "end": "16:25"
+  },
+  {
+   "id": "bumbershoot-2023:d2:vera:1655:rub",
+   "artistId": "bumbershoot-2023:rub",
+   "day": 2,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "16:55",
+   "end": "17:35"
+  },
+  {
+   "id": "bumbershoot-2023:d2:vera:1805:them",
+   "artistId": "bumbershoot-2023:them",
+   "day": 2,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "18:05",
+   "end": "18:50"
+  },
+  {
+   "id": "bumbershoot-2023:d2:vera:1920:gustaf",
+   "artistId": "bumbershoot-2023:gustaf",
+   "day": 2,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "bumbershoot-2023:d2:vera:2050:algernon-cadwallader",
+   "artistId": "bumbershoot-2023:algernon-cadwallader",
+   "day": 2,
+   "stageId": "bumbershoot-2023:vera",
+   "start": "20:50",
+   "end": "21:50"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "digitalmusicnews.com",
-   "url": "https://www.digitalmusicnews.com/2023/05/16/bumbershoot-daily-lineup-2023/",
-   "title": "Bumbershoot Announces Daily 2023 Lineup",
-   "publisher": "Digital Music News",
-   "published": "2023-05-16",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/bumber23/",
+   "title": "Bumbershoot 2023 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2023-08-26",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "c2b79b6b3e8fbde692aa58c63c1efe1353ec563e0a0a17d808ca0e07205662a7",
-   "bytes": 4516
+   "sha256": "0329ec5b749f4e7d5592605cdeb10358ce162ec702a3244afbfac5307043c9a4",
+   "bytes": 4811
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.digitalmusicnews.com/2023/05/16/bumbershoot-daily-lineup-2023/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "c2b79b6b3e8fbde692aa58c63c1efe1353ec563e0a0a17d808ca0e07205662a7"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/bumber23/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "0329ec5b749f4e7d5592605cdeb10358ce162ec702a3244afbfac5307043c9a4"
    }
   ]
  }

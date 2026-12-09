@@ -71,7 +71,7 @@
     "year": 2023,
     "timezone": "Europe/Vienna",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-07-06",
@@ -85,7 +85,10 @@
         "2023-07-08",
         "Saturday"
       ]
-    ]
+    ],
+    "stageSpellings": {
+      "Main Stage": "Mainstage"
+    }
   },
   "electric-love-2022": {
     "festivalId": "electric-love",

@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,136 +18,31 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "decadence-colorado-2023:mainframe-stage",
+   "name": "Mainframe Stage"
+  },
+  {
+   "id": "decadence-colorado-2023:motherboard-stage",
+   "name": "Motherboard Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "decadence-colorado-2023:cosmic-gate",
-   "name": "Cosmic Gate",
-   "key": "cosmic-gate",
+   "id": "decadence-colorado-2023:bass-physics",
+   "name": "Bass Physics",
+   "key": "bass-physics",
    "performers": [
-    "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:deathpact",
-   "name": "Deathpact",
-   "key": "deathpact",
-   "performers": [
-    "deathpact"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:ganja-white-night",
-   "name": "Ganja White Night",
-   "key": "ganja-white-night",
-   "performers": [
-    "ganja-white-night"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "bass-physics"
    ]
   },
   {
    "id": "decadence-colorado-2023:he-h",
-   "name": "HE$H",
+   "name": "He$h",
    "key": "he-h",
    "performers": [
     "he-h"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:illenium",
-   "name": "ILLENIUM",
-   "key": "illenium",
-   "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:john-summit",
-   "name": "John Summit",
-   "key": "john-summit",
-   "performers": [
-    "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:justin-jay",
-   "name": "Justin Jay",
-   "key": "justin-jay",
-   "performers": [
-    "justin-jay"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:of-the-trees",
-   "name": "Of the Trees",
-   "key": "of-the-trees",
-   "performers": [
-    "of-the-trees"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:ray-volpe",
-   "name": "Ray Volpe",
-   "key": "ray-volpe",
-   "performers": [
-    "ray-volpe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:sofi-tukker",
-   "name": "SOFI TUKKER",
-   "key": "sofi-tukker",
-   "performers": [
-    "sofi-tukker"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -156,11 +51,78 @@
    "key": "subtronics",
    "performers": [
     "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:ray-volpe",
+   "name": "Ray Volpe",
+   "key": "ray-volpe",
+   "performers": [
+    "ray-volpe"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:deathpact",
+   "name": "Deathpact",
+   "key": "deathpact",
+   "performers": [
+    "deathpact"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:ganja-white-knight",
+   "name": "Ganja White Knight",
+   "key": "ganja-white-knight",
+   "performers": [
+    "ganja-white-knight"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:faybl",
+   "name": "Faybl",
+   "key": "faybl",
+   "performers": [
+    "faybl"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:justin-jay",
+   "name": "Justin Jay",
+   "key": "justin-jay",
+   "performers": [
+    "justin-jay"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:sofi-tukker-hybrid-dj-set",
+   "name": "SOFI TUKKER (Hybrid Dj Set)",
+   "key": "sofi-tukker-hybrid-dj-set",
+   "performers": [
+    "sofi-tukker-hybrid-dj-set"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
    ]
   },
   {
@@ -169,11 +131,22 @@
    "key": "two-friends",
    "performers": [
     "two-friends"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:fury",
+   "name": "Fury",
+   "key": "fury",
+   "performers": [
+    "fury"
    ]
   },
   {
@@ -182,50 +155,6 @@
    "key": "brondo",
    "performers": [
     "brondo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:dab-the-sky",
-   "name": "Dab the Sky",
-   "key": "dab-the-sky",
-   "performers": [
-    "dab-the-sky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:fisher",
-   "name": "FISHER",
-   "key": "fisher",
-   "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:galantis",
-   "name": "Galantis",
-   "key": "galantis",
-   "performers": [
-    "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -234,24 +163,6 @@
    "key": "hol",
    "performers": [
     "hol"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:malaa",
-   "name": "Malaa",
-   "key": "malaa",
-   "performers": [
-    "malaa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -260,24 +171,14 @@
    "key": "mersiv",
    "performers": [
     "mersiv"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2023:sidepiece",
-   "name": "SIDEPIECE",
-   "key": "sidepiece",
+   "id": "decadence-colorado-2023:malaa",
+   "name": "Malaa",
+   "key": "malaa",
    "performers": [
-    "sidepiece"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "malaa"
    ]
   },
   {
@@ -286,24 +187,6 @@
    "key": "skrillex",
    "performers": [
     "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2023:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
-   "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -312,37 +195,297 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:ecotek",
+   "name": "Ecotek",
+   "key": "ecotek",
+   "performers": [
+    "ecotek"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:dab-the-sky",
+   "name": "Dab The Sky",
+   "key": "dab-the-sky",
+   "performers": [
+    "dab-the-sky"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2023:sidepiece",
+   "name": "Sidepiece",
+   "key": "sidepiece",
+   "performers": [
+    "sidepiece"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-colorado-2023:d1:mainframe-stage:1830:bass-physics",
+   "artistId": "decadence-colorado-2023:bass-physics",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "18:30",
+   "end": "19:25"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:mainframe-stage:1925:he-h",
+   "artistId": "decadence-colorado-2023:he-h",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "19:25",
+   "end": "20:25"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:mainframe-stage:2030:subtronics",
+   "artistId": "decadence-colorado-2023:subtronics",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:mainframe-stage:2130:ray-volpe",
+   "artistId": "decadence-colorado-2023:ray-volpe",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "21:30",
+   "end": "22:20"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:mainframe-stage:2225:deathpact",
+   "artistId": "decadence-colorado-2023:deathpact",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "22:25",
+   "end": "23:25"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:mainframe-stage:2330:of-the-trees",
+   "artistId": "decadence-colorado-2023:of-the-trees",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:mainframe-stage:0045:ganja-white-knight",
+   "artistId": "decadence-colorado-2023:ganja-white-knight",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:motherboard-stage:1830:faybl",
+   "artistId": "decadence-colorado-2023:faybl",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "18:30",
+   "end": "19:05"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:motherboard-stage:1905:justin-jay",
+   "artistId": "decadence-colorado-2023:justin-jay",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "19:05",
+   "end": "19:55"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:motherboard-stage:1955:john-summit",
+   "artistId": "decadence-colorado-2023:john-summit",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:motherboard-stage:2100:sofi-tukker-hybrid-dj-set",
+   "artistId": "decadence-colorado-2023:sofi-tukker-hybrid-dj-set",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:motherboard-stage:2205:illenium",
+   "artistId": "decadence-colorado-2023:illenium",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "22:05",
+   "end": "23:20"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:motherboard-stage:2325:two-friends",
+   "artistId": "decadence-colorado-2023:two-friends",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "23:25",
+   "end": "00:40"
+  },
+  {
+   "id": "decadence-colorado-2023:d1:motherboard-stage:0045:cosmic-gate",
+   "artistId": "decadence-colorado-2023:cosmic-gate",
+   "day": 1,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:mainframe-stage:1830:fury",
+   "artistId": "decadence-colorado-2023:fury",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "18:30",
+   "end": "19:20"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:mainframe-stage:1920:brondo",
+   "artistId": "decadence-colorado-2023:brondo",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:mainframe-stage:2020:hol",
+   "artistId": "decadence-colorado-2023:hol",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:mainframe-stage:2125:mersiv",
+   "artistId": "decadence-colorado-2023:mersiv",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "21:25",
+   "end": "22:25"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:mainframe-stage:2230:malaa",
+   "artistId": "decadence-colorado-2023:malaa",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:mainframe-stage:2335:skrillex",
+   "artistId": "decadence-colorado-2023:skrillex",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "23:35",
+   "end": "00:50"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:mainframe-stage:0100:zeds-dead",
+   "artistId": "decadence-colorado-2023:zeds-dead",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:mainframe-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:motherboard-stage:1830:ecotek",
+   "artistId": "decadence-colorado-2023:ecotek",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:motherboard-stage:1950:steve-aoki",
+   "artistId": "decadence-colorado-2023:steve-aoki",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:motherboard-stage:2050:fisher",
+   "artistId": "decadence-colorado-2023:fisher",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:motherboard-stage:2155:dab-the-sky",
+   "artistId": "decadence-colorado-2023:dab-the-sky",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "21:55",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:motherboard-stage:2310:galantis",
+   "artistId": "decadence-colorado-2023:galantis",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "23:10",
+   "end": "00:30"
+  },
+  {
+   "id": "decadence-colorado-2023:d2:motherboard-stage:0035:sidepiece",
+   "artistId": "decadence-colorado-2023:sidepiece",
+   "day": 2,
+   "stageId": "decadence-colorado-2023:motherboard-stage",
+   "start": "00:35",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "westword.com",
-   "url": "https://www.westword.com/music/decadence-nye-itchy-o-hallowmass-and-every-new-denver-concert-announcement-17740882/",
-   "title": "Decadence NYE, Itchy-O Hallowmass and Every New Denver Concert Announcement",
-   "publisher": "Denver Westword",
-   "published": "2023-09-07",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/nyedecadenceco2023/",
+   "title": "Decadence NYE CO 2023 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2023-12-26",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "f4f083db394d718df510b96b63c5895742b1b503f8825ebdaed713bac2b693d9",
-   "bytes": 851
+   "sha256": "b33c1c98c5db4d94c5d2f9a3b7a6d458c95f6c6a54b04365f11aac08464281e3",
+   "bytes": 3384
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.westword.com/music/decadence-nye-itchy-o-hallowmass-and-every-new-denver-concert-announcement-17740882/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "f4f083db394d718df510b96b63c5895742b1b503f8825ebdaed713bac2b693d9"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/nyedecadenceco2023/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "b33c1c98c5db4d94c5d2f9a3b7a6d458c95f6c6a54b04365f11aac08464281e3"
    }
   ]
  }

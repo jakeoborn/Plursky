@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "Europe/Paris",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -43,617 +43,63 @@
    "label": "Friday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "tomorrowland-winter-2023:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "tomorrowland-winter-2023:youphoria",
+   "name": "Youphoria"
+  },
+  {
+   "id": "tomorrowland-winter-2023:moosebar",
+   "name": "Moosebar"
+  },
+  {
+   "id": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "name": "Crystal Garden at Chantebise"
+  },
+  {
+   "id": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "name": "Frozen Lotus at Folie Douce"
+  },
+  {
+   "id": "tomorrowland-winter-2023:core-at-signal-2108",
+   "name": "CORE at Signal 2108"
+  },
+  {
+   "id": "tomorrowland-winter-2023:l-alpette",
+   "name": "L'Alpette"
+  },
+  {
+   "id": "tomorrowland-winter-2023:bar-bichette",
+   "name": "Bar Bichette"
+  },
+  {
+   "id": "tomorrowland-winter-2023:l-aventure",
+   "name": "L'Aventure"
+  },
+  {
+   "id": "tomorrowland-winter-2023:cage",
+   "name": "CAGE"
+  },
+  {
+   "id": "tomorrowland-winter-2023:top-of-the-mountain",
+   "name": "Top Of The Mountain"
+  },
+  {
+   "id": "tomorrowland-winter-2023:friends-of-tomorrowland",
+   "name": "Friends of Tomorrowland"
+  }
+ ],
  "artists": [
   {
-   "id": "tomorrowland-winter-2023:lennert-wolfs",
-   "name": "Lennert Wolfs",
-   "key": "lennert-wolfs",
+   "id": "tomorrowland-winter-2023:stone-van-brooken",
+   "name": "Stone Van Brooken",
+   "key": "stone-van-brooken",
    "performers": [
-    "lennert-wolfs"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:sem-thomasson",
-   "name": "Sem Thomasson",
-   "key": "sem-thomasson",
-   "performers": [
-    "sem-thomasson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:yves-v",
-   "name": "Yves V",
-   "key": "yves-v",
-   "performers": [
-    "yves-v"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:amare",
-   "name": "Amare",
-   "key": "amare",
-   "performers": [
-    "amare"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:jared",
-   "name": "Jared",
-   "key": "jared",
-   "performers": [
-    "jared"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:thom",
-   "name": "Thom",
-   "key": "thom",
-   "performers": [
-    "thom"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:deer-jade",
-   "name": "Deer Jade",
-   "key": "deer-jade",
-   "performers": [
-    "deer-jade"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:mooglie",
-   "name": "Mooglie",
-   "key": "mooglie",
-   "performers": [
-    "mooglie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:dj-licious",
-   "name": "DJ Licious",
-   "key": "dj-licious",
-   "performers": [
-    "dj-licious"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:ewave",
-   "name": "EWAVE",
-   "key": "ewave",
-   "performers": [
-    "ewave"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:robert-falcon",
-   "name": "Robert Falcon",
-   "key": "robert-falcon",
-   "performers": [
-    "robert-falcon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:basswell",
-   "name": "Basswell",
-   "key": "basswell",
-   "performers": [
-    "basswell"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:don-woezik",
-   "name": "Don Woezik",
-   "key": "don-woezik",
-   "performers": [
-    "don-woezik"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:k-zl-v",
-   "name": "KØZLØV",
-   "key": "k-zl-v",
-   "performers": [
-    "k-zl-v"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:volunt-barbati",
-   "name": "Volunt Barbati",
-   "key": "volunt-barbati",
-   "performers": [
-    "volunt-barbati"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:amber-broos",
-   "name": "Amber Broos",
-   "key": "amber-broos",
-   "performers": [
-    "amber-broos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:human-rias",
-   "name": "Human Rias",
-   "key": "human-rias",
-   "performers": [
-    "human-rias"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:capoon",
-   "name": "Capoon",
-   "key": "capoon",
-   "performers": [
-    "capoon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:d-and-w",
-   "name": "D & W",
-   "key": "d-and-w",
-   "performers": [
-    "d-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:henri-pfr",
-   "name": "Henri PFR",
-   "key": "henri-pfr",
-   "performers": [
-    "henri-pfr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 4
-    },
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:pretty-pink",
-   "name": "Pretty Pink",
-   "key": "pretty-pink",
-   "performers": [
-    "pretty-pink"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:venga",
-   "name": "Venga",
-   "key": "venga",
-   "performers": [
-    "venga"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:omdat-het-kan-soundsystem",
-   "name": "Omdat Het Kan Soundsystem",
-   "key": "omdat-het-kan-soundsystem",
-   "performers": [
-    "omdat-het-kan-soundsystem"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:average-rob",
-   "name": "Average Rob",
-   "key": "average-rob",
-   "performers": [
-    "average-rob"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:fastboy",
-   "name": "Fastboy",
-   "key": "fastboy",
-   "performers": [
-    "fastboy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:thomas-m",
-   "name": "Thomas M",
-   "key": "thomas-m",
-   "performers": [
-    "thomas-m"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:aname",
-   "name": "Anamē",
-   "key": "aname",
-   "performers": [
-    "aname"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:brina-knauss",
-   "name": "Brina Knauss",
-   "key": "brina-knauss",
-   "performers": [
-    "brina-knauss"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:jeroen-delodder",
-   "name": "Jeroen Delodder",
-   "key": "jeroen-delodder",
-   "performers": [
-    "jeroen-delodder"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:nico-morano",
-   "name": "Nico Morano",
-   "key": "nico-morano",
-   "performers": [
-    "nico-morano"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:delafino",
-   "name": "Delafino",
-   "key": "delafino",
-   "performers": [
-    "delafino"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:axel-haube",
-   "name": "Axel Haube",
-   "key": "axel-haube",
-   "performers": [
-    "axel-haube"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:kevin-de-vries",
-   "name": "Kevin de Vries",
-   "key": "kevin-de-vries",
-   "performers": [
-    "kevin-de-vries"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:goldfox",
-   "name": "Goldfox",
-   "key": "goldfox",
-   "performers": [
-    "goldfox"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:cellini",
-   "name": "Cellini",
-   "key": "cellini",
-   "performers": [
-    "cellini"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:b-jones",
-   "name": "B. Jones",
-   "key": "b-jones",
-   "performers": [
-    "b-jones"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:sunnery-james-and-ryan-marciano",
-   "name": "Sunnery James & Ryan Marciano",
-   "key": "sunnery-james-and-ryan-marciano",
-   "performers": [
-    "sunnery-james-and-ryan-marciano"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:dave-lambert",
-   "name": "Dave Lambert",
-   "key": "dave-lambert",
-   "performers": [
-    "dave-lambert"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:goodboys",
-   "name": "Goodboys",
-   "key": "goodboys",
-   "performers": [
-    "goodboys"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
-   "performers": [
-    "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    },
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:joris-voorn",
-   "name": "Joris Voorn",
-   "key": "joris-voorn",
-   "performers": [
-    "joris-voorn"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    },
-    {
-     "day": 6
-    }
+    "stone-van-brooken"
    ]
   },
   {
@@ -662,24 +108,6 @@
    "key": "meduza",
    "performers": [
     "meduza"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:steve-angello",
-   "name": "Steve Angello",
-   "key": "steve-angello",
-   "performers": [
-    "steve-angello"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -688,72 +116,38 @@
    "key": "vintage-culture",
    "performers": [
     "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:james-hype",
-   "name": "James Hype",
-   "key": "james-hype",
+   "id": "tomorrowland-winter-2023:joris-voorn",
+   "name": "Joris Voorn",
+   "key": "joris-voorn",
    "performers": [
-    "james-hype"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    },
-    {
-     "day": 5
-    }
+    "joris-voorn"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:medusa",
-   "name": "Medusa",
-   "key": "medusa",
+   "id": "tomorrowland-winter-2023:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
    "performers": [
-    "medusa"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "steve-angello"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:nina-kraviz",
-   "name": "Nina Kraviz",
-   "key": "nina-kraviz",
+   "id": "tomorrowland-winter-2023:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
    "performers": [
-    "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    },
-    {
-     "day": 5
-    }
+    "afrojack"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:netsky",
-   "name": "Netsky",
-   "key": "netsky",
+   "id": "tomorrowland-winter-2023:dave-lambert",
+   "name": "Dave Lambert",
+   "key": "dave-lambert",
    "performers": [
-    "netsky"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    },
-    {
-     "day": 7
-    }
+    "dave-lambert"
    ]
   },
   {
@@ -762,24 +156,6 @@
    "key": "dannic",
    "performers": [
     "dannic"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:djs-from-mars",
-   "name": "DJs from Mars",
-   "key": "djs-from-mars",
-   "performers": [
-    "djs-from-mars"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -788,11 +164,6 @@
    "key": "dyro",
    "performers": [
     "dyro"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -801,11 +172,30 @@
    "key": "regi",
    "performers": [
     "regi"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:djs-from-mars",
+   "name": "DJs From Mars",
+   "key": "djs-from-mars",
+   "performers": [
+    "djs-from-mars"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:les-mecs",
+   "name": "Les Mecs",
+   "key": "les-mecs",
+   "performers": [
+    "les-mecs"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:milano",
+   "name": "Milano",
+   "key": "milano",
+   "performers": [
+    "milano"
    ]
   },
   {
@@ -814,11 +204,135 @@
    "key": "maori",
    "performers": [
     "maori"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:pretty-pink",
+   "name": "Pretty Pink",
+   "key": "pretty-pink",
+   "performers": [
+    "pretty-pink"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:henri-pfr",
+   "name": "Henri PFR",
+   "key": "henri-pfr",
+   "performers": [
+    "henri-pfr"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:james-hype",
+   "name": "James Hype",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:human-rias",
+   "name": "Human Rias",
+   "key": "human-rias",
+   "performers": [
+    "human-rias"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:brina-knauss",
+   "name": "Brina Knauss",
+   "key": "brina-knauss",
+   "performers": [
+    "brina-knauss"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:nina-kravitz",
+   "name": "Nina Kravitz",
+   "key": "nina-kravitz",
+   "performers": [
+    "nina-kravitz"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:mathy",
+   "name": "Mathy",
+   "key": "mathy",
+   "performers": [
+    "mathy"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:andel",
+   "name": "ANDEL",
+   "key": "andel",
+   "performers": [
+    "andel"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:loulou-players-b2b-bardy",
+   "name": "LouLou Players B2B Bardy",
+   "key": "loulou-players-b2b-bardy",
+   "performers": [
+    "loulou-players",
+    "bardy"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:single-spark",
+   "name": "Single Spark",
+   "key": "single-spark",
+   "performers": [
+    "single-spark"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:aslove",
+   "name": "Aslove",
+   "key": "aslove",
+   "performers": [
+    "aslove"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:delafino",
+   "name": "Delafino",
+   "key": "delafino",
+   "performers": [
+    "delafino"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:b-jones",
+   "name": "B Jones",
+   "key": "b-jones",
+   "performers": [
+    "b-jones"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
+   "performers": [
+    "sunnery-james-and-ryan-marciano"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:amber-broos",
+   "name": "Amber Broos",
+   "key": "amber-broos",
+   "performers": [
+    "amber-broos"
    ]
   },
   {
@@ -827,11 +341,6 @@
    "key": "axwell",
    "performers": [
     "axwell"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
@@ -840,27 +349,14 @@
    "key": "martin-garrix",
    "performers": [
     "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:anna",
-   "name": "ANNA",
-   "key": "anna",
+   "id": "tomorrowland-winter-2023:goldfox",
+   "name": "Goldfox",
+   "key": "goldfox",
    "performers": [
-    "anna"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    },
-    {
-     "day": 6
-    }
+    "goldfox"
    ]
   },
   {
@@ -869,133 +365,14 @@
    "key": "yves-deruyter",
    "performers": [
     "yves-deruyter"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    },
-    {
-     "day": 6
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:kolsch",
-   "name": "Kölsch",
-   "key": "kolsch",
+   "id": "tomorrowland-winter-2023:anna",
+   "name": "ANNA",
+   "key": "anna",
    "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    },
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:like-mike",
-   "name": "Like Mike",
-   "key": "like-mike",
-   "performers": [
-    "like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:mandy",
-   "name": "MANDY",
-   "key": "mandy",
-   "performers": [
-    "mandy"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:dino-lenny",
-   "name": "Dino Lenny",
-   "key": "dino-lenny",
-   "performers": [
-    "dino-lenny"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:krystal-klear",
-   "name": "Krystal Klear",
-   "key": "krystal-klear",
-   "performers": [
-    "krystal-klear"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:laidback-luke",
-   "name": "Laidback Luke",
-   "key": "laidback-luke",
-   "performers": [
-    "laidback-luke"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:r3hab",
-   "name": "R3HAB",
-   "key": "r3hab",
-   "performers": [
-    "r3hab"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    },
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:3-are-legend",
-   "name": "3 Are Legend",
-   "key": "3-are-legend",
-   "performers": [
-    "3-are-legend"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "anna"
    ]
   },
   {
@@ -1004,11 +381,6 @@
    "key": "pat-b",
    "performers": [
     "pat-b"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
@@ -1017,37 +389,22 @@
    "key": "refuzion",
    "performers": [
     "refuzion"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:mark-with-a-k",
-   "name": "Mark with a K",
-   "key": "mark-with-a-k",
+   "id": "tomorrowland-winter-2023:mandy",
+   "name": "MANDY",
+   "key": "mandy",
    "performers": [
-    "mark-with-a-k"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "mandy"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:anime",
-   "name": "AniMe",
-   "key": "anime",
+   "id": "tomorrowland-winter-2023:mark-with-a-k-w-mc-chucky",
+   "name": "Mark With A K w/ MC Chucky",
+   "key": "mark-with-a-k-w-mc-chucky",
    "performers": [
-    "anime"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "mark-with-a-k-w-mc-chucky"
    ]
   },
   {
@@ -1056,24 +413,38 @@
    "key": "hard-driver",
    "performers": [
     "hard-driver"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:mc-chucky",
-   "name": "MC Chucky",
-   "key": "mc-chucky",
+   "id": "tomorrowland-winter-2023:anime",
+   "name": "AniMe",
+   "key": "anime",
    "performers": [
-    "mc-chucky"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "anime"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:michael-more",
+   "name": "Michael More",
+   "key": "michael-more",
+   "performers": [
+    "michael-more"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:felix-harrer",
+   "name": "Felix Harrer",
+   "key": "felix-harrer",
+   "performers": [
+    "felix-harrer"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:jelle-dk",
+   "name": "Jelle DK",
+   "key": "jelle-dk",
+   "performers": [
+    "jelle-dk"
    ]
   },
   {
@@ -1082,131 +453,94 @@
    "key": "meaghan",
    "performers": [
     "meaghan"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:john-newman",
-   "name": "John Newman",
-   "key": "john-newman",
+   "id": "tomorrowland-winter-2023:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
    "performers": [
-    "john-newman"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "laidback-luke"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:lost-frequencies",
-   "name": "Lost Frequencies",
-   "key": "lost-frequencies",
+   "id": "tomorrowland-winter-2023:r3hab",
+   "name": "R3HAB",
+   "key": "r3hab",
    "performers": [
-    "lost-frequencies"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    },
-    {
-     "day": 7
-    }
+    "r3hab"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
+   "id": "tomorrowland-winter-2023:3-are-legend",
+   "name": "3 Are Legend",
+   "key": "3-are-legend",
    "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "3-are-legend"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:tony-romera",
-   "name": "Tony Romera",
-   "key": "tony-romera",
+   "id": "tomorrowland-winter-2023:sem-thomasson",
+   "name": "Sem Thomasson",
+   "key": "sem-thomasson",
    "performers": [
-    "tony-romera"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "sem-thomasson"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:klaps",
-   "name": "Klaps",
-   "key": "klaps",
+   "id": "tomorrowland-winter-2023:like-mike",
+   "name": "Like Mike",
+   "key": "like-mike",
    "performers": [
-    "klaps"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "like-mike"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:onyvaa",
-   "name": "ONYVAA",
-   "key": "onyvaa",
+   "id": "tomorrowland-winter-2023:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
    "performers": [
-    "onyvaa"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "kolsch"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:patrick-mason",
-   "name": "Patrick Mason",
-   "key": "patrick-mason",
+   "id": "tomorrowland-winter-2023:jeroen-delodder",
+   "name": "Jeroen Delodder",
+   "key": "jeroen-delodder",
    "performers": [
-    "patrick-mason"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "jeroen-delodder"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:neon",
-   "name": "NEON",
-   "key": "neon",
+   "id": "tomorrowland-winter-2023:dino-lenny",
+   "name": "Dino Lenny",
+   "key": "dino-lenny",
    "performers": [
-    "neon"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "dino-lenny"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:ameme",
-   "name": "AMÉMÉ",
-   "key": "ameme",
+   "id": "tomorrowland-winter-2023:krystal-klear",
+   "name": "Krystal Klear",
+   "key": "krystal-klear",
    "performers": [
-    "ameme"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "krystal-klear"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:muze",
+   "name": "Muze",
+   "key": "muze",
+   "performers": [
+    "muze"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:amare",
+   "name": "Amare",
+   "key": "amare",
+   "performers": [
+    "amare"
    ]
   },
   {
@@ -1215,24 +549,102 @@
    "key": "chico-rose",
    "performers": [
     "chico-rose"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:offenbach",
-   "name": "Offenbach",
-   "key": "offenbach",
+   "id": "tomorrowland-winter-2023:kapuchon",
+   "name": "Kapuchon",
+   "key": "kapuchon",
    "performers": [
-    "offenbach"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "kapuchon"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:city-pigeons",
+   "name": "City Pigeons",
+   "key": "city-pigeons",
+   "performers": [
+    "city-pigeons"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:mack-swell",
+   "name": "Mack Swell",
+   "key": "mack-swell",
+   "performers": [
+    "mack-swell"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:manuals",
+   "name": "Manuals",
+   "key": "manuals",
+   "performers": [
+    "manuals"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:rawdolff",
+   "name": "Rawdolff",
+   "key": "rawdolff",
+   "performers": [
+    "rawdolff"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:tony-romera",
+   "name": "Tony Romera",
+   "key": "tony-romera",
+   "performers": [
+    "tony-romera"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:john-newman",
+   "name": "John Newman",
+   "key": "john-newman",
+   "performers": [
+    "john-newman"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:klaps",
+   "name": "Klaps",
+   "key": "klaps",
+   "performers": [
+    "klaps"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:onyvaa",
+   "name": "Onyvaa",
+   "key": "onyvaa",
+   "performers": [
+    "onyvaa"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:patrick-mason",
+   "name": "Patrick Mason",
+   "key": "patrick-mason",
+   "performers": [
+    "patrick-mason"
    ]
   },
   {
@@ -1241,11 +653,6 @@
    "key": "dj-ward",
    "performers": [
     "dj-ward"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
    ]
   },
   {
@@ -1254,11 +661,6 @@
    "key": "bountyhunter",
    "performers": [
     "bountyhunter"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
    ]
   },
   {
@@ -1267,11 +669,22 @@
    "key": "franky-kloeck",
    "performers": [
     "franky-kloeck"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:jan-v",
+   "name": "Jan V",
+   "key": "jan-v",
+   "performers": [
+    "jan-v"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:marco-mzee",
+   "name": "Marco Mzee",
+   "key": "marco-mzee",
+   "performers": [
+    "marco-mzee"
    ]
   },
   {
@@ -1280,37 +693,6 @@
    "key": "double-pleasure",
    "performers": [
     "double-pleasure"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:amelie-lens",
-   "name": "Amelie Lens",
-   "key": "amelie-lens",
-   "performers": [
-    "amelie-lens"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas & Like Mike",
-   "key": "dimitri-vegas-and-like-mike",
-   "performers": [
-    "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
    ]
   },
   {
@@ -1319,50 +701,118 @@
    "key": "ofenbach",
    "performers": [
     "ofenbach"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:w-and-w",
-   "name": "W&W",
-   "key": "w-and-w",
+   "id": "tomorrowland-winter-2023:neon",
+   "name": "Neon",
+   "key": "neon",
    "performers": [
-    "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
+    "neon"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:aazar",
-   "name": "Aazar",
-   "key": "aazar",
+   "id": "tomorrowland-winter-2023:nico-morano",
+   "name": "Nico Morano",
+   "key": "nico-morano",
    "performers": [
-    "aazar"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
+    "nico-morano"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:apashe",
-   "name": "Apashe",
-   "key": "apashe",
+   "id": "tomorrowland-winter-2023:capoon",
+   "name": "Capoon",
+   "key": "capoon",
    "performers": [
-    "apashe"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
+    "capoon"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:ameme",
+   "name": "Amémé",
+   "key": "ameme",
+   "performers": [
+    "ameme"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:chris-mccann",
+   "name": "Chris McCann",
+   "key": "chris-mccann",
+   "performers": [
+    "chris-mccann"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:toolate-groove",
+   "name": "Toolate Groove",
+   "key": "toolate-groove",
+   "performers": [
+    "toolate-groove"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:anionx",
+   "name": "AnionX",
+   "key": "anionx",
+   "performers": [
+    "anionx"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:yves-v",
+   "name": "Yves V",
+   "key": "yves-v",
+   "performers": [
+    "yves-v"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:nina-black",
+   "name": "Nina Black",
+   "key": "nina-black",
+   "performers": [
+    "nina-black"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:charles-b",
+   "name": "Charles B",
+   "key": "charles-b",
+   "performers": [
+    "charles-b"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:pegassi",
+   "name": "Pegassi",
+   "key": "pegassi",
+   "performers": [
+    "pegassi"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:w-and-w-w-r3hab",
+   "name": "W&W w/ R3HAB",
+   "key": "w-and-w-w-r3hab",
+   "performers": [
+    "w-and-w-w-r3hab"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
    ]
   },
   {
@@ -1371,76 +821,30 @@
    "key": "andromedik",
    "performers": [
     "andromedik"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:galluxy",
-   "name": "Galluxy",
-   "key": "galluxy",
+   "id": "tomorrowland-winter-2023:aazar",
+   "name": "Aazar",
+   "key": "aazar",
    "performers": [
-    "galluxy"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
+    "aazar"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:comrad",
-   "name": "Comrad",
-   "key": "comrad",
+   "id": "tomorrowland-winter-2023:apashe",
+   "name": "Apashe",
+   "key": "apashe",
    "performers": [
-    "comrad"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
+    "apashe"
    ]
   },
   {
-   "id": "tomorrowland-winter-2023:dj-boring",
-   "name": "DJ BORING",
-   "key": "dj-boring",
+   "id": "tomorrowland-winter-2023:axel-haube",
+   "name": "Axel Haube",
+   "key": "axel-haube",
    "performers": [
-    "dj-boring"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:mademoiselle-luna",
-   "name": "Mademoiselle Luna",
-   "key": "mademoiselle-luna",
-   "performers": [
-    "mademoiselle-luna"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
-   ]
-  },
-  {
-   "id": "tomorrowland-winter-2023:mattn",
-   "name": "MATTN",
-   "key": "mattn",
-   "performers": [
-    "mattn"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
+    "axel-haube"
    ]
   },
   {
@@ -1449,36 +853,2089 @@
    "key": "konstantin-sibold",
    "performers": [
     "konstantin-sibold"
-   ],
-   "appearances": [
-    {
-     "day": 7
-    }
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:kevin-de-vries",
+   "name": "Kevin De Vries",
+   "key": "kevin-de-vries",
+   "performers": [
+    "kevin-de-vries"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:mademoiselle-luna",
+   "name": "Mademoiselle Luna",
+   "key": "mademoiselle-luna",
+   "performers": [
+    "mademoiselle-luna"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:lennert-wolfs",
+   "name": "Lennert Wolfs",
+   "key": "lennert-wolfs",
+   "performers": [
+    "lennert-wolfs"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:mattn",
+   "name": "MATTN",
+   "key": "mattn",
+   "performers": [
+    "mattn"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:galluxy",
+   "name": "Galluxy",
+   "key": "galluxy",
+   "performers": [
+    "galluxy"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:aname",
+   "name": "anamē",
+   "key": "aname",
+   "performers": [
+    "aname"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:comrad",
+   "name": "Comrad",
+   "key": "comrad",
+   "performers": [
+    "comrad"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:cellini",
+   "name": "Cellini",
+   "key": "cellini",
+   "performers": [
+    "cellini"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:dj-boring",
+   "name": "DJ Boring",
+   "key": "dj-boring",
+   "performers": [
+    "dj-boring"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:discodani",
+   "name": "Discodani",
+   "key": "discodani",
+   "performers": [
+    "discodani"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:s-and-a",
+   "name": "S&A",
+   "key": "s-and-a",
+   "performers": [
+    "s-and-a"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:lou8",
+   "name": "Lou8",
+   "key": "lou8",
+   "performers": [
+    "lou8"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:adam-k",
+   "name": "Adam K",
+   "key": "adam-k",
+   "performers": [
+    "adam-k"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:mathadis",
+   "name": "Mathadis",
+   "key": "mathadis",
+   "performers": [
+    "mathadis"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:bardy",
+   "name": "Bardy",
+   "key": "bardy",
+   "performers": [
+    "bardy"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:jerome-b",
+   "name": "Jerome B",
+   "key": "jerome-b",
+   "performers": [
+    "jerome-b"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:alex-luciano",
+   "name": "Alex Luciano",
+   "key": "alex-luciano",
+   "performers": [
+    "alex-luciano"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:the-bobmeister",
+   "name": "The Bobmeister",
+   "key": "the-bobmeister",
+   "performers": [
+    "the-bobmeister"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:ewave",
+   "name": "EWAVE",
+   "key": "ewave",
+   "performers": [
+    "ewave"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:robert-falcon",
+   "name": "Robert Falcon",
+   "key": "robert-falcon",
+   "performers": [
+    "robert-falcon"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:dj-licious",
+   "name": "DJ Licious",
+   "key": "dj-licious",
+   "performers": [
+    "dj-licious"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:thom",
+   "name": "Thöm",
+   "key": "thom",
+   "performers": [
+    "thom"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:jared",
+   "name": "Jared",
+   "key": "jared",
+   "performers": [
+    "jared"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:deer-jade",
+   "name": "Deer Jade",
+   "key": "deer-jade",
+   "performers": [
+    "deer-jade"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:mooglie",
+   "name": "Mooglie",
+   "key": "mooglie",
+   "performers": [
+    "mooglie"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:micka-pandera",
+   "name": "Micka Pandera",
+   "key": "micka-pandera",
+   "performers": [
+    "micka-pandera"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:volunt-barbati",
+   "name": "Volunt Barbati",
+   "key": "volunt-barbati",
+   "performers": [
+    "volunt-barbati"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:don-woezik",
+   "name": "Don Woezik",
+   "key": "don-woezik",
+   "performers": [
+    "don-woezik"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:k-zl-v",
+   "name": "Køzløv",
+   "key": "k-zl-v",
+   "performers": [
+    "k-zl-v"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:basswell",
+   "name": "Basswell",
+   "key": "basswell",
+   "performers": [
+    "basswell"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:venga",
+   "name": "Venga",
+   "key": "venga",
+   "performers": [
+    "venga"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:robert-falcom",
+   "name": "Robert Falcom",
+   "key": "robert-falcom",
+   "performers": [
+    "robert-falcom"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:jerrooo",
+   "name": "Jerrooo",
+   "key": "jerrooo",
+   "performers": [
+    "jerrooo"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:thomas-m",
+   "name": "Thomas M",
+   "key": "thomas-m",
+   "performers": [
+    "thomas-m"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:omdat-het-kan-soundsystem-ft-average-rob",
+   "name": "Omdat Het Kan Soundsystem Ft. Average Rob",
+   "key": "omdat-het-kan-soundsystem-ft-average-rob",
+   "performers": [
+    "omdat-het-kan-soundsystem-ft-average-rob"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:fast-boy",
+   "name": "FAST BOY",
+   "key": "fast-boy",
+   "performers": [
+    "fast-boy"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:human-rais",
+   "name": "Human Rais",
+   "key": "human-rais",
+   "performers": [
+    "human-rais"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:d-and-w",
+   "name": "D&W",
+   "key": "d-and-w",
+   "performers": [
+    "d-and-w"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:loic-lac",
+   "name": "LoÏc Lac",
+   "key": "loic-lac",
+   "performers": [
+    "loic-lac"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:kendis",
+   "name": "Kendis",
+   "key": "kendis",
+   "performers": [
+    "kendis"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:allen-parck",
+   "name": "Allen Parck",
+   "key": "allen-parck",
+   "performers": [
+    "allen-parck"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:james-clav",
+   "name": "James Clav",
+   "key": "james-clav",
+   "performers": [
+    "james-clav"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:bdc",
+   "name": "BDC",
+   "key": "bdc",
+   "performers": [
+    "bdc"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:goodboys",
+   "name": "Goodboys",
+   "key": "goodboys",
+   "performers": [
+    "goodboys"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:dani-vandrop",
+   "name": "Dani Vandrop",
+   "key": "dani-vandrop",
+   "performers": [
+    "dani-vandrop"
+   ]
+  },
+  {
+   "id": "tomorrowland-winter-2023:ariati",
+   "name": "Ariati",
+   "key": "ariati",
+   "performers": [
+    "ariati"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "tomorrowland-winter-2023:d4:mainstage:1900:stone-van-brooken",
+   "artistId": "tomorrowland-winter-2023:stone-van-brooken",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:mainstage:2000:meduza",
+   "artistId": "tomorrowland-winter-2023:meduza",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:mainstage:2100:vintage-culture",
+   "artistId": "tomorrowland-winter-2023:vintage-culture",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:mainstage:2200:joris-voorn",
+   "artistId": "tomorrowland-winter-2023:joris-voorn",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:mainstage:2300:steve-angello",
+   "artistId": "tomorrowland-winter-2023:steve-angello",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:mainstage:0000:afrojack",
+   "artistId": "tomorrowland-winter-2023:afrojack",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:youphoria:1900:dave-lambert",
+   "artistId": "tomorrowland-winter-2023:dave-lambert",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:youphoria:2000:dannic",
+   "artistId": "tomorrowland-winter-2023:dannic",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:youphoria:2100:dyro",
+   "artistId": "tomorrowland-winter-2023:dyro",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:youphoria:2200:regi",
+   "artistId": "tomorrowland-winter-2023:regi",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:youphoria:2300:djs-from-mars",
+   "artistId": "tomorrowland-winter-2023:djs-from-mars",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:moosebar:1900:les-mecs",
+   "artistId": "tomorrowland-winter-2023:les-mecs",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "19:00",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:moosebar:2130:milano",
+   "artistId": "tomorrowland-winter-2023:milano",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "21:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:crystal-garden-at-chantebise:1200:maori",
+   "artistId": "tomorrowland-winter-2023:maori",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:crystal-garden-at-chantebise:1430:pretty-pink",
+   "artistId": "tomorrowland-winter-2023:pretty-pink",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:crystal-garden-at-chantebise:1530:henri-pfr",
+   "artistId": "tomorrowland-winter-2023:henri-pfr",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:crystal-garden-at-chantebise:1630:netsky",
+   "artistId": "tomorrowland-winter-2023:netsky",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:frozen-lotus-at-folie-douce:1200:meduza",
+   "artistId": "tomorrowland-winter-2023:meduza",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:frozen-lotus-at-folie-douce:1400:james-hype",
+   "artistId": "tomorrowland-winter-2023:james-hype",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:frozen-lotus-at-folie-douce:1600:vintage-culture",
+   "artistId": "tomorrowland-winter-2023:vintage-culture",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:core-at-signal-2108:1200:human-rias",
+   "artistId": "tomorrowland-winter-2023:human-rias",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:core-at-signal-2108:1400:brina-knauss",
+   "artistId": "tomorrowland-winter-2023:brina-knauss",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:core-at-signal-2108:1600:nina-kravitz",
+   "artistId": "tomorrowland-winter-2023:nina-kravitz",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:l-alpette:1200:stone-van-brooken",
+   "artistId": "tomorrowland-winter-2023:stone-van-brooken",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:l-alpette:1400:mathy",
+   "artistId": "tomorrowland-winter-2023:mathy",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:bar-bichette:1200:andel",
+   "artistId": "tomorrowland-winter-2023:andel",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:bar-bichette:1400:loulou-players-b2b-bardy",
+   "artistId": "tomorrowland-winter-2023:loulou-players-b2b-bardy",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:l-aventure:1200:single-spark",
+   "artistId": "tomorrowland-winter-2023:single-spark",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d4:l-aventure:1400:aslove",
+   "artistId": "tomorrowland-winter-2023:aslove",
+   "day": 4,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:mainstage:1900:delafino",
+   "artistId": "tomorrowland-winter-2023:delafino",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:mainstage:2000:b-jones",
+   "artistId": "tomorrowland-winter-2023:b-jones",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:mainstage:2100:james-hype",
+   "artistId": "tomorrowland-winter-2023:james-hype",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:mainstage:2200:sunnery-james-and-ryan-marciano",
+   "artistId": "tomorrowland-winter-2023:sunnery-james-and-ryan-marciano",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:mainstage:2300:amber-broos",
+   "artistId": "tomorrowland-winter-2023:amber-broos",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:mainstage:0000:axwell",
+   "artistId": "tomorrowland-winter-2023:axwell",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:mainstage:0100:martin-garrix",
+   "artistId": "tomorrowland-winter-2023:martin-garrix",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:cage:2000:goldfox",
+   "artistId": "tomorrowland-winter-2023:goldfox",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:cage:2130:yves-deruyter",
+   "artistId": "tomorrowland-winter-2023:yves-deruyter",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:cage:2300:anna",
+   "artistId": "tomorrowland-winter-2023:anna",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:cage:0030:nina-kravitz",
+   "artistId": "tomorrowland-winter-2023:nina-kravitz",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:youphoria:1900:pat-b",
+   "artistId": "tomorrowland-winter-2023:pat-b",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:youphoria:2100:refuzion",
+   "artistId": "tomorrowland-winter-2023:refuzion",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:youphoria:2200:mandy",
+   "artistId": "tomorrowland-winter-2023:mandy",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:youphoria:2300:mark-with-a-k-w-mc-chucky",
+   "artistId": "tomorrowland-winter-2023:mark-with-a-k-w-mc-chucky",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:youphoria:0000:hard-driver",
+   "artistId": "tomorrowland-winter-2023:hard-driver",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:youphoria:0100:anime",
+   "artistId": "tomorrowland-winter-2023:anime",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:moosebar:1900:michael-more",
+   "artistId": "tomorrowland-winter-2023:michael-more",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:moosebar:2100:milano",
+   "artistId": "tomorrowland-winter-2023:milano",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:moosebar:2200:felix-harrer",
+   "artistId": "tomorrowland-winter-2023:felix-harrer",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "22:00",
+   "end": "22:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:moosebar:2230:milano",
+   "artistId": "tomorrowland-winter-2023:milano",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:moosebar:2330:jelle-dk",
+   "artistId": "tomorrowland-winter-2023:jelle-dk",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "23:30",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:crystal-garden-at-chantebise:1200:meaghan",
+   "artistId": "tomorrowland-winter-2023:meaghan",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:crystal-garden-at-chantebise:1430:laidback-luke",
+   "artistId": "tomorrowland-winter-2023:laidback-luke",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:crystal-garden-at-chantebise:1530:r3hab",
+   "artistId": "tomorrowland-winter-2023:r3hab",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:crystal-garden-at-chantebise:1630:3-are-legend",
+   "artistId": "tomorrowland-winter-2023:3-are-legend",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:frozen-lotus-at-folie-douce:1200:sem-thomasson",
+   "artistId": "tomorrowland-winter-2023:sem-thomasson",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:frozen-lotus-at-folie-douce:1400:like-mike",
+   "artistId": "tomorrowland-winter-2023:like-mike",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:frozen-lotus-at-folie-douce:1600:kolsch",
+   "artistId": "tomorrowland-winter-2023:kolsch",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:core-at-signal-2108:1200:jeroen-delodder",
+   "artistId": "tomorrowland-winter-2023:jeroen-delodder",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:core-at-signal-2108:1400:dino-lenny",
+   "artistId": "tomorrowland-winter-2023:dino-lenny",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:core-at-signal-2108:1600:krystal-klear",
+   "artistId": "tomorrowland-winter-2023:krystal-klear",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:top-of-the-mountain:1100:muze",
+   "artistId": "tomorrowland-winter-2023:muze",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "11:00",
+   "end": "13:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:top-of-the-mountain:1300:amare",
+   "artistId": "tomorrowland-winter-2023:amare",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:top-of-the-mountain:1400:chico-rose",
+   "artistId": "tomorrowland-winter-2023:chico-rose",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:top-of-the-mountain:1500:kapuchon",
+   "artistId": "tomorrowland-winter-2023:kapuchon",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:l-alpette:1200:city-pigeons",
+   "artistId": "tomorrowland-winter-2023:city-pigeons",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:l-alpette:1400:mack-swell",
+   "artistId": "tomorrowland-winter-2023:mack-swell",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:bar-bichette:1200:manuals",
+   "artistId": "tomorrowland-winter-2023:manuals",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:bar-bichette:1400:stone-van-brooken",
+   "artistId": "tomorrowland-winter-2023:stone-van-brooken",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:l-aventure:1200:rawdolff",
+   "artistId": "tomorrowland-winter-2023:rawdolff",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d5:l-aventure:1400:andel",
+   "artistId": "tomorrowland-winter-2023:andel",
+   "day": 5,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:mainstage:1900:tony-romera",
+   "artistId": "tomorrowland-winter-2023:tony-romera",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:mainstage:2100:henri-pfr",
+   "artistId": "tomorrowland-winter-2023:henri-pfr",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:mainstage:2200:john-newman",
+   "artistId": "tomorrowland-winter-2023:john-newman",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:mainstage:2300:kolsch",
+   "artistId": "tomorrowland-winter-2023:kolsch",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:mainstage:0000:lost-frequencies",
+   "artistId": "tomorrowland-winter-2023:lost-frequencies",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:mainstage:0100:steve-aoki",
+   "artistId": "tomorrowland-winter-2023:steve-aoki",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:cage:2000:klaps",
+   "artistId": "tomorrowland-winter-2023:klaps",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:cage:2200:onyvaa",
+   "artistId": "tomorrowland-winter-2023:onyvaa",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:cage:0000:patrick-mason",
+   "artistId": "tomorrowland-winter-2023:patrick-mason",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:youphoria:1900:dj-ward",
+   "artistId": "tomorrowland-winter-2023:dj-ward",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "19:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:youphoria:2200:bountyhunter",
+   "artistId": "tomorrowland-winter-2023:bountyhunter",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:youphoria:2330:franky-kloeck",
+   "artistId": "tomorrowland-winter-2023:franky-kloeck",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:youphoria:0100:yves-deruyter",
+   "artistId": "tomorrowland-winter-2023:yves-deruyter",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:moosebar:1930:jan-v",
+   "artistId": "tomorrowland-winter-2023:jan-v",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "19:30",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:moosebar:2130:jelle-dk",
+   "artistId": "tomorrowland-winter-2023:jelle-dk",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "21:30",
+   "end": "23:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:moosebar:2330:marco-mzee",
+   "artistId": "tomorrowland-winter-2023:marco-mzee",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "23:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:moosebar:0000:michael-more",
+   "artistId": "tomorrowland-winter-2023:michael-more",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:crystal-garden-at-chantebise:1200:double-pleasure",
+   "artistId": "tomorrowland-winter-2023:double-pleasure",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:crystal-garden-at-chantebise:1430:chico-rose",
+   "artistId": "tomorrowland-winter-2023:chico-rose",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:crystal-garden-at-chantebise:1530:ofenbach",
+   "artistId": "tomorrowland-winter-2023:ofenbach",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:crystal-garden-at-chantebise:1630:afrojack",
+   "artistId": "tomorrowland-winter-2023:afrojack",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:frozen-lotus-at-folie-douce:1200:neon",
+   "artistId": "tomorrowland-winter-2023:neon",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:frozen-lotus-at-folie-douce:1400:nico-morano",
+   "artistId": "tomorrowland-winter-2023:nico-morano",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:frozen-lotus-at-folie-douce:1600:joris-voorn",
+   "artistId": "tomorrowland-winter-2023:joris-voorn",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:core-at-signal-2108:1200:capoon",
+   "artistId": "tomorrowland-winter-2023:capoon",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:core-at-signal-2108:1400:ameme",
+   "artistId": "tomorrowland-winter-2023:ameme",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:core-at-signal-2108:1600:anna",
+   "artistId": "tomorrowland-winter-2023:anna",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:top-of-the-mountain:1100:chris-mccann",
+   "artistId": "tomorrowland-winter-2023:chris-mccann",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:top-of-the-mountain:1200:toolate-groove",
+   "artistId": "tomorrowland-winter-2023:toolate-groove",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:top-of-the-mountain:1300:dave-lambert",
+   "artistId": "tomorrowland-winter-2023:dave-lambert",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:top-of-the-mountain:1400:anionx",
+   "artistId": "tomorrowland-winter-2023:anionx",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:top-of-the-mountain:1500:yves-v",
+   "artistId": "tomorrowland-winter-2023:yves-v",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:l-alpette:1200:single-spark",
+   "artistId": "tomorrowland-winter-2023:single-spark",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:l-alpette:1400:nina-black",
+   "artistId": "tomorrowland-winter-2023:nina-black",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:bar-bichette:1200:mack-swell",
+   "artistId": "tomorrowland-winter-2023:mack-swell",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:bar-bichette:1400:charles-b",
+   "artistId": "tomorrowland-winter-2023:charles-b",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:l-aventure:1200:stone-van-brooken",
+   "artistId": "tomorrowland-winter-2023:stone-van-brooken",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d6:l-aventure:1400:pegassi",
+   "artistId": "tomorrowland-winter-2023:pegassi",
+   "day": 6,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:mainstage:1900:laidback-luke",
+   "artistId": "tomorrowland-winter-2023:laidback-luke",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:mainstage:2100:ofenbach",
+   "artistId": "tomorrowland-winter-2023:ofenbach",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:mainstage:2200:mandy",
+   "artistId": "tomorrowland-winter-2023:mandy",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:mainstage:2300:w-and-w-w-r3hab",
+   "artistId": "tomorrowland-winter-2023:w-and-w-w-r3hab",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:mainstage:0000:amelie-lens",
+   "artistId": "tomorrowland-winter-2023:amelie-lens",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:mainstage:0100:dimitri-vegas-and-like-mike",
+   "artistId": "tomorrowland-winter-2023:dimitri-vegas-and-like-mike",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:mainstage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:cage:2000:andromedik",
+   "artistId": "tomorrowland-winter-2023:andromedik",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:cage:2130:aazar",
+   "artistId": "tomorrowland-winter-2023:aazar",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:cage:2300:netsky",
+   "artistId": "tomorrowland-winter-2023:netsky",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:cage:0030:apashe",
+   "artistId": "tomorrowland-winter-2023:apashe",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:youphoria:1900:axel-haube",
+   "artistId": "tomorrowland-winter-2023:axel-haube",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "19:00",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:youphoria:2130:dino-lenny",
+   "artistId": "tomorrowland-winter-2023:dino-lenny",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:youphoria:2300:konstantin-sibold",
+   "artistId": "tomorrowland-winter-2023:konstantin-sibold",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:youphoria:0030:kevin-de-vries",
+   "artistId": "tomorrowland-winter-2023:kevin-de-vries",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:moosebar:1900:jelle-dk",
+   "artistId": "tomorrowland-winter-2023:jelle-dk",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "19:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:moosebar:2200:michael-more",
+   "artistId": "tomorrowland-winter-2023:michael-more",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:moosebar:0000:jan-v",
+   "artistId": "tomorrowland-winter-2023:jan-v",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:crystal-garden-at-chantebise:1200:mademoiselle-luna",
+   "artistId": "tomorrowland-winter-2023:mademoiselle-luna",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:crystal-garden-at-chantebise:1400:lennert-wolfs",
+   "artistId": "tomorrowland-winter-2023:lennert-wolfs",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:crystal-garden-at-chantebise:1530:mattn",
+   "artistId": "tomorrowland-winter-2023:mattn",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:crystal-garden-at-chantebise:1630:w-and-w",
+   "artistId": "tomorrowland-winter-2023:w-and-w",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:frozen-lotus-at-folie-douce:1200:galluxy",
+   "artistId": "tomorrowland-winter-2023:galluxy",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:frozen-lotus-at-folie-douce:1400:aname",
+   "artistId": "tomorrowland-winter-2023:aname",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:frozen-lotus-at-folie-douce:1600:lost-frequencies",
+   "artistId": "tomorrowland-winter-2023:lost-frequencies",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:core-at-signal-2108:1200:comrad",
+   "artistId": "tomorrowland-winter-2023:comrad",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:core-at-signal-2108:1400:cellini",
+   "artistId": "tomorrowland-winter-2023:cellini",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:core-at-signal-2108:1600:dj-boring",
+   "artistId": "tomorrowland-winter-2023:dj-boring",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:top-of-the-mountain:1100:discodani",
+   "artistId": "tomorrowland-winter-2023:discodani",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:top-of-the-mountain:1200:s-and-a",
+   "artistId": "tomorrowland-winter-2023:s-and-a",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:top-of-the-mountain:1300:lou8",
+   "artistId": "tomorrowland-winter-2023:lou8",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:top-of-the-mountain:1400:adam-k",
+   "artistId": "tomorrowland-winter-2023:adam-k",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:top-of-the-mountain:1500:mathadis",
+   "artistId": "tomorrowland-winter-2023:mathadis",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:top-of-the-mountain",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:l-alpette:1200:bardy",
+   "artistId": "tomorrowland-winter-2023:bardy",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:l-alpette:1400:andel",
+   "artistId": "tomorrowland-winter-2023:andel",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:bar-bichette:1200:jerome-b",
+   "artistId": "tomorrowland-winter-2023:jerome-b",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:bar-bichette:1400:single-spark",
+   "artistId": "tomorrowland-winter-2023:single-spark",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "14:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:l-aventure:1200:alex-luciano",
+   "artistId": "tomorrowland-winter-2023:alex-luciano",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d7:l-aventure:1430:mack-swell",
+   "artistId": "tomorrowland-winter-2023:mack-swell",
+   "day": 7,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "14:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:cage:1900:muze",
+   "artistId": "tomorrowland-winter-2023:muze",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:cage:2100:sem-thomasson",
+   "artistId": "tomorrowland-winter-2023:sem-thomasson",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:cage:2200:lennert-wolfs",
+   "artistId": "tomorrowland-winter-2023:lennert-wolfs",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:cage:2300:yves-v",
+   "artistId": "tomorrowland-winter-2023:yves-v",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:moosebar:1900:the-bobmeister",
+   "artistId": "tomorrowland-winter-2023:the-bobmeister",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "19:00",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:moosebar:2130:jelle-dk",
+   "artistId": "tomorrowland-winter-2023:jelle-dk",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "21:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:crystal-garden-at-chantebise:1200:ewave",
+   "artistId": "tomorrowland-winter-2023:ewave",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:crystal-garden-at-chantebise:1400:robert-falcon",
+   "artistId": "tomorrowland-winter-2023:robert-falcon",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:crystal-garden-at-chantebise:1530:dj-licious",
+   "artistId": "tomorrowland-winter-2023:dj-licious",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:frozen-lotus-at-folie-douce:1200:thom",
+   "artistId": "tomorrowland-winter-2023:thom",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:frozen-lotus-at-folie-douce:1330:jared",
+   "artistId": "tomorrowland-winter-2023:jared",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:frozen-lotus-at-folie-douce:1430:amare",
+   "artistId": "tomorrowland-winter-2023:amare",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "14:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:core-at-signal-2108:1200:deer-jade",
+   "artistId": "tomorrowland-winter-2023:deer-jade",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:core-at-signal-2108:1430:mooglie",
+   "artistId": "tomorrowland-winter-2023:mooglie",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "14:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:friends-of-tomorrowland:1200:micka-pandera",
+   "artistId": "tomorrowland-winter-2023:micka-pandera",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:friends-of-tomorrowland",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d1:friends-of-tomorrowland:1230:micka-pandera",
+   "artistId": "tomorrowland-winter-2023:micka-pandera",
+   "day": 1,
+   "stageId": "tomorrowland-winter-2023:friends-of-tomorrowland",
+   "start": "12:30",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:cage:1900:volunt-barbati",
+   "artistId": "tomorrowland-winter-2023:volunt-barbati",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:cage:2100:don-woezik",
+   "artistId": "tomorrowland-winter-2023:don-woezik",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:cage:2200:k-zl-v",
+   "artistId": "tomorrowland-winter-2023:k-zl-v",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:cage:2300:basswell",
+   "artistId": "tomorrowland-winter-2023:basswell",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:youphoria:1900:venga",
+   "artistId": "tomorrowland-winter-2023:venga",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:youphoria:2030:pretty-pink",
+   "artistId": "tomorrowland-winter-2023:pretty-pink",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:youphoria:2200:robert-falcom",
+   "artistId": "tomorrowland-winter-2023:robert-falcom",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:youphoria:2300:henri-pfr",
+   "artistId": "tomorrowland-winter-2023:henri-pfr",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:moosebar:1900:jelle-dk",
+   "artistId": "tomorrowland-winter-2023:jelle-dk",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:moosebar:2100:jerrooo",
+   "artistId": "tomorrowland-winter-2023:jerrooo",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:moosebar:2230:the-bobmeister",
+   "artistId": "tomorrowland-winter-2023:the-bobmeister",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:crystal-garden-at-chantebise:1200:thomas-m",
+   "artistId": "tomorrowland-winter-2023:thomas-m",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:crystal-garden-at-chantebise:1430:omdat-het-kan-soundsystem-ft-average-rob",
+   "artistId": "tomorrowland-winter-2023:omdat-het-kan-soundsystem-ft-average-rob",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:crystal-garden-at-chantebise:1530:fast-boy",
+   "artistId": "tomorrowland-winter-2023:fast-boy",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:frozen-lotus-at-folie-douce:1200:human-rais",
+   "artistId": "tomorrowland-winter-2023:human-rais",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:frozen-lotus-at-folie-douce:1430:amber-broos",
+   "artistId": "tomorrowland-winter-2023:amber-broos",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "14:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:core-at-signal-2108:1200:d-and-w",
+   "artistId": "tomorrowland-winter-2023:d-and-w",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:core-at-signal-2108:1430:capoon",
+   "artistId": "tomorrowland-winter-2023:capoon",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "14:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:l-alpette:1205:loic-lac",
+   "artistId": "tomorrowland-winter-2023:loic-lac",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "12:05",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:l-alpette:1400:kendis",
+   "artistId": "tomorrowland-winter-2023:kendis",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:bar-bichette:1200:mathadis",
+   "artistId": "tomorrowland-winter-2023:mathadis",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:bar-bichette:1400:allen-parck",
+   "artistId": "tomorrowland-winter-2023:allen-parck",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:l-aventure:1200:james-clav",
+   "artistId": "tomorrowland-winter-2023:james-clav",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d2:l-aventure:1400:bdc",
+   "artistId": "tomorrowland-winter-2023:bdc",
+   "day": 2,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:cage:1900:jeroen-delodder",
+   "artistId": "tomorrowland-winter-2023:jeroen-delodder",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:cage:2100:aname",
+   "artistId": "tomorrowland-winter-2023:aname",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:cage:2200:nico-morano",
+   "artistId": "tomorrowland-winter-2023:nico-morano",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:cage:2300:brina-knauss",
+   "artistId": "tomorrowland-winter-2023:brina-knauss",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:cage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:youphoria:1900:dave-lambert",
+   "artistId": "tomorrowland-winter-2023:dave-lambert",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:youphoria:2100:omdat-het-kan-soundsystem-ft-average-rob",
+   "artistId": "tomorrowland-winter-2023:omdat-het-kan-soundsystem-ft-average-rob",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:youphoria:2200:goodboys",
+   "artistId": "tomorrowland-winter-2023:goodboys",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:youphoria:2300:yves-v",
+   "artistId": "tomorrowland-winter-2023:yves-v",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:youphoria",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:moosebar:1900:jerrooo",
+   "artistId": "tomorrowland-winter-2023:jerrooo",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "19:00",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:moosebar:2130:les-mecs",
+   "artistId": "tomorrowland-winter-2023:les-mecs",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:moosebar",
+   "start": "21:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:crystal-garden-at-chantebise:1200:delafino",
+   "artistId": "tomorrowland-winter-2023:delafino",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:crystal-garden-at-chantebise:1430:b-jones",
+   "artistId": "tomorrowland-winter-2023:b-jones",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:crystal-garden-at-chantebise:1530:sunnery-james-and-ryan-marciano",
+   "artistId": "tomorrowland-winter-2023:sunnery-james-and-ryan-marciano",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:crystal-garden-at-chantebise",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:frozen-lotus-at-folie-douce:1200:axel-haube",
+   "artistId": "tomorrowland-winter-2023:axel-haube",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:frozen-lotus-at-folie-douce:1430:kevin-de-vries",
+   "artistId": "tomorrowland-winter-2023:kevin-de-vries",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:frozen-lotus-at-folie-douce",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:core-at-signal-2108:1200:goldfox",
+   "artistId": "tomorrowland-winter-2023:goldfox",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:core-at-signal-2108:1430:cellini",
+   "artistId": "tomorrowland-winter-2023:cellini",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:core-at-signal-2108",
+   "start": "14:30",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:l-alpette:1200:mathadis",
+   "artistId": "tomorrowland-winter-2023:mathadis",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:l-alpette:1400:amare",
+   "artistId": "tomorrowland-winter-2023:amare",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:l-alpette",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:bar-bichette:1200:dani-vandrop",
+   "artistId": "tomorrowland-winter-2023:dani-vandrop",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:bar-bichette:1400:galluxy",
+   "artistId": "tomorrowland-winter-2023:galluxy",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:bar-bichette",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:l-aventure:1200:manuals",
+   "artistId": "tomorrowland-winter-2023:manuals",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "tomorrowland-winter-2023:d3:l-aventure:1400:ariati",
+   "artistId": "tomorrowland-winter-2023:ariati",
+   "day": 3,
+   "stageId": "tomorrowland-winter-2023:l-aventure",
+   "start": "14:00",
+   "end": "16:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/tomorrowland-winter-fest-2023",
-   "title": "Tomorrowland Winter 2023 Lineup - Mar 18 - 25, 2023",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/tomorrowlandwinter2023/",
+   "title": "Tomorrowland Winter 2023 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2023-03-18",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "232a5c36a9c5b7d44f99cf0f8b09e55984891ee5e07b58b20bd2a67cfc03f35f",
-   "bytes": 2404
+   "sha256": "947a20d4b8781292c9483e0c9ec5c783a1d3326a1c83c530de2e71774bca81ac",
+   "bytes": 10013
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/tomorrowland-winter-fest-2023",
-    "fetchedAt": "2026-12-02",
-    "sha256": "232a5c36a9c5b7d44f99cf0f8b09e55984891ee5e07b58b20bd2a67cfc03f35f"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/tomorrowlandwinter2023/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "947a20d4b8781292c9483e0c9ec5c783a1d3326a1c83c530de2e71774bca81ac"
    }
   ]
  }

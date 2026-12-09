@@ -1,24 +1,24 @@
 {
   "id": "bass-canyon-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/bass-canyon-2023",
-    "title": "Bass Canyon 2023 Lineup - Aug 18 - 20, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bass-canyon-2023",
+    "title": "Bass Canyon 2023 Set Times & Lineup — August 18 - 20, 2023 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "a4b5dcefea07c3655603c8fbb4b1e325c486a0de3d590ee958d5211615b4d7e1",
-    "bytes": 1648
+    "sha256": "57db67d4b8025c9251e6c3374c1c3dac76cf0d68348b3443badfafc7ae969026",
+    "bytes": 42051
   },
   "printed": {
     "days": {
-      "1": "Aug 18, 2023",
-      "2": "Aug 19, 2023",
-      "3": "Aug 20, 2023"
+      "1": "Friday, August 18",
+      "2": "Saturday, August 19",
+      "3": "Sunday, August 20"
     }
   },
   "datesFrom": {
@@ -30,11 +30,16 @@
     "evidence": "https://digitalnoisemag.com/excision-announces-nexus-tour/",
     "published": "2023-09-05"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "90 sets on 3 stages (Canyon Stage, Hilltop Stage, Starlight Stage), Fri 18 (32), Sat 19 (30), Sun 20 Aug (28), start and end times. Rows come from the page's list section (\"Bass Canyon 2023 set times · 90 sets · 3 stages\", page updated May 30, 2026). No Bass Canyon 2023 Clashfinder found. The site redirected to ?day=2023-08-18; url recorded without it.",
   "verified": {
-    "billings": 92,
-    "inSourceText": true
+    "billings": 90,
+    "inSourceText": true,
+    "sets": 90
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Canyon Stage",
+    "Hilltop Stage",
+    "Starlight Stage"
+  ],
   "dropped": []
 }

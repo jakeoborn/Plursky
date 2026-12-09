@@ -1,25 +1,28 @@
 {
   "id": "lost-lands-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lost-lands-2023",
-    "title": "Lost Lands 2023 Lineup - Sep 20 - 24, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dinos23/",
+    "title": "Lost Lands 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-09-14",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "a69d701445c80608f030859d933e67e0c092f813059c7c7eaf10e5e9c0403615",
-    "bytes": 3708
+    "sha256": "a6b00efb04736e7df57d67b32e3aa10103f2b481a8498ff5a0861d0823c4cf9b",
+    "bytes": 7180
   },
   "printed": {
-    "days": {
-      "1": "Sep 22, 2023",
-      "2": "Sep 23, 2023",
-      "3": "Sep 24, 2023"
-    }
+    "title": "Lost Lands 2023",
+    "days": [
+      "9/22/23",
+      "9/23/23",
+      "9/24/23"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +33,29 @@
     "evidence": "https://www.lostlandsfestival.com/wp-content/uploads/2023/05/Lost_Lands_Lineup_2023_Poster4x5.jpg",
     "published": ""
   },
-  "note": "JamBase festival listing of the Lost Lands 2023 lineup, grouped by date; the page carries no publication date, some joint sets are listed under each member name, and late changes may not be shown. The listing also has Wednesday and Thursday early-arrival acts and a Dates Pending group, outside the census Friday to Sunday run, which are not listed here.",
+  "note": "165 sets on 6 stages (Prehistoric, Subsidia, Forest, Wompy Woods, Raptor Alley, Artifact) over Fri 22 to Sun 24 Sep, day headings printed as 9/22/23 etc., 24-hour times. Other versions seen: lostlands23 (200 sets on 8 stages, Wed 20 to Sun 24 Sep incl. the Grove and Village Marketplace campground stages on Wed/Thu only, edited 2023-09-20) was not used because it prints 12-hour times without am/pm (e.g. '12:55 - 1:50'), which can't be read reliably; lostlandsfest23 (2 stages, 57 sets). The campground pre-party sets on Wed/Thu are therefore not included.",
   "verified": {
-    "billings": 175,
-    "inSourceText": true
+    "billings": 165,
+    "inSourceText": true,
+    "sets": 165
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Artifact Stage",
+    "Forest Stage",
+    "Prehistoric Stage",
+    "Raptor Alley",
+    "Subsidia Stage",
+    "Wompy Woods"
+  ],
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "Prehistoric Stage",
+      "start": "22:48",
+      "end": "23:00",
+      "billing": "Closing Ceremony",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

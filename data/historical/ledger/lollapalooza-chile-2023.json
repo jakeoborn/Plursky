@@ -1,19 +1,19 @@
 {
   "id": "lollapalooza-chile-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "es.wikipedia.org",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2023",
-    "title": "Lollapalooza Chile 2023",
-    "publisher": "Wikipedia (Spanish)",
-    "published": "2026-07-29",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "latercera.com",
+    "url": "https://www.latercera.com/servicios/noticia/lollapalooza-chile-2023-estos-son-los-artistas-y-horarios-por-dia/5RSH2PEYJ5EVZPTKEFEYED3SFI/",
+    "title": "Lollapalooza Chile 2023: estos son los artistas y horarios por día - La Tercera",
+    "publisher": "La Tercera",
+    "published": "2023-03-09",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "5d63538b789b8c9f8a5449a04aec88104a74b35c7b9903c86282e722f7125030",
-    "bytes": 4183
+    "sha256": "53d862949bc2dbd063ab2b1809be5068c88f82f36d5b49acbc6ce81c395a21e3",
+    "bytes": 42794
   },
   "printed": {
     "days": {
@@ -31,16 +31,115 @@
     "evidence": "https://www.futuro.cl/2023/03/lollapalooza-chile-2023-lo-bueno-lo-malo-y-lo-feo/",
     "published": "2023-03-20"
   },
-  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 29 July 2026), with Twenty One Pilots in place of Blink-182 and Pettinellis in place of Willow; the Kidzapalooza children's stage is left out.",
+  "note": "103 sets on 6 stages (Costanera Center Stage, Banco de Chile Stage, Axe Stage, Perry’s Stage by Costanera Center, Kidzapalooza Stage, Aldea Verde Stage), Fri 17 (35), Sat 18 (35), Sun 19 March (33), start and end times. Includes the Kidzapalooza (children's) and Aldea Verde stages. Article published 2023-03-09, updated 2023-03-17: Petinellis is listed in Willow's Saturday slot ('tras la salida de Willow'). No Lollapalooza Chile 2023 Clashfinder found; Wikipedia has no times; a second La Tercera article and a diariousach.cl page were partial.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Kidzapalooza Stage",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "Hola Flinko",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza Stage",
+      "start": "14:15",
+      "end": "15:00",
+      "billing": "El Barco Volador",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza Stage",
+      "start": "15:45",
+      "end": "16:30",
+      "billing": "Tikitiklip",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza Stage",
+      "start": "17:15",
+      "end": "18:15",
+      "billing": "Mi Perro Chocolo",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza Stage",
+      "start": "13:15",
+      "end": "13:45",
+      "billing": "School of Rock",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza Stage",
+      "start": "14:30",
+      "end": "15:15",
+      "billing": "Go, go Gallo Pipe",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza Stage",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Nano Stern",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza Stage",
+      "start": "17:30",
+      "end": "18:15",
+      "billing": "Sinergia Kids",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza Stage",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "Lyra",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza Stage",
+      "start": "14:15",
+      "end": "15:00",
+      "billing": "Caleuchistico",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza Stage",
+      "start": "15:45",
+      "end": "16:30",
+      "billing": "Tikitiklip",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Kidzapalooza Stage",
+      "start": "17:15",
+      "end": "18:15",
+      "billing": "Mi Perro Chocolo",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    }
+  ],
   "verified": {
     "billings": 91,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 91
   },
   "stageOrder": [
     "Costanera Center Stage",
     "Banco de Chile Stage",
     "Axe Stage",
-    "Perry's Stage by Costanera Center",
+    "Perry’s Stage by Costanera Center",
     "Aldea Verde Stage"
   ],
   "dropped": []

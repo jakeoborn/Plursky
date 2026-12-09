@@ -1,23 +1,23 @@
 {
   "id": "iii-points-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/iii-points-2023",
-    "title": "III Points 2023 Lineup - Oct 20 - 21, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/iii-points-2023-miamifl/set-times",
+    "title": "III POINTS 2023 Set Times | Festival Dust",
+    "publisher": "Festival Dust (festivaldust.com)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "a8c0e080d788a1d9a9d26111d51ab9a8a512234fb28530105842cb6be547296f",
-    "bytes": 3516
+    "sha256": "62a37eaa3fd3b9d87ee6c1c1a8811d74059b41ae4413c4dcfd5bd1ad7f7d30c5",
+    "bytes": 27358
   },
   "printed": {
     "days": {
-      "1": "Oct 20, 2023",
-      "2": "Oct 21, 2023"
+      "1": "Friday, Oct 20",
+      "2": "Saturday, Oct 21"
     }
   },
   "datesFrom": {
@@ -29,11 +29,34 @@
     "evidence": "https://web.archive.org/web/20240213165022/https://www.iiipoints.com/lineup/set-times/",
     "published": "2024-02-13"
   },
-  "note": "JamBase's festival listing, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date. Text saved from Exa's search extract of the page.",
+  "note": "201 sets on 11 stages (Mind Melt, Sector 3, Isotropic, RC Cola, S3QUENC3, Grand Central, Door IV, Objects Don't Dance, Players Club, Miami Community Radio, Despacio), Fri 20 (94) and Sat 21 Oct (107), start and end times converted from 12-hour to 24h; sets after midnight keep their night's day. Despacio is listed as both stage and act (21:00-03:00 each night). Rows come from the page's list section ('Set Times by Day and Stage'). The Clashfinder 'iiipoints2023' has since been reused for 2025 (title 'iii Points 2025'), so no 2023 Clashfinder exists. Other source seen: tryhumble.com iii-points-2023, not used.",
   "verified": {
-    "billings": 241,
-    "inSourceText": true
+    "billings": 188,
+    "inSourceText": true,
+    "sets": 189
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Mind Melt",
+    "Sector 3",
+    "Isotropic",
+    "RC Cola",
+    "S3QUENC3",
+    "Grand Central",
+    "Door IV",
+    "Objects Don't Dance",
+    "Players Club",
+    "Miami Community Radio",
+    "Despacio"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "Objects Don't Dance",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

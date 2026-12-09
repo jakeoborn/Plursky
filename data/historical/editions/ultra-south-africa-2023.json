@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "Africa/Johannesburg",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -15,35 +15,53 @@
  ],
  "stages": [
   {
-   "id": "ultra-south-africa-2023:main-stage",
-   "name": "Main Stage"
+   "id": "ultra-south-africa-2023:ultra-main-stage",
+   "name": "ULTRA MAIN STAGE"
   },
   {
    "id": "ultra-south-africa-2023:resistance",
-   "name": "Resistance"
+   "name": "RESISTANCE"
   },
   {
    "id": "ultra-south-africa-2023:smirnoff-storm-room",
-   "name": "Smirnoff Storm Room"
+   "name": "SMIRNOFF STORM ROOM"
   },
   {
-   "id": "ultra-south-africa-2023:clubhouse-stage",
-   "name": "Clubhouse Stage"
+   "id": "ultra-south-africa-2023:clubhouse",
+   "name": "CLUBHOUSE"
   }
  ],
  "artists": [
   {
-   "id": "ultra-south-africa-2023:alesso",
-   "name": "Alesso",
-   "key": "alesso",
+   "id": "ultra-south-africa-2023:kyle-cassim",
+   "name": "KYLE CASSIM",
+   "key": "kyle-cassim",
    "performers": [
-    "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
+    "kyle-cassim"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:timo-odv",
+   "name": "TiMO ODV",
+   "key": "timo-odv",
+   "performers": [
+    "timo-odv"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:sun-el-musician",
+   "name": "SUN-EL MUSICIAN",
+   "key": "sun-el-musician",
+   "performers": [
+    "sun-el-musician"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:zakes-bantwini",
+   "name": "ZAKES BANTWINI",
+   "key": "zakes-bantwini",
+   "performers": [
+    "zakes-bantwini"
    ]
   },
   {
@@ -52,58 +70,6 @@
    "key": "goldfish",
    "performers": [
     "goldfish"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:fisher",
-   "name": "Fisher",
-   "key": "fisher",
-   "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:karyendasoul",
-   "name": "Karyendasoul",
-   "key": "karyendasoul",
-   "performers": [
-    "karyendasoul"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    },
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:kyle-cassim",
-   "name": "Kyle Cassim",
-   "key": "kyle-cassim",
-   "performers": [
-    "kyle-cassim"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
    ]
   },
   {
@@ -112,26 +78,22 @@
    "key": "oliver-heldens",
    "performers": [
     "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
    ]
   },
   {
-   "id": "ultra-south-africa-2023:sun-el-musician",
-   "name": "Sun-El Musician",
-   "key": "sun-el-musician",
+   "id": "ultra-south-africa-2023:fisher",
+   "name": "Fisher",
+   "key": "fisher",
    "performers": [
-    "sun-el-musician"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
+    "fisher"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:alesso",
+   "name": "ALESSO",
+   "key": "alesso",
+   "performers": [
+    "alesso"
    ]
   },
   {
@@ -140,124 +102,62 @@
    "key": "timmy-trumpet",
    "performers": [
     "timmy-trumpet"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
    ]
   },
   {
-   "id": "ultra-south-africa-2023:timo-odv",
-   "name": "Timo ODV",
-   "key": "timo-odv",
+   "id": "ultra-south-africa-2023:natasa",
+   "name": "NATASA",
+   "key": "natasa",
    "performers": [
-    "timo-odv"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:zakes-bantwini",
-   "name": "Zakes Bantwini",
-   "key": "zakes-bantwini",
-   "performers": [
-    "zakes-bantwini"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:main-stage"
-    }
+    "natasa"
    ]
   },
   {
    "id": "ultra-south-africa-2023:abby-nurock",
-   "name": "Abby Nurock",
+   "name": "ABBY NUROCK",
    "key": "abby-nurock",
    "performers": [
     "abby-nurock"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
-   "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:djeff",
-   "name": "Djeff",
-   "key": "djeff",
-   "performers": [
-    "djeff"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:resistance"
-    }
    ]
   },
   {
    "id": "ultra-south-africa-2023:floyd-lavine",
-   "name": "Floyd Lavine",
+   "name": "FLOYD LAVINE",
    "key": "floyd-lavine",
    "performers": [
     "floyd-lavine"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:hyenah",
-   "name": "Hyenah",
-   "key": "hyenah",
-   "performers": [
-    "hyenah"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:resistance"
-    }
    ]
   },
   {
    "id": "ultra-south-africa-2023:jamiie",
-   "name": "Jamiie",
+   "name": "JAMIIE",
    "key": "jamiie",
    "performers": [
     "jamiie"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:resistance"
-    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:hyenah",
+   "name": "HYENAH",
+   "key": "hyenah",
+   "performers": [
+    "hyenah"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:djeff",
+   "name": "DJEFF",
+   "key": "djeff",
+   "performers": [
+    "djeff"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
    ]
   },
   {
@@ -266,68 +166,62 @@
    "key": "joris-voorn",
    "performers": [
     "joris-voorn"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:resistance"
-    }
    ]
   },
   {
-   "id": "ultra-south-africa-2023:kolsch",
-   "name": "Kolsch",
-   "key": "kolsch",
+   "id": "ultra-south-africa-2023:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
    "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:resistance"
-    }
+    "adam-beyer"
    ]
   },
   {
-   "id": "ultra-south-africa-2023:costa-titch",
-   "name": "Costa Titch",
-   "key": "costa-titch",
+   "id": "ultra-south-africa-2023:stoffela",
+   "name": "STOFFELA",
+   "key": "stoffela",
    "performers": [
-    "costa-titch"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
+    "stoffela"
    ]
   },
   {
-   "id": "ultra-south-africa-2023:dbn-gogo",
-   "name": "DBN GOGO",
-   "key": "dbn-gogo",
+   "id": "ultra-south-africa-2023:mat-elle",
+   "name": "MAT ELLE",
+   "key": "mat-elle",
    "performers": [
-    "dbn-gogo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
+    "mat-elle"
    ]
   },
   {
    "id": "ultra-south-africa-2023:dj-buhle",
-   "name": "DJ Buhle",
+   "name": "DJ BUHLE",
    "key": "dj-buhle",
    "performers": [
     "dj-buhle"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:kooldrink",
+   "name": "KOOLDRINK",
+   "key": "kooldrink",
+   "performers": [
+    "kooldrink"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:lelowhatsgood",
+   "name": "LELOWHATSGOOD",
+   "key": "lelowhatsgood",
+   "performers": [
+    "lelowhatsgood"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:msakielectronic-set",
+   "name": "MSAKIELECTRONIC SET",
+   "key": "msakielectronic-set",
+   "performers": [
+    "msakielectronic-set"
    ]
   },
   {
@@ -336,110 +230,30 @@
    "key": "dj-lag",
    "performers": [
     "dj-lag"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
    ]
   },
   {
-   "id": "ultra-south-africa-2023:focalistic",
-   "name": "Focalistic",
-   "key": "focalistic",
+   "id": "ultra-south-africa-2023:costa-titch",
+   "name": "COSTA TITCH",
+   "key": "costa-titch",
    "performers": [
-    "focalistic"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
+    "costa-titch"
    ]
   },
   {
-   "id": "ultra-south-africa-2023:kooldrink",
-   "name": "Kooldrink",
-   "key": "kooldrink",
+   "id": "ultra-south-africa-2023:2wo-bunnies",
+   "name": "2WO BUNNIES",
+   "key": "2wo-bunnies",
    "performers": [
-    "kooldrink"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:lisa-stofella",
-   "name": "Lisa Stofella",
-   "key": "lisa-stofella",
-   "performers": [
-    "lisa-stofella"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:lelowhatsgood",
-   "name": "Lelowhatsgood",
-   "key": "lelowhatsgood",
-   "performers": [
-    "lelowhatsgood"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:mat-elle",
-   "name": "Mat Elle",
-   "key": "mat-elle",
-   "performers": [
-    "mat-elle"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
+    "2wo-bunnies"
    ]
   },
   {
    "id": "ultra-south-africa-2023:musa-keys",
-   "name": "Musa Keys",
+   "name": "MUSA KEYS",
    "key": "musa-keys",
    "performers": [
     "musa-keys"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
-   ]
-  },
-  {
-   "id": "ultra-south-africa-2023:twobunnies",
-   "name": "TwoBunnies",
-   "key": "twobunnies",
-   "performers": [
-    "twobunnies"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
    ]
   },
   {
@@ -448,179 +262,489 @@
    "key": "uncle-waffles",
    "performers": [
     "uncle-waffles"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:smirnoff-storm-room"
-    }
    ]
   },
   {
-   "id": "ultra-south-africa-2023:aidin-caye",
-   "name": "Aidin Caye",
-   "key": "aidin-caye",
+   "id": "ultra-south-africa-2023:focalistic",
+   "name": "FOCALISTIC",
+   "key": "focalistic",
    "performers": [
-    "aidin-caye"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
+    "focalistic"
    ]
   },
   {
-   "id": "ultra-south-africa-2023:blanka-mazimela",
-   "name": "Blanka Mazimela",
-   "key": "blanka-mazimela",
+   "id": "ultra-south-africa-2023:dbn-gogo",
+   "name": "DBN GOGO",
+   "key": "dbn-gogo",
    "performers": [
-    "blanka-mazimela"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
+    "dbn-gogo"
    ]
   },
   {
-   "id": "ultra-south-africa-2023:cinimin",
-   "name": "Cinimin",
-   "key": "cinimin",
+   "id": "ultra-south-africa-2023:son-of-dennis-b2b-tristan-urwin",
+   "name": "SON OF DENNIS B2B TRISTAN URWIN",
+   "key": "son-of-dennis-b2b-tristan-urwin",
    "performers": [
-    "cinimin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
+    "son-of-dennis",
+    "tristan-urwin"
    ]
   },
   {
    "id": "ultra-south-africa-2023:jevan-binder",
-   "name": "Jevan Binder",
+   "name": "JEVAN BINDER",
    "key": "jevan-binder",
    "performers": [
     "jevan-binder"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
    ]
   },
   {
-   "id": "ultra-south-africa-2023:jordan-arts",
-   "name": "Jordan Arts",
-   "key": "jordan-arts",
+   "id": "ultra-south-africa-2023:r-z",
+   "name": "RØZ",
+   "key": "r-z",
    "performers": [
-    "jordan-arts"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
+    "r-z"
    ]
   },
   {
    "id": "ultra-south-africa-2023:fka-mash",
-   "name": "Fka Mash",
+   "name": "FKA MASH",
    "key": "fka-mash",
    "performers": [
     "fka-mash"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
    ]
   },
   {
    "id": "ultra-south-africa-2023:lemon-and-herb",
-   "name": "Lemon & Herb",
+   "name": "LEMON & HERB",
    "key": "lemon-and-herb",
    "performers": [
     "lemon-and-herb"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
    ]
   },
   {
-   "id": "ultra-south-africa-2023:roz",
-   "name": "Roz",
-   "key": "roz",
+   "id": "ultra-south-africa-2023:karyendasoul",
+   "name": "KARYENDASOUL",
+   "key": "karyendasoul",
    "performers": [
-    "roz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
+    "karyendasoul"
    ]
   },
   {
-   "id": "ultra-south-africa-2023:son-of-denis-b2b-tristian",
-   "name": "Son of Denis b2b Tristian",
-   "key": "son-of-denis-b2b-tristian",
+   "id": "ultra-south-africa-2023:blanka-mazimela",
+   "name": "BLANKA MAZIMELA",
+   "key": "blanka-mazimela",
    "performers": [
-    "son-of-denis",
-    "tristian"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
+    "blanka-mazimela"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:jordan-arts",
+   "name": "JORDAN ARTS",
+   "key": "jordan-arts",
+   "performers": [
+    "jordan-arts"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:aidin-caye",
+   "name": "AIDIN CAYE",
+   "key": "aidin-caye",
+   "performers": [
+    "aidin-caye"
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:das-kapital",
+   "name": "DAS KAPITAL",
+   "key": "das-kapital",
+   "performers": [
+    "das-kapital"
    ]
   },
   {
    "id": "ultra-south-africa-2023:vimo",
-   "name": "Vimo",
+   "name": "VIMO",
    "key": "vimo",
    "performers": [
     "vimo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-south-africa-2023:clubhouse-stage"
-    }
+   ]
+  },
+  {
+   "id": "ultra-south-africa-2023:cinimin",
+   "name": "CINIMIN",
+   "key": "cinimin",
+   "performers": [
+    "cinimin"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:1400:kyle-cassim",
+   "artistId": "ultra-south-africa-2023:kyle-cassim",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "14:00",
+   "end": "15:20"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:1525:timo-odv",
+   "artistId": "ultra-south-africa-2023:timo-odv",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "15:25",
+   "end": "16:25"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:1630:sun-el-musician",
+   "artistId": "ultra-south-africa-2023:sun-el-musician",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:1735:zakes-bantwini",
+   "artistId": "ultra-south-africa-2023:zakes-bantwini",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "17:35",
+   "end": "18:35"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:1840:goldfish",
+   "artistId": "ultra-south-africa-2023:goldfish",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "18:40",
+   "end": "20:10"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:2015:oliver-heldens",
+   "artistId": "ultra-south-africa-2023:oliver-heldens",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:2150:fisher",
+   "artistId": "ultra-south-africa-2023:fisher",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "21:50",
+   "end": "23:20"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:2325:alesso",
+   "artistId": "ultra-south-africa-2023:alesso",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "23:25",
+   "end": "00:40"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:ultra-main-stage:0045:timmy-trumpet",
+   "artistId": "ultra-south-africa-2023:timmy-trumpet",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:ultra-main-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:1400:natasa",
+   "artistId": "ultra-south-africa-2023:natasa",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:1500:abby-nurock",
+   "artistId": "ultra-south-africa-2023:abby-nurock",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:1600:floyd-lavine",
+   "artistId": "ultra-south-africa-2023:floyd-lavine",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:1700:jamiie",
+   "artistId": "ultra-south-africa-2023:jamiie",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:1800:hyenah",
+   "artistId": "ultra-south-africa-2023:hyenah",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:1900:djeff",
+   "artistId": "ultra-south-africa-2023:djeff",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:2000:kolsch",
+   "artistId": "ultra-south-africa-2023:kolsch",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:2200:joris-voorn",
+   "artistId": "ultra-south-africa-2023:joris-voorn",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:resistance:0000:adam-beyer",
+   "artistId": "ultra-south-africa-2023:adam-beyer",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:resistance",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:1400:stoffela",
+   "artistId": "ultra-south-africa-2023:stoffela",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:1500:mat-elle",
+   "artistId": "ultra-south-africa-2023:mat-elle",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:1600:dj-buhle",
+   "artistId": "ultra-south-africa-2023:dj-buhle",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:1700:kooldrink",
+   "artistId": "ultra-south-africa-2023:kooldrink",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:1800:lelowhatsgood",
+   "artistId": "ultra-south-africa-2023:lelowhatsgood",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:1900:msakielectronic-set",
+   "artistId": "ultra-south-africa-2023:msakielectronic-set",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:1945:dj-lag",
+   "artistId": "ultra-south-africa-2023:dj-lag",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:2045:costa-titch",
+   "artistId": "ultra-south-africa-2023:costa-titch",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "20:45",
+   "end": "21:15"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:2115:2wo-bunnies",
+   "artistId": "ultra-south-africa-2023:2wo-bunnies",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:2215:musa-keys",
+   "artistId": "ultra-south-africa-2023:musa-keys",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:2315:uncle-waffles",
+   "artistId": "ultra-south-africa-2023:uncle-waffles",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "23:15",
+   "end": "00:15"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:0015:focalistic",
+   "artistId": "ultra-south-africa-2023:focalistic",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "00:15",
+   "end": "00:45"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:smirnoff-storm-room:0045:dbn-gogo",
+   "artistId": "ultra-south-africa-2023:dbn-gogo",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:smirnoff-storm-room",
+   "start": "00:45",
+   "end": "01:45"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:1400:son-of-dennis-b2b-tristan-urwin",
+   "artistId": "ultra-south-africa-2023:son-of-dennis-b2b-tristan-urwin",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:1500:jevan-binder",
+   "artistId": "ultra-south-africa-2023:jevan-binder",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:1600:r-z",
+   "artistId": "ultra-south-africa-2023:r-z",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:1700:fka-mash",
+   "artistId": "ultra-south-africa-2023:fka-mash",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:1800:lemon-and-herb",
+   "artistId": "ultra-south-africa-2023:lemon-and-herb",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:1900:karyendasoul",
+   "artistId": "ultra-south-africa-2023:karyendasoul",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:2000:blanka-mazimela",
+   "artistId": "ultra-south-africa-2023:blanka-mazimela",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:2100:jordan-arts",
+   "artistId": "ultra-south-africa-2023:jordan-arts",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:2200:aidin-caye",
+   "artistId": "ultra-south-africa-2023:aidin-caye",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:2300:das-kapital",
+   "artistId": "ultra-south-africa-2023:das-kapital",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:0000:vimo",
+   "artistId": "ultra-south-africa-2023:vimo",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-south-africa-2023:d1:clubhouse:0100:cinimin",
+   "artistId": "ultra-south-africa-2023:cinimin",
+   "day": 1,
+   "stageId": "ultra-south-africa-2023:clubhouse",
+   "start": "01:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "news24.com",
-   "url": "https://www.news24.com/life/arts-and-entertainment/music/grammy-winner-zakes-bantwini-joins-ultra-sa-line-up-20230216-2",
-   "title": "Grammy-winner Zakes Bantwini joins Ultra SA line-up",
-   "publisher": "News24",
-   "published": "2023-02-16",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "festtimetable.com",
+   "url": "https://festtimetable.com/en-GB/events/ultra-southafrica-johannesburg-2023/day-1",
+   "title": "Ultra South Africa 2023‧Johannesburg｜Day 1 Timetable－Sat, 11 Mar",
+   "publisher": "FestTimetable (festtimetable.com listing)",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "86fdaf0f2bea34161eb3b32a7ae63b34d64009e017ca3c7297d7d7dcddfff699",
-   "bytes": 3571
+   "sha256": "a0c2107cb427beff2e657d32d487cc24bdfc7e74406e0798aead2f91f05e1ebf",
+   "bytes": 17059
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.news24.com/life/arts-and-entertainment/music/grammy-winner-zakes-bantwini-joins-ultra-sa-line-up-20230216-2",
-    "fetchedAt": "2026-12-02",
-    "sha256": "86fdaf0f2bea34161eb3b32a7ae63b34d64009e017ca3c7297d7d7dcddfff699"
+    "page": "schedule",
+    "url": "https://festtimetable.com/en-GB/events/ultra-southafrica-johannesburg-2023/day-1",
+    "fetchedAt": "2026-12-09",
+    "sha256": "a0c2107cb427beff2e657d32d487cc24bdfc7e74406e0798aead2f91f05e1ebf"
    }
   ]
  }

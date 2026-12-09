@@ -1,31 +1,31 @@
 {
   "id": "summerfest-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "milwaukeerecord.com",
-    "url": "https://milwaukeerecord.com/music/hey-heres-the-2023-summerfest-lineup/",
-    "title": "Hey! Here’s the 2023 Summerfest lineup!",
-    "publisher": "Milwaukee Record",
-    "published": "2023-03-23",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "milwaukeemag.com",
+    "url": "https://www.milwaukeemag.com/heres-the-2023-summerfest-lineup/",
+    "title": "Summerfest Lineup 2023 | Milwaukee Magazine",
+    "publisher": "Milwaukee Magazine",
+    "published": "2023-06-19",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "f031a5e5113a2b61896e6fc59285968c91e67a4bfeaa8f5004c2b5dc838d5a27",
-    "bytes": 13072
+    "sha256": "1696c6f7cba0fe6cb94b6a95dadbfd28e68bcdbbbca4b8fe431724ca32f25a76",
+    "bytes": 45585
   },
   "printed": {
     "days": {
-      "1": "THURSDAY, JUNE 22",
-      "2": "FRIDAY, JUNE 23",
-      "3": "SATURDAY, JUNE 24",
-      "4": "THURSDAY, JUNE 29",
-      "5": "FRIDAY, JUNE 30",
-      "6": "SATURDAY, JULY 1",
-      "7": "THURSDAY, JULY 6",
-      "8": "FRIDAY, JULY 7",
-      "9": "SATURDAY, JULY 8"
+      "1": "June 22",
+      "2": "June 23",
+      "3": "June 24",
+      "4": "June 29",
+      "5": "June 30",
+      "6": "July 1",
+      "7": "July 6",
+      "8": "July 7",
+      "9": "July 8"
     }
   },
   "datesFrom": {
@@ -37,23 +37,42 @@
     "evidence": "https://web.archive.org/web/20230621141648/https://www.summerfest.com/lineup/",
     "published": "2023-06-21"
   },
-  "note": "The stage-by-stage schedule printed on 23 March 2023, set times not kept; later changes are not shown. Left out: a Simon Says show and the three Golden Idols senior showcase slots. Tags after an act's name (tribute and theme-night descriptions, \"on Harmonica\", \"free show with festival admission\") are dropped; amphitheater bills are split into their acts.",
+  "note": "273 sets over all 9 festival dates (27-36 a day), start times only (end blank); 'Noon' recorded as 12:00. Published 2023-06-19, three days before the festival, so later changes are missing (e.g. Radio Milwaukee's later schedule shows Yung Gravy moved to the amphitheater on July 6). Artist names are the link text with the bold markup removed ('Tito Puente, Jr.' is split by bold markup in source.txt). Stage names kept as printed, including the article's typos and variants: Generic Power Stage (6, = Generac Power Stage), Miller Lite Oasis State (2), US Cellular Connection State (1), UScellular Connection Stage (1), Amfam House Stage (2), Am Fam House Stage (1), BMO PAVILION (1), Briggs and Stratton Big Backyard (1), Johnsonville Summer Ville (1), Sound Wave Stage (1), Sounds Waves Stage (1); about 15 real stages incl. non-music areas (Gruber Law Offices Sportszone, Northwestern Mutual Community Park). Section headings (American Family Insurance Amphitheater, Festival Stage Headliners) are not sets. No Clashfinder found for Summerfest 2023. Day numbers count the edition's nine festival days.",
+  "spellings": {
+    "Flyleaf with Lacey Sturm": "Flyleaf With Lacey Sturm"
+  },
+  "stageSpellings": {
+    "US Cellular Connection Stage": "UScellular Connection Stage",
+    "US Cellular Connection State": "UScellular Connection Stage",
+    "Generic Power Stage": "Generac Power Stage",
+    "Miller Lite Oasis State": "Miller Lite Oasis Stage",
+    "Amfam House Stage": "AmFam House Stage",
+    "Am Fam House Stage": "AmFam House Stage",
+    "Sounds Waves Stage": "Sound Waves Stage",
+    "Sound Wave Stage": "Sound Waves Stage",
+    "Johnsonville Summer Ville": "Johnsonville Summerville",
+    "Briggs and Stratton Big Backyard": "Briggs & Stratton Big Backyard",
+    "BMO PAVILION": "BMO Pavilion"
+  },
   "verified": {
-    "billings": 372,
-    "inSourceText": true
+    "billings": 259,
+    "inSourceText": true,
+    "sets": 273
   },
   "stageOrder": [
-    "AMERICAN FAMILY INSURANCE AMPHITHEATER",
-    "BMO PAVILION",
-    "MILLER LITE OASIS STAGE",
-    "GENERAC POWER STAGE",
-    "BRIGGS & STRATTON BIG BACKYARD",
-    "USCELLULAR CONNECTION STAGE",
-    "ULINE WAREHOUSE STAGE",
-    "SOUND WAVES STAGE",
-    "JOHNSONVILLE SUMMERVILLE",
-    "SOUTH PARTY PAVILION",
-    "AMERICAN FAMILY INSURANCE HOUSE"
+    "American Family Insurance Amphitheater",
+    "Uline Warehouse Stage",
+    "Briggs & Stratton Big Backyard",
+    "AmFam House Stage",
+    "Miller Lite Oasis Stage",
+    "Gruber Law Offices Sportszone",
+    "Johnsonville Summerville",
+    "BMO Pavilion",
+    "Generac Power Stage",
+    "Sound Waves Stage",
+    "South Party Pavilion",
+    "Northwestern Mutual Community Park",
+    "UScellular Connection Stage"
   ],
   "dropped": []
 }

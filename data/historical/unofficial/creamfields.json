@@ -158,8 +158,12 @@
     "year": 2023,
     "timezone": "Europe/London",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
+      [
+        "2023-08-24",
+        "Thursday"
+      ],
       [
         "2023-08-25",
         "Friday"

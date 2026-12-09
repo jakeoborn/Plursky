@@ -1,25 +1,27 @@
 {
   "id": "decadence-colorado-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "westword.com",
-    "url": "https://www.westword.com/music/decadence-nye-itchy-o-hallowmass-and-every-new-denver-concert-announcement-17740882/",
-    "title": "Decadence NYE, Itchy-O Hallowmass and Every New Denver Concert Announcement",
-    "publisher": "Denver Westword",
-    "published": "2023-09-07",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/nyedecadenceco2023/",
+    "title": "Decadence NYE CO 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-12-26",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "f4f083db394d718df510b96b63c5895742b1b503f8825ebdaed713bac2b693d9",
-    "bytes": 851
+    "sha256": "b33c1c98c5db4d94c5d2f9a3b7a6d458c95f6c6a54b04365f11aac08464281e3",
+    "bytes": 3384
   },
   "printed": {
-    "days": {
-      "1": "Sat., Dec. 30",
-      "2": "Sun., Dec. 31"
-    }
+    "title": "Decadence NYE CO 2023",
+    "days": [
+      "12/30/23",
+      "12/31/23"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,15 @@
     "evidence": "https://decadencenye.com/wp-content/uploads/2023/12/DD23_SetTimes_Square.jpg",
     "published": ""
   },
-  "note": "The headline lineup by night as announced on 7 September 2023, in Westword's weekly concert-announcement column; later additions and local support acts are not shown. Text saved from the search result's extract of the article.",
+  "note": "27 sets on 2 stages (Mainframe Stage, Motherboard Stage), Sat 30 and Sun 31 Dec (14 + 13), day headings 12/30/23 and 12/31/23, 24-hour times. Edit 2023-12-26, four days before the festival. Only 2023 Decadence Colorado Clashfinder found.",
   "verified": {
-    "billings": 23,
-    "inSourceText": true
+    "billings": 27,
+    "inSourceText": true,
+    "sets": 27
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Mainframe Stage",
+    "Motherboard Stage"
+  ],
   "dropped": []
 }

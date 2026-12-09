@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Santiago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -38,7 +38,7 @@
   },
   {
    "id": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
-   "name": "Perry's Stage by Costanera Center"
+   "name": "Perry’s Stage by Costanera Center"
   },
   {
    "id": "lollapalooza-chile-2023:aldea-verde-stage",
@@ -47,59 +47,11 @@
  ],
  "artists": [
   {
-   "id": "lollapalooza-chile-2023:billie-eilish",
-   "name": "Billie Eilish",
-   "key": "billie-eilish",
+   "id": "lollapalooza-chile-2023:sofia-gabanna",
+   "name": "Sofia Gabanna",
+   "key": "sofia-gabanna",
    "performers": [
-    "billie-eilish"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:kali-uchis",
-   "name": "Kali Uchis",
-   "key": "kali-uchis",
-   "performers": [
-    "kali-uchis"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:mother-mother",
-   "name": "Mother Mother",
-   "key": "mother-mother",
-   "performers": [
-    "mother-mother"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:usted-senalemelo",
-   "name": "Usted Señalemelo",
-   "key": "usted-senalemelo",
-   "performers": [
-    "usted-senalemelo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "sofia-gabanna"
    ]
   },
   {
@@ -108,82 +60,38 @@
    "key": "pailita",
    "performers": [
     "pailita"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:sofia-gabanna",
-   "name": "Sofía Gabanna",
-   "key": "sofia-gabanna",
+   "id": "lollapalooza-chile-2023:usted-senalemelo",
+   "name": "Usted Señálemelo",
+   "key": "usted-senalemelo",
    "performers": [
-    "sofia-gabanna"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "usted-senalemelo"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:lil-nas-x",
-   "name": "Lil Nas X",
-   "key": "lil-nas-x",
+   "id": "lollapalooza-chile-2023:mother-mother",
+   "name": "Mother Mother",
+   "key": "mother-mother",
    "performers": [
-    "lil-nas-x"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "mother-mother"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:conan-gray",
-   "name": "Conan Gray",
-   "key": "conan-gray",
+   "id": "lollapalooza-chile-2023:kali-uchis",
+   "name": "Kali Uchis",
+   "key": "kali-uchis",
    "performers": [
-    "conan-gray"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "kali-uchis"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:mora",
-   "name": "Mora",
-   "key": "mora",
+   "id": "lollapalooza-chile-2023:billie-eilish",
+   "name": "Billie Eilish",
+   "key": "billie-eilish",
    "performers": [
-    "mora"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:conociendo-rusia",
-   "name": "Conociendo Rusia",
-   "key": "conociendo-rusia",
-   "performers": [
-    "conociendo-rusia"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "billie-eilish"
    ]
   },
   {
@@ -192,82 +100,38 @@
    "key": "elsa-y-elmar",
    "performers": [
     "elsa-y-elmar"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:rise-against",
-   "name": "Rise Against",
-   "key": "rise-against",
+   "id": "lollapalooza-chile-2023:conociendo-rusia",
+   "name": "Conociendo Rusia",
+   "key": "conociendo-rusia",
    "performers": [
-    "rise-against"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "conociendo-rusia"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:polo-and-pan",
-   "name": "Polo & Pan",
-   "key": "polo-and-pan",
+   "id": "lollapalooza-chile-2023:mora",
+   "name": "Mora",
+   "key": "mora",
    "performers": [
-    "polo-and-pan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "mora"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:modest-mouse",
-   "name": "Modest Mouse",
-   "key": "modest-mouse",
+   "id": "lollapalooza-chile-2023:conan-gray",
+   "name": "Conan Gray",
+   "key": "conan-gray",
    "performers": [
-    "modest-mouse"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "conan-gray"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:hot-milk",
-   "name": "Hot Milk",
-   "key": "hot-milk",
+   "id": "lollapalooza-chile-2023:lil-nas-x",
+   "name": "Lil Nas X",
+   "key": "lil-nas-x",
    "performers": [
-    "hot-milk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:friolento",
-   "name": "FrioLento",
-   "key": "friolento",
-   "performers": [
-    "friolento"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "lil-nas-x"
    ]
   },
   {
@@ -276,124 +140,46 @@
    "key": "chini-png",
    "performers": [
     "chini-png"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:claptone",
-   "name": "Claptone",
-   "key": "claptone",
+   "id": "lollapalooza-chile-2023:friolento",
+   "name": "Friolento",
+   "key": "friolento",
    "performers": [
-    "claptone"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "friolento"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:gorgon-city",
-   "name": "Gorgon City",
-   "key": "gorgon-city",
+   "id": "lollapalooza-chile-2023:hot-milk",
+   "name": "Hot Milk",
+   "key": "hot-milk",
    "performers": [
-    "gorgon-city"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "hot-milk"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:tokischa",
-   "name": "Tokischa",
-   "key": "tokischa",
+   "id": "lollapalooza-chile-2023:modest-mouse",
+   "name": "Modest Mouse",
+   "key": "modest-mouse",
    "performers": [
-    "tokischa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "modest-mouse"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:ryan-castro",
-   "name": "Ryan Castro",
-   "key": "ryan-castro",
+   "id": "lollapalooza-chile-2023:polo-and-pan",
+   "name": "Polo & Pan",
+   "key": "polo-and-pan",
    "performers": [
-    "ryan-castro"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "polo-and-pan"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:nora-en-pure",
-   "name": "Nora En Pure",
-   "key": "nora-en-pure",
+   "id": "lollapalooza-chile-2023:rise-against",
+   "name": "Rise Against",
+   "key": "rise-against",
    "performers": [
-    "nora-en-pure"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:rojuu",
-   "name": "Rojuu",
-   "key": "rojuu",
-   "performers": [
-    "rojuu"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:dillom",
-   "name": "Dillom",
-   "key": "dillom",
-   "performers": [
-    "dillom"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:shirel",
-   "name": "Shirel",
-   "key": "shirel",
-   "performers": [
-    "shirel"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "rise-against"
    ]
   },
   {
@@ -402,68 +188,70 @@
    "key": "loyaltty",
    "performers": [
     "loyaltty"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:vicente-cifuentes",
-   "name": "Vicente Cifuentes",
-   "key": "vicente-cifuentes",
+   "id": "lollapalooza-chile-2023:shirel",
+   "name": "Shirel",
+   "key": "shirel",
    "performers": [
-    "vicente-cifuentes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "shirel"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:angelo-pierattini",
-   "name": "Angelo Pierattini",
-   "key": "angelo-pierattini",
+   "id": "lollapalooza-chile-2023:dillom",
+   "name": "Dillom",
+   "key": "dillom",
    "performers": [
-    "angelo-pierattini"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "dillom"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:francisco-el-hombre",
-   "name": "Francisco El Hombre",
-   "key": "francisco-el-hombre",
+   "id": "lollapalooza-chile-2023:rojuu",
+   "name": "Rojuu",
+   "key": "rojuu",
    "performers": [
-    "francisco-el-hombre"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "rojuu"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:tom-d-rocka",
-   "name": "Tom D. Rocka",
-   "key": "tom-d-rocka",
+   "id": "lollapalooza-chile-2023:nora-en-pure",
+   "name": "Nora en Pure",
+   "key": "nora-en-pure",
    "performers": [
-    "tom-d-rocka"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "nora-en-pure"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:ryan-castro",
+   "name": "Ryan Castro",
+   "key": "ryan-castro",
+   "performers": [
+    "ryan-castro"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:tokischa",
+   "name": "Tokischa",
+   "key": "tokischa",
+   "performers": [
+    "tokischa"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
    ]
   },
   {
@@ -472,82 +260,38 @@
    "key": "el-cruce",
    "performers": [
     "el-cruce"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:drake",
-   "name": "Drake",
-   "key": "drake",
+   "id": "lollapalooza-chile-2023:tom-d-rocka",
+   "name": "Tom D. Rocka",
+   "key": "tom-d-rocka",
    "performers": [
-    "drake"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "tom-d-rocka"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:tove-lo",
-   "name": "Tove Lo",
-   "key": "tove-lo",
+   "id": "lollapalooza-chile-2023:francisco-el-hombre",
+   "name": "Francisco el Hombre",
+   "key": "francisco-el-hombre",
    "performers": [
-    "tove-lo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "francisco-el-hombre"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:pettinellis",
-   "name": "Pettinellis",
-   "key": "pettinellis",
+   "id": "lollapalooza-chile-2023:angelo-pierattini",
+   "name": "Angelo Pierattini",
+   "key": "angelo-pierattini",
    "performers": [
-    "pettinellis"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "angelo-pierattini"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:young-cister",
-   "name": "Young Cister",
-   "key": "young-cister",
+   "id": "lollapalooza-chile-2023:vicente-cifuentes",
+   "name": "Vicente Cifuentes",
+   "key": "vicente-cifuentes",
    "performers": [
-    "young-cister"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:el-kuelgue",
-   "name": "El Kuelgue",
-   "key": "el-kuelgue",
-   "performers": [
-    "el-kuelgue"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "vicente-cifuentes"
    ]
   },
   {
@@ -556,68 +300,46 @@
    "key": "stailok",
    "performers": [
     "stailok"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:rosalia",
-   "name": "Rosalía",
-   "key": "rosalia",
+   "id": "lollapalooza-chile-2023:el-kuelgue",
+   "name": "El Kuelgue",
+   "key": "el-kuelgue",
    "performers": [
-    "rosalia"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "el-kuelgue"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:aurora",
-   "name": "AURORA",
-   "key": "aurora",
+   "id": "lollapalooza-chile-2023:young-cister",
+   "name": "Young Cister",
+   "key": "young-cister",
    "performers": [
-    "aurora"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "young-cister"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:danny-ocean",
-   "name": "Danny Ocean",
-   "key": "danny-ocean",
+   "id": "lollapalooza-chile-2023:petinellis",
+   "name": "Petinellis",
+   "key": "petinellis",
    "performers": [
-    "danny-ocean"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "petinellis"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:louta",
-   "name": "Louta",
-   "key": "louta",
+   "id": "lollapalooza-chile-2023:tove-lo",
+   "name": "Tove Lo",
+   "key": "tove-lo",
    "performers": [
-    "louta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "tove-lo"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:drake",
+   "name": "Drake",
+   "key": "drake",
+   "performers": [
+    "drake"
    ]
   },
   {
@@ -626,82 +348,38 @@
    "key": "villano-antillano",
    "performers": [
     "villano-antillano"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:cigarettes-after-sex",
-   "name": "Cigarettes After Sex",
-   "key": "cigarettes-after-sex",
+   "id": "lollapalooza-chile-2023:louta",
+   "name": "Louta",
+   "key": "louta",
    "performers": [
-    "cigarettes-after-sex"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "louta"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:the-rose",
-   "name": "The Rose",
-   "key": "the-rose",
+   "id": "lollapalooza-chile-2023:danny-ocean",
+   "name": "Danny Ocean",
+   "key": "danny-ocean",
    "performers": [
-    "the-rose"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "danny-ocean"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:suki-waterhouse",
-   "name": "Suki Waterhouse",
-   "key": "suki-waterhouse",
+   "id": "lollapalooza-chile-2023:aurora",
+   "name": "Aurora",
+   "key": "aurora",
    "performers": [
-    "suki-waterhouse"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "aurora"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:marilina-bertoldi",
-   "name": "Marilina Bertoldi",
-   "key": "marilina-bertoldi",
+   "id": "lollapalooza-chile-2023:rosalia",
+   "name": "Rosalía",
+   "key": "rosalia",
    "performers": [
-    "marilina-bertoldi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:benito-cerati",
-   "name": "Benito Cerati",
-   "key": "benito-cerati",
-   "performers": [
-    "benito-cerati"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "rosalia"
    ]
   },
   {
@@ -710,124 +388,46 @@
    "key": "masquemusica",
    "performers": [
     "masquemusica"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:armin-van-buuren",
-   "name": "Armin van Buuren",
-   "key": "armin-van-buuren",
+   "id": "lollapalooza-chile-2023:benito-cerati",
+   "name": "Benito Cerati",
+   "key": "benito-cerati",
    "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "benito-cerati"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
+   "id": "lollapalooza-chile-2023:marilina-bertoldi",
+   "name": "Marilina Bertoldi",
+   "key": "marilina-bertoldi",
    "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "marilina-bertoldi"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:john-summit",
-   "name": "John Summit",
-   "key": "john-summit",
+   "id": "lollapalooza-chile-2023:suki-waterhouse",
+   "name": "Suki Waterhouse",
+   "key": "suki-waterhouse",
    "performers": [
-    "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "suki-waterhouse"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:cris-mj",
-   "name": "Cris MJ",
-   "key": "cris-mj",
+   "id": "lollapalooza-chile-2023:the-rose",
+   "name": "The Rose",
+   "key": "the-rose",
    "performers": [
-    "cris-mj"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "the-rose"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:young-miko",
-   "name": "Young Miko",
-   "key": "young-miko",
+   "id": "lollapalooza-chile-2023:cigarettes-after-sex",
+   "name": "Cigarettes After Sex",
+   "key": "cigarettes-after-sex",
    "performers": [
-    "young-miko"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:madds",
-   "name": "Madds",
-   "key": "madds",
-   "performers": [
-    "madds"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:melanie-ribbe",
-   "name": "Melanie Ribbe",
-   "key": "melanie-ribbe",
-   "performers": [
-    "melanie-ribbe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:red-bull-batalla",
-   "name": "Red Bull Batalla",
-   "key": "red-bull-batalla",
-   "performers": [
-    "red-bull-batalla"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "cigarettes-after-sex"
    ]
   },
   {
@@ -836,68 +436,70 @@
    "key": "baus",
    "performers": [
     "baus"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:ases-falsos",
-   "name": "Ases Falsos",
-   "key": "ases-falsos",
+   "id": "lollapalooza-chile-2023:red-bull-batalla",
+   "name": "Red Bull Batalla",
+   "key": "red-bull-batalla",
    "performers": [
-    "ases-falsos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "red-bull-batalla"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:benjamin-walker",
-   "name": "Benjamín Walker",
-   "key": "benjamin-walker",
+   "id": "lollapalooza-chile-2023:melanie-ribbe",
+   "name": "Melanie Ribbe",
+   "key": "melanie-ribbe",
    "performers": [
-    "benjamin-walker"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "melanie-ribbe"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:yael-meyer",
-   "name": "Yael Meyer",
-   "key": "yael-meyer",
+   "id": "lollapalooza-chile-2023:madds",
+   "name": "Madds",
+   "key": "madds",
    "performers": [
-    "yael-meyer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "madds"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:clemente",
-   "name": "Clemente",
-   "key": "clemente",
+   "id": "lollapalooza-chile-2023:young-miko",
+   "name": "Young Miko",
+   "key": "young-miko",
    "performers": [
-    "clemente"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "young-miko"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:cris-mj",
+   "name": "Cris MJ",
+   "key": "cris-mj",
+   "performers": [
+    "cris-mj"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
    ]
   },
   {
@@ -906,68 +508,38 @@
    "key": "codigo-abierto",
    "performers": [
     "codigo-abierto"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:twenty-one-pilots",
-   "name": "Twenty One Pilots",
-   "key": "twenty-one-pilots",
+   "id": "lollapalooza-chile-2023:clemente",
+   "name": "Clemente",
+   "key": "clemente",
    "performers": [
-    "twenty-one-pilots"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "clemente"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:the-1975",
-   "name": "The 1975",
-   "key": "the-1975",
+   "id": "lollapalooza-chile-2023:yael-meyer",
+   "name": "Yael Meyer",
+   "key": "yael-meyer",
    "performers": [
-    "the-1975"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "yael-meyer"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:wallows",
-   "name": "Wallows",
-   "key": "wallows",
+   "id": "lollapalooza-chile-2023:benjamin-walker",
+   "name": "Benjamín Walker",
+   "key": "benjamin-walker",
    "performers": [
-    "wallows"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "benjamin-walker"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:alex-anwandter",
-   "name": "Álex Anwandter",
-   "key": "alex-anwandter",
+   "id": "lollapalooza-chile-2023:ases-falsos",
+   "name": "Ases Falsos",
+   "key": "ases-falsos",
    "performers": [
-    "alex-anwandter"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
+    "ases-falsos"
    ]
   },
   {
@@ -976,40 +548,46 @@
    "key": "spiral-vortex",
    "performers": [
     "spiral-vortex"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:costanera-center-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:tame-impala",
-   "name": "Tame Impala",
-   "key": "tame-impala",
+   "id": "lollapalooza-chile-2023:alex-anwandter",
+   "name": "Alex Anwandter",
+   "key": "alex-anwandter",
    "performers": [
-    "tame-impala"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "alex-anwandter"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:jane-s-addiction",
-   "name": "Jane's Addiction",
-   "key": "jane-s-addiction",
+   "id": "lollapalooza-chile-2023:wallows",
+   "name": "Wallows",
+   "key": "wallows",
    "performers": [
-    "jane-s-addiction"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "wallows"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:the-1975",
+   "name": "The 1975",
+   "key": "the-1975",
+   "performers": [
+    "the-1975"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:twenty-one-pilots",
+   "name": "Twenty One Pilots",
+   "key": "twenty-one-pilots",
+   "performers": [
+    "twenty-one-pilots"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:ottto",
+   "name": "OTTTO",
+   "key": "ottto",
+   "performers": [
+    "ottto"
    ]
   },
   {
@@ -1018,96 +596,22 @@
    "key": "yungblud",
    "performers": [
     "yungblud"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:ottto",
-   "name": "Ottto",
-   "key": "ottto",
+   "id": "lollapalooza-chile-2023:jane-s-addiction",
+   "name": "Jane’s Addiction",
+   "key": "jane-s-addiction",
    "performers": [
-    "ottto"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:banco-de-chile-stage"
-    }
+    "jane-s-addiction"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:melanie-martinez",
-   "name": "Melanie Martinez",
-   "key": "melanie-martinez",
+   "id": "lollapalooza-chile-2023:tame-impala",
+   "name": "Tame Impala",
+   "key": "tame-impala",
    "performers": [
-    "melanie-martinez"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:lit-killah",
-   "name": "Lit Killah",
-   "key": "lit-killah",
-   "performers": [
-    "lit-killah"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:sofi-tukker",
-   "name": "Sofi Tukker",
-   "key": "sofi-tukker",
-   "performers": [
-    "sofi-tukker"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:panico",
-   "name": "Pánico",
-   "key": "panico",
-   "performers": [
-    "panico"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:nano-stern",
-   "name": "Nano Stern",
-   "key": "nano-stern",
-   "performers": [
-    "nano-stern"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
+    "tame-impala"
    ]
   },
   {
@@ -1116,110 +620,54 @@
    "key": "plumas",
    "performers": [
     "plumas"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:axe-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:jamie-xx",
-   "name": "Jamie xx",
-   "key": "jamie-xx",
+   "id": "lollapalooza-chile-2023:nano-stern",
+   "name": "Nano Stern",
+   "key": "nano-stern",
    "performers": [
-    "jamie-xx"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "nano-stern"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:purple-disco-machine",
-   "name": "Purple Disco Machine",
-   "key": "purple-disco-machine",
+   "id": "lollapalooza-chile-2023:panico",
+   "name": "Pánico",
+   "key": "panico",
    "performers": [
-    "purple-disco-machine"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "panico"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:fred-again",
-   "name": "Fred Again.",
-   "key": "fred-again",
+   "id": "lollapalooza-chile-2023:sofi-tukker",
+   "name": "Sofi Tukker",
+   "key": "sofi-tukker",
    "performers": [
-    "fred-again"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "sofi-tukker"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:alvaro-diaz",
-   "name": "Álvaro Díaz",
-   "key": "alvaro-diaz",
+   "id": "lollapalooza-chile-2023:lit-killah",
+   "name": "Lit Killah",
+   "key": "lit-killah",
    "performers": [
-    "alvaro-diaz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "lit-killah"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:ysy-a",
-   "name": "YSY A",
-   "key": "ysy-a",
+   "id": "lollapalooza-chile-2023:melanie-martinez",
+   "name": "Melanie Martínez",
+   "key": "melanie-martinez",
    "performers": [
-    "ysy-a"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "melanie-martinez"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:dt-bilardo",
-   "name": "DT.Bilardo",
-   "key": "dt-bilardo",
+   "id": "lollapalooza-chile-2023:rvyo",
+   "name": "Rvyo",
+   "key": "rvyo",
    "performers": [
-    "dt-bilardo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2023:king-savagge",
-   "name": "King Savagge",
-   "key": "king-savagge",
-   "performers": [
-    "king-savagge"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "rvyo"
    ]
   },
   {
@@ -1228,82 +676,62 @@
    "key": "pablito-pesadilla",
    "performers": [
     "pablito-pesadilla"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:rvyo",
-   "name": "RVYO",
-   "key": "rvyo",
+   "id": "lollapalooza-chile-2023:king-savagge",
+   "name": "King Savagge",
+   "key": "king-savagge",
    "performers": [
-    "rvyo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center"
-    }
+    "king-savagge"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:alain-johannes-trio",
-   "name": "Alain Johannes Trío",
-   "key": "alain-johannes-trio",
+   "id": "lollapalooza-chile-2023:dt-bilardo",
+   "name": "DT. Bilardo",
+   "key": "dt-bilardo",
    "performers": [
-    "alain-johannes-trio"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "dt-bilardo"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:gufi",
-   "name": "Gufi",
-   "key": "gufi",
+   "id": "lollapalooza-chile-2023:ysy-a",
+   "name": "YSY A",
+   "key": "ysy-a",
    "performers": [
-    "gufi"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "ysy-a"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:malamen",
-   "name": "Malamen",
-   "key": "malamen",
+   "id": "lollapalooza-chile-2023:alvaro-diaz",
+   "name": "Álvaro Díaz",
+   "key": "alvaro-diaz",
    "performers": [
-    "malamen"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "alvaro-diaz"
    ]
   },
   {
-   "id": "lollapalooza-chile-2023:alectrofobia",
-   "name": "Alectrofobia",
-   "key": "alectrofobia",
+   "id": "lollapalooza-chile-2023:fred-again",
+   "name": "Fred Again..",
+   "key": "fred-again",
    "performers": [
-    "alectrofobia"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+    "fred-again"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:purple-disco-machine",
+   "name": "Purple Disco Machine",
+   "key": "purple-disco-machine",
+   "performers": [
+    "purple-disco-machine"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:jamie-xx",
+   "name": "Jamie XX",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
    ]
   },
   {
@@ -1312,38 +740,793 @@
    "key": "samsara",
    "performers": [
     "samsara"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2023:aldea-verde-stage"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:alectrofobia",
+   "name": "Alectrofobia",
+   "key": "alectrofobia",
+   "performers": [
+    "alectrofobia"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:malamen",
+   "name": "Malamen",
+   "key": "malamen",
+   "performers": [
+    "malamen"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:gufi",
+   "name": "Gufi",
+   "key": "gufi",
+   "performers": [
+    "gufi"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2023:alain-johannes-trio",
+   "name": "Alain Johannes Trío",
+   "key": "alain-johannes-trio",
+   "performers": [
+    "alain-johannes-trio"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-chile-2023:d1:costanera-center-stage:1300:sofia-gabanna",
+   "artistId": "lollapalooza-chile-2023:sofia-gabanna",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:costanera-center-stage:1415:pailita",
+   "artistId": "lollapalooza-chile-2023:pailita",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:costanera-center-stage:1545:usted-senalemelo",
+   "artistId": "lollapalooza-chile-2023:usted-senalemelo",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:costanera-center-stage:1730:mother-mother",
+   "artistId": "lollapalooza-chile-2023:mother-mother",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:costanera-center-stage:1930:kali-uchis",
+   "artistId": "lollapalooza-chile-2023:kali-uchis",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:costanera-center-stage:2130:billie-eilish",
+   "artistId": "lollapalooza-chile-2023:billie-eilish",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:banco-de-chile-stage:1330:elsa-y-elmar",
+   "artistId": "lollapalooza-chile-2023:elsa-y-elmar",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:banco-de-chile-stage:1500:conociendo-rusia",
+   "artistId": "lollapalooza-chile-2023:conociendo-rusia",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:banco-de-chile-stage:1630:mora",
+   "artistId": "lollapalooza-chile-2023:mora",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:banco-de-chile-stage:1830:conan-gray",
+   "artistId": "lollapalooza-chile-2023:conan-gray",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:banco-de-chile-stage:2030:lil-nas-x",
+   "artistId": "lollapalooza-chile-2023:lil-nas-x",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:axe-stage:1300:chini-png",
+   "artistId": "lollapalooza-chile-2023:chini-png",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:axe-stage:1430:friolento",
+   "artistId": "lollapalooza-chile-2023:friolento",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:axe-stage:1600:hot-milk",
+   "artistId": "lollapalooza-chile-2023:hot-milk",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:axe-stage:1745:modest-mouse",
+   "artistId": "lollapalooza-chile-2023:modest-mouse",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:axe-stage:1930:polo-and-pan",
+   "artistId": "lollapalooza-chile-2023:polo-and-pan",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:axe-stage:2130:rise-against",
+   "artistId": "lollapalooza-chile-2023:rise-against",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:1315:loyaltty",
+   "artistId": "lollapalooza-chile-2023:loyaltty",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:1400:shirel",
+   "artistId": "lollapalooza-chile-2023:shirel",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "14:00",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:1445:dillom",
+   "artistId": "lollapalooza-chile-2023:dillom",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:1545:rojuu",
+   "artistId": "lollapalooza-chile-2023:rojuu",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:1645:nora-en-pure",
+   "artistId": "lollapalooza-chile-2023:nora-en-pure",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:1745:ryan-castro",
+   "artistId": "lollapalooza-chile-2023:ryan-castro",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:1900:tokischa",
+   "artistId": "lollapalooza-chile-2023:tokischa",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:2015:gorgon-city",
+   "artistId": "lollapalooza-chile-2023:gorgon-city",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:2145:claptone",
+   "artistId": "lollapalooza-chile-2023:claptone",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:aldea-verde-stage:1330:el-cruce",
+   "artistId": "lollapalooza-chile-2023:el-cruce",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:aldea-verde-stage:1500:tom-d-rocka",
+   "artistId": "lollapalooza-chile-2023:tom-d-rocka",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:aldea-verde-stage:1630:francisco-el-hombre",
+   "artistId": "lollapalooza-chile-2023:francisco-el-hombre",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:aldea-verde-stage:1800:angelo-pierattini",
+   "artistId": "lollapalooza-chile-2023:angelo-pierattini",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d1:aldea-verde-stage:1915:vicente-cifuentes",
+   "artistId": "lollapalooza-chile-2023:vicente-cifuentes",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:costanera-center-stage:1245:stailok",
+   "artistId": "lollapalooza-chile-2023:stailok",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:costanera-center-stage:1400:el-kuelgue",
+   "artistId": "lollapalooza-chile-2023:el-kuelgue",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:costanera-center-stage:1530:young-cister",
+   "artistId": "lollapalooza-chile-2023:young-cister",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:costanera-center-stage:1715:petinellis",
+   "artistId": "lollapalooza-chile-2023:petinellis",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:costanera-center-stage:1915:tove-lo",
+   "artistId": "lollapalooza-chile-2023:tove-lo",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:costanera-center-stage:2130:drake",
+   "artistId": "lollapalooza-chile-2023:drake",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:banco-de-chile-stage:1315:villano-antillano",
+   "artistId": "lollapalooza-chile-2023:villano-antillano",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:banco-de-chile-stage:1445:louta",
+   "artistId": "lollapalooza-chile-2023:louta",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:banco-de-chile-stage:1615:danny-ocean",
+   "artistId": "lollapalooza-chile-2023:danny-ocean",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:banco-de-chile-stage:1815:aurora",
+   "artistId": "lollapalooza-chile-2023:aurora",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:banco-de-chile-stage:2015:rosalia",
+   "artistId": "lollapalooza-chile-2023:rosalia",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:axe-stage:1245:masquemusica",
+   "artistId": "lollapalooza-chile-2023:masquemusica",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:axe-stage:1400:benito-cerati",
+   "artistId": "lollapalooza-chile-2023:benito-cerati",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:axe-stage:1530:marilina-bertoldi",
+   "artistId": "lollapalooza-chile-2023:marilina-bertoldi",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:axe-stage:1715:suki-waterhouse",
+   "artistId": "lollapalooza-chile-2023:suki-waterhouse",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:axe-stage:1915:the-rose",
+   "artistId": "lollapalooza-chile-2023:the-rose",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:axe-stage:2130:cigarettes-after-sex",
+   "artistId": "lollapalooza-chile-2023:cigarettes-after-sex",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:1300:baus",
+   "artistId": "lollapalooza-chile-2023:baus",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:1400:red-bull-batalla",
+   "artistId": "lollapalooza-chile-2023:red-bull-batalla",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:1500:melanie-ribbe",
+   "artistId": "lollapalooza-chile-2023:melanie-ribbe",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:1600:madds",
+   "artistId": "lollapalooza-chile-2023:madds",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:1710:young-miko",
+   "artistId": "lollapalooza-chile-2023:young-miko",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "17:10",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:1800:cris-mj",
+   "artistId": "lollapalooza-chile-2023:cris-mj",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:1915:john-summit",
+   "artistId": "lollapalooza-chile-2023:john-summit",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:2030:alison-wonderland",
+   "artistId": "lollapalooza-chile-2023:alison-wonderland",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:2145:armin-van-buuren",
+   "artistId": "lollapalooza-chile-2023:armin-van-buuren",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:aldea-verde-stage:1345:codigo-abierto",
+   "artistId": "lollapalooza-chile-2023:codigo-abierto",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:aldea-verde-stage:1515:clemente",
+   "artistId": "lollapalooza-chile-2023:clemente",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:aldea-verde-stage:1645:yael-meyer",
+   "artistId": "lollapalooza-chile-2023:yael-meyer",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:aldea-verde-stage:1815:benjamin-walker",
+   "artistId": "lollapalooza-chile-2023:benjamin-walker",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d2:aldea-verde-stage:1945:ases-falsos",
+   "artistId": "lollapalooza-chile-2023:ases-falsos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:costanera-center-stage:1345:spiral-vortex",
+   "artistId": "lollapalooza-chile-2023:spiral-vortex",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:costanera-center-stage:1515:alex-anwandter",
+   "artistId": "lollapalooza-chile-2023:alex-anwandter",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:costanera-center-stage:1700:wallows",
+   "artistId": "lollapalooza-chile-2023:wallows",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:costanera-center-stage:1900:the-1975",
+   "artistId": "lollapalooza-chile-2023:the-1975",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:costanera-center-stage:2130:twenty-one-pilots",
+   "artistId": "lollapalooza-chile-2023:twenty-one-pilots",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:costanera-center-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:banco-de-chile-stage:1430:ottto",
+   "artistId": "lollapalooza-chile-2023:ottto",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:banco-de-chile-stage:1600:yungblud",
+   "artistId": "lollapalooza-chile-2023:yungblud",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:banco-de-chile-stage:1800:jane-s-addiction",
+   "artistId": "lollapalooza-chile-2023:jane-s-addiction",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:banco-de-chile-stage:2000:tame-impala",
+   "artistId": "lollapalooza-chile-2023:tame-impala",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:banco-de-chile-stage",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:axe-stage:1345:plumas",
+   "artistId": "lollapalooza-chile-2023:plumas",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:axe-stage:1515:nano-stern",
+   "artistId": "lollapalooza-chile-2023:nano-stern",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:axe-stage:1645:panico",
+   "artistId": "lollapalooza-chile-2023:panico",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:axe-stage:1830:sofi-tukker",
+   "artistId": "lollapalooza-chile-2023:sofi-tukker",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:axe-stage:2015:lit-killah",
+   "artistId": "lollapalooza-chile-2023:lit-killah",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:axe-stage:2200:melanie-martinez",
+   "artistId": "lollapalooza-chile-2023:melanie-martinez",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:axe-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:1300:rvyo",
+   "artistId": "lollapalooza-chile-2023:rvyo",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:1345:pablito-pesadilla",
+   "artistId": "lollapalooza-chile-2023:pablito-pesadilla",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "13:45",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:1430:king-savagge",
+   "artistId": "lollapalooza-chile-2023:king-savagge",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:1530:dt-bilardo",
+   "artistId": "lollapalooza-chile-2023:dt-bilardo",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:1630:ysy-a",
+   "artistId": "lollapalooza-chile-2023:ysy-a",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:1745:alvaro-diaz",
+   "artistId": "lollapalooza-chile-2023:alvaro-diaz",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:1900:fred-again",
+   "artistId": "lollapalooza-chile-2023:fred-again",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:2015:purple-disco-machine",
+   "artistId": "lollapalooza-chile-2023:purple-disco-machine",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:2145:jamie-xx",
+   "artistId": "lollapalooza-chile-2023:jamie-xx",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:perry-s-stage-by-costanera-center",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:aldea-verde-stage:1330:samsara",
+   "artistId": "lollapalooza-chile-2023:samsara",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:aldea-verde-stage:1500:alectrofobia",
+   "artistId": "lollapalooza-chile-2023:alectrofobia",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:aldea-verde-stage:1630:malamen",
+   "artistId": "lollapalooza-chile-2023:malamen",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:aldea-verde-stage:1800:gufi",
+   "artistId": "lollapalooza-chile-2023:gufi",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2023:d3:aldea-verde-stage:1930:alain-johannes-trio",
+   "artistId": "lollapalooza-chile-2023:alain-johannes-trio",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2023:aldea-verde-stage",
+   "start": "19:30",
+   "end": "20:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "wikipedia",
-   "site": "es.wikipedia.org",
-   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2023",
-   "title": "Lollapalooza Chile 2023",
-   "publisher": "Wikipedia (Spanish)",
-   "published": "2026-07-29",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "press",
+   "site": "latercera.com",
+   "url": "https://www.latercera.com/servicios/noticia/lollapalooza-chile-2023-estos-son-los-artistas-y-horarios-por-dia/5RSH2PEYJ5EVZPTKEFEYED3SFI/",
+   "title": "Lollapalooza Chile 2023: estos son los artistas y horarios por día - La Tercera",
+   "publisher": "La Tercera",
+   "published": "2023-03-09",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "5d63538b789b8c9f8a5449a04aec88104a74b35c7b9903c86282e722f7125030",
-   "bytes": 4183
+   "sha256": "53d862949bc2dbd063ab2b1809be5068c88f82f36d5b49acbc6ce81c395a21e3",
+   "bytes": 42794
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2023",
-    "fetchedAt": "2026-12-02",
-    "sha256": "5d63538b789b8c9f8a5449a04aec88104a74b35c7b9903c86282e722f7125030"
+    "page": "schedule",
+    "url": "https://www.latercera.com/servicios/noticia/lollapalooza-chile-2023-estos-son-los-artistas-y-horarios-por-dia/5RSH2PEYJ5EVZPTKEFEYED3SFI/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "53d862949bc2dbd063ab2b1809be5068c88f82f36d5b49acbc6ce81c395a21e3"
    }
   ]
  }

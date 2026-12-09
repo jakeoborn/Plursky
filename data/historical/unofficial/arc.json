@@ -49,7 +49,7 @@
     "year": 2023,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-09-01",
@@ -63,7 +63,18 @@
         "2023-09-03",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "sets": [
+        {
+          "day": 1,
+          "stage": "The Grid",
+          "start": "00:00",
+          "billing": "Schak",
+          "why": "Printed as 00:00 - 00:00, a placeholder with no length, so its time cannot be read."
+        }
+      ]
+    }
   },
   "arc-2022": {
     "festivalId": "arc",

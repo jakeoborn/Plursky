@@ -1,26 +1,28 @@
 {
   "id": "arc-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "5mag.net",
-    "url": "https://5mag.net/calendar/festivals/arc-music-festival-2023-daily-lineups-set-times/",
-    "title": "Daily Lineups & Set Times for ARC Music Festival 2023",
-    "publisher": "5 Magazine",
-    "published": "2023-07-26",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/arcmusicfest23/",
+    "title": "Arc Music Festival 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-08-31",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "5c56252c25e5d5062103f77d851a652105708da001bc17ea5026bead9bfe99b1",
-    "bytes": 2335
+    "sha256": "fdbfdc12342ca884821185546e52cba4a1c5ef36c3940e323d91e8ea8db8b47a",
+    "bytes": 5027
   },
   "printed": {
-    "days": {
-      "1": "Friday September 1 2023",
-      "2": "Saturday September 2 2023",
-      "3": "Sunday September 3 2023"
-    }
+    "title": "Arc Music Festival 2023",
+    "days": [
+      "Friday 1st September",
+      "Saturday 2nd September",
+      "Sunday 3rd September"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,16 +33,27 @@
     "evidence": "https://web.archive.org/web/20230714000256/https://arcmusicfestival.com/wp-content/uploads/2023/06/ARC_2023_SETTIMES_1080x1920.jpeg",
     "published": "2023-07-14"
   },
-  "note": "The daily lineups by stage as published on 26 July 2023; set times are not used, slots printed as TBA are left out, and later changes are not shown.",
+  "note": "68 sets on 4 stages (The Grid, Expansions, Elrow, Area 909), Fri 1 - Sun 3 Sep (23/21/24). Edit 2023-08-31, the day before the festival. One placeholder row: The Grid, Friday, \"00:00 - 00:00Schak\" (zero length; the other version lists Schak on Saturday) - treat as unreliable. Other version seen: https://clashfinder.com/m/arcmusicfestival2023/ (49 sets on 3 stages, no Area 909, edit 2023-06-20) - older and less complete.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "The Grid",
+      "start": "00:00",
+      "end": "00:00",
+      "billing": "Schak",
+      "why": "Printed as 00:00 - 00:00, a placeholder with no length, so its time cannot be read."
+    }
+  ],
   "verified": {
-    "billings": 64,
-    "inSourceText": true
+    "billings": 66,
+    "inSourceText": true,
+    "sets": 67
   },
   "stageOrder": [
     "The Grid",
-    "elrow",
     "Expansions",
-    "The ARC Car"
+    "Elrow",
+    "Area 909"
   ],
   "dropped": []
 }

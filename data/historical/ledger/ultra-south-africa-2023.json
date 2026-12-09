@@ -1,23 +1,22 @@
 {
   "id": "ultra-south-africa-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "news24.com",
-    "url": "https://www.news24.com/life/arts-and-entertainment/music/grammy-winner-zakes-bantwini-joins-ultra-sa-line-up-20230216-2",
-    "title": "Grammy-winner Zakes Bantwini joins Ultra SA line-up",
-    "publisher": "News24",
-    "published": "2023-02-16",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festtimetable.com",
+    "url": "https://festtimetable.com/en-GB/events/ultra-southafrica-johannesburg-2023/day-1",
+    "title": "Ultra South Africa 2023‧Johannesburg｜Day 1 Timetable－Sat, 11 Mar",
+    "publisher": "FestTimetable (festtimetable.com listing)",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "86fdaf0f2bea34161eb3b32a7ae63b34d64009e017ca3c7297d7d7dcddfff699",
-    "bytes": 3571
+    "sha256": "a0c2107cb427beff2e657d32d487cc24bdfc7e74406e0798aead2f91f05e1ebf",
+    "bytes": 17059
   },
   "printed": {
     "days": {
-      "1": "11 March 2023"
+      "1": "Sat, 11 Mar"
     }
   },
   "datesFrom": {
@@ -29,16 +28,17 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Ultra_South_Africa&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-08T14:56:45Z rev 1384498643"
   },
-  "note": "The complete Johannesburg lineup by stage as printed on 16 February 2023 (the Cape Town list is left out); later changes are not shown. Karyendasoul is billed on two stages.",
+  "note": "Johannesburg edition, Sat 11 Mar 2023 (the date on record); any Cape Town show is a separate FestTimetable event and is not included. No 2023 Ultra South Africa Clashfinder exists in the full Clashfinder list. 43 sets on 4 stages (ULTRA MAIN STAGE, RESISTANCE, SMIRNOFF STORM ROOM, CLUBHOUSE), stage names kept in the capitals the page prints. After-midnight sets printed with a 'Mar 12' prefix (e.g. Timmy Trumpet 00:45-02:00, DBN GOGO, VIMO, CINIMIN) keep day 1. 'MSAKIELECTRONIC SET' is copied as printed (Msaki, electronic set).",
   "verified": {
-    "billings": 40,
-    "inSourceText": true
+    "billings": 43,
+    "inSourceText": true,
+    "sets": 43
   },
   "stageOrder": [
-    "Main Stage",
-    "Resistance",
-    "Smirnoff Storm Room",
-    "Clubhouse Stage"
+    "ULTRA MAIN STAGE",
+    "RESISTANCE",
+    "SMIRNOFF STORM ROOM",
+    "CLUBHOUSE"
   ],
   "dropped": []
 }

@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -29,46 +29,34 @@
    "name": "The Grid"
   },
   {
-   "id": "arc-2023:elrow",
-   "name": "elrow"
-  },
-  {
    "id": "arc-2023:expansions",
    "name": "Expansions"
   },
   {
-   "id": "arc-2023:the-arc-car",
-   "name": "The ARC Car"
+   "id": "arc-2023:elrow",
+   "name": "Elrow"
+  },
+  {
+   "id": "arc-2023:area-909",
+   "name": "Area 909"
   }
  ],
  "artists": [
   {
    "id": "arc-2023:portals-and-parachutes",
-   "name": "Portals & Parachutes",
+   "name": "Portals and Parachutes",
    "key": "portals-and-parachutes",
    "performers": [
     "portals-and-parachutes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
-   "id": "arc-2023:cristoph-b2b-franky-wah",
-   "name": "Cristoph b2b Franky Wah",
-   "key": "cristoph-b2b-franky-wah",
+   "id": "arc-2023:christoph-b2b-franky-wah",
+   "name": "Christoph b2b Franky Wah",
+   "key": "christoph-b2b-franky-wah",
    "performers": [
-    "cristoph",
+    "christoph",
     "franky-wah"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -77,12 +65,6 @@
    "key": "tinlicker",
    "performers": [
     "tinlicker"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -91,12 +73,6 @@
    "key": "adam-beyer",
    "performers": [
     "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -105,116 +81,14 @@
    "key": "boris-brejcha",
    "performers": [
     "boris-brejcha"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
    "id": "arc-2023:eric-prydz-presents-holo",
-   "name": "Eric Prydz presents HOLO",
+   "name": "Eric Prydz Presents Holo",
    "key": "eric-prydz-presents-holo",
    "performers": [
     "eric-prydz-presents-holo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-grid"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:eskuche",
-   "name": "Eskuche",
-   "key": "eskuche",
-   "performers": [
-    "eskuche"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:elrow"
-    },
-    {
-     "day": 2,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:colette-b2b-dj-heather",
-   "name": "Colette b2b DJ Heather",
-   "key": "colette-b2b-dj-heather",
-   "performers": [
-    "colette",
-    "dj-heather"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:sam-divine",
-   "name": "Sam Divine",
-   "key": "sam-divine",
-   "performers": [
-    "sam-divine"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:james-hype",
-   "name": "James Hype",
-   "key": "james-hype",
-   "performers": [
-    "james-hype"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:walker-and-royce",
-   "name": "Walker & Royce",
-   "key": "walker-and-royce",
-   "performers": [
-    "walker-and-royce"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:cassy-b2b-toni-varga",
-   "name": "Cassy b2b Toni Varga",
-   "key": "cassy-b2b-toni-varga",
-   "performers": [
-    "cassy",
-    "toni-varga"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:elrow"
-    }
    ]
   },
   {
@@ -224,12 +98,6 @@
    "performers": [
     "hiroko-yamamura",
     "dj-minx"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:expansions"
-    }
    ]
   },
   {
@@ -239,12 +107,6 @@
    "performers": [
     "mall-grab",
     "kettama"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:expansions"
-    }
    ]
   },
   {
@@ -253,12 +115,6 @@
    "key": "anfisa-letyago",
    "performers": [
     "anfisa-letyago"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:expansions"
-    }
    ]
   },
   {
@@ -267,12 +123,6 @@
    "key": "boys-noize",
    "performers": [
     "boys-noize"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:expansions"
-    }
    ]
   },
   {
@@ -281,12 +131,56 @@
    "key": "nina-kraviz",
    "performers": [
     "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:expansions"
-    }
+   ]
+  },
+  {
+   "id": "arc-2023:eskuche",
+   "name": "Eskuche",
+   "key": "eskuche",
+   "performers": [
+    "eskuche"
+   ]
+  },
+  {
+   "id": "arc-2023:colette-b2b-dj-heather",
+   "name": "Colette b2b DJ Heather",
+   "key": "colette-b2b-dj-heather",
+   "performers": [
+    "colette",
+    "dj-heather"
+   ]
+  },
+  {
+   "id": "arc-2023:sam-divine",
+   "name": "Sam Divine",
+   "key": "sam-divine",
+   "performers": [
+    "sam-divine"
+   ]
+  },
+  {
+   "id": "arc-2023:jame-hype",
+   "name": "Jame Hype",
+   "key": "jame-hype",
+   "performers": [
+    "jame-hype"
+   ]
+  },
+  {
+   "id": "arc-2023:walker-and-royce",
+   "name": "Walker and Royce",
+   "key": "walker-and-royce",
+   "performers": [
+    "walker-and-royce"
+   ]
+  },
+  {
+   "id": "arc-2023:cassy-b2b-toni-varga",
+   "name": "Cassy b2b Toni Varga",
+   "key": "cassy-b2b-toni-varga",
+   "performers": [
+    "cassy",
+    "toni-varga"
    ]
   },
   {
@@ -295,12 +189,6 @@
    "key": "akki",
    "performers": [
     "akki"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
@@ -309,12 +197,6 @@
    "key": "nuran",
    "performers": [
     "nuran"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
@@ -323,12 +205,6 @@
    "key": "tara-brooks",
    "performers": [
     "tara-brooks"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
@@ -337,12 +213,6 @@
    "key": "iglesias",
    "performers": [
     "iglesias"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
@@ -351,12 +221,6 @@
    "key": "dalton-taylor",
    "performers": [
     "dalton-taylor"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
@@ -365,26 +229,6 @@
    "key": "inphinity",
    "performers": [
     "inphinity"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-grid"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:schak",
-   "name": "Schak",
-   "key": "schak",
-   "performers": [
-    "schak"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -393,12 +237,6 @@
    "key": "eli-brown",
    "performers": [
     "eli-brown"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -407,12 +245,6 @@
    "key": "patrick-topping",
    "performers": [
     "patrick-topping"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -421,12 +253,6 @@
    "key": "fatboy-slim",
    "performers": [
     "fatboy-slim"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -435,12 +261,49 @@
    "key": "john-summit",
    "performers": [
     "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-grid"
-    }
+   ]
+  },
+  {
+   "id": "arc-2023:dj-lady-d",
+   "name": "DJ Lady D",
+   "key": "dj-lady-d",
+   "performers": [
+    "dj-lady-d"
+   ]
+  },
+  {
+   "id": "arc-2023:moodyman-b2b-carl-craig",
+   "name": "Moodyman b2b Carl Craig",
+   "key": "moodyman-b2b-carl-craig",
+   "performers": [
+    "moodyman",
+    "carl-craig"
+   ]
+  },
+  {
+   "id": "arc-2023:the-blessed-madonna",
+   "name": "The Blessed Madonna",
+   "key": "the-blessed-madonna",
+   "performers": [
+    "the-blessed-madonna"
+   ]
+  },
+  {
+   "id": "arc-2023:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ]
+  },
+  {
+   "id": "arc-2023:fischer-b2b-loco-dice-b2b-nic-fancuilli",
+   "name": "Fischer b2b Loco Dice b2b Nic Fancuilli",
+   "key": "fischer-b2b-loco-dice-b2b-nic-fancuilli",
+   "performers": [
+    "fischer",
+    "loco-dice",
+    "nic-fancuilli"
    ]
   },
   {
@@ -449,12 +312,6 @@
    "key": "xovi",
    "performers": [
     "xovi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:elrow"
-    }
    ]
   },
   {
@@ -463,12 +320,6 @@
    "key": "dombresky",
    "performers": [
     "dombresky"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:elrow"
-    }
    ]
   },
   {
@@ -477,12 +328,6 @@
    "key": "toni-varga",
    "performers": [
     "toni-varga"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:elrow"
-    }
    ]
   },
   {
@@ -492,12 +337,6 @@
    "performers": [
     "lee-foss",
     "gene-farris"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:elrow"
-    }
    ]
   },
   {
@@ -507,100 +346,15 @@
    "performers": [
     "ilario-alicante",
     "dennis-cruz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:elrow"
-    }
    ]
   },
   {
-   "id": "arc-2023:dj-lady-d",
-   "name": "DJ Lady D",
-   "key": "dj-lady-d",
+   "id": "arc-2023:jeliah-b2b-eliana",
+   "name": "Jeliah b2b Eliana",
+   "key": "jeliah-b2b-eliana",
    "performers": [
-    "dj-lady-d"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:expansions"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:moodymann-b2b-carl-craig",
-   "name": "Moodymann b2b Carl Craig",
-   "key": "moodymann-b2b-carl-craig",
-   "performers": [
-    "moodymann",
-    "carl-craig"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:expansions"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:the-blessed-madonna",
-   "name": "The Blessed Madonna",
-   "key": "the-blessed-madonna",
-   "performers": [
-    "the-blessed-madonna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:expansions"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
-   "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:expansions"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:fisher-b2b-loco-dice-b2b-nic-fanciulli",
-   "name": "Fisher b2b Loco Dice b2b Nic Fanciulli",
-   "key": "fisher-b2b-loco-dice-b2b-nic-fanciulli",
-   "performers": [
-    "fisher",
-    "loco-dice",
-    "nic-fanciulli"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:expansions"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:jeilah-b2b-eliana",
-   "name": "Jeilah b2b Eliana",
-   "key": "jeilah-b2b-eliana",
-   "performers": [
-    "jeilah",
+    "jeliah",
     "eliana"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
@@ -610,26 +364,14 @@
    "performers": [
     "mike-dunn",
     "terry-hunter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
-   "id": "arc-2023:phuture-live",
-   "name": "Phuture Live",
-   "key": "phuture-live",
+   "id": "arc-2023:phuture",
+   "name": "Phuture",
+   "key": "phuture",
    "performers": [
-    "phuture-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-arc-car"
-    }
+    "phuture"
    ]
   },
   {
@@ -638,26 +380,22 @@
    "key": "shimza",
    "performers": [
     "shimza"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "arc-2023:the-arc-car"
-    }
+   ]
+  },
+  {
+   "id": "arc-2023:shaun-j-wright",
+   "name": "Shaun J Wright",
+   "key": "shaun-j-wright",
+   "performers": [
+    "shaun-j-wright"
    ]
   },
   {
    "id": "arc-2023:hotpretty",
-   "name": "HOTPRETTY",
+   "name": "Hotpretty",
    "key": "hotpretty",
    "performers": [
     "hotpretty"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -666,26 +404,14 @@
    "key": "miss-monique",
    "performers": [
     "miss-monique"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
    "id": "arc-2023:kevin-de-vries",
-   "name": "Kevin De Vries",
+   "name": "Kevin de Vries",
    "key": "kevin-de-vries",
    "performers": [
     "kevin-de-vries"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -695,12 +421,6 @@
    "performers": [
     "ame",
     "dixon"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -709,12 +429,6 @@
    "key": "peggy-gou",
    "performers": [
     "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
@@ -723,97 +437,14 @@
    "key": "tale-of-us",
    "performers": [
     "tale-of-us"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-grid"
-    }
    ]
   },
   {
-   "id": "arc-2023:kevin-knapp",
-   "name": "Kevin Knapp",
-   "key": "kevin-knapp",
+   "id": "arc-2023:cole-knight",
+   "name": "Cole Knight",
+   "key": "cole-knight",
    "performers": [
-    "kevin-knapp"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:fleur-shore",
-   "name": "Fleur Shore",
-   "key": "fleur-shore",
-   "performers": [
-    "fleur-shore"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:kyle-walker",
-   "name": "Kyle Walker",
-   "key": "kyle-walker",
-   "performers": [
-    "kyle-walker"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:toni-varga-b2b-eskuche",
-   "name": "Toni Varga b2b Eskuche",
-   "key": "toni-varga-b2b-eskuche",
-   "performers": [
-    "toni-varga",
-    "eskuche"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:wade",
-   "name": "Wade",
-   "key": "wade",
-   "performers": [
-    "wade"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:elrow"
-    }
-   ]
-  },
-  {
-   "id": "arc-2023:vintage-culture",
-   "name": "Vintage Culture",
-   "key": "vintage-culture",
-   "performers": [
-    "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:elrow"
-    }
+    "cole-knight"
    ]
   },
   {
@@ -822,12 +453,6 @@
    "key": "themba",
    "performers": [
     "themba"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:expansions"
-    }
    ]
   },
   {
@@ -837,12 +462,6 @@
    "performers": [
     "carlita",
     "chloe-caillet"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:expansions"
-    }
    ]
   },
   {
@@ -851,12 +470,6 @@
    "key": "derrick-carter",
    "performers": [
     "derrick-carter"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:expansions"
-    }
    ]
   },
   {
@@ -865,12 +478,6 @@
    "key": "mochakk",
    "performers": [
     "mochakk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:expansions"
-    }
    ]
   },
   {
@@ -879,12 +486,63 @@
    "key": "black-coffee",
    "performers": [
     "black-coffee"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:expansions"
-    }
+   ]
+  },
+  {
+   "id": "arc-2023:kevin-knapp",
+   "name": "Kevin Knapp",
+   "key": "kevin-knapp",
+   "performers": [
+    "kevin-knapp"
+   ]
+  },
+  {
+   "id": "arc-2023:fleur-shore",
+   "name": "Fleur Shore",
+   "key": "fleur-shore",
+   "performers": [
+    "fleur-shore"
+   ]
+  },
+  {
+   "id": "arc-2023:kyle-walker",
+   "name": "Kyle Walker",
+   "key": "kyle-walker",
+   "performers": [
+    "kyle-walker"
+   ]
+  },
+  {
+   "id": "arc-2023:tony-varga-b2b-eskuche",
+   "name": "Tony Varga b2b Eskuche",
+   "key": "tony-varga-b2b-eskuche",
+   "performers": [
+    "tony-varga",
+    "eskuche"
+   ]
+  },
+  {
+   "id": "arc-2023:wade",
+   "name": "Wade",
+   "key": "wade",
+   "performers": [
+    "wade"
+   ]
+  },
+  {
+   "id": "arc-2023:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
+   ]
+  },
+  {
+   "id": "arc-2023:madeline",
+   "name": "Madeline",
+   "key": "madeline",
+   "performers": [
+    "madeline"
    ]
   },
   {
@@ -894,26 +552,14 @@
    "performers": [
     "henry-brooks",
     "lowki"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
-   "id": "arc-2023:david-castellani-live",
-   "name": "David Castellani Live",
-   "key": "david-castellani-live",
+   "id": "arc-2023:david-castellani",
+   "name": "David Castellani",
+   "key": "david-castellani",
    "performers": [
-    "david-castellani-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-arc-car"
-    }
+    "david-castellani"
    ]
   },
   {
@@ -922,12 +568,6 @@
    "key": "dax-j",
    "performers": [
     "dax-j"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
@@ -936,12 +576,6 @@
    "key": "sara-landry",
    "performers": [
     "sara-landry"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   },
   {
@@ -950,38 +584,569 @@
    "key": "hiroko-yamamura",
    "performers": [
     "hiroko-yamamura"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "arc-2023:the-arc-car"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "arc-2023:d1:the-grid:1400:portals-and-parachutes",
+   "artistId": "arc-2023:portals-and-parachutes",
+   "day": 1,
+   "stageId": "arc-2023:the-grid",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "arc-2023:d1:the-grid:1500:christoph-b2b-franky-wah",
+   "artistId": "arc-2023:christoph-b2b-franky-wah",
+   "day": 1,
+   "stageId": "arc-2023:the-grid",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d1:the-grid:1600:tinlicker",
+   "artistId": "arc-2023:tinlicker",
+   "day": 1,
+   "stageId": "arc-2023:the-grid",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "arc-2023:d1:the-grid:1700:adam-beyer",
+   "artistId": "arc-2023:adam-beyer",
+   "day": 1,
+   "stageId": "arc-2023:the-grid",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "arc-2023:d1:the-grid:1830:boris-brejcha",
+   "artistId": "arc-2023:boris-brejcha",
+   "day": 1,
+   "stageId": "arc-2023:the-grid",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "arc-2023:d1:the-grid:2030:eric-prydz-presents-holo",
+   "artistId": "arc-2023:eric-prydz-presents-holo",
+   "day": 1,
+   "stageId": "arc-2023:the-grid",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d1:expansions:1400:hiroko-yamamura-b2b-dj-minx",
+   "artistId": "arc-2023:hiroko-yamamura-b2b-dj-minx",
+   "day": 1,
+   "stageId": "arc-2023:expansions",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d1:expansions:1600:mall-grab-b2b-kettama",
+   "artistId": "arc-2023:mall-grab-b2b-kettama",
+   "day": 1,
+   "stageId": "arc-2023:expansions",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "arc-2023:d1:expansions:1730:anfisa-letyago",
+   "artistId": "arc-2023:anfisa-letyago",
+   "day": 1,
+   "stageId": "arc-2023:expansions",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "arc-2023:d1:expansions:1900:boys-noize",
+   "artistId": "arc-2023:boys-noize",
+   "day": 1,
+   "stageId": "arc-2023:expansions",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "arc-2023:d1:expansions:2030:nina-kraviz",
+   "artistId": "arc-2023:nina-kraviz",
+   "day": 1,
+   "stageId": "arc-2023:expansions",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d1:elrow:1400:eskuche",
+   "artistId": "arc-2023:eskuche",
+   "day": 1,
+   "stageId": "arc-2023:elrow",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "arc-2023:d1:elrow:1500:colette-b2b-dj-heather",
+   "artistId": "arc-2023:colette-b2b-dj-heather",
+   "day": 1,
+   "stageId": "arc-2023:elrow",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d1:elrow:1600:sam-divine",
+   "artistId": "arc-2023:sam-divine",
+   "day": 1,
+   "stageId": "arc-2023:elrow",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "arc-2023:d1:elrow:1730:jame-hype",
+   "artistId": "arc-2023:jame-hype",
+   "day": 1,
+   "stageId": "arc-2023:elrow",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "arc-2023:d1:elrow:1900:walker-and-royce",
+   "artistId": "arc-2023:walker-and-royce",
+   "day": 1,
+   "stageId": "arc-2023:elrow",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "arc-2023:d1:elrow:2030:cassy-b2b-toni-varga",
+   "artistId": "arc-2023:cassy-b2b-toni-varga",
+   "day": 1,
+   "stageId": "arc-2023:elrow",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d1:area-909:1400:akki",
+   "artistId": "arc-2023:akki",
+   "day": 1,
+   "stageId": "arc-2023:area-909",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d1:area-909:1600:nuran",
+   "artistId": "arc-2023:nuran",
+   "day": 1,
+   "stageId": "arc-2023:area-909",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "arc-2023:d1:area-909:1730:tara-brooks",
+   "artistId": "arc-2023:tara-brooks",
+   "day": 1,
+   "stageId": "arc-2023:area-909",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "arc-2023:d1:area-909:1900:iglesias",
+   "artistId": "arc-2023:iglesias",
+   "day": 1,
+   "stageId": "arc-2023:area-909",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "arc-2023:d1:area-909:2030:dalton-taylor",
+   "artistId": "arc-2023:dalton-taylor",
+   "day": 1,
+   "stageId": "arc-2023:area-909",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d2:the-grid:1400:inphinity",
+   "artistId": "arc-2023:inphinity",
+   "day": 2,
+   "stageId": "arc-2023:the-grid",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "arc-2023:d2:the-grid:1530:eli-brown",
+   "artistId": "arc-2023:eli-brown",
+   "day": 2,
+   "stageId": "arc-2023:the-grid",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "arc-2023:d2:the-grid:1700:patrick-topping",
+   "artistId": "arc-2023:patrick-topping",
+   "day": 2,
+   "stageId": "arc-2023:the-grid",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "arc-2023:d2:the-grid:1830:fatboy-slim",
+   "artistId": "arc-2023:fatboy-slim",
+   "day": 2,
+   "stageId": "arc-2023:the-grid",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "arc-2023:d2:the-grid:2000:john-summit",
+   "artistId": "arc-2023:john-summit",
+   "day": 2,
+   "stageId": "arc-2023:the-grid",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d2:expansions:1400:dj-lady-d",
+   "artistId": "arc-2023:dj-lady-d",
+   "day": 2,
+   "stageId": "arc-2023:expansions",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "arc-2023:d2:expansions:1500:moodyman-b2b-carl-craig",
+   "artistId": "arc-2023:moodyman-b2b-carl-craig",
+   "day": 2,
+   "stageId": "arc-2023:expansions",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "arc-2023:d2:expansions:1630:the-blessed-madonna",
+   "artistId": "arc-2023:the-blessed-madonna",
+   "day": 2,
+   "stageId": "arc-2023:expansions",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "arc-2023:d2:expansions:1800:hot-since-82",
+   "artistId": "arc-2023:hot-since-82",
+   "day": 2,
+   "stageId": "arc-2023:expansions",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "arc-2023:d2:expansions:1930:fischer-b2b-loco-dice-b2b-nic-fancuilli",
+   "artistId": "arc-2023:fischer-b2b-loco-dice-b2b-nic-fancuilli",
+   "day": 2,
+   "stageId": "arc-2023:expansions",
+   "start": "19:30",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d2:elrow:1400:xovi",
+   "artistId": "arc-2023:xovi",
+   "day": 2,
+   "stageId": "arc-2023:elrow",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "arc-2023:d2:elrow:1500:eskuche",
+   "artistId": "arc-2023:eskuche",
+   "day": 2,
+   "stageId": "arc-2023:elrow",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d2:elrow:1600:dombresky",
+   "artistId": "arc-2023:dombresky",
+   "day": 2,
+   "stageId": "arc-2023:elrow",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "arc-2023:d2:elrow:1730:toni-varga",
+   "artistId": "arc-2023:toni-varga",
+   "day": 2,
+   "stageId": "arc-2023:elrow",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "arc-2023:d2:elrow:1900:lee-foss-b2b-gene-farris",
+   "artistId": "arc-2023:lee-foss-b2b-gene-farris",
+   "day": 2,
+   "stageId": "arc-2023:elrow",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "arc-2023:d2:elrow:2030:ilario-alicante-b2b-dennis-cruz",
+   "artistId": "arc-2023:ilario-alicante-b2b-dennis-cruz",
+   "day": 2,
+   "stageId": "arc-2023:elrow",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d2:area-909:1400:jeliah-b2b-eliana",
+   "artistId": "arc-2023:jeliah-b2b-eliana",
+   "day": 2,
+   "stageId": "arc-2023:area-909",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d2:area-909:1600:mike-dunn-b2b-terry-hunter",
+   "artistId": "arc-2023:mike-dunn-b2b-terry-hunter",
+   "day": 2,
+   "stageId": "arc-2023:area-909",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "arc-2023:d2:area-909:1800:phuture",
+   "artistId": "arc-2023:phuture",
+   "day": 2,
+   "stageId": "arc-2023:area-909",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "arc-2023:d2:area-909:1900:shimza",
+   "artistId": "arc-2023:shimza",
+   "day": 2,
+   "stageId": "arc-2023:area-909",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "arc-2023:d2:area-909:2030:shaun-j-wright",
+   "artistId": "arc-2023:shaun-j-wright",
+   "day": 2,
+   "stageId": "arc-2023:area-909",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d3:the-grid:1400:hotpretty",
+   "artistId": "arc-2023:hotpretty",
+   "day": 3,
+   "stageId": "arc-2023:the-grid",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "arc-2023:d3:the-grid:1500:miss-monique",
+   "artistId": "arc-2023:miss-monique",
+   "day": 3,
+   "stageId": "arc-2023:the-grid",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d3:the-grid:1600:kevin-de-vries",
+   "artistId": "arc-2023:kevin-de-vries",
+   "day": 3,
+   "stageId": "arc-2023:the-grid",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "arc-2023:d3:the-grid:1700:ame-b2b-dixon",
+   "artistId": "arc-2023:ame-b2b-dixon",
+   "day": 3,
+   "stageId": "arc-2023:the-grid",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "arc-2023:d3:the-grid:1830:peggy-gou",
+   "artistId": "arc-2023:peggy-gou",
+   "day": 3,
+   "stageId": "arc-2023:the-grid",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "arc-2023:d3:the-grid:2000:tale-of-us",
+   "artistId": "arc-2023:tale-of-us",
+   "day": 3,
+   "stageId": "arc-2023:the-grid",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d3:expansions:1400:cole-knight",
+   "artistId": "arc-2023:cole-knight",
+   "day": 3,
+   "stageId": "arc-2023:expansions",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "arc-2023:d3:expansions:1500:themba",
+   "artistId": "arc-2023:themba",
+   "day": 3,
+   "stageId": "arc-2023:expansions",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d3:expansions:1600:carlita-b2b-chloe-caillet",
+   "artistId": "arc-2023:carlita-b2b-chloe-caillet",
+   "day": 3,
+   "stageId": "arc-2023:expansions",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "arc-2023:d3:expansions:1700:derrick-carter",
+   "artistId": "arc-2023:derrick-carter",
+   "day": 3,
+   "stageId": "arc-2023:expansions",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "arc-2023:d3:expansions:1830:mochakk",
+   "artistId": "arc-2023:mochakk",
+   "day": 3,
+   "stageId": "arc-2023:expansions",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "arc-2023:d3:expansions:2000:black-coffee",
+   "artistId": "arc-2023:black-coffee",
+   "day": 3,
+   "stageId": "arc-2023:expansions",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d3:elrow:1400:kevin-knapp",
+   "artistId": "arc-2023:kevin-knapp",
+   "day": 3,
+   "stageId": "arc-2023:elrow",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "arc-2023:d3:elrow:1500:fleur-shore",
+   "artistId": "arc-2023:fleur-shore",
+   "day": 3,
+   "stageId": "arc-2023:elrow",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "arc-2023:d3:elrow:1600:kyle-walker",
+   "artistId": "arc-2023:kyle-walker",
+   "day": 3,
+   "stageId": "arc-2023:elrow",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "arc-2023:d3:elrow:1730:tony-varga-b2b-eskuche",
+   "artistId": "arc-2023:tony-varga-b2b-eskuche",
+   "day": 3,
+   "stageId": "arc-2023:elrow",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "arc-2023:d3:elrow:1900:wade",
+   "artistId": "arc-2023:wade",
+   "day": 3,
+   "stageId": "arc-2023:elrow",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "arc-2023:d3:elrow:2030:vintage-culture",
+   "artistId": "arc-2023:vintage-culture",
+   "day": 3,
+   "stageId": "arc-2023:elrow",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "arc-2023:d3:area-909:1400:madeline",
+   "artistId": "arc-2023:madeline",
+   "day": 3,
+   "stageId": "arc-2023:area-909",
+   "start": "14:00",
+   "end": "14:55"
+  },
+  {
+   "id": "arc-2023:d3:area-909:1500:henry-brooks-b2b-lowki",
+   "artistId": "arc-2023:henry-brooks-b2b-lowki",
+   "day": 3,
+   "stageId": "arc-2023:area-909",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "arc-2023:d3:area-909:1630:david-castellani",
+   "artistId": "arc-2023:david-castellani",
+   "day": 3,
+   "stageId": "arc-2023:area-909",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "arc-2023:d3:area-909:1730:dax-j",
+   "artistId": "arc-2023:dax-j",
+   "day": 3,
+   "stageId": "arc-2023:area-909",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "arc-2023:d3:area-909:1900:sara-landry",
+   "artistId": "arc-2023:sara-landry",
+   "day": 3,
+   "stageId": "arc-2023:area-909",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "arc-2023:d3:area-909:2030:hiroko-yamamura",
+   "artistId": "arc-2023:hiroko-yamamura",
+   "day": 3,
+   "stageId": "arc-2023:area-909",
+   "start": "20:30",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "5mag.net",
-   "url": "https://5mag.net/calendar/festivals/arc-music-festival-2023-daily-lineups-set-times/",
-   "title": "Daily Lineups & Set Times for ARC Music Festival 2023",
-   "publisher": "5 Magazine",
-   "published": "2023-07-26",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/arcmusicfest23/",
+   "title": "Arc Music Festival 2023 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2023-08-31",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "5c56252c25e5d5062103f77d851a652105708da001bc17ea5026bead9bfe99b1",
-   "bytes": 2335
+   "sha256": "fdbfdc12342ca884821185546e52cba4a1c5ef36c3940e323d91e8ea8db8b47a",
+   "bytes": 5027
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://5mag.net/calendar/festivals/arc-music-festival-2023-daily-lineups-set-times/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "5c56252c25e5d5062103f77d851a652105708da001bc17ea5026bead9bfe99b1"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/arcmusicfest23/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "fdbfdc12342ca884821185546e52cba4a1c5ef36c3940e323d91e8ea8db8b47a"
    }
   ]
  }

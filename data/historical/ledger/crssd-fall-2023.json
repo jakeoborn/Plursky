@@ -1,21 +1,27 @@
 {
   "id": "crssd-fall-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
-    "title": "CRSSD Festival",
-    "publisher": "Wikipedia (en)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
-    "bytes": 9519
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/crssd23/",
+    "title": "Crssd Festival Fall 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-09-15",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "afeece1e68513ef30ffc1b764862eb3a0c9920cee993f323264380752fbded44",
+    "bytes": 4283
   },
   "printed": {
-    "days": null
+    "title": "Crssd Festival Fall 2023",
+    "days": [
+      "9/23/23",
+      "9/24/23"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -26,11 +32,16 @@
     "evidence": "https://web.archive.org/web/20231002065243/https://www.crssdfest.com/set-times/",
     "published": "2023-10-02"
   },
-  "note": "English Wikipedia's 'Information per edition' table, the On stage cell for this edition (one list for both days, so the edition is undated); no revision date read. The cell splits 'Étienne de Crécy, b3b DJ Falcon b3b Boombass' with a stray comma; kept as one b3b billing.",
+  "note": "52 sets on 3 stages (Ocean View, The Palms, City Steps), Sat 23 and Sun 24 Sep (27 + 25), day headings 9/23/23 and 9/24/23. Edit 2023-09-15, eight days before the festival. Only CRSSD Fall 2023 Clashfinder found (cpnye23 is a separate NYE event).",
   "verified": {
-    "billings": 27,
-    "inSourceText": true
+    "billings": 52,
+    "inSourceText": true,
+    "sets": 52
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ocean View",
+    "The Palms",
+    "City Steps"
+  ],
   "dropped": []
 }

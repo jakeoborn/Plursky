@@ -1,26 +1,28 @@
 {
   "id": "ultra-europe-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
     "kind": "fan_timetable",
-    "site": "festtimetable.com",
-    "url": "https://festtimetable.com/en-GB/articles/ultra-europe-2023",
-    "title": "[Update] Ultra Europe 2023 returns in July－Lineup, Timetable & Map released",
-    "publisher": "FestTimetable",
-    "published": "2023-06-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/umfeurope/",
+    "title": "Ultra Music Festival Europe 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-06-22",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "3072c08da7c297e0d9753335cbdf5e6b23d5ddbe40324d431148a4d42f682dfe",
-    "bytes": 3774
+    "sha256": "e5dbe26967354fc5afb639cba6718259925b82982e99bde6a68f1fc4e9653470",
+    "bytes": 5135
   },
   "printed": {
-    "days": {
-      "1": "Fri, 7 Jul",
-      "2": "Sat, 8 Jul",
-      "3": "Sun, 9 Jul"
-    }
+    "title": "Ultra Music Festival Europe 2023",
+    "days": [
+      "Friday 7th July",
+      "Saturday 8th July",
+      "Sunday 9th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,13 +33,17 @@
     "evidence": "https://ultraeurope.com/worldwide/ultra-europe-concludes-ninth-edition-in-split-croatia-with-attendees-from-140-countries/",
     "published": "2023-07-19"
   },
-  "note": "An independent timetable site's lineup overview, last updated 28 June 2023: its full list prints no days, so acts carry a day only where the page prints one (the Main Stage on each day and Sunday's whole list); the Hi-Lo set on the Resistance stage is not in its list.",
+  "note": "79 sets on 4 stages (Ultra Mainstage, Resistance, UMF Radio/Revealed, Oasis): Fri 7 Jul (28), Sat 8 (25), Sun 9 (26). Edited 2023-06-22, before the festival. The later version umfeu23 (edited 2024-06-25) has only 34 sets on Main Stage and Resistance; its Mainstage running order matches this one, but it prints ends 5 minutes earlier (e.g. Plastik Funk 20:00 - 21:35 vs 21:40 here), so end times here are back-to-back changeovers.",
   "verified": {
     "billings": 78,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 79
   },
   "stageOrder": [
-    "Ultra Main Stage"
+    "Ultra Mainstage",
+    "Resistance",
+    "UMF Radio/Revealed",
+    "Oasis"
   ],
   "dropped": []
 }
